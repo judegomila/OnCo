@@ -841,4 +841,9 @@ export const structures: Record<string, StructureDef[]> = {
   paxalisib: [pc("Paxalisib (GDC-0084)", "cid:57384863")],
   vrn110755: [pc("VRN110755", "cid:166135415")],
 
+  // Small molecules and peptides resolved by PubChem name lookup on 18 Sept 2026 (scripts/fill-structures.ts), pinned by compound id.
+  "at-1965": [pc("AT-1965", "cid:179459326")],
+  bimiralisib: [pc("Bimiralisib (PQR309)", "cid:58507717")],
+  gfh375: [pc("GFH375", "cid:179459487")],
+
 };

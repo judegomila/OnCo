@@ -1,0 +1,38 @@
+src/data/animated.ts
+  s_1e233a6be244f1::t_654707eda97960 477
+src/lib/search-rank.ts
+  s_1e233a6be244f1::t_654707eda97960 67-69
+src/data/rare/tsc-care.ts
+  s_1e233a6be244f1::t_ccf78e81c2dd5a 61,66,71,76,81,432,451,453,479,552,566
+  s_1e233a6be244f1::t_654707eda97960 164
+src/data/sponsor-aliases.ts
+  ai_agent 292
+src/app/rare/[id]/page.tsx
+  s_1e233a6be244f1::t_654707eda97960 7,10-15,53
+src/data/rare/tsc-organs.ts
+  s_1e233a6be244f1::t_ccf78e81c2dd5a 85,90
+src/data/rare/tsc-core.ts
+  s_1e233a6be244f1::t_ccf78e81c2dd5a 78,81
+scripts/search-health-lib.ts
+  ai_agent 249
+src/data/hereditary-gaps-2026-11.ts
+  ai_agent 111,114
+src/lib/side-effects.ts
+  s_1e233a6be244f1::t_654707eda97960 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "9bc785a2a092658597427a7e7be0d42ead9de0eb",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

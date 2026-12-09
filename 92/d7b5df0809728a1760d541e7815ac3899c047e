@@ -1,0 +1,32 @@
+src/data/rare/tsc-care.ts
+  s_1e233a6be244f1::t_63760a7916d73c 615,617
+  s_1e233a6be244f1::t_dcd4050fdfdc11 244
+  s_1e233a6be244f1::t_973aa56ea9fdfa 645
+  s_1e233a6be244f1::t_e92aaecb328160 516
+  s_1e233a6be244f1::t_5772b121c19815 633
+  s_1e233a6be244f1::t_81f3458fd25984 663,666-688
+  s_1e233a6be244f1::t_dc8f2de99215bd 257
+  s_1e233a6be244f1::t_14698240f8b623 397
+  s_1e233a6be244f1::t_b3fc35b301465a 1-243,245-256,258-268,270-308,310-312,314-324,326-396,398-484,486-510,512-515,517-525,527-572,575-576,579-586,589-591,593-614,616,618-632,634-644,646-662,664-665,689-724,726-728,731-740
+  s_1e233a6be244f1::t_1e7be9102fb50f 725
+  s_1e233a6be244f1::t_1b247f2396ae8e 729-730
+  s_1e233a6be244f1::t_8306fb4b41834e 511
+  s_1e233a6be244f1::t_0e6d54d9553fee 485
+  s_1e233a6be244f1::t_c965e141936524 313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "92d7b5df0809728a1760d541e7815ac3899c047e",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

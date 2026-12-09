@@ -1,0 +1,25 @@
+src/app/rare/page.tsx
+  s_1e233a6be244f1::t_936c657e6f1e0b 1-25
+src/app/rare/[id]/page.tsx
+  s_1e233a6be244f1::t_936c657e6f1e0b 1-55
+src/lib/sitemap-urls.ts
+  s_1e233a6be244f1::t_936c657e6f1e0b 30-31
+src/lib/rare-diseases.ts
+  s_1e233a6be244f1::t_936c657e6f1e0b 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "73f02d5538349ed57a125e6eef7d085faf5faced",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

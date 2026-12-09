@@ -1,0 +1,9 @@
+src/lib/tags.ts
+  ai_agent 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8b9b3905f50e4be0ade6a867da1b24d4bf07c04f",
+  "prompts": {}
+}

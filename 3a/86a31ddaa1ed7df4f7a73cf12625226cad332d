@@ -1,0 +1,22 @@
+src/data/bottlenecks.ts
+  s_1e233a6be244f1::t_e880762a672a5f 1362
+src/data/institutions/us-cancer-charities.ts
+  s_1e233a6be244f1::t_130f364cc5f102 333-335,337-340
+  s_1e233a6be244f1::t_b7beac4b516c0c 336,341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "3a86a31ddaa1ed7df4f7a73cf12625226cad332d",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

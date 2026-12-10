@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { graph } from "./graph";
+import { RESEARCH_QUARANTINE, RESEARCH_QUARANTINE_REASON } from "./research-quarantine";
 import { acronymMatches, bareDoi, matchAuthorToPerson, nameSimilarity, sameAuthor, type InstitutionResearch, type ResearchIndex } from "./research";
 
 const DIR = join(process.cwd(), "public", "openalex", "research");
@@ -50,6 +51,19 @@ describe("institution research snapshots", () => {
       expect(row.openalexId).toBe(r.openalexId);
     }
     for (const id of Object.keys(index.unresolved)) expect(isSubject(g.get(id)), id).toBe(true);
+  });
+
+  it("withholds misattributed research without taking down the institution or the correct owner's research", () => {
+    const index = JSON.parse(readFileSync(INDEX, "utf8")) as ResearchIndex;
+    const g = graph();
+    for (const id of RESEARCH_QUARANTINE) {
+      expect(isSubject(g.get(id)), id).toBe(true);
+      expect(existsSync(join(DIR, `${id}.json`)), id).toBe(false);
+      expect(index.institutions[id], id).toBeUndefined();
+      expect(index.unresolved[id], id).toBe(RESEARCH_QUARANTINE_REASON);
+    }
+    const ids = new Set(Object.values(index.institutions).map((row) => row.openalexId));
+    for (const id of ["I4210134151", "I3019308854", "I4390039369"]) expect(ids.has(id), id).toBe(true);
   });
 
   it("keeps each research file small", () => {

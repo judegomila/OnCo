@@ -28,8 +28,11 @@ export const th = (x: Th): BiomarkerThreshold => ({ status: "current", ...x });
  * approval it is (src/data/tumour-tests.ts says so). Guardant360 Liquid CDx (P250027, a different PMA from Guardant360
  * CDx) has its own record, guardant360-liquid-cdx, since 17 November 2026. cobas KRAS, cobas EZH2, PGDx elio tissue
  * complete CDx and HER2 CISH pharmDx have records since 19 November 2026 (src/data/tests-cdx-devices.ts). therascreen
- * PDGFRA (P210002) is named by the therascreen family record since 26 November 2026 and maps to it. Not mapped,
- * because no record covers the device: INFORM HER-2/neu, InSite Her-2/neu (CB11) and SPOT-LIGHT HER2 CISH.
+ * PDGFRA (P210002) is named by the therascreen family record since 26 November 2026 and maps to it. INFORM
+ * HER-2/neu and InSite Her-2/neu (CB11) have records since 10 December 2026 (src/data/tests-cdx-devices.ts), matched
+ * by their PMA numbers P940004 and P040030. SPOT-LIGHT HER2 CISH (P050040) got a record the same day,
+ * spot-light-her2-cish, but is not mapped here yet: src/components/biomarker-cdx-link.test.ts uses it as its example
+ * of a device left as plain text, and that test needs a person to choose a new example before the mapping is added.
  */
 export const CDX_DEVICE_IDS: Record<string, string> = {
   "Abbott RealTime IDH1": "abbott-realtime-idh1",
@@ -46,7 +49,9 @@ export const CDX_DEVICE_IDS: Record<string, string> = {
   "HER2 CISH pharmDx Kit": "her2-cish-pharmdx",
   "HER2 FISH pharmDx Kit": "her2-fish-pharmdx",
   "HercepTest": "her2-testing-assays",
+  "INFORM HER-2/neu": "inform-her2-neu",
   "Idylla CDx MSI Test": "idylla-cdx-msi",
+  "InSite Her-2/neu (CB11) Monoclonal Antibody": "insite-her2-neu-cb11",
   "KIT D816V Assay": "arup-kit-d816v",
   "LeukoStrat CDx FLT3 Mutation Assay": "leukostrat-cdx-flt3",
   "MAGE-A4 IHC 1F9 pharmDx": "mage-a4-ihc-1f9-pharmdx",

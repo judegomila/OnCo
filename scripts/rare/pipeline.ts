@@ -148,11 +148,14 @@ async function main() {
   };
 
   const claims: Row[] = [draft.tldr, ...draft.differ.flatMap((d) => [d.a, d.b]), ...Object.entries(draft).flatMap(([k, v]) => (isRows(k, v) ? v : []))];
-  const first = failing(claims);
-  const back = [...first.keys()];
-  console.log(`${claims.length} claims, ${back.length} sent back`);
-  if (back.length) {
-    const list = back.map((c, n) => `<sent-back n="${n}">\nReason: ${first.get(c)}\n${JSON.stringify(c)}\n</sent-back>`).join("\n");
+  // Up to two rounds of mending: a claim that overstates once often narrows enough on the second try, and a rejected
+  // claim about an approved medicine stops the whole page (tenosynovial giant cell tumour lost all three, 11 December 2026).
+  let bad = failing(claims);
+  console.log(`${claims.length} claims, ${bad.size} sent back`);
+  const sentBack = bad.size;
+  for (let round = 0; round < 2 && bad.size; round++) {
+    const back = [...bad.keys()];
+    const list = back.map((c, n) => `<sent-back n="${n}">\nReason: ${bad.get(c)}\n${JSON.stringify(c)}\n</sent-back>`).join("\n");
     for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}`, 8).fixes) {
       const c = back[f.n];
       if (f.drop || !c) continue;
@@ -165,16 +168,20 @@ async function main() {
       for (const k of Object.keys(c)) if (k !== "evidence" && k !== "standing" && typeof fixed[k] === "string") target[k] = fixed[k];
       c.evidence = ev.data;
     }
+    bad = failing(back);
   }
-  const bad = failing(back);
   writeFileSync(join(dir, "dropped.json"), JSON.stringify([...bad].map(([claim, why]) => ({ why, claim })), null, 1));
-  console.log(`${back.length - bad.size} mended, ${bad.size} dropped, ${claims.length - bad.size} kept; $${spent.toFixed(2)}`);
+  console.log(`${sentBack - bad.size} mended, ${bad.size} dropped, ${claims.length - bad.size} kept; $${spent.toFixed(2)}`);
 
   if (bad.has(draft.tldr)) throw new Error(`the opening sentence did not survive: ${bad.get(draft.tldr)}`);
   // A page that leaves out the approved medicine is worse than no page.
   const cited = new Set(draft.treatments.filter((t) => !bad.has(t)).flatMap((t) => t.evidence.map((e) => e.src)));
   const named = draft.treatments.filter((t) => !bad.has(t)).map((t) => said(t).toLowerCase()).join(" ");
-  const lost = pack.sources.filter((s) => s.kind === "label" && !s.label.endsWith(": medicine")).filter((s) => !cited.has(s.id) && !named.includes(s.label.replace("FDA label: ", "").toLowerCase()));
+  // Matched on the first word of the label's name too: the page says "Vinblastine" where the label says "Vinblastine Sulfate".
+  const lost = pack.sources.filter((s) => s.kind === "label" && !s.label.endsWith(": medicine")).filter((s) => {
+    const full = s.label.replace("FDA label: ", "").toLowerCase(), word = full.split(" ")[0];
+    return !cited.has(s.id) && !named.includes(full) && !(word.length >= 5 && new RegExp(`\\b${word.replace(/[^a-z0-9]/g, "")}\\b`).test(named));
+  });
   if (lost.length) throw new Error(`an approved medicine is missing from the treatments (${lost.map((s) => s.label).join(", ")}). Nothing was written; see ${join(dir, "dropped.json")}`);
 
   const kept = Object.fromEntries(Object.entries(draft).map(([k, v]) => [k, isRows(k, v) ? v.filter((x) => !bad.has(x)) : v])) as Draft;

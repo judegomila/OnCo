@@ -240,7 +240,7 @@ export const dossier: Dossier = {
 };
 
 export const schedule: Schedule = {
-  subject: "von-hippel-lindau-disease",
+  subject: "vhl-disease",
   note: "From the VHL Alliance's suggested guidelines (revised 2020), for people with VHL or at risk who have no tumour in that organ. Once a tumour is found, its own follow-up is set by the team. The Danish guideline differs on some start and stop ages; those rows are marked.",
   checks: [
     { organ: "Whole body", test: "Examination, with questions on nerves, hearing, sight and hormone symptoms", who: "Everyone with VHL or at risk", start: "From age 1", every: 12, until: "for life", src: "vhla" },

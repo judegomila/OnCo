@@ -29,8 +29,11 @@ async function orphaBlock(file: string, code: string): Promise<string> {
   const dir = join(CACHE, "orphadata"), path = join(dir, `${file}.xml`);
   mkdirSync(dir, { recursive: true });
   if (!existsSync(path)) { const r = await get(`https://www.orphadata.com/data/xml/${file}.xml`); if (!r) throw new Error(`Orphadata ${file} could not be read`); writeFileSync(path, await r.text()); }
-  const s = readFileSync(path, "utf8"), i = s.indexOf(`<OrphaCode>${code}</OrphaCode>`);
-  return i < 0 ? "" : s.slice(s.lastIndexOf("<Disorder ", i), s.indexOf("</Disorder>", i));
+  // A disorder's own entry, not the first mention of its number: other entries cite it in their associations, and the
+  // first mention of 389 is in a retired entry that points to it, which once gave Langerhans cell histiocytosis the
+  // retired entry's name (11 December 2026).
+  const s = readFileSync(path, "utf8"), m = new RegExp(`<Disorder id="\\d+"[^>]*>\\s*<OrphaCode>${code}</OrphaCode>`).exec(s);
+  return m ? s.slice(m.index, s.indexOf("</Disorder>", m.index)) : "";
 }
 
 type Hit = { pmid?: string; pmcid?: string; doi?: string; title: string; authorString?: string; pubYear?: string; abstractText?: string; isOpenAccess?: string };
@@ -39,7 +42,12 @@ async function epmc(query: string, n: number, sort = "CITED desc"): Promise<Hit[
   return r ? (await r.json()).resultList.result : [];
 }
 
-export async function gather(code: string): Promise<Pack> {
+/**
+ * `labels` are DailyMed set ids of medicines known to be approved for this disease (scripts/rare/queue.json), fetched
+ * whatever words their label uses: Cotellic's says "histiocytic neoplasms", not "Langerhans cell histiocytosis", and
+ * Vijoice's says "PIK3CA-Related Overgrowth Spectrum", not "CLOVES". A name search alone missed both (11 December 2026).
+ */
+export async function gather(code: string, labels: string[] = []): Promise<Pack> {
   const [p1, p4, p6, prev, ages] = await Promise.all(FILES.map((f) => orphaBlock(f, code)));
   if (!p1) throw new Error(`ORPHA:${code} is not in Orphanet's list`);
   const name = all(p1, /<Name lang="en">([^<]+)<\/Name>/g)[0];
@@ -49,13 +57,15 @@ export async function gather(code: string): Promise<Pack> {
 
   const signs = [...p4.matchAll(/<HPOTerm>([^<]+)<\/HPOTerm>[\s\S]*?<HPOFrequency[^>]*>\s*<Name lang="en">([^<]+)</g)].map((m) => `${decode(m[1])}: ${decode(m[2])}.`);
   const spread = [...prev.matchAll(/<PrevalenceType[^>]*>\s*<Name lang="en">([^<]+)<[\s\S]*?<PrevalenceClass[^>]*>\s*<Name lang="en">([^<]+)<[\s\S]*?<PrevalenceGeographic[^>]*>\s*<Name lang="en">([^<]+)</g)].map((m) => `${m[1]}, ${m[3]}: ${m[2]}.`);
+  // A field Orphanet leaves empty is left out, never written as "none": it lists no gene for NF1 at the disease's own
+  // number, and "Genes: none listed" in a source would let a page say so.
+  const genes = [...p6.matchAll(/<Symbol>([^<]+)<\/Symbol>/g)].map((m) => m[1]);
+  const onset = all(ages, /<AverageAgeOfOnset id[^>]*>\s*<Name lang="en">([^<]+)</g), inherit = all(ages, /<TypeOfInheritance id[^>]*>\s*<Name lang="en">([^<]+)</g);
   add("orphanet", `Orphanet ORPHA:${code}`, `https://www.orpha.net/en/disease/detail/${code}`, [
-    `${name}. ORPHA:${code}. Also called: ${synonyms.join("; ") || "none listed"}.`,
-    `Genes: ${[...p6.matchAll(/<Symbol>([^<]+)<\/Symbol>/g)].map((m) => m[1]).join(", ") || "none listed"}.`,
-    `Age of onset: ${all(ages, /<AverageAgeOfOnset id[^>]*>\s*<Name lang="en">([^<]+)</g).join(", ") || "not listed"}.`,
-    `Inheritance: ${all(ages, /<TypeOfInheritance id[^>]*>\s*<Name lang="en">([^<]+)</g).join(", ") || "not listed"}.`,
-    `How common: ${[...new Set(spread)].join(" ") || "not listed."}`, `Signs and how often they occur: ${signs.join(" ") || "not listed."}`,
-  ].join("\n"));
+    `${name}. ORPHA:${code}.${synonyms.length ? ` Also called: ${synonyms.join("; ")}.` : ""}`,
+    genes.length ? `Genes: ${genes.join(", ")}.` : "", onset.length ? `Age of onset: ${onset.join(", ")}.` : "", inherit.length ? `Inheritance: ${inherit.join(", ")}.` : "",
+    spread.length ? `How common: ${[...new Set(spread)].join(" ")}` : "", signs.length ? `Signs and how often they occur: ${signs.join(" ")}` : "",
+  ].filter(Boolean).join("\n"));
 
   const T = `(${[name, ...synonyms.filter((s) => s.length > 6)].slice(0, 5).map((s) => `TITLE:"${s}"`).join(" OR ")})`;
   const guide = await epmc(`${T} AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus OR TITLE:recommendations OR TITLE:management)`, 8);
@@ -79,11 +89,33 @@ export async function gather(code: string): Promise<Pack> {
     if (!(p.conditionsModule?.conditions ?? []).some((c: string) => terms.some((t) => t.length > 4 && c.toLowerCase().includes(t)))) continue;
     add("trial", `${nct}: ${p.identificationModule.briefTitle}`, `https://clinicaltrials.gov/study/${nct}`, `${p.identificationModule.briefTitle}. Status: ${p.statusModule.overallStatus}. Phase: ${p.designModule?.phases?.join("/") ?? "not a drug trial"}. Tests: ${(p.armsInterventionsModule?.interventions ?? []).map((i: { name: string }) => i.name).join(", ")}. Ages: ${p.eligibilityModule?.minimumAge ?? "any"} to ${p.eligibilityModule?.maximumAge ?? "any"}. ${plain(p.descriptionModule?.briefSummary ?? "").slice(0, 900)}`);
   }
-  // A label may say "Friedreich's ataxia" where Orphanet says "Friedreich ataxia".
-  const [first, ...rest] = name.split(" "), forms = [name, `${first}'s ${rest.join(" ")}`, ...synonyms.filter((x) => x.length > 8)].slice(0, 5);
+  // A label may say "Friedreich's ataxia" where Orphanet says "Friedreich ataxia". Only an eponym followed by a common
+  // noun takes the possessive: "Von's Hippel-Lindau disease" wasted a search and crowded out a real synonym.
+  const [first, ...rest] = name.split(" ");
+  const eponym = /^[A-Z][a-z]+$/.test(first) && /^[a-z]/.test(rest[0] ?? "");
+  const forms = [...new Set([name, ...(eponym ? [`${first}'s ${rest.join(" ")}`] : []), ...synonyms.filter((x) => x.length >= 4)])].slice(0, 8);
+  const seen = new Set<string>();
+  type Label = { set_id: string; openfda?: { generic_name?: string[]; brand_name?: string[] }; spl_product_data_elements?: string[] } & Record<string, unknown>;
+  const label = (l: Label) => {
+    // Newer labels can arrive with no openfda block: Gomekli's did, and was listed as "medicine", which the pipeline's
+    // missing-medicine check skips. The product line still starts with the name ("Gomekli mirdametinib MIRDAMETINIB ...").
+    const product = l.spl_product_data_elements?.[0]?.split(" ") ?? [];
+    const brand = l.openfda?.brand_name?.[0] ?? product[0];
+    // One label per medicine: imatinib alone has dozens of generic labels with the same wording.
+    const key = (l.openfda?.generic_name?.[0] ?? product[1] ?? brand ?? l.set_id).toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    add("label", `FDA label: ${brand ?? "medicine"}`, `https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${l.set_id}`, plain(["indications_and_usage", "warnings_and_cautions", "adverse_reactions", "use_in_specific_populations"].map((k) => ((l[k] as string[] | undefined) ?? []).join(" ").slice(0, 3500)).join("\n")));
+  };
+  for (const id of labels) {
+    const r = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `set_id:"${id}"`, limit: "1" })}`);
+    const l = r ? (await r.json()).results?.[0] : undefined;
+    if (!l) throw new Error(`the FDA label ${id} named for this disease could not be read`);
+    label(l);
+  }
   for (const f of forms) {
-    const fda = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `indications_and_usage:"${f}"`, limit: "3" })}`);
-    for (const l of fda ? (await fda.json()).results : []) add("label", `FDA label: ${l.openfda?.brand_name?.[0] ?? "medicine"}`, `https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${l.set_id}`, plain(["indications_and_usage", "warnings_and_cautions", "adverse_reactions", "use_in_specific_populations"].map((k) => (l[k] ?? []).join(" ").slice(0, 3500)).join("\n")));
+    const fda = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `indications_and_usage:"${f}"`, limit: "10" })}`);
+    for (const l of fda ? (await fda.json()).results : []) label(l);
   }
 
   const pack: Pack = { orpha: code, slug: slugOf(name), name, synonyms, gathered: new Date().toISOString().slice(0, 10), sources };

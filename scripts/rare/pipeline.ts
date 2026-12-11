@@ -9,13 +9,13 @@
  *   3 check    plain code rejects any claim whose quotations are not in their sources (check.ts)
  *   4 second   another model sees only claim and quotations and rejects what they do not support
  *              A claim rejected by 3 or 4 gets one chance to be mended, then faces both again.
- *   5 write    src/data/rare/generated/<slug>.json. The page holds back the safety sections until a person signs them
- *              off (src/data/rare/signoff.json). What was dropped, and why, stays in .cache/rare/<slug>/.
+ *   5 write    src/data/rare/generated/<slug>.json. What was dropped, and why, stays in .cache/rare/<slug>/.
+ *              Medicines named for the disease in scripts/rare/queue.json are fetched by label id (gather.ts).
  *
  * A source is outside text. With no tools, the worst a hostile one can do is put a wrong sentence in front of 3 and 4.
  */
 import { spawnSync } from "node:child_process";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { z } from "zod";
@@ -100,10 +100,23 @@ const isRows = (key: string, v: unknown): v is Row[] => Array.isArray(v) && key 
 /** Everything a claim says, as the reader of the page would see it. */
 const said = (c: Row) => Object.entries(c).filter(([k, v]) => k !== "evidence" && v).map(([k, v]) => `${k}: ${String(v)}`).join(" | ");
 
+/**
+ * A disease OnCo already holds, often as a cancer record (Langerhans cell histiocytosis, desmoid tumour), keeps that
+ * record as the page's hub, so the site has one record for it rather than two. Matched on id, name or another name.
+ */
+async function existing(name: string, synonyms: string[], slug: string): Promise<string | undefined> {
+  const { ALL_INPUTS } = await import("../../src/data");
+  const { GENERATED } = await import("../../src/data/rare/generated/index");
+  const mine = new Set(GENERATED.map((g) => g.slug)), want = new Set([name, ...synonyms].map((x) => x.toLowerCase()));
+  return ALL_INPUTS.find((e) => (e.kind === "cancer" || e.kind === "term") && !mine.has(e.id)
+    && (e.id === slug || want.has(e.name.toLowerCase()) || (e.aka ?? []).some((a) => want.has(a.toLowerCase()))))?.id;
+}
+
 async function main() {
   const code = process.argv[2];
   if (!/^\d+$/.test(code ?? "")) throw new Error("give an Orphanet number, for example: npx tsx scripts/rare/pipeline.ts 95");
-  const pack = await gather(code);
+  const queued = (JSON.parse(readFileSync(join(process.cwd(), "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; labels: string[] }>).find((d) => d.orpha === code);
+  const pack = await gather(code, queued?.labels ?? []);
   console.log(`${pack.name} (ORPHA:${code}): ${pack.sources.length} sources, ${Math.round(pack.sources.reduce((n, s) => n + s.text.length, 0) / 1000)}k characters`);
   for (const s of pack.sources) console.log(`  ${s.id} ${s.kind} ${Math.round(s.text.length / 1000)}k ${s.label.slice(0, 100)}`);
   if (process.argv.includes("--gather")) return;
@@ -168,12 +181,15 @@ async function main() {
   kept.differ = draft.differ.filter((d) => !bad.has(d.a) && !bad.has(d.b));
   const used = new Set(claims.filter((c) => !bad.has(c)).flatMap((c) => c.evidence.map((e) => e.src)));
   const sources = Object.fromEntries(pack.sources.filter((s) => used.has(s.id)).map((s) => [s.id, { label: s.label, url: s.url, kind: s.kind }]));
-  const page = { orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: MODEL, sources, ...kept };
+  const hub = await existing(pack.name, pack.synonyms, pack.slug);
+  if (hub) console.log(`builds on the existing record ${hub}`);
+  const page = { ...(hub ? { hub } : {}), orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: MODEL, sources, ...kept };
   writeFileSync(join(process.cwd(), "src/data/rare/generated", `${pack.slug}.json`), `${JSON.stringify(page, null, 1)}\n`);
   console.log(`wrote src/data/rare/generated/${pack.slug}.json`);
 }
 
 main().catch((e) => {
   console.error(String(e?.message ?? e));
+  console.error(`spent $${spent.toFixed(2)}`);
   process.exit(1);
 });

@@ -1,0 +1,805 @@
+{
+ "about": "Rare diseases connected to cancer, in the order to write them: highest score first. Built 11 December 2026 from a map of 82 diseases scored on cancer link, people affected, treatment decisions, OnCo records the page would link to, and open evidence. labels are DailyMed set ids of medicines whose FDA label covers the disease; the pipeline fetches them by id. route hand means the pipeline page is a first version and a hand-built scout should follow.",
+ "diseases": [
+  {
+   "orpha": "636",
+   "name": "Neurofibromatosis type 1",
+   "score": 10,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [
+    "7d042c61-f28f-4ab5-ab10-d7558c0d49ff",
+    "4c41bf90-5fa7-4935-a95c-e047ea6bbf8e"
+   ],
+   "reason": "The commonest condition here (1-5 in 10,000), two approved MEK inhibitors, malignant-transformation decisions, and dense OnCo connections."
+  },
+  {
+   "orpha": "2467",
+   "name": "Systemic mastocytosis",
+   "score": 10,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "hand",
+   "labels": [
+    "645c887c-8cd4-4623-8da9-ac223d71a8b9",
+    "11fa3fc9-6776-49a6-b1c1-653f627c3e58",
+    "0291eca5-7a1d-4a79-30be-252224d96509"
+   ],
+   "reason": "Many people (point prevalence 1-5 in 10,000 worldwide), three cancer drugs, and good OnCo coverage to build on."
+  },
+  {
+   "orpha": "85443",
+   "name": "AL amyloidosis",
+   "score": 9.5,
+   "group": "Rare diseases whose treatment comes from oncology, or carries a cancer risk",
+   "route": "pipeline",
+   "labels": [
+    "4bb241af-4299-4373-8762-2d6709515db0"
+   ],
+   "reason": "Treated with myeloma drugs; OnCo has the drug records but no disease record."
+  },
+  {
+   "orpha": "389",
+   "name": "Langerhans cell histiocytosis",
+   "score": 9.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "c387579e-cee0-4334-bd1e-73f93ac1bde6"
+   ],
+   "reason": "Children and adults, chemotherapy and targeted-drug decisions, and the most OnCo records of any histiocytosis."
+  },
+  {
+   "orpha": "892",
+   "name": "Von Hippel-Lindau disease",
+   "score": 9.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [
+    "13e15ee0-d679-4fa9-9430-e2e2170474da"
+   ],
+   "reason": "A cancer medicine approved for the syndrome itself (belzutifan), clear surveillance schedules, and OnCo already holds the drug, trial and pathway records."
+  },
+  {
+   "orpha": "653",
+   "name": "Multiple endocrine neoplasia type 2",
+   "score": 9.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [
+    "e5721cb8-4185-47b9-bbb3-1c587e558a03"
+   ],
+   "reason": "Preventive thyroidectomy timing by RET variant is a defining decision; MTC drugs exist but are not MEN2-specific."
+  },
+  {
+   "orpha": "66627",
+   "name": "Tenosynovial giant cell tumor",
+   "score": 9,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16",
+    "f73c7a62-9601-4df0-810f-100f515d79ea",
+    "17b6ec50-69c8-4849-802d-cf0a6e425373"
+   ],
+   "reason": "Commonest disease in group B by Orphanet (1-5 in 10,000, Europe); three drugs and surgery choices; single organ system."
+  },
+  {
+   "orpha": "160",
+   "name": "Castleman disease",
+   "score": 8.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "8d663642-f52e-49c0-a023-2da083fdfc0b"
+   ],
+   "reason": "An approved antibody, an active patient network, and no Castleman record in OnCo yet."
+  },
+  {
+   "orpha": "873",
+   "name": "Desmoid tumor",
+   "score": 8.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "f172e6ff-3190-41b0-b95a-58a7ef9e9e1e"
+   ],
+   "reason": "Watch-and-wait versus drug is a real decision; already a sarcoma record in OnCo."
+  },
+  {
+   "orpha": "35687",
+   "name": "Erdheim-Chester disease",
+   "score": 8.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "38eea320-7e0c-485a-bc30-98c3c45e2763",
+    "c387579e-cee0-4334-bd1e-73f93ac1bde6"
+   ],
+   "reason": "Two approved cancer drugs, a consensus paper and records already in OnCo; few people."
+  },
+  {
+   "orpha": "733",
+   "name": "Familial adenomatous polyposis",
+   "score": 8.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Colectomy timing and duodenal surveillance are life-shaping decisions; OnCo has the cancer record and two FAP trials. Caution: 'FAP' also matches fibroblast activation protein records, so a grep over-counts."
+  },
+  {
+   "orpha": "524",
+   "name": "Li-Fraumeni syndrome",
+   "score": 8.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "The strongest cancer link of any syndrome; whole-body MRI surveillance and radiotherapy choices are real decisions; no medicine of its own."
+  },
+  {
+   "orpha": "538",
+   "name": "Lymphangioleiomyomatosis",
+   "score": 8.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "0f26220a-f4ab-4ceb-9a98-a13dbdeed81f"
+   ],
+   "reason": "An approved mTOR inhibitor; sporadic LAM is not covered by the TSC page."
+  },
+  {
+   "orpha": "652",
+   "name": "Multiple endocrine neoplasia type 1",
+   "score": 8.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Strong link and OnCo already has three MEN1 records; surgery and screening decisions, no drug specific to MEN1."
+  },
+  {
+   "orpha": "352540",
+   "name": "Oncogenic osteomalacia",
+   "score": 8.5,
+   "group": "Rare diseases caused by a tumour (paraneoplastic and tumour-induced)",
+   "route": "pipeline",
+   "labels": [
+    "102f96a0-6e3a-4fc1-b204-34d604683af6"
+   ],
+   "reason": "Find-the-tumour decision; OnCo has the drug and trial."
+  },
+  {
+   "orpha": "306498",
+   "name": "PTEN hamartoma tumor syndrome",
+   "score": 8.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "A clear gap: strong cancer risk across five organs, surveillance and risk-reducing surgery decisions, and OnCo has no record for the syndrome."
+  },
+  {
+   "orpha": "447",
+   "name": "Paroxysmal nocturnal hemoglobinuria",
+   "score": 8.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722",
+    "a9a590d9-0217-43c7-908d-e62a71279791",
+    "c23d89e9-b00b-4520-e053-2995a90a95af",
+    "a76b5845-6e21-4d3b-ad07-cd8df1b60bee",
+    "ab8d1cbd-a28b-4d49-82ab-5c7460719ac7",
+    "2597efc2-a97b-487c-b500-a67fd282a73b"
+   ],
+   "reason": "Eight labelled complement inhibitors and real switching decisions; clonal-disease link; OnCo has only the drug record."
+  },
+  {
+   "orpha": "171",
+   "name": "Primary sclerosing cholangitis",
+   "score": 8.5,
+   "group": "Acquired or inherited conditions with a high risk of one cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Cholangiocarcinoma surveillance decisions; ties into OnCo's biliary spikes. No approved drug."
+  },
+  {
+   "orpha": "79408",
+   "name": "Autosomal recessive generalized dystrophic epidermolysis bullosa, severe form",
+   "score": 8,
+   "group": "Acquired or inherited conditions with a high risk of one cancer",
+   "route": "pipeline",
+   "labels": [
+    "fe207c8c-04b4-4fdf-87cf-6dbc7eb6e9c2",
+    "f8782480-8782-4748-9764-b9ed60979d47"
+   ],
+   "reason": "SCC is a leading threat; two gene therapies now labelled; OnCo has nothing."
+  },
+  {
+   "orpha": "116",
+   "name": "Beckwith-Wiedemann syndrome",
+   "score": 8.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Childhood tumour screening by molecular subtype is the main decision for parents; OnCo has records to connect."
+  },
+  {
+   "orpha": "84",
+   "name": "Fanconi anemia",
+   "score": 8,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Transplant timing and cancer surveillance are decisions; OnCo has a record."
+  },
+  {
+   "orpha": "377",
+   "name": "Gorlin syndrome",
+   "score": 8.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Constant skin-cancer treatment decisions and a hedgehog-pathway trial in OnCo; no syndrome-specific approval found."
+  },
+  {
+   "orpha": "26106",
+   "name": "Hereditary diffuse gastric cancer",
+   "score": 8.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "The preventive-gastrectomy decision makes a page valuable; OnCo has a record. Orphanet gives no prevalence."
+  },
+  {
+   "orpha": "29072",
+   "name": "Hereditary pheochromocytoma-paraganglioma",
+   "score": 8.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [
+    "13e15ee0-d679-4fa9-9430-e2e2170474da"
+   ],
+   "reason": "Belzutifan now carries a PPGL indication (not hereditary-specific); SDHx surveillance is a real decision; OnCo coverage is good."
+  },
+  {
+   "orpha": "88",
+   "name": "Idiopathic aplastic anemia",
+   "score": 8,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "05acf38e-7870-4809-a045-fc38e66b1110"
+   ],
+   "reason": "Transplant-versus-immunosuppression decision, treated by haematology-oncology teams."
+  },
+  {
+   "orpha": "43393",
+   "name": "Lambert-Eaton myasthenic syndrome",
+   "score": 8,
+   "group": "Rare diseases caused by a tumour (paraneoplastic and tumour-induced)",
+   "route": "pipeline",
+   "labels": [
+    "f015fe60-3128-4a43-8c31-19fc6b5def3f"
+   ],
+   "reason": "Orphanet links it frequently to small-cell lung cancer, so looking for the tumour is the decision; OnCo has no record."
+  },
+  {
+   "orpha": "2869",
+   "name": "Peutz-Jeghers syndrome",
+   "score": 8,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "High lifetime cancer risk, endoscopy and surgery decisions; OnCo has a record to supplement."
+  },
+  {
+   "orpha": "284343",
+   "name": "DICER1 tumor-predisposition syndrome",
+   "score": 7.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Children's cancers with a defined surveillance schedule; OnCo already holds the PPB record and the surveillance paper. Orphanet has no definition or prevalence for it."
+  },
+  {
+   "orpha": "1775",
+   "name": "Dyskeratosis congenita",
+   "score": 7.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "hand",
+   "labels": [],
+   "reason": "Transplant and head-and-neck cancer surveillance decisions; lung and liver too."
+  },
+  {
+   "orpha": "637",
+   "name": "Full NF2-related schwannomatosis",
+   "score": 7.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Bevacizumab and brigatinib trials already in OnCo; hearing and surgery decisions; no approved drug found in openFDA."
+  },
+  {
+   "orpha": "357027",
+   "name": "Hereditary retinoblastoma",
+   "score": 7.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Lifelong second-cancer risk and radiation-avoidance decisions; OnCo has the cancer record. Orphanet lists it only as a subtype with no prevalence."
+  },
+  {
+   "orpha": "2929",
+   "name": "Juvenile polyposis syndrome",
+   "score": 7.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Endoscopy and surgery decisions; SMAD4 carriers overlap with HHT."
+  },
+  {
+   "orpha": "247798",
+   "name": "MUTYH-related polyposis",
+   "score": 7.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Recessive, so the family questions differ from FAP. Orphanet gives no prevalence."
+  },
+  {
+   "orpha": "530313",
+   "name": "PIK3CA-related overgrowth spectrum disorder",
+   "score": 7.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "638069a4-aee0-46c9-9e21-54ad449c163c"
+   ],
+   "reason": "Extends the CLOVES page to the wider spectrum cheaply; a cancer drug is approved. Orphanet gives no prevalence for the group."
+  },
+  {
+   "orpha": "158038",
+   "name": "Primary hemophagocytic lymphohistiocytosis",
+   "score": 7.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "a865e0ef-8685-4f69-8838-648c4f3bab47"
+   ],
+   "reason": "Treated on oncology wards with chemotherapy; OnCo has both drugs."
+  },
+  {
+   "orpha": "42738",
+   "name": "Severe congenital neutropenia",
+   "score": 7.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "97cc73cc-b5b7-458a-a933-77b00523e193"
+   ],
+   "reason": "G-CSF dose and transplant decisions; G-CSF is an oncology supportive-care drug."
+  },
+  {
+   "orpha": "811",
+   "name": "Shwachman-Diamond syndrome",
+   "score": 7.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Leukaemia surveillance by marrow is the decision."
+  },
+  {
+   "orpha": "232",
+   "name": "Sickle cell anemia",
+   "score": 7.5,
+   "group": "Rare diseases whose treatment comes from oncology, or carries a cancer risk",
+   "route": "hand",
+   "labels": [
+    "0d1b475e-5781-2bd1-e063-6294a90a7311"
+   ],
+   "reason": "Many people; the cancer link is a treatment risk and renal medullary carcinoma; better served by sickle-cell sites."
+  },
+  {
+   "orpha": "100",
+   "name": "Ataxia-telangiectasia",
+   "score": 7.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Cancer treatment must be modified (radiation sensitivity); neurological disease dominates daily life."
+  },
+  {
+   "orpha": "122",
+   "name": "Birt-Hogg-Dubé syndrome",
+   "score": 7.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Kidney surveillance and pneumothorax decisions."
+  },
+  {
+   "orpha": "56425",
+   "name": "Cold agglutinin disease",
+   "score": 7,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "0a25363a-7781-d9f8-cb1c-be22987bf03b"
+   ],
+   "reason": "Lymphoma-type chemoimmunotherapy versus complement inhibition."
+  },
+  {
+   "orpha": "252202",
+   "name": "Constitutional mismatch repair deficiency syndrome",
+   "score": 7.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "hand",
+   "labels": [],
+   "reason": "Among the highest childhood cancer risks; surveillance protocol decisions; very few people."
+  },
+  {
+   "orpha": "71290",
+   "name": "Familial platelet disorder with associated myeloid malignancy",
+   "score": 7.0,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Donor selection within families and leukaemia surveillance."
+  },
+  {
+   "orpha": "523",
+   "name": "Hereditary leiomyomatosis and renal cell cancer",
+   "score": 7.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Aggressive kidney cancer with a surveillance decision; OnCo has the cancer record."
+  },
+  {
+   "orpha": "648",
+   "name": "Noonan syndrome",
+   "score": 7,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "hand",
+   "labels": [
+    "1058e17c-9261-459c-a3e6-fae38d196c14"
+   ],
+   "reason": "Most common RASopathy (1-5 in 10,000); Orphanet HPO lists juvenile myelomonocytic leukaemia; OnCo has nothing on it."
+  },
+  {
+   "orpha": "158014",
+   "name": "Rosaï-Dorfman disease",
+   "score": 7.0,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [
+    "c387579e-cee0-4334-bd1e-73f93ac1bde6"
+   ],
+   "reason": "Mostly benign course; consensus exists."
+  },
+  {
+   "orpha": "596753",
+   "name": "VEXAS syndrome",
+   "score": 7.0,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Adult-onset, mostly men (Orphanet), MDS overlap; OnCo has nothing on it."
+  },
+  {
+   "orpha": "51636",
+   "name": "WHIM syndrome",
+   "score": 7.0,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "7f3a5ee3-ca73-4876-85a0-ed1e108a2237"
+   ],
+   "reason": "An approved CXCR4 antagonist; few patients."
+  },
+  {
+   "orpha": "906",
+   "name": "Wiskott-Aldrich syndrome",
+   "score": 7,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "106880df-7a30-4a0f-9e16-9f20fcc7d138"
+   ],
+   "reason": "A gene therapy is now labelled alongside transplant; nothing in OnCo."
+  },
+  {
+   "orpha": "289539",
+   "name": "BAP1-related tumor predisposition syndrome",
+   "score": 6.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Strong link but small numbers and no specific treatment; OnCo has only a biomarker term."
+  },
+  {
+   "orpha": "125",
+   "name": "Bloom syndrome",
+   "score": 6.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Very high cancer risk but very few people and no treatment of its own."
+  },
+  {
+   "orpha": "3071",
+   "name": "Costello syndrome",
+   "score": 6.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "hand",
+   "labels": [],
+   "reason": "Highest cancer risk of the RASopathies, with a tumour-screening question."
+  },
+  {
+   "orpha": "228423",
+   "name": "GATA2 deficiency spectrum",
+   "score": 6.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Transplant timing before MDS is the decision."
+  },
+  {
+   "orpha": "774",
+   "name": "Hereditary hemorrhagic telangiectasia",
+   "score": 6.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Many people (1-5 in 10,000) and oncology drugs in daily use off label; cancer itself is not the issue except SMAD4 overlap with juvenile polyposis."
+  },
+  {
+   "orpha": "99880",
+   "name": "Hyperparathyroidism-jaw tumor syndrome",
+   "score": 6.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Parathyroid surgery decisions; OnCo already has a record."
+  },
+  {
+   "orpha": "2905",
+   "name": "POEMS syndrome",
+   "score": 6.5,
+   "group": "Rare diseases whose treatment comes from oncology, or carries a cancer risk",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Treated with myeloma drugs and transplant; no approval found."
+  },
+  {
+   "orpha": "2442",
+   "name": "X-linked lymphoproliferative disease",
+   "score": 6.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Transplant decision; OnCo already has a record."
+  },
+  {
+   "orpha": "910",
+   "name": "Xeroderma pigmentosum",
+   "score": 6.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Sun protection and skin-cancer surveillance decisions; small numbers."
+  },
+  {
+   "orpha": "397596",
+   "name": "Activated PI3K-delta syndrome",
+   "score": 6.0,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [
+    "eefbcef8-2130-4654-8f29-b58077e08212"
+   ],
+   "reason": "Lymphoma risk plus an approved targeted medicine; no OnCo record."
+  },
+  {
+   "orpha": "848",
+   "name": "Beta-thalassemia",
+   "score": 6,
+   "group": "Rare diseases whose treatment comes from oncology, or carries a cancer risk",
+   "route": "hand",
+   "labels": [
+    "86931613-c262-47f5-8202-bc31fa69ad3d",
+    "82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+   ],
+   "reason": "Oncology link is indirect."
+  },
+  {
+   "orpha": "124",
+   "name": "Diamond-Blackfan anemia",
+   "score": 6,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Steroid, transfusion and transplant decisions."
+  },
+  {
+   "orpha": "296",
+   "name": "Ollier disease",
+   "score": 6.0,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Same IDH mutations as chondrosarcoma and glioma; IDH inhibitors not approved for it."
+  },
+  {
+   "orpha": "1183",
+   "name": "Opsoclonus-myoclonus syndrome",
+   "score": 6.0,
+   "group": "Rare diseases caused by a tumour (paraneoplastic and tumour-induced)",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Neuroblastoma search and immunotherapy decisions."
+  },
+  {
+   "orpha": "63455",
+   "name": "Paraneoplastic pemphigus",
+   "score": 6.0,
+   "group": "Rare diseases caused by a tumour (paraneoplastic and tumour-induced)",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Severe and often fatal; prevalence unknown."
+  },
+  {
+   "orpha": "2909",
+   "name": "Rothmund-Thomson syndrome",
+   "score": 6.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Cancer susceptibility per Orphanet; very rare."
+  },
+  {
+   "orpha": "893",
+   "name": "WAGR syndrome",
+   "score": 6.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Wilms screening and kidney follow-up decisions."
+  },
+  {
+   "orpha": "3261",
+   "name": "Autoimmune lymphoproliferative syndrome",
+   "score": 5.5,
+   "group": "Blood, marrow and immune conditions on the border of cancer",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Lymphoma vigilance and sirolimus use; nothing in OnCo."
+  },
+  {
+   "orpha": "1359",
+   "name": "Carney complex",
+   "score": 5.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Cardiac myxoma and endocrine tumours; few people."
+  },
+  {
+   "orpha": "2122",
+   "name": "Kaposiform hemangioendothelioma",
+   "score": 5.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Sirolimus and steroids in infants; urgent decisions."
+  },
+  {
+   "orpha": "217253",
+   "name": "NMDA receptor encephalitis",
+   "score": 5.5,
+   "group": "Rare diseases caused by a tumour (paraneoplastic and tumour-induced)",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Tumour removal is part of treatment; Orphanet gives no prevalence."
+  },
+  {
+   "orpha": "647",
+   "name": "Nijmegen breakage syndrome",
+   "score": 5.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Very high malignancy frequency (Orphanet); Orphanet's prevalence figures come mostly from Poland, Czech Republic and Slovakia."
+  },
+  {
+   "orpha": "231108",
+   "name": "Rhabdoid tumor predisposition syndrome",
+   "score": 5.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Infant cancers with grave outcomes; very few families."
+  },
+  {
+   "orpha": "562",
+   "name": "McCune-Albright syndrome",
+   "score": 5.0,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "hand",
+   "labels": [],
+   "reason": "Endocrine management dominates; cancer is uncommon."
+  },
+  {
+   "orpha": "902",
+   "name": "Werner syndrome",
+   "score": 5.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Cancer is one of several ageing features; nothing in OnCo."
+  },
+  {
+   "orpha": "139396",
+   "name": "X-linked cerebral adrenoleukodystrophy",
+   "score": 5.0,
+   "group": "Rare diseases whose treatment comes from oncology, or carries a cancer risk",
+   "route": "pipeline",
+   "labels": [
+    "f189502b-dc44-4289-99a6-cfba36918329"
+   ],
+   "reason": "Only the gene therapy links it to cancer."
+  },
+  {
+   "orpha": "141209",
+   "name": "Generalized lymphatic anomaly",
+   "score": 4.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Cancer-pathway drugs (sirolimus, alpelisib, trametinib) used off label; no approval found."
+  },
+  {
+   "orpha": "73",
+   "name": "Gorham-Stout disease",
+   "score": 4.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Very rare, MEK-inhibitor rationale emerging."
+  },
+  {
+   "orpha": "744",
+   "name": "Proteus syndrome",
+   "score": 4.5,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Very few people; no approved medicine found."
+  },
+  {
+   "orpha": "1340",
+   "name": "Cardiofaciocutaneous syndrome",
+   "score": 4.0,
+   "group": "Same growth-signal biology as cancer, treated with cancer medicines",
+   "route": "hand",
+   "labels": [],
+   "reason": "Germline BRAF/MEK genes; small cancer signal."
+  },
+  {
+   "orpha": "93921",
+   "name": "Full schwannomatosis",
+   "score": 4.0,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Benign nerve-sheath tumours and pain rather than cancer; small evidence base."
+  },
+  {
+   "orpha": "321",
+   "name": "Multiple osteochondromas",
+   "score": 3.5,
+   "group": "Inherited cancer predisposition syndromes",
+   "route": "pipeline",
+   "labels": [],
+   "reason": "Included for completeness; cancer link not yet sourced here. One Orphanet entry gives '>1 / 1000' in a specific population."
+  }
+ ]
+}

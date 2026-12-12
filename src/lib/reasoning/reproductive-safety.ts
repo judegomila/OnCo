@@ -9,6 +9,8 @@ import type { Dimension, Situation } from "./situation";
  *   pregnancyAlerts        a pregnant patient and an option giving a drug whose US label lists pregnancy as a
  *                          contraindication (contraindicated) or says it can cause fetal harm (hold: not started until
  *                          the pregnancy has been reviewed by the treating and obstetric teams).
+ *   pregnancyLabelReadings what was read for each drug: contraindicated, fetal-harm, label-no-statement (the label was
+ *                          read and has no fetal-harm sentence; its own pregnancy wording is quoted) or unchecked.
  *   cyp2d6Alerts           tamoxifen with a strong or moderate CYP2D6 inhibitor (warning).
  *   fertilityCounselling   a prompt to discuss fertility preservation before an option that gives a drug whose label
  *                          reports impaired fertility in treated people, unless the patient has said it does not apply.
@@ -18,6 +20,11 @@ import type { Dimension, Situation } from "./situation";
  * pregnancy under CONTRAINDICATIONS for the contraindicated list, and a statement about people (not only animals) for
  * the fertility list. A drug not listed is not thereby safe: dacarbazine, erlotinib and sotorasib were read and their
  * labels do not use that phrase, and drugs not read are not listed. Radiotherapy is not covered: no source was read.
+ *
+ * ROUTE. A drug id names the systemic product. Where an option gives a drug by another route whose own label says
+ * something different, `ROUTE_LABELS` maps the option to that label's id: topical fluorouracil (Efudex) is
+ * contraindicated in pregnancy by its own label, which the injection's label is not. Callers pass the option id
+ * (`context.optionId`) for the mapping to apply.
  *
  * It imports no engine module, so patient-safety.ts may import it without a cycle. Callers pass an option's drugs with
  * every regimen id already expanded into its components (`optionDrugs` in patient-safety.ts).
@@ -49,7 +56,17 @@ export type FertilityPrompt = {
   detail: string;
   basis: string;
   sources: Source[];
+  /** What a drug's label itself asks to be said to male patients (`MALE_FERTILITY_COUNSELLING`). Absent when none. */
+  maleCounselling?: { drug: string; text: string }[];
 };
+
+/**
+ * What was read about a drug in pregnancy: contraindicated or fetal-harm by the label's words; label-no-statement when
+ * the label was read and has no fetal-harm sentence (`LABEL_NO_FETAL_HARM_STATEMENT` quotes what it says instead);
+ * unchecked when no label was read here. Unchecked is not safe, and label-no-statement is not safe either.
+ */
+export type PregnancyLabelStatus = "contraindicated" | "fetal-harm" | "label-no-statement" | "unchecked";
+export type PregnancyLabelReading = { drug: string; status: PregnancyLabelStatus; source?: Source };
 
 const CHECKED = "2026-12-12";
 const dailymed = (setid: string) => `https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${setid}`;
@@ -103,6 +120,13 @@ export const DAILYMED_SETIDS: Readonly<Record<string, string>> = {
   "nivolumab": "f570b9c4-6846-4de2-abfa-4d0a4ae4e394", "ipilimumab": "2265ef30-253e-11df-8a39-0800200c9a66",
   "atezolizumab": "6fa682c9-a312-4932-9831-f286908660ee", "durvalumab": "8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
   "rituximab": "b172773b-3905-4a1c-ad95-bab4b6126563", "daratumumab": "a4d0efe9-5e54-467e-9eb4-56fa7d53b60b",
+  // Wave 17B2, read on DailyMed on 2026-12-12 (Hydrea: the current H2-Pharma label; Efudex: cream and solution).
+  "imatinib": "211ef2da-2868-4a77-8055-1cb2cd78e24b", "avapritinib": "645c887c-8cd4-4623-8da9-ac223d71a8b9",
+  "ponatinib": "16d804b6-4957-43ee-b18c-3b36ec37c5ac", "hydroxyurea": "6053c775-68de-45e4-9af9-33b18fd0e140",
+  "ropeginterferon-alfa-2b": "9583405d-53a0-49dc-88eb-5e6384ebabcb", "ripretinib": "9f18e462-03dd-4296-a02a-a0577e3ee78d",
+  "procarbazine": "1aa75a3a-18c9-49e1-91a6-293d0b7da756", "fluorouracil-topical": "35de1c1c-bef5-46c5-b6f8-ea032147411c",
+  "fedratinib": "f0f55a2a-4e0c-4cba-8571-03e1424486d7", "momelotinib": "4a672fd1-eb7b-4aa9-9b23-845e4b5dc400",
+  "pacritinib": "4b5ab444-0e1a-4984-99db-76ad11a298ee", "ruxolitinib": "f1c82580-87ae-11e0-bc84-0002a5d5c51b",
 };
 
 /** The sentence of each label that says the drug can, or may, cause fetal harm, in the label's words. */
@@ -138,7 +162,7 @@ export const FETAL_HARM_TEXT: Readonly<Record<string, string>> = {
   "topotecan": "Embryo-Fetal Toxicity Based on animal data, HYCAMTIN can cause fetal harm when administered to a pregnant woman.",
   "liposomal-irinotecan": "Embryo-Fetal Toxicity Based on animal data with irinotecan HCl and the mechanism of action of ONIVYDE, ONIVYDE can cause fetal harm when administered to a pregnant woman.",
   "cpx-351": "Females and Males of Reproductive Potential VYXEOS can cause fetal harm when administered to a pregnant woman [see Use in Specific Populations ( 8.1 )] .",
-  "lenalidomide": "Pregnancy REVLIMID can cause fetal harm when administered to a pregnant female.",
+  "lenalidomide": "4.1 Pregnancy REVLIMID can cause fetal harm when administered to a pregnant female.",
   "pomalidomide": "POMALYST can cause fetal harm when administered to a pregnant female [see Warnings and Precautions (5.1) and Use in Specific Populations (8.1) ].",
   "thalidomide": "THALOMID can cause fetal harm when administered to a pregnant female [see Boxed Warning , Warnings and Precautions (5.1) and Use in Specific Populations (8.1) ] .",
   "olaparib": "Embryo-Fetal Toxicity Lynparza can cause fetal harm when administered to a pregnant woman based on its mechanism of action and findings in animals.",
@@ -201,19 +225,73 @@ export const FETAL_HARM_TEXT: Readonly<Record<string, string>> = {
   "durvalumab": "Embryo-Fetal Toxicity Based on its mechanism of action and data from animal studies, IMFINZI can cause fetal harm when administered to a pregnant woman.",
   "rituximab": "Females and Males of Reproductive Potential RITUXAN can cause fetal harm when administered to a pregnant woman [see Use in Specific Populations (8.1) ] .",
   "daratumumab": "Embryo-Fetal Toxicity Based on the mechanism of action, DARZALEX can cause fetal harm when administered to a pregnant woman.",
+  // Wave 17B2. Sunitinib, regorafenib and temozolomide above were read again on 2026-12-12 and are unchanged.
+  "imatinib": "Embryo-Fetal Toxicity Gleevec can cause fetal harm when administered to a pregnant woman.",
+  "avapritinib": "Embryo-Fetal Toxicity Based on findings from animal studies and its mechanism of action, AYVAKIT can cause fetal harm when administered to pregnant women.",
+  "ponatinib": "Embryo-Fetal Toxicity Based on its mechanism of action and findings from animal studies, ICLUSIG can cause fetal harm when administered to a pregnant woman.",
+  "hydroxyurea": "Embryo-Fetal Toxicity Based on the mechanism of action and findings in animals, HYDREA can cause fetal harm when administered to a pregnant woman.",
+  "ropeginterferon-alfa-2b": "Embryo-Fetal Toxicity Based on the mechanism of action, BESREMi can cause fetal harm when administered to a pregnant woman [see Use in Specific Populations ( 8.1 ) and Clinical Pharmacology ( 12.1 )] .",
+  "ripretinib": "Embryo-Fetal Toxicity Based on findings from animal studies and its mechanism of action, QINLOCK can cause fetal harm when administered to a pregnant woman.",
+  "procarbazine": "Embryo-Fetal Toxicity Based on findings from human case reports and animal studies, MATULANE can cause fetal harm when administered to a pregnant woman.",
+  "fluorouracil-topical": "CONTRAINDICATIONS: EFUDEX may cause fetal harm when administered to a pregnant woman.",
 };
 
 /** Drugs whose label says the drug can, or may, cause fetal harm when given in pregnancy. */
 export const EMBRYO_FETAL_TOXIC: readonly string[] = Object.keys(FETAL_HARM_TEXT);
 
-/** Drugs whose label lists pregnancy under CONTRAINDICATIONS (section 4), with the label's words. */
+/**
+ * Drugs whose label lists pregnancy under CONTRAINDICATIONS, with the label's words from that section. A boxed warning
+ * is a different section and is quoted apart (`PREGNANCY_BOXED_WARNING_TEXT`).
+ */
 export const PREGNANCY_CONTRAINDICATION_TEXT: Readonly<Record<string, string>> = {
-  lenalidomide: "Embryo-Fetal Toxicity Do not use REVLIMID during pregnancy.",
+  lenalidomide: "lenalidomide is contraindicated in females who are pregnant [see Boxed Warning ].",
   pomalidomide: "4.1 Pregnancy POMALYST is contraindicated in females who are pregnant.",
   thalidomide: "4.1 Pregnancy THALOMID is contraindicated in females who are pregnant.",
   letrozole: "4 CONTRAINDICATIONS Pregnancy: Letrozole can cause fetal harm",
+  "fluorouracil-topical": "EFUDEX is contraindicated in women who are or may become pregnant during therapy.",
 };
 export const PREGNANCY_CONTRAINDICATED: readonly string[] = Object.keys(PREGNANCY_CONTRAINDICATION_TEXT);
+
+/** The section of each label that `PREGNANCY_CONTRAINDICATION_TEXT` quotes. Efudex's older label numbers no sections. */
+export const PREGNANCY_CONTRAINDICATION_SECTION: Readonly<Record<string, string>> = {
+  lenalidomide: "section 4.1", pomalidomide: "section 4.1", thalidomide: "section 4.1", letrozole: "section 4",
+  "fluorouracil-topical": "CONTRAINDICATIONS",
+};
+
+/** A boxed warning against use in pregnancy, quoted where it was read; not the CONTRAINDICATIONS section. */
+export const PREGNANCY_BOXED_WARNING_TEXT: Readonly<Record<string, string>> = {
+  lenalidomide: "Embryo-Fetal Toxicity Do not use REVLIMID during pregnancy.",
+};
+
+/**
+ * Drugs whose label was read and has no "can cause fetal harm" or "may cause fetal harm" sentence, with the label's
+ * own pregnancy risk summary (8.1). Not a statement that the drug is safe in pregnancy: the quoted words are what the
+ * label says instead, and they include animal findings and advice to weigh the risk to the fetus.
+ */
+export const LABEL_NO_FETAL_HARM_STATEMENT: Readonly<Record<string, string>> = {
+  "fedratinib": "8.1 Pregnancy Risk Summary There are no available data on INREBIC use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. In animal reproduction studies, oral administration of fedratinib to pregnant rats during organogenesis at doses considerably lower than the recommended human daily dose of 400 mg/day resulted in adverse developmental outcomes (see Data ) . Consider the benefits and risks of INREBIC for the mother and possible risks to the fetus when prescribing INREBIC to a pregnant woman.",
+  "momelotinib": "8.1 Pregnancy Risk Summary Available data on the use of OJJAARA in pregnant women are insufficient to determine whether there is a drug‑associated risk for major birth defects or miscarriage. Based on animal reproduction studies conducted in rats and rabbits, momelotinib may cause embryo‑fetal toxicity at exposures lower than the expected exposure in patients receiving 200 mg once daily (see Data) . OJJAARA should only be used during pregnancy if the expected benefits to the mother outweigh the potential risks to the fetus.",
+  "pacritinib": "8.1 Pregnancy Risk Summary There are no available data on VONJO use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. In animal reproduction studies, administration of pacritinib to pregnant mice or rabbits at exposures that were considerably lower than those observed at the recommended human dose were associated with maternal toxicity and embryonic and fetal loss (see Data ) . Advise pregnant women of the potential risk to a fetus. Consider the benefits and risks of VONJO for the mother and possible risks to the fetus when prescribing VONJO to a pregnant woman.",
+  "ruxolitinib": "8.1 Pregnancy Risk Summary When pregnant rats and rabbits were administered ruxolitinib during the period of organogenesis adverse developmental outcomes occurred at doses associated with maternal toxicity (see Data) . There are no studies with the use of JAKAFI/JAKAFI XR in pregnant women to inform drug-associated risks.",
+};
+
+/**
+ * Options that give a drug by a route with its own label, mapped from the drug id to that label's id. Topical
+ * fluorouracil (Efudex) is contraindicated in pregnancy by its own label; the injection's label says it can cause
+ * fetal harm, which is a hold here, not a contraindication.
+ */
+export const ROUTE_LABELS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  "bcc-fluorouracil": { fluorouracil: "fluorouracil-topical" },
+};
+
+/** What a caller knows about the option beyond its drugs. */
+export type ReproductiveContext = { optionId?: string };
+
+/** An option's drugs with any drug given by another route replaced by that route's label id (`ROUTE_LABELS`). */
+export function reproductiveDrugs(drugs: readonly string[], context?: ReproductiveContext): string[] {
+  const routes = context?.optionId ? ROUTE_LABELS[context.optionId] : undefined;
+  return [...new Set(drugs.map(d => routes?.[d] ?? d))];
+}
 
 /**
  * Drugs whose label reports impaired fertility in treated people, with the label's words. A label that infers it from
@@ -231,9 +309,23 @@ export const FERTILITY_IMPAIRING: Readonly<Record<string, string>> = {
   irinotecan: "Based on postmarketing reports, female fertility may be impaired by treatment with CAMPTOSAR.",
   bevacizumab: "Avastin increases the risk of ovarian failure and may impair fertility.",
   everolimus: "Menstrual irregularities, secondary amenorrhea, and increases in luteinizing hormone (LH) and follicle stimulating hormone (FSH) occurred in female patients taking AFINITOR/AFINITOR DISPERZ.",
+  // Wave 17B2, read on 2026-12-12: each is a statement about treated people.
+  hydroxyurea: "Azoospermia or oligospermia, sometimes reversible, has been observed in men.",
+  procarbazine: "5.5 Infertility Male and female reproductive function and fertility may be impaired in patients treated with MATULANE.",
+  temozolomide: "Limited data from male patients show changes in sperm parameters during treatment with TEMODAR; however, no information is available on the duration or reversibility of these changes.",
 };
 
-const labelSource = (drug: string, text: string): Source => ({ label: `US label for ${drug} (DailyMed)`, url: dailymed(DAILYMED_SETIDS[drug]), text, checkedOn: CHECKED });
+/**
+ * What a label itself asks to be said to male patients about fertility before treatment, in its words. The patient's
+ * sex is not a fact read here, so it is printed with the prompt for the treating team to apply.
+ */
+export const MALE_FERTILITY_COUNSELLING: Readonly<Record<string, string>> = {
+  hydroxyurea: "Inform male patients about the possibility of sperm conservation before the start of therapy [see Adverse Reactions (6) and Nonclinical Toxicology (13.1) ] .",
+};
+
+const labelSource = (drug: string, text: string, section?: string): Source => ({
+  label: `US label for ${drug} (DailyMed)${section ? `, ${section}` : ""}`, url: dailymed(DAILYMED_SETIDS[drug]), text, checkedOn: CHECKED,
+});
 
 const TAMOXIFEN_CYP2D6 = labelSource("tamoxifen",
   "7.4 Strong Inhibitors of CYP2D6 The impact on the efficacy of tamoxifen with co-administration of strong CYP2D6 inhibitors (e.g., paroxetine) is not well established. Some studies have shown that the efficacy of tamoxifen may be reduced when the drugs are co-administered as a result of reduced levels of potent active metabolites of tamoxifen . However, other studies have failed to demonstrate such an effect");
@@ -259,20 +351,31 @@ const stated = (patient: Patient, d: Dimension): readonly string[] | undefined =
 const allAmong = (values: readonly string[] | undefined, when: readonly string[]) => !!values && values.every(v => when.includes(v));
 const among = (drugs: readonly string[], list: readonly string[]) => [...new Set(drugs.filter(d => list.includes(d)))];
 
-/** A pregnant patient and an option that gives a drug the label contraindicates in pregnancy or says can harm a fetus. */
-export function pregnancyAlerts(drugs: readonly string[], patient: Patient): ReproductiveAlert[] {
+/** Where each contraindicated drug's label says it: its CONTRAINDICATIONS section, and a boxed warning where one was read. */
+const contraindicationWhere = (d: string) =>
+  `${d} (${PREGNANCY_CONTRAINDICATION_SECTION[d]}${PREGNANCY_BOXED_WARNING_TEXT[d] ? ", and a boxed warning" : ""})`;
+
+/**
+ * A pregnant patient and an option that gives a drug the label contraindicates in pregnancy or says can harm a fetus.
+ * `context.optionId` reads a drug given by another route on that route's own label (`ROUTE_LABELS`).
+ */
+export function pregnancyAlerts(drugs: readonly string[], patient: Patient, context?: ReproductiveContext): ReproductiveAlert[] {
   const values = stated(patient, "pregnancyStatus");
   if (!allAmong(values, ["pregnant"])) return [];
-  const contraindicated = among(drugs, PREGNANCY_CONTRAINDICATED);
+  const given = reproductiveDrugs(drugs, context);
+  const contraindicated = among(given, PREGNANCY_CONTRAINDICATED);
   if (contraindicated.length) {
     return [{
       gate: "pregnancy-contraindicated", severity: "contraindicated", dimension: "pregnancyStatus", values: values!, drugs: contraindicated,
       detail: `the patient is pregnant and this option gives ${contraindicated.join(", ")}, which the US label contraindicates in pregnancy`,
-      basis: "The US labels of lenalidomide, pomalidomide, thalidomide and letrozole list pregnancy as a contraindication (section 4); lenalidomide, pomalidomide and thalidomide carry it in a boxed warning.",
-      sources: contraindicated.map(d => labelSource(d, PREGNANCY_CONTRAINDICATION_TEXT[d])),
+      basis: `The US label lists pregnancy under CONTRAINDICATIONS for ${contraindicated.map(contraindicationWhere).join("; ")}.`,
+      sources: contraindicated.flatMap(d => [
+        labelSource(d, PREGNANCY_CONTRAINDICATION_TEXT[d], PREGNANCY_CONTRAINDICATION_SECTION[d]),
+        ...(PREGNANCY_BOXED_WARNING_TEXT[d] ? [labelSource(d, PREGNANCY_BOXED_WARNING_TEXT[d], "boxed warning")] : []),
+      ]),
     }];
   }
-  const harmful = among(drugs, EMBRYO_FETAL_TOXIC);
+  const harmful = among(given, EMBRYO_FETAL_TOXIC);
   if (!harmful.length) return [];
   return [{
     gate: "pregnancy-fetal-harm", severity: "hold", dimension: "pregnancyStatus", values: values!, drugs: harmful,
@@ -280,6 +383,26 @@ export function pregnancyAlerts(drugs: readonly string[], patient: Patient): Rep
     basis: "Each of these drugs' US labels states that it can, or may, cause fetal harm when given to a pregnant woman. Whether, when and how to treat during pregnancy is a specialist decision the board cannot make from the evidence it holds.",
     sources: harmful.map(d => labelSource(d, FETAL_HARM_TEXT[d])),
   }];
+}
+
+/** What was read about one drug in pregnancy (`PregnancyLabelStatus`). Route-specific ids are read as given. */
+export function pregnancyLabelStatus(drug: string): PregnancyLabelStatus {
+  if (PREGNANCY_CONTRAINDICATED.includes(drug)) return "contraindicated";
+  if (EMBRYO_FETAL_TOXIC.includes(drug)) return "fetal-harm";
+  if (Object.hasOwn(LABEL_NO_FETAL_HARM_STATEMENT, drug)) return "label-no-statement";
+  return "unchecked";
+}
+
+/** Every drug of an option with what its label was read to say in pregnancy, and the words read where there are any. */
+export function pregnancyLabelReadings(drugs: readonly string[], context?: ReproductiveContext): PregnancyLabelReading[] {
+  return reproductiveDrugs(drugs, context).map(drug => {
+    const status = pregnancyLabelStatus(drug);
+    const text = status === "contraindicated" ? PREGNANCY_CONTRAINDICATION_TEXT[drug]
+      : status === "fetal-harm" ? FETAL_HARM_TEXT[drug]
+        : status === "label-no-statement" ? LABEL_NO_FETAL_HARM_STATEMENT[drug] : undefined;
+    const section = status === "contraindicated" ? PREGNANCY_CONTRAINDICATION_SECTION[drug] : status === "label-no-statement" ? "section 8.1" : undefined;
+    return text ? { drug, status, source: labelSource(drug, text, section) } : { drug, status };
+  });
 }
 
 /** Tamoxifen with a strong or moderate CYP2D6 inhibitor: lower endoxifen, and possibly less benefit. A warning, never a hold. */
@@ -299,24 +422,40 @@ export function cyp2d6Alerts(drugs: readonly string[], patient: Patient): Reprod
  * treated people. Raised whatever the cancer, and whether or not a goal is stated, because the discussion is what
  * finds the goal; silent only when the patient has said fertility does not apply.
  */
-export function fertilityCounselling(drugs: readonly string[], patient: Patient): FertilityPrompt | undefined {
+export function fertilityCounselling(drugs: readonly string[], patient: Patient, context?: ReproductiveContext): FertilityPrompt | undefined {
   const goal = stated(patient, "fertilityGoal");
   if (allAmong(goal, ["not-applicable"])) return undefined;
-  const impairing = among(drugs, Object.keys(FERTILITY_IMPAIRING));
+  const impairing = among(reproductiveDrugs(drugs, context), Object.keys(FERTILITY_IMPAIRING));
   if (!impairing.length) return undefined;
   const urgency = goal && goal.some(v => v !== "not-applicable") ? "referral" : "discuss";
+  const male = impairing.filter(d => Object.hasOwn(MALE_FERTILITY_COUNSELLING, d));
+  const maleNote = male.length ? `; the ${male.join(" and ")} label${male.length > 1 ? "s ask" : " asks"} that male patients be told about sperm conservation before therapy starts` : "";
   return {
     kind: "fertility-counselling", urgency, drugs: impairing,
-    detail: urgency === "referral"
+    detail: (urgency === "referral"
       ? `this option gives ${impairing.join(", ")}, which can impair fertility, and the patient has a fertility goal: refer for fertility preservation before treatment starts`
-      : `this option gives ${impairing.join(", ")}, which can impair fertility: discuss fertility preservation before treatment starts`,
+      : `this option gives ${impairing.join(", ")}, which can impair fertility: discuss fertility preservation before treatment starts`) + maleNote,
     basis: "NICE NG257 (1.53.1) says to discuss fertility preservation with people preparing for treatment likely to impair their fertility, at the earliest opportunity when treatment is urgent. The US label of each drug named reports impaired fertility in treated people.",
-    sources: [NICE_NG257, ...impairing.map(d => labelSource(d, FERTILITY_IMPAIRING[d]))],
+    sources: [
+      NICE_NG257, ...impairing.map(d => labelSource(d, FERTILITY_IMPAIRING[d])),
+      ...male.map(d => labelSource(d, MALE_FERTILITY_COUNSELLING[d], "section 8.3")),
+    ],
+    ...(male.length ? { maleCounselling: male.map(drug => ({ drug, text: MALE_FERTILITY_COUNSELLING[drug] })) } : {}),
   };
 }
 
-/** Every reproductive and CYP2D6 finding for one option's drugs and one patient. */
-export function reproductiveSafetyFindings(drugs: readonly string[], patient: Patient): { alerts: ReproductiveAlert[]; counselling: FertilityPrompt[] } {
-  const prompt = fertilityCounselling(drugs, patient);
-  return { alerts: [...pregnancyAlerts(drugs, patient), ...cyp2d6Alerts(drugs, patient)], counselling: prompt ? [prompt] : [] };
+/**
+ * Every reproductive and CYP2D6 finding for one option's drugs and one patient. `pregnancyLabels` is filled only for a
+ * patient stated pregnant: what each drug's label was read to say, so a drug with no fetal-harm sentence is told apart
+ * from one nobody read.
+ */
+export function reproductiveSafetyFindings(drugs: readonly string[], patient: Patient, context?: ReproductiveContext): {
+  alerts: ReproductiveAlert[]; counselling: FertilityPrompt[]; pregnancyLabels: PregnancyLabelReading[];
+} {
+  const prompt = fertilityCounselling(drugs, patient, context);
+  const pregnant = allAmong(stated(patient, "pregnancyStatus"), ["pregnant"]);
+  return {
+    alerts: [...pregnancyAlerts(drugs, patient, context), ...cyp2d6Alerts(drugs, patient)], counselling: prompt ? [prompt] : [],
+    pregnancyLabels: pregnant ? pregnancyLabelReadings(drugs, context) : [],
+  };
 }

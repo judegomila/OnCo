@@ -1,12 +1,13 @@
 import type { DecisionModelInput } from "@/lib/reasoning/decision";
 import { arms, haematocritBelow45, haematocrit45to50, bestAvailable } from "./bindings";
-import { afterHydroxyurea, fedratinibLabel, manifest, momelotinibLabel, momentum, mpn, pacritinibLabel, proud, pv, ruxLabel, verify } from "./situations";
+import { afterHydroxyurea, fedratinibLabel, jakarta, manifest, momelotinibLabel, momentum, mpn, pacritinibLabel, proud, pv, ruxLabel, verify } from "./situations";
 
 const reason = (claim: string, summary: string) => ({ claim: "mpn-" + claim, summary });
 
 const rux = "mpn-ruxolitinib-myelofibrosis";
 const pelabresib = "mpn-pelabresib-ruxolitinib";
 const fedratinib = "mpn-fedratinib";
+const fedratinibFirst = "mpn-fedratinib-first-line";
 const momelotinib = "mpn-momelotinib";
 const danazol = "mpn-danazol";
 const pacritinib = "mpn-pacritinib";
@@ -23,16 +24,20 @@ export const decisions: DecisionModelInput[] = [{
   options: [
     {
       id: rux, label: "Ruxolitinib for myelofibrosis not yet treated with a JAK inhibitor, with platelets of at least 50",
-      appliesTo: { ...ruxLabel, mfPriorJak: ["naive"] }, intervention: arms.comfort1.intervention, conflictsWith: [fedratinib],
+      appliesTo: { ...ruxLabel, mfPriorJak: ["naive"] }, intervention: arms.comfort1.intervention, conflictsWith: [fedratinibFirst],
       uncertainties: ["mpn-no-momelotinib-vs-ruxolitinib-cytopenic"],
       argumentsFor: [reason("comfort-spleen", "Shrinks the spleen far more often than placebo."),
         reason("comfort-symptoms", "Eases symptoms far more often than placebo."),
         reason("comfort2-spleen", "Also beat the best available therapy on spleen size."),
         reason("comfort-survival", "Longer survival than placebo, despite later switching."),
         reason("comfort-discontinuation", "No more stopping for side effects than on placebo."),
-        reason("rux-label-dose", "The dose can be lowered for platelets between 50 and 100.")],
+        reason("rux-label-dose", "The dose can be lowered for platelets between 50 and 100."),
+        reason("simplify1-symptoms", "Eased symptoms more often than momelotinib.")],
       argumentsAgainst: [reason("rux-cytopenias", "Can lower platelets, red cells and white cells."),
-        reason("comfort2-survival", "Against best available therapy the survival difference was uncertain.")],
+        reason("comfort2-survival", "Against best available therapy the survival difference was uncertain."),
+        reason("comfort1-zoster", "More shingles than on placebo."),
+        reason("rux-skin-cancer", "Risk of skin cancer; regular skin checks are advised."),
+        reason("simplify1-transfusion", "Fewer people were free of transfusions than on momelotinib.")],
     },
     {
       id: pelabresib, label: "Pelabresib added to ruxolitinib for myelofibrosis not yet treated with a JAK inhibitor, as tested in trials",
@@ -43,24 +48,36 @@ export const decisions: DecisionModelInput[] = [{
         reason("manifest-thrombocytopenia", "Severe low platelets were more frequent.")],
     },
     {
-      id: fedratinib, label: "Fedratinib for higher-risk myelofibrosis with platelets of at least 50",
-      appliesTo: { ...fedratinibLabel, mfPlatelets: ["50-to-99", "100-or-more"] }, intervention: arms.jakarta.intervention, conflictsWith: [rux],
+      id: fedratinibFirst, label: "Fedratinib for higher-risk myelofibrosis not yet treated with a JAK inhibitor, with platelets of at least 50",
+      appliesTo: jakarta, intervention: arms.jakarta.intervention, conflictsWith: [rux],
       argumentsFor: [reason("jakarta-spleen", "Shrinks the spleen far more often than placebo."),
-        reason("jakarta-symptoms", "Eases symptoms more often than placebo."),
-        reason("jakarta2-spleen", "Some people still respond after ruxolitinib."),
+        reason("jakarta-symptoms", "Eases symptoms more often than placebo.")],
+      argumentsAgainst: [reason("fedratinib-encephalopathy", "Boxed warning for serious brain disease; thiamine must be checked."),
+        reason("jakarta-encephalopathy", "Serious brain disease, including Wernicke encephalopathy, was seen in the trial.")],
+    },
+    {
+      id: fedratinib, label: "Fedratinib for higher-risk myelofibrosis after a JAK inhibitor, with platelets of at least 50",
+      appliesTo: { ...fedratinibLabel, mfPriorJak: ["exposed"], mfPlatelets: ["50-to-99", "100-or-more"] }, intervention: arms.jakarta2.intervention, conflictsWith: [momelotinib],
+      argumentsFor: [reason("jakarta2-spleen", "Some people still respond after ruxolitinib."),
         reason("jakarta2-symptoms", "Some also have fewer symptoms after ruxolitinib.")],
       argumentsAgainst: [reason("fedratinib-encephalopathy", "Boxed warning for serious brain disease; thiamine must be checked."),
         reason("jakarta2-cytopenias", "Severe anaemia and low platelets are common after earlier treatment.")],
     },
     {
       id: momelotinib, label: "Momelotinib for myelofibrosis with anaemia",
-      appliesTo: momelotinibLabel, intervention: arms.momentum.intervention, conflictsWith: [danazol, pacritinib],
+      appliesTo: momelotinibLabel, intervention: arms.momentum.intervention, conflictsWith: [danazol, pacritinib, fedratinib],
       uncertainties: ["mpn-no-momelotinib-vs-pacritinib", "mpn-no-momelotinib-vs-ruxolitinib-cytopenic"],
       argumentsFor: [reason("momentum-symptoms", "Eases symptoms more often than danazol after a JAK inhibitor."),
         reason("momentum-transfusion", "More people free of transfusions than on danazol."),
-        reason("momentum-anaemia", "Less severe anaemia than on danazol.")],
+        reason("momentum-anaemia", "Less severe anaemia than on danazol."),
+        reason("simplify1-spleen", "As a first JAK inhibitor, passed the test of being no worse than ruxolitinib on spleen size."),
+        reason("simplify1-transfusion", "As a first JAK inhibitor, more people were free of transfusions than on ruxolitinib."),
+        reason("simplify1-cytopenias", "As a first JAK inhibitor, less severe anaemia than on ruxolitinib.")],
       argumentsAgainst: [reason("momentum-platelets", "Does not spare platelets compared with danazol."),
-        reason("momentum-fatal-events", "Serious and fatal events were common in this frail group.")],
+        reason("momentum-fatal-events", "Serious and fatal events were common in this frail group."),
+        reason("simplify1-symptoms", "As a first JAK inhibitor, eased symptoms less often than ruxolitinib."),
+        reason("simplify1-neuropathy", "As a first JAK inhibitor, more nerve damage than with ruxolitinib."),
+        reason("simplify1-discontinuation", "As a first JAK inhibitor, more people stopped for side effects.")],
     },
     {
       id: danazol, label: "Danazol for anaemia in myelofibrosis after a JAK inhibitor",
@@ -98,14 +115,16 @@ export const decisions: DecisionModelInput[] = [{
         reason("eln-interferon", "Recommended by European experts for younger people without an earlier clot.")],
       argumentsAgainst: [reason("proud-12m", "Not shown to be as good as hydroxyurea at one year."),
         reason("proud-60m-counts", "The five-year blood count difference was not clear."),
-        reason("ropeginterferon-boxed", "Boxed warning for serious interferon harms.")],
+        reason("ropeginterferon-boxed", "Boxed warning for serious interferon harms."),
+        reason("eln-low-risk", "Under 60 with no earlier clot, experts advise a blood-lowering medicine only for particular problems.")],
     },
     {
       id: hydroxyurea, label: "Hydroxyurea for polycythaemia vera that has not failed it",
       appliesTo: proud, intervention: ["hydroxyurea"], conflictsWith: [ropeg],
       argumentsFor: [reason("proud-12m", "At one year, responses were no lower than with ropeginterferon.")],
       argumentsAgainst: [reason("proud-36m", "Fewer complete responses by three years."),
-        reason("proud-60m-molecular", "Rarely lowers the JAK2 mutation level.")],
+        reason("proud-60m-molecular", "Rarely lowers the JAK2 mutation level."),
+        reason("eln-low-risk", "Under 60 with no earlier clot, experts advise a blood-lowering medicine only for particular problems.")],
     },
     {
       id: ruxPv, label: "Ruxolitinib for polycythaemia vera when hydroxyurea has failed or is not tolerated",

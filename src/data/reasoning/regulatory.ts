@@ -680,7 +680,7 @@ const RECORDS: RegulatoryRecordInput[] = [
   { id: "fda-inrebic-label-2026-07-20", authority: "FDA", identifier: "Inrebic (fedratinib) US prescribing information, DailyMed set id f0f55a2a-4e0c-4cba-8571-03e1424486d7", status: "active-label", effectiveDate: "2026-07-20", checkedOn: "2026-12-12",
     url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0f55a2a-4e0c-4cba-8571-03e1424486d7",
     summary: "The US fedratinib label carries a boxed warning for encephalopathy, including Wernicke encephalopathy, and asks for thiamine checks.",
-    affectedClaims: ["mpn-fedratinib-encephalopathy"], affectedToolCards: ["mpn-treatment-decision#mpn-fedratinib"] },
+    affectedClaims: ["mpn-fedratinib-encephalopathy"], affectedToolCards: ["mpn-treatment-decision#mpn-fedratinib", "mpn-treatment-decision#mpn-fedratinib-first-line"] },
   { id: "fda-besremi-label-2026-08-25", authority: "FDA", identifier: "BESREMi (ropeginterferon alfa-2b) US prescribing information, DailyMed set id 9583405d-53a0-49dc-88eb-5e6384ebabcb", status: "active-label", effectiveDate: "2026-08-25", checkedOn: "2026-12-12",
     url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb",
     summary: "The US ropeginterferon label carries a boxed warning for serious disorders that interferon alfa products may cause or worsen.",

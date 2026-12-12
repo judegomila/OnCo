@@ -9,6 +9,7 @@ export const cohorts: Cohort[] = [
   cohort("comfort-1-itt", "COMFORT-I, everyone randomised", { trial: "comfort-i", n: 309, containedIn: "comfort-pooled" }),
   cohort("comfort-1-responders", "COMFORT-I, people on ruxolitinib whose spleen responded", { trial: "comfort-i", containedIn: "comfort-1-itt" }),
   cohort("comfort-2-itt", "COMFORT-II, everyone randomised", { trial: "comfort-ii", n: 219, containedIn: "comfort-pooled" }),
+  cohort("simplify-1-itt", "SIMPLIFY-1, everyone randomised", { trial: "simplify-1", n: 432 }),
   cohort("manifest-2-itt", "MANIFEST-2, everyone randomised", { trial: "manifest-2", n: 430 }),
   cohort("momentum-itt", "MOMENTUM, everyone randomised", { trial: "momentum", n: 195 }),
   cohort("momentum-momelotinib-treated", "MOMENTUM, everyone given momelotinib at any time", { trial: "momentum", n: 171, containedIn: "momentum-itt" }),

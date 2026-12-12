@@ -4,7 +4,7 @@ import { arms, ae, complete, efs, os, phlebotomy, response35, stop, symptoms } f
 import { absenceClaims } from "./claims-absence";
 import {
   afterHydroxyurea, comfort1, comfort2, dependent, fedratinibLabel, jakarta, jakarta2, manifest, momelotinibLabel, momentum,
-  pacritinibLabel, persist2, proud, pv, response, response2, ruxLabel, verify,
+  mpn, pacritinibLabel, persist2, proud, pv, pvLowRisk, response, response2, ruxLabel, simplify1, verify,
 } from "./situations";
 
 const checkedOn = "2026-12-12";
@@ -70,6 +70,35 @@ export const claims: ClaimInput[] = [
   quoted("rux-cytopenias", "safety", ruxLabel, ["ruxolitinib"], ae,
     "Ruxolitinib can cause low platelets, anaemia and low white cells, managed by changing the dose or by transfusion.",
     jakafi, "Thrombocytopenia, Anemia, and Neutropenia: Manage by dose reduction or interruption, or transfusion."),
+
+  {
+    id: "mpn-comfort1-zoster", kind: "safety", situation: comfort1, ...arms.comfort1, outcome: { endpoint: ae },
+    statement: "In the five-year follow-up, shingles occurred at 3.5 per 100 patient-years in people first given ruxolitinib and 1.0 on placebo.",
+    evidence: [
+      { direction: "supports", inference: "rate-description", applicability: {}, quote: { label: "COMFORT-I five-year report, full text", url: "https://pubmed.ncbi.nlm.nih.gov/28228106/", checkedOn, text: "Herpes zoster infections occurred at higher rates in patients treated with ruxolitinib compared with placebo (Table 3). All herpes zoster events in the ruxolitinib-randomized group were grade 1 or 2, occurring in three or four patients each year." } },
+      line("comfort1-zoster-5y", { analysis: "Rates are per year of exposure; people stayed on ruxolitinib far longer than on placebo." }, undefined, "rate-description"),
+    ],
+  },
+
+  // Momelotinib against ruxolitinib as the first JAK inhibitor
+  claim("simplify1-spleen", "effect", ["simplify1", simplify1], response35,
+    "As a first JAK inhibitor, momelotinib passed the trial's test of being no worse than ruxolitinib at shrinking the spleen: by at least 35% at week 24 in 26.5% against 29.0%.",
+    [line("simplify1-svr35-24w")]),
+  claim("simplify1-symptoms", "effect", ["simplify1", simplify1], symptoms,
+    "Momelotinib did not pass the test of being no worse than ruxolitinib for symptoms: symptom scores at least halved in 28.4% against 42.2%.",
+    [line("simplify1-tss50-24w")]),
+  claim("simplify1-transfusion", "effect", ["simplify1", simplify1], phlebotomy,
+    "At week 24, 66.5% on momelotinib and 49.3% on ruxolitinib were free of red cell transfusions.",
+    [line("simplify1-transfusion-independence-24w")]),
+  claim("simplify1-cytopenias", "safety", ["simplify1", simplify1], ae,
+    "Severe anaemia was reported in 5.6% on momelotinib and 23.1% on ruxolitinib, and severe low platelets in 7.0% and 4.6%.",
+    [line("simplify1-anaemia-grade3"), line("simplify1-thrombocytopenia-grade3", {}, "A second blood count in the same patients.")]),
+  claim("simplify1-neuropathy", "safety", ["simplify1", simplify1], ae,
+    "Nerve damage in the hands or feet was reported in 10.3% on momelotinib and 4.6% on ruxolitinib.",
+    [line("simplify1-neuropathy-24w")]),
+  claim("simplify1-discontinuation", "safety", ["simplify1", simplify1], stop,
+    "Stopping for side effects was more frequent with momelotinib than with ruxolitinib: 13.1% against 5.6%.",
+    [line("simplify1-ae-discontinuation")]),
 
   // Pelabresib with ruxolitinib
   claim("manifest-spleen", "effect", ["manifest", manifest], response35,
@@ -145,6 +174,10 @@ export const claims: ClaimInput[] = [
     "Fedratinib carries a boxed warning for serious and fatal brain disease, including Wernicke encephalopathy; thiamine must be checked before it is started.",
     inrebic, "Serious and fatal encephalopathy, including Wernicke's, has occurred in patients treated with INREBIC. Wernicke's encephalopathy is a neurologic emergency. Assess thiamine levels in all patients prior to starting INREBIC. Do not start INREBIC in patients with thiamine deficiency; replete thiamine prior to treatment initiation."),
 
+  claim("jakarta-encephalopathy", "safety", ["jakartaSafety", jakarta], ae,
+    "In the placebo-controlled trial, 4 women taking 500 mg of fedratinib a day had brain disease; scans supported Wernicke encephalopathy in 3 and doctors suspected it in 1.",
+    [line("jakarta-encephalopathy", {}, undefined, "rate-description")]),
+
   // Polycythaemia vera: haematocrit target
   claim("cytopv-target", "effect", ["cytoLow", pv], efs,
     "Keeping the haematocrit below 45% led to fewer cardiovascular deaths and major clots than a target of 45% to 50%: 2.7% against 9.8%.",
@@ -178,6 +211,12 @@ export const claims: ClaimInput[] = [
     ],
   },
 
+  {
+    id: "mpn-eln-low-risk", kind: "practice", situation: pvLowRisk, intervention: [{ kind: "strategy", id: "cytoreductive-drug-therapy" }], comparator: [], outcome: { endpoint: complete },
+    statement: "European LeukemiaNet experts advise a blood-lowering medicine for people under 60 with no earlier clot only when particular problems are present.",
+    evidence: [{ direction: "supports", inference: "guideline", applicability: {}, quote: { ...eln, text: "The expert panel recommended that patients with polycythaemia vera who are younger than 60 years and have not had previous thrombotic events should start cytoreductive drug therapy if at least one of the following criteria are fulfilled" } }],
+  },
+
   // Ruxolitinib in polycythaemia vera
   claim("response-composite", "effect", ["response", response], response35,
     "With an enlarged spleen after hydroxyurea, 21% on ruxolitinib and 1% on best available therapy had both haematocrit and spleen control.",
@@ -208,7 +247,7 @@ export const claims: ClaimInput[] = [
   claim("majic-event-free", "effect", ["response", afterHydroxyurea], efs,
     "Time free of major clots, bleeding, transformation or death was better with ruxolitinib than with best available therapy, hazard ratio 0.58.",
     [line("majic-efs")]),
-  quoted("rux-skin-cancer", "safety", afterHydroxyurea, ["ruxolitinib"], ae,
+  quoted("rux-skin-cancer", "safety", mpn, ["ruxolitinib"], ae,
     "Skin cancers other than melanoma have occurred on ruxolitinib, and the US label asks for regular skin checks.",
     jakafi, "Non-melanoma skin cancers including basal cell, squamous cell, and Merkel cell carcinoma have occurred in patients treated with JAKAFI/JAKAFI XR. Perform periodic skin examinations."),
 

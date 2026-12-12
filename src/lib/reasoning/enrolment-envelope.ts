@@ -12,17 +12,27 @@ import { numericBands, situationBranches, type AtomicValues, type Dimension, typ
  * (`EnrolmentEnvelopeSchema` in argument.ts) against a patient, as a side channel: it never changes eligibility or a
  * verdict, and a caller (the tumour board) decides what to print.
  *
- *   resolveCohortEnvelope    the envelope a cohort declares, or inherits from its one parent; never a guess between two.
+ *   resolveCohortEnvelope    the envelope a cohort declares, merged field by field with what its chain of single
+ *                            parents declares (a sub-cohort lies inside its parent's protocol); never a guess between two.
  *   evaluateEnrolmentEnvelope one finding per criterion: inside, outside, unknown (stated, but the patient's facts do not
  *                            decide it), or not-stated (the protocol bound is not recorded).
- *   optionEnrolment          the same across the root cohorts of an option's supporting evidence.
+ *   optionEnrolment          the same across the cohorts of an option's supporting evidence: each result's nearest
+ *                            cohort with an envelope, or its root cohorts when none resolves.
  *
  * MONOTONE. A measured atom (`ecogScore`, `ageYears`, `creatinineClearanceMlMin`, `lvefPercent`) is read before the band
  * it refines (`performanceStatus`, `ageBand`, `renalFunction`, `cardiacFunction`); a patient stated as several possible
  * values is inside only if every value is, and outside only if every value is. So learning more about a patient whose
  * finding is settled never reverses it: narrowing can move unknown to a settled answer, never inside to outside.
  *
- * Bounds are inclusive and ages are completed years: `ageMax: 75` admits a patient of 75 years and 11 months.
+ * UNRECORDED IS NOT INSIDE. A criterion the patient states (ECOG 3, say) that no recorded bound covers is `not-stated`
+ * for that criterion, and a cohort with such a finding is at best `unknown` overall, never `inside`: nobody recorded
+ * whether the protocol admitted that patient. Stating such a fact can move inside to unknown, never to outside.
+ *
+ * Bounds are inclusive and ages are completed years: `ageMax: 75` admits a patient of 75 years and 11 months. Where an
+ * envelope carries the wider fields of the Wave 15 and 16 datasets (`EnvelopeExtensions`), an exclusive floor
+ * (`lvefMinExclusive`, `renalMinCrClExclusive`) excludes the floor itself, a lower clearance floor for women
+ * (`renalMinCrClFemale`) leaves the band between the two floors unknown (sex is not a fact read here), and a serum
+ * creatinine route (`renalSerumCreatinineAlternative`) means a clearance below the floor is unknown, not outside.
  */
 
 export type EnvelopeFit = "inside" | "outside" | "unknown" | "not-stated";
@@ -38,29 +48,87 @@ export type EnvelopeGraph = {
 
 type Patient = Partial<Situation>;
 
+/**
+ * Fields of the Wave 15 and 16 envelope datasets that `EnrolmentEnvelopeSchema` does not carry. Read when present, so
+ * that a caller passing them gets the protocol's exact floor instead of an inclusive approximation.
+ */
+export type EnvelopeExtensions = {
+  /** The ejection-fraction floor itself is excluded: `LVEF <= 45%` excluded means 45 is outside and 46 inside. */
+  lvefMinExclusive?: boolean;
+  /** The clearance floor itself is excluded: `CrCl > 60 mL/min`. */
+  renalMinCrClExclusive?: boolean;
+  /** A lower clearance floor for women. */
+  renalMinCrClFemale?: number;
+  /** Another way to meet the renal criterion (a serum creatinine limit), in the protocol's words. */
+  renalSerumCreatinineAlternative?: string;
+};
+/** An envelope as this module reads it: the schema's fields and, where present, the extensions. */
+export type ReadEnvelope = EnrolmentEnvelope & EnvelopeExtensions;
+
 // ---------------------------------------------------------------------------------------------------------------------
 // Resolution through `containedIn`
 // ---------------------------------------------------------------------------------------------------------------------
 
 export type ResolvedEnvelope =
-  | { cohort: string; envelope: EnrolmentEnvelope; from: string; inherited: boolean }
+  | {
+    cohort: string; envelope: ReadEnvelope;
+    /** The nearest cohort, the cohort itself or an ancestor, that declares an envelope. */
+    from: string;
+    /** Whether that nearest envelope is an ancestor's. */
+    inherited: boolean;
+    /** Every cohort whose envelope contributed a field, nearest first. */
+    chain: string[];
+  }
   | { cohort: string; envelope: undefined; reason: "unknown-cohort" | "none" | "ambiguous" | "cycle"; parents?: string[] };
 
 /**
- * The envelope a cohort declares, or the nearest one up a chain of single parents. A cohort with two or more parents
- * and no envelope of its own does not inherit: its parents' protocols may differ, and choosing one would be a guess.
+ * Fields merged as one: a cohort that states any of a group states the whole group, so a child's inclusive floor is
+ * never read with its parent's `lvefMinExclusive`, nor a child's clearance floor with its parent's floor for women.
+ */
+const FIELD_GROUPS: readonly (readonly (keyof ReadEnvelope)[])[] = [
+  ["ecogMax"], ["ageMin"], ["ageMax"], ["cns"], ["leptomeningeal"],
+  ["renalMinCrCl", "renalMinCrClExclusive", "renalMinCrClFemale", "renalSerumCreatinineAlternative"],
+  ["lvefMin", "lvefMinExclusive"],
+];
+
+/** A sub-cohort's envelope over its parent's: the child's own groups, the parent's for the rest, figures merged. */
+function mergeEnvelope(child: ReadEnvelope, parent: ReadEnvelope): ReadEnvelope {
+  const out: Record<string, unknown> = {};
+  for (const group of FIELD_GROUPS) {
+    const from = group.some(f => child[f] !== undefined) ? child : parent;
+    for (const f of group) if (from[f] !== undefined) out[f] = from[f];
+  }
+  const notes = [...new Set([child.organNotes, parent.organNotes].filter((n): n is string => !!n))];
+  if (notes.length) out.organNotes = notes.join("; ");
+  if (child.enrolled || parent.enrolled) out.enrolled = { ...parent.enrolled, ...child.enrolled };
+  const same = (a: { url: string; text: string }, b: { url: string; text: string }) => a.url === b.url && a.text === b.text;
+  out.sources = [...child.sources, ...parent.sources.filter(x => !child.sources.some(c => same(c, x)))];
+  return out as ReadEnvelope;
+}
+
+/**
+ * The envelope a cohort declares, merged field by field with every envelope up its chain of single parents: a
+ * sub-cohort lies inside its parent's protocol, so a bound the parent recorded and the child did not still holds for
+ * it, and an enrolled figure the parent reported is not dropped. The nearer cohort's own value wins. A cohort with
+ * two or more parents inherits nothing from them: their protocols may differ, and choosing one would be a guess.
  */
 export function resolveCohortEnvelope(g: Pick<EnvelopeGraph, "cohorts">, cohortId: string): ResolvedEnvelope {
   const seen = new Set<string>();
+  const found: { id: string; envelope: ReadEnvelope }[] = [];
+  const done = (reason: "none" | "ambiguous" | "cycle", parents?: string[]): ResolvedEnvelope => {
+    if (!found.length) return { cohort: cohortId, envelope: undefined, reason, ...(parents ? { parents } : {}) };
+    const envelope = found.slice(1).reduce((acc, x) => mergeEnvelope(acc, x.envelope), found[0].envelope);
+    return { cohort: cohortId, envelope, from: found[0].id, inherited: found[0].id !== cohortId, chain: found.map(x => x.id) };
+  };
   for (let cur = cohortId; ;) {
     const c = g.cohorts.get(cur);
-    if (!c) return { cohort: cohortId, envelope: undefined, reason: cur === cohortId ? "unknown-cohort" : "none" };
-    if (c.envelope) return { cohort: cohortId, envelope: c.envelope, from: cur, inherited: cur !== cohortId };
+    if (!c) return cur === cohortId ? { cohort: cohortId, envelope: undefined, reason: "unknown-cohort" } : done("none");
+    if (c.envelope) found.push({ id: cur, envelope: c.envelope });
     seen.add(cur);
     const parents = cohortParents(c);
-    if (!parents.length) return { cohort: cohortId, envelope: undefined, reason: "none" };
-    if (parents.length > 1) return { cohort: cohortId, envelope: undefined, reason: "ambiguous", parents };
-    if (seen.has(parents[0])) return { cohort: cohortId, envelope: undefined, reason: "cycle" };
+    if (!parents.length) return done("none");
+    if (parents.length > 1) return done("ambiguous", parents);
+    if (seen.has(parents[0])) return done("cycle");
     cur = parents[0];
   }
 }
@@ -133,17 +201,39 @@ type CriterionSpec = {
   /** Dimensions whose restriction in an option's `appliesTo` already encodes the criterion. */
   encodedBy: readonly Dimension[];
   atom?: string;
-  stated: (e: EnrolmentEnvelope) => boolean;
-  bound: (e: EnrolmentEnvelope) => string;
-  atomFit?: (e: EnrolmentEnvelope, v: number) => "inside" | "outside" | undefined;
-  bandFit: (e: EnrolmentEnvelope, value: string) => "inside" | "outside" | "unknown";
+  stated: (e: ReadEnvelope) => boolean;
+  bound: (e: ReadEnvelope) => string;
+  /** A measured value against the bound; undefined when the value cannot be read (not a valid score, say). */
+  atomFit?: (e: ReadEnvelope, v: number) => "inside" | "outside" | "unknown" | undefined;
+  bandFit: (e: ReadEnvelope, value: string) => "inside" | "outside" | "unknown";
   /** Whether a measured value lies in a band; undefined where the band is not numeric. */
   inBand?: (value: string, v: number) => boolean | undefined;
-  /** How many such people the cohort enrolled, when the patient is in the group the figure counts. */
-  enrolled?: (e: EnrolmentEnvelope, p: { atom?: number; values?: readonly string[] }) => { percent: number; of: string } | undefined;
+  /**
+   * How many such people the cohort enrolled, when the patient is in the group the figure counts. Read whether or not
+   * the protocol's bound is recorded: a trial that reports 0% ECOG 2 says something even without a stated limit.
+   */
+  enrolled?: (e: ReadEnvelope, p: { atom?: number; values?: readonly string[] }) => { percent: number; of: string } | undefined;
 };
 
-const ageSpan = (e: EnrolmentEnvelope): Span => ({ lo: e.ageMin ?? 0, hi: e.ageMax ?? Infinity });
+const ageSpan = (e: ReadEnvelope): Span => ({ lo: e.ageMin ?? 0, hi: e.ageMax ?? Infinity });
+
+/** The clearance floors: the general one and, where the protocol sets one, the lower floor for women. */
+const renalFloors = (e: ReadEnvelope): { hi: number; lo: number } => {
+  const floors = [e.renalMinCrCl!, ...(e.renalMinCrClFemale !== undefined ? [e.renalMinCrClFemale] : [])];
+  return { hi: Math.max(...floors), lo: Math.min(...floors) };
+};
+/** Whether a clearance meets a floor, inclusive unless the protocol excludes the floor itself. */
+const meetsRenal = (e: ReadEnvelope, v: number, floor: number) => (e.renalMinCrClExclusive ? v > floor : v >= floor);
+/**
+ * A clearance, or every clearance of a band, against the floors: inside when it meets the higher floor, outside when it
+ * misses the lower one and the protocol gives no other route in, unknown between the floors or with another route.
+ */
+function renalFit(e: ReadEnvelope, allMeet: (floor: number) => boolean, noneMeet: (floor: number) => boolean): "inside" | "outside" | "unknown" {
+  const { hi, lo } = renalFloors(e);
+  if (allMeet(hi)) return "inside";
+  if (noneMeet(lo)) return e.renalSerumCreatinineAlternative ? "unknown" : "outside";
+  return "unknown";
+}
 
 const CRITERIA: readonly CriterionSpec[] = [
   {
@@ -189,21 +279,25 @@ const CRITERIA: readonly CriterionSpec[] = [
   {
     id: "renal", dimension: "renalFunction", encodedBy: ["renalFunction"], atom: "creatinineClearanceMlMin",
     stated: e => e.renalMinCrCl !== undefined,
-    bound: e => `creatinine clearance ${e.renalMinCrCl} mL/min or more`,
-    atomFit: (e, v) => (Number.isFinite(v) && v >= 0 ? (v >= e.renalMinCrCl! ? "inside" : "outside") : undefined),
+    bound: e => [
+      e.renalMinCrClExclusive ? `creatinine clearance above ${e.renalMinCrCl} mL/min` : `creatinine clearance ${e.renalMinCrCl} mL/min or more`,
+      e.renalMinCrClFemale !== undefined ? ` (${e.renalMinCrClFemale} for women)` : "",
+      e.renalSerumCreatinineAlternative ? `, or ${e.renalSerumCreatinineAlternative.replace(/^or\s+/i, "").replace(/\.$/, "")}` : "",
+    ].join(""),
+    atomFit: (e, v) => (Number.isFinite(v) && v >= 0 ? renalFit(e, f => meetsRenal(e, v, f), f => !meetsRenal(e, v, f)) : undefined),
     bandFit: (e, value) => {
       const b = RENAL_BANDS[value];
       if (!b) return "unknown";
-      const m = e.renalMinCrCl!;
-      return b.lo >= m ? "inside" : b.hiExclusive <= m ? "outside" : "unknown";
+      // Every clearance in [lo, hiExclusive) meets a floor when lo does; none does when the band ends at or below it.
+      return renalFit(e, f => meetsRenal(e, b.lo, f), f => b.hiExclusive <= f);
     },
     inBand: (value, v) => (RENAL_BANDS[value] ? v >= RENAL_BANDS[value].lo && v < RENAL_BANDS[value].hiExclusive : undefined),
   },
   {
     id: "cardiac", dimension: "cardiacFunction", encodedBy: ["cardiacFunction"], atom: "lvefPercent",
     stated: e => e.lvefMin !== undefined,
-    bound: e => `left ventricular ejection fraction ${e.lvefMin}% or more`,
-    atomFit: (e, v) => (Number.isFinite(v) && v >= 0 && v <= 100 ? (v >= e.lvefMin! ? "inside" : "outside") : undefined),
+    bound: e => (e.lvefMinExclusive ? `left ventricular ejection fraction above ${e.lvefMin}%` : `left ventricular ejection fraction ${e.lvefMin}% or more`),
+    atomFit: (e, v) => (Number.isFinite(v) && v >= 0 && v <= 100 ? ((e.lvefMinExclusive ? v > e.lvefMin! : v >= e.lvefMin!) ? "inside" : "outside") : undefined),
     // `cardiacFunction` is read against the treating team's own threshold, not a number, so it cannot decide a
     // protocol's numeric bound either way. Only a measured fraction does.
     bandFit: () => "unknown",
@@ -218,7 +312,10 @@ export type EnvelopeFinding = {
   fit: EnvelopeFit;
   /** The protocol's bound in words; empty when not stated. */
   bound: string;
-  /** What decided it: a measured atom, the band(s) the patient states, or nothing the patient states. */
+  /**
+   * What decided it: a measured atom, the band(s) the patient states, or nothing the patient states. On a `not-stated`
+   * finding, what the patient states that no recorded bound reads (`none` when the patient states nothing on it).
+   */
   via: "atom" | "band" | "none";
   /** The patient's measured value or stated bands. */
   patient?: number | readonly string[];
@@ -242,42 +339,65 @@ function combine(fits: readonly ("inside" | "outside" | "unknown")[]): "inside" 
   return "unknown";
 }
 
-function findingFor(spec: CriterionSpec, e: EnrolmentEnvelope | undefined, patient: Patient, atoms?: AtomicValues): EnvelopeFinding {
+/** A measurement that can be read at all: not negative, an ECOG score a whole number to 4, an ejection fraction to 100. */
+const readableAtom = (spec: CriterionSpec, v: number | undefined): v is number =>
+  v !== undefined && v >= 0 && (spec.id === "ecog" ? Number.isInteger(v) && v <= 4 : spec.id === "cardiac" ? v <= 100 : true);
+
+function findingFor(spec: CriterionSpec, e: ReadEnvelope | undefined, patient: Patient, atoms?: AtomicValues): EnvelopeFinding {
   const base = { criterion: spec.id, dimension: spec.dimension };
-  if (!e || !spec.stated(e)) return { ...base, fit: "not-stated", bound: "", via: "none" };
-  const bound = spec.bound(e);
   const values = patient[spec.dimension] as readonly string[] | undefined;
-  const measured = atomValue(atoms, spec.atom);
+  const raw = atomValue(atoms, spec.atom);
+  const measured = readableAtom(spec, raw) ? raw : undefined;
+  // A measurement outside every band the patient states, whatever the protocol records: the facts need reconciling.
+  const conflict = measured !== undefined && !!values?.length && values.every(v => spec.inBand?.(v, measured) === false);
+  const extras = (enrolled: { percent: number; of: string } | undefined) => ({ ...(conflict ? { conflict: true as const } : {}), ...(enrolled ? { enrolled } : {}) });
+  if (!e || !spec.stated(e)) {
+    // No bound recorded: say what the patient states on it, and how many such people were enrolled where reported.
+    const told = measured !== undefined ? { via: "atom" as const, patient: measured }
+      : values?.length ? { via: "band" as const, patient: values } : { via: "none" as const };
+    const enrolled = e && told.via !== "none" ? spec.enrolled?.(e, { atom: measured, values }) : undefined;
+    return { ...base, fit: "not-stated", bound: "", ...told, ...extras(enrolled) };
+  }
+  const bound = spec.bound(e);
   const atomFit = measured !== undefined ? spec.atomFit?.(e, measured) : undefined;
   if (atomFit && measured !== undefined) {
-    const out: EnvelopeFinding = { ...base, fit: atomFit, bound, via: "atom", patient: measured };
-    if (values?.length && values.every(v => spec.inBand?.(v, measured) === false)) out.conflict = true;
-    const enrolled = spec.enrolled?.(e, { atom: measured, values });
-    return enrolled ? { ...out, enrolled } : out;
+    return { ...base, fit: atomFit, bound, via: "atom", patient: measured, ...extras(spec.enrolled?.(e, { atom: measured, values })) };
   }
   if (!values?.length) return { ...base, fit: "unknown", bound, via: "none" };
-  const out: EnvelopeFinding = { ...base, fit: combine(values.map(v => spec.bandFit(e, v))), bound, via: "band", patient: values };
-  const enrolled = spec.enrolled?.(e, { values });
-  return enrolled ? { ...out, enrolled } : out;
+  return { ...base, fit: combine(values.map(v => spec.bandFit(e, v))), bound, via: "band", patient: values, ...extras(spec.enrolled?.(e, { values })) };
 }
 
-/** A cohort's findings summarised: outside if any counted criterion is, inside if all are, not-stated if none is stated. */
+/** A criterion the patient states that no recorded bound reads, and that the option does not itself decide. */
+const unrecordedButStated = (f: EnvelopeFinding) => f.fit === "not-stated" && f.via !== "none" && !f.encodedByOption;
+
+/**
+ * A cohort's findings summarised: outside if any counted criterion is; inside only if every counted criterion is and no
+ * criterion the patient states goes unrecorded; not-stated if no criterion is recorded.
+ */
 export function envelopeVerdict(findings: readonly EnvelopeFinding[]): EnvelopeFit {
   const counted = findings.filter(f => f.fit !== "not-stated" && !f.encodedByOption);
   if (!counted.length) return "not-stated";
   if (counted.some(f => f.fit === "outside")) return "outside";
-  return counted.every(f => f.fit === "inside") ? "inside" : "unknown";
+  return counted.every(f => f.fit === "inside") && !findings.some(unrecordedButStated) ? "inside" : "unknown";
 }
+
+/** The criteria whose measured value lies outside every band the patient states, in criterion order. */
+const conflictsOf = (findings: readonly EnvelopeFinding[]): EnvelopeCriterion[] =>
+  ENVELOPE_CRITERIA.filter(c => findings.some(f => f.criterion === c && f.conflict));
 
 export type CohortEnrolment = {
   cohort: string;
-  /** The cohort whose envelope was read: the cohort itself, or the single-parent ancestor it inherits from. */
+  /** The nearest cohort whose envelope was read: the cohort itself, or the single-parent ancestor it inherits from. */
   from?: string;
   inherited: boolean;
+  /** Every cohort whose envelope contributed a field, nearest first (`resolveCohortEnvelope`). */
+  chain?: string[];
   /** Why no envelope was read, when none was. */
   missing?: "unknown-cohort" | "none" | "ambiguous" | "cycle";
   fit: EnvelopeFit;
   findings: EnvelopeFinding[];
+  /** Criteria whose measured value lies outside every band the patient states: reconcile the facts. Absent when none. */
+  conflicts?: EnvelopeCriterion[];
   /** The protocol's other organ criteria, in its words, for printing. */
   organNotes?: string;
 };
@@ -287,8 +407,13 @@ export function evaluateEnrolmentEnvelope(g: Pick<EnvelopeGraph, "cohorts">, coh
   const r = resolveCohortEnvelope(g, cohortId);
   const findings = CRITERIA.map(spec => findingFor(spec, r.envelope, patient, atoms));
   const fit = envelopeVerdict(findings);
-  if (r.envelope === undefined) return { cohort: cohortId, inherited: false, missing: r.reason, fit, findings };
-  return { cohort: cohortId, from: r.from, inherited: r.inherited, ...(r.envelope.organNotes ? { organNotes: r.envelope.organNotes } : {}), fit, findings };
+  const conflicts = conflictsOf(findings);
+  const flagged = conflicts.length ? { conflicts } : {};
+  if (r.envelope === undefined) return { cohort: cohortId, inherited: false, missing: r.reason, fit, findings, ...flagged };
+  return {
+    cohort: cohortId, from: r.from, inherited: r.inherited, chain: r.chain, ...(r.envelope.organNotes ? { organNotes: r.envelope.organNotes } : {}),
+    fit, findings, ...flagged,
+  };
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -314,6 +439,27 @@ export function optionRootCohorts(g: EnvelopeGraph, option: Pick<DecisionOption,
   return [...roots].sort();
 }
 
+/**
+ * The cohorts whose envelopes speak for an option, sorted. For each result supporting its `argumentsFor` claims: the
+ * nearest cohort with an envelope, the result's own cohort or an ancestor (`resolveCohortEnvelope` merges in what its
+ * ancestors declare), so a sub-cohort with its own envelope is read rather than skipped for its root; where no envelope
+ * resolves (none recorded, two parents, a cycle), the result's root cohorts, as `optionRootCohorts` gives them.
+ */
+export function optionEnvelopeCohorts(g: EnvelopeGraph, option: Pick<DecisionOption, "argumentsFor">): string[] {
+  const out = new Set<string>();
+  for (const a of option.argumentsFor) {
+    for (const line of g.claims.get(a.claim)?.evidence ?? []) {
+      if (line.direction !== "supports" || !line.result) continue;
+      const c = resultCohort(g, line.result);
+      if (!c) continue;
+      const r = resolveCohortEnvelope(g, c);
+      if (r.envelope) out.add(r.from);
+      else for (const root of envelopeRootCohorts(g, c)) out.add(root);
+    }
+  }
+  return [...out].sort();
+}
+
 /** The criteria an option's `appliesTo` already encodes: every branch restricts one of the dimensions it reads. */
 export function encodedCriteria(option: Pick<DecisionOption, "appliesTo">): EnvelopeCriterion[] {
   const branches = situationBranches(option.appliesTo);
@@ -323,20 +469,26 @@ export function encodedCriteria(option: Pick<DecisionOption, "appliesTo">): Enve
 export type OptionEnrolment = {
   option: string;
   /**
-   * inside: some cohort behind the option has every stated criterion inside. outside: every cohort with a stated
+   * inside: some cohort behind the option has every stated criterion inside, and no fact the patient states goes
+   * unrecorded in it. outside: every cohort with a stated
    * criterion has one outside. unknown: neither. not-stated: no cohort behind the option states a criterion.
    */
   fit: EnvelopeFit;
   cohorts: CohortEnrolment[];
   /** Criteria skipped because the option's own `appliesTo` decides them. */
   encoded: EnvelopeCriterion[];
+  /**
+   * Criteria where a measured value lies outside every band the patient states, in any cohort read: the measurement
+   * decided the finding and the stated facts disagree with it. Absent when none.
+   */
+  conflicts?: EnvelopeCriterion[];
 };
 
 export function optionEnrolment(
   g: EnvelopeGraph, option: Pick<DecisionOption, "id" | "appliesTo" | "argumentsFor">, patient: Patient, atoms?: AtomicValues,
 ): OptionEnrolment {
   const encoded = encodedCriteria(option);
-  const cohorts = optionRootCohorts(g, option).map(id => {
+  const cohorts = optionEnvelopeCohorts(g, option).map(id => {
     const c = evaluateEnrolmentEnvelope(g, id, patient, atoms);
     const findings = c.findings.map(f => (encoded.includes(f.criterion) ? { ...f, encodedByOption: true as const } : f));
     return { ...c, findings, fit: envelopeVerdict(findings) };
@@ -345,7 +497,8 @@ export function optionEnrolment(
   const fit: EnvelopeFit = !stated.length ? "not-stated"
     : stated.some(c => c.fit === "inside") ? "inside"
       : stated.every(c => c.fit === "outside") ? "outside" : "unknown";
-  return { option: option.id, fit, cohorts, encoded };
+  const conflicts = ENVELOPE_CRITERIA.filter(c => cohorts.some(x => x.conflicts?.includes(c)));
+  return { option: option.id, fit, cohorts, encoded, ...(conflicts.length ? { conflicts } : {}) };
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -355,9 +508,9 @@ export function optionEnrolment(
 export type EnvelopeNumber = { field: string; value: number };
 
 /** Every number an envelope states: its bounds and its enrolled figures. */
-export function envelopeNumbers(e: EnrolmentEnvelope): EnvelopeNumber[] {
+export function envelopeNumbers(e: ReadEnvelope): EnvelopeNumber[] {
   const out: EnvelopeNumber[] = [];
-  for (const field of ["ecogMax", "ageMin", "ageMax", "renalMinCrCl", "lvefMin"] as const) {
+  for (const field of ["ecogMax", "ageMin", "ageMax", "renalMinCrCl", "renalMinCrClFemale", "lvefMin"] as const) {
     const v = e[field];
     if (v !== undefined) out.push({ field, value: v });
   }
@@ -375,7 +528,7 @@ export function quoteNumbers(text: string): number[] {
  * The numbers of an envelope that none of its source quotes contains. Empty when every bound and every enrolled
  * figure is written in a quote. A bound that is a default rather than a quoted figure does not belong in an envelope.
  */
-export function envelopeNumberGrounding(e: EnrolmentEnvelope): EnvelopeNumber[] {
+export function envelopeNumberGrounding(e: ReadEnvelope): EnvelopeNumber[] {
   const quoted = e.sources.flatMap(s => quoteNumbers(s.text));
   return envelopeNumbers(e).filter(n => !quoted.some(q => Math.abs(q - n.value) < 1e-9));
 }
@@ -392,7 +545,7 @@ export type EnvelopeDisagreement = { criterion: EnvelopeCriterion; dimension: Di
  * hold ECOG 2 patients in a cohort whose protocol stopped at 1. Values the envelope only partly decides are not
  * disagreements. Empty when the two agree.
  */
-export function envelopeSituationDisagreements(e: EnrolmentEnvelope, situation: SituationOrUnion): EnvelopeDisagreement[] {
+export function envelopeSituationDisagreements(e: ReadEnvelope, situation: SituationOrUnion): EnvelopeDisagreement[] {
   const out: EnvelopeDisagreement[] = [];
   situationBranches(situation).forEach((b, branch) => {
     for (const spec of CRITERIA) {

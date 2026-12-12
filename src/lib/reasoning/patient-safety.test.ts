@@ -6,9 +6,10 @@ import { evaluateEligibilityLite, unreadDimensionsLite } from "./eligibility";
 import { agents } from "@/data/interactions";
 import { STRATEGY_COMPONENTS_LITE } from "@/components/ReasoningWorkbenchSafety";
 import {
-  ANTHRACYCLINES, assayResolvedPatient, CHECKPOINT_INHIBITORS, contraindicationAlertsFor, CYP3A4_INDUCER_TARGETS, CYP3A4_INHIBITOR_TARGETS,
-  CYP3A4_SUBSTRATES, FLUOROPYRIMIDINES, HER2_DIRECTED, ILD_LABELLED, isIntensiveRegimen, optionDrugs, QT_MONITORED, QT_PROLONGING,
-  QT_START_THRESHOLD, readDimensions, REGIMEN_COMPONENTS, SAFETY_DIMENSIONS, SAFETY_GATES, safetyRegimens, unreadFactsFor,
+  ANTHRACYCLINES, assayResolvedPatient, CHECKPOINT_INHIBITORS, contextSafetyFindings, contraindicationAlertsFor, CYP3A4_INDUCER_TARGETS,
+  CYP3A4_INHIBITOR_TARGETS, CYP3A4_SUBSTRATES, FLUOROPYRIMIDINES, HBV_LABELLED, HER2_DIRECTED, ILD_LABELLED, isIntensiveRegimen, LVEF_LABELLED,
+  optionDrugs, QT_MONITORED, QT_PROLONGING, QT_START_LIMIT_MS, QT_START_THRESHOLD, qtcBarsStart, readDimensions, REGIMEN_COMPONENTS,
+  SAFETY_DIMENSIONS, SAFETY_GATES, safetyRegimens, TOPICAL_OPTIONS, topicalDrugs, unreadFactsFor,
 } from "./patient-safety";
 import { interventionDrugs, STRATEGY_COMPONENTS } from "./intervention";
 import { compareOptions, validatePlan } from "./reasoner";
@@ -962,9 +963,13 @@ describe("Wave 16A: hidden chemotherapy backbones (coAdministered)", () => {
 
   it("declares the backbones of the options whose drug list omitted the trial's chemotherapy, as corpus drugs", () => {
     expect(declared.map(x => x.o.id).sort()).toEqual([
-      "fl-obinutuzumab-chemo", "fl-rituximab-chemo", "mcl-triangle-ibrutinib-no-transplant", "mcl-triangle-ibrutinib-transplant",
-      "mcl-triangle-transplant-control", "mtnbc-pembro-chemo", "oes-tisle", "opt-nsclc-durvalumab", "opt-nsclc-nivolumab", "opt-nsclc-pembrolizumab",
-      "ovrec-bevacizumab-with-chemotherapy", "ovrec-bevacizumab-with-platinum", "siii-early",
+      "all-blina-consolidation", "all-chemo-consolidation", "all-imatinib-chemo", "all-nelarabine-young", "all-no-nelarabine-young", "all-ponatinib-chemo",
+      "fl-obinutuzumab-chemo", "fl-rituximab-chemo", "gyn-cervical-pembrolizumab",
+      "mcl-triangle-ibrutinib-no-transplant", "mcl-triangle-ibrutinib-transplant", "mcl-triangle-transplant-control",
+      "mcrc-doublet-bev", "meso-durvalumab", "meso-pembro-epi", "meso-pembro-non",
+      "mtnbc-pembro-chemo", "oes-tisle", "opt-nsclc-durvalumab", "opt-nsclc-nivolumab", "opt-nsclc-pembrolizumab",
+      "ovrec-bevacizumab-with-chemotherapy", "ovrec-bevacizumab-with-platinum",
+      "sclc-durvalumab-induction", "sclc-investigator-choice-chemotherapy", "siii-early",
     ]);
     const corpus = graph();
     const unknown = declared.flatMap(({ o }) => o.coAdministered!.flat().filter(d => corpus.get(d)?.kind !== "drug").map(d => `${o.id}: ${d}`));
@@ -1018,5 +1023,144 @@ describe("Wave 16A: pemetrexed below the label's renal floor", () => {
     const f = boardFixture(own[0], { renalFunction: ["crcl-under-30"] });
     expect(boardRow(f).safety.find(x => x.gate === "pemetrexed-renal")?.severity).toBe("hold");
     expect(boardRow(boardFixture(own[0], { renalFunction: ["crcl-60-or-higher"] })).safety.filter(x => x.gate === "pemetrexed-renal")).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Wave 17B1: topical fluorouracil, labelled QTc limits, a measured QTc, pacritinib's CYP3A4 contraindication, hepatitis B
+// on JAK inhibitors and the ejection fraction before trametinib and ripretinib
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** Every option of every model that gives one of these drugs. */
+const optionsGiving = (drugs: readonly string[]) =>
+  decisionModels.flatMap(m => m.options.filter(o => optionDrugs(o).some(d => drugs.includes(d))).map(o => o.id));
+
+describe("Wave 17B1: fluorouracil cream is read on its own label", () => {
+  it("lists every option labelled topical that gives a gated drug, and nothing else", () => {
+    for (const [id, drugs] of Object.entries(TOPICAL_OPTIONS)) {
+      const f = boardFixture(id);
+      expect(f.o.label, id).toMatch(/topical/i);
+      expect(optionDrugs(f.o), id).toEqual(expect.arrayContaining([...drugs]));
+    }
+    for (const m of decisionModels) for (const o of m.options) {
+      if (!/^topical\b/i.test(o.label)) continue;
+      const fp = optionDrugs(o).filter(d => FLUOROPYRIMIDINES.includes(d));
+      expect([...topicalDrugs(o)], o.id).toEqual(expect.arrayContaining(fp));
+    }
+  });
+
+  it("rules the cream out for a poor metaboliser on the Efudex label, warns for an intermediate one, and leaves infusions on the injection's", () => {
+    const poor = boardFixture("bcc-fluorouracil", { dpydStatus: ["poor-metaboliser"] });
+    const a = boardRow(poor).safety.find(x => x.gate === "dpyd-deficiency")!;
+    expect(a).toMatchObject({ severity: "contraindicated", drugs: ["fluorouracil"] });
+    expect(a.basis).toMatch(/EFUDEX should not be used in patients with dihydropyrimidine dehydrogenase \(DPD\) enzyme deficiency/);
+    expect(a.basis).toMatch(/35de1c1c-bef5-46c5-b6f8-ea032147411c/);
+    expect(a.detail).toMatch(/cream/);
+    expect(poor.board.contraindicated.map(x => x.option)).toContain("bcc-fluorouracil");
+    const mid = boardRow(boardFixture("bcc-fluorouracil", { dpydStatus: ["intermediate-metaboliser"] })).safety.find(x => x.gate === "dpyd-deficiency")!;
+    expect(mid.severity).toBe("warning");
+    expect(mid.basis).toMatch(/Efudex/);
+    expect(boardRow(boardFixture("bcc-fluorouracil", { dpydStatus: ["normal-metaboliser"] })).safety).toEqual([]);
+    // An infusion of the same drug id keeps the systemic basis.
+    const iv = boardRow(boardFixture("opt-colon-fluoropyrimidine", { dpydStatus: ["poor-metaboliser"] })).safety.find(x => x.gate === "dpyd-deficiency")!;
+    expect(iv.severity).toBe("contraindicated");
+    expect(iv.basis).toMatch(/European Medicines Agency/);
+    expect(iv.basis).not.toMatch(/EFUDEX/);
+  });
+});
+
+describe("Wave 17B1: labelled QTc limits and a measured QTc", () => {
+  it("bars starting quizartinib and pacritinib above 480 ms, as ribociclib and vandetanib", () => {
+    expect(QT_START_LIMIT_MS).toEqual({ ribociclib: 450, vandetanib: 450, quizartinib: 450, pacritinib: 480 });
+    expect(QT_START_THRESHOLD).toEqual(["pacritinib", "quizartinib", "ribociclib", "vandetanib"]);
+    for (const d of ["quizartinib", "pacritinib"]) expect(QT_MONITORED).not.toContain(d);
+    const gate = SAFETY_GATES.find(x => x.id === "qt-prolongation")!;
+    expect(gate.basis).toMatch(/Do not initiate treatment with VANFLYTA/);
+    expect(gate.basis).toMatch(/baseline QTc of >480 msec/);
+    for (const id of ["aml-quizartinib-chemotherapy", "mpn-pacritinib"]) {
+      const f = boardFixture(id, { baselineQtc: ["qtc-over-480"] });
+      const qt = boardRow(f).safety.find(x => x.gate === "qt-prolongation")!;
+      expect(qt.severity, id).toBe("hold");
+      expect(f.board.contraindicated.find(x => x.option === id)?.severity, id).toBe("hold");
+      // The band at or below 480 ms is not a bar on its own.
+      expect(boardRow(boardFixture(id, { baselineQtc: ["qtc-480-or-below"] })).safety.filter(x => x.gate === "qt-prolongation"), id).toEqual([]);
+    }
+  });
+
+  it("reads a measured QTc against each drug's own limit", () => {
+    const qtc = (drugs: string[], qtcMs: number, extra: Record<string, unknown> = {}, alternatives: string[][] = []) =>
+      contextSafetyFindings(drugs, P(extra), { atoms: { qtcMs } }, alternatives).filter(x => x.gate === "qtc-measured");
+    for (const d of ["ribociclib", "vandetanib", "quizartinib"]) {
+      expect(qtc([d], 465).map(x => [x.severity, x.drugs]), d).toEqual([["hold", [d]]]);
+      expect(qtc([d], 440), d).toEqual([]);
+    }
+    // Kisqali starts only below 450 ms; Caprelsa and Vanflyta bar only above it.
+    expect(qtcBarsStart("ribociclib", 450)).toBe(true);
+    expect(qtcBarsStart("quizartinib", 450)).toBe(false);
+    expect(qtc(["quizartinib"], 450)).toEqual([]);
+    expect(qtc(["pacritinib"], 465)).toEqual([]);
+    expect(qtc(["pacritinib"], 485)[0]).toMatchObject({ severity: "hold", drugs: ["pacritinib"] });
+    // A drug that is monitored rather than barred is reviewed above 480 ms only.
+    expect(qtc(["osimertinib"], 465)).toEqual([]);
+    expect(qtc(["osimertinib"], 485)[0]).toMatchObject({ severity: "warning", drugs: ["osimertinib"] });
+    // Where cabozantinib may be given in place of vandetanib, the option is not held.
+    const swap = qtc(["cabozantinib", "vandetanib"], 465, {}, [["cabozantinib", "vandetanib"]]);
+    expect(swap.map(x => x.severity)).toEqual(["warning"]);
+    expect(swap[0].detail).toMatch(/cabozantinib in place of vandetanib/);
+    // A band stated above 480 ms is the Situation gate's to speak for; the measured value does not repeat it.
+    expect(qtc(["quizartinib"], 500, { baselineQtc: ["qtc-over-480"] })).toEqual([]);
+    // A band of 480 or below is refined, not contradicted, by a measured 465 ms.
+    expect(qtc(["quizartinib"], 465, { baselineQtc: ["qtc-480-or-below"] }).map(x => x.severity)).toEqual(["hold"]);
+  });
+
+  it("holds quizartinib in a plan at a measured QTc of 465 ms", () => {
+    const f = boardFixture("aml-quizartinib-chemotherapy", { baselineQtc: ["qtc-480-or-below"] });
+    const details = specificDetails(f.m.id, f.patient, f.o.id, { qtcMs: 465 });
+    expect(details.some(x => /^on hold: measured QTc 465 ms/.test(x) && /quizartinib only at or below 450 ms/.test(x))).toBe(true);
+    expect(specificDetails(f.m.id, f.patient, f.o.id, { qtcMs: 440 }).some(x => /measured QTc/.test(x))).toBe(false);
+  });
+});
+
+describe("Wave 17B1: myelofibrosis JAK inhibitors", () => {
+  it("rules pacritinib out with a strong CYP3A4 inhibitor or inducer, and reduces fedratinib's dose with an inhibitor", () => {
+    for (const v of ["strong-inhibitor", "strong-inducer"]) {
+      const f = boardFixture("mpn-pacritinib", { cyp3a4Comedication: [v] });
+      const a = boardRow(f).safety.find(x => x.gate === "drug-interaction-cyp3a4")!;
+      expect(a, v).toMatchObject({ severity: "contraindicated", drugs: ["pacritinib"] });
+      expect(a.detail, v).toMatch(/VONJO is contraindicated in patients concomitantly using strong CYP3A4 inhibitors or inducers/);
+      expect(f.board.contraindicated.find(x => x.option === "mpn-pacritinib"), v).toMatchObject({ severity: "contraindicated", dimensions: ["cyp3a4Comedication"] });
+      expect(ranked(f.board), v).not.toContain("mpn-pacritinib");
+    }
+    const fed = boardRow(boardFixture("mpn-fedratinib", { cyp3a4Comedication: ["strong-inhibitor"] })).safety.find(x => x.gate === "drug-interaction-cyp3a4")!;
+    expect(fed.severity).toBe("warning");
+    expect(fed.detail).toMatch(/200 mg once daily/);
+  });
+
+  it("names hepatitis B on the ruxolitinib and momelotinib labels, and not on fedratinib's or pacritinib's", () => {
+    expect(HBV_LABELLED).toEqual(expect.arrayContaining(["ruxolitinib", "momelotinib"]));
+    for (const d of ["fedratinib", "pacritinib"]) expect(HBV_LABELLED).not.toContain(d);
+    const a = boardRow(boardFixture("mpn-momelotinib", { hbvStatus: ["resolved-anti-hbc-positive"] })).safety.find(x => x.gate === "hbv-reactivation")!;
+    expect(a).toMatchObject({ severity: "warning", drugs: ["momelotinib"] });
+    expect(a.basis).toMatch(/ruxolitinib and momelotinib labels/);
+  });
+});
+
+describe("Wave 17B1: the ejection fraction before trametinib and ripretinib", () => {
+  it("warns, and never holds, for a reduced ejection fraction, and is silent when it is preserved", () => {
+    expect([...LVEF_LABELLED].sort()).toEqual(["ripretinib", "trametinib"]);
+    const ids = optionsGiving(LVEF_LABELLED);
+    expect(ids.length).toBeGreaterThan(1);
+    let fired = 0;
+    for (const id of ids) {
+      const f = boardFixture(id, { cardiacFunction: ["lvef-reduced"] });
+      if (readDimensions(f.m, g.cancerParents).has("cardiacFunction")) continue;
+      const a = boardRow(f).safety.find(x => x.gate === "cardiac-lvef-labelled");
+      if (!a) continue;
+      fired++;
+      expect(a.severity, id).toBe("warning");
+      expect(a.basis).toMatch(/Assess ejection fraction by echocardiogram or MUGA scan prior to initiating QINLOCK/);
+      expect(boardRow(boardFixture(id, { cardiacFunction: ["lvef-preserved"] })).safety.filter(x => x.gate === "cardiac-lvef-labelled"), id).toEqual([]);
+    }
+    expect(fired).toBeGreaterThan(1);
   });
 });

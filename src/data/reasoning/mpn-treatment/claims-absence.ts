@@ -31,7 +31,7 @@ export const absenceClaims: ClaimInput[] = [
     searches: [
       { registry: "clinicaltrials.gov", on, ...ct({ "query.cond": "myelofibrosis", "query.intr": "momelotinib AND ruxolitinib" }), found: 4,
         ongoingTrials: ["NCT07498205"],
-        reading: "One registered trial, not yet recruiting, compares momelotinib with dose-adjusted ruxolitinib in people with low blood counts. An earlier trial compared them in people not selected for low counts." },
+        reading: "One registered trial, not yet recruiting, compares momelotinib with dose-adjusted ruxolitinib in people with low blood counts. An earlier trial, SIMPLIFY-1 (PubMed 28930494), compared them in people not selected for low counts." },
     ],
   },
   {

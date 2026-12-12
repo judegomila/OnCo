@@ -7,6 +7,7 @@ import breastRadiotherapyPapers from "@/data/spikes/breast-radiotherapy-papers";
 import breastSurgeryPapers from "@/data/spikes/breast-surgery-papers";
 import breastSurvivorshipPapers from "@/data/spikes/breast-survivorship-papers";
 import cllPapers from "@/data/spikes/cll-papers";
+import cmlTreatmentPapers from "@/data/spikes/cml-treatment-papers";
 import { colonAdjuvantPilotPapers } from "@/data/spikes/colon-adjuvant-papers";
 import colorectalFulltextPapers from "@/data/spikes/colorectal-fulltext-papers";
 import cutaneousSccMerkelPapers from "@/data/spikes/cutaneous-scc-merkel-papers";
@@ -36,6 +37,7 @@ import { metastaticNsclcPapers } from "@/data/spikes/metastatic-nsclc-papers";
 import { metastaticPilotPapers } from "@/data/spikes/metastatic-prostate-papers";
 import { metastaticTnbcPapers } from "@/data/spikes/metastatic-tnbc-papers";
 import myelomaTreatmentPapers from "@/data/spikes/myeloma-treatment-papers";
+import nasopharyngealCarcinomaPapers from "@/data/spikes/nasopharyngeal-carcinoma-papers";
 import neuroendocrineTreatmentPapers from "@/data/spikes/neuroendocrine-treatment-papers";
 import { nsclcResectedAdjuvantPapers } from "@/data/spikes/nsclc-resected-adjuvant-papers";
 import nsclcStage3Papers from "@/data/spikes/nsclc-stage3-papers";
@@ -74,6 +76,7 @@ const RECORDS = [
   breastSurgeryPapers.entities,
   breastSurvivorshipPapers.entities,
   cllPapers.entities,
+  cmlTreatmentPapers.entities,
   colonAdjuvantPilotPapers,
   colorectalFulltextPapers.entities,
   cutaneousSccMerkelPapers.entities,
@@ -103,6 +106,7 @@ const RECORDS = [
   metastaticTnbcPapers,
   mpnTreatmentPapers.entities,
   myelomaTreatmentPapers.entities,
+  nasopharyngealCarcinomaPapers.entities,
   neuroendocrineTreatmentPapers.entities,
   nsclcResectedAdjuvantPapers,
   nsclcStage3Papers.entities,
@@ -125,7 +129,7 @@ const RECORDS = [
   urothelialTreatmentPapers.entities,
 ];
 
-export const EVIDENCE_PAPER_FILES = 58;
+export const EVIDENCE_PAPER_FILES = 60;
 
 /** Added to a search document's tags; one word that no question contains. */
 export const EVIDENCE_PAPER_TAG = "slicepaper";

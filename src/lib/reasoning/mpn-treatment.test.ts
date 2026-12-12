@@ -83,4 +83,34 @@ describe("Myelofibrosis and polycythaemia vera", () => {
     expect(pair(afterHydroxyurea, "ruxolitinib-polycythaemia", "best-available-after-hydroxyurea")?.relation).toBe("head-to-head");
     expect(option(afterHydroxyurea, "haematocrit-below-45")?.eligibility).toBe("applies");
   });
+
+  it("keeps randomised first-line fedratinib apart from the single-group study after ruxolitinib", () => {
+    expect(option(naive, "fedratinib-first-line")?.eligibility).toBe("applies");
+    expect(option(naive, "fedratinib")?.eligibility).toBe("ineligible");
+    expect(option(anaemicExposed, "fedratinib")?.eligibility).toBe("applies");
+    expect(option(anaemicExposed, "fedratinib-first-line")?.eligibility).toBe("ineligible");
+    const claimsOf = (id: string) => {
+      const o = model.options.find(x => x.id === "mpn-" + id)!;
+      return [...o.argumentsFor, ...o.argumentsAgainst].map(a => a.claim);
+    };
+    expect(claimsOf("fedratinib-first-line").filter(c => c.startsWith("mpn-jakarta2-"))).toEqual([]);
+    expect(claimsOf("fedratinib").filter(c => c.startsWith("mpn-jakarta-"))).toEqual([]);
+    for (const id of ["mpn-d-jakarta2-single-arm", "mpn-d-jakarta2-single-arm-symptoms"]) {
+      expect(mpnTreatment.defeaters.find(d => d.id === id)?.status, id).toBe("open");
+    }
+  });
+
+  it("compares momelotinib with ruxolitinib as a first JAK inhibitor, with the symptom result against momelotinib", () => {
+    const anaemicNaive: Situation = { ...naive, mfAnaemia: ["anaemic"] };
+    expect(pair(anaemicNaive, "momelotinib", "ruxolitinib-myelofibrosis")?.relation).toBe("head-to-head");
+    const momelotinib = model.options.find(o => o.id === "mpn-momelotinib")!;
+    expect(momelotinib.argumentsAgainst.map(a => a.claim)).toContain("mpn-simplify1-symptoms");
+    expect(momelotinib.argumentsFor.map(a => a.claim)).toContain("mpn-simplify1-transfusion");
+  });
+
+  it("carries the infection and skin warnings on myelofibrosis ruxolitinib, and the low-risk limit on PV medicines", () => {
+    const against = (id: string) => model.options.find(o => o.id === "mpn-" + id)!.argumentsAgainst.map(a => a.claim);
+    expect(against("ruxolitinib-myelofibrosis")).toEqual(expect.arrayContaining(["mpn-comfort1-zoster", "mpn-rux-skin-cancer"]));
+    for (const id of ["ropeginterferon", "hydroxyurea"]) expect(against(id), id).toContain("mpn-eln-low-risk");
+  });
 });

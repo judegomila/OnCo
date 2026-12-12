@@ -90,6 +90,8 @@ export const decisions: DecisionModelInput[] = [
       {
         id: "gyn-cervical-pembrolizumab", label: "Pembrolizumab with paclitaxel and platinum, with or without bevacizumab, for PD-L1 positive disease",
         appliesTo: positive, intervention: arms.k826.intervention,
+        // KEYNOTE-826 (ClinicalTrials.gov NCT03635567, pembrolizumab arm). Paclitaxel is already named.
+        coAdministered: [["cisplatin"], ["carboplatin"], ["cisplatin", "bevacizumab"], ["carboplatin", "bevacizumab"]],
         argumentsFor: [reason("k826-positive-os", "Longer survival with a positive test."), reason("k826-os", "Survival also improved in the full trial."), reason("k826-positive-pfs", "Longer time without progression."),
           reason("k826-with-bev-os", "Exploratory evidence with bevacizumab."), reason("k826-without-bev-os", "Exploratory evidence without bevacizumab.")],
         argumentsAgainst: [reason("k826-safety", "More severe adverse events in the full trial.")],

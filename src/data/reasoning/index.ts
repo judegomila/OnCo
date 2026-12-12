@@ -26,8 +26,10 @@ import { pleuralMesothelioma } from "./pleural-mesothelioma";
 import { allTreatment } from "./all-treatment";
 import { gistTreatment } from "./gist-treatment";
 import { mpnTreatment } from "./mpn-treatment";
+import { cmlTreatment } from "./cml-treatment";
 import { softTissueSarcoma } from "./soft-tissue-sarcoma";
 import { cutaneousSccMerkel } from "./cutaneous-scc-merkel";
+import { nasopharyngealCarcinoma } from "./nasopharyngeal-carcinoma";
 import { cllTreatment } from "./cll-treatment";
 import { amlMdsTreatment } from "./aml-mds-treatment";
 import { metastaticHer2 } from "./metastatic-her2";
@@ -119,6 +121,8 @@ const rawSlices = [
   ["mpn-treatment", mpnTreatment],
   ["soft-tissue-sarcoma", softTissueSarcoma],
   ["cutaneous-scc-merkel", cutaneousSccMerkel],
+  ["cml-treatment", cmlTreatment],
+  ["nasopharyngeal-carcinoma", nasopharyngealCarcinoma],
 ] as const;
 
 /**

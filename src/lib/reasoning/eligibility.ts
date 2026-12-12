@@ -23,6 +23,15 @@ function disjointValues(values: string | readonly string[] | undefined, allowed:
  * stage or numerical grade fits. Kept dependency-free here so the browser eligibility bundle stays isolated.
  */
 export function excludesSubtype(branch: SubtypeBranch, cancer: string, parents?: ReadonlyMap<string, string>): boolean {
+  if (branch.cancer === "gist") {
+    const { gistGenotype, gistSetting } = branch as SituationLite;
+    if (cancer === "gist-pdgfra-d842v") return disjointValues(gistGenotype, ["pdgfra-d842v"]);
+    if (cancer === "gist-kit-exon-11") return disjointValues(gistGenotype, ["kit-exon-11"]);
+    // Resistance implies prior imatinib, but does not identify the primary mutation.
+    if (cancer === "gist-imatinib-resistant") {
+      return disjointValues(gistSetting, ["after-imatinib", "after-imatinib-sunitinib", "after-imatinib-sunitinib-regorafenib"]);
+    }
+  }
   if (branch.cancer === "all-leukemia") {
     if (cancer === "all-infant") return disjointValues(branch.allAge, ["under-1"]);
     if (cancer === "all-paediatric-standard-risk") {
@@ -106,9 +115,11 @@ const dimensions = [
   "allSetting", "allLineage", "allPhStatus", "allMrd", "allAge",
   "cyp2d6Comedication", "pregnancyStatus", "primaryReceptorStatus", "metastaticReceptorStatus",
   "gistGenotype", "gistSetting", "gistResistance",
+  "cmlSetting", "cmlMutation", "cmlTfrHistory", "cmlMonitoring",
   "stsHistology", "stsSetting", "stsHla", "stsMageA4", "stsPriorBackbone", "stsAngiogenesisInhibitor",
   "mfRisk", "mfPlatelets", "mfAnaemia", "mfPriorJak", "pvRisk", "pvHydroxyurea", "pvSpleen", "pvPhlebotomy",
   "csccSetting", "mccSetting", "mccPriorSystemic",
+  "npcSetting", "npcRiskGroup", "npcPriorSystemic", "npcPriorPd1",
 ];
 
 /** Exhaustive quantity dimensions whose full-domain restriction equals leaving the dimension open. */

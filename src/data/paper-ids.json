@@ -24118,6 +24118,144 @@
       "year": 2026,
       "journal": "J Clin Oncol",
       "doi": "10.1200/jco-26-02166"
+    },
+    "26837842": {
+      "title": "Long-term benefits and risks of frontline nilotinib vs imatinib for chronic myeloid leukemia in chronic phase: 5-year update of the randomized ENESTnd trial",
+      "year": 2016,
+      "journal": "Leukemia",
+      "doi": "10.1038/leu.2016.5"
+    },
+    "27217448": {
+      "title": "Final 5-Year Study Results of DASISION: The Dasatinib Versus Imatinib Study in Treatment-Naïve Chronic Myeloid Leukemia Patients Trial",
+      "year": 2016,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.2015.64.8899"
+    },
+    "28095277": {
+      "title": "Long-Term Follow-Up of the French Stop Imatinib (STIM1) Study in Patients With Chronic Myeloid Leukemia",
+      "year": 2017,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.2016.68.2914"
+    },
+    "28273028": {
+      "title": "Long-Term Outcomes of Imatinib Treatment for Chronic Myeloid Leukemia",
+      "year": 2017,
+      "journal": "N Engl J Med",
+      "doi": "10.1056/nejmoa1609324"
+    },
+    "28930494": {
+      "title": "SIMPLIFY-1: A Phase III Randomized Trial of Momelotinib Versus Ruxolitinib in Janus Kinase Inhibitor-Naïve Patients With Myelofibrosis",
+      "year": 2017,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.2017.73.4418"
+    },
+    "29567798": {
+      "title": "Ponatinib efficacy and safety in Philadelphia chromosome-positive leukemia: final 5-year results of the phase 2 PACE trial",
+      "year": 2018,
+      "journal": "Blood",
+      "doi": "10.1182/blood-2016-09-739086"
+    },
+    "29735299": {
+      "title": "Discontinuation of tyrosine kinase inhibitor therapy in chronic myeloid leukaemia (EURO-SKI): a prespecified interim analysis of a prospective, multicentre, non-randomised, trial",
+      "year": 2018,
+      "journal": "Lancet Oncol",
+      "doi": "10.1016/s1470-2045(18)30192-x"
+    },
+    "33414482": {
+      "title": "Long-term outcomes with frontline nilotinib versus imatinib in newly diagnosed chronic myeloid leukemia in chronic phase: ENESTnd 10-year analysis",
+      "year": 2021,
+      "journal": "Leukemia",
+      "doi": "10.1038/s41375-020-01111-2"
+    },
+    "33492986": {
+      "title": "Efficacy, Safety, and Correlative Biomarkers of Toripalimab in Previously Treated Recurrent or Metastatic Nasopharyngeal Carcinoma: A Phase II Clinical Trial (POLARIS-02)",
+      "year": 2021,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.20.02712"
+    },
+    "34379443": {
+      "title": "Gemcitabine Plus Cisplatin Versus Fluorouracil Plus Cisplatin as First-Line Therapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Final Overall Survival Analysis of GEM20110714 Phase III Study",
+      "year": 2021,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.21.00396"
+    },
+    "34407542": {
+      "title": "A phase 3, open-label, randomized study of asciminib, a STAMP inhibitor, vs bosutinib in CML after 2 or more prior TKIs",
+      "year": 2021,
+      "journal": "Blood",
+      "doi": "10.1182/blood.2020009984"
+    },
+    "34407543": {
+      "title": "Ponatinib dose-ranging study in chronic-phase chronic myeloid leukemia: a randomized, open-label phase 2 clinical trial",
+      "year": 2021,
+      "journal": "Blood",
+      "doi": "10.1182/blood.2021012082"
+    },
+    "35643868": {
+      "title": "Bosutinib versus imatinib for newly diagnosed chronic phase chronic myeloid leukemia: final results from the BFORE trial",
+      "year": 2022,
+      "journal": "Leukemia",
+      "doi": "10.1038/s41375-022-01589-y"
+    },
+    "35709465": {
+      "title": "Final Overall Survival Analysis of Gemcitabine and Cisplatin Induction Chemotherapy in Nasopharyngeal Carcinoma: A Multicenter, Randomized Phase III Trial",
+      "year": 2022,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.22.00327"
+    },
+    "36535566": {
+      "title": "Pembrolizumab monotherapy versus chemotherapy in platinum-pretreated, recurrent or metastatic nasopharyngeal cancer (KEYNOTE-122): an open-label, randomized, phase III trial",
+      "year": 2023,
+      "journal": "Ann Oncol",
+      "doi": "10.1016/j.annonc.2022.12.007"
+    },
+    "36717654": {
+      "title": "Asciminib vs bosutinib in chronic-phase chronic myeloid leukemia previously treated with at least two tyrosine kinase inhibitors: longer-term follow-up of ASCEMBL",
+      "year": 2023,
+      "journal": "Leukemia",
+      "doi": "10.1038/s41375-023-01829-9"
+    },
+    "37207654": {
+      "title": "Tislelizumab plus chemotherapy as first-line treatment for recurrent or metastatic nasopharyngeal cancer: A multicenter phase 3 trial (RATIONALE-309)",
+      "year": 2023,
+      "journal": "Cancer Cell",
+      "doi": "10.1016/j.ccell.2023.04.014"
+    },
+    "38471049": {
+      "title": "European Stop Tyrosine Kinase Inhibitor Trial (EURO-SKI) in Chronic Myeloid Leukemia: Final Analysis and Novel Prognostic Factors for Treatment-Free Remission",
+      "year": 2024,
+      "journal": "J Clin Oncol",
+      "doi": "10.1200/jco.23.01647"
+    },
+    "38755421": {
+      "title": "Asciminib monotherapy in patients with chronic-phase chronic myeloid leukemia with the T315I mutation after ≥1 prior tyrosine kinase inhibitor: 2-year follow-up results",
+      "year": 2024,
+      "journal": "Leukemia",
+      "doi": "10.1038/s41375-024-02278-8"
+    },
+    "38820078": {
+      "title": "Asciminib in Newly Diagnosed Chronic Myeloid Leukemia",
+      "year": 2024,
+      "journal": "N Engl J Med",
+      "doi": "10.1056/nejmoa2400858"
+    },
+    "40079940": {
+      "title": "Adjuvant PD-1 Blockade With Camrelizumab for Nasopharyngeal Carcinoma: The DIPPER Randomized Clinical Trial",
+      "year": 2025,
+      "journal": "JAMA",
+      "doi": "10.1001/jama.2025.1132"
+    },
+    "41609753": {
+      "title": "Five-Year Outcome of Camrelizumab Plus Chemotherapy in Recurrent or Metastatic Nasopharyngeal Carcinoma: A Secondary Analysis of the CAPTAIN-1st Randomized Clinical Trial",
+      "year": 2026,
+      "journal": "JAMA Oncol",
+      "doi": "10.1001/jamaoncol.2025.6245"
+    },
+    "41746630": {
+      "title": "First-Line Tislelizumab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Cancer: Three-Year Follow-Up of the Phase 3 RATIONALE-309 Randomized Clinical Trial",
+      "year": 2026,
+      "journal": "JAMA Oncol",
+      "doi": "10.1001/jamaoncol.2026.0020"
     }
   },
   "dois": {

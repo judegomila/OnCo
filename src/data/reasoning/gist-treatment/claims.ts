@@ -25,6 +25,18 @@ function claim(key: string, statement: string, inference: Line["inference"] = "r
 }
 
 const safety = (key: string, statement: string) => claim(key, statement, "rate-description");
+// The review describes boxed warnings across indications. Its rates are not GIST trial estimates.
+function liverWarning(drug: string, situation: ClaimInput["situation"], section: string, text: string): ClaimInput {
+  return {
+    id: id(drug + "-hepatotoxicity"), kind: "safety", situation, intervention: [drug], outcome: { endpoint: "adverse-event" },
+    statement: `The boxed warning for ${drug} concerns serious liver injury. Liver tests are recommended before and during treatment.`,
+    evidence: [{ direction: "supports", inference: "regulatory", quote: {
+      label: "Viganò et al., safety review across cancers, " + section + " (PMID 36980652)",
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046041/", checkedOn: "2026-12-12", text,
+    } }],
+  };
+}
+
 const geis = "https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/";
 function practice(key: string, situation: ClaimInput["situation"], statement: string, text: string): ClaimInput {
   return {
@@ -74,6 +86,14 @@ export const claims: ClaimInput[] = [
       text: "Avapritinib 300 mg daily is the only effective treatment available for PDGFRA D842V-mutant GIST and it should be introduced, if possible, as the first line (III,A).",
     } }],
   },
+  {
+    id: id("d842v-any-line"), kind: "practice", situation: s.advancedD842v, intervention: ["avapritinib"],
+    statement: "SEOM-GEIS recommends avapritinib for advanced PDGFRA D842V disease regardless of prior treatment.",
+    evidence: [{ direction: "supports", inference: "guideline", quote: {
+      label: "SEOM-GEIS guideline, metastatic disease", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425520/", checkedOn: "2026-12-12",
+      text: "Avapritinib 300 mg daily is recommended for the treatment of GIST patients with the PDGFRA D842V, regardless the line of treatment (III, A).",
+    } }],
+  },
   claim("navigator-response", "At longer follow-up in NAVIGATOR, 51 of 56 people with PDGFRA D842V had an objective response to avapritinib.", "single-arm"),
   claim("navigator-pfs", "Median progression-free survival on avapritinib was 34 months in the mutation-selected group.", "single-arm"),
   claim("navigator-os", "Median overall survival had yet to be reached.", "single-arm",
@@ -90,9 +110,12 @@ export const claims: ClaimInput[] = [
     "randomized-comparison", undefined, "sunitinib-median"),
   claim("sunitinib-pfs", "Sunitinib also improved progression-free survival compared with placebo."),
   claim("sunitinib-fatigue", "Severe treatment-related fatigue affected 10% of people assigned to and treated with sunitinib.", "single-arm"),
+  liverWarning("sunitinib", s.second, "2.53. Sunitinib",
+    "In large clinical trials, ALT elevation was common, occurring in 39–61% of patients (G3/4: 2–5%), and in clinical trials and post-marketing experiences, the treatment has been associated with liver failure or death (0.3%). Therefore, this drug has a warning box for hepatotoxicity; monitoring LITs is recommended before initiation, during each cycle of treatment, and as clinically indicated."),
   claim("sunitinib-os", "With crossover, overall survival by original assignment did not differ significantly.", "randomized-comparison", imprecise),
   claim("intrigue-pfs", "In the overall INTRIGUE population, median progression-free survival was 8.0 months with ripretinib and 8.3 months with sunitinib. Superiority was not shown.", "randomized-comparison", imprecise),
   claim("intrigue-eleven", "The primary KIT exon 11 comparison also failed to show longer progression-free survival with ripretinib.", "randomized-subgroup", imprecise),
+  claim("intrigue-exon9", "In the primary KIT exon 9 subgroup, median progression-free survival was 13.8 months with sunitinib and 5.5 months with ripretinib.", "randomized-subgroup", subgroup),
   safety("intrigue-ae", "At longer follow-up, severe treatment-emergent events occurred in 43% on ripretinib and 67% on sunitinib."),
   claim("intrigue-os", "The final overall survival analysis left a difference between ripretinib and sunitinib uncertain.", "randomized-comparison", imprecise),
   claim("intrigue-interaction", "An exploratory blood analysis found that the effect on progression varied by mutation pattern.", "randomized-comparison", exploratory),
@@ -103,6 +126,8 @@ export const claims: ClaimInput[] = [
   claim("grid-pfs", "After imatinib and sunitinib, regorafenib improved progression-free survival over placebo."),
   claim("grid-os", "The interim survival analysis did not establish an overall survival difference.", "randomized-comparison", { ...interim, ...imprecise }),
   safety("grid-ae", "Severe drug-related events occurred more often with regorafenib than with placebo."),
+  liverWarning("regorafenib", s.third, "2.47. Regorafenib",
+    "Severe and sometimes fatal hepatotoxicity events have been observed in clinical trials; therefore, this drug has a warning box for hepatotoxicity and recommends monitoring LITs before initiation of treatment and at least every two weeks during the first two months of treatment, or more frequently as clinically indicated."),
   claim("invictus-pfs", "After at least three kinase inhibitors, ripretinib prolonged progression-free survival compared with placebo."),
   claim("invictus-os", "Overall survival numerically favoured ripretinib at the primary analysis. The trial could not formally test that difference."),
   safety("invictus-ae", "Both groups reported serious treatment-related events."),

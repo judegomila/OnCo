@@ -547,6 +547,13 @@ export const DIMENSIONS = {
   gistSetting: ["resected-high-risk", "after-three-adjuvant-years", "advanced-first-line", "after-imatinib", "after-imatinib-sunitinib", "after-imatinib-sunitinib-regorafenib"],
   // Additional resistance mutations detected in circulating tumour DNA after imatinib.
   gistResistance: ["exon-17-18-only", "exon-13-14-only", "other-or-mixed"],
+  // Chronic phase is a corpus subtype. These are decision points, not stages.
+  cmlSetting: ["newly-diagnosed", "resistant-or-intolerant-after-one", "resistant-or-intolerant-after-multiple", "considering-discontinuation"],
+  cmlMutation: ["t315i", "v299l", "neither"],
+  // EURO-SKI required ≥3 years without TKI failure and ≥1 year of confirmed deep response.
+  // The overlapping STIM1 group also had ≥2 years of undetectable disease on imatinib.
+  cmlTfrHistory: ["euro-ski", "euro-ski-and-stim1", "insufficient"],
+  cmlMonitoring: ["available", "unavailable"],
   // Adult soft-tissue sarcoma. Record high-grade myxoid disease separately for the preoperative trial.
   // A generic HLA-A*02 result does not establish an eligible allele. Omit untested markers.
   stsHistology: ["leiomyosarcoma", "liposarcoma", "high-grade-myxoid-liposarcoma", "synovial-sarcoma", "undifferentiated-pleomorphic-sarcoma", "malignant-peripheral-nerve-sheath-tumour"],
@@ -574,6 +581,15 @@ export const DIMENSIONS = {
   mccSetting: ["completely-resected", "recurrent-locally-advanced", "metastatic"],
   /** Systemic therapy already given for advanced Merkel cell carcinoma. */
   mccPriorSystemic: ["none", "chemotherapy"],
+  // Nasopharyngeal carcinoma (src/data/reasoning/nasopharyngeal-carcinoma).
+  /** Where nasopharyngeal carcinoma stands: before curative treatment, after it with a year of more to decide, or recurrent or metastatic. */
+  npcSetting: ["locoregionally-advanced-untreated", "after-induction-chemoradiotherapy", "recurrent-or-metastatic", "other"],
+  /** The tumour and node groups the trials drew: N2-3 or T4N1 (CONTINUUM, DIPPER), and T3N1, which GEM2012 also enrolled. */
+  npcRiskGroup: ["n2-3-or-t4n1", "t3n1", "other"],
+  /** Systemic therapy already given for recurrent or metastatic disease, not as part of curative treatment. */
+  npcPriorSystemic: ["none", "platinum"],
+  /** Whether a PD-1 or PD-L1 antibody has been given at any stage. */
+  npcPriorPd1: ["none", "given"],
 } as const;
 
 export type Dimension = keyof typeof DIMENSIONS;
@@ -903,6 +919,10 @@ export const DIMENSION_META: { readonly [D in Dimension]: DimensionMeta } = {
   gistGenotype: { cancers: ["gist"] },
   gistSetting: { cancers: ["gist"] },
   gistResistance: { cancers: ["gist"] },
+  cmlSetting: { cancers: ["cml"] },
+  cmlMutation: { cancers: ["cml"] },
+  cmlTfrHistory: { cancers: ["cml"] },
+  cmlMonitoring: { cancers: ["cml"] },
   stsHistology: { cancers: ["sarcoma"] },
   stsSetting: { cancers: ["sarcoma"] },
   stsHla: { cancers: ["sarcoma"] },
@@ -920,6 +940,10 @@ export const DIMENSION_META: { readonly [D in Dimension]: DimensionMeta } = {
   csccSetting: { cancers: ["cutaneous-scc"] },
   mccSetting: { cancers: ["merkel-cell-carcinoma"] },
   mccPriorSystemic: { cancers: ["merkel-cell-carcinoma"] },
+  npcSetting: { cancers: ["nasopharyngeal"] },
+  npcRiskGroup: { cancers: ["nasopharyngeal"] },
+  npcPriorSystemic: { cancers: ["nasopharyngeal"] },
+  npcPriorPd1: { cancers: ["nasopharyngeal"] },
 };
 
 /** Whether a dimension may describe people with this cancer: the cancer or one of its ancestors is in its scope. */

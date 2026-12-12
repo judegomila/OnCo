@@ -164,6 +164,35 @@
         "section": "abstract",
         "text": "Patients randomized to ruxolitinib had a median spleen response duration of 168.3 weeks and prolonged median overall survival versus placebo (ruxolitinib group, not reached; placebo group, 200 weeks; HR, 0.69; 95% CI, 0.50-0.96; P = 0.025) despite the crossover to ruxolitinib."
       }
+    },
+    {
+      "id": "mpn-comfort1-zoster-5y",
+      "cohort": "mpn-comfort-1-itt",
+      "kind": "incidence-rate",
+      "endpoint": "Herpes zoster, all grades, per 100 patient-years of exposure",
+      "population": "Intermediate-2 or high-risk myelofibrosis, no earlier JAK inhibitor",
+      "groupBasis": "assigned-treatment",
+      "perPersonYears": 100,
+      "groups": [
+        {
+          "group": "Ruxolitinib randomized",
+          "rate": 3.5,
+          "events": 16,
+          "personYears": 452.5
+        },
+        {
+          "group": "Placebo",
+          "rate": 1.0,
+          "events": 1,
+          "personYears": 104.1
+        }
+      ],
+      "endpointType": "safety",
+      "source": {
+        "section": "full-text",
+        "location": "Table 3",
+        "text": "Event, n/PYE (rate per 100 PYE)\nHerpes zoster | 16/452.5 (3.5) | 0 | 14/241.2 (5.8) | 1/242.2 (0.4) | 1/104.1 (1.0) | 0"
+      }
     }
   ],
   "22375970": [
@@ -800,6 +829,25 @@
       "source": {
         "section": "abstract",
         "text": "Symptom response rates at week 24 were 33 of 91 (36% [95% CI, 26%-46%]), 31 of 91 (34% [95% CI, 24%-44%]), and 6 of 85 (7% [95% CI, 2%-13%]) in the fedratinib 400-mg, 500-mg, and placebo groups, respectively (P < .001)."
+      }
+    },
+    {
+      "id": "mpn-jakarta-encephalopathy",
+      "cohort": "mpn-jakarta-itt",
+      "kind": "event-count",
+      "endpoint": "Encephalopathy",
+      "population": "Intermediate-2 or high-risk myelofibrosis, no earlier JAK2 inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "single-group",
+      "groups": [
+        {
+          "group": "Fedratinib 500 mg",
+          "events": 4
+        }
+      ],
+      "endpointType": "safety",
+      "source": {
+        "section": "abstract",
+        "text": "Encephalopathy was reported in 4 women who received fedratinib 500 mg/d. A diagnosis of Wernicke encephalopathy was supported by magnetic resonance imaging in 3 cases and suspected clinically in 1 case."
       }
     }
   ],
@@ -1645,6 +1693,206 @@
       "source": {
         "section": "abstract",
         "text": "and was superior in maintaining hematocrit <45% (n = 92 [63%] v n = 21 [14%]; P < .0001)."
+      }
+    }
+  ],
+  "28930494": [
+    {
+      "id": "mpn-simplify1-svr35-24w",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Spleen volume reduction of at least 35% at week 24",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 26.5
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 29.0
+        }
+      ],
+      "endpointType": "surrogate",
+      "analysis": "primary",
+      "analysisSet": "intention-to-treat",
+      "hypothesisTest": {
+        "pValue": 0.011,
+        "relation": "equal",
+        "testType": "non-inferiority"
+      },
+      "context": {
+        "text": "The primary end point was a reduction of ≥ 35% in spleen volume from baseline at week 24 (spleen response rate, SRR24), as assessed by MRI or CT scan and evaluated by a blinded central reader."
+      },
+      "source": {
+        "section": "full-text",
+        "text": "Spleen volume was reduced ≥ 35% from baseline in 26.5% (57 of 215) of patients who received momelotinib and 29.0% (63 of 217) of patients who received ruxolitinib, with a noninferiority proportion difference of 0.09 (95% CI, 0.02 to 0.16). Because the lower bound of the two-sided 95% CI was > 0, momelotinib met the primary end point of noninferiority to ruxolitinib (P = .011)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-tss50-24w",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "At least 50% reduction in total symptom score at week 24",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 28.4
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 42.2
+        }
+      ],
+      "endpointType": "patient-reported",
+      "analysis": "secondary",
+      "hypothesisTest": {
+        "pValue": 0.98,
+        "relation": "equal",
+        "testType": "non-inferiority"
+      },
+      "source": {
+        "section": "full-text",
+        "text": "Fewer patients who received momelotinib (28.4%, 60 patients) had a reduction in TSS of ≥ 50% from baseline compared with those who received ruxolitinib (42.2%, 89 patients), indicating less symptomatic improvement in patients who received momelotinib (Fig 2A). The noninferiority proportion difference was 0.00 (95% CI, −0.08 to 0.08); because the lower bound of the two-sided 95% CI was not > 0, noninferiority of momelotinib to ruxolitinib was not met (P = .98)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-transfusion-independence-24w",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Red cell transfusion independence at week 24",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 66.5
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 49.3
+        }
+      ],
+      "endpointType": "clinical",
+      "analysis": "secondary",
+      "analysisSet": "intention-to-treat",
+      "hypothesisTest": {
+        "pValue": 0.001,
+        "relation": "less-than"
+      },
+      "source": {
+        "section": "full-text",
+        "text": "More patients who received momelotinib were transfusion independent at week 24 (66.5%) compared with the ruxolitinib group (49.3%; nominal P < .001; Fig 3A)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-anaemia-grade3",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Grade 3 or 4 anaemia",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 5.6
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 23.1
+        }
+      ],
+      "endpointType": "safety",
+      "adverseEventGrade": {
+        "minimum": 3,
+        "maximum": 4
+      },
+      "source": {
+        "section": "full-text",
+        "text": "the most commonly reported grade 3 or 4 AEs with momelotinib were thrombocytopenia (7.0%), anemia (5.6%%), and diarrhea, hypertension, and neutropenia (2.8% each). The most commonly reported grade 3 or 4 AEs with ruxolitinib were anemia (23.1%), neutropenia and thrombocytopenia (4.6% each), and hypertension (4.2%)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-thrombocytopenia-grade3",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Grade 3 or 4 thrombocytopenia",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 7.0
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 4.6
+        }
+      ],
+      "endpointType": "safety",
+      "adverseEventGrade": {
+        "minimum": 3,
+        "maximum": 4
+      },
+      "source": {
+        "section": "full-text",
+        "text": "the most commonly reported grade 3 or 4 AEs with momelotinib were thrombocytopenia (7.0%), anemia (5.6%%), and diarrhea, hypertension, and neutropenia (2.8% each). The most commonly reported grade 3 or 4 AEs with ruxolitinib were anemia (23.1%), neutropenia and thrombocytopenia (4.6% each), and hypertension (4.2%)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-neuropathy-24w",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Treatment-emergent peripheral neuropathy",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 10.3
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 4.6
+        }
+      ],
+      "endpointType": "safety",
+      "source": {
+        "section": "full-text",
+        "text": "Peripheral neuropathy was reported in both groups (momelotinib, 22 patients [10.3%], 28 events; ruxolitinib, 10 patients [4.6%], 11 events)."
+      }
+    },
+    {
+      "id": "mpn-simplify1-ae-discontinuation",
+      "cohort": "mpn-simplify-1-itt",
+      "kind": "reported-percentage",
+      "endpoint": "Discontinuation of study drug because of adverse events",
+      "population": "Intermediate-2, high-risk or symptomatic intermediate-1 myelofibrosis, no earlier JAK inhibitor, platelets of 50 x 10^9 per litre or more",
+      "groupBasis": "assigned-treatment",
+      "assessment": "week 24",
+      "groups": [
+        {
+          "group": "Momelotinib",
+          "percent": 13.1
+        },
+        {
+          "group": "Ruxolitinib",
+          "percent": 5.6
+        }
+      ],
+      "endpointType": "safety",
+      "source": {
+        "section": "full-text",
+        "text": "AEs that lead to discontinuation of active study drug were reported for 13.1% of patients who received momelotinib and 5.6% of patients who received ruxolitinib."
       }
     }
   ]

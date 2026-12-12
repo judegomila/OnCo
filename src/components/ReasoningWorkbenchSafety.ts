@@ -17,7 +17,7 @@ import { evaluateEligibilityLite, unreadDimensionsLite } from "@/lib/reasoning/e
 export type SafetySeverityLite = "contraindicated" | "hold" | "warning";
 export type SafetyGateLiteId =
   | "checkpoint-ineligible" | "cisplatin-renal" | "capecitabine-renal" | "pemetrexed-renal" | "cardiac-lvef" | "neuropathy" | "ild-deruxtecan"
-  | "ild-checkpoint" | "ild-labelled";
+  | "ild-checkpoint" | "ild-labelled" | "cardiac-lvef-labelled";
 
 /** patient-safety.ts `REGIMEN_COMPONENTS`. */
 export const REGIMEN_COMPONENTS_LITE: { readonly [regimen: string]: readonly string[] } = {
@@ -44,11 +44,12 @@ export const STRATEGY_COMPONENTS_LITE: { readonly [strategy: string]: readonly s
   "four-cycles-abvd": ["doxorubicin", "bleomycin", "vinblastine", "dacarbazine"],
 };
 
-/** patient-safety.ts `CHECKPOINT_INHIBITORS`, `ANTHRACYCLINES`, `HER2_DIRECTED`, `NEUROTOXIC`, `ILD_HIGH_RISK_ADCS`, `ILD_LABELLED`. */
+/** patient-safety.ts `CHECKPOINT_INHIBITORS`, `ANTHRACYCLINES`, `HER2_DIRECTED`, `LVEF_LABELLED`, `NEUROTOXIC`, `ILD_HIGH_RISK_ADCS`, `ILD_LABELLED`. */
 export const DRUG_LISTS_LITE = {
-  checkpoint: ["pembrolizumab", "nivolumab", "atezolizumab", "durvalumab", "avelumab", "cemiplimab", "dostarlimab", "ipilimumab", "tremelimumab", "relatlimab", "tislelizumab", "sugemalimab", "retifanlimab"],
+  checkpoint: ["pembrolizumab", "nivolumab", "atezolizumab", "durvalumab", "avelumab", "cemiplimab", "dostarlimab", "ipilimumab", "tremelimumab", "relatlimab", "tislelizumab", "sugemalimab", "retifanlimab", "camrelizumab", "toripalimab", "sintilimab"],
   anthracyclines: ["doxorubicin", "epirubicin", "daunorubicin", "idarubicin"],
   her2Directed: ["trastuzumab", "pertuzumab", "trastuzumab-emtansine", "trastuzumab-deruxtecan", "zanidatamab"],
+  lvefLabelled: ["trametinib", "ripretinib"],
   neurotoxic: ["oxaliplatin", "paclitaxel", "nab-paclitaxel", "docetaxel", "enfortumab-vedotin", "bortezomib", "cisplatin", "vincristine", "brentuximab-vedotin", "polatuzumab-vedotin"],
   ildAdcs: ["trastuzumab-deruxtecan", "datopotamab-deruxtecan"],
   ildLabelled: ["osimertinib", "gefitinib", "erlotinib", "afatinib", "lazertinib", "palbociclib", "ribociclib", "abemaciclib", "alpelisib", "gemcitabine"],
@@ -102,6 +103,10 @@ export const SAFETY_GATES_LITE: readonly GateLite[] = [
   {
     id: "cardiac-lvef", dimension: "cardiacFunction", when: ["lvef-reduced"], match: hit([...DRUG_LISTS_LITE.anthracyclines, ...DRUG_LISTS_LITE.her2Directed], "hold"),
     basis: "Anthracyclines and HER2-directed drugs can reduce the left ventricular ejection fraction. With the fraction already reduced, they are not started without a cardiac review.",
+  },
+  {
+    id: "cardiac-lvef-labelled", dimension: "cardiacFunction", when: ["lvef-reduced"], match: hit(DRUG_LISTS_LITE.lvefLabelled, "warning"),
+    basis: "The trametinib and ripretinib labels ask for the ejection fraction before the first dose and withhold or stop the drug when it falls (Mekinist: \"Assess LVEF by echocardiogram or multigated acquisition (MUGA) scan before initiation of MEKINIST as a single agent or with dabrafenib\"; Qinlock: \"Assess ejection fraction by echocardiogram or MUGA scan prior to initiating QINLOCK\"; DailyMed, read 2026-12-12). Neither sets a starting threshold. With the fraction already reduced, the board flags it for a cardiac review before starting.",
   },
   {
     id: "neuropathy", dimension: "baselineNeuropathy", when: ["grade-2-or-higher"], match: hit(DRUG_LISTS_LITE.neurotoxic, "warning"),

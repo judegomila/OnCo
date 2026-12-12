@@ -105,7 +105,7 @@ export function safetyRegimens(o: Pick<DecisionOption, "intervention" | "coAdmin
 }
 
 /** PD-1 and PD-L1 antibodies outside `DRUG_CLASSES`: tislelizumab (anti-PD-1, Tevimbra) and sugemalimab (anti-PD-L1, Cejemly). */
-const OTHER_PD1_PDL1: readonly string[] = ["dostarlimab", "cemiplimab", "tislelizumab", "sugemalimab", "retifanlimab"];
+const OTHER_PD1_PDL1: readonly string[] = ["dostarlimab", "cemiplimab", "tislelizumab", "sugemalimab", "retifanlimab", "camrelizumab", "toripalimab", "sintilimab"];
 
 /** PD-1, PD-L1, CTLA-4 and LAG-3 antibodies. */
 export const CHECKPOINT_INHIBITORS: readonly string[] = [...new Set([
@@ -116,6 +116,12 @@ export const CHECKPOINT_INHIBITORS: readonly string[] = [...new Set([
 export const ANTHRACYCLINES: readonly string[] = ["doxorubicin", "epirubicin", "daunorubicin", "idarubicin"];
 /** HER2-directed drugs; each label asks for the ejection fraction before the first dose. Zanidatamab: Ziihera, section 5.3. */
 export const HER2_DIRECTED: readonly string[] = ["trastuzumab", "pertuzumab", "trastuzumab-emtansine", "trastuzumab-deruxtecan", "zanidatamab"];
+/**
+ * Targeted drugs whose US label asks for the ejection fraction before the first dose and withholds or stops the drug
+ * when it falls, without setting a starting threshold: trametinib (Mekinist) and ripretinib (Qinlock).
+ */
+export const LVEF_LABELLED: readonly string[] = ["trametinib", "ripretinib"];
+export const LVEF_LABELLED_BASIS = "The trametinib and ripretinib labels ask for the ejection fraction before the first dose and withhold or stop the drug when it falls (Mekinist: \"Assess LVEF by echocardiogram or multigated acquisition (MUGA) scan before initiation of MEKINIST as a single agent or with dabrafenib\"; Qinlock: \"Assess ejection fraction by echocardiogram or MUGA scan prior to initiating QINLOCK\"; DailyMed, read 2026-12-12). Neither sets a starting threshold. With the fraction already reduced, the board flags it for a cardiac review before starting.";
 export const NEUROTOXIC: readonly string[] = [
   "oxaliplatin", "paclitaxel", "nab-paclitaxel", "docetaxel", "enfortumab-vedotin", "bortezomib", "cisplatin", "vincristine", "brentuximab-vedotin",
   "polatuzumab-vedotin",
@@ -147,6 +153,16 @@ export const CYTOTOXIC: readonly string[] = [
  * DPD (DailyMed, read 2026-12-11), so a DPD-deficient patient is not thereby barred from it.
  */
 export const FLUOROPYRIMIDINES: readonly string[] = ["fluorouracil", "capecitabine", "tegafur", "tegafur-uracil", "s-1"];
+/**
+ * Options whose drug is applied to the skin rather than given into the body, by option id, with the drugs so applied.
+ * The corpus writes topical fluorouracil for superficial basal cell carcinoma as `fluorouracil`, the id of the infusion,
+ * but the cream has its own US label (Efudex), and the gates read that label for it, not the injection's: the injection
+ * and capecitabine labels ask for a DPYD test before the first dose, and the cream's label asks for none.
+ * `patient-safety.test.ts` fails if an option labelled topical gives a gated drug that is not listed here.
+ */
+export const TOPICAL_OPTIONS: { readonly [option: string]: readonly string[] } = { "bcc-fluorouracil": ["fluorouracil"] };
+/** The drugs an option applies to the skin (`TOPICAL_OPTIONS`); none for any other option. */
+export const topicalDrugs = (o: Pick<DecisionOption, "id">): readonly string[] => TOPICAL_OPTIONS[o.id] ?? [];
 /** Drugs whose active metabolite (SN-38) UGT1A1 clears: irinotecan and the conjugate that carries it. */
 export const SN38_DRUGS: readonly string[] = ["irinotecan", "liposomal-irinotecan", "sacituzumab-govitecan"];
 /** Antibodies and other drugs that block VEGF signalling, with a labelled bleeding risk. */
@@ -166,8 +182,21 @@ const INTERACTION_CLASSES = deriveInteractionClasses();
 const QT_OUTSIDE_TABLE: readonly string[] = ["arsenic-trioxide", "mobocertinib"];
 const CYP3A4_OUTSIDE_TABLE: readonly string[] = ["futibatinib"];
 
-/** Drugs whose label sets a baseline QTc below which treatment is not started. */
-export const QT_START_THRESHOLD: readonly string[] = ["ribociclib", "vandetanib"];
+/**
+ * Drugs whose US label sets a baseline QTc above which treatment is not started, with that limit in milliseconds
+ * (DailyMed, read 2026-12-12). Kisqali: "Initiate treatment with KISQALI only in patients with QTcF values less than
+ * 450 ms"; Caprelsa: "Do not start CAPRELSA treatment in patients whose QTcF interval is greater than 450 ms"; Vanflyta:
+ * "Do not initiate treatment with VANFLYTA or escalate the VANFLYTA dose if the QT interval corrected by Fridericia's
+ * formula (QTcF) is greater than 450 ms"; Vonjo: "Avoid use of VONJO in patients with a baseline QTc of >480 msec."
+ */
+export const QT_START_LIMIT_MS: { readonly [drug: string]: number } = { ribociclib: 450, vandetanib: 450, quizartinib: 450, pacritinib: 480 };
+/** Kisqali starts treatment only below its limit ("less than 450 ms"), so a QTcF of exactly 450 ms bars it; the others bar only above theirs. */
+const QT_BARRED_AT_LIMIT: readonly string[] = ["ribociclib"];
+/** Whether a measured QTc bars starting a drug of `QT_START_LIMIT_MS`, by that drug's own label. */
+export const qtcBarsStart = (drug: string, qtcMs: number): boolean =>
+  drug in QT_START_LIMIT_MS && (QT_BARRED_AT_LIMIT.includes(drug) ? qtcMs >= QT_START_LIMIT_MS[drug] : qtcMs > QT_START_LIMIT_MS[drug]);
+/** Drugs whose label sets a baseline QTc above which treatment is not started (`QT_START_LIMIT_MS`). */
+export const QT_START_THRESHOLD: readonly string[] = Object.keys(QT_START_LIMIT_MS).sort();
 /** Every drug the interaction table flags as QT-prolonging (label warning, or CredibleMeds known or possible risk). */
 export const QT_PROLONGING: readonly string[] = [...new Set([...INTERACTION_CLASSES.qt, ...QT_START_THRESHOLD, ...QT_OUTSIDE_TABLE])].sort();
 /** The other QT-prolonging drugs, whose effect is monitored rather than a bar to starting. */
@@ -189,9 +218,13 @@ export const ANTI_CD38: readonly string[] = ["daratumumab", "isatuximab"];
  * opportunistic infections "have included ... hepatitis B virus reactivation"); Brukinsa (5.2, "Infections due to
  * hepatitis B virus (HBV) reactivation have occurred"); Imbruvica (6.2, postmarketing "hepatitis B reactivation"); and
  * Darzalex (adverse reactions: "Hepatitis B virus reactivation has been reported in less than 1% of patients
- * (including fatal cases)"). Jaypirca, Sarclisa, Epkinly, Columvi, Lunsumio and Vidaza name none.
+ * (including fatal cases)"). Jaypirca, Sarclisa, Epkinly, Columvi, Lunsumio and Vidaza name none. Of the JAK
+ * inhibitors, Jakafi asks, before treatment, to "Inquire about past infections, including tuberculosis, herpes simplex,
+ * herpes zoster, and hepatitis B", and reports HBV-DNA increases in chronic infection (5.2); Ojjaara (5.1) says
+ * "Monitor for signs and symptoms of infection, including reactivation of hepatitis B" under the heading "Hepatitis B
+ * Reactivation" (read 2026-12-12). Inrebic and Vonjo name none.
  */
-export const HBV_LABELLED: readonly string[] = [...CAR_T, "ibrutinib", "acalabrutinib", "zanubrutinib", "daratumumab"];
+export const HBV_LABELLED: readonly string[] = [...CAR_T, "ibrutinib", "acalabrutinib", "zanubrutinib", "daratumumab", "ruxolitinib", "momelotinib"];
 /**
  * Hormonal treatment, which the ASCO provisional clinical opinion on hepatitis B (Hwang and colleagues, J Clin Oncol
  * 2020) says "should not pose a substantial risk of HBV reactivation" on its own: endocrine therapy, androgen receptor
@@ -253,12 +286,16 @@ export type SafetyGateId =
   // Labelled pneumonitis beyond the conjugates and checkpoint inhibitors, and capecitabine in renal impairment (Wave 14A).
   | "ild-labelled" | "capecitabine-renal"
   // Pemetrexed below its renal floor, and the reproductive and CYP2D6 gates of reproductive-safety.ts (Wave 16A).
-  | "pemetrexed-renal" | ReproductiveGateId;
+  | "pemetrexed-renal" | ReproductiveGateId
+  // A reduced ejection fraction before a drug whose label asks for it before the first dose (Wave 17B1).
+  | "cardiac-lvef-labelled";
 
 /** Gates on measured atoms and treatment history (`EvaluationContext`), and the one caution on myeloma frailty. */
 export type ContextGateId =
   | "cisplatin-measured" | "cardiac-lvef-measured" | "ild-measured" | "neuropathy-measured" | "anthracycline-cumulative"
-  | "platinum-free-interval" | "lu-psma-doses" | "fdg-psma-discordance" | "frailty-intensive" | "early-retreatment";
+  | "platinum-free-interval" | "lu-psma-doses" | "fdg-psma-discordance" | "frailty-intensive" | "early-retreatment"
+  // A measured QTc against each drug's own starting limit (Wave 17B1).
+  | "qtc-measured";
 
 export type SafetyAlert = {
   option: string;
@@ -315,6 +352,10 @@ type GateSetting = {
   cancer: string; parents?: ReadonlyMap<string, string>; values?: readonly string[];
   /** Groups of drugs of which the option gives one (intervention.ts `strategyAlternatives`): cabozantinib or vandetanib. */
   alternatives?: readonly (readonly string[])[];
+  /** The option's drugs applied to the skin (`topicalDrugs`), which a gate on a systemic label does not read. */
+  topical?: readonly string[];
+  /** The decision option id, for route-specific labels such as topical fluorouracil (`ROUTE_LABELS`). */
+  optionId?: string;
 };
 
 /** Of `found`, the drugs the option may replace with another of its alternatives outside `barred`, and that alternative. */
@@ -329,6 +370,9 @@ function replaceable(found: readonly string[], barred: readonly string[], settin
 const within = (s: GateSetting | undefined, cancer: string) => s !== undefined && ["match", "broader"].includes(cancerRelation(s.cancer, cancer, s.parents));
 
 const among = (list: readonly string[]) => (drugs: readonly string[]) => drugs.filter(d => list.includes(d));
+/** Of `drugs`, those in `list` the option gives into the body, not on the skin. */
+const systemicAmong = (list: readonly string[], setting?: GateSetting) => (drugs: readonly string[]) =>
+  drugs.filter(d => list.includes(d) && !setting?.topical?.includes(d));
 const hit = (list: readonly string[], severity: SafetySeverity) => (drugs: readonly string[]) => {
   const found = among(list)(drugs);
   return found.length ? { drugs: found, severity } : undefined;
@@ -357,9 +401,9 @@ const ILD_LABELLED_BASIS = "Interstitial lung disease or pneumonitis is a labell
 const reproductive = (gate: ReproductiveGateId) => (drugs: readonly string[], setting?: GateSetting) => {
   const found = gate === "cyp2d6-tamoxifen"
     ? cyp2d6Alerts(drugs, { cyp2d6Comedication: [...(setting?.values ?? ["strong-inhibitor"])] } as Situation)
-    : pregnancyAlerts(drugs, { pregnancyStatus: [...(setting?.values ?? ["pregnant"])] } as Situation);
+    : pregnancyAlerts(drugs, { pregnancyStatus: [...(setting?.values ?? ["pregnant"])] } as Situation, setting?.optionId ? { optionId: setting.optionId } : undefined);
   const a = found.find(x => x.gate === gate);
-  return a ? { drugs: a.drugs, severity: a.severity, note: a.detail } : undefined;
+  return a ? { drugs: a.drugs.map(d => (d === "fluorouracil-topical" ? "fluorouracil" : d)), severity: a.severity, note: a.detail } : undefined;
 };
 /** The basis reproductive-safety.ts gives for a gate, with the sources it cites for a drug that trips it. */
 function reproductiveBasis(gate: ReproductiveGateId, drug: string): string {
@@ -370,7 +414,11 @@ function reproductiveBasis(gate: ReproductiveGateId, drug: string): string {
     : `${a.basis} Each drug's US label was read on DailyMed (reproductive-safety.ts names the label read for each).`;
 }
 
+const TOPICAL_FLUOROURACIL_BASIS = "Fluorouracil cream is applied to the skin, and its US label (Efudex, cream and solution; DailyMed, setid 35de1c1c-bef5-46c5-b6f8-ea032147411c, read 2026-12-12) is the one that applies, not the injection's. It says: \"EFUDEX should not be used in patients with dihydropyrimidine dehydrogenase (DPD) enzyme deficiency\", and reports one case of life-threatening systemic toxicity with the topical use of the 5% cream in a patient with DPD enzyme deficiency. It asks for no DPYD test before the cream is used and does not grade the deficiency: with a stated poor metaboliser status the cream is not offered, and with an intermediate one the board warns.";
+
 const PEMETREXED_BASIS = "The US pemetrexed label says: \"Do not administer Pemetrexed Injection if the creatinine clearance is less than 45 mL/min\" (Cockcroft-Gault), and withholds it until clearance is 45 mL/min or more (DailyMed, setid 7ac04ab7-7f8c-46ce-ab56-a7a08cd02ab3, read 2026-12-12). The interaction table (src/data/interactions.ts) records the same floor: \"Not recommended for CrCl below 45.\"";
+
+const PACRITINIB_CYP3A4 = "the pacritinib label (Vonjo, section 4) says: \"VONJO is contraindicated in patients concomitantly using strong CYP3A4 inhibitors or inducers\"";
 
 const FITNESS_BASIS = "The trials behind these options enrolled people with good performance status; the model does not say whether this option's evidence covers a patient this unwell, and an intensive multi-agent regimen should not be started before a fitness review.";
 
@@ -419,6 +467,11 @@ export const SAFETY_GATES: readonly DrugGate[] = [
     basis: "Anthracyclines and HER2-directed drugs can reduce the left ventricular ejection fraction. With the fraction already reduced, they are not started without a cardiac review.",
   },
   {
+    id: "cardiac-lvef-labelled", kind: "contraindication", dimension: "cardiacFunction", when: ["lvef-reduced"],
+    match: hit(LVEF_LABELLED, "warning"),
+    basis: LVEF_LABELLED_BASIS,
+  },
+  {
     id: "neuropathy", kind: "contraindication", dimension: "baselineNeuropathy", when: ["grade-2-or-higher"],
     match: hit(NEUROTOXIC, "warning"),
     basis: "Platinum drugs, taxanes, vinca alkaloids, bortezomib and enfortumab vedotin cause or worsen peripheral neuropathy; with grade 2 or worse neuropathy before treatment, the drug, dose or schedule needs review.",
@@ -454,13 +507,31 @@ export const SAFETY_GATES: readonly DrugGate[] = [
   },
   {
     id: "dpyd-deficiency", kind: "contraindication", dimension: "dpydStatus", when: ["poor-metaboliser"],
-    match: hit(FLUOROPYRIMIDINES, "contraindicated"),
+    match: (drugs, setting) => {
+      const found = systemicAmong(FLUOROPYRIMIDINES, setting)(drugs);
+      return found.length ? { drugs: found, severity: "contraindicated" } : undefined;
+    },
     basis: "Dihydropyrimidine dehydrogenase (DPD) inactivates fluorouracil and capecitabine. With complete DPD deficiency the drugs accumulate and can cause severe or fatal toxicity, and the European Medicines Agency contraindicates them.",
   },
   {
     id: "dpyd-deficiency", kind: "contraindication", dimension: "dpydStatus", when: ["intermediate-metaboliser"],
-    match: hit(FLUOROPYRIMIDINES, "warning"),
+    match: (drugs, setting) => {
+      const found = systemicAmong(FLUOROPYRIMIDINES, setting)(drugs);
+      return found.length ? { drugs: found, severity: "warning" } : undefined;
+    },
     basis: "Dihydropyrimidine dehydrogenase (DPD) inactivates fluorouracil and capecitabine. With partial DPD deficiency, pharmacogenetic guidelines (CPIC) and the European Medicines Agency advise a reduced starting dose, increased if tolerated; the trials' doses assume normal DPD activity.",
+  },
+  {
+    // Fluorouracil cream, read on its own label rather than the injection's.
+    id: "dpyd-deficiency", kind: "contraindication", dimension: "dpydStatus", when: ["poor-metaboliser", "intermediate-metaboliser"],
+    match: (drugs, setting) => {
+      const found = drugs.filter(d => FLUOROPYRIMIDINES.includes(d) && setting?.topical?.includes(d));
+      if (!found.length) return undefined;
+      return setting?.values?.every(v => v === "poor-metaboliser")
+        ? { drugs: found, severity: "contraindicated", note: "the fluorouracil is a cream, and its label says it should not be used with DPD enzyme deficiency" }
+        : { drugs: found, severity: "warning", note: "the fluorouracil is a cream; its label says it should not be used with DPD enzyme deficiency and does not say whether that includes partial deficiency, so this is discussed with the prescriber before the cream is used" };
+    },
+    basis: TOPICAL_FLUOROURACIL_BASIS,
   },
   {
     id: "ugt1a1-homozygous", kind: "contraindication", dimension: "ugt1a1Genotype", when: ["homozygous-28"],
@@ -479,7 +550,7 @@ export const SAFETY_GATES: readonly DrugGate[] = [
         ? { drugs: found, severity: "warning", note: [`the option allows ${swap.map(s => `${s.by.join(" or ")} in place of ${s.drug}`).join(", ")}, and only that can be started`, note].filter(Boolean).join("; ") }
         : { drugs: found, severity: "hold", note };
     },
-    basis: "Ribociclib and vandetanib prolong the QT interval, and their US labels start treatment only when the baseline corrected QT (QTcF) is below 450 ms (Kisqali: \"Initiate treatment with KISQALI only in patients with QTcF values less than 450 ms\"; Caprelsa: \"Do not start CAPRELSA treatment in patients whose QTcF interval is greater than 450 ms\"; DailyMed, read 2026-12-12), so a QTc above 480 ms bars starting either. Electrolytes and other QT-prolonging medicines are reviewed and the ECG repeated before either is considered.",
+    basis: "Ribociclib, vandetanib, quizartinib and pacritinib prolong the QT interval, and their US labels do not start treatment above a baseline corrected QT (DailyMed, read 2026-12-12). Kisqali: \"Initiate treatment with KISQALI only in patients with QTcF values less than 450 ms\"; Caprelsa: \"Do not start CAPRELSA treatment in patients whose QTcF interval is greater than 450 ms\"; Vanflyta: \"Do not initiate treatment with VANFLYTA or escalate the VANFLYTA dose if the QT interval corrected by Fridericia's formula (QTcF) is greater than 450 ms\"; Vonjo: \"Avoid use of VONJO in patients with a baseline QTc of >480 msec.\" A QTc above 480 ms is above every one of these limits, so it bars starting any of them. Electrolytes and other QT-prolonging medicines are reviewed and the ECG repeated before one is considered.",
   },
   {
     id: "qt-prolongation", kind: "contraindication", dimension: "baselineQtc", when: ["qtc-over-480"],
@@ -497,7 +568,7 @@ export const SAFETY_GATES: readonly DrugGate[] = [
   {
     id: "hbv-reactivation", kind: "contraindication", dimension: "hbvStatus", when: ["hbsag-positive", "resolved-anti-hbc-positive"],
     match: hit(HBV_LABELLED, "warning"),
-    basis: "The US labels of the CAR T-cell products, acalabrutinib, zanubrutinib, ibrutinib and daratumumab name hepatitis B reactivation, which can cause fulminant hepatitis, hepatic failure and death; the CAR T-cell labels ask for HBV screening before cells are collected. With current or past infection (surface antigen, or core antibody alone), a clinician experienced in hepatitis B plans antiviral prophylaxis or monitoring of HBV DNA and liver tests before treatment starts.",
+    basis: "The US labels of the CAR T-cell products, acalabrutinib, zanubrutinib, ibrutinib and daratumumab name hepatitis B reactivation, which can cause fulminant hepatitis, hepatic failure and death; the CAR T-cell labels ask for HBV screening before cells are collected. The ruxolitinib and momelotinib labels report rising hepatitis B viral load in chronic infection on JAK inhibitors, and the ruxolitinib label asks about past hepatitis B before treatment. With current or past infection (surface antigen, or core antibody alone), a clinician experienced in hepatitis B plans antiviral prophylaxis or monitoring of HBV DNA and liver tests before treatment starts.",
   },
   {
     id: "hbv-reactivation", kind: "contraindication", dimension: "hbvStatus", when: ["hbsag-positive"],
@@ -526,11 +597,15 @@ export const SAFETY_GATES: readonly DrugGate[] = [
       const found = drugs.filter(d => CYP3A4_INDUCER_TARGETS.includes(d));
       if (!found.length) return undefined;
       const guidance = interactionNote(found, { cyp3a4Comedication: ["strong-inducer"] }, "drug-interaction-cyp3a4");
-      return found.includes("lorlatinib")
-        ? { drugs: found, severity: "contraindicated", note: ["the lorlatinib label contraindicates a strong CYP3A inducer, for liver toxicity", guidance].filter(Boolean).join("; ") }
+      const barred = [
+        found.includes("lorlatinib") && "the lorlatinib label contraindicates a strong CYP3A inducer, for liver toxicity",
+        found.includes("pacritinib") && PACRITINIB_CYP3A4,
+      ].filter(Boolean);
+      return barred.length
+        ? { drugs: found, severity: "contraindicated", note: [...barred, guidance].filter(Boolean).join("; ") }
         : { drugs: found, severity: "warning", note: guidance };
     },
-    basis: "A strong CYP3A4 inducer lowers the exposure of drugs cleared by CYP3A4 (the substrates and inducer guidance of the interaction table, src/data/interactions.ts), so the dose the trials tested may not reach the effect they measured. Their labels avoid the combination or adjust the dose; a pharmacist reviews the medicines before starting.",
+    basis: "A strong CYP3A4 inducer lowers the exposure of drugs cleared by CYP3A4 (the substrates and inducer guidance of the interaction table, src/data/interactions.ts), so the dose the trials tested may not reach the effect they measured. Their labels avoid the combination or adjust the dose; a pharmacist reviews the medicines before starting. The lorlatinib label contraindicates a strong CYP3A inducer, for liver toxicity, and the pacritinib label (Vonjo, section 4) a strong CYP3A4 inhibitor or inducer.",
   },
   {
     id: "drug-interaction-cyp3a4", kind: "contraindication", dimension: "cyp3a4Comedication", when: ["strong-inhibitor"],
@@ -538,6 +613,7 @@ export const SAFETY_GATES: readonly DrugGate[] = [
       const found = drugs.filter(d => CYP3A4_INHIBITOR_TARGETS.includes(d));
       if (!found.length) return undefined;
       const guidance = interactionNote(found, { cyp3a4Comedication: ["strong-inhibitor"], cancer: setting?.cancer }, "drug-interaction-cyp3a4");
+      if (found.includes("pacritinib")) return { drugs: found, severity: "contraindicated", note: [PACRITINIB_CYP3A4, guidance].filter(Boolean).join("; ") };
       if (!found.includes("venetoclax")) return { drugs: found, severity: "warning", note: guidance };
       if (within(setting, "aml")) {
         return { drugs: found, severity: "warning", note: "in AML the venetoclax label does not bar a strong CYP3A inhibitor such as an azole antifungal: it gives a reduced ramp-up and dose (10, 20 and 50 mg, then 70 mg with posaconazole or 100 mg with another strong inhibitor), and the full dose 2 to 3 days after the inhibitor stops" };
@@ -546,7 +622,7 @@ export const SAFETY_GATES: readonly DrugGate[] = [
         ? { drugs: found, severity: "hold", note: "the venetoclax label contraindicates a strong CYP3A inhibitor at initiation and during the dose ramp-up in CLL/SLL, for tumour lysis syndrome" }
         : { drugs: found, severity: "hold", note: "the venetoclax label contraindicates a strong CYP3A inhibitor at initiation and during ramp-up in CLL/SLL and gives a reduced ramp-up for AML; for this cancer it gives neither, so the interaction is reviewed before starting" };
     },
-    basis: "A strong CYP3A4 inhibitor raises the exposure of drugs cleared by CYP3A4 (the substrates and inhibitor guidance of the interaction table, src/data/interactions.ts), and with it their toxicity. Their labels avoid the combination or reduce the dose; a pharmacist reviews the medicines before starting. For venetoclax the US label (Venclexta, sections 2.6, 4 and 7.1) contraindicates a strong CYP3A inhibitor at initiation and during ramp-up in CLL/SLL, for tumour lysis syndrome, and in AML reduces the dose instead.",
+    basis: "A strong CYP3A4 inhibitor raises the exposure of drugs cleared by CYP3A4 (the substrates and inhibitor guidance of the interaction table, src/data/interactions.ts), and with it their toxicity. Their labels avoid the combination or reduce the dose; a pharmacist reviews the medicines before starting. For venetoclax the US label (Venclexta, sections 2.6, 4 and 7.1) contraindicates a strong CYP3A inhibitor at initiation and during ramp-up in CLL/SLL, for tumour lysis syndrome, and in AML reduces the dose instead. For pacritinib the US label (Vonjo, section 4) contraindicates a strong CYP3A4 inhibitor or inducer.",
   },
   // Pregnancy and tamoxifen with a CYP2D6 inhibitor (reproductive-safety.ts, Wave 15B; wired to the board in Wave 16A).
   {
@@ -730,7 +806,7 @@ function optionAlerts(model: DecisionModel, o: DecisionOption, patient: Situatio
   const reads = cached(o, parents, () => optionReads(o, parents));
   const modelReads = cached(model, parents, () => readDimensions(model, parents));
   const drugs = optionDrugs(o);
-  const setting: GateSetting = { cancer: patient.cancer ?? model.situation.cancer, parents, alternatives: strategyAlternatives(o.intervention) };
+  const setting: GateSetting = { cancer: patient.cancer ?? model.situation.cancer, parents, alternatives: strategyAlternatives(o.intervention), topical: topicalDrugs(o), optionId: o.id };
   const backbones = o.coAdministered?.length ? safetyRegimens(o) : [];
 
   if (open && (drugs.length || backbones.length)) {
@@ -832,6 +908,8 @@ const text = (atoms: AtomicValues | undefined, key: string): string | undefined 
   const v = atoms?.[key];
   return typeof v === "string" ? v.trim().toLowerCase() : undefined;
 };
+
+const QT_MEASURED_BASIS = "Ribociclib, vandetanib and quizartinib are not started when the baseline QTcF is above 450 ms, and pacritinib is avoided above 480 ms (the US labels of Kisqali, Caprelsa, Vanflyta and Vonjo; DailyMed, read 2026-12-12); Kisqali starts treatment only below 450 ms. Other drugs that prolong the QT interval (the interaction table, src/data/interactions.ts) need review above 480 ms.";
 
 const GALSKY_BASIS = "The consensus definition of cisplatin ineligibility (Galsky and colleagues) counts any one of creatinine clearance below 60 mL/min, grade 2 or worse hearing loss, grade 2 or worse peripheral neuropathy, ECOG performance status 2, or NYHA class III heart failure. A measured value meeting it outweighs a nominal cisplatin-eligible flag.";
 
@@ -963,10 +1041,35 @@ function retreatment(drugs: readonly string[], lines: readonly PriorLine[], mont
  * a measured value or a recorded history, never on its absence, and names the value. Severities as for `SAFETY_GATES`:
  * hold for what must not be started before a specialist review, warning for what the plan carries with it.
  */
-export function contextSafetyFindings(drugs: readonly string[], patient: Situation, context: EvaluationContext = {}): ContextFinding[] {
+export function contextSafetyFindings(
+  drugs: readonly string[], patient: Situation, context: EvaluationContext = {}, alternatives: readonly (readonly string[])[] = [],
+): ContextFinding[] {
   const out: ContextFinding[] = [];
   const atoms = context.atoms;
   const of = (list: readonly string[]) => drugs.filter(d => list.includes(d));
+
+  // The measured QTc and the stated band (`baselineQtc`) are one fact: where the band is stated above 480 ms, the
+  // Situation gate speaks. A measured value refines a band of "480 or below" against a 450 ms limit.
+  const qtc = num(atoms, "qtcMs");
+  if (qtc !== undefined && !allIn(valuesOf(patient, "baselineQtc"), ["qtc-over-480"])) {
+    const over = of(QT_START_THRESHOLD).filter(d => qtcBarsStart(d, qtc));
+    const swap = replaceable(over, over, { cancer: "", alternatives });
+    const held = over.filter(d => !swap.some(s => s.drug === d));
+    const limits = (ds: readonly string[]) => ds.map(d => `${d} only ${QT_BARRED_AT_LIMIT.includes(d) ? "below" : "at or below"} ${QT_START_LIMIT_MS[d]} ms`).join(", ");
+    if (held.length) {
+      out.push({ gate: "qtc-measured", severity: "hold", drugs: held, basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, and the label starts ${limits(held)}: not started at this QTc; electrolytes and other QT-prolonging medicines are reviewed and the ECG repeated` });
+    }
+    if (swap.length) {
+      out.push({ gate: "qtc-measured", severity: "warning", drugs: swap.map(s => s.drug), basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, and the label starts ${limits(swap.map(s => s.drug))}; the option allows ${swap.map(s => `${s.by.join(" or ")} in place of ${s.drug}`).join(", ")}, and only that can be started` });
+    }
+    const monitored = qtc > 480 ? of(QT_MONITORED) : [];
+    if (monitored.length) {
+      out.push({ gate: "qtc-measured", severity: "warning", drugs: monitored, basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, above 480 ms, and this option gives ${monitored.join(", ")}, which prolong the QT interval: electrolytes, other QT-prolonging medicines and ECG monitoring need review before starting` });
+    }
+  }
 
   const cis = cisplatinIneligibility(atoms);
   if (cis.length && drugs.includes("cisplatin") && drugs.includes("carboplatin")) {
@@ -1055,7 +1158,7 @@ export function planSafetyIssues(model: DecisionModel, o: DecisionOption, patien
     : { kind: "contraindication" as const, severity: "error" as const, detail: `${severity === "hold" ? "on hold" : "contraindicated"}: ${detail}` };
   return [
     ...optionAlerts(model, o, patient, open, parents).filter(a => !decidesEligibility(a)).map(a => issue(a.severity, a.detail)),
-    ...(open ? contextSafetyFindings(optionDrugs(o), patient, context) : []).map(f => issue(f.severity, f.detail)),
+    ...(open ? contextSafetyFindings(optionDrugs(o), patient, context, strategyAlternatives(o.intervention)) : []).map(f => issue(f.severity, f.detail)),
   ];
 }
 

@@ -7,6 +7,9 @@ import { afterInduction, beatEpi, beatNon, epi, first, maps, mars, non, pleural,
 export const decisionId = "pleural-mesothelioma-decision";
 const reason = (id: string, summary: string) => ({ claim: meso(id), summary });
 const uncertainties = [comparisonGap.id];
+// IND.227 (PubMed 37931632, Methods) and PrE0505 (ClinicalTrials.gov NCT02899195, durvalumab arm).
+// Both give pemetrexed (already named). PrE0505 permits carboplatin substitution for renal impairment or toxicity.
+const platinumChoices = [["cisplatin"], ["carboplatin"]];
 const choice = reason("first-line-choice", "The two immunotherapy approaches have no direct comparison. Cell type and side effects matter when choosing between them.");
 const chemotherapyLimits = [
   reason("cm-os", "In people with performance status 0 or 1, nivolumab and ipilimumab improved survival over platinum and pemetrexed."),
@@ -36,6 +39,7 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: meso("pembro-non"), label: "Pembrolizumab with platinum and pemetrexed for non-epithelioid disease",
       appliesTo: non, intervention: arms.kn.intervention, uncertainties,
+      coAdministered: platinumChoices,
       argumentsFor: [reason("kn-os", "Adding pembrolizumab improved survival overall."),
         reason("kn-non", "The exploratory result in this cell type favoured adding pembrolizumab."), choice],
       argumentsAgainst: [reason("kn-ae", "Severe treatment-related side effects increased.")],
@@ -43,6 +47,7 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: meso("pembro-epi"), label: "Pembrolizumab with platinum and pemetrexed for epithelioid disease",
       appliesTo: epi, intervention: arms.kn.intervention, uncertainties,
+      coAdministered: platinumChoices,
       argumentsFor: [reason("kn-os", "Adding pembrolizumab prolonged survival across the trial population."), choice],
       argumentsAgainst: [reason("kn-epi", "The epithelioid subgroup alone left the benefit uncertain."),
         reason("kn-admit", "More people needed hospital care for serious side effects.")],
@@ -100,6 +105,7 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: meso("durvalumab"), label: "Study of durvalumab with platinum and pemetrexed",
       appliesTo: first, intervention: arms.pre.intervention,
+      coAdministered: platinumChoices,
       argumentsAgainst: [reason("pre-os", "The early study used a historical comparison. The separate randomised DREAM3R trial has posted results for two different control groups."),
         reason("pre-ae", "Severe side effects occurred.")],
     },

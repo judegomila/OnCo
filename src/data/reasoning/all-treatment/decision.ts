@@ -8,12 +8,28 @@ const antibodies = [all("no-blina-ino"), all("no-cart-antibody")];
 const cellTherapy = [all("no-cart-antibody")];
 const phNoDirect = [all("no-dasatinib-ponatinib")];
 
+// E1910 (ClinicalTrials.gov NCT02003222, Detailed Description, CONSOLIDATION THERAPY).
+// Across the four cycles, pegaspargase maps to the corpus asparaginase record. Rituximab was optional for CD20+ disease.
+const consolidation = ["cytarabine", "etoposide", "methotrexate", "asparaginase", "daunorubicin", "vincristine",
+  "dexamethasone", "cyclophosphamide", "mercaptopurine"];
+const e1910Backbones = [consolidation, [...consolidation, "rituximab"]];
+// PhALLCON (ClinicalTrials.gov NCT03589326, cohorts A and B). Induction, consolidation and maintenance
+// are successive phases of the same course, with the same chemotherapy in both arms.
+const phallconBackbone = [["vincristine", "dexamethasone", "cytarabine", "methotrexate", "prednisone"]];
+
+// AALL0434 (ClinicalTrials.gov NCT00408005, Group I arms I–IV). From randomisation after induction
+// through maintenance, both methotrexate schedules use the same chemotherapy drugs. High-dose MTX adds leucovorin rescue.
+const postInduction = ["methotrexate", "cyclophosphamide", "cytarabine", "mercaptopurine", "vincristine", "asparaginase",
+  "dexamethasone", "doxorubicin", "thioguanine", "prednisone"];
+const aall0434Backbones = [postInduction, [...postInduction, "leucovorin"]];
+
 export const decisions: DecisionModelInput[] = [{
   id: "all-treatment-decision", title: "Treatment evidence for acute lymphoblastic leukaemia", situation: s.leukaemia,
   options: [
     {
       id: "all-blina-consolidation", label: "Blinatumomab added to consolidation chemotherapy",
       appliesTo: s.e1910, intervention: arms.e1910.intervention,
+      coAdministered: e1910Backbones,
       argumentsFor: [
         reason("e1910-os", "Longer survival than with chemotherapy alone, even with no detectable disease."),
         reason("e1910-rfs", "Fewer relapses or deaths."),
@@ -23,17 +39,20 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: "all-chemo-consolidation", label: "Consolidation chemotherapy without blinatumomab",
       appliesTo: s.e1910, intervention: arms.e1910.comparator,
+      coAdministered: e1910Backbones,
       argumentsAgainst: [reason("e1910-os", "Survival was shorter than when blinatumomab was added.")],
     },
     {
       id: "all-ponatinib-chemo", label: "Ponatinib with reduced-intensity chemotherapy",
       appliesTo: s.phFirst, intervention: arms.phallcon.intervention, uncertainties: phNoDirect,
+      coAdministered: phallconBackbone,
       argumentsFor: [reason("phallcon-mrdcr", "More remissions with no measurable disease than with imatinib.")],
       argumentsAgainst: [reason("phallcon-aoe", "Blocked arteries are a known caution. They were infrequent in a trial without people who had serious heart disease.")],
     },
     {
       id: "all-imatinib-chemo", label: "Imatinib with reduced-intensity chemotherapy",
       appliesTo: s.phFirst, intervention: arms.phallcon.comparator,
+      coAdministered: phallconBackbone,
       argumentsAgainst: [reason("phallcon-mrdcr", "Fewer remissions with no measurable disease than with ponatinib.")],
     },
     {
@@ -110,6 +129,7 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: "all-nelarabine-young", label: "Nelarabine added to frontline therapy in children and young adults",
       appliesTo: s.tYoung, intervention: arms.aall0434.intervention,
+      coAdministered: aall0434Backbones,
       argumentsFor: [
         reason("aall0434-dfs", "More people were free of disease at five years."),
         reason("aall0434-cns", "Fewer relapses in the brain and spinal fluid."),
@@ -119,6 +139,7 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: "all-no-nelarabine-young", label: "Frontline therapy without nelarabine in children and young adults",
       appliesTo: s.tYoung, intervention: arms.aall0434.comparator,
+      coAdministered: aall0434Backbones,
       argumentsAgainst: [
         reason("aall0434-dfs", "Disease control was worse than with nelarabine."),
         reason("aall0434-cns", "More relapses involved the central nervous system."),

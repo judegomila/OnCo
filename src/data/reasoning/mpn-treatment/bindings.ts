@@ -2,7 +2,7 @@ import type { Endpoint, InterventionItem, ResultBindingInput } from "@/lib/reaso
 import type { Situation } from "@/lib/reasoning/situation";
 import {
   afterHydroxyurea, comfort1, comfort2, jakarta, jakarta2, manifest, momentum, persist2, proud, pv, response,
-  response2, verify,
+  response2, simplify1, verify,
 } from "./situations";
 
 export const bestAvailable = { kind: "strategy", id: "best-available-therapy" } as const;
@@ -21,6 +21,8 @@ export const arms = {
   persist2: { intervention: ["pacritinib"], comparator: [bestAvailable] },
   jakarta: { intervention: ["fedratinib"], comparator: [] },
   jakarta2: { intervention: ["fedratinib"], comparator: [] },
+  jakartaSafety: { intervention: ["fedratinib"], comparator: [] },
+  simplify1: { intervention: ["momelotinib"], comparator: ["ruxolitinib"] },
   cytoLow: { intervention: [haematocritBelow45], comparator: [haematocrit45to50] },
   cytoHigh: { intervention: [haematocrit45to50], comparator: [haematocritBelow45] },
   proud: { intervention: ["ropeginterferon-alfa-2b"], comparator: ["hydroxyurea"] },
@@ -38,7 +40,7 @@ export const stop = "treatment-discontinuation";
 export const phlebotomy = "treatment-received";
 
 const comparatorKinds: Partial<Record<keyof typeof arms, ResultBindingInput["comparatorKind"]>> = {
-  comfort1: "placebo", manifest: "placebo", momentumOpen: "none", jakarta: "placebo", jakarta2: "none", verify: "placebo",
+  comfort1: "placebo", manifest: "placebo", momentumOpen: "none", jakarta: "placebo", jakarta2: "none", jakartaSafety: "none", verify: "placebo",
 };
 
 function bind(arm: keyof typeof arms, population: Situation, endpoint: Endpoint, ...ids: string[]): ResultBindingInput[] {
@@ -54,6 +56,12 @@ export const bindings: ResultBindingInput[] = [
   ...bind("comfort2", comfort2, response35, "comfort2-svr35-48w"),
   ...bind("comfort2", comfort2, os, "comfort2-os-5y"),
   ...bind("pooled", comfort1, os, "comfort-pooled-os"),
+  ...bind("comfort1", comfort1, ae, "comfort1-zoster-5y"),
+  ...bind("simplify1", simplify1, response35, "simplify1-svr35-24w"),
+  ...bind("simplify1", simplify1, symptoms, "simplify1-tss50-24w"),
+  ...bind("simplify1", simplify1, phlebotomy, "simplify1-transfusion-independence-24w"),
+  ...bind("simplify1", simplify1, ae, "simplify1-anaemia-grade3", "simplify1-thrombocytopenia-grade3", "simplify1-neuropathy-24w"),
+  ...bind("simplify1", simplify1, stop, "simplify1-ae-discontinuation"),
   ...bind("manifest", manifest, response35, "manifest2-svr35-24w"),
   ...bind("manifest", manifest, symptoms, "manifest2-tss50-24w", "manifest2-tss-change-24w"),
   ...bind("manifest", manifest, ae, "manifest2-thrombocytopenia-grade3", "manifest2-anaemia-grade3"),
@@ -66,6 +74,7 @@ export const bindings: ResultBindingInput[] = [
   ...bind("persist2", persist2, stop, "persist2-ae-discontinuation"),
   ...bind("jakarta", jakarta, response35, "jakarta-svr35-24w"),
   ...bind("jakarta", jakarta, symptoms, "jakarta-tss50-24w"),
+  ...bind("jakartaSafety", jakarta, ae, "jakarta-encephalopathy"),
   ...bind("jakarta2", jakarta2, response35, "jakarta2-svr35-itt"),
   ...bind("jakarta2", jakarta2, symptoms, "jakarta2-tss50-itt"),
   ...bind("jakarta2", jakarta2, ae, "jakarta2-anaemia-grade3", "jakarta2-thrombocytopenia-grade3"),

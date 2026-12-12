@@ -1241,6 +1241,37 @@
    }
   },
   {
+   "id": "gist-intrigue-exon9",
+   "kind": "relative-effect",
+   "cohort": "gist-intrigue-exon9",
+   "population": "Advanced GIST with a primary KIT exon 9 mutation after imatinib",
+   "endpoint": "Progression-free survival",
+   "endpointType": "clinical",
+   "groupBasis": "assigned-treatment",
+   "timeOrigin": "randomization",
+   "analysis": "exploratory",
+   "source": {
+    "section": "full-text",
+    "location": "Results, PFS by stratification factor (Figure 2C)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746771/",
+    "text": "PFS subgroup analyses on the basis of stratification factors revealed that patients with primary KIT exon 9 mutations (n = 60) were the only subgroup in which PFS benefit favored treatment with sunitinib versus ripretinib (HR, 2.85; 95% CI, 1.48 to 5.48; median 13.8 v 5.5 months; Fig 2C, Data Supplement)."
+   },
+   "subgroup": {
+    "definition": "Primary KIT exon 9 mutation",
+    "basis": "measured-characteristic",
+    "formedAt": "before-randomization"
+   },
+   "measure": "hazard-ratio",
+   "estimate": 2.85,
+   "group": "Ripretinib",
+   "referenceGroup": "Sunitinib",
+   "confidenceInterval": {
+    "lower": 1.48,
+    "upper": 5.48,
+    "levelPercent": 95
+   }
+  },
+  {
    "id": "gist-intrigue-ae-early",
    "kind": "reported-percentage",
    "cohort": "gist-intrigue-safety",

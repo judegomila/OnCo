@@ -13,6 +13,8 @@ const higherRisk = { mfRisk: ["intermediate-2", "high"] } satisfies Partial<Situ
 // who had ever had a platelet count below 50.
 export const comfort1: Situation = { ...mf, ...higherRisk, mfPriorJak: ["naive"] };
 export const comfort2: Situation = { ...comfort1, mfPlatelets: ["50-to-99", "100-or-more"] };
+// SIMPLIFY-1: intermediate-2, high or symptomatic intermediate-1 risk, no earlier JAK inhibitor, platelets of at least 50.
+export const simplify1: Situation = { ...mf, ...anyRisk, mfPriorJak: ["naive"], mfPlatelets: ["50-to-99", "100-or-more"] };
 // MANIFEST-2: intermediate-1 or higher, no earlier JAK inhibitor, platelets of at least 100.
 export const manifest: Situation = { ...mf, ...anyRisk, mfPriorJak: ["naive"], mfPlatelets: ["100-or-more"] };
 // The US ruxolitinib label covers intermediate or high risk and gives a starting dose down to a platelet count of 50.
@@ -30,6 +32,8 @@ export const jakarta: Situation = { ...comfort1, mfPlatelets: ["50-to-99", "100-
 export const jakarta2: Situation = { ...mf, ...anyRisk, mfPriorJak: ["exposed"], mfPlatelets: ["50-to-99", "100-or-more"] };
 
 export const pvHighRisk: Situation = { ...pv, pvRisk: ["high"] };
+// European LeukemiaNet's low risk: under 60 and no earlier clot.
+export const pvLowRisk: Situation = { ...pv, pvRisk: ["low"] };
 // PROUD-PV: no earlier cytoreduction, or under three years of hydroxyurea without resistance or intolerance.
 export const proud: Situation = { ...pv, pvHydroxyurea: ["naive", "responding"] };
 export const afterHydroxyurea: Situation = { ...pv, pvHydroxyurea: ["resistant-or-intolerant"] };

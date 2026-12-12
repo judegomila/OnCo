@@ -1,8 +1,8 @@
 import { enrolmentEnvelopesWave15, type EnrolmentEnvelope as Wave15Envelope } from "@/data/reasoning/enrolment-envelopes-wave15";
 import { enrolmentEnvelopesWave16 } from "@/data/reasoning/enrolment-envelopes-wave16";
-import type { ArgumentGraph, EnrolmentEnvelope } from "./argument";
+import type { ArgumentGraph } from "./argument";
 import { evaluateDecision, type DecisionModel, type DecisionOption, type EvaluationContext, type MissingDimension, type OptionEvaluation, type PriorLine } from "./decision";
-import { ENVELOPE_CRITERIA, optionEnrolment, type EnvelopeCriterion, type EnvelopeFinding, type EnvelopeGraph, type OptionEnrolment } from "./enrolment-envelope";
+import { ENVELOPE_CRITERIA, optionEnrolment, type EnvelopeCriterion, type EnvelopeFinding, type EnvelopeGraph, type OptionEnrolment, type ReadEnvelope } from "./enrolment-envelope";
 import { DRUG_CLASSES, interventionDrugs, lineInClass } from "./intervention";
 import {
   contraindicationAlertsFor, excludedOptions, fertilityCounsellingFor, optionDrugs, readDimensions, unreadFactsFor, type ContraindicatedOption, type SafetyAlert, type UnreadFact,
@@ -498,29 +498,25 @@ export function bridgeHer2Low(patient: Situation, cancerParents?: ReadonlyMap<st
 // ---------------------------------------------------------------------------------------------------------------------
 
 /**
- * A Wave 15 envelope (enrolment-envelopes-wave15.ts) in the shape enrolment-envelope.ts reads. A renal floor that is not
- * the only way in (a lower floor for women, or a serum creatinine route) and an exclusive ejection-fraction floor cannot
- * be read as an inclusive bound, so they are printed in `organNotes` and never evaluated: reading them would call a
- * patient the protocol admitted outside it.
+ * A Wave 15 or Wave 16 envelope in the `ReadEnvelope` shape `enrolment-envelope.ts` reads, forwarding exclusive lower
+ * bounds, lower female clearance floors, and serum-creatinine alternatives directly to the engine.
  */
-function wave15Envelope(r: Wave15Envelope): EnrolmentEnvelope {
-  const notes: string[] = [];
-  const renal = r.renalMinCrCl !== undefined && r.renalMinCrClFemale === undefined && !r.renalSerumCreatinineAlternative ? r.renalMinCrCl : undefined;
-  if (r.renalMinCrCl !== undefined && renal === undefined) {
-    notes.push(`creatinine clearance of at least ${r.renalMinCrCl} mL/min${r.renalMinCrClFemale !== undefined ? ` (${r.renalMinCrClFemale} for women)` : ""}${r.renalSerumCreatinineAlternative ? `, or ${r.renalSerumCreatinineAlternative}` : ""}`);
-  }
-  const lvef = r.lvefMin !== undefined && !r.lvefMinExclusive ? r.lvefMin : undefined;
-  if (r.lvefMin !== undefined && lvef === undefined) notes.push(`left ventricular ejection fraction above ${r.lvefMin}%`);
+function wave15Envelope(r: Wave15Envelope): ReadEnvelope {
   const enrolled = Object.keys(r.enrolled).length ? { enrolled: { ...r.enrolled } } : {};
   return {
     ...(r.ecogMax !== undefined ? { ecogMax: r.ecogMax } : {}), ageMin: r.ageMin, ...(r.ageMax !== undefined ? { ageMax: r.ageMax } : {}), cns: r.cns,
-    ...(renal !== undefined ? { renalMinCrCl: renal } : {}), ...(lvef !== undefined ? { lvefMin: lvef } : {}),
-    ...(notes.length ? { organNotes: notes.join("; ") } : {}), ...enrolled,
+    ...(r.renalMinCrCl !== undefined ? { renalMinCrCl: r.renalMinCrCl } : {}),
+    ...("renalMinCrClExclusive" in r && r.renalMinCrClExclusive ? { renalMinCrClExclusive: true } : {}),
+    ...(r.renalMinCrClFemale !== undefined ? { renalMinCrClFemale: r.renalMinCrClFemale } : {}),
+    ...(r.renalSerumCreatinineAlternative ? { renalSerumCreatinineAlternative: r.renalSerumCreatinineAlternative } : {}),
+    ...(r.lvefMin !== undefined ? { lvefMin: r.lvefMin } : {}),
+    ...(r.lvefMinExclusive ? { lvefMinExclusive: true } : {}),
+    ...enrolled,
     sources: r.sources.map(x => ({ label: x.label, url: x.url, text: x.text, checkedOn: x.checkedOn })),
   };
 }
 
-const WAVE15_ENVELOPES: ReadonlyMap<string, EnrolmentEnvelope> = new Map([...enrolmentEnvelopesWave15, ...enrolmentEnvelopesWave16].map(r => [r.cohortId, wave15Envelope(r)]));
+const WAVE15_ENVELOPES: ReadonlyMap<string, ReadEnvelope> = new Map([...enrolmentEnvelopesWave15, ...enrolmentEnvelopesWave16].map(r => [r.cohortId, wave15Envelope(r)]));
 const envelopeGraphs = new WeakMap<ArgumentGraph, EnvelopeGraph>();
 
 /** The graph's cohorts with the Wave 15 envelopes attached where a cohort declares none of its own. */

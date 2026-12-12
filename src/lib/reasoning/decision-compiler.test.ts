@@ -36,6 +36,18 @@ const metaFor = (t: DecisionTool) => buildCardEvidenceMeta(g, t.id, t.cards.map(
  * hand-written aid it replaced in src/data/decision-tools/<id>.test.ts.
  */
 const OPTION_TOOLS = COMPILED_DECISION_TOOLS.filter((t) => !compiledToolConfig(t.id)!.cards);
+
+// An option aid can derive a single clinical setting from several answers (e.g. C-POST).
+// Evaluate the resulting situation independently of the browser's compiled lookup table.
+function patientFor(model: (typeof decisionModels)[number], config: CompileConfig, a: Answers) {
+  const patient = situationFor(model, config.questions, a);
+  for (const d of config.derived ?? []) {
+    const value = d.derive(Object.fromEntries(d.from.map(id => [id, a[id]])));
+    Object.assign(patient, d.answers.find(x => x.value === value)!.set);
+  }
+  return patient;
+}
+
 const pmids = new Set([...g.results.values()].map((r) => r.pmid));
 const tierRank = (t: string) => ["high", "moderate", "low", "very-low", "untested"].indexOf(t);
 
@@ -107,18 +119,19 @@ describe("decision compiler: card evidence", () => {
 });
 
 describe("decision compiler: compiled aids", () => {
-  it("registers forty-four compiled aids beside the nine hand-written ones, one of them served in a hand-written aid's place", () => {
+  it("serves 47 compiled and eight classic aids covering every decision model", () => {
     expect([...COMPILED_MODEL_IDS].sort()).toEqual([
       "all-treatment-decision", "aml-mds-treatment-decision", "biliary-tract-treatment-decision", "breast-axilla-nodal-rt-decision", "breast-radiotherapy-decision", "breast-survivorship-decision",
-      "cll-treatment-decision", "dlbcl-treatment-decision", "follicular-lymphoma-decision", "gallbladder-polyp-decision", "gastric-gej-treatment-decision", "gist-treatment-decision", "glioblastoma-1l-decision", "gyn-cervical-decision", "gyn-endometrial-decision",
+      "cll-treatment-decision", "cutaneous-scc-decision", "dlbcl-treatment-decision", "follicular-lymphoma-decision", "gallbladder-polyp-decision", "gastric-gej-treatment-decision", "gist-treatment-decision", "glioblastoma-1l-decision", "gyn-cervical-decision", "gyn-endometrial-decision",
       "hcc-treatment-decision", "her2-residual-adjuvant-decision", "hnscc-treatment-decision", "hodgkin-lymphoma-decision", "hr-positive-cdk46-adjuvant-decision",
-      "mantle-cell-lymphoma-decision", "mastectomy-type-decision", "melanoma-io-decision", "melanoma-stage-iii-perioperative-decision", "metastatic-colorectal-decision", "metastatic-her2-decision",
+      "mantle-cell-lymphoma-decision", "mastectomy-type-decision", "melanoma-io-decision", "melanoma-stage-iii-perioperative-decision", "merkel-cell-decision", "metastatic-colorectal-decision", "metastatic-her2-decision",
       "metastatic-hrpos-sequencing-decision", "metastatic-nsclc-1l-decision", "metastatic-prostate-decision", "metastatic-tnbc-sequencing-decision", "mpn-treatment-decision",
       "myeloma-treatment-decision", "neuroendocrine-treatment-decision", "nsclc-stage3-decision", "oesophageal-treatment-decision", "ovarian-maintenance-decision", "ovarian-recurrent-decision", "pleural-mesothelioma-decision", "rcc-treatment-decision", "rectal-neoadjuvant-decision",
-      "sclc-treatment-decision", "thyroid-treatment-decision", "tnbc-neoadjuvant-backbone-decision", "urothelial-treatment-decision",
+      "sclc-treatment-decision", "soft-tissue-sarcoma-decision", "thyroid-treatment-decision", "tnbc-neoadjuvant-backbone-decision", "urothelial-treatment-decision",
     ]);
-    // Fifty-two served: the gallbladder polyp aid is compiled and served under the hand-written aid's id, in its slot.
-    expect(DECISION_TOOLS).toHaveLength(52);
+    // The gallbladder polyp aid is compiled and served under the hand-written aid's id, in its slot.
+    expect(COMPILED_DECISION_TOOLS).toHaveLength(47);
+    expect(DECISION_TOOLS).toHaveLength(55);
     expect(CLASSIC_DECISION_TOOLS).toHaveLength(8);
     expect(DECISION_TOOLS.slice(0, 9).map((t) => t.id)).toEqual(HAND_WRITTEN_DECISION_TOOLS.map((t) => t.id));
     // A count alone could hide a missing model. The classic colorectal aid maps to different models by answer.
@@ -127,8 +140,9 @@ describe("decision compiler: compiled aids", () => {
       for (const a of enumerateAnswers(t)) covered.add(TOOL_ADAPTERS[t.id].adapt(a).modelId);
     }
     const notYet = decisionModels.map(m => m.id).filter(id => !covered.has(id)).sort();
-    expect(notYet).toEqual(["cutaneous-scc-decision", "merkel-cell-decision", "soft-tissue-sarcoma-decision"]);
-    expect(covered.size).toBe(52);
+    expect(notYet).toEqual(["cml-treatment-decision", "nasopharyngeal-carcinoma-decision"]);
+    expect(decisionModels).toHaveLength(57);
+    expect(covered.size).toBe(55);
     for (const id of COMPILED_MODEL_IDS) {
       const config = compiledToolConfig(id)!;
       const t = toolById(config.toolId ?? id)!;
@@ -167,7 +181,7 @@ describe("decision compiler: compiled aids", () => {
       const prose = [
         t.title, t.short, t.lede, ...t.questions, ...t.notes, ...t.links.map(l => l.label), ...t.sources.map(s => s.label),
         ...t.inputs.flatMap(i => [i.label, i.hint, ...i.options.flatMap(o => [o.label, o.hint])]),
-        ...t.compiled!.unasked.flatMap(u => [u.label, u.reason]),
+        ...t.compiled!.unasked.flatMap(u => [u.label, u.reason]), ...t.compiled!.program.labels,
         ...t.cards.flatMap(c => [c.title, c.meaning, ...(c.questions ?? []), ...(c.links ?? []).map(l => l.label),
           ...c.quotes.flatMap(q => [q.text, q.grade, q.source.label])]),
       ].join(" ");
@@ -293,6 +307,71 @@ describe("decision compiler: compiled aids", () => {
     }
   });
 
+  it("separates first-line leiomyosarcoma, STRASS and later liposarcoma regimens", () => {
+    const t = toolById("soft-tissue-sarcoma-decision")!;
+    const a = { type: "lms", setting: "first", angiogenesis: "no", prior: "unknown", hla: "unknown", mage: "unknown" };
+    expect(t.decide(a)).toEqual(["sts-doxorubicin", "sts-ifosfamide", "sts-lms-combination", "sts-geddis"]);
+    expect(t.compiled!.status(a)["sts-lms-combination"].eligibility).toBe("applies");
+    const lipo = { ...a, type: "lipo", setting: "retro" };
+    expect(t.decide(lipo)).toEqual(["sts-surgery", "sts-radiotherapy"]);
+    expect(metaFor(t)["sts-radiotherapy"].claims.map(c => c.id)).toContain("sts-strass-rfs");
+    // One prior regimen alone does not meet the later-line trials' entry criteria.
+    expect(t.decide({ ...lipo, setting: "after" })).toEqual([GAP_CARD_ID]);
+    expect(t.decide({ ...lipo, setting: "later" })).toEqual(["sts-trabectedin", "sts-dacarbazine", "sts-eribulin"]);
+    expect(t.decide({ ...a, setting: "after" })).toEqual(["sts-pazopanib"]);
+    expect(t.decide({ ...a, setting: "after", angiogenesis: "yes" })).toEqual([GAP_CARD_ID]);
+  });
+
+  it("keeps afami-cel conditional until prior chemotherapy and both synovial sarcoma tests are confirmed", () => {
+    const t = toolById("soft-tissue-sarcoma-decision")!;
+    const a = { type: "synovial", setting: "after", angiogenesis: "no", prior: "yes", hla: "yes", mage: "positive" };
+    const id = "sts-afami-cel";
+    expect(t.decide(a)).toEqual(["sts-pazopanib", id]);
+    expect(t.compiled!.status(a)[id].eligibility).toBe("applies");
+    for (const [field, negative] of Object.entries({ prior: "no", hla: "no", mage: "negative" })) {
+      expect(t.decide({ ...a, [field]: negative })).not.toContain(id);
+      expect(t.compiled!.status({ ...a, [field]: "unknown" })[id]).toMatchObject({
+        eligibility: "undetermined", dependsOn: [t.inputs.find(i => i.id === field)!.label],
+      });
+    }
+    expect(t.decide({ ...a, type: "myxoid" })).not.toContain(id);
+  });
+
+  it("keeps C-POST, preoperative cemiplimab and advanced cSCC evidence distinct", () => {
+    const t = toolById("cutaneous-scc-decision")!;
+    const after = { setting: "after", risk: "high" };
+    const adjuvant = "csccm-adjuvant-cemiplimab";
+    expect(t.decide(after)).toEqual([adjuvant]);
+    expect(t.compiled!.status(after)[adjuvant].eligibility).toBe("applies");
+    expect(t.decide({ ...after, risk: "no" })).toEqual([GAP_CARD_ID]);
+    const unsure = { ...after, risk: "unknown" };
+    expect(t.decide(unsure)).toEqual([adjuvant]);
+    expect(t.compiled!.status(unsure)[adjuvant].eligibility).toBe("undetermined");
+    expect(t.decide({ setting: "before", risk: "unknown" })).toEqual(["csccm-neoadjuvant-cemiplimab"]);
+    const pair = ["csccm-cemiplimab-advanced", "csccm-pembrolizumab-advanced"];
+    for (const setting of ["local", "spread"]) expect(t.decide({ setting, risk: "unknown" })).toEqual(pair);
+    expect(t.compiled!.incomparable).toContainEqual(pair);
+    const meta = metaFor(t);
+    expect(meta[adjuvant].claims.map(c => c.id)).toContain("csccm-cpost-dfs");
+    expect(meta[pair[0]].claims.map(c => c.id)).toContain("csccm-emp-final-orr");
+    expect(meta[pair[1]].claims.map(c => c.id)).toContain("csccm-kn629-rm-orr");
+  });
+
+  it("separates ADMEC-O and both JAVELIN Merkel 200 cohorts without ranking first-line antibodies", () => {
+    const t = toolById("merkel-cell-decision")!;
+    const first = { setting: "metastatic", prior: "none" };
+    const pair = ["csccm-avelumab-first-line", "csccm-pembrolizumab-first-line"];
+    expect(t.decide(first)).toEqual([...pair, "csccm-retifanlimab-first-line"]);
+    expect(t.compiled!.incomparable).toContainEqual(pair);
+    expect(t.decide({ ...first, setting: "local" })).toEqual([pair[1], "csccm-retifanlimab-first-line"]);
+    expect(t.decide({ ...first, prior: "chemo" })).toEqual(["csccm-avelumab-after-chemotherapy"]);
+    expect(t.decide({ setting: "resected", prior: "unknown" })).toEqual(["csccm-adjuvant-nivolumab-merkel"]);
+    const meta = metaFor(t);
+    expect(meta["csccm-adjuvant-nivolumab-merkel"].claims.map(c => c.id)).toContain("csccm-admec-dfs");
+    expect(meta[pair[0]].claims.map(c => c.id)).toContain("csccm-jav-b-orr");
+    expect(meta["csccm-avelumab-after-chemotherapy"].claims.map(c => c.id)).toContain("csccm-jav-a-orr");
+  });
+
   it("makes each option a card that quotes its cited results word for word", () => {
     for (const t of OPTION_TOOLS) {
       const model = modelOf(t)!;
@@ -354,7 +433,7 @@ describe("decision compiler: compiled aids", () => {
       expect(new Set(ids).size).toBe(ids.length);
       ids.forEach((id) => reached.add(id));
       if (ids[0] === GAP_CARD_ID) expect(ids).toEqual([GAP_CARD_ID]);
-      const patient = situationFor(model, config.questions, a);
+      const patient = patientFor(model, config, a);
       const prior = priorDrugsFor(config.questions, a);
       const evaluated = new Map(evaluateDecision(g, model, patient).map((e) => [e.id, e]));
       const historyUnknown = config.questions.some((q) => q.options.find((x) => x.value === a[q.id])?.priorUnknown);
@@ -381,7 +460,7 @@ describe("decision compiler: compiled aids", () => {
       const config = compiledToolConfig(t.id)!;
       for (const a of answersOf(t).filter((_, i) => i % 7 === 0)) {
         const status = t.compiled!.status(a);
-        const patient = situationFor(model, config.questions, a);
+        const patient = patientFor(model, config, a);
         const prior = priorDrugsFor(config.questions, a);
         for (const id of t.decide(a)) {
           if (status[id]?.eligibility !== "applies") continue;
@@ -453,7 +532,7 @@ describe("decision compiler v2: large answer spaces, incomparable pairs, the nar
     const mibc = new Set(model.options.filter((o) => optionSituations(o).every((b) => b.cancer === "muscle-invasive-bladder-cancer")).map((o) => o.id));
     expect(mibc.size).toBeGreaterThan(0);
     for (const a of enumerateAnswers(t)) {
-      const cancer = situationFor(model, config.questions, a).cancer;
+      const cancer = patientFor(model, config, a).cancer;
       for (const id of t.decide(a)) if (mibc.has(id)) expect(cancer, `${id} ${JSON.stringify(a)}`).toBe("muscle-invasive-bladder-cancer");
     }
   }, 120_000);
@@ -470,7 +549,7 @@ describe("decision compiler v2: large answer spaces, incomparable pairs, the nar
       for (const [a, b] of listed) { expect(ids.has(a) && ids.has(b) && a !== b, `${t.id}: ${a} ${b}`).toBe(true); }
       // Narrower readers never gain a head-to-head claim for a listed pair: check on each witness.
       for (const a of Object.values(t.compiled!.witnesses)) {
-        const h2h = compareOptions(g, model, situationFor(model, config.questions, a)).pairs.filter((p) => p.relation === "head-to-head");
+        const h2h = compareOptions(g, model, patientFor(model, config, a)).pairs.filter((p) => p.relation === "head-to-head");
         for (const [x, y] of listed) expect(h2h.some((p) => (p.a === x && p.b === y) || (p.a === y && p.b === x)), `${t.id}: ${x} vs ${y}`).toBe(false);
       }
       // The view names a pair only when both cards apply, in the order the cards are shown.

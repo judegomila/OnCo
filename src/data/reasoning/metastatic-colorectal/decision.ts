@@ -39,6 +39,8 @@ export const decisions: DecisionModelInput[] = [{
       id: "mcrc-doublet-bev", label: "First-line FOLFOX or FOLFIRI with bevacizumab for RAS-mutant disease",
       appliesTo: { ...s.wild, rasStatus: ["other-mutant", "kras-g12c"] },
       intervention: [{ kind: "strategy", id: "folfox-or-folfiri" }, "bevacizumab"], conflictsWith: [triplet],
+      // The option offers either doublet. TRIBE2 (NCT02339116, control arm) spells out each regimen.
+      coAdministered: [["fluorouracil", "leucovorin", "oxaliplatin"], ["fluorouracil", "leucovorin", "irinotecan"]],
       argumentsFor: [reason("first-doublet", "ASCO recommends offering doublet chemotherapy for initially unresectable disease."),
         reason("us-label-bevacizumab", "Bevacizumab can accompany fluorouracil-based chemotherapy.")],
       argumentsAgainst: [reason("bev-bleeding", "Bevacizumab can cause serious bleeding.")],

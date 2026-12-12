@@ -49,6 +49,8 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: durva, label: "Durvalumab with platinum and etoposide, then durvalumab",
       appliesTo: first, intervention: arms.caspian.intervention, conflictsWith: [atezo], uncertainties: h2h,
+      // CASPIAN (ClinicalTrials.gov NCT03043872, arm 2). Etoposide is already in the intervention.
+      coAdministered: [["carboplatin"], ["cisplatin"]],
       argumentsFor: [reason("caspian-os", "Longer survival versus chemotherapy alone.")],
       argumentsAgainst: [reason("caspian-severe-ae", "Severe adverse events were common in both arms."), indirect],
     },
@@ -110,6 +112,8 @@ export const decisions: DecisionModelInput[] = [{
     {
       id: chemotherapy, label: "Investigator-choice chemotherapy used in the tarlatamab trial",
       appliesTo: secondFit, intervention: arms.dellphi304.comparator, conflictsWith: [tarlatamab],
+      // DeLLphi-304 (ClinicalTrials.gov NCT05740566, standard of care). Choose one single agent.
+      coAdministered: [["lurbinectedin"], ["topotecan"], ["amrubicin"]],
       argumentsAgainst: [reason("dellphi304-os", "The pooled chemotherapy group had shorter survival than the tarlatamab group."),
         reason("dellphi304-stop", "Adverse events led to more treatment discontinuations in the chemotherapy group.")],
     },

@@ -1,0 +1,122 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { AppRouterContext, type AppRouterInstance } from "next/dist/shared/lib/app-router-context.shared-runtime";
+import { describe, expect, it, vi } from "vitest";
+import { ReasoningStandingSection } from "@/components/ReasoningStandingSection";
+import { argumentGraph, decisionModels } from "@/data/reasoning";
+import { cmlTreatment } from "@/data/reasoning/cml-treatment";
+import spike from "@/data/spikes/cml-treatment-papers";
+import { graph } from "@/lib/graph";
+import { evaluateDecision } from "./decision";
+import { compileDecisionModelToTool, distinguishingDimensions } from "./decision-compiler";
+import { interventionDrugs } from "./intervention";
+import { compareOptions } from "./reasoner";
+import { DIMENSIONS, type Situation } from "./situation";
+
+const g = argumentGraph();
+const model = decisionModels.find(m => m.id === "cml-treatment-decision")!;
+const evaluate = (s: Situation) => evaluateDecision(g, model, s);
+const eligible = (s: Situation) => evaluate(s).filter(o => o.applies).map(o => o.id);
+const first: Situation = { cancer: "cml-chronic-phase", cmlSetting: ["newly-diagnosed"] };
+const later: Situation = { cancer: "cml-chronic-phase", cmlSetting: ["resistant-or-intolerant-after-multiple"] };
+
+describe("Chronic-phase CML treatment", () => {
+  it("requires chronic phase and distinguishes pooled, stratum and single-agent comparisons", () => {
+    expect(eligible({ ...first, cancer: "cml" })).toEqual([]);
+    expect(eligible({ ...first, cancer: "cml-advanced-phase" })).toEqual([]);
+    expect(eligible(first)).toEqual(["cml-imatinib", "cml-dasatinib", "cml-nilotinib", "cml-bosutinib", "cml-asciminib-first"]);
+    const pairs = compareOptions(g, model, first).pairs;
+    for (const key of ["dasision-os", "enestnd-os", "bfore-os", "asc4first-imatinib"]) {
+      expect(pairs.some(p => p.claims.includes("cml-" + key)), key).toBe(true);
+    }
+    expect(pairs.flatMap(p => p.claims)).not.toContain("cml-asc4first-mmr");
+    expect(g.cohorts.get("cml-asc4first-imatinib")?.containedIn).toBe("cml-asc4first");
+  });
+
+  it("keeps missing mutation status open, excludes V299L from ASCEMBL and uses separate T315I evidence", () => {
+    expect(evaluate(later).find(o => o.id === "cml-asciminib-later")?.missingDimensions).toEqual(["cmlMutation"]);
+    expect(eligible({ ...later, cmlMutation: ["v299l"] })).toEqual(["cml-ponatinib-later"]);
+    expect(eligible({ ...later, cmlMutation: ["t315i"] })).toEqual(["cml-ponatinib-t315i", "cml-asciminib-t315i-option"]);
+    expect(eligible({ ...later, cmlSetting: ["resistant-or-intolerant-after-one"], cmlMutation: ["neither"] })).toEqual([]);
+    expect(g.results.get("cml-asciminib-t315i")?.pmid).toBe("38755421");
+    expect(g.results.get("cml-optic-response")?.result).toMatchObject({ assessment: "At 12 months",
+      groups: [{ percent: 44.1 }, { percent: 29 }, { percent: 23.1 }] });
+    expect(g.results.get("cml-optic-t315i")?.result).toMatchObject({ assessment: "Cumulative by 12 months", cohort: "cml-optic-t315i" });
+  });
+
+  it("distinguishes safety, response and stopping populations and preserves study overlap", () => {
+    expect(g.cohorts.get("cml-pace-evaluable")).toMatchObject({ n: 267, containedIn: "cml-pace" });
+    expect(g.cohorts.get("cml-pace")?.n).toBe(270);
+    expect(g.results.get("cml-pace-aoe")?.result).toMatchObject({ cohort: "cml-pace", groups: [{ percent: 31 }] });
+    expect(g.results.get("cml-euro-ski-36m")?.result).toMatchObject({ groups: [{ numerator: 309, denominator: 678 }] });
+    expect(g.cohorts.get("cml-euro-ski-final")?.overlapsWith).toContain("cml-euro-ski-interim");
+    const stop: Situation = { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlMonitoring: ["available"] };
+    expect(eligible({ ...stop, cmlTfrHistory: ["insufficient"] })).toEqual([]);
+    expect(eligible({ ...stop, cmlTfrHistory: ["euro-ski"] })).toEqual(["cml-tfr"]);
+    expect(eligible({ ...stop, cmlTfrHistory: ["euro-ski-and-stim1"] })).toEqual(["cml-tfr-imatinib"]);
+  });
+
+  it("keeps every uncontrolled estimate and asciminib response limitation open and both searches reproducible", () => {
+    for (const c of cmlTreatment.claims) {
+      const current = g.claims.get(c.id)!;
+      const open = g.defeatersOn(c.id).filter(d => d.status === "open").map(d => d.id);
+      if (current.evidence.some(l => l.inference === "single-arm")) expect(open, c.id).toContain(c.id + "-no-control");
+      if (current.kind === "absence") {
+        expect(current.searches.map(x => x.registry)).toEqual(["clinicaltrials.gov", "pubmed"]);
+        expect(current.searches.map(x => x.found)).toEqual(c.id === "cml-no-t315i-head-to-head" ? [0, 4] : [37, 14]);
+      }
+      if (current.kind === "effect" && current.intervention.includes("asciminib") && current.outcome?.endpoint === "objective-response") {
+        expect(open.some(k => k.endsWith("os-maturity")), c.id).toBe(true);
+      }
+    }
+  });
+
+  it("links every publication, cohort and trial in both directions without creating orphans", () => {
+    const pmids = new Set<string>();
+    for (const e of spike.entities) {
+      expect(graph().incoming(e.id).size, e.id).toBeGreaterThan(0);
+      if (e.kind !== "paper") continue;
+      pmids.add(e.pmid!);
+      expect(e.trials).toHaveLength(1);
+      expect(graph().get(e.trials![0])).toHaveProperty("keyPapers", expect.arrayContaining([e.id]));
+    }
+    expect(pmids.size).toBe(14);
+    const bound = new Set<string>();
+    for (const b of cmlTreatment.bindings) {
+      const { pmid, result } = g.results.get(b.result)!;
+      bound.add(pmid);
+      expect("cohort" in result && g.cohorts.get(result.cohort!)?.n, b.result).toBeGreaterThan(0);
+      expect(g.claims.get(b.result)?.evidence[0].result).toBe(b.result);
+    }
+    expect(bound).toEqual(pmids);
+  });
+
+  it("compiles sourced cards with explicit interventions and no active drug during observation", () => {
+    const tool = compileDecisionModelToTool(g, model, {
+      cancerId: first.cancer, entityIds: [], title: model.title, short: "CML", lede: model.title, icon: "question",
+      guideline: { label: "IRIS follow-up", url: "https://pubmed.ncbi.nlm.nih.gov/28273028/" },
+      questions: distinguishingDimensions(model).map(d => ({
+        id: d, label: d, icon: "question",
+        options: [...DIMENSIONS[d].map(value => ({ value, label: value, set: { [d]: [value] } })), { value: "unknown", label: "Unknown" }],
+      })),
+      unasked: [], toolQuestions: [], notes: [], links: [], asOf: "2026-12-12",
+    });
+    for (const o of model.options) {
+      expect(o.intervention.length, o.id).toBeGreaterThan(0);
+      const drugs = interventionDrugs(o.intervention);
+      expect(drugs, o.id).toHaveLength(o.id.startsWith("cml-tfr") ? 0 : 1);
+      for (const drug of drugs) expect(graph().get(drug)?.kind).toBe("drug");
+      expect(tool.cards.find(c => c.id === o.id)!.quotes.length, o.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("renders the PACE arterial risk and the absence of a control on the trial record", { timeout: 120_000 }, () => {
+    const router: AppRouterInstance = { push: vi.fn(), replace: vi.fn(), prefetch: vi.fn(), back: vi.fn(), forward: vi.fn(), refresh: vi.fn(), bfcacheId: "static" };
+    const html = renderToStaticMarkup(createElement(AppRouterContext.Provider, { value: router },
+      createElement(ReasoningStandingSection, { e: graph().must("cml-pace") })));
+    expect(html).toContain("arterial blockages");
+    expect(html).toContain("31%");
+    expect(html).toContain("There was no control arm.");
+    expect(html).toContain("slice=cml-treatment");
+  });
+});

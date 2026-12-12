@@ -21,10 +21,8 @@ const z9001 = arms(s.resected, one, [], "placebo");
 const ssg = arms(s.resected, three, one);
 const extend = arms(s.extension, six, three);
 const dose = arms(s.first, high, standard);
-// NAVIGATOR pooled untreated and previously treated people. Selection for the first-line
-// option comes from the genotype and the guideline, not a first-line-only response estimate.
-const advanced: Situation = { ...s.gist, gistSetting: [...s.first.gistSetting!, ...s.second.gistSetting!, ...s.later.gistSetting!] };
-const navigator = arms({ ...advanced, gistGenotype: ["pdgfra-d842v"] }, ["avapritinib"], [], "none");
+// NAVIGATOR pooled untreated and previously treated people across lines.
+const navigator = arms(s.advancedD842v, ["avapritinib"], [], "none");
 const voyager = arms(s.later, ["avapritinib"], ["regorafenib"]);
 const sunitinib = arms(s.second, ["sunitinib"], [], "placebo");
 const intrigue = arms(s.second, ["ripretinib"], ["sunitinib"]);
@@ -57,7 +55,7 @@ export const bindings = [
   ...bind(navigator, "objective-response", "navigator-early", "navigator-response"),
   ...bind(navigator, pfs, "navigator-pfs"),
   ...bind(navigator, os, "navigator-os"),
-  ...bind(arms(advanced, ["avapritinib"], [], "none"), ae, "navigator-severe"),
+  ...bind(arms(s.advanced, ["avapritinib"], [], "none"), ae, "navigator-severe"),
   ...bind(navigator, "treatment-discontinuation", "navigator-stop"),
   ...bind(navigator, ae, "navigator-cognitive", "navigator-bleeding"),
   ...bind(voyager, pfs, "voyager-pfs"),
@@ -69,6 +67,7 @@ export const bindings = [
   ...bind(arms(s.second, ["sunitinib"], [], "none"), ae, "sunitinib-fatigue"),
   ...bind(intrigue, pfs, "intrigue-pfs", "intrigue-interaction"),
   ...bind({ ...intrigue, population: s.eleven(s.second) }, pfs, "intrigue-eleven"),
+  ...bind({ ...intrigue, population: { ...s.second, gistGenotype: ["kit-exon-9"] } }, pfs, "intrigue-exon9"),
   ...bind({ ...intrigue, population: s.loop }, pfs, "intrigue-loop"),
   ...bind({ ...intrigue, population: s.pocket }, pfs, "intrigue-pocket"),
   ...bind(intrigue, os, "intrigue-os-early", "intrigue-os"),

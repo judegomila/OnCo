@@ -4,8 +4,9 @@ import { gistTreatment } from "@/data/reasoning/gist-treatment";
 import * as s from "@/data/reasoning/gist-treatment/situations";
 import spike from "@/data/spikes/gist-treatment-papers";
 import { graph } from "@/lib/graph";
-import { evaluateDecision } from "./decision";
+import { evaluateDecision, optionSituations } from "./decision";
 import { compileDecisionModelToTool, distinguishingDimensions } from "./decision-compiler";
+import { evaluateEligibilityLite } from "./eligibility";
 import { interventionDrugs } from "./intervention";
 import { compareOptions } from "./reasoner";
 import { DIMENSIONS, type Situation } from "./situation";
@@ -16,6 +17,37 @@ const evaluate = (patient: Situation) => evaluateDecision(g, model, patient);
 const eligible = (patient: Situation) => evaluate(patient).filter(o => o.eligibility === "applies").map(o => o.id);
 
 describe("GIST treatment by mutation and setting", () => {
+  it("rejects contradictory child diagnoses even when the patient's other answers exactly match a branch", () => {
+    for (const option of model.options) for (const branch of optionSituations(option)) {
+      const branches = optionSituations(option);
+      const postImatinib = branch.gistSetting!.every(value => value.startsWith("after-imatinib"));
+      for (const [cancer, compatible] of [
+        ["gist-imatinib-resistant", postImatinib],
+        ["gist-pdgfra-d842v", branch.gistGenotype!.includes("pdgfra-d842v")],
+        ["gist-kit-exon-11", branch.gistGenotype!.includes("kit-exon-11")],
+      ] as const) {
+        const patient = { ...branch, cancer };
+        const context = option.id + " " + JSON.stringify(patient);
+        const expected = { eligibility: compatible ? "applies" : "ineligible", missingDimensions: [] };
+        expect(evaluate(patient).find(o => o.id === option.id), context).toMatchObject(expected);
+        expect(evaluateEligibilityLite(branches, patient, g.cancerParents), context).toEqual(expected);
+      }
+    }
+  });
+
+  it("keeps avapritinib available in every advanced D842V setting and out of adjuvant treatment", () => {
+    const option = model.options.find(o => o.id === "gist-avapritinib")!;
+    for (const setting of [s.first, s.second, s.third, s.fourth]) {
+      const patient = { ...setting, gistGenotype: s.d842v.gistGenotype };
+      expect(eligible(patient)).toEqual([option.id]);
+      expect(evaluateEligibilityLite(optionSituations(option), patient, g.cancerParents).eligibility).toBe("applies");
+      expect(eligible({ ...setting, gistGenotype: ["kit-pdgfra-wild-type"] })).toEqual([]);
+    }
+    expect(g.claims.get("gist-d842v-first")?.situation).toEqual(s.d842v);
+    expect(g.claims.get("gist-d842v-any-line")?.situation).toEqual(s.advancedD842v);
+    expect(g.claims.get("gist-navigator-response")?.situation).toEqual(s.advancedD842v);
+  });
+
   it("distinguishes a negative test from a missing one and keeps resistant disease off adjuvant imatinib", () => {
     expect(eligible(s.eleven(s.first))).toEqual(["gist-imatinib-standard"]);
     expect(eligible(s.nine)).toEqual(["gist-imatinib-high"]);
@@ -44,6 +76,42 @@ describe("GIST treatment by mutation and setting", () => {
     expect(g.claims.get("gist-intrigue-pocket")?.situation).toEqual(s.pocket);
     expect(g.claims.get("gist-insight-pending")?.searches[0].ongoingTrials).toEqual(["NCT05734105"]);
     expect(g.claims.get("gist-peak-registry")?.searches[0].ongoingTrials).toEqual(["NCT05208047"]);
+  });
+
+  it("separates the primary exon 9 subgroup from the exploratory blood subgroups and preserves arm order", () => {
+    const exon9 = "gist-intrigue-exon9";
+    expect(g.results.get(exon9)).toMatchObject({
+      pmid: "35947817", result: {
+        cohort: exon9, group: "Ripretinib", referenceGroup: "Sunitinib", estimate: 2.85,
+        confidenceInterval: { lower: 1.48, upper: 5.48, levelPercent: 95 },
+        source: { text: expect.stringContaining("median 13.8 v 5.5 months") },
+      },
+    });
+    expect(g.cohorts.get(exon9)).toMatchObject({ n: 60, containedIn: "gist-intrigue" });
+    expect(g.claims.get(exon9)?.situation).toEqual({ ...s.second, gistGenotype: ["kit-exon-9"] });
+    for (const [option, favours, opposes] of [
+      ["gist-sunitinib", [exon9, "gist-intrigue-pocket"], ["gist-intrigue-loop"]],
+      ["gist-ripretinib-second", ["gist-intrigue-loop"], [exon9, "gist-intrigue-pocket"]],
+    ] as const) {
+      const o = model.options.find(o => o.id === option)!;
+      expect(o.argumentsFor.map(a => a.claim)).toEqual(expect.arrayContaining([...favours]));
+      expect(o.argumentsAgainst.map(a => a.claim)).toEqual(expect.arrayContaining([...opposes]));
+    }
+  });
+
+  it("shows survival limitations, wild-type uncertainty and both liver warnings on the relevant cards", () => {
+    expect(g.surrogateClosure([model])).toEqual([]);
+    const against = (option: string) => model.options.find(o => o.id === option)!.argumentsAgainst.map(a => a.claim);
+    expect(against("gist-imatinib-standard")).toContain("gist-wild-type");
+    expect(against("gist-avapritinib")).toContain("gist-navigator-os");
+    for (const drug of ["sunitinib", "regorafenib"]) {
+      const warning = "gist-" + drug + "-hepatotoxicity";
+      expect(against("gist-" + drug)).toContain(warning);
+      expect(g.claims.get(warning)?.evidence[0].quote).toMatchObject({
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046041/",
+        text: expect.stringContaining("warning box for hepatotoxicity"),
+      });
+    }
   });
 
   it("keeps the single-arm limitation and the D842V safety denominator visible", () => {

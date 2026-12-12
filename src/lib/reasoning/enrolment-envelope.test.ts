@@ -3,8 +3,8 @@ import { argumentGraph } from "@/data/reasoning";
 import { CohortSchema, EnrolmentEnvelopeSchema, type ArgumentGraph, type Cohort, type EnrolmentEnvelope } from "./argument";
 import {
   ENVELOPE_CRITERIA, auditEnvelopeGrounding, auditEnvelopeSituationAgreement, encodedCriteria, envelopeNumberGrounding, envelopeRootCohorts,
-  envelopeSituationDisagreements, envelopeVerdict, evaluateEnrolmentEnvelope, optionEnrolment, quoteNumbers, resolveCohortEnvelope,
-  type EnvelopeCriterion, type EnvelopeFit, type EnvelopeGraph,
+  envelopeSituationDisagreements, envelopeVerdict, evaluateEnrolmentEnvelope, optionEnrolment, optionEnvelopeCohorts, quoteNumbers,
+  resolveCohortEnvelope, type EnvelopeCriterion, type EnvelopeFit, type EnvelopeGraph, type ReadEnvelope,
 } from "./enrolment-envelope";
 import { DIMENSIONS, numericBands, type Situation } from "./situation";
 
@@ -18,6 +18,23 @@ const FIRST_LINE: EnrolmentEnvelope = {
 };
 const OLDER: EnrolmentEnvelope = { ecogMax: 2, ageMin: 70, cns: "asymptomatic-allowed", renalMinCrCl: 60, enrolled: { ecog2Percent: 12.5 }, sources: [quote("Aged 70 or older, ECOG 0 to 2 (12.5% ECOG 2), creatinine clearance 60 mL/min or more.")] };
 const BRAIN: EnrolmentEnvelope = { cns: "required", leptomeningeal: "excluded", sources: [quote("Untreated or progressing brain metastases required; leptomeningeal disease excluded.")] };
+/** No performance-status limit recorded (as for MARIPOSA in the Wave 15 data). */
+const NO_ECOG: EnrolmentEnvelope = { ageMin: 18, cns: "asymptomatic-allowed", sources: [quote("18 Years. A participant with asymptomatic or previously treated and stable brain metastases may participate.")] };
+/** No performance-status limit recorded, but the share enrolled reported (as for RELATIVITY-047). */
+const NO_ECOG_REPORTED: EnrolmentEnvelope = {
+  ageMin: 12, cns: "treated-stable-only", enrolled: { ecog2Percent: 0, cnsPercent: 2.4 },
+  sources: [quote("12 years of age or older; 0% ECOG 2; 2.4% had brain metastases, treated and stable.")],
+};
+/** An exclusive ejection-fraction floor and a serum-creatinine route (as for DREAMseq). */
+const EXCLUSIVE_LVEF: ReadEnvelope = {
+  ecogMax: 1, renalMinCrCl: 40, renalSerumCreatinineAlternative: "or serum creatinine at most 1.5 times the upper limit of normal",
+  lvefMin: 45, lvefMinExclusive: true,
+  sources: [quote("ECOG 0 or 1. Serum creatinine =< 1.5 x ULN or CrCl >= 40 ml/min. Excluded: LVEF =< 45%.")],
+};
+/** A lower clearance floor for women and no other route (SECOMBIT's floors, without its serum creatinine route). */
+const FEMALE_FLOOR: ReadEnvelope = { renalMinCrCl: 60, renalMinCrClFemale: 50, sources: [quote("creatinine clearance >= 60 mL/min in males and >= 50 mL/min in females")] };
+/** An exclusive clearance floor (as for ASCENT's CrCl > 60 mL/min). */
+const EXCLUSIVE_CRCL: ReadEnvelope = { renalMinCrCl: 60, renalMinCrClExclusive: true, sources: [quote("creatinine clearance [CrCL] > 60 mL/min")] };
 
 function graph(cohorts: Cohort[], links: { claim: string; result: string; cohort: string; direction?: string }[] = []): EnvelopeGraph {
   return {
@@ -54,9 +71,28 @@ describe("guard 2: inheritance through containedIn", () => {
     cohort("loop-b", { containedIn: "loop-a" }),
   ]);
 
-  it("reads a cohort's own envelope before its parent's", () => {
-    expect(resolveCohortEnvelope(g, "trial")).toMatchObject({ envelope: FIRST_LINE, from: "trial", inherited: false });
-    expect(resolveCohortEnvelope(g, "trial-own")).toMatchObject({ envelope: OLDER, from: "trial-own", inherited: false });
+  it("reads a cohort's own envelope before its parent's, field by field", () => {
+    expect(resolveCohortEnvelope(g, "trial")).toMatchObject({ envelope: FIRST_LINE, from: "trial", inherited: false, chain: ["trial"] });
+    const own = resolveCohortEnvelope(g, "trial-own");
+    expect(own).toMatchObject({ from: "trial-own", inherited: false, chain: ["trial-own", "trial"] });
+    // Its own bounds win; the parent's bounds it does not state still hold, and the parent's figures are kept.
+    expect(own.envelope).toMatchObject({ ecogMax: 2, ageMin: 70, ageMax: 75, cns: "asymptomatic-allowed", renalMinCrCl: 60, lvefMin: 50 });
+    expect(own.envelope!.enrolled).toEqual({ ecog2Percent: 12.5, medianAge: 56 });
+    expect(own.envelope!.sources).toEqual([...OLDER.sources, ...FIRST_LINE.sources]);
+    expect(envelopeNumberGrounding(own.envelope!)).toEqual([]);
+    expect(evaluateEnrolmentEnvelope(g, "trial-own", {}, { ageYears: 76 }).findings[1]).toMatchObject({ fit: "outside", bound: "aged 70 to 75" });
+  });
+
+  it("merges a bound with its qualifiers, never a child's floor with a parent's exclusivity", () => {
+    const merged = graph([
+      cohort("p", { envelope: EXCLUSIVE_LVEF }),
+      cohort("c", { containedIn: "p", envelope: { lvefMin: 50, renalMinCrCl: 30, sources: [quote("LVEF 50% or more; CrCl 30 mL/min or more")] } }),
+    ]);
+    const e = resolveCohortEnvelope(merged, "c").envelope as ReadEnvelope;
+    expect(e).toMatchObject({ ecogMax: 1, lvefMin: 50, renalMinCrCl: 30 });
+    expect(e.lvefMinExclusive).toBeUndefined();
+    expect(e.renalSerumCreatinineAlternative).toBeUndefined();
+    expect(fitOf(evaluateEnrolmentEnvelope(merged, "c", {}, { lvefPercent: 50 }), "cardiac")).toBe("inside");
   });
 
   it("inherits from the nearest ancestor up a chain of single parents", () => {
@@ -143,6 +179,94 @@ describe("evaluateEnrolmentEnvelope", () => {
   });
 });
 
+describe("Wave 17B2: unrecorded bounds, reported shares, conflicts and strict floors", () => {
+  const g = graph([
+    cohort("t", { envelope: FIRST_LINE }), cohort("mariposa", { envelope: NO_ECOG }), cohort("relativity", { envelope: NO_ECOG_REPORTED }),
+    cohort("dreamseq", { envelope: EXCLUSIVE_LVEF }), cohort("female", { envelope: FEMALE_FLOOR }), cohort("strict", { envelope: EXCLUSIVE_CRCL }),
+  ]);
+
+  it("never calls a patient inside when a fact they state has no recorded bound", () => {
+    const settled: Partial<Situation> = { cnsMetastasisStatus: ["none"] };
+    expect(evaluateEnrolmentEnvelope(g, "mariposa", settled, { ageYears: 60 }).fit).toBe("inside");
+    const cases: [Partial<Situation>, Record<string, number>][] = [[{ ...settled, performanceStatus: ["3-4"] }, { ageYears: 60 }], [settled, { ageYears: 60, ecogScore: 4 }]];
+    for (const [patient, atoms] of cases) {
+      const r = evaluateEnrolmentEnvelope(g, "mariposa", patient, atoms);
+      expect(r.findings[0]).toMatchObject({ criterion: "ecog", fit: "not-stated", bound: "" });
+      expect(r.findings[0].via).not.toBe("none");
+      expect(r.fit).toBe("unknown");
+    }
+    // Never outside on an unrecorded bound alone, and a recorded outside still wins.
+    expect(evaluateEnrolmentEnvelope(g, "mariposa", { performanceStatus: ["3-4"] }, { ageYears: 16 }).fit).toBe("outside");
+    const option = { id: "opt", appliesTo: { cancer: "nsclc" } as Situation, argumentsFor: [{ claim: "for", summary: "for" }] };
+    const og = graph([cohort("mariposa", { envelope: NO_ECOG })], [{ claim: "for", result: "r", cohort: "mariposa" }]);
+    expect(optionEnrolment(og, option, { ...settled, performanceStatus: ["3-4"] }, { ageYears: 60 }).fit).toBe("unknown");
+    expect(optionEnrolment(og, option, settled, { ageYears: 60 }).fit).toBe("inside");
+  });
+
+  it("reports the share enrolled even where no bound is recorded", () => {
+    expect(evaluateEnrolmentEnvelope(g, "relativity", { performanceStatus: ["2"] }).findings[0])
+      .toMatchObject({ criterion: "ecog", fit: "not-stated", via: "band", patient: ["2"], enrolled: { percent: 0, of: "ECOG 2" } });
+    expect(evaluateEnrolmentEnvelope(g, "relativity", {}, { ecogScore: 2 }).findings[0])
+      .toMatchObject({ fit: "not-stated", via: "atom", patient: 2, enrolled: { percent: 0, of: "ECOG 2" } });
+    expect(evaluateEnrolmentEnvelope(g, "relativity", { performanceStatus: ["0-1"] }).findings[0].enrolled).toBeUndefined();
+    expect(evaluateEnrolmentEnvelope(g, "relativity", {}).findings[0]).toEqual({ criterion: "ecog", dimension: "performanceStatus", fit: "not-stated", bound: "", via: "none" });
+  });
+
+  it("carries a measured value that contradicts the stated band up to the cohort and the option", () => {
+    const r = evaluateEnrolmentEnvelope(g, "t", { performanceStatus: ["0-1"] }, { ecogScore: 2 });
+    expect(r.conflicts).toEqual(["ecog"]);
+    expect(evaluateEnrolmentEnvelope(g, "mariposa", { performanceStatus: ["0-1"] }, { ecogScore: 3 }).conflicts).toEqual(["ecog"]);
+    expect(evaluateEnrolmentEnvelope(g, "t", { performanceStatus: ["0-1"] }, { ecogScore: 1 }).conflicts).toBeUndefined();
+    const og = graph([cohort("t", { envelope: FIRST_LINE })], [{ claim: "for", result: "r", cohort: "t" }]);
+    const option = { id: "opt", appliesTo: { cancer: "nsclc" } as Situation, argumentsFor: [{ claim: "for", summary: "for" }] };
+    expect(optionEnrolment(og, option, { performanceStatus: ["0-1"], renalFunction: ["crcl-60-or-higher"] }, { ecogScore: 2, creatinineClearanceMlMin: 20 }).conflicts)
+      .toEqual(["ecog", "renal"]);
+    expect(optionEnrolment(og, option, { performanceStatus: ["0-1"] }, { ecogScore: 0 }).conflicts).toBeUndefined();
+  });
+
+  it("reads an exclusive ejection-fraction floor: 45 is outside DREAMseq's, 46 inside", () => {
+    expect([44, 45, 45.5, 46].map(v => fitOf(evaluateEnrolmentEnvelope(g, "dreamseq", {}, { lvefPercent: v }), "cardiac")))
+      .toEqual(["outside", "outside", "inside", "inside"]);
+    expect(evaluateEnrolmentEnvelope(g, "dreamseq", {}, { lvefPercent: 46 }).findings[4].bound).toBe("left ventricular ejection fraction above 45%");
+    expect(fitOf(evaluateEnrolmentEnvelope(g, "t", {}, { lvefPercent: 50 }), "cardiac")).toBe("inside");
+  });
+
+  it("reads a serum-creatinine route, a lower floor for women and an exclusive clearance floor", () => {
+    const renal = (c: string, v: number) => fitOf(evaluateEnrolmentEnvelope(g, c, {}, { creatinineClearanceMlMin: v }), "renal");
+    const band = (c: string, b: Situation["renalFunction"]) => fitOf(evaluateEnrolmentEnvelope(g, c, { renalFunction: b }), "renal");
+    // Below the clearance floor, the serum creatinine route may still admit the patient.
+    expect([20, 39, 40, 80].map(v => renal("dreamseq", v))).toEqual(["unknown", "unknown", "inside", "inside"]);
+    expect([band("dreamseq", ["crcl-under-30"]), band("dreamseq", ["crcl-30-to-59"]), band("dreamseq", ["crcl-60-or-higher"])]).toEqual(["unknown", "unknown", "inside"]);
+    expect(evaluateEnrolmentEnvelope(g, "dreamseq", {}, { creatinineClearanceMlMin: 39 }).findings[3].bound)
+      .toBe("creatinine clearance 40 mL/min or more, or serum creatinine at most 1.5 times the upper limit of normal");
+    // Between the floors for women and for men, sex decides, and it is not read here.
+    expect([49, 50, 55, 60].map(v => renal("female", v))).toEqual(["outside", "unknown", "unknown", "inside"]);
+    expect([band("female", ["crcl-under-30"]), band("female", ["crcl-30-to-59"]), band("female", ["crcl-60-or-higher"])]).toEqual(["outside", "unknown", "inside"]);
+    expect(evaluateEnrolmentEnvelope(g, "female", {}).findings[3].bound).toBe("creatinine clearance 60 mL/min or more (50 for women)");
+    expect(envelopeNumberGrounding(FEMALE_FLOOR)).toEqual([]);
+    expect(envelopeNumberGrounding({ ...FEMALE_FLOOR, renalMinCrClFemale: 45 })).toEqual([{ field: "renalMinCrClFemale", value: 45 }]);
+    // CrCl > 60: 60 is outside, and the 60-or-higher band is not settled.
+    expect([60, 60.5, 61].map(v => renal("strict", v))).toEqual(["outside", "inside", "inside"]);
+    expect([band("strict", ["crcl-30-to-59"]), band("strict", ["crcl-60-or-higher"])]).toEqual(["outside", "unknown"]);
+  });
+
+  it("reads a sub-cohort's own envelope, with its parent's bounds, instead of skipping to the root", () => {
+    const sg = graph(
+      [cohort("trial", { envelope: FIRST_LINE }), cohort("trial-old", { containedIn: "trial", envelope: OLDER }), cohort("trial-sub", { containedIn: "trial" })],
+      [{ claim: "old", result: "r-old", cohort: "trial-old" }, { claim: "sub", result: "r-sub", cohort: "trial-sub" }],
+    );
+    const opt = (claim: string) => ({ id: "opt", appliesTo: { cancer: "nsclc" } as Situation, argumentsFor: [{ claim, summary: claim }] });
+    expect(optionEnvelopeCohorts(sg, opt("old"))).toEqual(["trial-old"]);
+    // A sub-cohort with no envelope of its own reads its nearest ancestor's, once.
+    expect(optionEnvelopeCohorts(sg, opt("sub"))).toEqual(["trial"]);
+    const older: Partial<Situation> = { performanceStatus: ["2"], cnsMetastasisStatus: ["none"], renalFunction: ["crcl-60-or-higher"] };
+    const r = optionEnrolment(sg, opt("old"), older, { ageYears: 72, lvefPercent: 55 });
+    expect(r.fit).toBe("inside");
+    expect(r.cohorts[0]).toMatchObject({ cohort: "trial-old", from: "trial-old", chain: ["trial-old", "trial"] });
+    expect(optionEnrolment(sg, opt("old"), older, { ageYears: 76, lvefPercent: 55 }).fit).toBe("outside");
+  });
+});
+
 describe("optionEnrolment", () => {
   const g = graph(
     [
@@ -189,8 +313,8 @@ describe("optionEnrolment", () => {
 });
 
 describe("guard 1: monotonicity", () => {
-  const envelopes: EnrolmentEnvelope[] = [
-    FIRST_LINE, OLDER, BRAIN,
+  const envelopes: ReadEnvelope[] = [
+    FIRST_LINE, OLDER, BRAIN, NO_ECOG, NO_ECOG_REPORTED, EXCLUSIVE_LVEF, FEMALE_FLOOR, EXCLUSIVE_CRCL,
     { ecogMax: 0, ageMax: 69, cns: "excluded", renalMinCrCl: 45, lvefMin: 55, sources: [quote("ECOG 0, aged 69 or younger, CrCl 45, LVEF 55")] },
     { ecogMax: 3, ageMin: 18, cns: "active-allowed", leptomeningeal: "allowed", sources: [quote("ECOG 0 to 3, 18 or older")] },
   ];

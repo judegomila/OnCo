@@ -2687,6 +2687,167 @@ const INLINE_CONFIGS: Record<string, CompileConfig> = {
     ],
     asOf: "2026-12-12",
   },
+  "soft-tissue-sarcoma-decision": {
+    cancerId: "sarcoma",
+    entityIds: ["sarcoma", "leiomyosarcoma", "liposarcoma", "synovial-sarcoma", "undifferentiated-pleomorphic-sarcoma",
+      "malignant-peripheral-nerve-sheath-tumour", "retroperitoneal-sarcoma", "extremity-soft-tissue-sarcoma"],
+    title: "Treatment for adults with soft-tissue sarcoma",
+    short: "Soft-tissue sarcoma by type and previous treatment",
+    lede: `Use the type on your pathology report and your treatment history to find studies of surgery, radiotherapy and medicines. Advanced here means the sarcoma has spread or cannot be removed by surgery. ${LEDE_END}`,
+    icon: "compass",
+    guideline: model("soft-tissue-sarcoma", "soft-tissue-sarcoma-decision"),
+    questions: [
+      { id: "type", label: "Which type of sarcoma is on your report?", icon: "shape", options: [
+        { value: "lms", label: "Leiomyosarcoma", cancer: "leiomyosarcoma", set: { stsHistology: ["leiomyosarcoma"] } },
+        { value: "myxoid", label: "High-grade myxoid liposarcoma", cancer: "liposarcoma", set: { stsHistology: ["high-grade-myxoid-liposarcoma"] } },
+        { value: "lipo", label: "Other liposarcoma", cancer: "liposarcoma", set: { stsHistology: ["liposarcoma"] } },
+        { value: "synovial", label: "Synovial sarcoma", cancer: "synovial-sarcoma", set: { stsHistology: ["synovial-sarcoma"] } },
+        { value: "ups", label: "Undifferentiated pleomorphic sarcoma", cancer: "undifferentiated-pleomorphic-sarcoma", set: { stsHistology: ["undifferentiated-pleomorphic-sarcoma"] } },
+        { value: "mpnst", label: "Malignant peripheral nerve sheath tumour", cancer: "malignant-peripheral-nerve-sheath-tumour", set: { stsHistology: ["malignant-peripheral-nerve-sheath-tumour"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "setting", label: "Which treatment decision are you facing?", hint: "For advanced sarcoma, count different treatment plans, not individual cycles. Doxorubicin is an anthracycline.", icon: "clock", options: [
+        { value: "local", label: "Before surgery for a deep, high-grade tumour at least 5 cm across in a limb or the trunk wall", set: { stsSetting: ["high-risk-limb-trunk"] } },
+        { value: "retro", label: "Before surgery for a new tumour at the back of the abdomen (retroperitoneum)", set: { stsSetting: ["resectable-retroperitoneal"] } },
+        { value: "first", label: "First medicine for advanced sarcoma", set: { stsSetting: ["advanced-first-line"] } },
+        { value: "after", label: "After chemotherapy, but before having both an anthracycline and another regimen for advanced sarcoma", set: { stsSetting: ["advanced-after-chemotherapy"] } },
+        { value: "later", label: "After an anthracycline and at least one other treatment regimen for advanced sarcoma", set: { stsSetting: ["advanced-after-anthracycline-and-another"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "angiogenesis", label: "Have you had a medicine that blocks new blood vessel growth?", hint: "This matters for the pazopanib study after chemotherapy.", icon: "vessel", options: [
+        { value: "no", label: "No", set: { stsAngiogenesisInhibitor: ["naive"] } },
+        { value: "yes", label: "Yes", set: { stsAngiogenesisInhibitor: ["exposed"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "prior", label: "For synovial sarcoma, did your chemotherapy include an anthracycline or ifosfamide?", icon: "clock", options: [
+        { value: "yes", label: "Yes, one or both", set: { stsPriorBackbone: ["anthracycline-or-ifosfamide"] } },
+        { value: "no", label: "Neither", set: { stsPriorBackbone: ["neither"] } },
+        { value: "unknown", label: "Not known or does not apply" },
+      ] },
+      { id: "hla", label: "For synovial sarcoma, has your team confirmed a suitable HLA type for afami-cel?", hint: "HLA-A*02 alone does not tell you the exact type. Ask your team to check the full result.", icon: "scan", options: [
+        { value: "yes", label: "Confirmed suitable", set: { stsHla: ["eligible-a02"] } },
+        { value: "no", label: "Tested and unsuitable", set: { stsHla: ["ineligible"] } },
+        { value: "unknown", label: "Not tested, not known or does not apply" },
+      ] },
+      { id: "mage", label: "For synovial sarcoma, did the tumour test positive for MAGE-A4?", icon: "scan", options: [
+        { value: "positive", label: "Yes", set: { stsMageA4: ["positive"] } },
+        { value: "negative", label: "Tested and negative", set: { stsMageA4: ["negative"] } },
+        { value: "unknown", label: "Not tested, not known or does not apply" },
+      ] },
+    ],
+    unasked: [],
+    toolQuestions: [
+      "Has a sarcoma specialist confirmed my tumour type and grade?",
+      "What would shrinking the tumour mean for my symptoms or the operation?",
+      "Which treatments have been compared directly for my type of sarcoma?",
+    ],
+    notes: [
+      "This aid covers the soft-tissue types listed above. If your report names a different type, ask your team which studies fit.",
+      "The later treatment studies in liposarcoma included specific types. Ask your team to check the exact subtype and previous treatments before using those results.",
+    ],
+    links: [
+      { label: "Sarcoma", href: "/cancers/sarcoma/" },
+      { label: "Leiomyosarcoma", href: "/cancers/leiomyosarcoma/" },
+      { label: "Liposarcoma", href: "/cancers/liposarcoma/" },
+      { label: "Synovial sarcoma", href: "/cancers/synovial-sarcoma/" },
+    ],
+    asOf: "2026-12-12",
+  },
+  "cutaneous-scc-decision": {
+    cancerId: "cutaneous-scc",
+    entityIds: ["cutaneous-scc"],
+    title: "Immunotherapy for cutaneous squamous cell carcinoma (cSCC)",
+    short: "Immunotherapy for squamous cell cancer of the skin",
+    lede: `Explore the evidence for immunotherapy before surgery, after surgery and radiotherapy, or when surgery and radiotherapy cannot cure the cancer. ${LEDE_END}`,
+    icon: "compass",
+    guideline: model("cutaneous-scc-merkel", "cutaneous-scc-decision"),
+    questions: [
+      { id: "setting", label: "Where are you in treatment for this skin cancer?", icon: "clock", options: [
+        { value: "before", label: "Before planned surgery to remove the cancer" },
+        { value: "after", label: "After surgery to remove the cancer and radiotherapy" },
+        { value: "local", label: "It has grown locally and surgery or radiotherapy cannot cure it" },
+        { value: "spread", label: "It has come back or spread and surgery or radiotherapy cannot cure it" },
+        { value: "other", label: "Another situation, including surgery without radiotherapy" },
+        NOT_KNOWN,
+      ] },
+      { id: "risk", label: "After surgery and radiotherapy, did your team confirm a high risk of recurrence under the C-POST trial criteria?", hint: "Recurrence means the cancer coming back. Choose the last answer if you are at a different stage of treatment.", icon: "flag", options: [
+        { value: "high", label: "Yes, the high-risk criteria are met" },
+        { value: "no", label: "No, the criteria are not met" },
+        { value: "unknown", label: "Not known or does not apply" },
+      ] },
+    ],
+    // The model has one setting for C-POST. Unknown risk after radiotherapy leaves only that card open.
+    derived: [{
+      id: "stage", label: "Stage of treatment and risk of recurrence after surgery and radiotherapy", from: ["setting", "risk"],
+      answers: [
+        { value: "before", set: { csccSetting: ["resectable-before-surgery"] } },
+        { value: "high", set: { csccSetting: ["high-risk-resected-irradiated"] } },
+        { value: "unconfirmed", set: { csccSetting: ["high-risk-resected-irradiated", "other"] } },
+        { value: "local", set: { csccSetting: ["locally-advanced-not-curable"] } },
+        { value: "spread", set: { csccSetting: ["recurrent-or-metastatic"] } },
+        { value: "other", set: { csccSetting: ["other"] } },
+        { value: "unknown", set: {} },
+      ],
+      derive: ({ setting, risk }) => {
+        if (setting !== "after") return setting;
+        return risk === "high" ? "high" : risk === "no" ? "other" : "unconfirmed";
+      },
+    }],
+    unasked: [],
+    toolQuestions: [
+      "Which features on my report affect the risk of the cancer coming back?",
+      "Could surgery or radiotherapy still treat all of the cancer?",
+      "How could immunotherapy affect my immune system or a transplanted organ?",
+    ],
+    notes: [
+      "The studies before and after surgery asked different questions. Ask your team which results apply at this point in your care.",
+      "If you have had an organ transplant, discuss the risk of rejection with your transplant and cancer teams.",
+    ],
+    links: [
+      { label: "Cutaneous squamous cell carcinoma", href: "/cancers/cutaneous-scc/" },
+      { label: "Cemiplimab", href: "/drugs/cemiplimab/" },
+      { label: "Pembrolizumab", href: "/drugs/pembrolizumab/" },
+    ],
+    asOf: "2026-12-12",
+  },
+  "merkel-cell-decision": {
+    cancerId: "merkel-cell-carcinoma",
+    entityIds: ["merkel-cell-carcinoma"],
+    title: "Immunotherapy for Merkel cell carcinoma",
+    short: "Merkel cell carcinoma after surgery or when advanced",
+    lede: `Explore what studies found after complete removal of the cancer, when it came back nearby or when it spread to distant sites. ${LEDE_END}`,
+    icon: "compass",
+    guideline: model("cutaneous-scc-merkel", "merkel-cell-decision"),
+    questions: [
+      { id: "setting", label: "Which situation are you discussing with your team?", icon: "layers", options: [
+        { value: "resected", label: "Surgery removed all of the cancer", set: { mccSetting: ["completely-resected"] } },
+        { value: "local", label: "The cancer came back and is locally advanced", set: { mccSetting: ["recurrent-locally-advanced"] } },
+        { value: "metastatic", label: "The cancer has spread to distant sites", set: { mccSetting: ["metastatic"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "prior", label: "Have you had treatment that reaches the whole body for advanced Merkel cell carcinoma?", icon: "clock", options: [
+        { value: "none", label: "No, this would be the first such treatment", set: { mccPriorSystemic: ["none"] } },
+        { value: "chemo", label: "Yes, chemotherapy that has stopped working", set: { mccPriorSystemic: ["chemotherapy"] } },
+        { value: "unknown", label: "Not known or deciding about treatment after surgery" },
+      ] },
+    ],
+    unasked: [],
+    toolQuestions: [
+      "What is known about the risk of the cancer coming back after surgery?",
+      "Which studies included people who had the same treatment as me?",
+      "What side effects should I report straight away?",
+    ],
+    notes: [
+      "The first treatment studies looked at different groups of people. Their response rates cannot tell us which medicine works best.",
+      "If you have already had immunotherapy for advanced disease, ask your team about next steps. This aid does not cover that sequence.",
+    ],
+    links: [
+      { label: "Merkel cell carcinoma", href: "/cancers/merkel-cell-carcinoma/" },
+      { label: "Avelumab", href: "/drugs/avelumab/" },
+      { label: "Pembrolizumab", href: "/drugs/pembrolizumab/" },
+    ],
+    asOf: "2026-12-12",
+  },
 };
 
 const CONFIGS: Record<string, CompileConfig> = { ...INLINE_CONFIGS, ...COMPILED_TOOL_CONFIGS };

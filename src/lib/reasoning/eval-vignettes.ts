@@ -66,8 +66,15 @@ const mcrc = "metastatic-colorectal-decision";
 const crcFirst: Situation = { cancer: "colorectal", phase: ["metastatic-first-line"] };
 const wildCrc: Situation = { ...crcFirst, mismatchRepair: ["proficient"], rasStatus: ["wild-type"], brafStatus: ["wild-type"] };
 const sclcModel = "sclc-treatment-decision";
+const cmlModel = "cml-treatment-decision";
 const cllModel = "cll-treatment-decision";
 const csccModel = "cutaneous-scc-decision";
+const npcModel = "nasopharyngeal-carcinoma-decision";
+const npcCurative: Situation = { cancer: "nasopharyngeal", npcSetting: ["locoregionally-advanced-untreated"], npcRiskGroup: ["n2-3-or-t4n1"] };
+const npcFirst: Situation = { cancer: "nasopharyngeal", npcSetting: ["recurrent-or-metastatic"], npcPriorSystemic: ["none"], npcPriorPd1: ["none"] };
+const npcLater: Situation = { ...npcFirst, npcPriorSystemic: ["platinum"] };
+const npcAntibodies = ["npc-toripalimab-gp", "npc-camrelizumab-gp", "npc-tislelizumab-gp"];
+const npcRecurrent = ["npc-gp-first-line", ...npcAntibodies, "npc-pembrolizumab-later", "npc-toripalimab-later"];
 const merkelModel = "merkel-cell-decision";
 const merkelFirst: Situation = { cancer: "merkel-cell-carcinoma", mccSetting: ["metastatic"], mccPriorSystemic: ["none"] };
 const amlModel = "aml-mds-treatment-decision";
@@ -137,7 +144,20 @@ const stageThree = "nsclc-stage3-decision";
 const postConcurrent: Situation = { cancer: "nsclc", clinicalStage: ["III"], lungStage: ["IIIB"], resectability: ["locally-advanced"],
   nsclcCrt: ["after-concurrent-stable"] };
 
+const gist = "gist-treatment-decision", mpn = "mpn-treatment-decision";
+const kit11: Situation = { cancer: "gist", gistGenotype: ["kit-exon-11"] };
+const secondGist: Situation = { ...kit11, gistSetting: ["after-imatinib"] };
+const jakNaive: Situation = { cancer: "primary-myelofibrosis", mfRisk: ["high"], mfPriorJak: ["naive"], mfAnaemia: ["not-anaemic"] };
+const pvNaive: Situation = { cancer: "polycythaemia-vera", pvHydroxyurea: ["naive"], pvPhlebotomy: ["not-dependent"] };
+
 const missing: Case[] = [
+  ["gist-line-missing", "With KIT exon 11 confirmed, can we choose between adjuvant, first-line and salvage evidence without a treatment history?",
+    single(gist, kit11, { unknown: { "gist-adjuvant-three": ["gistSetting"], "gist-imatinib-standard": ["gistSetting"],
+      "gist-sunitinib": ["gistSetting"], "gist-ripretinib-fourth": ["gistSetting"] }, excludes: ["gist-avapritinib", "gist-imatinib-high"] })],
+  ["mpn-pv-history-missing", "Which decisions still depend on hydroxyurea history when polycythaemia vera requires phlebotomy?",
+    single(mpn, { cancer: "polycythaemia-vera", pvPhlebotomy: ["dependent"] },
+      { applies: ["mpn-haematocrit-below-45", "mpn-rusfertide"], unknown: { "mpn-ropeginterferon": ["pvHydroxyurea"],
+        "mpn-hydroxyurea": ["pvHydroxyurea"], "mpn-ruxolitinib-polycythaemia": ["pvHydroxyurea"] }, excludes: ["mpn-ruxolitinib-myelofibrosis"] })],
   ["sts-histology-missing", "Which first-line comparisons can be applied before the soft-tissue sarcoma subtype is known?",
     single("soft-tissue-sarcoma-decision", { cancer: "extremity-soft-tissue-sarcoma", stsSetting: ["advanced-first-line"] },
       { unknown: { "sts-lms-combination": ["stsHistology"], "sts-ifosfamide": ["stsHistology"], "sts-doxorubicin": ["stsHistology"], "sts-geddis": ["stsHistology"] },
@@ -210,10 +230,31 @@ const missing: Case[] = [
   ["mpn-platelets-and-prior-jak-missing", "Can myelofibrosis trial evidence be matched before the platelet count and earlier JAK inhibitor use are recorded?",
     single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfAnaemia: ["not-anaemic"] },
       { unknown: { "mpn-ruxolitinib-myelofibrosis": ["mfPlatelets", "mfPriorJak"], "mpn-pelabresib-ruxolitinib": ["mfPlatelets", "mfPriorJak"],
-        "mpn-fedratinib": ["mfPlatelets"], "mpn-pacritinib": ["mfPlatelets"] }, excludes: ["mpn-momelotinib", "mpn-danazol", "mpn-rusfertide"] })],
+        "mpn-fedratinib-first-line": ["mfPlatelets", "mfPriorJak"], "mpn-fedratinib": ["mfPlatelets", "mfPriorJak"], "mpn-pacritinib": ["mfPlatelets"] }, excludes: ["mpn-momelotinib", "mpn-danazol", "mpn-rusfertide"] })],
 ];
 
 const boundaries: Case[] = [
+  ["gist-exon-nine-dose", "Does advanced KIT exon 9 disease match the higher starting dose and its subgroup limitation?",
+    single(gist, { cancer: "gist", gistGenotype: ["kit-exon-9"], gistSetting: ["advanced-first-line"] },
+      { applies: ["gist-imatinib-high"], excludes: ["gist-imatinib-standard", "gist-avapritinib", "gist-sunitinib"],
+        scope: [["gist-meta-exon9", "gist-meta-survival", "residual", true]] })],
+  ["gist-wild-type-resection", "Does high recurrence risk alone qualify a KIT and PDGFRA wild-type tumour for either imatinib course?",
+    single(gist, { cancer: "gist", gistGenotype: ["kit-pdgfra-wild-type"], gistSetting: ["resected-high-risk"] },
+      { excludes: ["gist-adjuvant-one", "gist-adjuvant-three", "gist-adjuvant-six"] })],
+  ["mpn-middle-platelet-band", "Which trial populations cover high-risk, JAK-naive myelofibrosis with platelets between 50 and 99?",
+    single(mpn, { ...jakNaive, mfPlatelets: ["50-to-99"] },
+      { applies: ["mpn-ruxolitinib-myelofibrosis", "mpn-fedratinib-first-line", "mpn-pacritinib"],
+        excludes: ["mpn-pelabresib-ruxolitinib", "mpn-danazol", "mpn-momelotinib"],
+        scope: [["mpn-persist2-spleen", "mpn-d-persist2-population", "residual", true]] })],
+  ["cml-monitored-remission", "Does a deep response alone suffice to apply the treatment-free remission evidence?",
+    { model: cmlModel, visits: [
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski"] },
+        unknown: { "cml-tfr": ["cmlMonitoring"] }, excludes: ["cml-tfr-imatinib", "cml-imatinib"] },
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski"], cmlMonitoring: ["unavailable"] },
+        excludes: ["cml-tfr", "cml-tfr-imatinib"] },
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski-and-stim1"], cmlMonitoring: ["available"] },
+        applies: ["cml-tfr-imatinib"], open: [["cml-tfr-imatinib", "cml-stim1-remission-no-control"], ["cml-tfr-imatinib", "cml-euro-ski-36m-no-control"]] },
+    ] }],
   ["sts-later-liposarcoma", "Which later-line trials included liposarcoma after an anthracycline and another regimen?",
     single("soft-tissue-sarcoma-decision", { cancer: "liposarcoma", stsHistology: ["liposarcoma"], stsSetting: ["advanced-after-anthracycline-and-another"], stsAngiogenesisInhibitor: ["naive"] },
       { applies: ["sts-trabectedin", "sts-eribulin", "sts-dacarbazine"], pair: ["sts-eribulin", "sts-dacarbazine", "sts-eri-lipo-os"],
@@ -338,6 +379,33 @@ const boundaries: Case[] = [
 ];
 
 const comparisons: Case[] = [
+  ["gist-activation-loop", "After imatinib, does the exploratory INTRIGUE analysis apply to KIT exon 11 with secondary mutations only in exons 17 or 18?",
+    single(gist, { ...secondGist, gistResistance: ["exon-17-18-only"] },
+      { pair: ["gist-sunitinib", "gist-ripretinib-second", "gist-intrigue-pfs"], uncertainty: ["gist-ripretinib-second", "gist-insight-pending"],
+        scope: [["gist-intrigue-loop", "gist-intrigue-confirmation", "open", true]] })],
+  ["gist-binding-pocket", "Does the activation-loop finding extend to KIT exon 11 with secondary mutations confined to exons 13 or 14?",
+    single(gist, { ...secondGist, gistResistance: ["exon-13-14-only"] },
+      { pair: ["gist-sunitinib", "gist-ripretinib-second", "gist-intrigue-pfs"], excludes: ["gist-ripretinib-fourth"],
+        scope: [["gist-intrigue-loop", "gist-intrigue-confirmation", "open", false]] })],
+  ["mpn-proud-pv", "What direct evidence compares ropeginterferon with hydroxyurea before cytoreduction for polycythaemia vera?",
+    single(mpn, pvNaive, { pair: ["mpn-ropeginterferon", "mpn-hydroxyurea", "mpn-proud-12m"],
+      uncertainty: ["mpn-ropeginterferon", "mpn-no-ropeginterferon-vs-ruxolitinib"],
+      excludes: ["mpn-ruxolitinib-polycythaemia", "mpn-rusfertide"], scope: [["mpn-proud-36m", "mpn-d-proud-per-protocol", "residual", true]] })],
+  ["cml-first-line", "Does the initial molecular response comparison establish a survival advantage in chronic-phase CML?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["newly-diagnosed"] },
+      { applies: ["cml-dasatinib", "cml-nilotinib", "cml-bosutinib"], pair: ["cml-asciminib-first", "cml-imatinib", "cml-asc4first-imatinib"],
+        open: [["cml-asciminib-first", "cml-asc4first-os-maturity"]], uncertainty: ["cml-dasatinib", "cml-no-second-generation-os"],
+        excludes: ["cml-asciminib-later", "cml-ponatinib-t315i", "cml-tfr"] })],
+  ["cml-ascembl", "Which trial directly compared asciminib with bosutinib after multiple inhibitors without T315I or V299L?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["resistant-or-intolerant-after-multiple"], cmlMutation: ["neither"] },
+      { pair: ["cml-asciminib-later", "cml-bosutinib-later", "cml-ascembl-96w"], applies: ["cml-ponatinib-later"],
+        open: [["cml-asciminib-later", "cml-ascembl-os-maturity"], ["cml-ponatinib-later", "cml-pace-aoe-no-control"]],
+        excludes: ["cml-asciminib-first", "cml-asciminib-t315i-option", "cml-tfr"] })],
+  ["cml-t315i", "Can a T315I cohort and a ponatinib dose trial establish which drug works better?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["resistant-or-intolerant-after-one"], cmlMutation: ["t315i"] },
+      { pair: ["cml-asciminib-t315i-option", "cml-ponatinib-t315i"], uncertainty: ["cml-ponatinib-t315i", "cml-no-t315i-head-to-head"],
+        open: [["cml-asciminib-t315i-option", "cml-asciminib-t315i-no-control"], ["cml-ponatinib-t315i", "cml-optic-subgroup"]],
+        excludes: ["cml-asciminib-later", "cml-bosutinib-later", "cml-imatinib"] })],
   ["sts-first-lms", "In metastatic leiomyosarcoma, were the two first-line doxorubicin combinations compared directly?",
     single("soft-tissue-sarcoma-decision", { cancer: "leiomyosarcoma", stsHistology: ["leiomyosarcoma"], stsSetting: ["advanced-first-line"] },
       { applies: ["sts-lms-combination", "sts-ifosfamide", "sts-geddis", "sts-doxorubicin"], pair: ["sts-lms-combination", "sts-ifosfamide"],
@@ -359,6 +427,24 @@ const comparisons: Case[] = [
       { pair: ["csccm-avelumab-first-line", "csccm-pembrolizumab-first-line"], uncertainty: ["csccm-avelumab-first-line", "csccm-no-avelumab-vs-pembrolizumab"],
         open: [["csccm-avelumab-first-line", "csccm-jav-b-orr-no-control"], ["csccm-pembrolizumab-first-line", "csccm-kn17-orr-no-control"]],
         excludes: ["csccm-adjuvant-nivolumab-merkel", "csccm-avelumab-after-chemotherapy"] })],
+  ["npc-curative-immunotherapy", "Did any trial compare sintilimab during curative treatment with camrelizumab afterwards in nasopharyngeal carcinoma?",
+    single(npcModel, npcCurative,
+      { applies: ["npc-cisplatin-radiotherapy", "npc-gp-induction", "npc-sintilimab-curative"], uncertainty: ["npc-sintilimab-curative", "npc-no-sintilimab-vs-adjuvant-camrelizumab"],
+        open: [["npc-sintilimab-curative", "npc-cont-survival"], ["npc-sintilimab-curative", "npc-cont-setting"]],
+        excludes: ["npc-camrelizumab-adjuvant", ...npcRecurrent] })],
+  ["npc-adjuvant-camrelizumab", "Nasopharyngeal carcinoma after induction and chemoradiotherapy: has adjuvant camrelizumab been shown to lengthen life?",
+    single(npcModel, { cancer: "nasopharyngeal", npcSetting: ["after-induction-chemoradiotherapy"], npcRiskGroup: ["n2-3-or-t4n1"] },
+      { applies: ["npc-camrelizumab-adjuvant"], open: [["npc-camrelizumab-adjuvant", "npc-dipper-survival"], ["npc-camrelizumab-adjuvant", "npc-dipper-setting"]],
+        excludes: ["npc-cisplatin-radiotherapy", "npc-gp-induction", "npc-sintilimab-curative", ...npcRecurrent] })],
+  ["npc-first-line-antibodies", "Did any trial compare toripalimab, camrelizumab and tislelizumab with each other for recurrent nasopharyngeal carcinoma?",
+    single(npcModel, npcFirst,
+      { applies: ["npc-gp-first-line", ...npcAntibodies], pair: ["npc-toripalimab-gp", "npc-tislelizumab-gp"],
+        uncertainty: ["npc-toripalimab-gp", "npc-no-first-line-antibody-comparison"],
+        excludes: ["npc-camrelizumab-adjuvant", "npc-pembrolizumab-later", "npc-toripalimab-later"] })],
+  ["npc-after-platinum", "After platinum, did a PD-1 antibody alone beat chemotherapy in nasopharyngeal carcinoma?",
+    single(npcModel, npcLater,
+      { applies: ["npc-pembrolizumab-later", "npc-toripalimab-later"], open: [["npc-toripalimab-later", "npc-polaris-orr-no-control"]],
+        excludes: ["npc-gp-first-line", ...npcAntibodies, "npc-gp-induction"] })],
   ["chl-favourable", "Can radiotherapy be dropped after a negative scan following short-course ABVD?",
     single("hodgkin-lymphoma-decision", { cancer: "hodgkin-lymphoma", clinicalStage: ["II"], chlSetting: ["ghsg-favourable"], chlAge: ["18-60"], chlPetAfterAbvd: ["negative"] },
       { pair: ["chl-short-combined", "chl-omit-field", "chl-hd16-pfs"], excludes: ["chl-escalate", "chl-nivo-avd"] })],
@@ -593,7 +679,7 @@ const comparisons: Case[] = [
       { applies: ["aml-venetoclax-azacitidine-fit"], uncertainty: ["aml-venetoclax-azacitidine-fit", "aml-no-phase-iii-venetoclax-azacitidine-vs-induction"] })],
   ["mpn-jak-naive-adequate-counts", "Which first-line myelofibrosis treatments were compared directly when blood counts are adequate?",
     single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfPlatelets: ["100-or-more"], mfAnaemia: ["not-anaemic"], mfPriorJak: ["naive"] },
-      { applies: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib"], pair: ["mpn-pelabresib-ruxolitinib", "mpn-ruxolitinib-myelofibrosis", "mpn-manifest-spleen"],
+      { applies: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib-first-line"], pair: ["mpn-pelabresib-ruxolitinib", "mpn-ruxolitinib-myelofibrosis", "mpn-manifest-spleen"],
         excludes: ["mpn-momelotinib", "mpn-danazol", "mpn-pacritinib", "mpn-ruxolitinib-polycythaemia"] })],
   ["mpn-anaemic-after-jak", "What was compared directly in anaemic myelofibrosis after a JAK inhibitor?",
     single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfPlatelets: ["100-or-more"], mfAnaemia: ["anaemic"], mfPriorJak: ["exposed"] },
@@ -602,7 +688,7 @@ const comparisons: Case[] = [
   ["mpn-severe-thrombocytopenia", "With platelets below 50, has momelotinib been compared with pacritinib?",
     single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["high"], mfPlatelets: ["below-50"], mfAnaemia: ["anaemic"], mfPriorJak: ["exposed"] },
       { applies: ["mpn-pacritinib", "mpn-momelotinib"], pair: ["mpn-momelotinib", "mpn-pacritinib"], uncertainty: ["mpn-pacritinib", "mpn-no-momelotinib-vs-pacritinib"],
-        excludes: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib"] })],
+        excludes: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib-first-line", "mpn-fedratinib"] })],
   ["mpn-pv-hydroxyurea-resistant", "What was compared directly in polycythaemia vera after hydroxyurea failed?",
     single("mpn-treatment-decision", { cancer: "polycythaemia-vera", pvHydroxyurea: ["resistant-or-intolerant"], pvSpleen: ["enlarged"], pvPhlebotomy: ["dependent"] },
       { applies: ["mpn-ruxolitinib-polycythaemia", "mpn-best-available-after-hydroxyurea", "mpn-rusfertide", "mpn-haematocrit-below-45"],
@@ -624,6 +710,28 @@ const endocrineCourse = (middle: string): Episode => ({
 });
 
 const sequencing: Case[] = [
+  ["gist-extension-after-three", "When does the extension trial apply after high-risk resection and three tolerated years of imatinib?", {
+    model: gist, visits: [
+      { ...choice({ ...kit11, gistSetting: ["resected-high-risk"] }, "gist-adjuvant-three"), excludes: ["gist-adjuvant-six"] },
+      { ...choice({ ...kit11, gistSetting: ["after-three-adjuvant-years"] }, "gist-adjuvant-six"), excludes: ["gist-adjuvant-three", "gist-adjuvant-one"],
+        scope: [["gist-imadgist-dfs", "gist-extension-selection", "residual", true]] },
+    ],
+  }],
+  ["mpn-jak-to-anaemia", "How does the comparison change when anaemia develops after ruxolitinib?", {
+    model: mpn, visits: [
+      { ...choice({ ...jakNaive, mfPlatelets: ["100-or-more"] }, "mpn-ruxolitinib-myelofibrosis"), excludes: ["mpn-momelotinib"] },
+      { ...choice({ ...jakNaive, mfPlatelets: ["50-to-99"], mfPriorJak: ["exposed"], mfAnaemia: ["anaemic"] }, "mpn-momelotinib"),
+        pair: ["mpn-momelotinib", "mpn-danazol", "mpn-momentum-symptoms"], excludes: ["mpn-ruxolitinib-myelofibrosis"],
+        uncertainty: ["mpn-momelotinib", "mpn-no-momelotinib-vs-pacritinib"] },
+    ],
+  }],
+  ["mpn-pv-loss-of-control", "What changes after hydroxyurea resistance with renewed phlebotomy dependence but no spleen enlargement?", {
+    model: mpn, visits: [
+      { ...choice(pvNaive, "mpn-hydroxyurea"), excludes: ["mpn-ruxolitinib-polycythaemia", "mpn-rusfertide"] },
+      { ...choice({ ...pvNaive, pvHydroxyurea: ["resistant-or-intolerant"], pvPhlebotomy: ["dependent"], pvSpleen: ["not-enlarged"] },
+        "mpn-ruxolitinib-polycythaemia"), applies: ["mpn-rusfertide"], excludes: ["mpn-ropeginterferon", "mpn-hydroxyurea"] },
+    ], warnings: [["mpn-ruxolitinib-polycythaemia", "uncertainty", "mpn-no-ropeginterferon-vs-ruxolitinib"]],
+  }],
   ["mcrc-braf-sequence", "Does the later-line doublet trial cover progression after first-line encorafenib and cetuximab?",
     single(mcrc, { ...wildCrc, brafStatus: ["v600e"] }, { applies: ["mcrc-breakwater"], excludes: ["mcrc-beacon"] }),
     single(mcrc, { cancer: "colorectal", phase: ["metastatic-later-line"], brafStatus: ["v600e"], priorCrcLines: ["one"], priorRafMekEgfr: ["given"] },

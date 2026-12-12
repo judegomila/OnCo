@@ -9,9 +9,13 @@ export const second: Situation = { ...gist, gistSetting: ["after-imatinib"] };
 export const third: Situation = { ...gist, gistSetting: ["after-imatinib-sunitinib"] };
 export const fourth: Situation = { ...gist, gistSetting: ["after-imatinib-sunitinib-regorafenib"] };
 export const later: Situation = { ...gist, gistSetting: [...third.gistSetting!, ...fourth.gistSetting!] };
+export const advanced: Situation = { ...gist, gistSetting: [...first.gistSetting!, ...second.gistSetting!, ...later.gistSetting!] };
 export const kit = (s: Situation): Situation => ({ ...s, gistGenotype: ["kit-exon-11", "kit-exon-9"] });
 export const eleven = (s: Situation): Situation => ({ ...s, gistGenotype: ["kit-exon-11"] });
 export const nine: Situation = { ...first, gistGenotype: ["kit-exon-9"] };
 export const d842v: Situation = { ...first, gistGenotype: ["pdgfra-d842v"] };
+export const advancedD842v: Situation = { ...advanced, gistGenotype: d842v.gistGenotype };
+// Keep first line separate so a diagnosis of imatinib resistance rules out that branch alone.
+export const d842vBranches: Situation[] = [first, second, third, fourth].map(setting => ({ ...setting, gistGenotype: d842v.gistGenotype }));
 export const loop: Situation = { ...eleven(second), gistResistance: ["exon-17-18-only"] };
 export const pocket: Situation = { ...eleven(second), gistResistance: ["exon-13-14-only"] };

@@ -26,6 +26,7 @@ export const cohorts: Cohort[] = [
   cohort("sunitinib-interim", "gist-sunitinib", 312, "Randomised at the interim analysis", "sunitinib"),
   cohort("intrigue", "nct03673501", 453, "All participants randomised after imatinib"),
   cohort("intrigue-eleven", "nct03673501", 327, "KIT exon 11 intention-to-treat population", "intrigue"),
+  cohort("intrigue-exon9", "nct03673501", 60, "Primary KIT exon 9 mutation at randomisation", "intrigue"),
   cohort("intrigue-safety", "nct03673501", 444, "Treated participants in the safety analyses", "intrigue"),
   cohort("intrigue-ctdna", "nct03673501", 362, "Patients with a baseline blood sample analysed", "intrigue"),
   cohort("intrigue-loop", "nct03673501", 52, "KIT exon 11 plus activation loop mutations only in blood", "intrigue-ctdna"),

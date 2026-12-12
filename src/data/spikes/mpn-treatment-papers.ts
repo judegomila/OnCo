@@ -74,6 +74,16 @@ const papers: PaperInput[] = [
     caveats: ["Open-label after week 24.", "The week 48 summaries were defined after the fact."],
   }),
   paper({
+    id: "paper-simplify-1-momelotinib-ruxolitinib-jco-2017", name: "SIMPLIFY-1: momelotinib against ruxolitinib as the first JAK inhibitor for myelofibrosis",
+    pmid: "28930494", doi: "10.1200/JCO.2017.73.4418", journal: "Journal of Clinical Oncology", year: 2017, authors: "Mesa RA, Kiladjian JJ, Catalano JV, et al.", nct: "NCT01969838",
+    paperType: "rct", studyRole: "primary-report", participants: 432, cancers: MF, drugs: ["momelotinib", "ruxolitinib"], trials: ["simplify-1"],
+    tldr: "Momelotinib was no worse than ruxolitinib at shrinking the spleen and left more people free of transfusions, but it did not match ruxolitinib on symptoms.",
+    summary: "SIMPLIFY-1 randomly assigned 432 people with myelofibrosis who had never taken a JAK inhibitor to momelotinib or ruxolitinib for 24 weeks. A spleen volume reduction of at least 35% was seen in 26.5% and 29.0%, which met the test of non-inferiority. A symptom score at least halved in 28.4% and 42.2%, which did not.",
+    findings: ["Spleen volume reduction of at least 35%: 26.5% versus 29.0% (non-inferior).", "Symptom score at least halved: 28.4% versus 42.2% (non-inferiority not met).", "Free of transfusions at week 24: 66.5% versus 49.3% (nominal).", "Severe anaemia 5.6% versus 23.1%; peripheral neuropathy 10.3% versus 4.6%."],
+    whatItMeans: "The choice between the two trades symptom control against anaemia and transfusion need.",
+    caveats: ["The randomised comparison lasted 24 weeks.", "The transfusion results are nominal because formal testing stopped at the symptom result.", "Funded by Gilead Sciences."],
+  }),
+  paper({
     id: "paper-persist-2-pacritinib-jama-oncol-2018", name: "PERSIST-2: pacritinib against best available therapy in myelofibrosis with low platelets",
     pmid: "29522138", doi: "10.1001/jamaoncol.2017.5818", journal: "JAMA Oncology", year: 2018, authors: "Mascarenhas J, Hoffman R, Talpaz M, et al.", nct: "NCT02055781",
     paperType: "rct", studyRole: "primary-report", participants: 311, cancers: MF, drugs: ["pacritinib", "ruxolitinib"], trials: ["persist-2"],
@@ -178,6 +188,19 @@ const papers: PaperInput[] = [
 const t = (x: Omit<TrialInput, "kind" | "asOf">): TrialInput => ({ kind: "trial", asOf, ...x });
 
 const trials: TrialInput[] = [
+  t({
+    id: "simplify-1", name: "SIMPLIFY-1", nct: "NCT01969838", phase: "3", status: "mixed", yearReported: 2017, sponsor: "Gilead Sciences", enrolled: 432,
+    setting: "Myelofibrosis not yet treated with a JAK inhibitor: momelotinib versus ruxolitinib",
+    tldr: "SIMPLIFY-1 compared momelotinib with ruxolitinib as the first JAK inhibitor. Spleen shrinkage was similar and fewer people needed transfusions, but symptoms improved less often.",
+    summary: "SIMPLIFY-1 randomly assigned 432 patients to momelotinib or ruxolitinib for a 24-week double-blind phase. Spleen volume reduction of at least 35% at week 24 was 26.5% versus 29.0%, meeting non-inferiority; a 50% fall in symptom score was 28.4% versus 42.2%, not meeting it.",
+    result: "Spleen response non-inferior (26.5% vs 29.0%); symptom response not non-inferior (28.4% vs 42.2%).",
+    outcomes: [
+      { endpoint: "Spleen volume reduction of at least 35% at week 24", primary: true, unit: "%", arms: [{ name: "Momelotinib", n: 215, value: 26.5 }, { name: "Ruxolitinib", n: 217, value: 29 }], p: "0.011", source: "https://doi.org/10.1200/JCO.2017.73.4418" },
+      { endpoint: "At least 50% reduction in total symptom score at week 24", unit: "%", arms: [{ name: "Momelotinib", value: 28.4 }, { name: "Ruxolitinib", value: 42.2 }], p: "0.98", source: "https://doi.org/10.1200/JCO.2017.73.4418" },
+    ],
+    drugs: ["momelotinib", "ruxolitinib"], cancers: MF, technologies: ["kinase-inhibitors"], links: [ct("NCT01969838")],
+    keyPapers: ["paper-simplify-1-momelotinib-ruxolitinib-jco-2017"],
+  }),
   t({
     id: "persist-2", name: "PERSIST-2", nct: "NCT02055781", phase: "3", status: "mixed", yearReported: 2018, sponsor: "CTI BioPharma", enrolled: 311,
     setting: "Myelofibrosis with a platelet count of 100 x 10^9 per litre or less: pacritinib versus best available therapy",

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { agents } from "@/data/interactions";
 import { argumentGraph, decisionModels } from "@/data/reasoning";
 import { optionSituations } from "./decision";
-import { FLUOROPYRIMIDINES, optionDrugs } from "./patient-safety";
+import { FLUOROPYRIMIDINES, optionDrugs, topicalDrugs } from "./patient-safety";
 import { PRETREATMENT_SCREENS, QT_SCREENED, requiredScreensFor } from "./pretreatment-screens";
 import type { Situation } from "./situation";
 import { compareOptionsForBoard } from "./tumor-board";
@@ -22,9 +22,11 @@ const board = (option: string, extra: Partial<Situation> = {}) => {
   return { b, row: b.options.find(o => o.id === option)! };
 };
 const dims = (r: { requiredScreens: { dimension: string }[] }) => r.requiredScreens.map(s => s.dimension);
+const optionsGiving = (drugs: readonly string[]) =>
+  [...new Set(decisionModels.flatMap(m => m.options.filter(o => optionDrugs(o).some(d => drugs.includes(d))).map(o => o.id)))];
 
 describe("pre-treatment screens", () => {
-  it("asks each screen before the drugs that call for it, and stops once any value is stated", () => {
+  it("asks each screen before the drugs that call for it, and stops once a cleared value or a gate's value is stated", () => {
     const cases: [string, string, Partial<Situation>, Partial<Situation>][] = [
       ["opt-colon-fluoropyrimidine", "dpydStatus", { dpydStatus: ["normal-metaboliser"] }, { dpydStatus: ["poor-metaboliser"] }],
       ["dlbcl-r-chop", "hbvStatus", { hbvStatus: ["not-infected"] }, { hbvStatus: ["hbsag-positive"] }],
@@ -32,7 +34,12 @@ describe("pre-treatment screens", () => {
       ["dlbcl-r-chop", "cardiacFunction", { cardiacFunction: ["lvef-preserved"] }, { cardiacFunction: ["lvef-reduced"] }],
       ["opt-her2-tdm1", "cardiacFunction", { cardiacFunction: ["lvef-preserved"] }, { cardiacFunction: ["lvef-reduced"] }],
       ["opt-mnsclc-osimertinib", "baselineQtc", { baselineQtc: ["qtc-480-or-below"] }, { baselineQtc: ["qtc-over-480"] }],
+      // Wave 17B1: pacritinib's baseline ECG, and the ejection fraction before trametinib and ripretinib.
+      ["mpn-pacritinib", "baselineQtc", { baselineQtc: ["qtc-480-or-below"] }, { baselineQtc: ["qtc-over-480"] }],
+      ...optionsGiving(["trametinib", "ripretinib"]).map(o =>
+        [o, "cardiacFunction", { cardiacFunction: ["lvef-preserved"] }, { cardiacFunction: ["lvef-reduced"] }] as [string, string, Partial<Situation>, Partial<Situation>]),
     ];
+    expect(cases.length).toBeGreaterThan(8);
     for (const [option, dimension, cleared, abnormal] of cases) {
       const { b, row } = board(option);
       expect(dims(row), option).toContain(dimension);
@@ -70,6 +77,7 @@ describe("pre-treatment screens", () => {
   it("names only its own test, so one screen never answers for another", () => {
     const own: Record<string, RegExp> = {
       dpydStatus: /dpyd|\bdpd\b/i, hbvStatus: /hbv|hepatitis b/i, cardiacFunction: /cardiacFunction|lvef|ejection fraction/i, baselineQtc: /ecg|qtc/i,
+      thiamineLevel: /thiamine/i,
     };
     for (const rule of PRETREATMENT_SCREENS) {
       expect(own[rule.dimension].test(rule.test + rule.basis), rule.dimension).toBe(true);
@@ -91,8 +99,52 @@ describe("pre-treatment screens", () => {
       asked += screens.length;
       if (!optionDrugs(o).length) expect(screens, o.id).toEqual([]);
       for (const s of screens) expect(optionDrugs(o), o.id).toEqual(expect.arrayContaining(s.drugs));
-      if (optionDrugs(o).some(d => FLUOROPYRIMIDINES.includes(d))) expect(screens.map(s => s.dimension), o.id).toContain("dpydStatus");
+      // The DPYD test comes from the systemic labels; a cream the option applies to the skin has its own, which asks none.
+      const systemicFp = optionDrugs(o).some(d => FLUOROPYRIMIDINES.includes(d) && !topicalDrugs(o).includes(d));
+      expect(screens.map(s => s.dimension).includes("dpydStatus"), o.id).toBe(systemicFp);
     }
     expect(asked).toBeGreaterThan(40);
   }, SLOW_MS);
+
+  it("asks no DPYD test before fluorouracil cream, whose label asks none, and still asks it before an infusion", () => {
+    expect(dims(board("bcc-fluorouracil").row)).not.toContain("dpydStatus");
+    expect(dims(board("opt-colon-fluoropyrimidine").row)).toContain("dpydStatus");
+    // The cream's own gate still acts on a stated deficiency.
+    expect(board("bcc-fluorouracil", { dpydStatus: ["poor-metaboliser"] }).row.safety.some(a => a.gate === "dpyd-deficiency")).toBe(true);
+  });
+
+  it("asks a thiamine level before fedratinib every time, since no stated fact records one", () => {
+    const { b, row } = board("mpn-fedratinib");
+    const s = row.requiredScreens.find(x => (x.dimension as string) === "thiamineLevel")!;
+    expect(s.drugs).toEqual(["fedratinib"]);
+    expect(s.basis).toMatch(/Assess thiamine levels in all patients prior to starting INREBIC/);
+    expect(s.sources).toEqual(["https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0f55a2a-4e0c-4cba-8571-03e1424486d7"]);
+    expect(b.requiredScreens.find(x => (x.dimension as string) === "thiamineLevel")?.options).toContain("mpn-fedratinib");
+    const cleared: Partial<Situation> = { dpydStatus: ["normal-metaboliser"], hbvStatus: ["not-infected"], cardiacFunction: ["lvef-preserved"], baselineQtc: ["qtc-480-or-below"] };
+    expect(dims(board("mpn-fedratinib", cleared).row)).toEqual(["thiamineLevel"]);
+  });
+
+  it("keeps a screen when the statement mixes a cleared value with one a gate acts on, up to every value the dimension has", () => {
+    const every: [string, Partial<Situation>][] = [
+      ["opt-colon-fluoropyrimidine", { dpydStatus: ["normal-metaboliser", "intermediate-metaboliser", "poor-metaboliser"] }],
+      ["dlbcl-r-chop", { cardiacFunction: ["lvef-preserved", "lvef-reduced"] }],
+      ["opt-mnsclc-osimertinib", { baselineQtc: ["qtc-480-or-below", "qtc-over-480"] }],
+      ["dlbcl-r-chop", { hbvStatus: ["not-infected", "hbsag-positive"] }],
+    ];
+    for (const [option, extra] of every) {
+      const dimension = Object.keys(extra)[0];
+      const { row } = board(option, extra);
+      const s = row.requiredScreens.find(x => x.dimension === dimension);
+      expect(s, `${option} ${dimension}`).toBeDefined();
+      expect(s!.detail).toMatch(/stated only as .* which is not a result/);
+      // No gate acts on a mixed statement, so the screen is the only thing that speaks.
+      expect(row.safety.filter(a => a.dimension === dimension), `${option} ${dimension}`).toEqual([]);
+    }
+    // Two values one gate acts on together hand the screen to that gate.
+    const both = board("dlbcl-r-chop", { hbvStatus: ["hbsag-positive", "resolved-anti-hbc-positive"] }).row;
+    expect(dims(both)).not.toContain("hbvStatus");
+    expect(both.safety.some(a => a.dimension === "hbvStatus")).toBe(true);
+    // An intermediate or poor metaboliser before an infusion: neither gate acts on both values, so the test is still asked.
+    expect(dims(board("opt-colon-fluoropyrimidine", { dpydStatus: ["intermediate-metaboliser", "poor-metaboliser"] }).row)).toContain("dpydStatus");
+  });
 });

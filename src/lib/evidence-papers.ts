@@ -1,5 +1,6 @@
 import allTreatmentPapers from "@/data/spikes/all-treatment-papers";
 import amlMdsPapers from "@/data/spikes/aml-mds-papers";
+import analSccPapers from "@/data/spikes/anal-scc-papers";
 import bccTreatmentPapers from "@/data/spikes/bcc-treatment-papers";
 import biliaryTractPapers from "@/data/spikes/biliary-tract-papers";
 import breastAxillaRtPapers from "@/data/spikes/breast-axilla-rt-papers";
@@ -53,6 +54,7 @@ import rccReasoningPapers from "@/data/spikes/rcc-reasoning-papers";
 import { rectalNeoadjuvantPapers } from "@/data/spikes/rectal-neoadjuvant-papers";
 import redTeamIntegrityPapers from "@/data/spikes/red-team-integrity-papers";
 import softTissueSarcomaPapers from "@/data/spikes/soft-tissue-sarcoma-papers";
+import testicularGctPapers from "@/data/spikes/testicular-gct-papers";
 import thyroidTreatmentPapers from "@/data/spikes/thyroid-treatment-papers";
 import tnbcFulltextPapers from "@/data/spikes/tnbc-fulltext-papers";
 import { tnbcPerioperativePapers } from "@/data/spikes/tnbc-perioperative-papers";
@@ -69,6 +71,7 @@ import urothelialTreatmentPapers from "@/data/spikes/urothelial-treatment-papers
 const RECORDS = [
   allTreatmentPapers.entities,
   amlMdsPapers.entities,
+  analSccPapers.entities,
   bccTreatmentPapers.entities,
   biliaryTractPapers.entities,
   breastAxillaRtPapers.entities,
@@ -122,6 +125,7 @@ const RECORDS = [
   rectalNeoadjuvantPapers,
   redTeamIntegrityPapers.entities,
   softTissueSarcomaPapers.entities,
+  testicularGctPapers.entities,
   thyroidTreatmentPapers.entities,
   tnbcFulltextPapers.entities,
   tnbcPerioperativePapers,
@@ -129,7 +133,7 @@ const RECORDS = [
   urothelialTreatmentPapers.entities,
 ];
 
-export const EVIDENCE_PAPER_FILES = 60;
+export const EVIDENCE_PAPER_FILES = 62;
 
 /** Added to a search document's tags; one word that no question contains. */
 export const EVIDENCE_PAPER_TAG = "slicepaper";

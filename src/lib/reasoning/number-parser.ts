@@ -80,7 +80,7 @@ const LABELS: readonly RegExp[] = [
   // An identifier is a name: PMID 35653145, PMIDs 38687953 and 39561312, PMCID, DOI 10.1056/NEJMoa1234.
   /\b(?:PMIDs?|PMCIDs?|PubMed(?:\s+ID)?|NCT(?:\s+ID)?|DOI)\s*[:#]?\s*\d[\d./-]*(?:\s*(?:,|and|&)\s*\d[\d./-]*)*/gi,
   new RegExp(String.raw`\bCA[\s-]?\d{2,3}(?:[-.]\d{1,2})?(?![\d.])`, "g"),
-  new RegExp(String.raw`\b(?:Child-Pugh|BCLC|NYHA|FIGO|Binet|Rai|Lugano|Ann\s+Arbor|BI-RADS|PI-RADS|ASA|RECIST|CTCAE|MSKCC|IMDC|R-IPI|IPI|R-ISS|ISS)\s*(?:class|stage|grade|score|v(?:ersion)?\.?)?\s*\d+(?:\.\d+)?[a-d]?(?:\s*(?:or|to|and|-|/)\s*\d+)?`, "g"),
+  new RegExp(String.raw`\b(?:Child-Pugh|BCLC|NYHA|FIGO|Binet|Rai|Lugano|Ann\s+Arbor|BI-RADS|PI-RADS|ASA|RECIST|CTCAE|MSKCC|IMDC|R-IPI|IPI|R-ISS|ISS|CPG)\s*(?:class|stage|grade|score|v(?:ersion)?\.?)?\s*\d+(?:\.\d+)?[a-d]?(?:\s*(?:or|to|and|-|/)\s*\d+)?`, "g"),
   // TNM: cT1-2, pN0, ypT0, T3-4, M1.
   /(?<![A-Za-z0-9])(?:[cpyr]{1,2})?[TNM]\d[a-d]?(?:\s*[-/]\s*\d[a-d]?)?(?![A-Za-z0-9])/g,
   // Treatment line written as a number and a capital: 1L, 2L, 3L+, 2L/3L.

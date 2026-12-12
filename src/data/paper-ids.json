@@ -24256,6 +24256,81 @@
       "year": 2026,
       "journal": "JAMA Oncol",
       "doi": "10.1001/jamaoncol.2026.0020"
+    },
+    "11250991": {
+      "title": "Equivalence of three or four cycles of bleomycin, etoposide, and cisplatin chemotherapy and of a 3- or 5-day schedule in good-prognosis germ cell cancer: a randomized study of the European Organization for Research and Treatment of Cancer Genitourinary Tract Cancer Cooperative Group and the Medical Research Council",
+      "year": 2001,
+      "journal": "J Clin Oncol"
+    },
+    "16170162": {
+      "title": "Combination of paclitaxel, ifosfamide, and cisplatin is an effective second-line therapy for patients with relapsed testicular germ cell tumors",
+      "year": 2005,
+      "journal": "J Clin Oncol"
+    },
+    "17351252": {
+      "title": "Refining the optimal chemotherapy regimen for good-risk metastatic nonseminomatous germ-cell tumors: a randomized trial of the Genito-Urinary Group of the French Federation of Cancer Centers (GETUG T93BP)",
+      "year": 2007,
+      "journal": "Ann Oncol"
+    },
+    "18430910": {
+      "title": "Fluorouracil, mitomycin, and radiotherapy vs fluorouracil, cisplatin, and radiotherapy for carcinoma of the anal canal: a randomized controlled trial",
+      "year": 2008,
+      "journal": "JAMA"
+    },
+    "20354531": {
+      "title": "Chemoradiation for the treatment of epidermoid anal cancer: 13-year follow-up of the first randomised UKCCCR Anal Cancer Trial (ACT I)",
+      "year": 2010,
+      "journal": "Br J Cancer"
+    },
+    "21282539": {
+      "title": "Randomized trial of carboplatin versus radiotherapy for stage I seminoma: mature results on relapse and contralateral testis cancer rates in MRC TE19/EORTC 30982 study (ISRCTN27163214)",
+      "year": 2011,
+      "journal": "J Clin Oncol"
+    },
+    "23150707": {
+      "title": "Long-term update of US GI intergroup RTOG 98-11 phase III trial for anal carcinoma: survival, relapse, and colostomy failure with concurrent chemoradiation involving fluorouracil/mitomycin versus fluorouracil/cisplatin",
+      "year": 2012,
+      "journal": "J Clin Oncol"
+    },
+    "25135991": {
+      "title": "Patterns of relapse in patients with clinical stage I testicular cancer managed with active surveillance",
+      "year": 2015,
+      "journal": "J Clin Oncol"
+    },
+    "31901440": {
+      "title": "The 111 Study: A Single-arm, Phase 3 Trial Evaluating One Cycle of Bleomycin, Etoposide, and Cisplatin as Adjuvant Chemotherapy in High-risk, Stage 1 Nonseminomatous or Combined Germ Cell Tumours of the Testis",
+      "year": 2020,
+      "journal": "Eur Urol"
+    },
+    "33729863": {
+      "title": "Survival and New Prognosticators in Metastatic Seminoma: Results From the IGCCCG-Update Consortium",
+      "year": 2021,
+      "journal": "J Clin Oncol"
+    },
+    "35114169": {
+      "title": "Pembrolizumab for previously treated advanced anal squamous cell carcinoma: results from the non-randomised, multicohort, multicentre, phase 2 KEYNOTE-158 study",
+      "year": 2022,
+      "journal": "Lancet Gastroenterol Hepatol"
+    },
+    "36228644": {
+      "title": "Single-dose carboplatin followed by involved-node radiotherapy for stage IIA and stage IIB seminoma (SAKK 01/10): a single-arm, multicentre, phase 2 trial",
+      "year": 2022,
+      "journal": "Lancet Oncol"
+    },
+    "36913642": {
+      "title": "Surgery in Early Metastatic Seminoma: A Phase II Trial of Retroperitoneal Lymph Node Dissection for Testicular Seminoma With Limited Retroperitoneal Lymphadenopathy",
+      "year": 2023,
+      "journal": "J Clin Oncol"
+    },
+    "39167741": {
+      "title": "Personalized Chemotherapy on the Basis of Tumor Marker Decline in Poor-Prognosis Germ-Cell Tumors: Updated Analysis of the GETUG-13 Phase III Trial",
+      "year": 2024,
+      "journal": "J Clin Oncol"
+    },
+    "8874455": {
+      "title": "Epidermoid anal cancer: results from the UKCCCR randomised trial of radiotherapy alone versus radiotherapy, 5-fluorouracil, and mitomycin. UKCCCR Anal Cancer Trial Working Party. UK Co-ordinating Committee on Cancer Research",
+      "year": 1996,
+      "journal": "Lancet"
     }
   },
   "dois": {

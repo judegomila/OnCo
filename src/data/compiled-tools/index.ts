@@ -1,5 +1,6 @@
 import type { CompileConfig } from "@/lib/reasoning/decision-compiler";
 import { gallbladderPolypConfig } from "./gallbladder-polyp";
+import { prostateLocalisedCompiledConfig } from "./prostate-localised";
 
 /**
  * Compiled decision aids configured in their own files, keyed by decision-model id: those that replace a hand-written
@@ -9,4 +10,5 @@ import { gallbladderPolypConfig } from "./gallbladder-polyp";
  */
 export const COMPILED_TOOL_CONFIGS: Record<string, CompileConfig> = {
   "gallbladder-polyp-decision": gallbladderPolypConfig,
+  "prostate-localised-decision": prostateLocalisedCompiledConfig,
 };

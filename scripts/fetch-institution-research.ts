@@ -36,6 +36,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFile
 import { join } from "node:path";
 import { graph } from "../src/lib/graph";
 import type { Company, Institution, Person } from "../src/lib/schema";
+import { RESEARCH_QUARANTINE, RESEARCH_QUARANTINE_REASON } from "../src/lib/research-quarantine";
 import { publicPath, sleep, today, writeJson } from "./feed-utils";
 import { acronymMatches, bareDoi, CLINICAL_TRIAL_CONCEPT, institutionCoreTokens, matchAuthorToPerson, nameSimilarity, ONCOLOGY_SUBFIELD, researchWindow, type InstitutionResearch, type MatchConfidence, type ResearchAuthor, type ResearchIndex, type ResearchIndexRow, type ResearchWork } from "../src/lib/research";
 
@@ -371,17 +372,20 @@ async function main() {
     unresolved[id] = reason;
     if (checked && checked > cutoff && !RETRY_UNRESOLVED) recentlyUnresolved.add(id);
   }
-  // Existing snapshots: keep them, and refresh the oldest first once every institution has one.
+  for (const id of RESEARCH_QUARANTINE) {
+    if (known.has(id)) unresolved[id] = RESEARCH_QUARANTINE_REASON;
+  }
+  // Existing snapshots: keep them, except known misattributions, and refresh the oldest first.
   const onDisk = new Map<string, InstitutionResearch>();
   for (const f of readdirSync(dir)) {
     const id = f.replace(/\.json$/, "");
     if (!f.endsWith(".json")) continue;
-    if (!known.has(id)) { unlinkSync(join(dir, f)); continue; }
+    if (!known.has(id) || RESEARCH_QUARANTINE.has(id)) { unlinkSync(join(dir, f)); continue; }
     const r = readResearchFile(join(dir, f));
     if (r) onDisk.set(id, r); else unlinkSync(join(dir, f));
   }
   const queue = institutions
-    .filter((i) => (!ONLY || i.id === ONLY) && (ONLY || !recentlyUnresolved.has(i.id)))
+    .filter((i) => !RESEARCH_QUARANTINE.has(i.id) && (!ONLY || i.id === ONLY) && (ONLY || !recentlyUnresolved.has(i.id)))
     // Order: no snapshot yet (the curated institutions.json set first, since they need no lookup), then oldest snapshot first.
     .sort((a, b) => (onDisk.get(a.id)?.fetched ?? "").localeCompare(onDisk.get(b.id)?.fetched ?? "") || Number(!previous[a.id]) - Number(!previous[b.id]) || a.id.localeCompare(b.id))
     .slice(0, Number.isFinite(LIMIT) ? LIMIT : undefined);

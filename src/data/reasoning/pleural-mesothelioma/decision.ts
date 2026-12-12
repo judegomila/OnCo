@@ -50,7 +50,8 @@ export const decisions: DecisionModelInput[] = [{
       coAdministered: platinumChoices,
       argumentsFor: [reason("kn-os", "Adding pembrolizumab prolonged survival across the trial population."), choice],
       argumentsAgainst: [reason("kn-epi", "The epithelioid subgroup alone left the benefit uncertain."),
-        reason("kn-admit", "More people needed hospital care for serious side effects.")],
+        reason("kn-admit", "More people needed hospital care for serious side effects."),
+        reason("reg-eu-pembrolizumab", "In the EU, this combination is approved only for non-epithelioid disease, so the approval does not cover this cell type.")],
     },
     {
       id: meso("cisplatin-pemetrexed"), label: "Cisplatin and pemetrexed as first chemotherapy",

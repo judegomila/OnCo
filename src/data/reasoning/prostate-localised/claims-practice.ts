@@ -201,6 +201,10 @@ export const practiceClaims: ClaimInput[] = [
     statement: "NG131 restricts high-intensity focused ultrasound and cryotherapy to controlled trials against established interventions.",
     evidence: [
       line(ng("1.3.28", "Do not offer high-intensity focused ultrasound and cryotherapy to people with localised prostate cancer, other than in the context of controlled clinical trials comparing their use with established interventions.")),
+      // The note under 1.3.28, read against the raw page on 2026-12-12 (the page still "Last updated: 15 December 2021").
+      // NICE now calls its interventional procedures guidance "HealthTech guidance"; this is the wording it prints.
+      line(ng("1.3.28, note", "Because there was a lack of evidence on quality-of-life benefits and long-term survival, these interventions are not recommended in this guideline.")),
+      line(ng("1.3.28, note", "NICE's HealthTech guidance on focal therapy using high-intensity focused ultrasound for localised prostate cancer and focal therapy using cryoablation for localised prostate cancer found no major safety concerns, but evidence on efficacy is limited in quantity and there is a concern that prostate cancer is commonly multifocal.")),
     ],
   },
   {
@@ -241,11 +245,14 @@ export const practiceClaims: ClaimInput[] = [
   },
   {
     id: "prostate-aid", kind: "practice", situation: PROSTATE,
-    statement: "Offer an up-to-date decision aid and explain the limits of any nomogram predictions.",
+    statement: "Offer an up-to-date decision aid, explain the limits of any nomogram predictions, discuss every relevant option even where it is not offered locally, and find out how involved the person wishes to be.",
     evidence: [
       line(ng("1.1.6", "Use an up-to-date decision aid in all urological cancer multidisciplinary teams (MDTs). Healthcare professionals trained in its use should offer it to people with localised prostate cancer when making treatment decisions.")),
       line(ng("1.1.7", "Use nomograms together with people with prostate cancer to help: with decision making predict biopsy results predict pathological stage predict risk of treatment failure.")),
       line(ng("1.1.8", "Explain the reliability, validity and limitations of any predictions made using nomograms.")),
+      // 1.1.9 and 1.1.5, read against the raw page on 2026-12-12. Appended so the earlier lines keep their places.
+      line(ng("1.1.9", "Discuss all relevant management options in this guideline with people with prostate cancer and their partners or carers, even if they are not available through their local services.")),
+      line(ng("1.1.5", "Find out the extent to which the person wishes to be involved in their decision making, and ensure that they have sufficient information to do so.")),
     ],
   },
 ];

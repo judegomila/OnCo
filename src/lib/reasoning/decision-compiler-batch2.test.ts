@@ -7,7 +7,7 @@ import {
   type EligibilityProgram, type ToolInput,
 } from "@/lib/decision-tools";
 import { optionSituations } from "./decision";
-import { GAP_CARD_ID, buildCardEvidenceMeta, compileDecisionModelToTool, type CardSpec, type CompileConfig } from "./decision-compiler";
+import { GAP_CARD_ID, buildCardEvidenceMeta, compileDecisionModelToTool, type CardSpec, type CompileConfig, type QuoteRef } from "./decision-compiler";
 import { actionEvidenceFailures, inspectToolSafety } from "./eval-v4-tool-safety";
 
 /**
@@ -50,7 +50,8 @@ describe("Compiler batch 2: the gallbladder polyp aid compiled from the graph, s
     expect(HAND_WRITTEN_DECISION_TOOLS).toHaveLength(9);
     expect([...REFERENCE_DECISION_TOOLS, ...CLASSIC_DECISION_TOOLS].map((t) => t.id).sort()).toEqual(HAND_WRITTEN_DECISION_TOOLS.map((t) => t.id).sort());
     expect(REFERENCE_DECISION_TOOLS.filter((t) => CLASSIC_DECISION_TOOLS.includes(t))).toEqual([]);
-    expect(REFERENCE_DECISION_TOOLS).toEqual([classic]);
+    // Other compiled aids may replace their own hand-written aids too (localised prostate, once registered).
+    expect(REFERENCE_DECISION_TOOLS).toContain(classic);
     const served = toolById("gallbladder-polyp")!;
     expect(served).not.toBe(classic);
     expect(served.compiled?.model).toBe("gallbladder-polyp-decision");
@@ -305,5 +306,78 @@ describe("Compiler batch 2: the gallbladder polyp aid compiled from the graph, s
     const safe = compileDecisionModelToTool(g, model, { ...LIVE, cards: at(1, { safety: { tone: "surgery", action: "operate", subject: "gallbladder", supportingClaim: "gbpolyp-operate" } }) });
     expect(safe.cards.find((c) => c.id === "surgery-10mm")).toMatchObject({ subject: "gallbladder", supportingClaim: "gbpolyp-operate" });
     expect(() => compileDecisionModelToTool(g, model, { ...LIVE, cards: at(1, { safety: { supportingClaim: "gbpolyp-nope" } }) })).toThrow(/names unknown supporting claim gbpolyp-nope/);
+  });
+});
+
+/**
+ * Wave 18B, three small primitives a compiled aid needs to replace a hand-written aid without losing a word:
+ *  - G1: a companion card may match a derived question's answers (a screen read from several answers), on the server as
+ *    the browser's program already does;
+ *  - G2: a quote may be a run of a line's words (`excerpt`, checked against the line character for character, on word
+ *    boundaries) and may join further lines of the same source into one passage (`join`);
+ *  - G3: a quote may carry a locator in the grade's place (`caption`), such as "NG131 box 2".
+ */
+describe("Compiler primitives G1 to G3: derived companions, quote excerpts and joins, captions", () => {
+  const lineText = (claim: string, line = 0) => g.claims.get(claim)!.evidence[line].quote!.text;
+  const withQuotes = (i: number, quotes: QuoteRef[]) => CARDS.map((c, k) => (k === i ? ({ ...c, quotes } as CardSpec) : c));
+  const compileWith = (i: number, quotes: QuoteRef[]) => compileDecisionModelToTool(g, model, { ...LIVE, cards: withQuotes(i, quotes) });
+  const quotesOf = (tool: ReturnType<typeof compileWith>, id: string) => tool.cards.find((c) => c.id === id)!.quotes;
+
+  it("G1. shows a companion on a derived question's answers, leading on another, and the browser agrees on every combination", () => {
+    const named: CardSpec = {
+      id: "risk-named", title: "A risk factor the guideline names", meaning: "One or more of the four factors, read from the answers.",
+      companion: { risk: ["one-or-more"] }, lead: { growth: ["gone"] }, quotes: [{ claim: "gbpolyp-operate-risk", line: 0, grade: 5 }],
+    };
+    const tool = compileDecisionModelToTool(g, model, { ...LIVE, cards: [...CARDS, named], listOrder: undefined });
+    const client = clientTool(tool);
+    for (const a of answers) {
+      const ids = tool.decide(a);
+      expect(ids.includes("risk-named"), JSON.stringify(a)).toBe(riskOf(a) === "one-or-more");
+      // Leading, it comes before every option card; only the other leading companion, clarify-shape, may precede it.
+      if (riskOf(a) === "one-or-more" && growthOf(a) === "gone") expect(ids.slice(0, ids.indexOf("risk-named")).every((id) => id === "clarify-shape"), JSON.stringify(a)).toBe(true);
+      else if (ids.includes("risk-named")) expect(ids.at(-1), JSON.stringify(a)).toBe("risk-named");
+      expect(decideClient(client, a).map((d) => [d.card.id, d.status]), JSON.stringify(a)).toEqual(ids.map((id) => [id, tool.compiled!.status(a)[id]]));
+      // The other cards are untouched by the companion.
+      expect(ids.filter((id) => id !== "risk-named"), JSON.stringify(a)).toEqual(aid.decide(a));
+    }
+    expect(() => compileDecisionModelToTool(g, model, { ...LIVE, cards: [...CARDS, { ...named, companion: { risk: ["many"] } }], listOrder: undefined })).toThrow(/matches risk on many/);
+    expect(() => compileDecisionModelToTool(g, model, { ...LIVE, cards: [...CARDS, { ...named, lead: { nope: ["x"] } }], listOrder: undefined })).toThrow(/matches unknown question nope/);
+  });
+
+  it("G2. quotes a run of a line's words exactly as written, and refuses one the line does not hold, one that cuts a word, or the whole line", () => {
+    const text = lineText("gbpolyp-review");
+    const words = text.split(" ");
+    const excerpt = words.slice(0, 6).join(" ");
+    expect(quotesOf(compileWith(0, [{ claim: "gbpolyp-review", line: 0, grade: 1, excerpt }]), "grew-2mm")).toEqual([{ ...quotesOf(aid, "grew-2mm")[0], text: excerpt }]);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", excerpt: `${excerpt} invented` }])).toThrow(/does not hold as written/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", excerpt: excerpt.replace(/^\S/, "") }])).toThrow(/cuts a word/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", excerpt: words.slice(0, 6).join(" ").slice(0, -1) }])).toThrow(/cuts a word/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", excerpt: text }])).toThrow(/whole line/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", excerpt: ` ${excerpt}` }])).toThrow(/spaces at its ends/);
+  });
+
+  it("G2. joins lines of one source into one passage with the head line's grade, and refuses a join across sources or with its own grade", () => {
+    const risk = "gbpolyp-operate-risk";
+    const head: QuoteRef = { claim: risk, line: 0, grade: 5, join: [1, 2, 3, 4].map((line) => ({ claim: risk, line })) };
+    const [joined] = quotesOf(compileWith(3, [head]), "surgery-6-9-risk");
+    expect(joined.text).toBe([0, 1, 2, 3, 4].map((l) => lineText(risk, l)).join(" "));
+    expect(joined.grade).toBe(quotesOf(aid, "surgery-6-9-risk")[0].grade);
+    expect(joined.source).toEqual(quotesOf(aid, "surgery-6-9-risk")[0].source);
+    expect(quotesOf(compileWith(3, [{ ...head, joinWith: " … " }]), "surgery-6-9-risk")[0].text).toBe([0, 1, 2, 3, 4].map((l) => lineText(risk, l)).join(" … "));
+    // A line of another source cannot join: the block names one source.
+    const foley = quotesOf(aid, "surgery-6-9-risk")[0].source.url;
+    const other = [...g.claims.values()].find((c) => c.evidence[0]?.quote && c.evidence[0].quote.url !== foley && c.evidence[0].quote.url !== LIVE.guideline.url)!;
+    expect(() => compileWith(3, [{ ...head, join: [{ claim: other.id }] }])).toThrow(/joins a line of .* from /);
+    expect(() => compileWith(3, [{ ...head, join: [{ claim: risk, line: 1, grade: 5 }] }])).toThrow(/carries its own grade, caption or join/);
+    expect(() => compileWith(3, [{ claim: risk, joinWith: " " }])).toThrow(/names a join .* with no line to join/);
+    expect(() => compileWith(3, [{ ...head, join: [] }])).toThrow(/joins no line/);
+  });
+
+  it("G3. prints a caption where a grade goes, and refuses one beside a grade or one too long to be a locator", () => {
+    const [q] = quotesOf(compileWith(0, [{ claim: "gbpolyp-review", caption: "Foley et al., recommendation 7" }]), "grew-2mm");
+    expect(q).toEqual({ ...quotesOf(aid, "grew-2mm")[0], grade: "Foley et al., recommendation 7" });
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", grade: 1, caption: "Foley et al." }])).toThrow(/both a grade and a caption/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", caption: "x".repeat(81) }])).toThrow(/a caption is a short locator/);
+    expect(() => compileWith(0, [{ claim: "gbpolyp-review", caption: " " }])).toThrow(/a caption is a short locator/);
   });
 });

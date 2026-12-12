@@ -1,0 +1,132 @@
+src/data/rare/generated/carney-complex.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 268-411
+src/data/rare/generated/constitutional-mismatch-repair-deficiency-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 120
+src/data/rare/generated/generalized-lymphatic-anomaly.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 92-1023
+src/data/rare/generated/peutz-jeghers-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 165-1260
+src/data/rare/generated/lymphangioleiomyomatosis.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 184-714
+src/data/rare/generated/wiskott-aldrich-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 174-671
+scripts/rare/house.ts
+  s_1e233a6be244f1::t_25f5ba7c1736ee 1-34
+src/data/rare/generated/mutyh-related-polyposis.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 208-721
+scripts/rare/pipeline.ts
+  s_1e233a6be244f1::t_b1fcf185e7fd91 195
+  s_1e233a6be244f1::t_90316c08fb7273 19
+src/data/rare/generated/von-hippel-lindau-disease.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 577,596,619,634,1237,1685,1727
+src/data/rare/generated/dicer1-tumor-predisposition-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 309-562
+src/data/rare/generated/paroxysmal-nocturnal-hemoglobinuria.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 343-1413
+scripts/rare/gather.ts
+  s_1e233a6be244f1::t_1e96b4431e4af7 131-135
+  s_1e233a6be244f1::t_83ff228102abfb 70-74,77-86
+  s_1e233a6be244f1::t_5df621af439f60 75-76
+src/data/rare/generated/langerhans-cell-histiocytosis.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 806
+src/data/rare/generated/beckwith-wiedemann-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 127-855
+src/data/rare/generated/familial-adenomatous-polyposis.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 182-1531
+src/data/rare/generated/poems-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 332-1239
+src/data/rare/generated/autoimmune-lymphoproliferative-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 169-681
+src/data/rare/generated/oncogenic-osteomalacia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 566-1284
+src/data/rare/generated/rhabdoid-tumor-predisposition-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 90-471
+src/data/rare/generated/vexas-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 224
+src/data/rare/generated/beta-thalassemia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 185-892
+src/data/rare/generated/diamond-blackfan-anemia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 186-225
+src/data/rare/generated/gorlin-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 195-1746
+src/data/rare/generated/neurofibromatosis-type-1.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 188,291,482,523,545,573,599,1025,1633,1646,1662,1683
+src/data/rare/generated/rosai-dorfman-disease.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 230
+src/data/rare/generated/paraneoplastic-pemphigus.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 179-616
+src/data/rare/generated/whim-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 126-278
+src/data/rare/generated/friedreich-ataxia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 512
+src/data/rare/generated/wagr-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 108-505
+src/data/rare/generated/x-linked-cerebral-adrenoleukodystrophy.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 531-576
+src/data/rare/generated/cold-agglutinin-disease.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 300-659
+src/data/rare/generated/li-fraumeni-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 240-681
+src/data/rare/generated/fanconi-anemia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 266-902
+src/data/rare/generated/cardiofaciocutaneous-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 640
+src/data/rare/generated/birt-hogg-dube-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 144-1030
+src/data/rare/generated/hereditary-hemorrhagic-telangiectasia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 304-699
+src/data/rare/generated/multiple-endocrine-neoplasia-type-2.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 125,392,497,512,517
+src/data/rare/generated/noonan-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 201-1270
+src/data/rare/generated/primary-sclerosing-cholangitis.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 188-975
+src/data/rare/generated/dyskeratosis-congenita.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 283-290
+src/data/rare/generated/index.ts
+  s_1e233a6be244f1::t_0146770b848556 85
+src/data/rare/generated/multiple-endocrine-neoplasia-type-1.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 167-886
+src/data/rare/generated/pten-hamartoma-tumor-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 111-1436
+src/data/rare/generated/tenosynovial-giant-cell-tumor.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 1-1367
+src/data/rare/generated/werner-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 685-702
+src/data/rare/generated/idiopathic-aplastic-anemia.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 648
+src/data/rare/generated/xeroderma-pigmentosum.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 816
+src/data/rare/generated/costello-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 415-1416
+src/data/rare/generated/desmoid-tumor.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 161,182,215,236,266,276,289,296,419,538,556,560,571,599,899,1067,1121
+src/data/rare/generated/gata2-deficiency-spectrum.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 138-657
+src/data/rare/generated/hereditary-diffuse-gastric-cancer.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 148-519
+src/data/rare/generated/lambert-eaton-myasthenic-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 171-1094
+src/data/rare/generated/shwachman-diamond-syndrome.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 623
+src/data/rare/generated/erdheim-chester-disease.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 629
+src/data/rare/generated/hereditary-leiomyomatosis-and-renal-cell-cancer.json
+  s_1e233a6be244f1::t_e4732e30cd8f50 171-551
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "e762eb987bd1e9d5f935764d9d0cf799c8a2262e",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

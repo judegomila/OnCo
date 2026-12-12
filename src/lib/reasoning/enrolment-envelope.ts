@@ -22,7 +22,8 @@ import { numericBands, situationBranches, type AtomicValues, type Dimension, typ
  * MONOTONE. A measured atom (`ecogScore`, `ageYears`, `creatinineClearanceMlMin`, `lvefPercent`) is read before the band
  * it refines (`performanceStatus`, `ageBand`, `renalFunction`, `cardiacFunction`); a patient stated as several possible
  * values is inside only if every value is, and outside only if every value is. So learning more about a patient whose
- * finding is settled never reverses it: narrowing can move unknown to a settled answer, never inside to outside.
+ * finding is settled never reverses it within that population. A measured age below 18 overrides the adult convention
+ * for an unmeasured "under 70" band (see ageBandSpan).
  *
  * UNRECORDED IS NOT INSIDE. A criterion the patient states (ECOG 3, say) that no recorded bound covers is `not-stated`
  * for that criterion, and a cohort with such a finding is at best `unknown` overall, never `inside`: nobody recorded
@@ -167,12 +168,15 @@ const ECOG_BANDS: Readonly<Record<string, Span>> = { "0-1": { lo: 0, hi: 1 }, "2
  * `ageBand` values as spans of completed years, from the band definition in situation.ts, so a new cut there is read
  * here without change.
  */
-function ageBandSpan(value: string): Span | undefined {
+function ageBandSpan(value: string, ageMin?: number): Span | undefined {
   const b = numericBands("ageBand").find(x => x.value === value);
   if (!b) return undefined;
   const lo = b.minInclusive ? Math.ceil(b.min) : Math.floor(b.min) + 1;
   const hi = b.max === undefined ? Infinity : b.maxInclusive ? Math.floor(b.max) : Math.ceil(b.max) - 1;
-  return { lo, hi };
+  // At the standard adult trial floor, "under 70" means 18–69. The generic band starts at birth,
+  // which would make every such adult comparison uncertain. Never clip to a higher trial floor
+  // or to its ceiling. Measured ages and the consistency check below still use the actual age.
+  return { lo: value === "under-70" && ageMin === 18 ? 18 : lo, hi };
 }
 
 /** `renalFunction` bands in mL/min: below 30, 30 up to 60, 60 or more (situation.ts). Upper bounds exclusive. */
@@ -254,7 +258,7 @@ const CRITERIA: readonly CriterionSpec[] = [
     bound: e => e.ageMax === undefined ? `aged ${e.ageMin} or older` : e.ageMin === undefined ? `aged ${e.ageMax} or younger` : `aged ${e.ageMin} to ${e.ageMax}`,
     atomFit: (e, v) => (Number.isFinite(v) && v >= 0 ? (spanFit({ lo: Math.floor(v), hi: Math.floor(v) }, ageSpan(e)) as "inside" | "outside") : undefined),
     bandFit: (e, value) => {
-      const s = ageBandSpan(value);
+      const s = ageBandSpan(value, e.ageMin);
       return s ? spanFit(s, ageSpan(e)) : "unknown";
     },
     inBand: (value, v) => {

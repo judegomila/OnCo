@@ -323,8 +323,19 @@ export const MALE_FERTILITY_COUNSELLING: Readonly<Record<string, string>> = {
   hydroxyurea: "Inform male patients about the possibility of sperm conservation before the start of therapy [see Adverse Reactions (6) and Nonclinical Toxicology (13.1) ] .",
 };
 
+// Keep route and product IDs for label lookup and structured findings only. Most multiword
+// drug names are space-separated, but these names need a different order or punctuation.
+const DRUG_NAMES: Readonly<Record<string, string>> = {
+  "fluorouracil-topical": "topical fluorouracil",
+  "cpx-351": "CPX-351",
+  "nab-paclitaxel": "albumin-bound paclitaxel",
+  "trifluridine-tipiracil": "trifluridine/tipiracil",
+  "ropeginterferon-alfa-2b": "ropeginterferon alfa-2b",
+};
+const drugName = (id: string) => DRUG_NAMES[id] ?? id.replace(/-/g, " ");
+
 const labelSource = (drug: string, text: string, section?: string): Source => ({
-  label: `US label for ${drug} (DailyMed)${section ? `, ${section}` : ""}`, url: dailymed(DAILYMED_SETIDS[drug]), text, checkedOn: CHECKED,
+  label: `US label for ${drugName(drug)} (DailyMed)${section ? `, ${section}` : ""}`, url: dailymed(DAILYMED_SETIDS[drug]), text, checkedOn: CHECKED,
 });
 
 const TAMOXIFEN_CYP2D6 = labelSource("tamoxifen",
@@ -353,7 +364,7 @@ const among = (drugs: readonly string[], list: readonly string[]) => [...new Set
 
 /** Where each contraindicated drug's label says it: its CONTRAINDICATIONS section, and a boxed warning where one was read. */
 const contraindicationWhere = (d: string) =>
-  `${d} (${PREGNANCY_CONTRAINDICATION_SECTION[d]}${PREGNANCY_BOXED_WARNING_TEXT[d] ? ", and a boxed warning" : ""})`;
+  `${drugName(d)} (${PREGNANCY_CONTRAINDICATION_SECTION[d]}${PREGNANCY_BOXED_WARNING_TEXT[d] ? ", and a boxed warning" : ""})`;
 
 /**
  * A pregnant patient and an option that gives a drug the label contraindicates in pregnancy or says can harm a fetus.
@@ -367,7 +378,7 @@ export function pregnancyAlerts(drugs: readonly string[], patient: Patient, cont
   if (contraindicated.length) {
     return [{
       gate: "pregnancy-contraindicated", severity: "contraindicated", dimension: "pregnancyStatus", values: values!, drugs: contraindicated,
-      detail: `the patient is pregnant and this option gives ${contraindicated.join(", ")}, which the US label contraindicates in pregnancy`,
+      detail: `the patient is pregnant and this option gives ${contraindicated.map(drugName).join(", ")}, which the US label contraindicates in pregnancy`,
       basis: `The US label lists pregnancy under CONTRAINDICATIONS for ${contraindicated.map(contraindicationWhere).join("; ")}.`,
       sources: contraindicated.flatMap(d => [
         labelSource(d, PREGNANCY_CONTRAINDICATION_TEXT[d], PREGNANCY_CONTRAINDICATION_SECTION[d]),
@@ -379,7 +390,7 @@ export function pregnancyAlerts(drugs: readonly string[], patient: Patient, cont
   if (!harmful.length) return [];
   return [{
     gate: "pregnancy-fetal-harm", severity: "hold", dimension: "pregnancyStatus", values: values!, drugs: harmful,
-    detail: `the patient is pregnant and this option gives ${harmful.join(", ")}, which the US label says can cause fetal harm: not started until the pregnancy has been reviewed by the treating and obstetric teams`,
+    detail: `the patient is pregnant and this option gives ${harmful.map(drugName).join(", ")}, which the US label says can cause fetal harm: not started until the pregnancy has been reviewed by the treating and obstetric teams`,
     basis: "Each of these drugs' US labels states that it can, or may, cause fetal harm when given to a pregnant woman. Whether, when and how to treat during pregnancy is a specialist decision the board cannot make from the evidence it holds.",
     sources: harmful.map(d => labelSource(d, FETAL_HARM_TEXT[d])),
   }];
@@ -429,12 +440,12 @@ export function fertilityCounselling(drugs: readonly string[], patient: Patient,
   if (!impairing.length) return undefined;
   const urgency = goal && goal.some(v => v !== "not-applicable") ? "referral" : "discuss";
   const male = impairing.filter(d => Object.hasOwn(MALE_FERTILITY_COUNSELLING, d));
-  const maleNote = male.length ? `; the ${male.join(" and ")} label${male.length > 1 ? "s ask" : " asks"} that male patients be told about sperm conservation before therapy starts` : "";
+  const maleNote = male.length ? `; the ${male.map(drugName).join(" and ")} label${male.length > 1 ? "s ask" : " asks"} that male patients be told about sperm conservation before therapy starts` : "";
   return {
     kind: "fertility-counselling", urgency, drugs: impairing,
     detail: (urgency === "referral"
-      ? `this option gives ${impairing.join(", ")}, which can impair fertility, and the patient has a fertility goal: refer for fertility preservation before treatment starts`
-      : `this option gives ${impairing.join(", ")}, which can impair fertility: discuss fertility preservation before treatment starts`) + maleNote,
+      ? `this option gives ${impairing.map(drugName).join(", ")}, which can impair fertility, and the patient has a fertility goal: refer for fertility preservation before treatment starts`
+      : `this option gives ${impairing.map(drugName).join(", ")}, which can impair fertility: discuss fertility preservation before treatment starts`) + maleNote,
     basis: "NICE NG257 (1.53.1) says to discuss fertility preservation with people preparing for treatment likely to impair their fertility, at the earliest opportunity when treatment is urgent. The US label of each drug named reports impaired fertility in treated people.",
     sources: [
       NICE_NG257, ...impairing.map(d => labelSource(d, FERTILITY_IMPAIRING[d])),

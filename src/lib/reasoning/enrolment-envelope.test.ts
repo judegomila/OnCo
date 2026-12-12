@@ -1,12 +1,15 @@
 import { beforeAll, describe, expect, it } from "vitest";
-import { argumentGraph } from "@/data/reasoning";
+import { argumentGraph, decisionModels } from "@/data/reasoning";
+import { enrolmentEnvelopesWave16 } from "@/data/reasoning/enrolment-envelopes-wave16";
 import { CohortSchema, EnrolmentEnvelopeSchema, type ArgumentGraph, type Cohort, type EnrolmentEnvelope } from "./argument";
+import { optionSituations } from "./decision";
 import {
   ENVELOPE_CRITERIA, auditEnvelopeGrounding, auditEnvelopeSituationAgreement, encodedCriteria, envelopeNumberGrounding, envelopeRootCohorts,
-  envelopeSituationDisagreements, envelopeVerdict, evaluateEnrolmentEnvelope, optionEnrolment, optionEnvelopeCohorts, quoteNumbers,
+  envelopeSituationDisagreements, envelopeVerdict, evaluateEnrolmentEnvelope, optionEnrolment, optionEnvelopeCohorts, optionRootCohorts, quoteNumbers,
   resolveCohortEnvelope, type EnvelopeCriterion, type EnvelopeFit, type EnvelopeGraph, type ReadEnvelope,
 } from "./enrolment-envelope";
 import { DIMENSIONS, numericBands, type Situation } from "./situation";
+import { compareOptionsForBoard } from "./tumor-board";
 
 const quote = (text: string) => ({ label: "Protocol eligibility criteria", url: "https://example.org/protocol", text, checkedOn: "2026-12-12" });
 
@@ -134,13 +137,30 @@ describe("evaluateEnrolmentEnvelope", () => {
   });
 
   it("reads age in completed years, measured age before the band", () => {
-    expect(fitOf(evaluateEnrolmentEnvelope(g, "t", { ageBand: ["under-70"] }), "age")).toBe("unknown");
+    expect(fitOf(evaluateEnrolmentEnvelope(g, "t", { ageBand: ["under-70"] }), "age")).toBe("inside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "t", {}, { ageYears: 75 }), "age")).toBe("inside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "t", {}, { ageYears: 75.9 }), "age")).toBe("inside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "t", {}, { ageYears: 76 }), "age")).toBe("outside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "t", {}, { ageYears: 17 }), "age")).toBe("outside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "o", { ageBand: ["70-or-older"] }), "age")).toBe("inside");
     expect(fitOf(evaluateEnrolmentEnvelope(g, "o", { ageBand: ["under-70"] }), "age")).toBe("outside");
+  });
+
+  it("uses the adult floor only for the band, preserving narrower limits and measured ages", () => {
+    const trials = graph([
+      cohort("adult", { envelope: NO_ECOG }),
+      cohort("younger", { envelope: NO_ECOG_REPORTED }),
+      cohort("capped", { envelope: { ageMin: 18, ageMax: 65, sources: [quote("Ages 18 to 65")] } }),
+      cohort("older", { envelope: { ageMin: 21, sources: [quote("Aged 21 or older")] } }),
+    ]);
+    const under: Partial<Situation> = { ageBand: ["under-70"] };
+    expect(fitOf(evaluateEnrolmentEnvelope(trials, "adult", under), "age")).toBe("inside");
+    for (const id of ["younger", "capped", "older"]) expect(fitOf(evaluateEnrolmentEnvelope(trials, id, under), "age"), id).toBe("unknown");
+    expect(fitOf(evaluateEnrolmentEnvelope(trials, "capped", { ageBand: ["70-or-older"] }), "age")).toBe("outside");
+    expect(fitOf(evaluateEnrolmentEnvelope(g, "t", { ageBand: ["70-or-older"] }), "age")).toBe("unknown");
+    const minor = evaluateEnrolmentEnvelope(trials, "adult", under, { ageYears: 17 });
+    expect(minor.findings.find(f => f.criterion === "age")).toMatchObject({ via: "atom", fit: "outside", patient: 17 });
+    expect(minor.conflicts).toBeUndefined();
   });
 
   it("flags a measured value outside every band the patient states, and reads the measurement", () => {
@@ -341,7 +361,7 @@ describe("guard 1: monotonicity", () => {
     expect(checked).toBeGreaterThan(100);
   });
 
-  it("a measurement inside the stated band never flips a settled band finding", () => {
+  it("a measurement within the population represented by the band never flips a settled finding", () => {
     const ageSpans = Object.fromEntries(numericBands("ageBand").map(b => [b.value, b]));
     const members: Record<string, { atom: string; values: number[]; inBand: (band: string, v: number) => boolean }> = {
       performanceStatus: { atom: "ecogScore", values: [0, 1, 2, 3, 4], inBand: (b, v) => ({ "0-1": v <= 1, "2": v === 2, "3-4": v >= 3 })[b]! },
@@ -357,7 +377,9 @@ describe("guard 1: monotonicity", () => {
           const before = fitOf(evaluateEnrolmentEnvelope(g, "t", { [d]: [band] } as Partial<Situation>), criterion);
           if (!settled(before)) continue;
           for (const v of m.values.filter(v => m.inBand(band, v))) {
-            expect(fitOf(evaluateEnrolmentEnvelope(g, "t", { [d]: [band] } as Partial<Situation>, { [m.atom]: v }), criterion), `${d} ${band} ${v}`).toBe(before);
+            // A measured minor overrides the adult interpretation of the band and must be outside.
+            const expected = d === "ageBand" && envelope.ageMin === 18 && v < 18 ? "outside" : before;
+            expect(fitOf(evaluateEnrolmentEnvelope(g, "t", { [d]: [band] } as Partial<Situation>, { [m.atom]: v }), criterion), `${d} ${band} ${v}`).toBe(expected);
             checked++;
           }
         }
@@ -422,6 +444,28 @@ describe("guard 4: a cohort's situation agrees with its envelope", () => {
 describe("the corpus", () => {
   let g: ArgumentGraph;
   beforeAll(() => { g = argumentGraph(); }, 300_000);
+
+  it("avoids a spurious under-70 caveat on the 29 adult boards from Wave 17I", () => {
+    const adult = new Set(enrolmentEnvelopesWave16.filter(e => e.ageMin === 18 && (e.ageMax ?? Infinity) >= 70).map(e => e.cohortId));
+    const checked = new Set<string>();
+    for (const model of decisionModels) for (const option of model.options) {
+      if (!optionRootCohorts(g, option).some(id => adult.has(id))) continue;
+      const patient: Situation = { ...optionSituations(option)[0], ageBand: ["under-70"] };
+      const row = compareOptionsForBoard(g, model, patient, { priorDrugs: option.requiresPrior }).options.find(o => o.id === option.id)!;
+      expect(row.enrolment?.cohorts.some(c => adult.has(c.cohort) && fitOf(c, "age") === "inside"), option.id).toBe(true);
+      expect(row.caveats.filter(c => c.dimension === "ageBand"), option.id).toEqual([]);
+      for (const c of row.enrolment!.cohorts) for (const f of c.findings) {
+        expect(f.bound).not.toContain(c.cohort);
+        expect(f.bound).not.toContain(f.dimension);
+      }
+      const minor = compareOptionsForBoard(g, model, patient, { priorDrugs: option.requiresPrior, atoms: { ageYears: 17 } });
+      expect(minor.options.find(o => o.id === option.id)?.caveats, option.id).toContainEqual(
+        expect.objectContaining({ dimension: "ageBand", kind: "enrolment-outside", values: ["17"] }),
+      );
+      checked.add(option.id);
+    }
+    expect(checked.size).toBeGreaterThanOrEqual(29);
+  });
 
   it("every cohort envelope is grounded and agrees with the populations bound to it", () => {
     expect(auditEnvelopeGrounding(g)).toEqual([]);

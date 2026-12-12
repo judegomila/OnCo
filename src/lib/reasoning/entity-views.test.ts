@@ -48,12 +48,24 @@ describe("which records the graph models", () => {
     expect(m.trials.length + m.drugs.length + m.cancers.length).toBeGreaterThan(100);
   });
 
-  it("is a small part of the corpus, so the rest pay nothing", () => {
+  it("models only records the graph cites, so unmodeled records pay nothing", () => {
+    // Previously this checked `m.drugs.length / drugs < 0.1`, which broke as legitimate slice coverage crossed 10%
+    // of corpus drugs (54 slices). Measure what actually protects unmodeled pages: every modeled id carries a real
+    // view, and every unmodeled trial, drug and cancer resolves to null / false in O(1) without rendering a section.
     const g = graph();
-    const trials = g.kind("trial").length, drugs = g.kind("drug").length, cancers = g.kind("cancer").length;
-    expect(m.trials.length / trials).toBeLessThan(0.1);
-    expect(m.drugs.length / drugs).toBeLessThan(0.1);
-    expect(m.cancers.length / cancers).toBeLessThan(0.2);
+    const trialSet = new Set(m.trials), drugSet = new Set(m.drugs), cancerSet = new Set(m.cancers);
+    for (const t of g.kind("trial")) {
+      if (!trialSet.has(t.id)) { expect(trialReasoningView(t.id), t.id).toBeNull(); expect(hasReasoningStanding(t), t.id).toBe(false); }
+    }
+    for (const d of g.kind("drug")) {
+      if (!drugSet.has(d.id)) { expect(drugReasoningView(d.id), d.id).toBeNull(); expect(hasReasoningStanding(d), d.id).toBe(false); }
+    }
+    for (const c of g.kind("cancer")) {
+      if (!cancerSet.has(c.id)) { expect(cancerReasoningView(c.id), c.id).toBeNull(); expect(hasReasoningStanding(c), c.id).toBe(false); }
+    }
+    expect(g.kind("trial").length - m.trials.length).toBeGreaterThan(0);
+    expect(g.kind("drug").length - m.drugs.length).toBeGreaterThan(0);
+    expect(g.kind("cancer").length - m.cancers.length).toBeGreaterThan(0);
   });
 });
 

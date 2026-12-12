@@ -73,7 +73,7 @@ export const decisions: DecisionModelInput[] = [{
       appliesTo: s.firstLineMcc, intervention: arms.pembrolizumab.intervention, uncertainties: [merkelGap.id],
       argumentsFor: [reason("kn17-orr", "More than half of people had a response in a single-group study."),
         reason("kn17-os-3y", "More than half were alive at three years.")],
-      argumentsAgainst: [reason("kn17-ae", "Side effects led some people to stop pembrolizumab. The 2019 report included one treatment-related death.")],
+      argumentsAgainst: [reason("kn17-ae", "Side effects led some people to stop pembrolizumab. The initial report included one treatment-related death.")],
     },
     {
       id: csccm("retifanlimab-first-line"), label: "Retifanlimab as first systemic treatment for advanced disease",

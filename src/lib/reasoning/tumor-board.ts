@@ -1,5 +1,5 @@
-import { enrolmentEnvelopesWave15, type EnrolmentEnvelope as Wave15Envelope } from "@/data/reasoning/enrolment-envelopes-wave15";
-import { enrolmentEnvelopesWave16 } from "@/data/reasoning/enrolment-envelopes-wave16";
+import { enrolmentEnvelopesWave15 } from "@/data/reasoning/enrolment-envelopes-wave15";
+import { enrolmentEnvelopesWave16, type Wave16Envelope } from "@/data/reasoning/enrolment-envelopes-wave16";
 import type { ArgumentGraph } from "./argument";
 import { evaluateDecision, type DecisionModel, type DecisionOption, type EvaluationContext, type MissingDimension, type OptionEvaluation, type PriorLine } from "./decision";
 import { ENVELOPE_CRITERIA, optionEnrolment, type EnvelopeCriterion, type EnvelopeFinding, type EnvelopeGraph, type OptionEnrolment, type ReadEnvelope } from "./enrolment-envelope";
@@ -8,7 +8,7 @@ import {
   contraindicationAlertsFor, excludedOptions, fertilityCounsellingFor, optionDrugs, readDimensions, unreadFactsFor, type ContraindicatedOption, type SafetyAlert, type UnreadFact,
 } from "./patient-safety";
 import type { FertilityPrompt } from "./reproductive-safety";
-import { requiredScreensFor, type RequiredScreen } from "./pretreatment-screens";
+import { requiredScreensFor, type RequiredScreen, type ScreenDimension } from "./pretreatment-screens";
 import { GRADE_TIERS, compareOptions, dominates, type GradeTier, type OptionComparison } from "./reasoner";
 import {
   DIMENSIONS, DIMENSION_IMPLICATIONS, DIMENSION_NAMES, cancerAncestors, cancerRelation, type AtomicValues, type Dimension, type Situation,
@@ -417,7 +417,7 @@ export type BoardComparison = {
   /** Facts the patient states that no option of the model is written on. Returned even when the situation is rejected. */
   unreadFacts: UnreadFact[];
   /** Each unstated pre-treatment screen, with the open or pending options that call for it. Empty when rejected. */
-  requiredScreens: { dimension: Dimension; test: string; options: string[]; basis: string; sources: readonly string[] }[];
+  requiredScreens: { dimension: ScreenDimension; test: string; options: string[]; basis: string; sources: readonly string[] }[];
   /** Open or pending options every recorded trial protocol behind which leaves this patient out (`BoardOption.enrolment`). */
   outsideEnrolment: string[];
 };
@@ -497,16 +497,19 @@ export function bridgeHer2Low(patient: Situation, cancerParents?: ReadonlyMap<st
 // Enrolment envelopes and caveats
 // ---------------------------------------------------------------------------------------------------------------------
 
+type BoardEnvelope = ReadEnvelope & Pick<Wave16Envelope, "kpsMin">;
+
 /**
  * A Wave 15 or Wave 16 envelope in the `ReadEnvelope` shape `enrolment-envelope.ts` reads, forwarding exclusive lower
  * bounds, lower female clearance floors, and serum-creatinine alternatives directly to the engine.
  */
-function wave15Envelope(r: Wave15Envelope): ReadEnvelope {
+function wave15Envelope(r: Wave16Envelope): BoardEnvelope {
   const enrolled = Object.keys(r.enrolled).length ? { enrolled: { ...r.enrolled } } : {};
   return {
     ...(r.ecogMax !== undefined ? { ecogMax: r.ecogMax } : {}), ageMin: r.ageMin, ...(r.ageMax !== undefined ? { ageMax: r.ageMax } : {}), cns: r.cns,
+    ...(r.kpsMin !== undefined ? { kpsMin: r.kpsMin } : {}),
     ...(r.renalMinCrCl !== undefined ? { renalMinCrCl: r.renalMinCrCl } : {}),
-    ...("renalMinCrClExclusive" in r && r.renalMinCrClExclusive ? { renalMinCrClExclusive: true } : {}),
+    ...(r.renalMinCrClExclusive ? { renalMinCrClExclusive: true } : {}),
     ...(r.renalMinCrClFemale !== undefined ? { renalMinCrClFemale: r.renalMinCrClFemale } : {}),
     ...(r.renalSerumCreatinineAlternative ? { renalSerumCreatinineAlternative: r.renalSerumCreatinineAlternative } : {}),
     ...(r.lvefMin !== undefined ? { lvefMin: r.lvefMin } : {}),
@@ -516,7 +519,7 @@ function wave15Envelope(r: Wave15Envelope): ReadEnvelope {
   };
 }
 
-const WAVE15_ENVELOPES: ReadonlyMap<string, ReadEnvelope> = new Map([...enrolmentEnvelopesWave15, ...enrolmentEnvelopesWave16].map(r => [r.cohortId, wave15Envelope(r)]));
+const WAVE15_ENVELOPES: ReadonlyMap<string, BoardEnvelope> = new Map([...enrolmentEnvelopesWave15, ...enrolmentEnvelopesWave16].map(r => [r.cohortId, wave15Envelope(r)]));
 const envelopeGraphs = new WeakMap<ArgumentGraph, EnvelopeGraph>();
 
 /** The graph's cohorts with the Wave 15 envelopes attached where a cohort declares none of its own. */
@@ -593,16 +596,29 @@ export function boardCaveats(
       }
       continue;
     }
-    // No limit recorded. Said only for the facts trials most often bound: poor performance status, active brain disease.
-    if (safety.some(a => a.dimension === dimension)) continue;
+    // No directly comparable limit. Check for a bound on a different performance scale first.
     const ecog = typeof atoms?.ecogScore === "number" ? atoms.ecogScore : undefined;
     const values = valuesOf(patient, dimension);
     if (criterion === "ecog" && ((ecog !== undefined && ecog >= 2) || (ecog === undefined && allIn(values, POOR_PERFORMANCE)))) {
       const v = ecog !== undefined ? [String(ecog)] : [...values!];
+      // A Karnofsky bound survives inheritance, but cannot decide an ECOG score. Report it even
+      // when the board also raises a separate fitness warning for the stated performance status.
+      const cohorts = envelopeGraph(g).cohorts;
+      const kps = [...new Set(enrolment.cohorts.flatMap(c => c.chain ?? []))].flatMap(id => {
+        const envelope: BoardEnvelope | undefined = cohorts.get(id)?.envelope;
+        return envelope?.kpsMin === undefined ? [] : [{ id, min: envelope.kpsMin }];
+      });
+      if (kps.length) {
+        const bounds = [...new Set(kps.map(k => `KPS ≥ ${k.min}`))].join(" or ");
+        out.push({ option: opt.id, kind: "enrolment-uncertain", dimension, values: v, cohorts: kps.map(k => k.id), basis: ENVELOPE_BASIS,
+          detail: `The trial used the Karnofsky performance scale (${bounds}). ECOG ${v.join(" or ")} alone cannot establish whether this requirement was met.` });
+        continue;
+      }
+      if (safety.some(a => a.dimension === dimension)) continue;
       out.push({ option: opt.id, kind: "enrolment-unrecorded", dimension, values: v, basis: ENVELOPE_BASIS,
         detail: `performanceStatus = ${v.join(" or ")} (ECOG): no enrolment limit on performance status is recorded here for the trials behind this option, so whether they admitted anyone this unwell is not known; read the protocol before extrapolating its result` });
     }
-    if (criterion === "cns" && allIn(values, ACTIVE_CNS)) {
+    if (criterion === "cns" && allIn(values, ACTIVE_CNS) && !safety.some(a => a.dimension === dimension)) {
       out.push({ option: opt.id, kind: "enrolment-unrecorded", dimension, values: [...values!], basis: ENVELOPE_BASIS,
         detail: `cnsMetastasisStatus = ${values!.join(" or ")}: no brain-metastasis limit is recorded here for the trials behind this option, so whether they admitted active brain metastases is not known; CNS-directed treatment and the protocol's brain-metastasis criteria need review before relying on its result` });
     }
@@ -678,9 +694,10 @@ function boardFor(
   const base = compareOptions(g, model, patient);
   // A prior-line rule needs lines; drugs alone are lines of unknown outcome, which meet only a rule asking for any.
   const lines: EvaluationContext["priorLines"] = opts.priorLines ?? (opts.priorDrugs ? opts.priorDrugs.map(drug => ({ drug, outcome: "ongoing" as const })) : undefined);
-  const evaluated = new Map(evaluateDecision(g, model, patient, { atoms: opts.atoms, priorLines: lines }).map(o => [o.id, o]));
+  const context = { atoms: opts.atoms, priorLines: lines };
+  const evaluated = new Map(evaluateDecision(g, model, patient, context).map(o => [o.id, o]));
   const modelOptions = new Map(model.options.map(o => [o.id, o]));
-  const alerts = contraindicationAlertsFor(g, model, patient, [...evaluated.values()]);
+  const alerts = contraindicationAlertsFor(g, model, patient, [...evaluated.values()], context);
   const excluded = new Map(excludedOptions(alerts).map(c => [c.option, c]));
 
   const options: BoardOption[] = base.options.map(b => {
@@ -713,7 +730,7 @@ function boardFor(
     return {
       ...b, applies: OPEN.includes(verdict) && !excluded.has(b.id), eligibility: ev.eligibility, missingDimensions: ev.situationEligibility === "undetermined" ? ev.missingDimensions : [],
       verdict, dominatedBy: [], prerequisites, criteria: [...otherCriteria, ...classRules], rechallenge, safety,
-      requiredScreens: open ? requiredScreensFor(opt, patient, g.cancerParents) : [],
+      requiredScreens: open ? requiredScreensFor(opt, patient, g.cancerParents, opts.atoms) : [],
       ...(enrolment ? { enrolment } : {}),
       caveats: open ? boardCaveats(g, opt, patient, opts.atoms, enrolment, safety) : [],
       counselling: open ? fertilityCounsellingFor(opt, patient) : [],
@@ -763,7 +780,7 @@ function boardFor(
     .sort((a, b) => b.resolves.length - a.resolves.length || DIMENSION_NAMES.indexOf(a.dimension as Dimension) - DIMENSION_NAMES.indexOf(b.dimension as Dimension));
 
   const openOrPending = new Set([...available.map(o => o.id), ...pending.map(p => p.option)]);
-  const screens = new Map<Dimension, BoardComparison["requiredScreens"][number]>();
+  const screens = new Map<ScreenDimension, BoardComparison["requiredScreens"][number]>();
   for (const o of options) {
     if (!openOrPending.has(o.id)) continue;
     for (const r of o.requiredScreens) {
@@ -781,7 +798,7 @@ function boardFor(
     safetyWarnings: options.filter(o => openOrPending.has(o.id)).flatMap(o => o.safety.filter(a => a.severity === "warning")),
     unreadFacts,
     requiredScreens: [...screens.values()].map(s => ({ ...s, options: s.options.sort(byId) }))
-      .sort((a, b) => DIMENSION_NAMES.indexOf(a.dimension) - DIMENSION_NAMES.indexOf(b.dimension)),
+      .sort((a, b) => DIMENSION_NAMES.findIndex(d => d === a.dimension) - DIMENSION_NAMES.findIndex(d => d === b.dimension)),
     outsideEnrolment: options.filter(o => openOrPending.has(o.id) && o.enrolment?.fit === "outside").map(o => o.id).sort(byId),
   };
 }

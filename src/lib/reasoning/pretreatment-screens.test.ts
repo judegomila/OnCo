@@ -62,8 +62,12 @@ describe("pre-treatment screens", () => {
       const done = compareOptionsForBoard(g, f.model, { ...f.patient, ...cleared } as Situation);
       const screened = open.options.flatMap(o => o.requiredScreens);
       expect(screened.length, option).toBeGreaterThan(0);
-      expect(done.options.flatMap(o => o.requiredScreens), option).toEqual([]);
-      expect(done.requiredScreens, option).toEqual([]);
+      // The pending FLAURA2 combination still needs supplements after the measured screens clear.
+      const standing = option === "opt-mnsclc-osimertinib" ? ["opt-mnsclc-flaura2"] : [];
+      expect(done.options.flatMap(o => o.requiredScreens.map(s => [s.option, s.dimension])), option)
+        .toEqual(standing.map(id => [id, "pemetrexedSupplementation"]));
+      expect(done.requiredScreens.map(s => [s.options, s.dimension]), option)
+        .toEqual(standing.length ? [[standing, "pemetrexedSupplementation"]] : []);
       // Stating every screen cleared changes the screens, unread facts, and read-only enrolment caveats — never verdict, ranking, pending tests, or contraindications.
       const strip = (x: typeof open) => JSON.stringify({
         ...x, requiredScreens: [], unreadFacts: [],
@@ -77,7 +81,7 @@ describe("pre-treatment screens", () => {
   it("names only its own test, so one screen never answers for another", () => {
     const own: Record<string, RegExp> = {
       dpydStatus: /dpyd|\bdpd\b/i, hbvStatus: /hbv|hepatitis b/i, cardiacFunction: /cardiacFunction|lvef|ejection fraction/i, baselineQtc: /ecg|qtc/i,
-      thiamineLevel: /thiamine/i,
+      thiamineLevel: /thiamine/i, pemetrexedSupplementation: /folic acid|B12/i, tumourLysisRisk: /tumour lysis|\bTLS\b/i,
     };
     for (const rule of PRETREATMENT_SCREENS) {
       expect(own[rule.dimension].test(rule.test + rule.basis), rule.dimension).toBe(true);
@@ -111,6 +115,25 @@ describe("pre-treatment screens", () => {
     expect(dims(board("opt-colon-fluoropyrimidine").row)).toContain("dpydStatus");
     // The cream's own gate still acts on a stated deficiency.
     expect(board("bcc-fluorouracil", { dpydStatus: ["poor-metaboliser"] }).row.safety.some(a => a.gate === "dpyd-deficiency")).toBe(true);
+  });
+
+  it("keeps pemetrexed supplements and venetoclax TLS precautions distinct from missing tests", () => {
+    const pem = board("opt-mnsclc-keynote-189").row.requiredScreens.find(s => s.dimension === "pemetrexedSupplementation")!;
+    expect(pem.drugs).toEqual(["pemetrexed"]);
+    expect(pem.detail).toMatch(/oral folic acid and intramuscular vitamin B12/);
+    expect(pem.sources[0]).toContain("f5a860f3-37ec-429c-ae04-9c88d7c55c08");
+    expect(dims(board("opt-mnsclc-keynote-407").row)).not.toContain("pemetrexedSupplementation");
+
+    const cll = board("cll-venetoclax-obinutuzumab", { hbvStatus: ["not-infected"] });
+    expect(dims(cll.row)).not.toContain("hbvStatus");
+    const tls = cll.row.requiredScreens.find(s => s.dimension === "tumourLysisRisk")!;
+    expect(tls.drugs).toEqual(["venetoclax"]);
+    expect(tls.detail).toMatch(/TLS.*5-week dose ramp-up for CLL/);
+    expect(tls.sources[0]).toContain("b118a40d-6b56-cee3-10f6-ded821a97018");
+    const aml = board("aml-venetoclax-azacitidine-unfit").row.requiredScreens.find(s => s.dimension === "tumourLysisRisk")!;
+    expect(aml.detail).toMatch(/TLS.*ramp-up/);
+    expect(aml.detail + aml.basis).not.toMatch(/5-week/);
+    for (const s of [pem, tls, aml]) expect(s.detail).not.toMatch(/test before the first dose/i);
   });
 
   it("asks a thiamine level before fedratinib every time, since no stated fact records one", () => {

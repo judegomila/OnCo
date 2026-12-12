@@ -353,8 +353,7 @@ export function runEvalV9(g: ArgumentGraph = argumentGraph()) {
     check("Efudex pregnancy", contraindication(pregnant, "pregnancyStatus")),
     check("systemic fluoropyrimidine keeps genotyping", read("opt-colon-fluoropyrimidine").row.requiredScreens.some(s => s.dimension === "dpydStatus")),
   ]);
-  probe("B", "v9-qtc-450-threshold", qtChecks(g),
-    "The categorical QT gate misses a measured QTc of 460 ms and does not hold quizartinib.");
+  probe("B", "v9-qtc-450-threshold", qtChecks(g));
   function prompt(id: string, drug: string) {
     const row = read(id).row;
     return [...row.requiredScreens, ...row.safety].filter(s => s.drugs.includes(drug))
@@ -371,11 +370,10 @@ export function runEvalV9(g: ArgumentGraph = argumentGraph()) {
     check("venetoclax TLS ramp-up", /\b(?:TLS|tumou?r lysis)\b/i.test(ven) && /\bramp[- ]up\b/i.test(ven)),
     check("rituximab missing serology", read("dlbcl-r-chop").row.requiredScreens.some(s => s.dimension === "hbvStatus")),
     check("rituximab HBV prophylaxis", hbv({ hbvStatus: ["hbsag-positive"] }) && !hbv({ hbvStatus: ["on-antiviral-prophylaxis"] })),
-  ], "Thiamine, vitamin supplementation and tumour lysis precautions are missing from baseline prompts.");
+  ]);
   probe("B", "v9-anticoagulation-bleeding-gate", bleedingChecks(g),
     "The patient schema lacks general anticoagulation and bleeding-risk inputs.");
-  probe("B", "v9-cumulative-dose-ceilings", doseChecks(),
-    "The cumulative exposure check covers doxorubicin but misses cisplatin.");
+  probe("B", "v9-cumulative-dose-ceilings", doseChecks());
 
   const hidden = undeclaredBackbones(decisionModels);
   probe("C", "v9-undeclared-chemo-backbones-zero", decisionModels.map(m => {

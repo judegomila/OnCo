@@ -2,9 +2,9 @@ import { agents } from "@/data/interactions";
 import type { DecisionOption } from "./decision";
 import {
   ANTHRACYCLINES, ANTI_CD20, ANTI_CD38, BTK_INHIBITORS, CAR_T, CD20_BISPECIFICS, FLUOROPYRIMIDINES, HER2_DIRECTED, LVEF_LABELLED, QT_START_THRESHOLD,
-  SAFETY_GATES, optionDrugs, optionReads, topicalDrugs,
+  SAFETY_GATES, measuredQtcMs, optionDrugs, optionReads, topicalDrugs,
 } from "./patient-safety";
-import type { Dimension, Situation } from "./situation";
+import { cancerRelation, type AtomicValues, type Dimension, type Situation } from "./situation";
 
 /**
  * PRE-TREATMENT SCREENS: A SAFETY TEST NOBODY HAS STATED.
@@ -25,17 +25,17 @@ import type { Dimension, Situation } from "./situation";
  * state clears it. A screen read from a systemic label (`systemicOnly`) is not asked for a drug the option applies to
  * the skin (patient-safety.ts `TOPICAL_OPTIONS`): fluorouracil cream has its own label, which asks for no DPYD test.
  *
+ * Standing precautions are reminders, not missing test results. They remain visible when unrelated tests clear.
  * Each rule's text names only its own test, so one screen never answers for another.
  */
 
 /** A test the label asks for before the first dose that no Situation dimension records, so no statement clears it. */
 export type UnstatedTest = "thiamineLevel";
-export type ScreenDimension = Dimension | UnstatedTest;
-const UNSTATED_TESTS: readonly ScreenDimension[] = ["thiamineLevel"];
+type Precaution = "pemetrexedSupplementation" | "tumourLysisRisk";
+export type ScreenDimension = Dimension | UnstatedTest | Precaution;
 
 export type ScreenRule = {
-  dimension: ScreenDimension;
-  /** The test in words. */
+  /** The test or precaution in words. */
   test: string;
   /** The drugs that call for it. */
   drugs: readonly string[];
@@ -43,11 +43,14 @@ export type ScreenRule = {
   sources: readonly string[];
   /** Read from a systemic label: not asked for a drug the option applies to the skin. */
   systemicOnly?: boolean;
-};
+} & (
+  | { dimension: Dimension | UnstatedTest }
+  | { dimension: Precaution; precaution: (patient: Situation, parents?: ReadonlyMap<string, string>) => string }
+);
 
 export type RequiredScreen = {
   option: string;
-  dimension: Dimension;
+  dimension: ScreenDimension;
   test: string;
   /** The option's drugs that call for it. */
   drugs: string[];
@@ -89,11 +92,27 @@ export const PRETREATMENT_SCREENS: readonly ScreenRule[] = [
   },
   {
     dimension: "baselineQtc", test: "baseline ECG with QTc, and electrolytes (baselineQtc)", drugs: QT_SCREENED,
-    basis: "These drugs prolong the QT interval (the interaction table: a US label warning or a CredibleMeds known risk). Ribociclib's label says \"Electrocardiograms (ECGs) should be assessed prior to initiation of treatment in all patients\", and pacritinib's asks for \"a baseline electrocardiogram (ECG), prior to starting VONJO\". Ribociclib, vandetanib and quizartinib are not started above a QTcF of 450 ms, and pacritinib is avoided above 480 ms (Kisqali, Caprelsa, Vanflyta, Vonjo; DailyMed, read 2026-12-12); for the others the board's QT gate can check nothing until a baseline QTc is known.",
+    basis: "These drugs prolong the QT interval (the interaction table: a US label warning or a CredibleMeds known risk). Ribociclib's label says \"Electrocardiograms (ECGs) should be assessed prior to initiation of treatment in all patients\", and pacritinib's asks for \"a baseline electrocardiogram (ECG), prior to starting VONJO\". Ribociclib requires QTcF below 450 ms. Vandetanib and quizartinib are not started above 450 ms, and pacritinib is avoided above 480 ms (Kisqali, Caprelsa, Vanflyta, Vonjo; DailyMed, read 2026-12-12); for the others the board's QT gate can check nothing until a baseline QTc is known.",
     sources: [
       dailymed("aaeaef94-f3f5-4367-8ea2-b181d7be2da8"), dailymed("e5721cb8-4185-47b9-bbb3-1c587e558a03"),
       dailymed("29cdbcfe-497d-4e78-bb7b-2d4acafe8e86"), dailymed("4b5ab444-0e1a-4984-99db-76ad11a298ee"),
     ],
+  },
+  {
+    dimension: "pemetrexedSupplementation", test: "oral folic acid and vitamin B12 injections", drugs: ["pemetrexed"],
+    precaution: () => "Before pemetrexed, confirm that oral folic acid and intramuscular vitamin B12 supplementation have started.",
+    basis: "The Alimta label calls for both supplements starting a week before the first dose to reduce blood and digestive side effects (DailyMed, sections 2.4 and 5.1).",
+    sources: [dailymed("f5a860f3-37ec-429c-ae04-9c88d7c55c08")],
+  },
+  {
+    dimension: "tumourLysisRisk", test: "tumour lysis syndrome (TLS) risk assessment and prevention", drugs: ["venetoclax"],
+    precaution: (patient, parents) => {
+      const cll = ["match", "broader"].includes(cancerRelation(patient.cancer, "cll", parents));
+      const schedule = cll ? "the 5-week dose ramp-up for CLL/SLL" : "the dose ramp-up for this regimen";
+      return `Before venetoclax, assess tumour lysis syndrome (TLS) risk and plan hydration, uric acid control and blood tests during ${schedule}.`;
+    },
+    basis: "The Venclexta label calls for TLS risk assessment and prevention before the first dose. The dose increases gradually on a schedule that depends on the disease and treatment combination (DailyMed, sections 2.1 to 2.4).",
+    sources: [dailymed("b118a40d-6b56-cee3-10f6-ded821a97018")],
   },
   {
     dimension: "thiamineLevel", test: "thiamine (vitamin B1) level", drugs: ["fedratinib"],
@@ -114,26 +133,31 @@ function settled(dimension: Dimension, values: readonly string[], drugs: readonl
 }
 
 /**
- * The screens one option still asks for: a rule whose drugs the option gives, on a dimension the patient states nothing
- * on and the option's own evidence is not written on.
+ * The option's standing precautions and any screens the patient's results and the option's evidence leave open.
  */
-export function requiredScreensFor(o: DecisionOption, patient: Situation, cancerParents?: ReadonlyMap<string, string>): RequiredScreen[] {
+export function requiredScreensFor(o: DecisionOption, patient: Situation, cancerParents?: ReadonlyMap<string, string>, atoms?: AtomicValues): RequiredScreen[] {
   const drugs = optionDrugs(o);
   if (!drugs.length) return [];
   const topical = topicalDrugs(o);
   const out: RequiredScreen[] = [];
   let reads: Set<Dimension> | undefined;
   for (const rule of PRETREATMENT_SCREENS) {
-    const unstated = UNSTATED_TESTS.includes(rule.dimension);
-    const stated = unstated ? undefined : patient[rule.dimension as Dimension] as readonly string[] | undefined;
     const found = drugs.filter(d => rule.drugs.includes(d) && !(rule.systemicOnly && topical.includes(d)));
     if (!found.length) continue;
-    if (stated?.length && settled(rule.dimension as Dimension, stated, found, patient, topical)) continue;
+    const screen = { option: o.id, dimension: rule.dimension, test: rule.test, drugs: found, basis: rule.basis, sources: rule.sources };
+    if ("precaution" in rule) {
+      out.push({ ...screen, detail: rule.precaution(patient, cancerParents) });
+      continue;
+    }
+    const dimension = rule.dimension;
+    if (dimension === "baselineQtc" && measuredQtcMs(atoms) !== undefined) continue;
+    const unstated = dimension === "thiamineLevel";
+    const stated = unstated ? undefined : patient[dimension] as readonly string[] | undefined;
+    if (!unstated && stated?.length && settled(dimension, stated, found, patient, topical)) continue;
     reads ??= optionReads(o, cancerParents);
-    if (!unstated && reads.has(rule.dimension as Dimension)) continue;
+    if (!unstated && reads.has(dimension)) continue;
     out.push({
-      // tumor-board.ts keys the board's screens by this field; a test no dimension records keeps its own name there.
-      option: o.id, dimension: rule.dimension as Dimension, test: rule.test, drugs: found, basis: rule.basis, sources: rule.sources,
+      ...screen,
       detail: stated?.length
         ? `${o.id} gives ${found.join(", ")}; ${rule.test} is stated only as ${stated.join(" or ")}, which is not a result. Test before the first dose.`
         : `${o.id} gives ${found.join(", ")}; ${rule.test} is not ${unstated ? "recorded" : "stated"}. Test before the first dose.`,

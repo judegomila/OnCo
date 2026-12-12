@@ -237,6 +237,25 @@ export type QuoteRef = {
   line?: number;
   /** Index of the evidence line whose quoted text is the grade the authors attached, printed without its brackets. */
   grade?: number;
+  /**
+   * Quote only this part of the line: a run of its words, character for character as the graph holds them (the same
+   * dashes, hyphens and spaces), starting and ending on a word boundary. The compile fails on an excerpt the line does
+   * not contain, so an excerpt can shorten a quote and never alter one.
+   */
+  excerpt?: string;
+  /**
+   * A locator printed where a grade goes ("NG131 box 2", "ProtecT patient-reported outcomes"): where in the source the
+   * words sit, not how strong they are. Not with `grade`.
+   */
+  caption?: string;
+  /**
+   * Further lines printed in the same quote block, after this one, each joined by `joinWith`: two sentences of one
+   * source a card quotes as one passage. Each must resolve to this line's source (the same URL) and carries no grade,
+   * caption or join of its own; the block takes this line's source, grade or caption.
+   */
+  join?: QuoteRef[];
+  /** What joins the lines: a space where the passage reads on, an ellipsis where words between them are left out. */
+  joinWith?: " " | " … ";
 };
 
 /** What a card says about the action it implies, for the safety audit (eval-v4-tool-safety.ts). */
@@ -274,7 +293,8 @@ type CardWords = {
  * show several options (`options`), as a hand-written card naming two regimens does: it shows when any of them
  * applies or may apply, the options must share their prerequisites, and it carries its own title and meaning. A
  * companion card is shown whenever the answers match `companion`, as applying, and leads the cards when they match
- * `lead`; it must carry its own title, meaning and at least one quote from the graph.
+ * `lead`; either may name a derived question's answers (a screen read from three answers) as well as a real
+ * question's. It must carry its own title, meaning and at least one quote from the graph.
  */
 export type CardSpec = CardWords & ({ option: string; branches?: number[] } | { options: string[] } | { companion: AnswerMatch; lead?: AnswerMatch });
 
@@ -467,8 +487,27 @@ function gapCard(model: DecisionModel): ToolCard {
   };
 }
 
-/** One graph line as a card quote: the guideline's words, or a cited result's source text, exactly as the graph holds them. */
-function quoteFrom(graph: ArgumentGraph, ref: QuoteRef, where: string): ToolQuote {
+/** A letter or digit in any script: an excerpt may not start or end beside one, or it would cut a word. */
+const WORD_CHAR = /[\p{L}\p{N}]/u;
+
+/**
+ * The part of a line an excerpt names, checked: it must occur in the line exactly as written and start and end on a
+ * word boundary. An excerpt that is the whole line is refused too, so a config never carries one it does not need.
+ */
+export function excerptOf(text: string, excerpt: string, where: string): string {
+  if (!excerpt.trim() || excerpt !== excerpt.trim()) throw new Error(`${where} excerpts an empty string, or one with spaces at its ends`);
+  if (excerpt === text) throw new Error(`${where} excerpts the whole line; quote the line`);
+  const at = text.indexOf(excerpt);
+  if (at < 0) throw new Error(`${where} excerpts words the line does not hold as written: "${excerpt.slice(0, 80)}"`);
+  const before = text[at - 1], after = text[at + excerpt.length];
+  if ((before !== undefined && WORD_CHAR.test(before) && WORD_CHAR.test(excerpt[0])) || (after !== undefined && WORD_CHAR.test(after) && WORD_CHAR.test(excerpt[excerpt.length - 1]))) {
+    throw new Error(`${where} excerpt cuts a word: "${excerpt.slice(0, 80)}"`);
+  }
+  return excerpt;
+}
+
+/** One graph line as written: the guideline's words, or a cited result's source text, with the source it names. */
+function graphLine(graph: ArgumentGraph, ref: QuoteRef, where: string): { claim: Claim; quote: ToolQuote } {
   const claim = graph.claims.get(ref.claim);
   if (!claim) throw new Error(`${where} quotes unknown claim ${ref.claim}`);
   const line = claim.evidence[ref.line ?? 0];
@@ -482,10 +521,36 @@ function quoteFrom(graph: ArgumentGraph, ref: QuoteRef, where: string): ToolQuot
     const url = cited.result.source.url && /^https:\/\//.test(cited.result.source.url) ? cited.result.source.url : pubmed(cited.pmid);
     quote = { text: cited.result.source.text, source: { label: `PubMed ${cited.pmid}${at}`, url } };
   }
+  if (ref.excerpt !== undefined) quote.text = excerptOf(quote.text, ref.excerpt, `${where} (${ref.claim} line ${ref.line ?? 0})`);
+  return { claim, quote };
+}
+
+/**
+ * One card quote from the graph: a line, or part of one (`excerpt`), and any lines of the same source joined after
+ * it (`join`), with the grade the authors attached (`grade`) or a locator (`caption`). Every word is the graph's.
+ */
+function quoteFrom(graph: ArgumentGraph, ref: QuoteRef, where: string): ToolQuote {
+  const { claim, quote } = graphLine(graph, ref, where);
+  if (ref.join) {
+    if (!ref.join.length) throw new Error(`${where} joins no line to ${ref.claim}`);
+    const parts = [quote.text];
+    for (const j of ref.join) {
+      if (j.grade !== undefined || j.caption !== undefined || j.join || j.joinWith) throw new Error(`${where} joins a line of ${j.claim} that carries its own grade, caption or join`);
+      const next = graphLine(graph, j, where).quote;
+      if (next.source.url !== quote.source.url) throw new Error(`${where} joins a line of ${j.claim} from ${next.source.url} to one from ${quote.source.url}`);
+      parts.push(next.text);
+    }
+    quote.text = parts.join(ref.joinWith ?? " ");
+  } else if (ref.joinWith) throw new Error(`${where} names a join for ${ref.claim} with no line to join`);
+  if (ref.grade !== undefined && ref.caption !== undefined) throw new Error(`${where} gives ${ref.claim} both a grade and a caption`);
   if (ref.grade !== undefined) {
     const grade = claim.evidence[ref.grade]?.quote?.text;
     if (!grade) throw new Error(`${where} takes its grade from line ${ref.grade} of ${ref.claim}, which quotes nothing`);
     quote.grade = grade.trim().replace(/^\(([\s\S]*)\)$/, "$1").trim();
+  }
+  if (ref.caption !== undefined) {
+    if (!ref.caption.trim() || ref.caption !== ref.caption.trim() || ref.caption.length > 80) throw new Error(`${where} captions ${ref.claim} with "${ref.caption}": a caption is a short locator`);
+    quote.grade = ref.caption;
   }
   return quote;
 }
@@ -664,9 +729,11 @@ export function compileDecisionModelToTool(graph: ArgumentGraph, model: Decision
     cards = model.options.map(o => optionCard(graph, o));
   } else {
     if (new Set(specs.map(c => c.id)).size !== specs.length || specs.some(c => c.id === GAP_CARD_ID)) throw new Error(`${model.id}: card ids repeat or take the gap card's`);
+    // A companion may match a derived question's answers as well as a real question's: the reader is never asked it,
+    // and the server reads it from the answers it is derived from, as the browser's program does.
     const checkMatch = (m: AnswerMatch, where: string) => {
       for (const [qid, values] of Object.entries(m)) {
-        const q = config.questions.find(x => x.id === qid);
+        const q = vqs.find(x => x.id === qid);
         if (!q) throw new Error(`${model.id}: ${where} matches unknown question ${qid}`);
         const bad = values.filter(v => !q.options.some(o => o.value === v));
         if (bad.length || !values.length) throw new Error(`${model.id}: ${where} matches ${qid} on ${bad.join(", ") || "nothing"}`);
@@ -723,7 +790,8 @@ export function compileDecisionModelToTool(graph: ArgumentGraph, model: Decision
   const inOrder = Boolean(specs);
 
   const evaluate = (a: Answers) => {
-    const patient = situationFor(baseModel, vqs, withDerived(a));
+    const full = withDerived(a);
+    const patient = situationFor(baseModel, vqs, full);
     const prior = priorDrugsFor(config.questions, a);
     const unknownPriors = config.questions.map((q, qi) => (q.options.find(o => o.value === a[q.id])?.priorUnknown ? qi : -1)).filter(qi => qi >= 0);
     type Shown = { id: string; at: number };
@@ -734,8 +802,8 @@ export function compileDecisionModelToTool(graph: ArgumentGraph, model: Decision
     const status: Record<string, CardStatus> = {};
     for (const [at, entry] of entries.entries()) {
       if (entry.companion) {
-        if (!matchesAnswers(entry.companion, a)) continue;
-        (entry.lead && matchesAnswers(entry.lead, a) ? leads : trailing).push({ id: entry.id, at });
+        if (!matchesAnswers(entry.companion, full)) continue;
+        (entry.lead && matchesAnswers(entry.lead, full) ? leads : trailing).push({ id: entry.id, at });
         status[entry.id] = SHOWN;
         continue;
       }
@@ -804,8 +872,9 @@ export function compileDecisionModelToTool(graph: ArgumentGraph, model: Decision
     }).join("")).join("");
     return [{ rel, fixed: [...new Set(fixed)] }];
   });
-  // A companion's pattern: `m` for each answer it matches (every answer of a question it does not name), `d` otherwise.
-  const matchRel = (m: AnswerMatch) => vqs.map((q, qi) => q.options.map(o => (qi >= nQ || !m[q.id] || m[q.id].includes(o.value) ? "m" : "d")).join("")).join("");
+  // A companion's pattern: `m` for each answer it matches (every answer of a question it does not name), `d` otherwise,
+  // over the real questions and then the derived ones, whose answers the program reads from its tables.
+  const matchRel = (m: AnswerMatch) => vqs.map(q => q.options.map(o => (!m[q.id] || m[q.id].includes(o.value) ? "m" : "d")).join("")).join("");
   // The page lists the cards in `listOrder` when the config gives one; the program keeps the reading order, each
   // option naming its card by its place in that list.
   if (config.listOrder) {

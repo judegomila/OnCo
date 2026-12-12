@@ -69,11 +69,11 @@ const prostateConfig: CompileConfig = {
     // Surgery spans every CPG where radical treatment is on the table. Its counselling card
     // remains visible (with undetermined status) when the team has yet to assign a group.
     { ...p("warned-before-treatment", "counselling", ["counselling", 4], ["counselling", 3], ["counselling", 2]), option: "opt-prostate-surgery" },
-    { ...p("hifu-cryotherapy", "focal"), companion: { radical, risk: [...lower, "cpg4-5"] } },
+    { ...p("hifu-cryotherapy", "focal", ["focal", 1], ["focal", 2]), companion: { radical, risk: [...lower, "cpg4-5"] } },
     { ...p("continence-services", ["continence", 1], ["continence", 2], "continence", ["continence", 3]), companion: { priority: ["continence"] } },
     { ...p("sexual-services", ["sexual", 1], ["sexual", 2], ["sexual", 3], "sexual"), companion: { priority: ["sexual"] } },
     { ...p("progression-and-follow-up", "follow-up", "relapse", ["relapse", 2], ["relapse", 1]), companion: { priority: ["progression"] } },
-    { ...p("decision-aid-and-nomograms", "aid", ["aid", 1], ["aid", 2]), companion: { priority: ["unsure"] } },
+    { ...p("decision-aid-and-nomograms", "aid", ["aid", 1], ["aid", 2], ["aid", 3], ["aid", 4]), companion: { priority: ["unsure"] } },
   ],
   uncarded: [
     { option: "opt-prostate-surveillance", branches: [0, 1], reason: "The CPG 1 to 3 recommendations and protocol describe surveillance together with alternatives." },
@@ -193,9 +193,9 @@ const reviewedDifferences = {
     "surveillance-protocol": [2, 3], // Complete rows with the protocol qualifications.
     "docetaxel-high-risk": [1, 2, 3], // Full recommendation and box passages.
     "warned-before-treatment": [1], // List punctuation.
-    "hifu-cryotherapy": [2, 3], // The controlled-trial restriction is held without the rationale.
+    "hifu-cryotherapy": [3], // NICE now prints "HealthTech guidance" where the classic quotes "interventional procedures guidance".
     "progression-and-follow-up": [4], // Nonbreaking hyphen in the six-month interval.
-    "decision-aid-and-nomograms": [2, 3, 4], // Two nomogram lines, no final shared-decision prompts.
+    "decision-aid-and-nomograms": [2], // Two nomogram lines.
   },
 };
 
@@ -205,7 +205,10 @@ for (const [classic, shadow, vectors, model] of [
 ] as const) describe(`Compiler batch 2: ${classic.id} shadow`, () => {
   const answers = enumerateAnswers(classic);
   it("keeps the classic aid served and every input and safety annotation intact", () => {
-    expect(DECISION_TOOLS.filter(t => t.id === classic.id)).toEqual([classic]);
+    // One aid serves the id: the classic one, or (localised prostate, once registered) the aid compiled from the model.
+    const live = DECISION_TOOLS.filter(t => t.id === classic.id);
+    expect(live).toHaveLength(1);
+    if (live[0] !== classic) expect(live[0].compiled?.model).toBe(model);
     expect(shadow.id).toBe(classic.id);
     expect(shadow.compiled).toMatchObject({ shadow: true, model, space: vectors });
     expect(shadow.inputs).toEqual(classic.inputs);

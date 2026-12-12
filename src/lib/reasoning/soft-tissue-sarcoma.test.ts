@@ -41,6 +41,8 @@ describe("Adult soft-tissue sarcoma", () => {
     expect(g.results.get("sts-lms-os")?.pmid).toBe("39231341");
     expect(g.results.get("sts-announce-os")?.pmid).toBe("32259228");
     expect(g.results.get("sts-eortc-os")?.result).toMatchObject({ confidenceInterval: { levelPercent: 95.5 } });
+    // The PALETTE abstract omits the repeated level. The global result is explicit in PMC4777611.
+    expect(g.results.get("sts-palette-os")?.result).toMatchObject({ confidenceInterval: { levelPercent: 95, lower: 0.67, upper: 1.11 } });
     expect(g.claims.get("sts-cell-addition")?.searches[0].ongoingTrials).toEqual(["NCT06277154"]);
   });
 
@@ -63,6 +65,7 @@ describe("Adult soft-tissue sarcoma", () => {
     const afami = (s: Situation) => evaluate(s).find(o => o.id === "sts-afami-cel")!;
     expect(afami(syn).applies).toBe(true);
     expect(afami(syn).openDefeaters).toContain("sts-spear-no-control");
+    expect(afami(syn).openDefeaters).toContain("sts-spear-survival");
     for (const key of ["stsHla", "stsMageA4", "stsPriorBackbone"] as const) {
       expect(afami({ ...syn, [key]: undefined }).missingDimensions).toEqual([key]);
     }
@@ -70,7 +73,7 @@ describe("Adult soft-tissue sarcoma", () => {
     expect(afami({ ...syn, stsMageA4: ["negative"] }).eligibility).toBe("ineligible");
     expect(afami({ ...syn, stsPriorBackbone: ["neither"] }).eligibility).toBe("ineligible");
     expect(g.results.get("sts-spear-response")?.result).toMatchObject({ groups: [{ numerator: 17, denominator: 44 }] });
-    for (const key of ["sts-spear-crs", "sts-spear-icans"]) {
+    for (const key of ["sts-spear-os", "sts-spear-crs", "sts-spear-icans"]) {
       expect(afami(syn).argumentsAgainst.map(a => a.claim)).toContain(key);
       expect(g.results.get(key)?.result).toMatchObject({ cohort: "sts-spear", groupBasis: "single-group" });
     }

@@ -22,6 +22,21 @@ const registry = (nctId: string, section: NonNullable<Source["section"]>, suppor
   url: `https://clinicaltrials.gov/study/${nctId}`,
 });
 
+// ASCENT enrolled one trial population. The primary analysis applied a further CNS restriction.
+const ascentProtocol = {
+  nctId: "NCT02574455",
+  ageMin: 18,
+  ecogMax: 1,
+  renalMinCrCl: 60,
+  renalMinCrClExclusive: true,
+  sources: [
+    registry("NCT02574455", "inclusion", ["ageMin"], "18 Years", "minimum age field"),
+    registry("NCT02574455", "inclusion", ["ecogMax"], "Eastern Cooperative Oncology Group (ECOG) performance score of 0 or 1."),
+    registry("NCT02574455", "inclusion", ["renalMinCrCl"], "Adequate renal and hepatic function (creatinine clearance [CrCL] > 60 mL/min, bilirubin ≤ 1.5 institutional upper limit of normal [IULN], aspartate aminotransferase [AST] and alanine aminotransferase [ALT] ≤ 2.5 x IULN or ≤ 5 x IULN if known liver metastases and serum albumin ≥3 g/dL)."),
+    registry("NCT02574455", "inclusion", ["cns"], "Participants with treated, non-progressive brain metastases, off high-dose steroids (>20 mg prednisone or equivalent) for at least 4 weeks can be enrolled in the trial."),
+  ],
+};
+
 export const enrolmentEnvelopesWave16: Wave16Envelope[] = [
   {
     cohortId: "cm214-itt",
@@ -178,20 +193,27 @@ export const enrolmentEnvelopesWave16: Wave16Envelope[] = [
     ],
   },
   {
+    ...ascentProtocol,
+    cohortId: "ascent-final-itt",
+    cns: "treated-stable-only",
+    enrolled: {},
+    sources: [
+      ...ascentProtocol.sources,
+      {
+        supports: ["cns"], text: "This follow-up analysis of the ASCENT trial, which included patients with and without baseline brain metastases",
+        label: "ASCENT, final analysis, Discussion",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11107894/", checkedOn,
+      },
+    ],
+  },
+  {
+    ...ascentProtocol,
     cohortId: "ascent-brain-metastasis-negative",
-    nctId: "NCT02574455",
-    ageMin: 18,
-    ecogMax: 1,
-    renalMinCrCl: 60,
-    renalMinCrClExclusive: true,
     cns: "excluded",
     enrolled: {},
     notes: { cns: "This analysis excluded brain metastases. The trial itself allowed treated, non-progressive brain metastases under the conditions quoted." },
     sources: [
-      registry("NCT02574455", "inclusion", ["ageMin"], "18 Years", "minimum age field"),
-      registry("NCT02574455", "inclusion", ["ecogMax"], "Eastern Cooperative Oncology Group (ECOG) performance score of 0 or 1."),
-      registry("NCT02574455", "inclusion", ["renalMinCrCl"], "Adequate renal and hepatic function (creatinine clearance [CrCL] > 60 mL/min, bilirubin ≤ 1.5 institutional upper limit of normal [IULN], aspartate aminotransferase [AST] and alanine aminotransferase [ALT] ≤ 2.5 x IULN or ≤ 5 x IULN if known liver metastases and serum albumin ≥3 g/dL)."),
-      registry("NCT02574455", "inclusion", ["cns"], "Participants with treated, non-progressive brain metastases, off high-dose steroids (>20 mg prednisone or equivalent) for at least 4 weeks can be enrolled in the trial."),
+      ...ascentProtocol.sources,
       {
         supports: ["cns"], text: "The primary end point was progression-free survival (as determined by blinded independent central review) among patients without brain metastases.",
         label: "ASCENT, primary analysis, abstract",
@@ -421,6 +443,81 @@ export const enrolmentEnvelopesWave16: Wave16Envelope[] = [
       registry("NCT02668653", "inclusion", ["renalMinCrCl"], "Creatinine clearance >50 mL/min, as calculated with the modified Cockcroft Gault equation"),
       registry("NCT02668653", "exclusion", ["cns"], "History of known CNS leukemia, including cerebrospinal fluid positive for AML blasts; lumbar puncture is recommended for participants with symptoms of CNS leukemia to rule out extramedullary CNS involvement;"),
       registry("NCT02668653", "exclusion", ["lvefMin"], "Known history of left ventricular ejection fraction (LVEF) ≤45% or less than the institutional lower limit of normal;"),
+    ],
+  },
+  {
+    cohortId: "sts-eortc",
+    nctId: "NCT00061984",
+    ageMin: 18,
+    ageMax: 60,
+    ecogMax: 1,
+    cns: "excluded",
+    enrolled: {},
+    sources: [
+      {
+        supports: ["ageMin", "ageMax", "ecogMax"], text: "We included patients with locally advanced, unresectable, or metastatic high-grade soft-tissue sarcoma, age 18-60 years with a WHO performance status of 0 or 1.",
+        label: "EORTC 62012, eligibility, abstract",
+        url: "https://pubmed.ncbi.nlm.nih.gov/24618336/", checkedOn,
+      },
+      registry("NCT00061984", "inclusion", ["cns"], "No known or symptomatic CNS metastases", "disease characteristics"),
+    ],
+  },
+  {
+    cohortId: "sts-lms",
+    nctId: "NCT02997358",
+    ageMin: 18,
+    ecogMax: 1,
+    cns: "excluded",
+    enrolled: {},
+    sources: [
+      {
+        supports: ["ageMin", "ecogMax"], text: "Eligible patients were aged 18 years or older, had an Eastern Cooperative Oncology Group performance status of 0-1, and had metastatic or relapsed unresectable leiomyosarcomas that had not previously been treated with chemotherapy.",
+        label: "LMS-04, eligibility, abstract",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35835135/", checkedOn,
+      },
+      registry("NCT02997358", "exclusion", ["cns"], "Known cerebral metastasis"),
+    ],
+  },
+  {
+    cohortId: "sts-spear",
+    nctId: "NCT04044768",
+    ageMin: 16,
+    ageMax: 75,
+    ecogMax: 1,
+    cns: "asymptomatic-allowed",
+    enrolled: {},
+    notes: { ageMin: "The age range is for the published first cohort. The registry allows younger participants at selected sites." },
+    sources: [
+      {
+        supports: ["ageMin", "ageMax"], text: "Cohort 1 included patients with HLA-A*02, aged 16-75 years, with metastatic or unresectable synovial sarcoma or myxoid round cell liposarcoma (confirmed by cytogenetics) expressing MAGE-A4, and who had received at least one previous line of anthracycline-containing or ifosfamide-containing chemotherapy.",
+        label: "SPEARHEAD-1, cohort 1 eligibility, abstract",
+        url: "https://pubmed.ncbi.nlm.nih.gov/38554725/", checkedOn,
+      },
+      registry("NCT04044768", "inclusion", ["ecogMax"], "ECOG Performance Status of 0 or1."),
+      registry("NCT04044768", "exclusion", ["cns"], "Symptomatic CNS metastases including leptomeningeal disease."),
+    ],
+  },
+  {
+    cohortId: "csccm-cpost-itt",
+    nctId: "NCT03969004",
+    ageMin: 18,
+    ecogMax: 1,
+    cns: "excluded",
+    enrolled: {},
+    notes: {
+      ageMin: "Japan had a higher minimum age.",
+      cns: "Current distant disease was outside this adjuvant trial. Prior distant disease was allowed after the specified disease-free interval.",
+    },
+    sources: [
+      registry("NCT03969004", "inclusion", ["ageMin"], "18 Years", "minimum age field"),
+      registry("NCT03969004", "inclusion", ["ageMin"], "For Japan only, men and women ≥21 years old"),
+      registry("NCT03969004", "inclusion", ["ecogMax"], "Eastern Cooperative Oncology Group performance status (ECOG PS) ≤1"),
+      {
+        supports: ["cns"], text: "In a phase 3, randomized trial, we enrolled patients with local or regional cutaneous squamous-cell carcinoma, after surgical resection and postoperative radiotherapy",
+        label: "C-POST, disease extent at enrolment, abstract",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40454639/", checkedOn,
+      },
+      registry("NCT03969004", "exclusion", ["cns"], "Patients with history of distantly metastatic CSCC (visceral or distant nodal), unless the disease-free interval is at least 3 years (regional nodal involvement of disease in draining lymph node basin that was resected and radiated prior to enrollment will not be exclusionary)"),
     ],
   },
 ];

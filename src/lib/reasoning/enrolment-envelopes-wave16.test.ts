@@ -1,15 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { argumentGraph } from "@/data/reasoning";
+import { argumentGraph, decisionModels } from "@/data/reasoning";
 import { enrolmentEnvelopesWave16 as rows, Wave16EnvelopeSchema, type Wave16Envelope } from "@/data/reasoning/enrolment-envelopes-wave16";
 import { graph } from "@/lib/graph";
+import { optionSituations } from "./decision";
 import { envelopeNumberGrounding, envelopeNumbers, evaluateEnrolmentEnvelope } from "./enrolment-envelope";
+import { compareOptionsForBoard, envelopeGraph } from "./tumor-board";
 
 const expected = [
   "cm214-itt", "kn426-itt", "cm9er-itt", "clear-itt",
   "mtnbc-keynote-355", "mtnbc-tropion-breast02", "mtnbc-olympiad", "mtnbc-destiny-breast04",
-  "ascent-03-itt", "ascent-brain-metastasis-negative",
+  "ascent-03-itt", "ascent-brain-metastasis-negative", "ascent-final-itt",
   "mhrpos-ml2", "mhrpos-m3", "mhrpos-pal2", "mhrpos-capi", "mhrpos-db06", "mhrpos-tropics",
   "polarix-itt", "zuma7-itt", "transform-itt", "starglo-itt", "epcore-nhl-1-lbcl", "aml-quantum-first",
+  "sts-eortc", "sts-lms", "sts-spear", "csccm-cpost-itt",
 ];
 
 const rowFor = (id: string) => rows.find(row => row.cohortId === id)!;
@@ -23,15 +26,45 @@ function unsupported(row: Wave16Envelope) {
 }
 
 describe("Wave 16 enrolment envelopes", () => {
-  it("covers the requested cohorts and the ASCENT primary analysis once, under the right trial", () => {
+  it("covers each cohort once under its own trial, with two analyses of ASCENT", () => {
     const g = argumentGraph();
     expect(rows.map(r => r.cohortId).sort()).toEqual([...expected].sort());
-    expect(new Set(rows.map(r => r.nctId)).size).toBe(rows.length);
+    // Only ASCENT has two populations with distinct CNS criteria under the same registration.
+    const repeated = rows.filter((r, i) => rows.findIndex(other => other.nctId === r.nctId) !== i);
+    expect(repeated.map(r => r.nctId)).toEqual(["NCT02574455"]);
     for (const row of rows) {
       expect(Wave16EnvelopeSchema.parse(row)).toEqual(row);
       const cohort = g.cohorts.get(row.cohortId);
       expect(cohort?.trial, row.cohortId).toBeDefined();
       expect(graph().get(cohort!.trial!), row.cohortId).toMatchObject({ kind: "trial", nct: row.nctId });
+    }
+  });
+
+  it("keeps ASCENT's primary-analysis caveat without excluding treated stable brain metastases from the trial", () => {
+    const id = "mtnbc-later-sg";
+    const model = decisionModels.find(m => m.options.some(o => o.id === id))!;
+    const option = model.options.find(o => o.id === id)!;
+    const board = compareOptionsForBoard(argumentGraph(), model, {
+      ...optionSituations(option)[0], cnsMetastasisStatus: ["stable-treated"],
+    });
+    const row = board.options.find(o => o.id === id)!;
+    const cnsFit = (id: string) => row.enrolment?.cohorts.find(c => c.cohort === id)?.findings.find(f => f.criterion === "cns")?.fit;
+    expect(cnsFit("ascent-brain-metastasis-negative")).toBe("outside");
+    expect(cnsFit("ascent-final-itt")).toBe("inside");
+    const kinds = row.caveats.map(c => c.kind);
+    expect(kinds).toContain("cns-evidence-restricted");
+    expect(kinds).not.toContain("enrolment-outside");
+  });
+
+  it("applies the published sarcoma and C-POST bounds, including both age endpoints", () => {
+    const g = envelopeGraph(argumentGraph());
+    for (const id of ["sts-eortc", "sts-lms", "sts-spear", "csccm-cpost-itt"]) {
+      const fit = (score: number) => evaluateEnrolmentEnvelope(g, id, {}, { ecogScore: score }).findings.find(f => f.criterion === "ecog")?.fit;
+      expect([0, 1, 2].map(fit), id).toEqual(["inside", "inside", "outside"]);
+    }
+    for (const [id, min, max] of [["sts-eortc", 18, 60], ["sts-spear", 16, 75]] as const) {
+      const fit = (ageYears: number) => evaluateEnrolmentEnvelope(g, id, {}, { ageYears }).findings.find(f => f.criterion === "age")?.fit;
+      expect([min - 1, min, max, max + 1].map(fit), id).toEqual(["outside", "inside", "inside", "outside"]);
     }
   });
 

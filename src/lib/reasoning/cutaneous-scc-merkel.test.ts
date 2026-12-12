@@ -3,7 +3,8 @@ import { argumentGraph, decisionModels } from "@/data/reasoning";
 import { cutaneousSccMerkel } from "@/data/reasoning/cutaneous-scc-merkel";
 import skinPapers from "@/data/spikes/cutaneous-scc-merkel-papers";
 import { graph } from "@/lib/graph";
-import { evaluateDecision } from "./decision";
+import { evaluateDecision, optionSituations } from "./decision";
+import { evaluateEligibilityLite } from "./eligibility";
 import { contraindicationAlertsFor } from "./patient-safety";
 import { compareOptions } from "./reasoner";
 import type { Situation } from "./situation";
@@ -52,6 +53,40 @@ describe("Cutaneous squamous cell and Merkel cell carcinoma", () => {
   it("replaces early figures with later ones", () => {
     expect(g.supersededBy("csccm-kn629-rm-orr-interim")).toBe("csccm-kn629-rm-orr");
     expect(g.supersededBy("csccm-neo-efs-12m")).toBe("csccm-neo-efs-54m");
+    const trial = graph().get("keynote-017");
+    if (trial?.kind !== "trial") throw new Error("Missing KEYNOTE-017");
+    expect(trial.outcomes.map(o => o.arms[0].value)).toEqual([58, 16.8, 59.4]);
+    expect(trial.outcomes[0].ci).toEqual([43.2, 71.8]);
+    expect(trial.summary).toContain("31.8 months");
+    expect(trial.summary).toContain("one treatment-related death");
+  });
+
+  it("carries each reported treatment-related death into the claim and the option's harms", () => {
+    for (const [model, option, claim] of [
+      [cscc, "csccm-cemiplimab-advanced", "csccm-emp-la-ae"],
+      [merkel, "csccm-pembrolizumab-first-line", "csccm-kn17-ae"],
+    ] as const) {
+      const harm = model.options.find(o => o.id === option)?.argumentsAgainst.find(a => a.claim === claim);
+      expect(g.claims.get(claim)?.statement, claim).toContain("one treatment-related death");
+      expect(harm?.summary, option).toContain("one treatment-related death");
+    }
+  });
+
+  it("excludes Bowen's disease from invasive cSCC options in both engines even with a matching setting", () => {
+    expect(g.cancerParents.get("bowens-disease")).toBe("cutaneous-scc");
+    for (const option of cscc.options) {
+      const branches = optionSituations(option);
+      for (const patient of [{ cancer: "bowens-disease" }, ...branches.map(b => ({ ...b, cancer: "bowens-disease" }))]) {
+        const full = evaluateDecision(g, cscc, patient).find(o => o.id === option.id)!;
+        const lite = evaluateEligibilityLite(branches, patient, g.cancerParents);
+        expect(full.eligibility, option.id).toBe("ineligible");
+        expect(lite, option.id).toEqual({ eligibility: full.eligibility, missingDimensions: [] });
+      }
+    }
+    const invasive = { ...advanced, cancer: "advanced-cutaneous-scc" };
+    const cem = cscc.options.find(o => o.id === "csccm-cemiplimab-advanced")!;
+    expect(eligibility(cscc, invasive, "cemiplimab-advanced")).toBe("applies");
+    expect(evaluateEligibilityLite(optionSituations(cem), invasive, g.cancerParents).eligibility).toBe("applies");
   });
 
   it("marks every single-arm efficacy claim with an open no-control defeater", () => {

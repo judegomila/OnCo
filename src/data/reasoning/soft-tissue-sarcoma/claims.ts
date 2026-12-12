@@ -67,7 +67,7 @@ export const claims: ClaimInput[] = [
   safety("eri-lms-severe", "In leiomyosarcoma severe events were more common with eribulin than with dacarbazine."),
   claim("spear-all", "Responses were observed after afami-cel in the mixed cohort of infused patients.", "single-arm"),
   claim("spear-response", "Among 44 infused patients with synovial sarcoma, 17 responded to afami-cel.", "single-arm", stratum),
-  claim("spear-os", "Survival was measured from infusion in the combined cohort without a comparator.", "single-arm"),
+  claim("spear-os", "Median overall survival from infusion was 15.4 months across both sarcoma types. There was no comparison group.", "single-arm"),
   safety("spear-crs", "Cytokine release syndrome occurred in 71% of the mixed cohort after afami-cel."),
   safety("spear-icans", "One participant in the mixed cohort developed immune effector cell-associated neurotoxicity syndrome (ICANS)."),
   safety("spear-neutropenia", "Severely low neutrophil counts were common after lymphodepletion and afami-cel."),
@@ -80,8 +80,8 @@ export const claims: ClaimInput[] = [
   },
   {
     id: id("afami-discussion"), kind: "translation", situation: s.synovial,
-    premises: ["spear-response", "spear-crs", "spear-icans", "no-afami-comparison"].map(id),
+    premises: ["spear-response", "spear-os", "spear-crs", "spear-icans", "no-afami-comparison"].map(id),
     statement: "For an eligible person, discuss the chance of tumour shrinkage after infusion alongside cytokine release syndrome and neurological toxicity. A survival advantage over chemotherapy remains unknown.",
-    assumption: "The response estimate describes infused patients with synovial sarcoma. The safety data include another histology, and neither group had a randomised control.",
+    assumption: "The response estimate describes infused patients with synovial sarcoma. The survival and safety data include another histology, and neither group had a randomised control.",
   },
 ];

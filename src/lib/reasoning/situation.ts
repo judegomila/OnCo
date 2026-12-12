@@ -590,6 +590,12 @@ export const DIMENSIONS = {
   npcPriorSystemic: ["none", "platinum"],
   /** Whether a PD-1 or PD-L1 antibody has been given at any stage. */
   npcPriorPd1: ["none", "given"],
+  // The advanced anal cancer subtype includes local recurrence. NCI9673 required metastases.
+  analExtent: ["inoperable-local-recurrence", "metastatic", "operable-local-recurrence"],
+  /** Earlier checkpoint therapy matters when considering another PD-1 antibody. */
+  analPriorPd1: ["none", "given"],
+  /** ANCHOR studied biopsy-confirmed anal HSIL in people living with HIV aged at least 35. */
+  analHsilPopulation: ["hiv-age-35-plus-biopsy-confirmed", "outside-anchor"],
 } as const;
 
 export type Dimension = keyof typeof DIMENSIONS;
@@ -944,6 +950,9 @@ export const DIMENSION_META: { readonly [D in Dimension]: DimensionMeta } = {
   npcRiskGroup: { cancers: ["nasopharyngeal"] },
   npcPriorSystemic: { cancers: ["nasopharyngeal"] },
   npcPriorPd1: { cancers: ["nasopharyngeal"] },
+  analExtent: { cancers: ["anal"] },
+  analPriorPd1: { cancers: ["anal"] },
+  analHsilPopulation: { cancers: ["anal"] },
 };
 
 /** Whether a dimension may describe people with this cancer: the cancer or one of its ancestors is in its scope. */

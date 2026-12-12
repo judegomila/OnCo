@@ -31,6 +31,7 @@ import { softTissueSarcoma } from "./soft-tissue-sarcoma";
 import { cutaneousSccMerkel } from "./cutaneous-scc-merkel";
 import { nasopharyngealCarcinoma } from "./nasopharyngeal-carcinoma";
 import { analScc } from "./anal-scc";
+import { testicularGct } from "./testicular-gct";
 import { cllTreatment } from "./cll-treatment";
 import { amlMdsTreatment } from "./aml-mds-treatment";
 import { metastaticHer2 } from "./metastatic-her2";
@@ -125,6 +126,7 @@ const rawSlices = [
   ["cml-treatment", cmlTreatment],
   ["nasopharyngeal-carcinoma", nasopharyngealCarcinoma],
   ["anal-scc", analScc],
+  ["testicular-gct", testicularGct],
 ] as const;
 
 /**

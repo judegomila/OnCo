@@ -596,6 +596,21 @@ export const DIMENSIONS = {
   analPriorPd1: ["none", "given"],
   /** ANCHOR studied biopsy-confirmed anal HSIL in people living with HIV aged at least 35. */
   analHsilPopulation: ["hiv-age-35-plus-biopsy-confirmed", "outside-anchor"],
+  // Testicular germ cell tumours (src/data/reasoning/testicular-gct).
+  /** Where a testicular germ cell tumour stands: stage I after orchidectomy, small-volume stage II, metastatic before chemotherapy, or relapsed after it. */
+  tgctSetting: ["stage-i", "stage-iia-iib", "metastatic-first-line", "relapsed", "other"],
+  /** Lymphovascular invasion in the removed testicle, which sorts stage I non-seminoma by relapse risk. */
+  tgctLvi: ["present", "absent"],
+  /** Retroperitoneal node size in stage II, as SEMS drew it. */
+  tgctNodeSize: ["1-to-3cm", "larger"],
+  /** IGCCCG prognostic group of metastatic disease. */
+  tgctIgcccg: ["good", "intermediate", "poor"],
+  /** Fall in alpha-fetoprotein and hCG after one cycle of BEP, as GETUG 13 read it. */
+  tgctMarkerDecline: ["favourable", "unfavourable"],
+  /** Whether bleomycin can be given safely (lungs, kidney function, age), as the treating team judges. */
+  tgctBleomycin: ["suitable", "unsuitable"],
+  /** Best response to first-line chemotherapy, which the second-line TIP study selected on. */
+  tgctFirstLineResponse: ["complete-response", "other"],
 } as const;
 
 export type Dimension = keyof typeof DIMENSIONS;
@@ -975,6 +990,13 @@ export const DIMENSION_META: { readonly [D in Dimension]: DimensionMeta } = {
   analExtent: { cancers: ["anal"] },
   analPriorPd1: { cancers: ["anal"] },
   analHsilPopulation: { cancers: ["anal"] },
+  tgctSetting: { cancers: ["testicular"] },
+  tgctLvi: { cancers: ["testicular"] },
+  tgctNodeSize: { cancers: ["testicular"] },
+  tgctIgcccg: { cancers: ["testicular"] },
+  tgctMarkerDecline: { cancers: ["testicular"] },
+  tgctBleomycin: { cancers: ["testicular"] },
+  tgctFirstLineResponse: { cancers: ["testicular"] },
 };
 
 /** Whether a dimension may describe people with this cancer: the cancer or one of its ancestors is in its scope. */

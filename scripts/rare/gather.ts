@@ -67,10 +67,23 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     spread.length ? `How common: ${[...new Set(spread)].join(" ")}` : "", signs.length ? `Signs and how often they occur: ${signs.join(" ")}` : "",
   ].filter(Boolean).join("\n"));
 
-  const T = `(${[name, ...synonyms.filter((s) => s.length > 6)].slice(0, 5).map((s) => `TITLE:"${s}"`).join(" OR ")})`;
-  const guide = await epmc(`${T} AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus OR TITLE:recommendations OR TITLE:management)`, 8);
-  const reviews = await epmc(`${T} AND PUB_TYPE:Review AND PUB_YEAR:[2016 TO 2030]`, 10);
-  const recent = await epmc(`${T} AND (PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Clinical Trial" OR TITLE:registry OR TITLE:"natural history" OR TITLE:cohort OR TITLE:"quality of life" OR TITLE:pregnancy)`, 14);
+  const exact = `(${[name, ...synonyms.filter((s) => s.length > 6)].slice(0, 5).map((s) => `TITLE:"${s}"`).join(" OR ")})`;
+  // Papers seldom use Orphanet's wording: "BAP1-related tumor predisposition syndrome" is "BAP1 tumor predisposition
+  // syndrome" in titles, and six pages of the first batch were written from Orphanet alone (11 December 2026). When the
+  // exact names find almost nothing, every meaningful word of the name must appear in the title instead.
+  const words = [...new Set(name.split(/[\s-]+/).filter((w) => w.length > 2 && !/^(related|associated|syndrome|spectrum|disorder|disease|full|type|form|linked|with|and|the)$/i.test(w)))];
+  // One word is too loose: "Full schwannomatosis" would become "schwannomatosis" and bring in papers on NF2.
+  const loose = words.length > 1 ? `(${words.map((w) => `TITLE:"${w}"`).join(" AND ")})` : exact;
+  const search = async (T: string) => [
+    await epmc(`${T} AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus OR TITLE:recommendations OR TITLE:management)`, 8),
+    await epmc(`${T} AND PUB_TYPE:Review AND PUB_YEAR:[2016 TO 2030]`, 10),
+    await epmc(`${T} AND (PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Clinical Trial" OR TITLE:registry OR TITLE:"natural history" OR TITLE:cohort OR TITLE:"quality of life" OR TITLE:pregnancy)`, 14),
+  ];
+  let [guide, reviews, recent] = await search(exact);
+  if (guide.length + reviews.length + recent.length < 6 && loose !== exact) {
+    const [g2, r2, s2] = await search(loose);
+    [guide, reviews, recent] = [[...guide, ...g2], [...reviews, ...r2], [...recent, ...s2]];
+  }
   let full = 0;
   for (const [kind, hits] of [["guideline", guide], ["review", reviews], ["study", recent]] as const) for (const h of hits) {
     const label = `${h.authorString?.split(" ")[0] ?? "Authors"} ${h.pubYear}: ${plain(h.title).replace(/\.$/, "")}`;
@@ -115,7 +128,11 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
   }
   for (const f of forms) {
     const fda = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `indications_and_usage:"${f}"`, limit: "10" })}`);
-    for (const l of fda ? (await fda.json()).results : []) label(l);
+    // The search ignores case, so the abbreviation "ALPS" found a face cream made with water "from the Alps", and the
+    // pipeline refused the page for leaving it out (11 December 2026). An abbreviation must appear in capitals.
+    const acronym = /^[A-Z0-9-]+$/.test(f);
+    const names = (l: Label) => ((l.indications_and_usage as string[] | undefined) ?? []).join(" ");
+    for (const l of fda ? (await fda.json()).results as Label[] : []) if (!acronym || new RegExp(`\\b${f}\\b`).test(names(l))) label(l);
   }
 
   const pack: Pack = { orpha: code, slug: slugOf(name), name, synonyms, gathered: new Date().toISOString().slice(0, 10), sources };

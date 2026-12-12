@@ -16,6 +16,7 @@
  */
 import { spawnSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { house } from "./house";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { z } from "zod";
@@ -191,7 +192,7 @@ async function main() {
   const hub = await existing(pack.name, pack.synonyms, pack.slug);
   if (hub) console.log(`builds on the existing record ${hub}`);
   const page = { ...(hub ? { hub } : {}), orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: MODEL, sources, ...kept };
-  writeFileSync(join(process.cwd(), "src/data/rare/generated", `${pack.slug}.json`), `${JSON.stringify(page, null, 1)}\n`);
+  writeFileSync(join(process.cwd(), "src/data/rare/generated", `${pack.slug}.json`), `${JSON.stringify(house(page), null, 1)}\n`);
   console.log(`wrote src/data/rare/generated/${pack.slug}.json`);
 }
 

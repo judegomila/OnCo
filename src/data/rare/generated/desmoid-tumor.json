@@ -158,7 +158,7 @@
  },
  "summary": [
   {
-   "text": "Desmoid tumour (also called aggressive fibromatosis or desmoid-type fibromatosis) is a clonal fibroblastic proliferation of deep soft tissue. It grows into surrounding tissue and tends to come back locally, but it cannot metastasise. Estimated incidence is 5–6 per million per year. It is most common at age 30–40, and about 70% of cases are in women.",
+   "text": "Desmoid tumour (also called aggressive fibromatosis or desmoid-type fibromatosis) is a clonal fibroblastic proliferation of deep soft tissue. It grows into surrounding tissue and tends to come back locally, but it cannot metastasise. Estimated incidence is 5 to 6 per million per year. It is most common at age 30 to 40, and about 70% of cases are in women.",
    "evidence": [
     {
      "src": "S1",
@@ -179,7 +179,7 @@
    ]
   },
   {
-   "text": "About 85–90% of tumours carry a mutation in the β-catenin gene (CTNNB1). T41A, S45F and S45P make up roughly 50%, 25% and 9% of these. About 5–10% of cases arise in familial adenomatous polyposis (FAP). β-catenin and APC mutations appear to be mutually exclusive, so a β-catenin wild-type tumour should raise suspicion of FAP and prompt further work-up such as colonoscopy. In four independent studies, S45F was linked to a higher risk of recurrence after resection.",
+   "text": "About 85 to 90% of tumours carry a mutation in the β-catenin gene (CTNNB1). T41A, S45F and S45P make up roughly 50%, 25% and 9% of these. About 5 to 10% of cases arise in familial adenomatous polyposis (FAP). β-catenin and APC mutations appear to be mutually exclusive, so a β-catenin wild-type tumour should raise suspicion of FAP and prompt further work-up such as colonoscopy. In four independent studies, S45F was linked to a higher risk of recurrence after resection.",
    "evidence": [
     {
      "src": "S2",
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "text": "Before any treatment, the diagnosis must be confirmed on tissue, using a core needle biopsy rather than an open biopsy. Some reference centres report misdiagnosis rates of 30–40% at first work-up. An expert soft tissue pathologist should confirm the diagnosis, with mutation analysis in uncertain cases. MRI is the main imaging test.",
+   "text": "Before any treatment, the diagnosis must be confirmed on tissue, using a core needle biopsy rather than an open biopsy. Some reference centres report misdiagnosis rates of 30 to 40% at first work-up. An expert soft tissue pathologist should confirm the diagnosis, with mutation analysis in uncertain cases. MRI is the main imaging test.",
    "evidence": [
     {
      "src": "S2",
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "text": "Consensus guidance makes watch-and-wait the first approach for newly diagnosed patients. Spontaneous regression is seen in 20–30% of cases. Treatment usually starts when the tumour is shown to be growing on several scans in a row, for example three. A multidisciplinary expert team should make these decisions.",
+   "text": "Consensus guidance makes watch-and-wait the first approach for newly diagnosed patients. Spontaneous regression is seen in 20 to 30% of cases. Treatment usually starts when the tumour is shown to be growing on several scans in a row, for example three. A multidisciplinary expert team should make these decisions.",
    "evidence": [
     {
      "src": "S2",
@@ -263,7 +263,7 @@
      "quote": "Estimated incidence is 5–6 cases per 1,000,000 habitants per year and is more prevalent in 30–40 year-old patients."
     }
    ],
-   "value": "5–6 per million"
+   "value": "5 to 6 per million"
   },
   {
    "text": "It is most often found in people in their thirties.",
@@ -273,7 +273,7 @@
      "quote": "Estimated incidence is 5–6 cases per 1,000,000 habitants per year and is more prevalent in 30–40 year-old patients."
     }
    ],
-   "value": "30–40 years"
+   "value": "30 to 40 years"
   },
   {
    "text": "Most people with desmoid tumours are women. The risk of a tumour starting or growing seems higher during and after pregnancy.",
@@ -286,14 +286,14 @@
    "value": "About 70% women"
   },
   {
-   "text": "In up to 20–30% of cases, the tumour shrinks on its own without treatment.",
+   "text": "In up to 20 to 30% of cases, the tumour shrinks on its own without treatment.",
    "evidence": [
     {
      "src": "S2",
      "quote": "Spontaneous regressions are observed in as many as 20%–30% of cases"
     }
    ],
-   "value": "20–30%"
+   "value": "20 to 30%"
   }
  ],
  "urgent": [
@@ -416,7 +416,7 @@
      "quote": "Estimated incidence is 5–6 cases per 1,000,000 habitants per year and is more prevalent in 30–40 year-old patients."
     }
    ],
-   "age": "30–40 years",
+   "age": "30 to 40 years",
    "title": "Young adulthood"
   },
   {
@@ -535,7 +535,7 @@
  ],
  "checks": [
   {
-   "text": "During watch-and-wait, the European consensus recommends a first check within 8–12 weeks. After that, checks are every 3 months in the first year, every 6 months to year five, then once a year. Scans should preferably be MRI with contrast.",
+   "text": "During watch-and-wait, the European consensus recommends a first check within 8 to 12 weeks. After that, checks are every 3 months in the first year, every 6 months to year five, then once a year. Scans should preferably be MRI with contrast.",
    "evidence": [
     {
      "src": "S2",
@@ -553,11 +553,11 @@
    "organ": "The tumour",
    "test": "Clinical check and scan, preferably MRI with contrast",
    "who": "Specialist multidisciplinary desmoid/sarcoma team",
-   "start": "Within 8–12 weeks of diagnosis",
+   "start": "Within 8 to 12 weeks of diagnosis",
    "repeat": "Every 3 months in the first year, then 6 monthly up to the fifth year, and yearly thereafter"
   },
   {
-   "text": "A newer guidance review suggests checks every 3 to 6 months for at least 2–3 years, then every 6 to 12 months. Checks are more often if the tumour is in a critical place such as the head and neck or the mesentery (the tissue holding the bowel).",
+   "text": "A newer guidance review suggests checks every 3 to 6 months for at least 2 to 3 years, then every 6 to 12 months. Checks are more often if the tumour is in a critical place such as the head and neck or the mesentery (the tissue holding the bowel).",
    "evidence": [
     {
      "src": "S5",
@@ -568,7 +568,7 @@
    "test": "Symptom check and MRI (CT if MRI is not possible)",
    "who": "Specialist multidisciplinary team",
    "start": "From diagnosis",
-   "repeat": "At 3‐month to 6‐month intervals for at least 2–3 years and every 6–12 months thereafter, with shorter intervals at critical sites"
+   "repeat": "At 3‐month to 6‐month intervals for at least 2 to 3 years and every 6 to 12 months thereafter, with shorter intervals at critical sites"
   },
   {
    "text": "If the tumour does not have the usual CTNNB1 change, the consensus says FAP should be suspected. More tests should follow, such as a camera test of the bowel (colonoscopy).",
@@ -596,7 +596,7 @@
    ]
   },
   {
-   "text": "It is often mistaken for something else at first. Some specialist centres report 30–40% of cases misdiagnosed at first, which can mean a long wait for the right diagnosis. An expert soft tissue pathologist should confirm it.",
+   "text": "It is often mistaken for something else at first. Some specialist centres report 30 to 40% of cases misdiagnosed at first, which can mean a long wait for the right diagnosis. An expert soft tissue pathologist should confirm it.",
    "evidence": [
     {
      "src": "S2",
@@ -896,7 +896,7 @@
    "standing": "In use"
   },
   {
-   "text": "This is standard-dose chemotherapy, usually given for 6–8 cycles. It is linked with high response rates.",
+   "text": "This is standard-dose chemotherapy, usually given for 6 to 8 cycles. It is linked with high response rates.",
    "evidence": [
     {
      "src": "S2",
@@ -1064,7 +1064,7 @@
     }
    ],
    "name": "Nirogacestat in children (trial)",
-   "use": "Children and young people aged 1–18 whose tumours cannot be operated on",
+   "use": "Children and young people aged 1 to 18 whose tumours cannot be operated on",
    "watch": "",
    "standing": "In trials"
   },
@@ -1118,7 +1118,7 @@
  ],
  "family": [
   {
-   "text": "About 90% of desmoid tumours are not inherited. About 5–10% happen as part of familial adenomatous polyposis (FAP), an inherited condition.",
+   "text": "About 90% of desmoid tumours are not inherited. About 5 to 10% happen as part of familial adenomatous polyposis (FAP), an inherited condition.",
    "evidence": [
     {
      "src": "S11",

@@ -122,7 +122,7 @@
    ]
   },
   {
-   "text": "Management is guided by the American Thyroid Association (ATA) risk categories. Moderate-risk mutations are in exon 10, in exon 11 other than codon 634, and in exons 13–15. High-risk mutations are codon 634 and codon 883. The highest-risk mutation is codon 918, the typical MEN2B mutation. With molecular testing, RET mutations are found in 98–100% of cases.",
+   "text": "Management is guided by the American Thyroid Association (ATA) risk categories. Moderate-risk mutations are in exon 10, in exon 11 other than codon 634, and in exons 13 to 15. High-risk mutations are codon 634 and codon 883. The highest-risk mutation is codon 918, the typical MEN2B mutation. With molecular testing, RET mutations are found in 98 to 100% of cases.",
    "evidence": [
     {
      "src": "S11",
@@ -389,7 +389,7 @@
    "name": "Pheochromocytoma"
   },
   {
-   "text": "The parathyroid glands control calcium levels and can become overactive (primary hyperparathyroidism). This is more likely with the codon 634 change, where about 20–30% are affected, than with codons 609, 611, 618 or 620.",
+   "text": "The parathyroid glands control calcium levels and can become overactive (primary hyperparathyroidism). This is more likely with the codon 634 change, where about 20 to 30% are affected, than with codons 609, 611, 618 or 620.",
    "evidence": [
     {
      "src": "S3",
@@ -494,7 +494,7 @@
    "repeat": "Annually"
   },
   {
-   "text": "After thyroid surgery, blood markers are checked at 3 months, then every 6 months for a year, then yearly if they stay normal. Examinations and neck ultrasound are also advised every 6–12 months.",
+   "text": "After thyroid surgery, blood markers are checked at 3 months, then every 6 months for a year, then yearly if they stay normal. Examinations and neck ultrasound are also advised every 6 to 12 months.",
    "evidence": [
     {
      "src": "S15",
@@ -509,12 +509,12 @@
    "test": "Blood calcitonin and CEA; examination and neck ultrasound",
    "who": "Everyone who has had their thyroid removed",
    "start": "3 months after surgery",
-   "repeat": "Every 6 months for 1 year, then yearly if undetectable or normal; examination and neck ultrasound every 6–12 months"
+   "repeat": "Every 6 months for 1 year, then yearly if undetectable or normal; examination and neck ultrasound every 6 to 12 months"
   }
  ],
  "diagnosis": [
   {
-   "text": "MEN2 is confirmed with a genetic test for RET changes. This test is advised for everyone with MEN2 and for relatives who may be at risk. It finds the gene change in 98–100% of people tested.",
+   "text": "MEN2 is confirmed with a genetic test for RET changes. This test is advised for everyone with MEN2 and for relatives who may be at risk. It finds the gene change in 98 to 100% of people tested.",
    "evidence": [
     {
      "src": "S5",

@@ -185,7 +185,7 @@
  },
  "summary": [
   {
-   "text": "NF1 is an autosomal dominant condition caused by changes in the NF1 gene on chromosome 17q11.2. The gene makes neurofibromin, which controls cell growth by regulating Ras. The estimated birth incidence is one in 2000–2500. About half of patients inherit it from a parent, and the other half have a new (de novo) variant.",
+   "text": "NF1 is an autosomal dominant condition caused by changes in the NF1 gene on chromosome 17q11.2. The gene makes neurofibromin, which controls cell growth by regulating Ras. The estimated birth incidence is one in 2000 to 2500. About half of patients inherit it from a parent, and the other half have a new (de novo) variant.",
    "evidence": [
     {
      "src": "S4",
@@ -288,7 +288,7 @@
      "quote": "Neurofibromatosis type 1 (NF1) is an autosomal dominant inherited disorder with an estimated birth incidence of one in 2000–2500."
     }
    ],
-   "value": "1 in 2000–2500"
+   "value": "1 in 2000 to 2500"
   },
   {
    "text": "About half of people with NF1 inherited it from a parent. In the other half, the gene change happened for the first time in them.",
@@ -479,7 +479,7 @@
    "title": "First signs"
   },
   {
-   "text": "Gliomas elsewhere in the brain affect about 4–5% of people with NF1. They usually appear in childhood, a little later than the eye-nerve tumours, at an average age of 7.",
+   "text": "Gliomas elsewhere in the brain affect about 4 to 5% of people with NF1. They usually appear in childhood, a little later than the eye-nerve tumours, at an average age of 7.",
    "evidence": [
     {
      "src": "S8",
@@ -520,7 +520,7 @@
    "title": "Skin lumps"
   },
   {
-   "text": "The lifetime chance of developing an MPNST is 8–16%. It is most often found between ages 20 and 40.",
+   "text": "The lifetime chance of developing an MPNST is 8 to 16%. It is most often found between ages 20 and 40.",
    "evidence": [
     {
      "src": "S8",
@@ -542,7 +542,7 @@
    "title": "Breast cancer risk in women"
   },
   {
-   "text": "In studies of adults with NF1, tumours called phaeochromocytoma and paraganglioma were found in 1–5% of people. The typical age at diagnosis was 40–50.",
+   "text": "In studies of adults with NF1, tumours called phaeochromocytoma and paraganglioma were found in 1 to 5% of people. The typical age at diagnosis was 40 to 50.",
    "evidence": [
     {
      "src": "S8",
@@ -570,7 +570,7 @@
    "name": "Skin patches, freckling and skin lumps"
   },
   {
-   "text": "These are larger, non-cancerous growths along nerves. They are found in about 40–60% of people with NF1; the figure depends on whether whole-body scans are used. They can cause pain, change how part of the body looks, cause weakness, or cause problems with the bladder, bowels, breathing or swallowing.",
+   "text": "These are larger, non-cancerous growths along nerves. They are found in about 40 to 60% of people with NF1; the figure depends on whether whole-body scans are used. They can cause pain, change how part of the body looks, cause weakness, or cause problems with the bladder, bowels, breathing or swallowing.",
    "evidence": [
     {
      "src": "S8",
@@ -596,7 +596,7 @@
    "name": "Malignant peripheral nerve sheath tumour (MPNST)"
   },
   {
-   "text": "Tumours on the nerves that carry sight from the eyes can affect vision. Of children who have one, 40–50% develop symptoms, but only 15–20% need treatment. Growths around the eye socket affect fewer than 10% of children with NF1 and can lead to poor vision or glaucoma (raised pressure in the eye).",
+   "text": "Tumours on the nerves that carry sight from the eyes can affect vision. Of children who have one, 40 to 50% develop symptoms, but only 15 to 20% need treatment. Growths around the eye socket affect fewer than 10% of children with NF1 and can lead to poor vision or glaucoma (raised pressure in the eye).",
    "evidence": [
     {
      "src": "S8",
@@ -1022,7 +1022,7 @@
    ]
   },
   {
-   "text": "Genetic testing finds the gene change in about 90% of people with typical NF1, and 95–97% when an extra RNA-based method is used. A negative test does not completely rule out NF1, because the change may be present in only some of the body's cells (mosaicism).",
+   "text": "Genetic testing finds the gene change in about 90% of people with typical NF1, and 95 to 97% when an extra RNA-based method is used. A negative test does not completely rule out NF1, because the change may be present in only some of the body's cells (mosaicism).",
    "evidence": [
     {
      "src": "S2",
@@ -1630,7 +1630,7 @@
   {
    "q": "How common is NF1?",
    "a": {
-    "text": "The European guideline gives a birth incidence of one in 2000–2500. The diagnostic consensus paper gives 1/2,000–1/3,000.",
+    "text": "The European guideline gives a birth incidence of one in 2000 to 2500. The diagnostic consensus paper gives 1/2,000 to 1/3,000.",
     "evidence": [
      {
       "src": "S8",
@@ -1643,7 +1643,7 @@
     ]
    },
    "b": {
-    "text": "Two reviews give lower figures: 1 in 3000–4000 people worldwide, and a population figure of about 1 in 3000.",
+    "text": "Two reviews give lower figures: 1 in 3000 to 4000 people worldwide, and a population figure of about 1 in 3000.",
     "evidence": [
      {
       "src": "S11",
@@ -1659,7 +1659,7 @@
   {
    "q": "How many people get plexiform neurofibromas?",
    "a": {
-    "text": "A European guideline says about 40–60%. The figure is higher when whole-body MRI is used to find growths that cannot be felt.",
+    "text": "A European guideline says about 40 to 60%. The figure is higher when whole-body MRI is used to find growths that cannot be felt.",
     "evidence": [
      {
       "src": "S8",
@@ -1680,7 +1680,7 @@
   {
    "q": "How often is intellectual disability seen?",
    "a": {
-    "text": "Orphanet lists mild intellectual disability as very frequent (80–99%).",
+    "text": "Orphanet lists mild intellectual disability as very frequent (80 to 99%).",
     "evidence": [
      {
       "src": "S1",

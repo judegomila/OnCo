@@ -854,6 +854,39 @@ const journeys: Case[] = [
     single(mel, { ...resectedMel, brafV600: ["mutant"] }, { select: ["opt-mel-adjuvant-nivolumab"], applies: [adjuvantTargeted] }), dreamseq],
 ];
 
+// Testicular germ cell tumours. Seminoma and non-seminoma evidence never crosses, and none of it reaches the
+// precursor lesion (germ cell neoplasia in situ).
+const tgctModel = "testicular-gct-decision";
+const tgctStageOne = ["tgct-surveillance-seminoma", "tgct-carboplatin-seminoma", "tgct-radiotherapy-seminoma"];
+const tgctNsStageOne = ["tgct-surveillance-non-seminoma", "tgct-bep-one-cycle"];
+const tgctMetastatic = ["tgct-bep-three-cycles", "tgct-ep-four-cycles", "tgct-bep-four-cycles", "tgct-dose-dense"];
+const tgctGood: Situation = { cancer: "non-seminoma", tgctSetting: ["metastatic-first-line"], tgctIgcccg: ["good"] };
+const tgctPoor: Situation = { cancer: "non-seminoma", tgctSetting: ["metastatic-first-line"], tgctIgcccg: ["poor"], tgctBleomycin: ["suitable"] };
+
+boundaries.push(
+  ["tgct-stage-one-seminoma", "Stage I seminoma after orchidectomy: surveillance or one dose of carboplatin, and not the non-seminoma cycle of BEP?",
+    single(tgctModel, { cancer: "seminoma", tgctSetting: ["stage-i"] },
+      { applies: tgctStageOne, uncertainty: ["tgct-carboplatin-seminoma", "tgct-no-surveillance-vs-carboplatin"],
+        open: [["tgct-surveillance-seminoma", "tgct-surv-dss-5y-no-control"]],
+        excludes: [...tgctNsStageOne, ...tgctMetastatic, "tgct-tip-second-line"] }),
+    single(tgctModel, { cancer: "germ-cell-neoplasia-in-situ", tgctSetting: ["stage-i"] }, { excludes: [...tgctStageOne, ...tgctNsStageOne] })],
+  ["tgct-high-risk-stage-one-nsgct", "Stage I non-seminoma with vascular invasion: what supports one cycle of BEP, and does carboplatin apply?",
+    single(tgctModel, { cancer: "non-seminoma", tgctSetting: ["stage-i"], tgctLvi: ["present"], tgctBleomycin: ["suitable"] },
+      { applies: tgctNsStageOne, open: [["tgct-bep-one-cycle", "tgct-111-recurrence-2y-no-control"]],
+        excludes: [...tgctStageOne, ...tgctMetastatic] })],
+  ["tgct-good-risk-bleomycin", "Good-prognosis metastatic testicular cancer: three cycles of BEP, or four of EP when bleomycin is unsafe?",
+    single(tgctModel, { ...tgctGood, tgctBleomycin: ["suitable"] },
+      { applies: ["tgct-bep-three-cycles", "tgct-ep-four-cycles"], excludes: ["tgct-bep-four-cycles", "tgct-dose-dense", ...tgctNsStageOne] }),
+    single(tgctModel, { ...tgctGood, tgctBleomycin: ["unsuitable"] },
+      { applies: ["tgct-ep-four-cycles"], excludes: ["tgct-bep-three-cycles", "tgct-bep-four-cycles", "tgct-dose-dense"] })],
+  ["tgct-poor-risk-slow-decline", "Poor-prognosis non-seminoma with slowly falling markers after one cycle: dose-dense treatment or continued BEP?",
+    single(tgctModel, { ...tgctPoor, tgctMarkerDecline: ["unfavourable"] },
+      { applies: ["tgct-bep-four-cycles", "tgct-dose-dense"], open: [["tgct-dose-dense", "tgct-getug13-survival"]],
+        excludes: ["tgct-bep-three-cycles", "tgct-ep-four-cycles", "tgct-tip-second-line"] }),
+    single(tgctModel, { ...tgctPoor, tgctMarkerDecline: ["favourable"] },
+      { applies: ["tgct-bep-four-cycles"], excludes: ["tgct-dose-dense"] })],
+);
+
 export const vignetteCategories = { missing, boundaries, comparisons, sequencing, journeys };
 export type Category = keyof typeof vignetteCategories;
 type Check = { label: string; expected: string; actual: string; passed: boolean; gap?: string };

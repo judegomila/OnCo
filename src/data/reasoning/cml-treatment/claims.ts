@@ -1,0 +1,64 @@
+import type { ClaimInput } from "@/lib/reasoning/argument";
+import { bindings } from "./bindings";
+import { absenceClaims } from "./claims-absence";
+import { id } from "./cohorts";
+import * as s from "./situations";
+
+type Line = NonNullable<ClaimInput["evidence"]>[number];
+function claim(key: string, statement: string, inference: Line["inference"] = "randomized-comparison",
+  applicability?: Line["applicability"]): ClaimInput {
+  const result = id(key);
+  const binding = bindings.find(b => b.result === result);
+  if (!binding) throw new Error("Missing CML result binding " + result);
+  const { population, intervention, comparator, endpoint } = binding;
+  const kind = endpoint === "adverse-event" || endpoint === "treatment-discontinuation" ? "safety"
+    : inference === "single-arm" || inference === "rate-description" ? "rate" : "effect";
+  return { id: result, statement, kind, situation: population, intervention, comparator, outcome: { endpoint },
+    evidence: [{ result, direction: "supports", inference, applicability }] };
+}
+
+export const claims: ClaimInput[] = [
+  claim("iris-os", "In the imatinib arm of IRIS, estimated overall survival at 10 years was 83.3%.", "single-arm"),
+  claim("dasision-mmr", "By five years, 76% assigned dasatinib and 64% assigned imatinib had reached major molecular response."),
+  claim("dasision-os", "In DASISION, estimated five-year survival was 91% with dasatinib and 90% with imatinib."),
+  claim("dasision-effusion", "Drug-related fluid around the lungs occurred in 28% on dasatinib and 0.8% on imatinib.", "rate-description"),
+  claim("enestnd-deep-5y", "By five years, a deep molecular response was more common with either dose of nilotinib than with imatinib."),
+  claim("enestnd-deep-10y", "By ten years, deep molecular response remained more common with nilotinib than with imatinib."),
+  claim("enestnd-os", "ENESTnd did not establish a ten-year overall survival advantage for nilotinib over imatinib."),
+  claim("enestnd-cv", "Cardiovascular events were more frequent with both nilotinib doses than with imatinib.", "rate-description"),
+  claim("bfore-mmr", "By five years, 73.9% assigned bosutinib and 64.6% assigned imatinib had reached major molecular response.",
+    "randomized-comparison", { analysis: "Cumulative response by five years was a post hoc analysis." }),
+  claim("bfore-os", "BFORE reported similar survival estimates with bosutinib and imatinib, without a formal test of the difference."),
+  claim("bfore-liver", "Liver problems were reported more often during treatment with bosutinib than with imatinib.", "rate-description"),
+  claim("asc4first-mmr", "Major molecular response at week 48 was 67.7% with asciminib and 49.0% with investigator-selected inhibitors."),
+  claim("asc4first-imatinib", "When imatinib was preselected, major molecular response at week 48 was 69.3% with asciminib and 40.2% with imatinib.", "randomized-subgroup"),
+  claim("asc4first-second-generation", "When a second-generation inhibitor was preselected, the confidence interval for the response difference included no difference.", "randomized-subgroup"),
+  claim("ascembl-24w", "In ASCEMBL, major molecular response at week 24 was 25.5% with asciminib and 13.2% with bosutinib."),
+  claim("ascembl-96w", "In ASCEMBL, major molecular response at week 96 was 37.6% with asciminib and 15.8% with bosutinib."),
+  claim("ascembl-os", "ASCEMBL estimated two-year survival at 97.3% with asciminib and 98.6% with bosutinib."),
+  claim("ascembl-stop", "Adverse events led to stopping treatment in 7.7% on asciminib and 26.3% on bosutinib.", "rate-description"),
+  claim("pace-mmr", "In PACE, 40% of evaluable participants with chronic-phase CML reached major molecular response on ponatinib.", "single-arm"),
+  claim("pace-os", "Estimated five-year survival in the chronic-phase PACE cohort was 73%.", "single-arm"),
+  claim("pace-aoe", "The cumulative incidence of arterial blockages in the chronic-phase PACE cohort reached 31%.", "single-arm"),
+  claim("optic-response", "At 12 months, BCR::ABL1 was at or below 1% on the International Scale in 44.1%, 29.0% and 23.1% starting ponatinib at 45, 30 and 15 mg respectively."),
+  claim("optic-t315i", "In the T315I subgroup, the cumulative response rate by twelve months was highest with the highest starting dose.",
+    "randomized-subgroup", { analysis: "This was an exploratory analysis by baseline mutation.", subgroup: "Small baseline T315I subgroup." }),
+  claim("asciminib-t315i", "Among 45 evaluable participants with T315I, 48.9% reached major molecular response on asciminib.", "single-arm"),
+  claim("stim1-remission", "After stopping imatinib in STIM1, molecular recurrence-free survival at 60 months was 38%.", "single-arm"),
+  claim("euro-ski-24m", "The EURO-SKI interim analysis estimated molecular relapse-free survival at 50% at 24 months after stopping.",
+    "single-arm", { immature: "The prespecified interim report measured a different time point from the final analysis." }),
+  claim("euro-ski-36m", "In the final EURO-SKI report, 309 of 678 people remained in major molecular response at 36 months.", "single-arm"),
+  ...absenceClaims,
+  {
+    id: id("first-line-tradeoffs"), kind: "translation", situation: s.first,
+    premises: ["dasision-mmr", "dasision-effusion", "enestnd-deep-10y", "enestnd-cv", "bfore-mmr", "bfore-liver", "no-second-generation-os"].map(id),
+    statement: "Discuss the chance of a deeper molecular response alongside lung, cardiovascular and liver risks. A survival advantage over imatinib remains unproven.",
+    assumption: "These are separate trials with different follow-up periods and response thresholds. They cannot rank the drugs against each other.",
+  },
+  {
+    id: id("t315i-tradeoffs"), kind: "translation", situation: s.t315i,
+    premises: ["optic-t315i", "pace-aoe", "asciminib-t315i", "no-t315i-head-to-head"].map(id),
+    statement: "For T315I, discuss previous treatment, molecular response and arterial risk without ranking asciminib against ponatinib.",
+    assumption: "The asciminib cohort and ponatinib dose study used different response thresholds. The PACE safety estimate includes patients without this mutation.",
+  },
+];

@@ -1,0 +1,187 @@
+# Ingesting a paper, and measuring what it yielded
+
+A paper can be in this corpus and still be mostly unread. One hazard ratio copied from an abstract makes the paper
+look covered, and nothing about its overall survival, its harms, its subgroups, its clock or its later data cuts
+reaches a page. This workflow has two halves: a procedure for ingesting a paper so that it yields as much as it
+can, and an audit that scores every paper already here against that procedure so the thin ones can be found.
+
+The skill that runs the procedure is `.claude/skills/ingest-oncology-article/SKILL.md`. This file is the reference
+behind it.
+
+## Where the commands run
+
+Every `npx tsx`, `npx vitest` and `npm run` command in this file runs on Modal, never on the laptop. Several
+worktrees running Node at once ran the host out of memory; `tsc` alone peaks near 5 GB. The runner is the
+`onco-modal-runner` skill, `R=~/.claude/skills/onco-modal-runner/scripts/onco_modal.py`, invoked from the worktree as
+`uv run --script $R run --worktree "$PWD" --cmd "<name>=<command>"` (`python3 $R` fails with "No module named
+'modal'"). Each `--cmd` gets its own sandbox, so independent checks run side by side; `--gates
+validate,typecheck,lint` runs the three repository gates; `--pull <path>` copies an output into the trace at
+`~/.onco-modal/traces/<run>/`. The laptop keeps `git`, `rg`, `curl`, small `python3` scripts and file edits.
+
+## The audit
+
+```
+npx tsx scripts/reasoning/ingestion-audit.ts --summary          # corpus score, checklist coverage, debt, slices
+npx tsx scripts/reasoning/ingestion-audit.ts --top-backfill 30  # where another read is worth most
+npx tsx scripts/reasoning/ingestion-audit.ts --slice metastatic-tnbc
+npx tsx scripts/reasoning/ingestion-audit.ts --paper 38422473   # one paper's scorecard, item by item
+npx tsx scripts/reasoning/ingestion-audit.ts --json             # everything, for a script
+```
+
+The scoring lives in `src/lib/reasoning/ingestion-yield.ts` and is pure, so `ingestion-yield.test.ts` can feed it
+small corpora. A paper scores 0 to 100: 70 per cent for what its extracted results contain, 30 per cent for whether
+the results the checklist picked as load-bearing are wired into the argument graph.
+
+The eight checklist items:
+
+| Item | Full credit when |
+| --- | --- |
+| primary-efficacy | the primary efficacy result has an interval, a typed test and a verbatim source span |
+| survival | overall survival is extracted with its maturity, or immaturity is stated |
+| safety | grade 3 or higher events or discontinuation are extracted |
+| subgroup | a subgroup carries a tested interaction (a stated effect modification with no test scores 0.6) |
+| typing | timed results carry a time origin, intervals a confidence level, non-inferiority tests a margin |
+| supersession | a later or earlier cut of the same trial is joined by a `supersedes` edge |
+| provenance | results name a cohort with a sample size, and the trial's registry id is recorded |
+| defeaters | a defeater is argued, or the caveats are typed on the results |
+
+An item that cannot apply is left out, not scored 0: survival, safety and subgroups are owed only by a trial paper
+that reports efficacy; supersession only where another paper of the same trial reports the same endpoint family.
+The score is a map of where to look. It cannot know that a trial reported no subgroup analysis, and a paper with
+an abstract and no full text has a ceiling the checklist does not see.
+
+Wiring has three steps for each load-bearing result: it has an `id`, a binding types it, a claim cites it. The
+audit's debt counts show the corpus-wide gap at each step.
+
+## The five stages
+
+### 1. Resolve and verify the primary source
+
+Resolve every identifier before it is written down, through Crossref or Europe PMC, and read the abstract it
+returns. A DOI or PubMed id remembered from training is usually a real paper, and usually the wrong one. Registry
+ids come from ClinicalTrials.gov. Get the full text where it is open (Europe PMC `fullTextXML`, then PMC), and
+keep the raw text: every figure is checked against it, not against a summary of it. If only the abstract can be
+reached, say so on the record; an abstract-only paper does not report its time origins or its harms.
+
+**Supplementary tables.** An abstract often reports only the subgroups that differed; the strata with no effect
+are in the appendix. For an open-access paper Europe PMC serves the whole supplement as one ZIP:
+
+```
+curl -sL -o supp.zip "https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/supplementaryFiles"
+```
+
+Unzip it into its own empty scratch directory outside the repository and read the table there. A DOCX or PDF table
+may need text extraction; an image-only table cannot be read, and is a gap to name rather than a figure to type.
+Quote the row verbatim in `source.text`, with `section` naming the supplementary table.
+
+**DOI-only updates.** A later cut presented at ASCO or ESMO, or published online first and not yet in PubMed, has a
+DOI and no PubMed id. Results are keyed by PubMed id (`src/data/paper-results.ts` refuses any other key), so such a
+cut cannot be a `PaperResult`. Resolve the DOI through Crossref, read the abstract it resolves to, and record what it
+says where the graph can show it honestly: a defeater or quote whose `basis.quote` carries the abstract's own words,
+a `doi.org` URL, `checkedOn`, and a label that says it is a meeting abstract. `oes-adj-survival` in
+`src/data/reasoning/oesophageal-treatment/defeaters.ts`, the CheckMate 577 final survival analysis from an ASCO
+abstract, is the model. Never borrow, guess or recall a PubMed id for it. Once the full paper is indexed, ingest it
+as a result that `supersedes` the earlier cut, and retire the quote.
+
+### 2. Deduplicate and check coverage
+
+A paper is its DOI and its PubMed id; a trial is its registry id. Run `npm run dedupe` and search the corpus for the
+PMID, the DOI and the NCT id. If a record exists, supplement it. Run `ingestion-audit.ts --paper <pmid>` to see what
+is already extracted: the scorecard names what is missing. Write a new paper record only when none exists.
+
+### 3. Extract for yield
+
+Work down the checklist against the raw text. Every result is a `PaperResult` whose `source.text` is a verbatim
+span, and every number in it must appear in that span or its context. In order:
+
+1. The primary efficacy endpoint: effect, interval, test, the analysis it belongs to.
+2. Overall survival, and the maturity of each analysis (final or interim, events, follow-up).
+3. Grade 3 or higher events and discontinuations, per arm.
+4. Subgroups, and an interaction test where the paper gives one. Where it only says the effect was consistent,
+   record that as an effect-modification claim and say it has no test.
+5. The clock: `timeOrigin` on every timed result. If the paper does not say, write `not-stated`. Never guess.
+6. Cohorts with their sample sizes, contained in the trial's wider cohort.
+7. Supersession: if a result replaces an earlier cut, say which one.
+
+**One comparison per result.** When a paper reports three or more arms, write one `PaperResult` per pairwise
+comparison, each with its own `group` and `referenceGroup`, and give each its own binding. A three-arm estimate bound
+to the union of the arms lets `compareOptions()` read a head-to-head comparison that no one made, and lets
+`gradeClaim()` grade one arm on another's effect. ELEVATE-TN's `arms.etAo`, `arms.etA` and `arms.etAoVsA` in
+`src/data/reasoning/cll-treatment/bindings.ts`, and the pairwise Dutch BCC bindings in
+`src/data/reasoning/bcc-treatment/bindings.ts`, are the models.
+
+**History on the result, not on the claim.** A claim cites the latest cut. The earlier cut stays in the corpus and the
+later `PaperResult` names it in `supersedes`; that edge is what the freshness ratchet, the outcome cards and Ask's
+latest-cut view read. Do not keep the earlier cut as a second evidence line on the head claim: the graph turns each
+such line into an undermining "superseded" doubt (`src/lib/reasoning/argument.ts`), which muddies the grade and the
+real-world eval, and `gates.test.ts` refuses a claim that rests only on superseded cuts.
+
+Add the results to a dated additive file such as `src/data/paper-results-backfill-2026-12.json` and register it in
+`src/data/paper-results.ts`. Where the result already exists in an older file, give that result its id and fields in
+place rather than writing a second copy. Run `npx tsx scripts/reasoning/check-results.ts <file>` until it is clean.
+
+### 4. Wire it into the graph, and say what is not known
+
+A result that no claim cites changes no page. For each paper: bind each citable result to a typed situation and
+endpoint, cite it from a claim, and write a defeater wherever the paper itself, or the way it was analysed, limits
+what the claim can say (a post hoc analysis, no alpha assigned, an interim cut, a small adaptive arm, a nested
+population). The additions go in a dated module such as `src/data/reasoning/ingestion-backfill-2026-12.ts`, which
+`src/data/reasoning/index.ts` appends to the slice it names, so a backfill never rewrites a slice's hand-built
+claims. `npx tsx scripts/reasoning/lint.ts` lists what each claim still owes (applicability notes for every gap
+between the claim's population and the result's); the target is "0 owed". A dimension the situation vocabulary
+cannot express (a PD-L1 score below 1, for one) is a reason to leave a result unbound, not to bend the binding.
+
+### 5. Run the gates, on Modal
+
+```
+uv run --script $R run --worktree "$PWD" --label "ingest <pmid>" \
+  --cmd "results=npx tsx scripts/reasoning/check-results.ts src/data/<file>.json" \
+  --cmd "lint=npx tsx scripts/reasoning/lint.ts" \
+  --cmd "lineage=npx tsx scripts/reasoning/trace-lineage.ts --audit" \
+  --cmd "fresh=npx tsx scripts/reasoning/check-freshness-ratchet.ts" \
+  --cmd "eval=npx tsx scripts/reasoning/eval.ts && npx tsx scripts/reasoning/eval-vignettes.ts --strict"
+uv run --script $R run --worktree "$PWD" --gates validate,typecheck,lint
+uv run --script $R run --worktree "$PWD" --cmd "t=npx vitest run src/lib/reasoning/gates.test.ts \
+  src/lib/paper-result.test.ts src/lib/tone.test.ts src/lib/corpus-rules.test.ts src/data/paper-identity.test.ts \
+  src/data/orphans.test.ts src/lib/reasoning/eval-v4-surfaces-stress.test.ts scripts/audit.test.ts"
+uv run --script $R run --worktree "$PWD" --cmd "audit=npx tsx scripts/reasoning/ingestion-audit.ts --paper <pmid>"
+```
+
+What each must say: `check-results.ts` clean (with no argument it checks the whole corpus); `lint.ts` "0 owed";
+`trace-lineage.ts --audit` exits 0, since it exits 1 on any broken hop from a card to a raw source;
+`check-freshness-ratchet.ts` exits 0 only when no trial summary is stale or mixed; `eval-vignettes.ts --strict`
+fails on known gaps as well as on regressions. Then run the audit on the paper again and keep its before and after
+in the pull request.
+
+### Before you commit
+
+- No orphan paper. A new paper record needs an inbound link, usually the trial's or the cancer's `keyPapers`;
+  `src/data/orphans.test.ts` fails when orphans rise above `src/data/orphans-floor.json`.
+- Every new PubMed id is in `src/data/paper-ids.json`. Refresh it with `npx tsx scripts/paper-ids.ts` on Modal and
+  pull the file back; `src/data/paper-identity.test.ts` fails when a record's DOI disagrees with the DOI PubMed holds
+  for its PubMed id.
+- No unsourced digit in an option label, an option summary, a defeater statement or an input label. The
+  `v4-e2e-free-text-numbers` probe (`src/lib/reasoning/eval-v4-surfaces-stress.test.ts`) accepts a figure only if a
+  cited result carries it, it is a year of a cut, or it is part of a name. Spell out what no result carries.
+- The freshness ratchet at 0 stale and 0 mixed: a trial summary that still prints an earlier cut's figure fails.
+- `src/lib/tone.test.ts` and `src/lib/corpus-rules.test.ts`: no em or en dash anywhere rendered, paper summaries
+  included (write "to" for a range), and no trial or endpoint abbreviation in a `tldr` that the glossary does not
+  define.
+
+## Rules this workflow does not relax
+
+- A source that cannot be reached is a named gap on the page, never a plausible number.
+- Quotations keep their authors' words.
+- A paper record that cites a trial is the trial's report, secondary analysis or update, said in `studyRole`.
+- If PubMed identifiers were found in material outside this repository, only the identifiers cross the line. They
+  are public. Nothing else from the place they were found is copied here, and nothing about the place is recorded.
+- The audit's floors are not lowered to make a test pass. If the measure is wrong, change what it counts and say why.
+
+## The December 2026 pilot
+
+Five public papers on triple-negative breast cancer went through the workflow: three backfills and two new
+ingestions. The before and after scores, from `ingestion-audit.ts --paper`, are in the pull request description;
+the floors they reached are held by `src/lib/reasoning/ingestion-yield.test.ts`. What remained below 100 is the
+honest ceiling: abstract-only papers (I-SPY2, GeparSixto) do not state their time origins or harms; the ASCENT final
+analysis gives no p-values for its intention-to-treat hazard ratios; a subgroup paper (KEYNOTE-522 Asia) is the
+same trial as its global report, which the supersession check reads as another data cut and cannot tell apart.

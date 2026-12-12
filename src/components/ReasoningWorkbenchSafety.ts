@@ -1,0 +1,243 @@
+import { evaluateEligibilityLite, unreadDimensionsLite } from "@/lib/reasoning/eligibility";
+
+/**
+ * PATIENT-SAFETY FACTS ON THE /reasoning/ PROFILE FILTER, FOR THE BROWSER.
+ *
+ * The tumour board (src/lib/reasoning/tumor-board.ts) reads facts about a patient that no trial population in the graph
+ * is written on (kidney and heart function, nerve damage and lung inflammation before treatment, whether a checkpoint
+ * inhibitor is possible) and checks them against each option's drugs with the safety gates of
+ * src/lib/reasoning/patient-safety.ts. That module reaches the engine and the schema, so it cannot ship to the browser.
+ * This file mirrors the drug gates the profile filter offers, and nothing else: the dimensions and their values, the
+ * drug lists, the regimen expansions, the severities and the bases. ReasoningWorkbenchSafety.test.ts holds every one of
+ * them to the engine's copy and checks that the alerts match `contraindicationAlertsFor` on every decision model.
+ *
+ * It imports only the eligibility mirror, which imports nothing (src/lib/client-bundle.test.ts).
+ */
+
+export type SafetySeverityLite = "contraindicated" | "hold" | "warning";
+export type SafetyGateLiteId =
+  | "checkpoint-ineligible" | "cisplatin-renal" | "capecitabine-renal" | "pemetrexed-renal" | "cardiac-lvef" | "neuropathy" | "ild-deruxtecan"
+  | "ild-checkpoint" | "ild-labelled" | "cardiac-lvef-labelled";
+
+/** patient-safety.ts `REGIMEN_COMPONENTS`. */
+export const REGIMEN_COMPONENTS_LITE: { readonly [regimen: string]: readonly string[] } = {
+  folfirinox: ["fluorouracil", "leucovorin", "irinotecan", "oxaliplatin"],
+  nalirifox: ["liposomal-irinotecan", "fluorouracil", "leucovorin", "oxaliplatin"],
+  folfox: ["fluorouracil", "leucovorin", "oxaliplatin"],
+  folfiri: ["fluorouracil", "leucovorin", "irinotecan"],
+  folfoxiri: ["fluorouracil", "leucovorin", "oxaliplatin", "irinotecan"],
+  flot: ["fluorouracil", "leucovorin", "oxaliplatin", "docetaxel"],
+  capox: ["capecitabine", "oxaliplatin"],
+  "gemcitabine-nab-paclitaxel": ["gemcitabine", "nab-paclitaxel"],
+  "relatlimab-nivolumab": ["relatlimab", "nivolumab"],
+  "cytarabine-7-3": ["cytarabine", "daunorubicin", "idarubicin"],
+  "cpx-351": ["daunorubicin", "cytarabine"],
+};
+
+/** intervention.ts `STRATEGY_COMPONENTS`: the drugs a strategy that names them gives, by its id. */
+export const STRATEGY_COMPONENTS_LITE: { readonly [strategy: string]: readonly string[] } = {
+  "physician-choice-cabozantinib-or-vandetanib": ["cabozantinib", "vandetanib"],
+  "pet-guided-brecadd": ["brentuximab-vedotin", "etoposide", "cyclophosphamide", "doxorubicin", "dacarbazine", "dexamethasone"],
+  "pet-guided-escalated-beacopp": ["bleomycin", "etoposide", "doxorubicin", "cyclophosphamide", "vincristine", "procarbazine", "prednisone"],
+  "switch-to-escalated-beacopp": ["bleomycin", "etoposide", "doxorubicin", "cyclophosphamide", "vincristine", "procarbazine", "prednisone"],
+  "two-cycles-abvd": ["doxorubicin", "bleomycin", "vinblastine", "dacarbazine"],
+  "four-cycles-abvd": ["doxorubicin", "bleomycin", "vinblastine", "dacarbazine"],
+};
+
+/** patient-safety.ts `CHECKPOINT_INHIBITORS`, `ANTHRACYCLINES`, `HER2_DIRECTED`, `LVEF_LABELLED`, `NEUROTOXIC`, `ILD_HIGH_RISK_ADCS`, `ILD_LABELLED`. */
+export const DRUG_LISTS_LITE = {
+  checkpoint: ["pembrolizumab", "nivolumab", "atezolizumab", "durvalumab", "avelumab", "cemiplimab", "dostarlimab", "ipilimumab", "tremelimumab", "relatlimab", "tislelizumab", "sugemalimab", "retifanlimab", "camrelizumab", "toripalimab", "sintilimab"],
+  anthracyclines: ["doxorubicin", "epirubicin", "daunorubicin", "idarubicin"],
+  her2Directed: ["trastuzumab", "pertuzumab", "trastuzumab-emtansine", "trastuzumab-deruxtecan", "zanidatamab"],
+  lvefLabelled: ["trametinib", "ripretinib"],
+  neurotoxic: ["oxaliplatin", "paclitaxel", "nab-paclitaxel", "docetaxel", "enfortumab-vedotin", "bortezomib", "cisplatin", "vincristine", "brentuximab-vedotin", "polatuzumab-vedotin"],
+  ildAdcs: ["trastuzumab-deruxtecan", "datopotamab-deruxtecan"],
+  ildLabelled: ["osimertinib", "gefitinib", "erlotinib", "afatinib", "lazertinib", "palbociclib", "ribociclib", "abemaciclib", "alpelisib", "gemcitabine"],
+} as const;
+
+type GateLite = {
+  id: SafetyGateLiteId;
+  dimension: string;
+  when: readonly string[];
+  /** `values`: the person's stated values on the dimension, each among `when`. */
+  match: (drugs: readonly string[], values?: readonly string[]) => { drugs: string[]; severity: SafetySeverityLite } | undefined;
+  /** patient-safety.ts `SAFETY_GATES[].basis`, word for word. */
+  basis: string;
+};
+
+const hit = (list: readonly string[], severity: SafetySeverityLite) => (drugs: readonly string[]) => {
+  const found = drugs.filter((d) => list.includes(d));
+  return found.length ? { drugs: found, severity } : undefined;
+};
+
+export const SAFETY_GATES_LITE: readonly GateLite[] = [
+  {
+    id: "checkpoint-ineligible", dimension: "checkpointEligibility", when: ["ineligible"], match: hit(DRUG_LISTS_LITE.checkpoint, "contraindicated"),
+    basis: "The patient is stated to be ineligible for a checkpoint inhibitor (for example active autoimmune disease, an organ transplant, or a prior severe immune-related toxicity). An option that gives a PD-1, PD-L1, CTLA-4 or LAG-3 antibody cannot be offered.",
+  },
+  {
+    id: "cisplatin-renal", dimension: "renalFunction", when: ["crcl-30-to-59", "crcl-under-30"],
+    match: (drugs) => {
+      if (!drugs.includes("cisplatin")) return undefined;
+      return drugs.includes("carboplatin") ? { drugs: ["cisplatin"], severity: "warning" } : { drugs: ["cisplatin"], severity: "contraindicated" };
+    },
+    basis: "Creatinine clearance below 60 mL/min is the renal criterion of the consensus definition of cisplatin ineligibility (Galsky and colleagues); cisplatin is renally cleared and nephrotoxic.",
+  },
+  {
+    id: "capecitabine-renal", dimension: "renalFunction", when: ["crcl-30-to-59", "crcl-under-30"],
+    match: (drugs, values) => {
+      if (!drugs.includes("capecitabine")) return undefined;
+      if (values && !values.every((v) => v === "crcl-under-30")) return { drugs: ["capecitabine"], severity: "warning" };
+      return drugs.includes("fluorouracil") ? { drugs: ["capecitabine"], severity: "warning" } : { drugs: ["capecitabine"], severity: "hold" };
+    },
+    basis: "Below a creatinine clearance of 30 mL/min the European summary of product characteristics for capecitabine (Xeloda, section 4.3) contraindicates it, and the US label (section 8.6) establishes no dose and allows it only where no alternative exists, at a reduced starting dose with close monitoring; it is not started there before an oncology and renal review. From 30 to 50 mL/min the US label reduces the dose by 25% (section 2.7) and the EU summary reduces a 1,250 mg/m² starting dose to 75% (section 4.2); the clearance is measured, and the dose set from it, before starting.",
+  },
+  {
+    id: "pemetrexed-renal", dimension: "renalFunction", when: ["crcl-30-to-59", "crcl-under-30"],
+    match: (drugs, values) => {
+      if (!drugs.includes("pemetrexed")) return undefined;
+      return values && !values.every((v) => v === "crcl-under-30") ? { drugs: ["pemetrexed"], severity: "warning" } : { drugs: ["pemetrexed"], severity: "hold" };
+    },
+    basis: "The US pemetrexed label says: \"Do not administer Pemetrexed Injection if the creatinine clearance is less than 45 mL/min\" (Cockcroft-Gault), and withholds it until clearance is 45 mL/min or more (DailyMed, setid 7ac04ab7-7f8c-46ce-ab56-a7a08cd02ab3, read 2026-12-12). The interaction table (src/data/interactions.ts) records the same floor: \"Not recommended for CrCl below 45.\"",
+  },
+  {
+    id: "cardiac-lvef", dimension: "cardiacFunction", when: ["lvef-reduced"], match: hit([...DRUG_LISTS_LITE.anthracyclines, ...DRUG_LISTS_LITE.her2Directed], "hold"),
+    basis: "Anthracyclines and HER2-directed drugs can reduce the left ventricular ejection fraction. With the fraction already reduced, they are not started without a cardiac review.",
+  },
+  {
+    id: "cardiac-lvef-labelled", dimension: "cardiacFunction", when: ["lvef-reduced"], match: hit(DRUG_LISTS_LITE.lvefLabelled, "warning"),
+    basis: "The trametinib and ripretinib labels ask for the ejection fraction before the first dose and withhold or stop the drug when it falls (Mekinist: \"Assess LVEF by echocardiogram or multigated acquisition (MUGA) scan before initiation of MEKINIST as a single agent or with dabrafenib\"; Qinlock: \"Assess ejection fraction by echocardiogram or MUGA scan prior to initiating QINLOCK\"; DailyMed, read 2026-12-12). Neither sets a starting threshold. With the fraction already reduced, the board flags it for a cardiac review before starting.",
+  },
+  {
+    id: "neuropathy", dimension: "baselineNeuropathy", when: ["grade-2-or-higher"], match: hit(DRUG_LISTS_LITE.neurotoxic, "warning"),
+    basis: "Platinum drugs, taxanes, vinca alkaloids, bortezomib and enfortumab vedotin cause or worsen peripheral neuropathy; with grade 2 or worse neuropathy before treatment, the drug, dose or schedule needs review.",
+  },
+  {
+    id: "ild-deruxtecan", dimension: "priorIld", when: ["history-of-ild"], match: hit(DRUG_LISTS_LITE.ildAdcs, "hold"),
+    basis: "Interstitial lung disease is a labelled, sometimes fatal toxicity of deruxtecan conjugates, and their registration trials excluded people with a history of non-infectious ILD or pneumonitis that needed steroids; the evidence does not cover this patient.",
+  },
+  {
+    id: "ild-checkpoint", dimension: "priorIld", when: ["history-of-ild"], match: hit(DRUG_LISTS_LITE.checkpoint, "warning"),
+    basis: "Pneumonitis is a recognised immune-related toxicity of checkpoint inhibitors; a history of ILD or pneumonitis needs review before one is given.",
+  },
+  {
+    id: "ild-labelled", dimension: "priorIld", when: ["history-of-ild"], match: hit(DRUG_LISTS_LITE.ildLabelled, "warning"),
+    basis: "Interstitial lung disease or pneumonitis is a labelled warning of EGFR tyrosine kinase inhibitors, the CDK4/6 inhibitors, alpelisib and gemcitabine, sometimes fatal. A history of ILD or pneumonitis needs a pulmonary review and a plan for monitoring before one is started.",
+  },
+];
+
+/** A safety fact the profile filter can set: the dimension, its values in plain words (situation.ts `DIMENSIONS`). */
+export type SafetyToggle = { dimension: string; label: string; hint: string; values: { value: string; label: string }[] };
+
+export const SAFETY_TOGGLES: readonly SafetyToggle[] = [
+  {
+    dimension: "checkpointEligibility", label: "Could a checkpoint inhibitor be given?", hint: "Immunotherapy such as pembrolizumab or nivolumab.",
+    values: [{ value: "eligible", label: "Yes" }, { value: "ineligible", label: "No, it is ruled out" }],
+  },
+  {
+    dimension: "renalFunction", label: "Kidney function (creatinine clearance)", hint: "In mL/min; an eGFR is not converted.",
+    values: [{ value: "crcl-60-or-higher", label: "60 or higher" }, { value: "crcl-30-to-59", label: "30 to 59" }, { value: "crcl-under-30", label: "Below 30" }],
+  },
+  {
+    dimension: "cardiacFunction", label: "Heart function (ejection fraction)", hint: "Against the threshold the team uses.",
+    values: [{ value: "lvef-preserved", label: "Preserved" }, { value: "lvef-reduced", label: "Reduced" }],
+  },
+  {
+    dimension: "baselineNeuropathy", label: "Nerve damage before treatment", hint: "Peripheral neuropathy, by CTCAE grade.",
+    values: [{ value: "none-or-grade-1", label: "None, or grade 1" }, { value: "grade-2-or-higher", label: "Grade 2 or worse" }],
+  },
+  {
+    dimension: "priorIld", label: "Lung inflammation before (ILD or pneumonitis)", hint: "Non-infectious, including from a drug.",
+    values: [{ value: "none", label: "None" }, { value: "history-of-ild", label: "Yes, a history of it" }],
+  },
+];
+
+export const SAFETY_SEVERITY_LABEL: Record<SafetySeverityLite, string> = {
+  contraindicated: "Ruled out by a stated fact",
+  hold: "On hold until reviewed",
+  warning: "Caution",
+};
+
+/**
+ * `coAdministered`: decision.ts `DecisionOption.coAdministered`, the backbones the option's trials allowed beside the
+ * drugs its intervention names, one list per backbone.
+ */
+export type SafetyOptionLite = {
+  id: string; intervention: readonly string[]; branches: readonly Record<string, unknown>[]; coAdministered?: readonly (readonly string[])[];
+};
+type Lite = Parameters<typeof evaluateEligibilityLite>[0][number];
+type Patient = Lite;
+
+/**
+ * An option's corpus drugs from its intervention keys (`interventionKey`), with every regimen id expanded and the drugs
+ * of every strategy that names them (`strategy:<id>`, `STRATEGY_COMPONENTS_LITE`) added after the drugs.
+ */
+export function optionDrugsLite(intervention: readonly string[]): string[] {
+  const drugs = intervention.filter((k) => !k.includes(":")).map((k) => k.replace(/\(.*\)$/, ""));
+  const strategies = intervention.filter((k) => k.startsWith("strategy:")).flatMap((k) => STRATEGY_COMPONENTS_LITE[k.slice("strategy:".length).replace(/\(.*\)$/, "")] ?? []);
+  return [...new Set([...drugs, ...strategies].flatMap((d) => [d, ...(REGIMEN_COMPONENTS_LITE[d] ?? [])]))];
+}
+
+/** patient-safety.ts `safetyRegimens`: the option's drugs once per declared backbone, with the backbone's drugs added. */
+export function safetyRegimensLite(o: Pick<SafetyOptionLite, "intervention" | "coAdministered">): string[][] {
+  const own = optionDrugsLite(o.intervention);
+  if (!o.coAdministered?.length) return [own];
+  return o.coAdministered.map((alt) => [...new Set([...own, ...alt.flatMap((d) => [d, ...(REGIMEN_COMPONENTS_LITE[d] ?? [])])])]);
+}
+
+/**
+ * patient-safety.ts `backboneMatch`: a gate the option's own drugs leave silent, read against each declared backbone.
+ * Always a warning; the drugs are those any backbone trips, in backbone order.
+ */
+function backboneMatchLite(gate: GateLite, o: SafetyOptionLite, values: readonly string[]): { drugs: string[]; severity: SafetySeverityLite } | undefined {
+  if (!o.coAdministered?.length) return undefined;
+  const found = [...new Set(safetyRegimensLite(o).flatMap((r) => gate.match(r, values)?.drugs ?? []))];
+  return found.length ? { drugs: found, severity: "warning" } : undefined;
+}
+
+/** Whether these branches (and the model's situation, when given) are written on a dimension, implications included. */
+function readsDimension(branches: readonly (readonly Lite[])[], situation: Lite | undefined, dimension: string, cancer: string, parents: ReadonlyMap<string, string>, value: string): boolean {
+  return unreadDimensionsLite(branches, situation, { cancer, [dimension]: [value] } as Lite, parents).length === 0;
+}
+
+/**
+ * The safety toggles worth showing for a decision: a gate that acts on a drug some option gives, on a dimension the
+ * model's options are not already written on (the profile asks those itself).
+ */
+export function safetyTogglesFor(options: readonly SafetyOptionLite[], situation: Lite, parents: ReadonlyMap<string, string>): SafetyToggle[] {
+  const branches = options.map((o) => o.branches as unknown as Lite[]);
+  return SAFETY_TOGGLES.filter((t) => {
+    if (readsDimension(branches, situation, t.dimension, situation.cancer, parents, t.values[0].value)) return false;
+    const gates = SAFETY_GATES_LITE.filter((g) => g.dimension === t.dimension);
+    return options.some((o) => safetyRegimensLite(o).some((drugs) => gates.some((g) => g.match(drugs))));
+  });
+}
+
+export type SafetyAlertLite = { option: string; gate: SafetyGateLiteId; severity: SafetySeverityLite; dimension: string; drugs: string[]; deferredToModel: boolean; basis: string };
+
+/**
+ * `contraindicationAlertsFor` (patient-safety.ts) for the drug gates above: for every option the person is not ruled out
+ * of, each gate whose dimension the person states only values it acts on, that the option's own branches leave open,
+ * and that matches the option's drugs. A gate on a dimension other options are written on warns instead of excluding.
+ */
+export function safetyAlertsLite(options: readonly SafetyOptionLite[], situation: Lite, patient: Patient, parents: ReadonlyMap<string, string>): SafetyAlertLite[] {
+  const allBranches = options.map((o) => o.branches as unknown as Lite[]);
+  const out: SafetyAlertLite[] = [];
+  for (const o of options) {
+    const drugs = optionDrugsLite(o.intervention);
+    if (!drugs.length && !o.coAdministered?.length) continue;
+    const branches = o.branches as unknown as Lite[];
+    if (evaluateEligibilityLite(branches, patient, parents).eligibility === "ineligible") continue;
+    for (const gate of SAFETY_GATES_LITE) {
+      const values = patient[gate.dimension];
+      if (!Array.isArray(values) || !values.length || !values.every((v) => gate.when.includes(v))) continue;
+      if (readsDimension([branches], undefined, gate.dimension, patient.cancer, parents, String(values[0]))) continue;
+      const stated = values.map(String);
+      const m = (drugs.length ? gate.match(drugs, stated) : undefined) ?? backboneMatchLite(gate, o, stated);
+      if (!m) continue;
+      const deferred = readsDimension(allBranches, situation, gate.dimension, patient.cancer, parents, String(values[0]));
+      out.push({ option: o.id, gate: gate.id, severity: deferred ? "warning" : m.severity, dimension: gate.dimension, drugs: m.drugs, deferredToModel: deferred, basis: gate.basis });
+    }
+  }
+  return out;
+}

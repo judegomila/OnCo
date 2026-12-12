@@ -1,0 +1,1078 @@
+/**
+ * Synthetic tumour boards over OnCo's published decision vocabulary. These are
+ * tests of the encoded evidence and its limits, never treatment recommendations.
+ * The patient facts and expected answers are independent of the eligibility rules.
+ */
+import { argumentGraph, decisionModels } from "@/data/reasoning";
+import { evaluateDecision, optionSituations, type DecisionModel } from "./decision";
+import { evaluateEligibilityLite } from "./eligibility";
+import { interventionDrugs } from "./intervention";
+import { compareOptions, covariateOverlaps, validatePlan, type PlanIssue } from "./reasoner";
+import { SituationSchema, within, type Dimension, type Situation } from "./situation";
+
+type Visit = {
+  patient: Situation;
+  applies?: string[];
+  excludes?: string[];
+  unknown?: Record<string, Dimension[]>;
+  // Both options must apply. Direct comparisons must name a randomized claim.
+  pair?: [a: string, b: string, directClaim?: string];
+  uncertainty?: [option: string, claim: string];
+  open?: [option: string, defeater: string][];
+  // Some scope limitations live on a graph claim only, outside option warnings.
+  scope?: [claim: string, defeater: string, status: "open" | "residual", inPopulation: boolean][];
+  overlaps?: boolean;
+  select?: string[];
+};
+type Episode = {
+  model: string;
+  visits: Visit[];
+  prior?: string[];
+  errors?: [option: string, kind: PlanIssue["kind"], detail: string][];
+  warnings?: [option: string, kind: PlanIssue["kind"], detail: string][];
+};
+type Case = [id: string, question: string, ...episodes: Episode[]];
+
+const single = (model: string, patient: Situation, checks: Omit<Visit, "patient">): Episode =>
+  ({ model, visits: [{ patient, ...checks }] });
+const choice = (patient: Situation, ...select: string[]): Visit => ({ patient, select });
+const conflict = (model: string, patient: Situation, a: string, b: string): Episode =>
+  ({ model, visits: [choice(patient, a, b)], errors: [[a, "conflict", b]] });
+const prerequisite = (model: string, patient: Situation, option: string, ...drugs: string[]): Episode =>
+  ({ model, visits: [choice(patient, option)], errors: drugs.map(drug => [option, "requires-prior", drug]) });
+
+const her2 = "her2-residual-adjuvant-decision";
+const mHer2 = "metastatic-her2-decision";
+const hr = "hr-positive-cdk46-adjuvant-decision";
+const mHr = "metastatic-hrpos-sequencing-decision";
+const tn = "tnbc-residual-adjuvant-decision";
+const mTn = "metastatic-tnbc-sequencing-decision";
+const lung = "metastatic-nsclc-1l-decision";
+const mel = "melanoma-stage-iii-perioperative-decision";
+const advancedMel = "melanoma-io-decision";
+const prostate = "prostate-localised-decision";
+const mProstate = "metastatic-prostate-decision";
+const ovarian = "ovarian-maintenance-decision";
+const ovarianRecurrentModel = "ovarian-recurrent-decision";
+const thyroidModel = "thyroid-treatment-decision";
+const resistantOvarian: Situation = { cancer: "platinum-resistant-ovarian-cancer", ovarianGrade: ["high-grade"], priorBevacizumab: ["not-given"] };
+const gbm = "glioblastoma-1l-decision";
+const incidental = "incidental-gallbladder-decision";
+const biliary = "biliary-tract-treatment-decision";
+const pancreas = "pancreatic-first-decision";
+const hnscc = "hnscc-treatment-decision";
+const hnFirst: Situation = { cancer: "recurrent-metastatic-hnscc", phase: ["metastatic-first-line"], hnsccPlatinumStatus: ["not-refractory"] };
+const mcrc = "metastatic-colorectal-decision";
+const crcFirst: Situation = { cancer: "colorectal", phase: ["metastatic-first-line"] };
+const wildCrc: Situation = { ...crcFirst, mismatchRepair: ["proficient"], rasStatus: ["wild-type"], brafStatus: ["wild-type"] };
+const sclcModel = "sclc-treatment-decision";
+const cmlModel = "cml-treatment-decision";
+const cllModel = "cll-treatment-decision";
+const csccModel = "cutaneous-scc-decision";
+const npcModel = "nasopharyngeal-carcinoma-decision";
+const npcCurative: Situation = { cancer: "nasopharyngeal", npcSetting: ["locoregionally-advanced-untreated"], npcRiskGroup: ["n2-3-or-t4n1"] };
+const npcFirst: Situation = { cancer: "nasopharyngeal", npcSetting: ["recurrent-or-metastatic"], npcPriorSystemic: ["none"], npcPriorPd1: ["none"] };
+const npcLater: Situation = { ...npcFirst, npcPriorSystemic: ["platinum"] };
+const npcAntibodies = ["npc-toripalimab-gp", "npc-camrelizumab-gp", "npc-tislelizumab-gp"];
+const npcRecurrent = ["npc-gp-first-line", ...npcAntibodies, "npc-pembrolizumab-later", "npc-toripalimab-later"];
+const merkelModel = "merkel-cell-decision";
+const merkelFirst: Situation = { cancer: "merkel-cell-carcinoma", mccSetting: ["metastatic"], mccPriorSystemic: ["none"] };
+const amlModel = "aml-mds-treatment-decision";
+
+const residual: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["her2-positive"], clinicalStage: ["II"], phase: ["post-neoadjuvant"],
+  hormoneReceptor: ["positive"], pathologicResponse: ["rcb-ii"], neoadjuvantHer2Therapy: ["dual"],
+};
+const nodePositive: Situation = { ...residual, residualNodes: ["ypn-positive"] };
+const extended: Situation = { ...nodePositive, phase: ["extended-adjuvant"], adjuvantHer2Therapy: ["trastuzumab-emtansine"] };
+const active: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["her2-positive"], clinicalStage: ["IV"],
+  phase: ["metastatic-later-line"], cnsMetastasisStatus: ["active-progressing"],
+};
+const highRisk: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["hr-positive-her2-negative"], clinicalStage: ["III"],
+  axillaryNodes: ["4-or-more"], phase: ["adjuvant-after-primary-surgery"],
+};
+const firstHr: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["hr-positive-her2-negative"], clinicalStage: ["IV"], phase: ["metastatic-first-line"],
+};
+const laterHr: Situation = { ...firstHr, phase: ["metastatic-later-line"] };
+const dual: Situation = { ...laterHr, esr1Mutation: ["mutated"], pi3kAktPten: ["pik3ca-mutated"] };
+const low: Situation = { ...dual, her2LowStatus: ["her2-low"] };
+const residualTn: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["triple-negative"], clinicalStage: ["III"], pathologicResponse: ["rcb-ii"],
+  phase: ["post-neoadjuvant"], neoadjuvantImmunotherapy: ["given"],
+};
+const firstTn: Situation = {
+  cancer: "breast-cancer", receptorStatus: ["triple-negative"], clinicalStage: ["IV"],
+  phase: ["metastatic-first-line"], checkpointEligibility: ["eligible"],
+};
+const cpsHigh: Situation = { ...firstTn, pdl1Cps: ["10-or-more"] };
+const lungFirst: Situation = { cancer: "nsclc", clinicalStage: ["IV"], phase: ["metastatic-first-line"], nsclcHistology: ["non-squamous"] };
+const egfr: Situation = { ...lungFirst, driverAlteration: ["egfr-sensitizing"] };
+const noDriver: Situation = { ...lungFirst, driverAlteration: ["no-egfr-alk"], pdl1TumourCells: ["50-or-more"] };
+const resectedMel: Situation = { cancer: "melanoma", clinicalStage: ["III"], melanomaPrimary: ["cutaneous"], phase: ["adjuvant-after-primary-surgery"] };
+const firstMel: Situation = { ...resectedMel, clinicalStage: ["IV"], phase: ["metastatic-first-line"], brafV600: ["mutant"] };
+const laterMel: Situation = { ...firstMel, phase: ["metastatic-later-line"] };
+const local: Situation = { cancer: "prostate", radicalTreatment: ["considering"] };
+const sensitive: Situation = { cancer: "prostate", prostateDiseaseState: ["mhspc"], metastaticVolume: ["high"], mhspcPresentation: ["de-novo"] };
+const resistant: Situation = { cancer: "prostate", prostateDiseaseState: ["mcrpc"], priorArpi: ["given"], priorTaxane: ["given"] };
+const responder: Situation = {
+  cancer: "ovarian", clinicalStage: ["IV"], ovarianGrade: ["high-grade"],
+  platinumResponse: ["complete-or-partial"], firstLineBevacizumab: ["not-given"],
+};
+const initial: Situation = { cancer: "glioblastoma", gbmSetting: ["initial"], treatmentFitness: ["fit"] };
+const indexSurgery: Situation = {
+  cancer: "incidental-gallbladder-cancer", gallbladderOperation: ["after-cholecystectomy"],
+  cysticDuctMargin: ["clear"], treatmentFitness: ["fit"], resectability: ["resectable"],
+};
+const operable: Situation = { cancer: "pancreatic", phase: ["neoadjuvant"], treatmentFitness: ["fit"], performanceStatus: ["0-1"] };
+
+const tdxd = "opt-her2-tdxd", tdm1 = "opt-her2-tdm1", neratinib = "opt-her2-neratinib";
+const abema = "opt-hrpos-abemaciclib", ribo = "opt-hrpos-ribociclib";
+const elacestrant = "mhrpos-elacestrant-after-ribociclib", alpelisib = "mhrpos-alpelisib-after-ribociclib";
+const capivasertib = "mhrpos-capivasertib-after-ribociclib";
+const pembro = "opt-tnbc-adjuvant-pembrolizumab", cape = "opt-tnbc-adjuvant-capecitabine";
+const flaura2 = "opt-mnsclc-flaura2", mariposa = "opt-mnsclc-mariposa";
+const kn189 = "opt-mnsclc-keynote-189", kn407 = "opt-mnsclc-keynote-407";
+const io = "opt-mel-first-nivo-ipi", relatlimab = "opt-mel-first-nivo-relatlimab";
+const secondTargeted = "opt-mel-second-braf-mek-after-io", secondIo = "opt-mel-second-io-after-braf-mek";
+const adjuvantTargeted = "opt-mel-adjuvant-dabrafenib-trametinib";
+const daro = "mprost-triplet-darolutamide", abi = "mprost-triplet-abiraterone", card = "mprost-cabazitaxel";
+
+const stageThree = "nsclc-stage3-decision";
+const postConcurrent: Situation = { cancer: "nsclc", clinicalStage: ["III"], lungStage: ["IIIB"], resectability: ["locally-advanced"],
+  nsclcCrt: ["after-concurrent-stable"] };
+
+const gist = "gist-treatment-decision", mpn = "mpn-treatment-decision";
+const kit11: Situation = { cancer: "gist", gistGenotype: ["kit-exon-11"] };
+const secondGist: Situation = { ...kit11, gistSetting: ["after-imatinib"] };
+const jakNaive: Situation = { cancer: "primary-myelofibrosis", mfRisk: ["high"], mfPriorJak: ["naive"], mfAnaemia: ["not-anaemic"] };
+const pvNaive: Situation = { cancer: "polycythaemia-vera", pvHydroxyurea: ["naive"], pvPhlebotomy: ["not-dependent"] };
+
+const missing: Case[] = [
+  ["gist-line-missing", "With KIT exon 11 confirmed, can we choose between adjuvant, first-line and salvage evidence without a treatment history?",
+    single(gist, kit11, { unknown: { "gist-adjuvant-three": ["gistSetting"], "gist-imatinib-standard": ["gistSetting"],
+      "gist-sunitinib": ["gistSetting"], "gist-ripretinib-fourth": ["gistSetting"] }, excludes: ["gist-avapritinib", "gist-imatinib-high"] })],
+  ["mpn-pv-history-missing", "Which decisions still depend on hydroxyurea history when polycythaemia vera requires phlebotomy?",
+    single(mpn, { cancer: "polycythaemia-vera", pvPhlebotomy: ["dependent"] },
+      { applies: ["mpn-haematocrit-below-45", "mpn-rusfertide"], unknown: { "mpn-ropeginterferon": ["pvHydroxyurea"],
+        "mpn-hydroxyurea": ["pvHydroxyurea"], "mpn-ruxolitinib-polycythaemia": ["pvHydroxyurea"] }, excludes: ["mpn-ruxolitinib-myelofibrosis"] })],
+  ["sts-histology-missing", "Which first-line comparisons can be applied before the soft-tissue sarcoma subtype is known?",
+    single("soft-tissue-sarcoma-decision", { cancer: "extremity-soft-tissue-sarcoma", stsSetting: ["advanced-first-line"] },
+      { unknown: { "sts-lms-combination": ["stsHistology"], "sts-ifosfamide": ["stsHistology"], "sts-doxorubicin": ["stsHistology"], "sts-geddis": ["stsHistology"] },
+        excludes: ["sts-afami-cel", "sts-eribulin", "sts-standard"] })],
+  ["skin-setting-pending", "Skin squamous cell or Merkel cell carcinoma with the stage of care not yet stated",
+    single(csccModel, { cancer: "cutaneous-scc" }, { unknown: {
+      "csccm-adjuvant-cemiplimab": ["csccSetting"], "csccm-cemiplimab-advanced": ["csccSetting"], "csccm-pembrolizumab-advanced": ["csccSetting"],
+    } }),
+    single(merkelModel, { cancer: "merkel-cell-carcinoma" }, { unknown: {
+      "csccm-adjuvant-nivolumab-merkel": ["mccSetting"], "csccm-avelumab-first-line": ["mccSetting", "mccPriorSystemic"],
+    } })],
+  ["stage-three-markers", "After concurrent chemoradiotherapy without progression, driver testing and tumour staining pending",
+    single(stageThree, postConcurrent, { unknown: { "siii-pacific": ["driverAlteration", "pdl1TumourCells"], "siii-laura": ["driverAlteration"] } })],
+  ["mcrc-pending", "Which first-line decisions wait for mismatch repair and RAS results?",
+    single(mcrc, { ...crcFirst, checkpointEligibility: ["eligible"], primarySide: ["left"], brafStatus: ["wild-type"] },
+      { unknown: { "mcrc-pembrolizumab": ["mismatchRepair"], "mcrc-panitumumab": ["mismatchRepair", "rasStatus"] } })],
+  ["db05-nodes", "Stage II after dual blockade, nodal pathology pending",
+    single(her2, residual, { unknown: { [tdxd]: ["residualNodes"] }, applies: [tdm1] })],
+  ["emerald-esr1", "After ribociclib and letrozole, ESR1 testing pending", {
+    ...single(mHr, { ...laterHr, pi3kAktPten: ["unaltered"] }, { unknown: { [elacestrant]: ["esr1Mutation"] }, excludes: [alpelisib], select: [elacestrant] }),
+    prior: ["ribociclib", "letrozole"], warnings: [[elacestrant, "eligibility-undetermined", "esr1Mutation"]],
+  }],
+  ["db06-ihc", "After endocrine progression, HER2 staining not reported",
+    single(mHr, laterHr, { unknown: {
+      "mhrpos-tdxd-low": ["her2LowStatus"], "mhrpos-tdxd-ultralow": ["her2LowStatus"], "mhrpos-tdxd-after-chemo": ["her2LowStatus"],
+    } })],
+  ["cps-pending", "First-line TNBC, checkpoint eligible but CPS pending",
+    single(mTn, firstTn, { unknown: { "mtnbc-pembro-chemo": ["pdl1Cps"], "mtnbc-pembro-sg": ["pdl1Cps"], "mtnbc-first-sg": ["pdl1Cps"] } })],
+  ["mgmt-pending", "Older, less fit at diagnosis, MGMT pending",
+    single(gbm, { ...initial, gbmAgeGroup: ["65-or-older"], treatmentFitness: ["less-fit"], performanceStatus: ["2"] },
+      { unknown: { "tmz-alone": ["mgmtMethylation"], "rt-alone": ["mgmtMethylation"] }, applies: ["short"] })],
+  ["combi-ad-braf", "Resected cutaneous stage III, V600 untested",
+    single(mel, resectedMel, { unknown: { [adjuvantTargeted]: ["brafV600"] }, applies: ["opt-mel-adjuvant-nivolumab"] })],
+  ["vision-pet", "Castration resistance after ARPI and taxane, PET pending",
+    single(mProstate, resistant, { unknown: { "mprost-lu-psma-after-taxane": ["psmaPet"] }, excludes: ["mprost-lu-psma-before-taxane"] })],
+  ["solo-prima", "Stage IV platinum response without bevacizumab, both BRCA tests and HRD pending",
+    single(ovarian, responder, { unknown: { "ovarian-olaparib": ["germlineBrca", "tumourBrca"], "ovarian-niraparib": ["hrdStatus"] }, excludes: ["ovarian-combination"] })],
+  ["paola-hrd", "Bevacizumab given, either tumour BRCA or HRD could qualify",
+    single(ovarian, { ...responder, firstLineBevacizumab: ["given"] }, { unknown: { "ovarian-combination": ["hrdStatus", "tumourBrca"] }, applies: ["ovarian-bevacizumab"] })],
+  ["ovrec-fra-pending", "Platinum-resistant high-grade disease, folate receptor alpha result not reported",
+    single(ovarianRecurrentModel, resistantOvarian,
+      { unknown: { "ovrec-mirvetuximab-soravtansine": ["folateReceptorAlpha"] }, applies: ["ovrec-bevacizumab-with-chemotherapy"], excludes: ["ovrec-relacorilant-nab-paclitaxel"] })],
+  ["polyp-morphology", "First asymptomatic polyp at most 5 mm, risk factors unrecorded",
+    single("gallbladder-polyp-decision", {
+      cancer: "gallbladder", polypSizeBand: ["le5"], polypGrowth: ["first"], polypSymptoms: ["absent-or-explained"], polypSurgery: ["fit-undecided"],
+    }, { unknown: { discharge: ["polypRiskFactors"], surveillance: ["polypRiskFactors"] }, applies: ["ultrasound"] })],
+  ["lung-panel", "Metastatic non-squamous NSCLC, EGFR, ALK and PD-L1 pending",
+    single(lung, lungFirst, { unknown: {
+      "opt-mnsclc-osimertinib": ["driverAlteration"], [flaura2]: ["driverAlteration"], [mariposa]: ["driverAlteration"],
+      "opt-mnsclc-alectinib": ["driverAlteration"], "opt-mnsclc-lorlatinib": ["driverAlteration"],
+      "opt-mnsclc-pembrolizumab": ["driverAlteration", "pdl1TumourCells"],
+    }, excludes: [kn407] })],
+  ["colon-mmr", "Resected T1–3 N1 colon cancer, repair status pending",
+    single("colon-adjuvant-decision", { cancer: "colorectal", primarySite: ["colon"], phase: ["adjuvant-after-primary-surgery"],
+      clinicalStage: ["III"], stageIIIRiskGroup: ["t1-3-n1"] },
+    { unknown: { "opt-colon-atomic": ["mismatchRepair"], "opt-colon-capox-3m": ["mismatchRepair"] }, excludes: ["opt-colon-doublet-6m", "opt-colon-dynamic"] })],
+  ["ihc-zero-unsplit", "IHC 0 without a membrane staining qualifier",
+    single(mHr, { ...laterHr, her2LowStatus: ["her2-zero", "her2-ultralow"] },
+      { unknown: { "mhrpos-tdxd-ultralow": ["her2LowStatus"] }, excludes: ["mhrpos-tdxd-low"] })],
+  ["nsm-margin-pending", "Stage II breast cancer with conservation feasible, tumour-to-nipple distance and nipple margin unrecorded",
+    single("mastectomy-type-decision", { cancer: "breast-cancer", clinicalStage: ["II"], conservationWithRt: ["feasible"] },
+      { unknown: { "mst-nsm": ["tumourToNippleDistance", "nippleMargin"] }, applies: ["mst-ssm", "mst-bct"] })],
+  ["b51-criteria-pending", "Post-neoadjuvant cN1 downstaged to ypN0 after mastectomy, B-51 eligibility criteria unrecorded",
+    single("breast-axilla-nodal-rt-decision", { cancer: "breast-cancer", clinicalStage: ["II"], phase: ["post-neoadjuvant"],
+      baselineNodalStatus: ["cN1"], postNeoadjuvantPathNodes: ["ypN0"], breastProcedure: ["mastectomy"] },
+      { unknown: { "omit-pmrt": ["breastB51Criteria"] } })],
+  ["thyroid-ret-pending", "Progressive medullary thyroid cancer with RET testing not yet reported",
+    single(thyroidModel, { cancer: "medullary-thyroid-cancer", thyroidDiseaseCourse: ["progressive-or-symptomatic"] },
+      { unknown: { "thy-selpercatinib": ["mtcRetStatus"] }, applies: ["thy-cabozantinib-or-vandetanib"], excludes: ["thy-lenvatinib", "thy-no-radioiodine"] })],
+  ["mpn-platelets-and-prior-jak-missing", "Can myelofibrosis trial evidence be matched before the platelet count and earlier JAK inhibitor use are recorded?",
+    single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfAnaemia: ["not-anaemic"] },
+      { unknown: { "mpn-ruxolitinib-myelofibrosis": ["mfPlatelets", "mfPriorJak"], "mpn-pelabresib-ruxolitinib": ["mfPlatelets", "mfPriorJak"],
+        "mpn-fedratinib-first-line": ["mfPlatelets", "mfPriorJak"], "mpn-fedratinib": ["mfPlatelets", "mfPriorJak"], "mpn-pacritinib": ["mfPlatelets"] }, excludes: ["mpn-momelotinib", "mpn-danazol", "mpn-rusfertide"] })],
+];
+
+const boundaries: Case[] = [
+  ["gist-exon-nine-dose", "Does advanced KIT exon 9 disease match the higher starting dose and its subgroup limitation?",
+    single(gist, { cancer: "gist", gistGenotype: ["kit-exon-9"], gistSetting: ["advanced-first-line"] },
+      { applies: ["gist-imatinib-high"], excludes: ["gist-imatinib-standard", "gist-avapritinib", "gist-sunitinib"],
+        scope: [["gist-meta-exon9", "gist-meta-survival", "residual", true]] })],
+  ["gist-wild-type-resection", "Does high recurrence risk alone qualify a KIT and PDGFRA wild-type tumour for either imatinib course?",
+    single(gist, { cancer: "gist", gistGenotype: ["kit-pdgfra-wild-type"], gistSetting: ["resected-high-risk"] },
+      { excludes: ["gist-adjuvant-one", "gist-adjuvant-three", "gist-adjuvant-six"] })],
+  ["mpn-middle-platelet-band", "Which trial populations cover high-risk, JAK-naive myelofibrosis with platelets between 50 and 99?",
+    single(mpn, { ...jakNaive, mfPlatelets: ["50-to-99"] },
+      { applies: ["mpn-ruxolitinib-myelofibrosis", "mpn-fedratinib-first-line", "mpn-pacritinib"],
+        excludes: ["mpn-pelabresib-ruxolitinib", "mpn-danazol", "mpn-momelotinib"],
+        scope: [["mpn-persist2-spleen", "mpn-d-persist2-population", "residual", true]] })],
+  ["cml-monitored-remission", "Does a deep response alone suffice to apply the treatment-free remission evidence?",
+    { model: cmlModel, visits: [
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski"] },
+        unknown: { "cml-tfr": ["cmlMonitoring"] }, excludes: ["cml-tfr-imatinib", "cml-imatinib"] },
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski"], cmlMonitoring: ["unavailable"] },
+        excludes: ["cml-tfr", "cml-tfr-imatinib"] },
+      { patient: { cancer: "cml-chronic-phase", cmlSetting: ["considering-discontinuation"], cmlTfrHistory: ["euro-ski-and-stim1"], cmlMonitoring: ["available"] },
+        applies: ["cml-tfr-imatinib"], open: [["cml-tfr-imatinib", "cml-stim1-remission-no-control"], ["cml-tfr-imatinib", "cml-euro-ski-36m-no-control"]] },
+    ] }],
+  ["sts-later-liposarcoma", "Which later-line trials included liposarcoma after an anthracycline and another regimen?",
+    single("soft-tissue-sarcoma-decision", { cancer: "liposarcoma", stsHistology: ["liposarcoma"], stsSetting: ["advanced-after-anthracycline-and-another"], stsAngiogenesisInhibitor: ["naive"] },
+      { applies: ["sts-trabectedin", "sts-eribulin", "sts-dacarbazine"], pair: ["sts-eribulin", "sts-dacarbazine", "sts-eri-lipo-os"],
+        excludes: ["sts-pazopanib", "sts-lms-combination", "sts-afami-cel"] })],
+  ["stage-three-pacific", "Unresectable disease without progression, no EGFR or ALK alteration and positive tumour staining",
+    single(stageThree, { ...postConcurrent, driverAlteration: ["no-egfr-alk"], pdl1TumourCells: ["1-to-49"] },
+      { applies: ["siii-pacific"], excludes: ["siii-laura", "siii-early", "siii-sequential"] })],
+  ["stage-three-laura", "Sensitising EGFR mutation after concurrent chemoradiotherapy without progression",
+    single(stageThree, { ...postConcurrent, driverAlteration: ["egfr-sensitizing"] },
+      { applies: ["siii-laura"], excludes: ["siii-pacific", "siii-gem"], scope: [["wave9h-laura-os-hr-claim", "wave9h-laura-os-hr-limitation", "residual", true]] })],
+  ["mcrc-side", "How does the side of a RAS and BRAF wild-type primary change the antibody comparison?",
+    single(mcrc, { ...wildCrc, primarySide: ["left"] }, { applies: ["mcrc-panitumumab"], excludes: ["mcrc-bevacizumab"] }),
+    single(mcrc, { ...wildCrc, primarySide: ["right"] }, { applies: ["mcrc-bevacizumab"], excludes: ["mcrc-panitumumab"] })],
+  ["ovrec-fra-boundary", "How does folate receptor alpha expression change the choice in platinum-resistant ovarian cancer?",
+    single(ovarianRecurrentModel, { ...resistantOvarian, folateReceptorAlpha: ["high"] },
+      { applies: ["ovrec-mirvetuximab-soravtansine", "ovrec-bevacizumab-with-chemotherapy"], excludes: ["ovrec-relacorilant-nab-paclitaxel"] }),
+    single(ovarianRecurrentModel, { ...resistantOvarian, folateReceptorAlpha: ["not-high"] },
+      { applies: ["ovrec-bevacizumab-with-chemotherapy"], excludes: ["ovrec-mirvetuximab-soravtansine"] })],
+  ["sclc-adriatic-after-crt", "Limited-stage disease without progression after concurrent chemoradiotherapy",
+    single(sclcModel, { cancer: "limited-stage-sclc", sclcTreatmentPoint: ["after-concurrent-chemoradiotherapy"],
+      platinumResponse: ["stable"], performanceStatus: ["0-1"] },
+      { applies: ["sclc-durvalumab-consolidation"], excludes: ["sclc-thoracic-once-daily", "sclc-atezolizumab-induction"],
+        unknown: { "sclc-limited-mri": ["cnsMetastasisStatus"] } })],
+  ["gyn-cervical-cps", "Does a pending or negative combined positive score support pembrolizumab for recurrent cervical cancer?",
+    { model: "gyn-cervical-decision", visits: [
+      { patient: { cancer: "recurrent-metastatic-cervical-cancer", phase: ["metastatic-first-line"] },
+        unknown: { "gyn-cervical-pembrolizumab": ["cervicalCps"] }, excludes: ["gyn-a18", "gyn-interlace"] },
+      { patient: { cancer: "recurrent-metastatic-cervical-cancer", phase: ["metastatic-first-line"], cervicalCps: ["below-1"] },
+        excludes: ["gyn-cervical-pembrolizumab"], scope: [["gyn-k826-os", "gyn-k826-low-cps", "residual", true]] },
+    ] }],
+  ["biliary-progression", "After gemcitabine with immunotherapy, which targeted evidence applies when the fusion test is pending?",
+    single(biliary, {
+      cancer: "cholangiocarcinoma", phase: ["metastatic-later-line"], resectability: ["metastatic"],
+      performanceStatus: ["0-1"], priorBiliaryLines: ["one"], biliaryProgression: ["other-gemcitabine"],
+      idh1Mutation: ["mutant"], priorIdhInhibitor: ["none"], priorSelectiveFgfrInhibitor: ["none"],
+      biliaryHer2: ["amplified-ihc-2-plus"], priorHer2Targeted: ["none"],
+    }, {
+      applies: ["btc-ivosidenib"], excludes: ["btc-zanidatamab", "btc-folfox", "btc-durvalumab-gemcis"],
+      unknown: { "btc-pemigatinib": ["fgfr2Alteration"] },
+    })],
+  ["sentinel-only", "Stage III before definitive surgery, only a microscopic sentinel finding",
+    single(mel, { ...resectedMel, phase: ["neoadjuvant"], melanomaNodalPresentation: ["sentinel-node-only"] },
+      { excludes: ["opt-mel-neoadjuvant-ipi-nivo", "opt-mel-perioperative-pembrolizumab"] })],
+  ["low-volume-relapse", "Metachronous low-volume hormone-sensitive metastases",
+    single(mProstate, { ...sensitive, metastaticVolume: ["low"], mhspcPresentation: ["metachronous"] },
+      { excludes: [abi, "mprost-adt-docetaxel"], applies: ["mprost-adt-enzalutamide"] })],
+  ["late-arpi", "Progression after more than a year on ARPI despite prior docetaxel",
+    single(mProstate, { ...resistant, arpiProgression: ["after-12-months"] }, { excludes: [card], applies: ["mprost-arpi-switch"] })],
+  ["card-docetaxel", "Early ARPI progression with a taxane history but no documented docetaxel",
+    prerequisite(mProstate, { ...resistant, arpiProgression: ["within-12-months"] }, card, "docetaxel")],
+  ["her2-zero", "Confirmed HER2-zero excludes both low and ultralow branches",
+    single(mHr, { ...laterHr, her2LowStatus: ["her2-zero"] }, { excludes: ["mhrpos-tdxd-low", "mhrpos-tdxd-ultralow", "mhrpos-tdxd-after-chemo"] })],
+  ["akt-without-pik3ca", "AKT1 or PTEN alteration without a PIK3CA mutation after ribociclib",
+    { ...single(mHr, { ...laterHr, pi3kAktPten: ["akt1-or-pten-without-pik3ca"] }, { select: [capivasertib], excludes: [alpelisib] }),
+      prior: ["ribociclib", "letrozole"] }],
+  ["lung-backbone", "Histology determines the chemotherapy backbone without EGFR or ALK",
+    single(lung, { ...noDriver, nsclcHistology: ["squamous"] }, { applies: [kn407], excludes: [kn189] }),
+    single(lung, noDriver, { applies: [kn189], excludes: [kn407] })],
+  ["neratinib-history", "Extended phase recorded but no prerequisite drug in the plan history",
+    prerequisite(her2, extended, neratinib, "trastuzumab")],
+  ["dreamseq-c", "DREAMseq arm C without the preceding immunotherapy doublet",
+    prerequisite(advancedMel, laterMel, secondTargeted, "ipilimumab", "nivolumab")],
+  ["dreamseq-d", "DREAMseq arm D after dabrafenib alone",
+    { ...prerequisite(advancedMel, laterMel, secondIo, "trametinib"), prior: ["dabrafenib"] }],
+  ["two-adcs", "Both residual HER2 conjugates selected together", conflict(her2, nodePositive, tdxd, tdm1)],
+  ["two-cdk", "Two adjuvant CDK4/6 inhibitors selected together", conflict(hr, highRisk, abema, ribo)],
+  ["two-io", "Two alternative nivolumab doublets selected together", conflict(advancedMel, firstMel, io, relatlimab)],
+  ["two-egfr", "Both EGFR intensification regimens selected together", conflict(lung, egfr, flaura2, mariposa)],
+  ["ef14-clock", "Fit at diagnosis before chemoradiation", single(gbm, initial, { applies: ["standard"], excludes: ["fields"] })],
+  ["rectal-restaging", "Near-complete response vs complete response after neoadjuvant treatment", {
+    model: "rectal-neoadjuvant-decision",
+    visits: (["near-complete", "complete"] as const).map(response => ({
+      patient: { cancer: "colorectal", primarySite: ["rectum"], clinicalStage: ["III"], phase: ["post-neoadjuvant"], rectalResponse: [response] },
+      ...(response === "complete" ? { applies: ["rectal-surveillance"] } : { excludes: ["rectal-surveillance"] }),
+    })),
+  }],
+  ["axillary-omission", "Two sentinel macrometastases after conservation without planned whole-breast RT and systemic therapy",
+    single("breast-surgery-decision", { cancer: "breast-cancer", breastProcedure: ["conservation"], phase: ["adjuvant-after-primary-surgery"],
+      axillaryFinding: ["sentinel-1-2-macro"], wholeBreastRtWithSystemic: ["not-planned"] },
+    { excludes: ["no-further-axilla"], applies: ["clearance", "axillary-rt"] })],
+  ["recurrent-face", "High-risk recurrent facial BCC despite declining standard excision",
+    single("bcc-treatment-decision", { cancer: "basal-cell-carcinoma", bccSite: ["face"], bccPresentation: ["recurrent"],
+      bccRisk: ["high"], bccExcision: ["unsuitable-or-declined"], bccSubtype: ["superficial"] },
+    { applies: ["bcc-mohs"], excludes: ["bcc-imiquimod", "bcc-fluorouracil", "bcc-excision"] })],
+  ["prima-surgery", "HRD-positive stage III after complete upfront resection",
+    single(ovarian, { ...responder, clinicalStage: ["III"], hrdStatus: ["hrd-positive"], ovarianSurgery: ["upfront-complete"], tumourBrca: ["mutated"] },
+      { applies: ["ovarian-olaparib"], excludes: ["ovarian-niraparib"] })],
+  ["rcc-non-clear-cell", "Non-clear-cell metastatic renal cell carcinoma excluded from clear-cell first-line trials",
+    single("rcc-treatment-decision", { cancer: "rcc", phase: ["metastatic-first-line"], rccHistology: ["non-clear-cell"], imdcRisk: ["intermediate"] },
+      { excludes: ["opt-rcc-1l-nivolumab-ipilimumab", "opt-rcc-1l-nivolumab-cabozantinib", "opt-rcc-1l-pembrolizumab-axitinib", "opt-rcc-1l-lenvatinib-pembrolizumab"] })],
+  ["dlbcl-late-relapse", "Second-line DLBCL relapsing after 12 months is excluded from ZUMA-7, TRANSFORM and BELINDA",
+    single("dlbcl-treatment-decision", { cancer: "dlbcl", dlbclLine: ["second-line"], dlbclRelapseTiming: ["relapse-after-12-months"], transplantEligibility: ["eligible"] },
+      { excludes: ["dlbcl-axi-cel-second-line", "dlbcl-liso-cel-second-line", "dlbcl-tisa-cel-second-line", "dlbcl-salvage-transplant"] })],
+  ["gge-negative-score", "HER2-positive metastatic gastric cancer with PD-L1 CPS below one",
+    single("gastric-gej-treatment-decision", { cancer: "gastric", phase: ["metastatic-first-line"], resectability: ["metastatic"],
+      gastricHer2: ["ihc-2-ish-positive"], gastricCps: ["below-1"], checkpointEligibility: ["eligible"], cldn182: ["positive"] },
+      { applies: ["gge-trastuzumab"], excludes: ["gge-trastuzumab-pembrolizumab", "gge-zolbetuximab", "gge-nivolumab", "gge-pembrolizumab"] })],
+  ["uro-carbo-excludes-cm901", "Cisplatin-ineligible metastatic urothelial cancer fits EV plus pembrolizumab, not CheckMate 901",
+    single("urothelial-treatment-decision", { cancer: "urothelial", phase: ["metastatic-first-line"], platinumFitness: ["carboplatin-only"] },
+      { applies: ["uro-ev-pembrolizumab"], excludes: ["uro-nivolumab-gc"] })],
+  ["hcc-varices", "Untreated high-risk varices without prior gastrointestinal bleeding before first systemic treatment",
+    single("hcc-treatment-decision", { cancer: "hcc", hccSetting: ["unresectable-first-line"], childPugh: ["a"], performanceStatus: ["0-1"],
+      hccVarices: ["untreated-high-risk"], hccGiBleeding: ["none-within-year"] },
+      { applies: ["hcc-stride", "hcc-nivo-ipi"], excludes: ["hcc-atezo-bev", "hcc-tace-durva-bev", "hcc-surveillance"] })],
+  ["mm-prior-bcma-excludes-cart", "Prior BCMA CAR-T excludes CARTITUDE-4, KarMMa-3 and MajesTEC-1 BCMA-naive cohorts",
+    single("myeloma-treatment-decision", { cancer: "multiple-myeloma", myelomaSetting: ["relapsed-refractory"], priorMyelomaLines: ["three"], myelomaExposure: ["triple-class-refractory"], priorBcma: ["car-t"], performanceStatus: ["0-1"], lenalidomideRefractory: ["yes"], lastRegimenRefractory: ["yes"] },
+      { applies: ["mm-teclistamab-after-bcma"], excludes: ["mm-cilta-cel", "mm-ide-cel", "mm-teclistamab", "mm-elranatamab"] })],
+  ["b51-ypn-macro-excludes-omit", "Post-neoadjuvant residual macrometastasis excludes omission of dissection or postmastectomy radiation",
+    single("breast-axilla-nodal-rt-decision", { cancer: "breast-cancer", clinicalStage: ["II"], phase: ["post-neoadjuvant"],
+      baselineNodalStatus: ["cN1"], postNeoadjuvantClinicalNodes: ["ycN0"], postNeoadjuvantPathNodes: ["ypN-macro"],
+      axillaryStagingMethod: ["targeted-axillary-dissection"], breastProcedure: ["mastectomy"], breastB51Criteria: ["outside"] },
+      { applies: ["alnd", "high-risk-pmrt"], excludes: ["omit-alnd", "omit-pmrt"], uncertainty: ["alnd", "axrt-residual-pending"] })],
+  ["rt-omission-excludes-tnbc", "Stage I TNBC after breast-conserving surgery fits five-fraction whole-breast radiation and excludes omission",
+    single("breast-radiotherapy-decision", { cancer: "breast-cancer", clinicalStage: ["I"], phase: ["adjuvant-after-primary-surgery"],
+      receptorStatus: ["triple-negative"], breastProcedure: ["conservation"], breastRtField: ["whole-breast"],
+      breastRtSchedule: ["ultra-hypofractionated-5f"], breastRtOmission: ["outside-ng101"] },
+      { applies: ["wbi-5f"], excludes: ["omit-rt", "wbi-15f"] })],
+  ["positive-pause-excludes-tnbc", "Premenopausal hormone-negative early breast cancer fits ovarian protection and fertility freezing, not POSITIVE endocrine pause",
+    single("breast-survivorship-decision", { cancer: "breast-cancer", clinicalStage: ["II"], phase: ["adjuvant-after-primary-surgery"],
+      receptorStatus: ["triple-negative"], hormoneReceptor: ["negative"], menopausalStatus: ["premenopausal"], fertilityGoal: ["future-pregnancy"] },
+      { applies: ["bsurv-goserelin", "bsurv-cryopreservation"], excludes: ["bsurv-pause", "bsurv-tamoxifen", "bsurv-exemestane"] })],
+];
+
+const comparisons: Case[] = [
+  ["gist-activation-loop", "After imatinib, does the exploratory INTRIGUE analysis apply to KIT exon 11 with secondary mutations only in exons 17 or 18?",
+    single(gist, { ...secondGist, gistResistance: ["exon-17-18-only"] },
+      { pair: ["gist-sunitinib", "gist-ripretinib-second", "gist-intrigue-pfs"], uncertainty: ["gist-ripretinib-second", "gist-insight-pending"],
+        scope: [["gist-intrigue-loop", "gist-intrigue-confirmation", "open", true]] })],
+  ["gist-binding-pocket", "Does the activation-loop finding extend to KIT exon 11 with secondary mutations confined to exons 13 or 14?",
+    single(gist, { ...secondGist, gistResistance: ["exon-13-14-only"] },
+      { pair: ["gist-sunitinib", "gist-ripretinib-second", "gist-intrigue-pfs"], excludes: ["gist-ripretinib-fourth"],
+        scope: [["gist-intrigue-loop", "gist-intrigue-confirmation", "open", false]] })],
+  ["mpn-proud-pv", "What direct evidence compares ropeginterferon with hydroxyurea before cytoreduction for polycythaemia vera?",
+    single(mpn, pvNaive, { pair: ["mpn-ropeginterferon", "mpn-hydroxyurea", "mpn-proud-12m"],
+      uncertainty: ["mpn-ropeginterferon", "mpn-no-ropeginterferon-vs-ruxolitinib"],
+      excludes: ["mpn-ruxolitinib-polycythaemia", "mpn-rusfertide"], scope: [["mpn-proud-36m", "mpn-d-proud-per-protocol", "residual", true]] })],
+  ["cml-first-line", "Does the initial molecular response comparison establish a survival advantage in chronic-phase CML?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["newly-diagnosed"] },
+      { applies: ["cml-dasatinib", "cml-nilotinib", "cml-bosutinib"], pair: ["cml-asciminib-first", "cml-imatinib", "cml-asc4first-imatinib"],
+        open: [["cml-asciminib-first", "cml-asc4first-os-maturity"]], uncertainty: ["cml-dasatinib", "cml-no-second-generation-os"],
+        excludes: ["cml-asciminib-later", "cml-ponatinib-t315i", "cml-tfr"] })],
+  ["cml-ascembl", "Which trial directly compared asciminib with bosutinib after multiple inhibitors without T315I or V299L?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["resistant-or-intolerant-after-multiple"], cmlMutation: ["neither"] },
+      { pair: ["cml-asciminib-later", "cml-bosutinib-later", "cml-ascembl-96w"], applies: ["cml-ponatinib-later"],
+        open: [["cml-asciminib-later", "cml-ascembl-os-maturity"], ["cml-ponatinib-later", "cml-pace-aoe-no-control"]],
+        excludes: ["cml-asciminib-first", "cml-asciminib-t315i-option", "cml-tfr"] })],
+  ["cml-t315i", "Can a T315I cohort and a ponatinib dose trial establish which drug works better?",
+    single(cmlModel, { cancer: "cml-chronic-phase", cmlSetting: ["resistant-or-intolerant-after-one"], cmlMutation: ["t315i"] },
+      { pair: ["cml-asciminib-t315i-option", "cml-ponatinib-t315i"], uncertainty: ["cml-ponatinib-t315i", "cml-no-t315i-head-to-head"],
+        open: [["cml-asciminib-t315i-option", "cml-asciminib-t315i-no-control"], ["cml-ponatinib-t315i", "cml-optic-subgroup"]],
+        excludes: ["cml-asciminib-later", "cml-bosutinib-later", "cml-imatinib"] })],
+  ["sts-first-lms", "In metastatic leiomyosarcoma, were the two first-line doxorubicin combinations compared directly?",
+    single("soft-tissue-sarcoma-decision", { cancer: "leiomyosarcoma", stsHistology: ["leiomyosarcoma"], stsSetting: ["advanced-first-line"] },
+      { applies: ["sts-lms-combination", "sts-ifosfamide", "sts-geddis", "sts-doxorubicin"], pair: ["sts-lms-combination", "sts-ifosfamide"],
+        uncertainty: ["sts-lms-combination", "sts-no-lms-doublets"], excludes: ["sts-eribulin", "sts-trabectedin", "sts-pazopanib"] })],
+  ["sts-retroperitoneal", "Did STRASS establish better abdominal disease control with radiation before surgery in resectable retroperitoneal sarcoma?",
+    single("soft-tissue-sarcoma-decision", { cancer: "retroperitoneal-sarcoma", stsHistology: ["liposarcoma"], stsSetting: ["resectable-retroperitoneal"] },
+      { pair: ["sts-radiotherapy", "sts-surgery", "sts-strass-rfs"], scope: [["sts-strass-rfs", "sts-strass-subgroup", "residual", true]],
+        excludes: ["sts-standard", "sts-doxorubicin", "sts-eribulin"] })],
+  ["cscc-adjuvant", "High-risk skin squamous cell carcinoma after surgery and radiotherapy: what did adjuvant cemiplimab show?",
+    single(csccModel, { cancer: "cutaneous-scc", csccSetting: ["high-risk-resected-irradiated"] },
+      { applies: ["csccm-adjuvant-cemiplimab"], excludes: ["csccm-neoadjuvant-cemiplimab", "csccm-cemiplimab-advanced", "csccm-pembrolizumab-advanced"] })],
+  ["cscc-advanced", "Did any trial compare cemiplimab with pembrolizumab in advanced skin squamous cell carcinoma?",
+    single(csccModel, { cancer: "cutaneous-scc", csccSetting: ["recurrent-or-metastatic"] },
+      { pair: ["csccm-cemiplimab-advanced", "csccm-pembrolizumab-advanced"], uncertainty: ["csccm-cemiplimab-advanced", "csccm-no-cemiplimab-vs-pembrolizumab"],
+        open: [["csccm-cemiplimab-advanced", "csccm-emp-mets-orr-no-control"], ["csccm-pembrolizumab-advanced", "csccm-kn629-rm-orr-no-control"]],
+        excludes: ["csccm-adjuvant-cemiplimab", "csccm-neoadjuvant-cemiplimab"] })],
+  ["merkel-first-line", "Did any trial compare avelumab with pembrolizumab as first treatment for metastatic Merkel cell carcinoma?",
+    single(merkelModel, merkelFirst,
+      { pair: ["csccm-avelumab-first-line", "csccm-pembrolizumab-first-line"], uncertainty: ["csccm-avelumab-first-line", "csccm-no-avelumab-vs-pembrolizumab"],
+        open: [["csccm-avelumab-first-line", "csccm-jav-b-orr-no-control"], ["csccm-pembrolizumab-first-line", "csccm-kn17-orr-no-control"]],
+        excludes: ["csccm-adjuvant-nivolumab-merkel", "csccm-avelumab-after-chemotherapy"] })],
+  ["npc-curative-immunotherapy", "Did any trial compare sintilimab during curative treatment with camrelizumab afterwards in nasopharyngeal carcinoma?",
+    single(npcModel, npcCurative,
+      { applies: ["npc-cisplatin-radiotherapy", "npc-gp-induction", "npc-sintilimab-curative"], uncertainty: ["npc-sintilimab-curative", "npc-no-sintilimab-vs-adjuvant-camrelizumab"],
+        open: [["npc-sintilimab-curative", "npc-cont-survival"], ["npc-sintilimab-curative", "npc-cont-setting"]],
+        excludes: ["npc-camrelizumab-adjuvant", ...npcRecurrent] })],
+  ["npc-adjuvant-camrelizumab", "Nasopharyngeal carcinoma after induction and chemoradiotherapy: has adjuvant camrelizumab been shown to lengthen life?",
+    single(npcModel, { cancer: "nasopharyngeal", npcSetting: ["after-induction-chemoradiotherapy"], npcRiskGroup: ["n2-3-or-t4n1"] },
+      { applies: ["npc-camrelizumab-adjuvant"], open: [["npc-camrelizumab-adjuvant", "npc-dipper-survival"], ["npc-camrelizumab-adjuvant", "npc-dipper-setting"]],
+        excludes: ["npc-cisplatin-radiotherapy", "npc-gp-induction", "npc-sintilimab-curative", ...npcRecurrent] })],
+  ["npc-first-line-antibodies", "Did any trial compare toripalimab, camrelizumab and tislelizumab with each other for recurrent nasopharyngeal carcinoma?",
+    single(npcModel, npcFirst,
+      { applies: ["npc-gp-first-line", ...npcAntibodies], pair: ["npc-toripalimab-gp", "npc-tislelizumab-gp"],
+        uncertainty: ["npc-toripalimab-gp", "npc-no-first-line-antibody-comparison"],
+        excludes: ["npc-camrelizumab-adjuvant", "npc-pembrolizumab-later", "npc-toripalimab-later"] })],
+  ["npc-after-platinum", "After platinum, did a PD-1 antibody alone beat chemotherapy in nasopharyngeal carcinoma?",
+    single(npcModel, npcLater,
+      { applies: ["npc-pembrolizumab-later", "npc-toripalimab-later"], open: [["npc-toripalimab-later", "npc-polaris-orr-no-control"]],
+        excludes: ["npc-gp-first-line", ...npcAntibodies, "npc-gp-induction"] })],
+  ["chl-favourable", "Can radiotherapy be dropped after a negative scan following short-course ABVD?",
+    single("hodgkin-lymphoma-decision", { cancer: "hodgkin-lymphoma", clinicalStage: ["II"], chlSetting: ["ghsg-favourable"], chlAge: ["18-60"], chlPetAfterAbvd: ["negative"] },
+      { pair: ["chl-short-combined", "chl-omit-field", "chl-hd16-pfs"], excludes: ["chl-escalate", "chl-nivo-avd"] })],
+  ["chl-advanced", "Did the trials compare nivolumab plus AVD directly with PET-guided BrECADD?",
+    single("hodgkin-lymphoma-decision", { cancer: "hodgkin-lymphoma", clinicalStage: ["IV"], chlSetting: ["advanced-untreated"], chlAge: ["18-60"] },
+      { pair: ["chl-nivo-avd", "chl-brecadd"], uncertainty: ["chl-nivo-avd", "chl-no-direct"], excludes: ["chl-drop-bleomycin"] })],
+  ["chl-relapse", "Which agents were compared for relapse after autologous transplant?",
+    single("hodgkin-lymphoma-decision", { cancer: "hodgkin-lymphoma", chlSetting: ["relapse-after-asct"], chlAge: ["61-70"], performanceStatus: ["0-1"], chlPriorBv: ["none"], chlPriorCheckpoint: ["none"] },
+      { pair: ["chl-pembro", "chl-bv-relapse", "chl-keynote-pfs"], excludes: ["chl-consolidation", "chl-nivo-avd"] })],
+  ["chl-unknown", "Can advanced first-line evidence be applied before stage and setting are known?",
+    single("hodgkin-lymphoma-decision", { cancer: "hodgkin-lymphoma", chlAge: ["18-60"] },
+      { unknown: { "chl-nivo-avd": ["clinicalStage", "chlSetting"], "chl-brecadd": ["clinicalStage", "chlSetting"] } })],
+  ["gist-high-risk-resection", "How did three years compare with one year after high-risk KIT exon eleven GIST resection?",
+    single("gist-treatment-decision", { cancer: "gist", gistSetting: ["resected-high-risk"], gistGenotype: ["kit-exon-11"] },
+      { pair: ["gist-adjuvant-three", "gist-adjuvant-one", "gist-ssg-os"], excludes: ["gist-adjuvant-six", "gist-imatinib-standard", "gist-avapritinib"] })],
+  ["gist-d842v", "Which first-line evidence fits metastatic PDGFRA D842V disease?",
+    single("gist-treatment-decision", { cancer: "gist", gistSetting: ["advanced-first-line"], gistGenotype: ["pdgfra-d842v"] },
+      { applies: ["gist-avapritinib"], open: [["gist-avapritinib", "gist-navigator-no-control"]],
+        excludes: ["gist-imatinib-standard", "gist-imatinib-high", "gist-adjuvant-three"] })],
+  ["gist-post-imatinib", "Did INTRIGUE compare ripretinib directly with sunitinib after imatinib failure?",
+    single("gist-treatment-decision", { cancer: "gist", gistSetting: ["after-imatinib"], gistGenotype: ["kit-exon-11"] },
+      { pair: ["gist-ripretinib-second", "gist-sunitinib", "gist-intrigue-pfs"], uncertainty: ["gist-ripretinib-second", "gist-insight-pending"],
+        excludes: ["gist-regorafenib", "gist-ripretinib-fourth"] })],
+  ["gist-genotype-missing", "Can a first-line drug or dose be selected before the mutation result?",
+    single("gist-treatment-decision", { cancer: "gist", gistSetting: ["advanced-first-line"] },
+      { unknown: { "gist-imatinib-standard": ["gistGenotype"], "gist-imatinib-high": ["gistGenotype"], "gist-avapritinib": ["gistGenotype"] },
+        excludes: ["gist-sunitinib", "gist-adjuvant-one"] })],
+  ["all-mrd-negative-consolidation", "Should blinatumomab be added to consolidation when no residual disease can be measured?",
+    single("all-treatment-decision", { cancer: "all-leukemia", allSetting: ["consolidation"], allLineage: ["b-cell"], allPhStatus: ["ph-negative"], allMrd: ["negative"], allAge: ["32-to-65"] },
+      { pair: ["all-blina-consolidation", "all-chemo-consolidation", "all-e1910-os"], excludes: ["all-blina-relapse", "all-ponatinib-blina"] })],
+  ["all-ph-positive-first-line", "Was dasatinib with blinatumomab compared directly with ponatinib and chemotherapy for new Philadelphia-positive disease?",
+    single("all-treatment-decision", { cancer: "all-leukemia", allSetting: ["newly-diagnosed"], allLineage: ["b-cell"], allPhStatus: ["ph-positive"], allAge: ["32-to-65"] },
+      { pair: ["all-ponatinib-chemo", "all-dasatinib-blina"], uncertainty: ["all-dasatinib-blina", "all-no-dasatinib-ponatinib"],
+        open: [["all-dasatinib-blina", "all-dalba-no-control"]], applies: ["all-ponatinib-blina", "all-imatinib-chemo"], excludes: ["all-blina-consolidation", "all-inotuzumab"] })],
+  ["all-relapsed-antibodies", "Were blinatumomab and inotuzumab ozogamicin compared head to head after relapse?",
+    single("all-treatment-decision", { cancer: "all-leukemia", allSetting: ["relapsed-refractory"], allLineage: ["b-cell"], allPhStatus: ["ph-negative"], allAge: ["32-to-65"] },
+      { pair: ["all-blina-relapse", "all-inotuzumab"], uncertainty: ["all-inotuzumab", "all-no-blina-ino"],
+        applies: ["all-chemo-relapse", "all-brexu"], excludes: ["all-tisa", "all-blina-consolidation"] })],
+  ["all-ph-status-missing", "Can first-line evidence be applied before Philadelphia chromosome status is known?",
+    single("all-treatment-decision", { cancer: "all-leukemia", allSetting: ["newly-diagnosed"], allLineage: ["b-cell"], allAge: ["32-to-65"] },
+      { unknown: { "all-ponatinib-chemo": ["allPhStatus"], "all-imatinib-chemo": ["allPhStatus"], "all-ponatinib-blina": ["allPhStatus"], "all-dasatinib-blina": ["allPhStatus"] },
+        excludes: ["all-blina-consolidation", "all-inotuzumab"] })],
+  ["thyroid-low-risk-ablation", "After total thyroidectomy for low-risk papillary thyroid cancer, was leaving out radioactive iodine compared directly with ablation?",
+    single(thyroidModel, { cancer: "papillary-thyroid-cancer", thyroidSurgery: ["total-thyroidectomy"], phase: ["adjuvant-after-primary-surgery"], dtcPathT: ["t1b"], dtcNodes: ["n0-or-nx"] },
+      { applies: ["thy-no-radioiodine", "thy-low-activity-radioiodine"], pair: ["thy-no-radioiodine", "thy-low-activity-radioiodine", "thy-estimabl2-noninferior"] })],
+  ["thyroid-rai-refractory-first-line", "Do the radioiodine-refractory trials rank lenvatinib against sorafenib?",
+    single(thyroidModel, { cancer: "follicular-thyroid-cancer", raiRefractory: ["refractory"], thyroidDiseaseCourse: ["progressive-or-symptomatic"], thyroidPriorTki: ["none"] },
+      { pair: ["thy-lenvatinib", "thy-sorafenib"], applies: ["thy-lenvatinib", "thy-sorafenib"], excludes: ["thy-cabozantinib-after-vegfr", "thy-selpercatinib"],
+        uncertainty: ["thy-lenvatinib", "thy-no-lenvatinib-vs-sorafenib"] })],
+  ["thyroid-ret-mutant-medullary", "Was selpercatinib compared directly with cabozantinib or vandetanib in RET-mutant medullary thyroid cancer?",
+    single(thyroidModel, { cancer: "medullary-thyroid-cancer", thyroidDiseaseCourse: ["progressive-or-symptomatic"], mtcRetStatus: ["ret-mutant"], thyroidPriorTki: ["none"] },
+      { applies: ["thy-selpercatinib", "thy-cabozantinib-or-vandetanib"], pair: ["thy-selpercatinib", "thy-cabozantinib-or-vandetanib", "thy-l531-pfs"],
+        uncertainty: ["thy-selpercatinib", "thy-no-after-selpercatinib"], excludes: ["thy-lenvatinib"] })],
+  ["net-first-lower-grade", "Lower-proliferation receptor-positive midgut tumours in the first-line analogue trials",
+    single("neuroendocrine-treatment-decision", { cancer: "neuroendocrine", netSetting: ["metastatic-first-line"],
+      netPrimary: ["midgut"], netGrade: ["grade-2"], netKi67: ["below-10"], netSstr: ["positive"], netFunctional: ["nonfunctioning"] },
+      { pair: ["net-lanreotide", "net-octreotide"], excludes: ["net-first-line-dotatate", "net-midgut-dotatate"] })],
+  ["net-first-higher-grade", "First-line receptor-positive higher-grade gastroenteropancreatic tumours and the direct octreotide comparison",
+    { model: "neuroendocrine-treatment-decision", visits: [
+      { patient: { cancer: "neuroendocrine", netSetting: ["metastatic-first-line"], netPrimary: ["pancreas"],
+        netGrade: ["grade-2"], netKi67: ["10-through-20"], netSstr: ["positive"] },
+        pair: ["net-first-line-dotatate", "net-first-line-high-dose-octreotide", "net-netter2-pfs"], excludes: ["net-lanreotide", "net-octreotide"] },
+      { patient: { cancer: "neuroendocrine", netSetting: ["unresectable-first-line"], netPrimary: ["midgut"],
+        netGrade: ["grade-3"], netKi67: ["above-20-through-55"], netSstr: ["positive"] },
+        applies: ["net-first-line-dotatate"], excludes: ["net-lanreotide", "net-octreotide"] },
+    ] }],
+  ["net-midgut-progression", "Progressive midgut disease after octreotide and a qualifying later-line treatment",
+    single("neuroendocrine-treatment-decision", { cancer: "neuroendocrine", netSetting: ["metastatic-progressive"],
+      netPrimary: ["midgut"], netGrade: ["grade-2"], netSstr: ["positive"], netFunctional: ["nonfunctioning"],
+      netPriorOctreotide: ["progressed-on-fixed-dose-octreotide"], netPriorPrrt: ["no-prrt-after-systemic-treatment"],
+      netCabinetPrior: ["qualifying-prior-therapy"] },
+      { pair: ["net-midgut-dotatate", "net-gi-lung-everolimus"], applies: ["net-extrapancreatic-cabozantinib"],
+        excludes: ["net-pancreatic-cabozantinib", "net-first-line-dotatate"] })],
+  ["net-missing-sstr", "Missing receptor imaging leaves first-line radioligand eligibility undetermined",
+    single("neuroendocrine-treatment-decision", { cancer: "neuroendocrine", netSetting: ["metastatic-first-line"],
+      netPrimary: ["pancreas"], netGrade: ["grade-3"], netKi67: ["above-20-through-55"] },
+      { unknown: { "net-first-line-dotatate": ["netSstr"], "net-first-line-high-dose-octreotide": ["netSstr"] },
+        excludes: ["net-lanreotide", "net-octreotide", "net-midgut-dotatate"] })],
+
+  ["meso-non-epithelioid", "First-line dual immunotherapy and pembrolizumab with chemotherapy in sarcomatoid or biphasic disease",
+    single("pleural-mesothelioma-decision", { cancer: "pleural-mesothelioma", mesoSetting: ["unresectable-first-line"],
+      performanceStatus: ["0-1"], mesoHistology: ["non-epithelioid"] },
+      { pair: ["meso-dual-non", "meso-pembro-non"], uncertainty: ["meso-dual-non", "meso-no-direct-comparison"],
+        excludes: ["meso-dual-epi", "meso-pembro-epi", "meso-surgery", "meso-salvage"] })],
+  ["meso-epithelioid", "Uncertain subgroup benefits in epithelioid disease and the bevacizumab comparison",
+    single("pleural-mesothelioma-decision", { cancer: "pleural-mesothelioma", mesoSetting: ["unresectable-first-line"],
+      performanceStatus: ["0-1"], mesoHistology: ["epithelioid"], mesoBevacizumab: ["eligible"] },
+      { applies: ["meso-dual-epi", "meso-pembro-epi"], pair: ["meso-bevacizumab", "meso-cisplatin-pemetrexed", "meso-maps-os"],
+        open: [["meso-dual-epi", "meso-cm-uncertain"], ["meso-pembro-epi", "meso-kn-uncertain"]],
+        excludes: ["meso-dual-non", "meso-pembro-non"] })],
+  ["meso-resectable", "MARS 2 found worse survival when radical surgery was added after induction chemotherapy",
+    single("pleural-mesothelioma-decision", { cancer: "pleural-mesothelioma", mesoSetting: ["resectable-after-induction"],
+      mesoSurgicalFitness: ["fit"] }, { pair: ["meso-surgery", "meso-no-surgery", "meso-mars-os"],
+        scope: [["meso-mars-os", "meso-mars-horizon", "residual", true]], excludes: ["meso-dual-epi", "meso-pembro-non", "meso-salvage"] })],
+  ["meso-missing-histology", "Missing cell type leaves the histology-specific first-line comparisons undetermined",
+    single("pleural-mesothelioma-decision", { cancer: "pleural-mesothelioma", mesoSetting: ["unresectable-first-line"],
+      performanceStatus: ["0-1"] }, { unknown: { "meso-dual-epi": ["mesoHistology"], "meso-pembro-epi": ["mesoHistology"],
+        "meso-dual-non": ["mesoHistology"], "meso-pembro-non": ["mesoHistology"] }, excludes: ["meso-surgery", "meso-salvage"] })],
+
+  ["tnbc-neoadjuvant-backbone", "Do the neoadjuvant TNBC trials compare anthracycline-sparing docetaxel-carboplatin directly against the KEYNOTE-522 backbone?",
+    single("tnbc-neoadjuvant-backbone-decision", { cancer: "breast-cancer", receptorStatus: ["triple-negative"], clinicalStage: ["II"], phase: ["neoadjuvant"] },
+      { pair: ["opt-tnbc-neoadjuvant-anthracycline", "opt-tnbc-neoadjuvant-neopact"], uncertainty: ["opt-tnbc-neoadjuvant-neopact", "no-rct-anthracycline-free-pembrolizumab"] })],
+  ["stage-three-planning", "Planning concurrent treatment, early durvalumab lacks a consolidation-only control and dose escalation shortened survival",
+    single(stageThree, { cancer: "nsclc", clinicalStage: ["III"], resectability: ["locally-advanced"], nsclcCrt: ["planning-concurrent"] },
+      { applies: ["siii-early"], excludes: ["siii-pacific", "siii-laura"], pair: ["siii-high", "siii-standard", "siii-dose-os"],
+        scope: [["siii-early-pfs", "siii-early-control", "residual", true]] })],
+  ["fl-first-antibody", "Do the first-line antibody regimens have a direct comparison in advanced follicular lymphoma?",
+    single("follicular-lymphoma-decision", { cancer: "follicular-lymphoma", flSetting: ["advanced-untreated-needing-treatment"] },
+      { pair: ["fl-obinutuzumab-chemo", "fl-rituximab-chemo", "iml-gallium-pfs"], applies: ["fl-lenalidomide-first"], excludes: ["fl-axi-cel"] })],
+  ["fl-cart-bispecific", "Can the later-line follicular lymphoma trials rank a CAR T-cell product against mosunetuzumab?",
+    single("follicular-lymphoma-decision", { cancer: "follicular-lymphoma", flSetting: ["relapsed-after-two-or-more-lines"], flPriorChemoimmunotherapy: ["anti-cd20-and-alkylator"], performanceStatus: ["0-1"] },
+      { pair: ["fl-axi-cel", "fl-mosunetuzumab"], uncertainty: ["fl-axi-cel", "iml-fl-no-car-t-bispecific-comparison"],
+        open: [["fl-axi-cel", "iml-zuma5-no-control"], ["fl-mosunetuzumab", "iml-mosun-no-control"]] })],
+  ["mcl-triangle-transplant", "Did TRIANGLE directly test adding transplant after ibrutinib-containing induction?",
+    single("mantle-cell-lymphoma-decision", { cancer: "mantle-cell-lymphoma", mclLine: ["first-line"], mclFrontlineGroup: ["age-18-to-65-transplant-fit"], clinicalStage: ["IV"], performanceStatus: ["0-1"] },
+      { pair: ["mcl-triangle-ibrutinib-transplant", "mcl-triangle-ibrutinib-no-transplant", "iml-triangle-ai-i"], excludes: ["mcl-acalabrutinib-br"] })],
+  ["mcl-after-covalent-btk", "Do the trials rank CAR-T first versus pirtobrutinib first after covalent BTK inhibition?",
+    single("mantle-cell-lymphoma-decision", { cancer: "mantle-cell-lymphoma", mclLine: ["relapsed-refractory"], mclPriorTargeted: ["covalent-btk-inhibitor"], performanceStatus: ["0-1"] },
+      { pair: ["mcl-brexu-cel", "mcl-pirtobrutinib"], uncertainty: ["mcl-pirtobrutinib", "iml-mcl-no-post-btk-sequence"], excludes: ["mcl-ibrutinib-venetoclax"] })],
+  ["mcrc-deficient", "Does the nivolumab comparison rank dual therapy against pembrolizumab?",
+    single(mcrc, { ...crcFirst, mismatchRepair: ["deficient"], checkpointEligibility: ["eligible"] },
+      { pair: ["mcrc-pembrolizumab", "mcrc-nivo-ipi"], uncertainty: ["mcrc-nivo-ipi", "mcrc-no-direct-io"], excludes: ["mcrc-panitumumab"] })],
+  ["sclc-first-line-indirect", "Atezolizumab and durvalumab improved survival against separate first-line controls",
+    single(sclcModel, { cancer: "extensive-stage-sclc", phase: ["metastatic-first-line"], performanceStatus: ["0-1"] },
+      { pair: ["sclc-atezolizumab-induction", "sclc-durvalumab-induction"], uncertainty: ["sclc-atezolizumab-induction", "sclc-no-head-to-head"] })],
+  ["sclc-tarlatamab-after-platinum", "Progression after first-line platinum and ECOG performance status of one",
+    single(sclcModel, { cancer: "extensive-stage-sclc", phase: ["metastatic-later-line"], performanceStatus: ["0-1"],
+      platinumResponse: ["progressed"], sclcPriorLines: ["one"] },
+      { pair: ["sclc-tarlatamab", "sclc-investigator-choice-chemotherapy", "sclc-dellphi304-os"],
+        excludes: ["sclc-lurbinectedin-maintenance"] })],
+  ["gyn-first-line", "Can first-line immunotherapy regimens be ranked for untreated advanced endometrial cancer with deficient repair?",
+    single("gyn-endometrial-decision", {
+      cancer: "advanced-recurrent-endometrial-cancer", phase: ["metastatic-first-line"], endometrialHistory: ["untreated"], mismatchRepair: ["deficient"],
+    }, {
+      pair: ["gyn-ruby-d", "gyn-gy018-d"], applies: ["gyn-ola-d", "gyn-duo-d"],
+      excludes: ["gyn-ruby-p", "gyn-gy018-p", "gyn-lenvatinib-pembrolizumab"],
+      uncertainty: ["gyn-ola-d", "gyn-no-head-to-head"],
+    })],
+  ["biliary-first", "Can the first-line checkpoint combinations be ranked against each other?",
+    single(biliary, {
+      cancer: "gallbladder", phase: ["metastatic-first-line"], resectability: ["locally-advanced"],
+      performanceStatus: ["0-1"], platinumFitness: ["cisplatin"], checkpointEligibility: ["eligible"],
+    }, {
+      applies: ["btc-gemcis"], pair: ["btc-durvalumab-gemcis", "btc-pembrolizumab-gemcis"],
+      uncertainty: ["btc-durvalumab-gemcis", "btc-no-head-to-head"], excludes: ["btc-folfox", "btc-zanidatamab"],
+    })],
+  ["cdk-indirect", "monarchE and NATALEE in high-risk node-positive disease",
+    single(hr, highRisk, { pair: [abema, ribo], uncertainty: [abema, "hrpos-no-cdk46-head-to-head"] })],
+  ["egfr-indirect", "FLAURA2 and MARIPOSA share an osimertinib control",
+    single(lung, egfr, { pair: [flaura2, mariposa], uncertainty: [mariposa, "mnsclc-no-egfr-head-to-head"] })],
+  ["alk-indirect", "ALEX and CROWN share a crizotinib control",
+    single(lung, { ...lungFirst, driverAlteration: ["alk-rearranged"] },
+      { pair: ["opt-mnsclc-alectinib", "opt-mnsclc-lorlatinib"], uncertainty: ["opt-mnsclc-lorlatinib", "mnsclc-no-alk-head-to-head"] })],
+  ["active-cns", "Progressing brain lesions after T-DM1, no immediate local retreatment needed",
+    single(mHer2, active, { pair: ["mher2-tdxd-active", "mher2-tucatinib-progressing"], uncertainty: ["mher2-tdxd-active", "mher2-no-active-head-to-head"],
+      scope: [["mher2-db12-active", "mher2-no-indirect-ranking", "residual", true]] })],
+  ["mel-doublets", "CheckMate 067 and RELATIVITY-047 doublets",
+    single(advancedMel, firstMel, { pair: [io, relatlimab], uncertainty: [io, "mel-no-rct-relatlimab-vs-ipi-nivo"] })],
+  ["parp-indirect", "SOLO1 and PRIMA in a BRCA-mutated HRD-positive responder",
+    single(ovarian, { ...responder, tumourBrca: ["mutated"], hrdStatus: ["hrd-positive"] },
+      { pair: ["ovarian-olaparib", "ovarian-niraparib"], uncertainty: ["ovarian-niraparib", "ovarian-no-head-to-head"] })],
+  ["gbrca-residual", "Residual gBRCA TNBC after immunotherapy, CREATE-X vs OlympiA",
+    single(tn, { ...residualTn, germlineBrca: ["pathogenic-variant"] }, { pair: [cape, "opt-tnbc-adjuvant-olaparib"] })],
+  ["triplets", "ARASENS and PEACE-1 in de novo high-volume disease",
+    single(mProstate, sensitive, { pair: [daro, abi] })],
+  ["rcc-1l-indirect", "CheckMate 214 and CheckMate 9ER share a sunitinib control in clear-cell RCC",
+    single("rcc-treatment-decision", { cancer: "rcc", phase: ["metastatic-first-line"], rccHistology: ["clear-cell"], imdcRisk: ["intermediate"] },
+      { pair: ["opt-rcc-1l-nivolumab-ipilimumab", "opt-rcc-1l-nivolumab-cabozantinib"], uncertainty: ["opt-rcc-1l-nivolumab-ipilimumab", "rcc-no-checkpoint-tki-versus-checkpoint-pair-head-to-head"] })],
+  ["dlbcl-cart-indirect", "ZUMA-7 and TRANSFORM share a salvage-transplant control in early second-line DLBCL",
+    single("dlbcl-treatment-decision", { cancer: "dlbcl", dlbclLine: ["second-line"], dlbclRelapseTiming: ["primary-refractory"], transplantEligibility: ["eligible"] },
+      { pair: ["dlbcl-axi-cel-second-line", "dlbcl-liso-cel-second-line"], uncertainty: ["dlbcl-axi-cel-second-line", "dlbcl-no-axi-cel-vs-liso-cel-randomized"] })],
+  ["oes-adenocarcinoma", "Operable adenocarcinoma has a direct comparison before surgery and a separate decision after chemoradiation",
+    single("oesophageal-treatment-decision", { cancer: "esophageal", phase: ["neoadjuvant"], resectability: ["resectable"], oesophagealHistology: ["adenocarcinoma"] },
+      { pair: ["oes-flot", "oes-cross-ad", "oes-eso-os"], excludes: ["oes-cross-sq", "oes-adjuvant"], uncertainty: ["oes-flot", "oes-no-sequence"] }),
+    single("oesophageal-treatment-decision", { cancer: "esophageal", phase: ["post-neoadjuvant"], clinicalStage: ["III"], oesophagealHistology: ["adenocarcinoma"],
+      checkpointEligibility: ["eligible"], oesophagealPretreatment: ["chemoradiation"], oesophagealMargins: ["r0"], oesophagealPathology: ["residual"] },
+      { applies: ["oes-adjuvant"], excludes: ["oes-flot", "oes-cross-ad", "oes-chemo"] })],
+  ["oes-squamous-indirect", "Positive combined score and tumour-cell staining leave two first-line immunotherapy strategies without a direct comparison",
+    single("oesophageal-treatment-decision", { cancer: "esophageal", phase: ["metastatic-first-line"], resectability: ["metastatic"], oesophagealHistology: ["squamous"],
+      checkpointEligibility: ["eligible"], oesophagealCps: ["10-or-more"], pdl1TumourCells: ["1-to-49"] },
+      { pair: ["oes-pembro", "oes-dual"], applies: ["oes-nivo-chemo", "oes-chemo"], excludes: ["oes-adjuvant", "oes-flot"],
+        unknown: { "oes-tisle": ["oesophagealTap"] }, uncertainty: ["oes-dual", "oes-no-pembro-vs-dual"] })],
+  ["gge-overlap-indirect", "CLDN18.2 and PD-L1 positive unresectable gastric cancer has no direct comparison between the two antibody strategies",
+    single("gastric-gej-treatment-decision", { cancer: "gastric", phase: ["metastatic-first-line"], resectability: ["locally-advanced"],
+      gastricHer2: ["negative"], gastricCps: ["5-to-9"], checkpointEligibility: ["eligible"], cldn182: ["positive"] },
+      { applies: ["gge-nivolumab", "gge-pembrolizumab", "gge-zolbetuximab"], excludes: ["gge-trastuzumab"],
+        pair: ["gge-zolbetuximab", "gge-nivolumab"], uncertainty: ["gge-zolbetuximab", "gge-no-zol-vs-cm"] })],
+  ["uro-1l-indirect", "EV-302 and CheckMate 901 share platinum chemotherapy controls in cisplatin-eligible urothelial cancer",
+    single("urothelial-treatment-decision", { cancer: "urothelial", phase: ["metastatic-first-line"], platinumFitness: ["cisplatin"] },
+      { pair: ["uro-ev-pembrolizumab", "uro-nivolumab-gc"], uncertainty: ["uro-ev-pembrolizumab", "uro-no-head-to-head"] })],
+  ["hcc-first-line-indirect", "Preserved liver function and completed variceal assessment leave the first-line combinations unranked",
+    single("hcc-treatment-decision", { cancer: "hcc", hccSetting: ["unresectable-first-line"], childPugh: ["a"], performanceStatus: ["0-1"],
+      hccVarices: ["screened-and-managed"], hccGiBleeding: ["none-within-year"] },
+      { pair: ["hcc-atezo-bev", "hcc-stride"], applies: ["hcc-nivo-ipi"], uncertainty: ["hcc-atezo-bev", "hcc-no-im150-vs-stride"] })],
+  ["mm-bcma-indirect", "CARTITUDE-4 and KarMMa-3 use different standard-of-care comparators and cannot rank cilta-cel vs ide-cel",
+    single("myeloma-treatment-decision", { cancer: "multiple-myeloma", myelomaSetting: ["relapsed-refractory"], priorMyelomaLines: ["two"], lenalidomideRefractory: ["yes"], myelomaExposure: ["triple-class-refractory"], lastRegimenRefractory: ["yes"], priorBcma: ["none"], performanceStatus: ["0-1"] },
+      { pair: ["mm-cilta-cel", "mm-ide-cel"], uncertainty: ["mm-cilta-cel", "mm-no-bcma-head-to-head"] })],
+  ["db05-direct", "DESTINY-Breast05 in ypN-positive disease", single(her2, nodePositive, { pair: [tdxd, tdm1, "her2-tdxd-idfs-vs-tdm1"] })],
+  ["cm067-direct", "CheckMate 067 randomized arms, descriptive comparison with nivolumab alone",
+    single(advancedMel, { ...firstMel, brafV600: ["wild-type"] }, { pair: [io, "opt-mel-first-nivolumab", "mel-nivo-ipi-vs-nivo"] })],
+  ["flaura2-direct", "FLAURA2 against osimertinib alone", single(lung, egfr, { pair: [flaura2, "opt-mnsclc-osimertinib", "mnsclc-flaura2-os"] })],
+  ["ascent04-direct", "ASCENT-04 changes the partner of pembrolizumab at high CPS",
+    single(mTn, cpsHigh, { pair: ["mtnbc-pembro-chemo", "mtnbc-pembro-sg", "mtnbc-ascent-04-pfs"] })],
+  ["bcc-direct", "Superficial low-risk BCC after declining excision, two topical arms",
+    single("bcc-treatment-decision", { cancer: "basal-cell-carcinoma", bccRisk: ["low"], bccSubtype: ["superficial"], bccExcision: ["unsuitable-or-declined"] },
+      { pair: ["bcc-imiquimod", "bcc-fluorouracil", "bcc-imi-fu"] })],
+  ["nsm-vs-bct-indirect", "Nipple-sparing mastectomy and breast conservation with radiation have no direct randomized comparison",
+    single("mastectomy-type-decision", { cancer: "breast-cancer", clinicalStage: ["II"], conservationWithRt: ["feasible"],
+      tumourToNippleDistance: ["1-to-2cm"], nippleMargin: ["negative"] },
+      { pair: ["mst-nsm", "mst-bct"], uncertainty: ["mst-nsm", "mst-no-direct-trial"] })],
+  ["hnscc-mono-vs-combo", "KEYNOTE-048 never randomised pembrolizumab alone against pembrolizumab with chemotherapy in a score of 20 or more",
+    single(hnscc, { ...hnFirst, hnsccCps: ["20-or-more"] },
+      { pair: ["hn-pembrolizumab-alone", "hn-pembrolizumab-chemotherapy"], uncertainty: ["hn-pembrolizumab-alone", "hn-no-mono-vs-combo"] })],
+  ["cll-zanubrutinib-vs-acalabrutinib", "No trial randomised zanubrutinib against acalabrutinib in relapsed chronic lymphocytic leukaemia, though each was compared with ibrutinib",
+    single(cllModel, { cancer: "cll", cllLine: ["relapsed-refractory"], cllPriorTargeted: ["targeted-therapy-naive"] },
+      { pair: ["cll-zanubrutinib-relapsed", "cll-acalabrutinib-relapsed"], uncertainty: ["cll-zanubrutinib-relapsed", "cll-no-zanubrutinib-vs-acalabrutinib"] })],
+  ["cll-zanubrutinib-vs-ibrutinib", "ALPINE randomised zanubrutinib against ibrutinib directly in relapsed chronic lymphocytic leukaemia",
+    single(cllModel, { cancer: "cll", cllLine: ["relapsed-refractory"], cllPriorTargeted: ["targeted-therapy-naive"] },
+      { pair: ["cll-zanubrutinib-relapsed", "cll-ibrutinib-relapsed", "cll-alpine-pfs"] })],
+  ["soft-text-direct", "SOFT and TEXT compare exemestane versus tamoxifen with ovarian suppression directly in premenopausal HR-positive disease",
+    single("breast-survivorship-decision", { cancer: "breast-cancer", clinicalStage: ["II"], phase: ["adjuvant-after-primary-surgery"],
+      receptorStatus: ["hr-positive-her2-negative"], hormoneReceptor: ["positive"], menopausalStatus: ["premenopausal"] },
+      { pair: ["bsurv-exemestane", "bsurv-tamoxifen", "bsurv-combined-dfs"] })],
+  ["aml-ivosidenib-vs-venetoclax", "No trial randomised ivosidenib with azacitidine against venetoclax with azacitidine in IDH1-mutated AML, though each was compared with azacitidine alone",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"], treatmentFitness: ["not-fit"], idh1Mutation: ["mutant"] },
+      { pair: ["aml-venetoclax-azacitidine-unfit", "aml-ivosidenib-azacitidine"], uncertainty: ["aml-ivosidenib-azacitidine", "aml-no-ivosidenib-azacitidine-vs-venetoclax-azacitidine"] })],
+  ["aml-midostaurin-vs-quizartinib", "No trial randomised midostaurin against quizartinib in newly diagnosed FLT3-ITD-positive AML, though each was compared with placebo",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"], treatmentFitness: ["fit"], flt3Status: ["itd-positive"] },
+      { pair: ["aml-midostaurin-chemotherapy", "aml-quizartinib-chemotherapy"], uncertainty: ["aml-quizartinib-chemotherapy", "aml-no-midostaurin-vs-quizartinib"] })],
+  ["aml-venetoclax-azacitidine-vs-induction", "Only a randomised phase II trial compared azacitidine with venetoclax against induction chemotherapy, in fit adults without FLT3 mutation",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"], treatmentFitness: ["fit"], flt3Status: ["wild-type"] },
+      { applies: ["aml-venetoclax-azacitidine-fit"], uncertainty: ["aml-venetoclax-azacitidine-fit", "aml-no-phase-iii-venetoclax-azacitidine-vs-induction"] })],
+  ["mpn-jak-naive-adequate-counts", "Which first-line myelofibrosis treatments were compared directly when blood counts are adequate?",
+    single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfPlatelets: ["100-or-more"], mfAnaemia: ["not-anaemic"], mfPriorJak: ["naive"] },
+      { applies: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib-first-line"], pair: ["mpn-pelabresib-ruxolitinib", "mpn-ruxolitinib-myelofibrosis", "mpn-manifest-spleen"],
+        excludes: ["mpn-momelotinib", "mpn-danazol", "mpn-pacritinib", "mpn-ruxolitinib-polycythaemia"] })],
+  ["mpn-anaemic-after-jak", "What was compared directly in anaemic myelofibrosis after a JAK inhibitor?",
+    single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["intermediate-2"], mfPlatelets: ["100-or-more"], mfAnaemia: ["anaemic"], mfPriorJak: ["exposed"] },
+      { applies: ["mpn-momelotinib", "mpn-danazol", "mpn-fedratinib"], pair: ["mpn-momelotinib", "mpn-danazol", "mpn-momentum-symptoms"],
+        excludes: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-pacritinib"] })],
+  ["mpn-severe-thrombocytopenia", "With platelets below 50, has momelotinib been compared with pacritinib?",
+    single("mpn-treatment-decision", { cancer: "primary-myelofibrosis", mfRisk: ["high"], mfPlatelets: ["below-50"], mfAnaemia: ["anaemic"], mfPriorJak: ["exposed"] },
+      { applies: ["mpn-pacritinib", "mpn-momelotinib"], pair: ["mpn-momelotinib", "mpn-pacritinib"], uncertainty: ["mpn-pacritinib", "mpn-no-momelotinib-vs-pacritinib"],
+        excludes: ["mpn-ruxolitinib-myelofibrosis", "mpn-pelabresib-ruxolitinib", "mpn-fedratinib-first-line", "mpn-fedratinib"] })],
+  ["mpn-pv-hydroxyurea-resistant", "What was compared directly in polycythaemia vera after hydroxyurea failed?",
+    single("mpn-treatment-decision", { cancer: "polycythaemia-vera", pvHydroxyurea: ["resistant-or-intolerant"], pvSpleen: ["enlarged"], pvPhlebotomy: ["dependent"] },
+      { applies: ["mpn-ruxolitinib-polycythaemia", "mpn-best-available-after-hydroxyurea", "mpn-rusfertide", "mpn-haematocrit-below-45"],
+        pair: ["mpn-ruxolitinib-polycythaemia", "mpn-best-available-after-hydroxyurea", "mpn-response-haematocrit"],
+        excludes: ["mpn-ropeginterferon", "mpn-hydroxyurea", "mpn-ruxolitinib-myelofibrosis", "mpn-momelotinib"] })],
+  ["anal-scc-local", "For localised anal cancer, how does mitomycin and fluorouracil with radiation compare with cisplatin or radiation alone?",
+    { model: "anal-scc-decision", visits: [
+      { patient: { cancer: "localised-anal-cancer", clinicalStage: ["III"] },
+        pair: ["anal-scc-mitomycin-crt", "anal-scc-cisplatin-crt", "anal-scc-act-ii-cr"],
+        scope: [["anal-scc-rtog-os", "anal-scc-rtog-os-induction", "residual", true]],
+        excludes: ["anal-scc-retifanlimab-cp", "anal-scc-carboplatin-paclitaxel", "anal-scc-treat-hsil"] },
+      { patient: { cancer: "localised-anal-cancer", clinicalStage: ["I"] },
+        pair: ["anal-scc-mitomycin-crt", "anal-scc-rt-alone", "anal-scc-act-local"] },
+    ] }],
+  ["anal-scc-first", "Which first-line comparisons support adding retifanlimab and choosing carboplatin and paclitaxel?",
+    { model: "anal-scc-decision", visits: [
+      { patient: { cancer: "metastatic-anal-cancer", phase: ["metastatic-first-line"], analExtent: ["metastatic"], analPriorPd1: ["none"], performanceStatus: ["0-1"] },
+        pair: ["anal-scc-retifanlimab-cp", "anal-scc-carboplatin-paclitaxel", "anal-scc-podium-pfs"],
+        open: [["anal-scc-retifanlimab-cp", "anal-scc-podium-pfs-os"]],
+        excludes: ["anal-scc-mitomycin-crt", "anal-scc-nivolumab", "anal-scc-pembrolizumab", "anal-scc-treat-hsil"] },
+      { patient: { cancer: "metastatic-anal-cancer", phase: ["metastatic-first-line"], analExtent: ["metastatic"] },
+        pair: ["anal-scc-carboplatin-paclitaxel", "anal-scc-cisplatin-fu", "anal-scc-interaact-os"],
+        open: [["anal-scc-carboplatin-paclitaxel", "anal-scc-interaact-os-secondary"]] },
+      { patient: { cancer: "metastatic-anal-cancer", phase: ["metastatic-first-line"], analExtent: ["inoperable-local-recurrence"], analPriorPd1: ["none"], performanceStatus: ["0-1"] },
+        applies: ["anal-scc-retifanlimab-cp"], excludes: ["anal-scc-nivolumab"] },
+    ] }],
+  ["anal-scc-refractory", "Can the single-arm studies rank nivolumab and pembrolizumab or support switching after retifanlimab?",
+    { model: "anal-scc-decision", visits: [
+      { patient: { cancer: "metastatic-anal-cancer", phase: ["metastatic-later-line"], analExtent: ["metastatic"], analPriorPd1: ["none"] },
+        pair: ["anal-scc-nivolumab", "anal-scc-pembrolizumab"],
+        open: [["anal-scc-nivolumab", "anal-scc-nci-orr-no-control"], ["anal-scc-pembrolizumab", "anal-scc-keynote-orr-no-control"]],
+        excludes: ["anal-scc-retifanlimab-cp", "anal-scc-carboplatin-paclitaxel", "anal-scc-cisplatin-fu", "anal-scc-treat-hsil"] },
+      { patient: { cancer: "metastatic-anal-cancer", phase: ["metastatic-later-line"], analExtent: ["metastatic"], analPriorPd1: ["given"] },
+        excludes: ["anal-scc-nivolumab", "anal-scc-pembrolizumab"] },
+    ] }],
+  ["anal-scc-hsil", "Which evidence concerns prevention after a biopsy shows anal HSIL without invasive cancer?",
+    { model: "anal-scc-decision", visits: [
+      { patient: { cancer: "anal-hsil-precursor", analHsilPopulation: ["hiv-age-35-plus-biopsy-confirmed"] },
+        applies: ["anal-scc-treat-hsil"], scope: [["anal-scc-anchor-incidence", "anal-scc-anchor-incidence-scope", "residual", true]],
+        excludes: ["anal-scc-mitomycin-crt", "anal-scc-cisplatin-crt", "anal-scc-rt-alone", "anal-scc-retifanlimab-cp",
+          "anal-scc-carboplatin-paclitaxel", "anal-scc-cisplatin-fu", "anal-scc-nivolumab", "anal-scc-pembrolizumab"] },
+      { patient: { cancer: "anal-hsil-precursor" }, unknown: { "anal-scc-treat-hsil": ["analHsilPopulation"] },
+        excludes: ["anal-scc-mitomycin-crt", "anal-scc-carboplatin-paclitaxel"] },
+      { patient: { cancer: "anal-hsil-precursor", analHsilPopulation: ["outside-anchor"] }, excludes: ["anal-scc-treat-hsil"] },
+    ] }],
+];
+
+const dreamseq: Episode = {
+  model: advancedMel, visits: [choice(firstMel, io), choice(laterMel, secondTargeted)],
+  warnings: [[io, "open-defeater", "dreamseq-excluded-adjuvant-pd1"], [secondTargeted, "open-defeater", "dreamseq-excluded-adjuvant-pd1"]],
+};
+const endocrineCourse = (middle: string): Episode => ({
+  model: mHr, visits: [
+    choice(firstHr, "mhrpos-first-ribociclib"),
+    { ...choice(dual, middle), applies: [alpelisib, capivasertib, elacestrant], open: [[alpelisib, "mhrpos-solar-transport"]] },
+    { ...choice(low, "mhrpos-tdxd-low"), excludes: ["mhrpos-tdxd-ultralow"], scope: [["mhrpos-tdxd-low-before-chemo", "mhrpos-db06-entry", "residual", true]] },
+  ],
+  warnings: [["mhrpos-tdxd-low", "uncertainty", "mhrpos-no-adc-order"]],
+});
+
+const sequencing: Case[] = [
+  ["gist-extension-after-three", "When does the extension trial apply after high-risk resection and three tolerated years of imatinib?", {
+    model: gist, visits: [
+      { ...choice({ ...kit11, gistSetting: ["resected-high-risk"] }, "gist-adjuvant-three"), excludes: ["gist-adjuvant-six"] },
+      { ...choice({ ...kit11, gistSetting: ["after-three-adjuvant-years"] }, "gist-adjuvant-six"), excludes: ["gist-adjuvant-three", "gist-adjuvant-one"],
+        scope: [["gist-imadgist-dfs", "gist-extension-selection", "residual", true]] },
+    ],
+  }],
+  ["mpn-jak-to-anaemia", "How does the comparison change when anaemia develops after ruxolitinib?", {
+    model: mpn, visits: [
+      { ...choice({ ...jakNaive, mfPlatelets: ["100-or-more"] }, "mpn-ruxolitinib-myelofibrosis"), excludes: ["mpn-momelotinib"] },
+      { ...choice({ ...jakNaive, mfPlatelets: ["50-to-99"], mfPriorJak: ["exposed"], mfAnaemia: ["anaemic"] }, "mpn-momelotinib"),
+        pair: ["mpn-momelotinib", "mpn-danazol", "mpn-momentum-symptoms"], excludes: ["mpn-ruxolitinib-myelofibrosis"],
+        uncertainty: ["mpn-momelotinib", "mpn-no-momelotinib-vs-pacritinib"] },
+    ],
+  }],
+  ["mpn-pv-loss-of-control", "What changes after hydroxyurea resistance with renewed phlebotomy dependence but no spleen enlargement?", {
+    model: mpn, visits: [
+      { ...choice(pvNaive, "mpn-hydroxyurea"), excludes: ["mpn-ruxolitinib-polycythaemia", "mpn-rusfertide"] },
+      { ...choice({ ...pvNaive, pvHydroxyurea: ["resistant-or-intolerant"], pvPhlebotomy: ["dependent"], pvSpleen: ["not-enlarged"] },
+        "mpn-ruxolitinib-polycythaemia"), applies: ["mpn-rusfertide"], excludes: ["mpn-ropeginterferon", "mpn-hydroxyurea"] },
+    ], warnings: [["mpn-ruxolitinib-polycythaemia", "uncertainty", "mpn-no-ropeginterferon-vs-ruxolitinib"]],
+  }],
+  ["mcrc-braf-sequence", "Does the later-line doublet trial cover progression after first-line encorafenib and cetuximab?",
+    single(mcrc, { ...wildCrc, brafStatus: ["v600e"] }, { applies: ["mcrc-breakwater"], excludes: ["mcrc-beacon"] }),
+    single(mcrc, { cancer: "colorectal", phase: ["metastatic-later-line"], brafStatus: ["v600e"], priorCrcLines: ["one"], priorRafMekEgfr: ["given"] },
+      { excludes: ["mcrc-beacon", "mcrc-breakwater"] })],
+  ["extended-adc", "T-DM1 followed by extended neratinib carries a class warning and an evidence gap", {
+    model: her2, visits: [choice(nodePositive, tdm1), choice(extended, neratinib)],
+    warnings: [[neratinib, "requires-prior-class", "trastuzumab-emtansine"], [neratinib, "uncertainty", "her2-no-rct-neratinib-after-adc"]],
+  }],
+  ["tn-combination", "Concurrent pembrolizumab and capecitabine after neoadjuvant immunotherapy", {
+    model: tn, visits: [choice(residualTn, pembro, cape)],
+    warnings: [[cape, "untested-combination", "no-reported-rct-capecitabine-after-neoadjuvant-pembrolizumab"],
+      [cape, "combination-safety-evidence", "capecitabine-plus-pembrolizumab-toxicity"]],
+  }],
+  ["dreamseq-order", "Immunotherapy first and BRAF/MEK inhibition at progression", dreamseq],
+  ["endocrine-order", "Ribociclib and letrozole, then capivasertib, then HER2-low ADC before chemotherapy", endocrineCourse(capivasertib)],
+  ["covariates", "Residual TNBC with RCB-II, LVI and treatment delay, audit proposed risk multipliers",
+    single(tn, residualTn, { applies: [cape], overlaps: true })],
+  ["incidental-t1b", "Clear-margin T1b, contested surveillance and completion surgery",
+    single(incidental, { ...indexSurgery, gallbladderT: ["t1b"] }, {
+      applies: ["t1b-resection", "t1b-surveillance"], excludes: ["completion"], uncertainty: ["t1b-resection", "igbc-t1b-trial"],
+      open: [["t1b-surveillance", "igbc-no-equivalence"], ["t1b-resection", "igbc-mortality-choice"]],
+      scope: [["igbc-sequence", "igbc-opt-in-scope", "residual", false]],
+    })],
+  ["incidental-t2", "T2 after cholecystectomy, selection bias and unanswered OPT-IN question",
+    single(incidental, { ...indexSurgery, gallbladderT: ["t2"] }, {
+      applies: ["completion"], excludes: ["t1b-surveillance", "t1b-resection"], uncertainty: ["completion", "igbc-opt-in"],
+      open: [["completion", "igbc-registry-selection"]], scope: [["igbc-sequence", "igbc-opt-in-scope", "residual", true]],
+    })],
+  ["borderline-pancreas", "Borderline resectable and fit, preoperative trial routing",
+    single(pancreas, { ...operable, resectability: ["borderline"] }, { applies: ["panc-borderline-first"], excludes: ["panc-surgery-first", "panc-perioperative"],
+      open: [["panc-borderline-first", "panc-borderline-routing"]] })],
+  ["resectable-pancreas", "Resectable, distinguish moving cycles earlier from postoperative evidence",
+    single(pancreas, { ...operable, resectability: ["resectable"] }, { applies: ["panc-perioperative", "panc-surgery-first"], excludes: ["panc-borderline-first"],
+      uncertainty: ["panc-perioperative", "panc-await-sequence"], scope: [["panc-adjuvant-os", "panc-perioperative-extrapolation", "residual", false]] }),
+    single(pancreas, { ...operable, phase: ["adjuvant-after-primary-surgery"] }, { applies: ["panc-postop-modified", "panc-postop-gemcap"],
+      open: [["panc-postop-gemcap", "panc-cycle-length"]] })],
+  ["hnscc-cps-below-1", "Recurrent head and neck cancer with a combined positive score below 1 fits chemotherapy combinations and excludes pembrolizumab alone and second-line single agents",
+    single(hnscc, { ...hnFirst, hnsccCps: ["below-1"] },
+      { applies: ["hn-pembrolizumab-chemotherapy", "hn-cetuximab-chemotherapy"],
+        excludes: ["hn-pembrolizumab-alone", "hn-nivolumab-after-platinum", "hn-pembrolizumab-after-platinum", "hn-radiotherapy-cisplatin"] })],
+  ["cll-after-covalent-btk", "Relapsed chronic lymphocytic leukaemia after a covalent BTK inhibitor and no venetoclax fits venetoclax with rituximab and excludes the BTK inhibitors tested only in BTK-naive disease",
+    single(cllModel, { cancer: "cll", cllLine: ["relapsed-refractory"], cllPriorTargeted: ["btk-inhibitor-exposed"] },
+      { applies: ["cll-venetoclax-rituximab", "cll-pirtobrutinib-venetoclax-rituximab"],
+        excludes: ["cll-zanubrutinib-relapsed", "cll-acalabrutinib-relapsed", "cll-ibrutinib-relapsed", "cll-venetoclax-obinutuzumab", "cll-zanubrutinib-first-line"] })],
+  ["cll-tp53-older-first-line", "An older first-line patient with a TP53 deletion keeps venetoclax with obinutuzumab and the BTK inhibitors, and drops the regimens built for fit patients without a TP53 aberration",
+    single(cllModel, { cancer: "cll", cllLine: ["first-line"], cllFitness: ["older-or-comorbid"], cllTp53Status: ["del17p-or-tp53-mutated"] },
+      { applies: ["cll-venetoclax-obinutuzumab", "cll-acalabrutinib-obinutuzumab", "cll-zanubrutinib-first-line", "cll-ibrutinib-venetoclax"],
+        excludes: ["cll-chemoimmunotherapy", "cll-venetoclax-obinutuzumab-ibrutinib", "cll-ibrutinib-venetoclax-mrd-guided"] })],
+  ["protect-low", "CPG 1 with curative options, ProtecT monitoring and mortality limitations",
+    single(prostate, { ...local, prostateCpg: ["1"] }, { applies: ["opt-prostate-surveillance"], excludes: ["opt-prostate-ebrt-high"],
+      open: [["opt-prostate-surveillance", "prostate-cpg1-unsuitable"]],
+      scope: [["prostate-protect-deaths", "prostate-no-equivalence", "residual", true],
+        ["prostate-protect-spread", "prostate-monitoring-protocol", "residual", true],
+        ["prostate-docetaxel", "prostate-docetaxel-routing", "open", false]] })],
+  ["protect-high", "CPG 4 or 5, pooled ProtecT and limits of CPG alone for docetaxel",
+    single(prostate, { ...local, prostateCpg: ["4", "5"] }, { applies: ["opt-prostate-ebrt-extended"], excludes: ["opt-prostate-surveillance"],
+      open: [["opt-prostate-ebrt-extended", "prostate-high-risk-measured"]], scope: [["prostate-docetaxel", "prostate-docetaxel-routing", "open", true]] })],
+  ["surveillance-conflict", "Routine clinical follow-up and scheduled intensive systemic imaging conflict in asymptomatic survivorship",
+    conflict("breast-survivorship-decision", { cancer: "breast-cancer", clinicalStage: ["II"], surveillanceContext: ["asymptomatic-curative-follow-up"] },
+      "bsurv-standard", "bsurv-intensive")],
+  ["aml-unfit-idh1-first-line", "Newly diagnosed IDH1-mutated AML in a person not fit for intensive chemotherapy fits the three lower-intensity regimens and excludes the induction, relapse and fit-adult options",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"], treatmentFitness: ["not-fit"], idh1Mutation: ["mutant"] },
+      { applies: ["aml-venetoclax-azacitidine-unfit", "aml-ivosidenib-azacitidine", "aml-venetoclax-low-dose-cytarabine"],
+        excludes: ["aml-midostaurin-chemotherapy", "aml-quizartinib-chemotherapy", "aml-liposomal-chemotherapy", "aml-venetoclax-azacitidine-fit", "aml-gilteritinib"] })],
+  ["aml-fit-flt3-itd-first-line", "A fit adult with newly diagnosed FLT3-ITD-positive AML fits midostaurin and quizartinib with chemotherapy and excludes the lower-intensity options and venetoclax with azacitidine, which excluded FLT3 mutations",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"], treatmentFitness: ["fit"], flt3Status: ["itd-positive"] },
+      { applies: ["aml-midostaurin-chemotherapy", "aml-quizartinib-chemotherapy"],
+        excludes: ["aml-venetoclax-azacitidine-fit", "aml-venetoclax-azacitidine-unfit", "aml-ivosidenib-azacitidine", "aml-venetoclax-low-dose-cytarabine"] })],
+  ["aml-relapsed-flt3", "Relapsed FLT3-mutated AML fits gilteritinib and leaves the menin inhibitor options undetermined until KMT2A and NPM1 status is known",
+    single(amlModel, { cancer: "aml", amlSetting: ["relapsed-refractory"], flt3Status: ["itd-positive"] },
+      { applies: ["aml-gilteritinib"], excludes: ["aml-midostaurin-chemotherapy", "aml-venetoclax-azacitidine-unfit", "aml-oral-azacitidine-maintenance"],
+        unknown: { "aml-revumenib-kmt2a": ["kmt2aNpm1Status"], "aml-revumenib-npm1": ["kmt2aNpm1Status"] } })],
+  ["aml-missing-fitness", "Newly diagnosed AML with no fitness assessment leaves every first-line option undetermined and keeps the relapse and remission options out",
+    single(amlModel, { cancer: "aml", amlSetting: ["newly-diagnosed"] },
+      { excludes: ["aml-oral-azacitidine-maintenance", "aml-gilteritinib", "aml-revumenib-kmt2a", "aml-revumenib-npm1"],
+        unknown: {
+          "aml-venetoclax-azacitidine-unfit": ["treatmentFitness"], "aml-venetoclax-low-dose-cytarabine": ["treatmentFitness"],
+          "aml-ivosidenib-azacitidine": ["treatmentFitness", "idh1Mutation"], "aml-midostaurin-chemotherapy": ["treatmentFitness", "flt3Status"],
+          "aml-quizartinib-chemotherapy": ["treatmentFitness", "flt3Status"], "aml-liposomal-chemotherapy": ["treatmentFitness", "amlOrigin"],
+          "aml-venetoclax-azacitidine-fit": ["treatmentFitness", "flt3Status"],
+        } })],
+];
+
+// A visit is a fresh assessment. Only drugs selected at earlier visits (and
+// explicit prior history) cross model boundaries. A plan passing does not
+// establish efficacy after a prior adjuvant exposure.
+const journeys: Case[] = [
+  ["tn-progression", "Residual TNBC, checkpoint-ineligible recurrence despite high CPS, then HER2-low progression",
+    single(tn, residualTn, { select: [pembro] }), {
+      model: mTn, visits: [
+        { ...choice({ ...cpsHigh, checkpointEligibility: ["ineligible"] }, "mtnbc-first-sg"), excludes: ["mtnbc-pembro-chemo", "mtnbc-pembro-sg"] },
+        { ...choice({ ...firstTn, phase: ["metastatic-later-line"], checkpointEligibility: ["ineligible"], her2Expression: ["low"] }, "mtnbc-sg-to-tdxd"),
+          excludes: ["mtnbc-first-sg"] },
+      ], warnings: [["mtnbc-sg-to-tdxd", "open-defeater", "mtnbc-sequence-selection"]],
+    }],
+  ["hr-progression", "High-risk HR-positive disease, metastatic CDK4/6 therapy, ESR1 and PIK3CA mutations, then HER2-low progression",
+    single(hr, highRisk, { applies: [abema, ribo], select: ["opt-hrpos-endocrine-alone"] }), endocrineCourse(elacestrant)],
+  ["her2-progression", "Dual neoadjuvant blockade and adjuvant T-DM1, then metastatic THP and active CNS progression",
+    single(her2, nodePositive, { select: [tdm1] }), {
+      model: mHer2, visits: [
+        choice({ ...active, phase: ["metastatic-first-line"], cnsMetastasisStatus: ["none"] }, "mher2-thp"),
+        { ...choice(active, "mher2-tucatinib-progressing"), excludes: ["mher2-tucatinib-stable", "mher2-tdxd-after-docetaxel"] },
+      ], warnings: [["mher2-tucatinib-progressing", "uncertainty", "mher2-no-active-head-to-head"]],
+    }],
+  ["egfr-relapse", "Resected EGFR-positive stage II, adjuvant chemotherapy alone, first metastatic assessment",
+    single("nsclc-resected-adjuvant-decision", { cancer: "nsclc", driverAlteration: ["egfr-sensitizing"], phase: ["adjuvant-after-primary-surgery"],
+      lungStage: ["II"], stagingEdition: ["ajcc-7"], adjuvantChemotherapy: ["not-given"] },
+    { applies: ["opt-nsclc-osimertinib"], excludes: ["opt-nsclc-alectinib"], select: ["opt-nsclc-cisplatin"],
+      uncertainty: ["opt-nsclc-osimertinib", "nsclc-no-rct-osimertinib-instead-of-chemotherapy"] }),
+    single(lung, egfr, { select: [flaura2], applies: [mariposa], excludes: [kn189, "opt-mnsclc-alectinib"] })],
+  ["prostate-relapse", "Localised CPG 4, metachronous high-volume mHSPC, then early ARPI failure in mCRPC",
+    single(prostate, { ...local, prostateCpg: ["4"] }, { select: ["opt-prostate-surgery"], excludes: ["opt-prostate-surveillance"] }), {
+      model: mProstate, visits: [
+        { ...choice({ ...sensitive, mhspcPresentation: ["metachronous"] }, daro), excludes: [abi, card] },
+        { ...choice({ ...resistant, arpiProgression: ["within-12-months"], psmaPet: ["negative"] }, card),
+          excludes: [daro, "mprost-lu-psma-after-taxane"] },
+      ],
+    }],
+  ["mel-relapse", "Resected stage III with adjuvant PD-1 exposure, then metastatic V600E and the DREAMseq exclusion",
+    single(mel, { ...resectedMel, brafV600: ["mutant"] }, { select: ["opt-mel-adjuvant-nivolumab"], applies: [adjuvantTargeted] }), dreamseq],
+];
+
+// Testicular germ cell tumours. Seminoma and non-seminoma evidence never crosses, and none of it reaches the
+// precursor lesion (germ cell neoplasia in situ).
+const tgctModel = "testicular-gct-decision";
+const tgctStageOne = ["tgct-surveillance-seminoma", "tgct-carboplatin-seminoma", "tgct-radiotherapy-seminoma"];
+const tgctNsStageOne = ["tgct-surveillance-non-seminoma", "tgct-bep-one-cycle"];
+const tgctMetastatic = ["tgct-bep-three-cycles", "tgct-ep-four-cycles", "tgct-bep-four-cycles", "tgct-dose-dense"];
+const tgctGood: Situation = { cancer: "non-seminoma", tgctSetting: ["metastatic-first-line"], tgctIgcccg: ["good"] };
+const tgctPoor: Situation = { cancer: "non-seminoma", tgctSetting: ["metastatic-first-line"], tgctIgcccg: ["poor"], tgctBleomycin: ["suitable"] };
+
+boundaries.push(
+  ["tgct-stage-one-seminoma", "Stage I seminoma after orchidectomy: surveillance or one dose of carboplatin, and not the non-seminoma cycle of BEP?",
+    single(tgctModel, { cancer: "seminoma", tgctSetting: ["stage-i"] },
+      { applies: tgctStageOne, uncertainty: ["tgct-carboplatin-seminoma", "tgct-no-surveillance-vs-carboplatin"],
+        open: [["tgct-surveillance-seminoma", "tgct-surv-dss-5y-no-control"]],
+        excludes: [...tgctNsStageOne, ...tgctMetastatic, "tgct-tip-second-line"] }),
+    single(tgctModel, { cancer: "germ-cell-neoplasia-in-situ", tgctSetting: ["stage-i"] }, { excludes: [...tgctStageOne, ...tgctNsStageOne] })],
+  ["tgct-high-risk-stage-one-nsgct", "Stage I non-seminoma with vascular invasion: what supports one cycle of BEP, and does carboplatin apply?",
+    single(tgctModel, { cancer: "non-seminoma", tgctSetting: ["stage-i"], tgctLvi: ["present"], tgctBleomycin: ["suitable"] },
+      { applies: tgctNsStageOne, open: [["tgct-bep-one-cycle", "tgct-111-recurrence-2y-no-control"]],
+        excludes: [...tgctStageOne, ...tgctMetastatic] })],
+  ["tgct-good-risk-bleomycin", "Good-prognosis metastatic testicular cancer: three cycles of BEP, or four of EP when bleomycin is unsafe?",
+    single(tgctModel, { ...tgctGood, tgctBleomycin: ["suitable"] },
+      { applies: ["tgct-bep-three-cycles", "tgct-ep-four-cycles"], excludes: ["tgct-bep-four-cycles", "tgct-dose-dense", ...tgctNsStageOne] }),
+    single(tgctModel, { ...tgctGood, tgctBleomycin: ["unsuitable"] },
+      { applies: ["tgct-ep-four-cycles"], excludes: ["tgct-bep-three-cycles", "tgct-bep-four-cycles", "tgct-dose-dense"] })],
+  ["tgct-poor-risk-slow-decline", "Poor-prognosis non-seminoma with slowly falling markers after one cycle: dose-dense treatment or continued BEP?",
+    single(tgctModel, { ...tgctPoor, tgctMarkerDecline: ["unfavourable"] },
+      { applies: ["tgct-bep-four-cycles", "tgct-dose-dense"], open: [["tgct-dose-dense", "tgct-getug13-survival"]],
+        excludes: ["tgct-bep-three-cycles", "tgct-ep-four-cycles", "tgct-tip-second-line"] }),
+    single(tgctModel, { ...tgctPoor, tgctMarkerDecline: ["favourable"] },
+      { applies: ["tgct-bep-four-cycles"], excludes: ["tgct-dose-dense"] })],
+);
+
+export const vignetteCategories = { missing, boundaries, comparisons, sequencing, journeys };
+export type Category = keyof typeof vignetteCategories;
+type Check = { label: string; expected: string; actual: string; passed: boolean; gap?: string };
+export type VignetteResult = { category: Category; id: string; question: string; models: string[]; checks: Check[]; passed: boolean };
+
+
+type Graph = ReturnType<typeof argumentGraph>;
+
+// Exact false positives observed at 636285bc3. They still fail the benchmark.
+// A fix removes the diagnostic automatically. New mismatches fail Vitest too.
+const sensitiveOnly = ["mprost-adt-alone", "mprost-adt-docetaxel", "mprost-adt-abiraterone", "mprost-adt-enzalutamide", "mprost-adt-apalutamide", daro, abi];
+const before = "mprost-lu-psma-before-taxane", after = "mprost-lu-psma-after-taxane";
+const resistantOnly = ["mprost-arpi-switch", card, "mprost-olaparib", after, before];
+const untestedRepair = "mprost-olaparib undetermined hrrAlteration";
+const untestedPet = after + " undetermined psmaPet";
+const excluded = (...ids: string[]) => ids.map(id => id + " ineligible");
+const liteGaps: Record<string, string[]> = {
+  "combi-ad-braf/1": [adjuvantTargeted + " undetermined brafV600"],
+  "sentinel-only/1": excluded("opt-mel-neoadjuvant-ipi-nivo", "opt-mel-perioperative-pembrolizumab"),
+  "cm067-direct/1": excluded("opt-mel-first-braf-mek"),
+  "vision-pet/1": [...excluded(...sensitiveOnly, before), card + " undetermined arpiProgression", untestedRepair, untestedPet],
+  "low-volume-relapse/1": excluded(...resistantOnly, "mprost-adt-docetaxel", abi),
+  "late-arpi/1": [...excluded(...sensitiveOnly, card, before), untestedRepair, untestedPet],
+  "card-docetaxel/1": [...excluded(...sensitiveOnly, before), untestedRepair, untestedPet],
+  "triplets/1": excluded(...resistantOnly),
+  "prostate-relapse/1": excluded(...resistantOnly, abi),
+  "prostate-relapse/2": [...excluded(...sensitiveOnly, before, after), untestedRepair],
+};
+
+
+type CheckFn = (label: string, expected: string | boolean, actual: string | boolean, gap?: string) => void;
+
+function checkPair(g: Graph, model: DecisionModel, patient: Situation, [a, b, direct]: NonNullable<Visit["pair"]>, check: CheckFn) {
+  const { pairs, options } = compareOptions(g, model, patient);
+  const pair = pairs.find(p => (p.a === a && p.b === b) || (p.a === b && p.b === a));
+  if (!pair) throw new Error(`Missing pair ${a} / ${b}`);
+  const label = `${a} vs ${b}`;
+  if (direct) {
+    check(label, "head-to-head", pair.relation);
+    check(`${label} cites ${direct}`, true, pair.claims.includes(direct));
+    for (const id of pair.claims) {
+      const c = g.claims.get(id);
+      check(`${id} has randomized support`, true, c?.kind === "effect" && c.evidence.some(l =>
+        l.direction === "supports" && (l.inference === "randomized-comparison" || l.inference === "randomized-subgroup")
+        && !!l.result && g.results.has(l.result)));
+    }
+  } else {
+    const actual = [pair.relation, ...pair.claims].join(" ");
+    const crossTrial = (a === flaura2 && b === mariposa && actual === "head-to-head mnsclc-egfr-comparison")
+      || (a === "opt-mnsclc-alectinib" && b === "opt-mnsclc-lorlatinib" && actual === "head-to-head mnsclc-alk-comparison");
+    check(label, "incomparable", actual, crossTrial ? "Cross-trial evidence treated as direct" : undefined);
+    for (const [x, y] of [[a, b], [b, a]]) {
+      check(`${x} dominated by ${y}`, false, options.find(o => o.id === x)!.dominatedBy.includes(y));
+    }
+  }
+}
+
+function checkOverlaps(g: Graph, check: CheckFn) {
+  const rcb = "rcb-separates-outcome-without-io", lvi = "residual-lvi-prognosis", delay = "delay-to-adjuvant-chemotherapy";
+  const { overlaps } = covariateOverlaps(g, [rcb, lvi, delay]);
+  for (const [factor, adjusted, concept] of [[rcb, lvi, "rcb"], [lvi, delay, "lvi"]]) {
+    check(`${factor} double-counted in ${adjusted}`, true, overlaps.some(o => o.kind === "double-count"
+      && o.claims[0] === factor && o.claims[1] === adjusted && o.concepts.includes(concept)));
+  }
+  const joint = covariateOverlaps(g, ["rcb-still-prognostic-after-io"]);
+  check("I-SPY2 adjusted coefficients", "2", String(joint.profiles[0].adjustedFor.length));
+  check("I-SPY2 overlaps within one model", "0", String(joint.overlaps.length));
+}
+
+function checkVisit(g: Graph, model: DecisionModel, visit: Visit, key: string, check: CheckFn) {
+  const patient = SituationSchema.parse(visit.patient);
+  const evaluated = evaluateDecision(g, model, patient);
+  function option(id: string) {
+    const o = evaluated.find(item => item.id === id);
+    if (!o) throw new Error(`Missing ${model.id} option ${id}`);
+    return o;
+  }
+  const answer = (o: { eligibility: string; missingDimensions: string[] }) => [o.eligibility, ...o.missingDimensions].join(" ");
+  // Include every option, even the ones the board did not choose. Compare
+  // missing dimensions in schema order as well as the three-valued verdict.
+  for (const o of model.options) {
+    const full = option(o.id);
+    const lite = evaluateEligibilityLite(optionSituations(o), patient, g.cancerParents);
+    const omitted = answer(lite) === "applies" && liteGaps[key]?.includes(o.id + " " + answer(full));
+    check(`lite ${o.id}`, answer(full), answer(lite), omitted ? "Lite ignores prostate or melanoma dimensions" : undefined);
+  }
+  const applies = new Set([...(visit.applies ?? []), ...(visit.select ?? [])]);
+  if (visit.pair) applies.add(visit.pair[0]).add(visit.pair[1]);
+  for (const id of applies) {
+    if (!visit.unknown?.[id]) check(id, "applies", answer(option(id)));
+  }
+  for (const id of visit.excludes ?? []) check(id, "ineligible", answer(option(id)));
+  for (const [id, missing] of Object.entries(visit.unknown ?? {})) check(id, ["undetermined", ...missing].join(" "), answer(option(id)));
+  if (visit.pair) checkPair(g, model, patient, visit.pair, check);
+  if (visit.uncertainty) {
+    const [id, claim] = visit.uncertainty;
+    check(`${id} uncertainty ${claim}`, true, option(id).uncertainties.some(u => u.claim === claim && !!u.statement) && g.claims.get(claim)?.kind === "absence");
+  }
+  for (const [id, doubt] of visit.open ?? []) check(`${id} open ${doubt}`, true, option(id).openDefeaters.includes(doubt));
+  for (const [claim, doubt, status, inside] of visit.scope ?? []) {
+    const c = g.claims.get(claim);
+    if (!c) throw new Error(`Missing scope claim ${claim}`);
+    check(`${claim} / ${doubt}`, status, g.defeatersOn(claim).find(d => d.id === doubt)?.status ?? "missing");
+    check(`within ${claim}`, inside, within(patient, c.situation, g.cancerParents));
+  }
+  if (visit.overlaps) checkOverlaps(g, check);
+}
+
+function checkPlan(g: Graph, model: DecisionModel, episode: Episode, history: string[], check: CheckFn) {
+  const steps = episode.visits.flatMap(v => (v.select ?? []).map(id => ({ id, patient: v.patient })));
+  if (!steps.length) return;
+  const ids = steps.map(s => s.id);
+  const plan = validatePlan(g, model, steps.map(s => s.patient), ids, history);
+  const errors = episode.errors ?? [];
+  check(`valid plan ${ids.join(" → ")}`, !errors.length, plan.valid);
+  check("error count", String(errors.length), String(plan.issues.filter(i => i.severity === "error").length));
+  for (const severity of ["error", "warning"] as const) {
+    for (const [option, kind, detail] of (severity === "error" ? errors : episode.warnings ?? [])) {
+      check(`${severity} ${option} ${kind} ${detail}`, true, plan.issues.some(i =>
+        i.option === option && i.severity === severity && i.kind === kind && i.detail.includes(detail)));
+      if (kind === "untested-combination" || kind === "combination-safety-evidence") {
+        check(`${kind} linked to ${detail}`, true, plan.combinationWarnings.some(w =>
+          w.kind === kind && w.options.join() === ids.join() && w.claims.includes(detail)));
+      }
+    }
+  }
+  if (plan.valid) for (const id of ids) history.push(...interventionDrugs(model.options.find(o => o.id === id)!.intervention));
+}
+
+export function runVignetteEval(): VignetteResult[] {
+  const g = argumentGraph();
+  return (Object.keys(vignetteCategories) as Category[]).flatMap(category =>
+    vignetteCategories[category].map(([id, question, ...episodes]) => {
+      const checks: Check[] = [];
+      const history: string[] = [];
+      for (const episode of episodes) {
+        const model = decisionModels.find(m => m.id === episode.model);
+        if (!model) throw new Error(`Missing model ${episode.model}`);
+        const record = (prefix: string): CheckFn => (label, expected, actual, gap) => {
+          const passed = expected === actual;
+          checks.push({ label: prefix + label, expected: String(expected), actual: String(actual), passed, gap: passed ? undefined : gap });
+        };
+        episode.visits.forEach((visit, i) => checkVisit(g, model, visit, `${id}/${i + 1}`, record(`${model.id} #${i + 1} `)));
+        history.push(...episode.prior ?? []);
+        checkPlan(g, model, episode, history, record(model.id + " "));
+      }
+      return { category, id, question, models: episodes.map(e => e.model), checks, passed: checks.every(c => c.passed) };
+    }));
+}

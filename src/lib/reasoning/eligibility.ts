@@ -1,0 +1,395 @@
+/** Only pass validated branches and the small parent map needed by this decision. */
+type SituationLite = {
+  readonly cancer: string;
+  readonly [key: string]: string | readonly string[] | undefined;
+};
+
+type SubtypeBranch = {
+  readonly cancer: string;
+  readonly chlSetting?: string | readonly string[];
+  readonly netGrade?: string | readonly string[];
+  readonly allAge?: string | readonly string[];
+  readonly allLineage?: string | readonly string[];
+  readonly allPhStatus?: string | readonly string[];
+};
+
+function disjointValues(values: string | readonly string[] | undefined, allowed: readonly string[]): boolean {
+  if (!values) return false;
+  return typeof values === "string" ? !allowed.includes(values) : !values.some(v => allowed.includes(v));
+}
+
+/**
+ * Parent links describe the disease family. A more specific diagnosis can contradict a treatment branch even if its
+ * stage or numerical grade fits. Kept dependency-free here so the browser eligibility bundle stays isolated.
+ */
+export function excludesSubtype(branch: SubtypeBranch, cancer: string, parents?: ReadonlyMap<string, string>): boolean {
+  // Bowen's disease is in situ, even if a conflicting invasive treatment setting is supplied.
+  if (branch.cancer === "cutaneous-scc" && (branch as SituationLite).csccSetting && cancer === "bowens-disease") return true;
+  if (branch.cancer === "gist") {
+    const { gistGenotype, gistSetting } = branch as SituationLite;
+    if (cancer === "gist-pdgfra-d842v") return disjointValues(gistGenotype, ["pdgfra-d842v"]);
+    if (cancer === "gist-kit-exon-11") return disjointValues(gistGenotype, ["kit-exon-11"]);
+    // Resistance implies prior imatinib, but does not identify the primary mutation.
+    if (cancer === "gist-imatinib-resistant") {
+      return disjointValues(gistSetting, ["after-imatinib", "after-imatinib-sunitinib", "after-imatinib-sunitinib-regorafenib"]);
+    }
+  }
+  if (branch.cancer === "all-leukemia") {
+    if (cancer === "all-infant") return disjointValues(branch.allAge, ["under-1"]);
+    if (cancer === "all-paediatric-standard-risk") {
+      return disjointValues(branch.allAge, ["1-to-2", "3-to-17"]) || disjointValues(branch.allLineage, ["b-cell"]);
+    }
+    if (cancer === "all-paediatric-ph-positive") {
+      return disjointValues(branch.allAge, ["under-1", "1-to-2", "3-to-17"]) || disjointValues(branch.allPhStatus, ["ph-positive"]);
+    }
+  }
+  const excluded = branch.cancer === "hodgkin-lymphoma" && branch.chlSetting
+    ? "nodular-lymphocyte-predominant-hodgkin-lymphoma"
+    : branch.cancer === "neuroendocrine" && branch.netGrade && !branch.netGrade.includes("poorly-differentiated")
+      ? "extrapulmonary-nec"
+      : undefined;
+  if (!excluded || cancer === branch.cancer) return false;
+  const seen = new Set<string>();
+  for (let id: string | undefined = cancer; id && !seen.has(id); id = parents?.get(id)) {
+    if (id === excluded) return true;
+    seen.add(id);
+  }
+  return false;
+}
+
+type EligibilityLite = {
+  eligibility: "applies" | "ineligible" | "undetermined";
+  missingDimensions: string[];
+};
+
+// The union of open branches must follow schema order, even for differently ordered
+// projections. Mirror only the names here. A parity test guards the ordering.
+const dimensions = [
+  "receptorStatus", "clinicalStage", "phase", "pathologicResponse", "neoadjuvantImmunotherapy",
+  "neoadjuvantPlatinum", "neoadjuvantAnthracyclineTaxane", "germlineBrca", "intrinsicSubtype",
+  "residualNodes", "ctdna", "adjuvantImmunotherapy", "disease",
+  "hormoneReceptor", "neoadjuvantHer2Therapy", "adjuvantHer2Therapy", "driverAlteration", "pdl1TumourCells",
+  "nsclcCrt", "lungStage", "stagingEdition", "adjuvantChemotherapy", "axillaryNodes", "ki67",
+  "histologicGrade", "primarySite", "stageIIIRiskGroup", "stageIIRisk", "mismatchRepair",
+  "primarySide", "rasStatus", "brafStatus", "her2Status", "priorCrcLines", "crcMountaineerPrior", "crcRaiseProgression", "crcTripletFitness",
+  "priorRafMekEgfr", "priorKrasG12c", "crcChemoRefractory", "crcSalvage",
+  "rectalRapidoRisk", "rectalProdige23", "rectalProspect", "rectalResponse", "rectalStageIIIPreop",
+  "ageBand", "baselineNodalStatus", "postNeoadjuvantClinicalNodes", "postNeoadjuvantPathNodes",
+  "axillaryStagingMethod", "breastB51Criteria", "breastSupremoRisk",
+  "breastProcedure", "mastectomyType", "tumourToNippleDistance", "nippleMargin",
+  "breastFocality", "contralateralRisk", "conservationWithRt", "axillaryFinding", "breastRtOmission",
+  "postMastectomyRisk", "wholeBreastRtWithSystemic", "breastRtField", "breastRtSchedule",
+  "breastReconstruction", "concurrentSystemicRt", "bccRisk", "bccSubtype", "bccPresentation",
+  "bccSite", "bccExcision", "prostateCpg", "radicalTreatment", "resectability",
+  "performanceStatus", "treatmentFitness", "obstructiveJaundice", "polypSizeBand", "polypRiskFactors",
+  "polypGrowth", "polypSymptoms", "polypSurgery", "hrdStatus", "tumourBrca",
+  "platinumResponse", "firstLineBevacizumab", "ovarianGrade", "ovarianSurgery", "gallbladderT",
+  "cysticDuctMargin", "gallbladderOperation", "gallbladderInvasion", "esr1Mutation", "pi3kAktPten",
+  "her2LowStatus", "gallbladderSpill", "pdl1Cps", "checkpointEligibility", "her2Expression",
+  "nsclcHistology", "mgmtMethylation", "gbmAgeGroup", "gbmSetting", "cnsMetastasisStatus",
+  "prostateDiseaseState", "metastaticVolume", "mhspcPresentation", "latitudeRisk", "priorArpi",
+  "priorTaxane", "arpiProgression", "psmaPet", "hrrAlteration",
+  "platinumFitness", "urothelialPathology", "urothelialNac", "urothelialMargins",
+  "adjuvantCisplatin", "javelinPdL1", "urothelialFirstLine", "brafV600",
+  "melanomaNodalPresentation", "melanomaPrimary", "imdcRisk", "rccHistology",
+  "dlbclLine", "dlbclIpi", "dlbclRelapseTiming", "transplantEligibility", "dlbclCellOfOrigin", "priorCarT",
+  "myelomaSetting", "myelomaTransplant", "myelomaAge", "myelomaFrailty", "priorMyelomaLines",
+  "lenalidomideRefractory", "myelomaExposure", "lastRegimenRefractory", "priorBcma",
+  "gastricHer2", "gastricCps", "cldn182",
+  "hccSetting", "childPugh", "hccVarices", "hccGiBleeding",
+  "menopausalStatus", "fertilityGoal", "endometrialHistory", "cervicalCps", "cervicalFigo2014", "cervicalFigo2008",
+  "surveillanceContext",
+  "biliaryProgression", "priorBiliaryLines", "idh1Mutation", "fgfr2Alteration",
+  "biliaryHer2", "priorIdhInhibitor", "priorSelectiveFgfrInhibitor", "priorHer2Targeted",
+  "renalFunction", "cardiacFunction", "baselineNeuropathy", "priorIld", "specimenSource", "pdl1Assay",
+  "hepaticFunction", "varicesBleedingRisk", "dpydStatus", "ugt1a1Genotype", "baselineQtc", "hbvStatus", "immuneHistory", "cyp3a4Comedication",
+  "hnsccCps", "hnsccPlatinumStatus", "hnsccPathway", "hnsccCisplatinFitness", "hnsccSmokingRisk",
+  "oesophagealHistology", "oesophagealPretreatment", "oesophagealMargins", "oesophagealPathology", "oesophagealCps", "oesophagealTap",
+  "cllLine", "cllFitness", "cllTp53Status", "cllIghvStatus", "cllPriorTargeted",
+  "amlSetting", "amlOrigin", "flt3Status", "kmt2aNpm1Status", "amlTransplantCandidate",
+  "sclcTreatmentPoint", "sclcPriorLines",
+  "folateReceptorAlpha", "ovarianHer2", "priorParpInhibitor", "priorBevacizumab",
+  "flSetting", "flRituximab", "flPriorChemoimmunotherapy", "mclLine", "mclFrontlineGroup", "mclPriorTargeted",
+  "chlSetting", "chlAge", "chlPetAfterAbvd", "chlPriorCheckpoint", "chlPriorBv",
+  "thyroidHistology", "thyroidSurgery", "dtcPathT", "dtcNodes", "raiRefractory", "thyroidPriorTki", "mtcRetStatus", "thyroidDiseaseCourse",
+  "netSetting", "netPrimary", "netGrade", "netKi67", "netSstr", "netFunctional", "netPriorOctreotide", "netCabinetPrior", "netPriorPrrt",
+  "mesoSetting", "mesoHistology", "mesoSurgicalFitness", "mesoBevacizumab", "mesoCheckpointHistory",
+  "allSetting", "allLineage", "allPhStatus", "allMrd", "allAge",
+  "cyp2d6Comedication", "pregnancyStatus", "primaryReceptorStatus", "metastaticReceptorStatus",
+  "gistGenotype", "gistSetting", "gistResistance",
+  "cmlSetting", "cmlMutation", "cmlTfrHistory", "cmlMonitoring",
+  "stsHistology", "stsSetting", "stsHla", "stsMageA4", "stsPriorBackbone", "stsAngiogenesisInhibitor",
+  "mfRisk", "mfPlatelets", "mfAnaemia", "mfPriorJak", "pvRisk", "pvHydroxyurea", "pvSpleen", "pvPhlebotomy",
+  "csccSetting", "mccSetting", "mccPriorSystemic",
+  "npcSetting", "npcRiskGroup", "npcPriorSystemic", "npcPriorPd1",
+  "analExtent", "analPriorPd1", "analHsilPopulation",
+  "tgctSetting", "tgctLvi", "tgctNodeSize", "tgctIgcccg", "tgctMarkerDecline", "tgctBleomycin", "tgctFirstLineResponse",
+];
+
+/** Exhaustive quantity dimensions whose full-domain restriction equals leaving the dimension open. */
+const EXHAUSTIVE_DOMAIN_SIZE: Record<string, number> = {
+  axillaryNodes: 3,
+  ageBand: 2,
+  polypSizeBand: 3,
+  gbmAgeGroup: 2,
+};
+
+function hasAncestor(id: string, ancestor: string, parents?: ReadonlyMap<string, string>) {
+  const seen = new Set([id]);
+  for (let p = parents?.get(id); p && !seen.has(p); p = parents?.get(p)) {
+    if (p === ancestor) return true;
+    seen.add(p);
+  }
+  return false;
+}
+
+/** Mirror normalizeSituation from situation.ts without pulling schema libraries into client bundles. */
+function normalizeLite(s: SituationLite, parents?: ReadonlyMap<string, string>): Record<string, readonly string[] | undefined> {
+  const out: Record<string, readonly string[] | undefined> = {};
+  for (const d of dimensions) {
+    const v = s[d];
+    if (!Array.isArray(v)) continue;
+    if (EXHAUSTIVE_DOMAIN_SIZE[d] && v.length >= EXHAUSTIVE_DOMAIN_SIZE[d]) continue;
+    out[d] = v;
+  }
+  // Pancreatic metastatic resectability <-> AJCC stage IV (mirrors situation.ts DIMENSION_IMPLICATIONS + contrapositives).
+  if (s.cancer === "pancreatic" || hasAncestor(s.cancer, "pancreatic", parents)) {
+    const steps: { from: "resectability" | "clinicalStage"; within: readonly string[]; to: "resectability" | "clinicalStage"; values: readonly string[] }[] = [
+      { from: "resectability", within: ["metastatic"], to: "clinicalStage", values: ["IV"] },
+      { from: "clinicalStage", within: ["I", "II", "III"], to: "resectability", values: ["resectable", "borderline", "locally-advanced"] },
+      { from: "clinicalStage", within: ["IV"], to: "resectability", values: ["metastatic"] },
+      { from: "resectability", within: ["resectable", "borderline", "locally-advanced"], to: "clinicalStage", values: ["I", "II", "III"] },
+    ];
+    for (let changed = true; changed;) {
+      changed = false;
+      for (const step of steps) {
+        const from = out[step.from];
+        if (!from || !from.every(v => step.within.includes(v))) continue;
+        const cur = out[step.to];
+        const next = (cur ?? IMPLICATION_DOMAINS[step.to]).filter(v => step.values.includes(v));
+        if (!next.length || (cur && next.length === cur.length)) continue;
+        out[step.to] = next;
+        changed = true;
+      }
+    }
+  }
+  return out;
+}
+
+/**
+ * Mirror eligibilityOf. Each branch is a conjunction. One complete branch settles the union. A patient stated at a
+ * parent cancer is undetermined, turning on `cancer`, for a branch written on one of its subtypes that nothing else the
+ * patient states rules out.
+ */
+export function evaluateEligibilityLite(
+  optionBranches: readonly SituationLite[],
+  patient: SituationLite,
+  cancerParents?: ReadonlyMap<string, string>,
+): EligibilityLite {
+  const own = sameCancerEligibilityLite(optionBranches, patient, cancerParents);
+  if (own.eligibility === "applies") return own;
+  const subtypes = [...new Set(optionBranches.map(b => b.cancer))].filter(c => c !== patient.cancer && hasAncestor(c, patient.cancer, cancerParents));
+  const narrowed = subtypes.map(cancer => sameCancerEligibilityLite(optionBranches, { ...patient, cancer }, cancerParents)).filter(r => r.eligibility !== "ineligible");
+  if (!narrowed.length) return own;
+  const open = new Set([...own.missingDimensions, ...narrowed.flatMap(r => r.missingDimensions)]);
+  return { eligibility: "undetermined", missingDimensions: ["cancer", ...dimensions.filter(d => open.has(d))] };
+}
+
+function sameCancerEligibilityLite(
+  optionBranches: readonly SituationLite[],
+  patient: SituationLite,
+  cancerParents?: ReadonlyMap<string, string>,
+): EligibilityLite {
+  const openSets: string[][] = [];
+  const raw = branchEligibilityLite(optionBranches, patient, cancerParents, openSets);
+  if (raw.missingDimensions.length < 2) return raw;
+  // Mirror minimalMissingDimensions: the same candidates, so the shared algorithm keeps the same dimensions.
+  const normPatient = normalizeLite(patient, cancerParents);
+  const candidates = (d: string): readonly string[] => {
+    const own = normPatient[d];
+    if (own) return own;
+    if (IMPLICATION_DOMAINS[d]) return IMPLICATION_DOMAINS[d];
+    const values = new Set<string>();
+    for (const b of optionBranches) {
+      const written = b[d];
+      if (Array.isArray(written)) for (const v of written) values.add(v);
+      for (const v of normalizeLite(b, cancerParents)[d] ?? []) values.add(v);
+    }
+    return [...values, OTHER_VALUE];
+  };
+  const kept = minimizeMissing({
+    missing: raw.missingDimensions,
+    candidates,
+    decide: fill => branchEligibilityLite(optionBranches, { ...patient, ...Object.fromEntries(Object.entries(fill).map(([k, v]) => [k, [v]])) }, cancerParents).eligibility,
+    necessaryByStructure: d => openSets.every(o => o.includes(d)),
+  });
+  return { eligibility: raw.eligibility, missingDimensions: dimensions.filter(d => kept.includes(d)) };
+}
+
+/** Every value of the dimensions situation.ts's declared implications read or write (`DIMENSION_IMPLICATIONS`). */
+const IMPLICATION_DOMAINS: Record<string, readonly string[]> = {
+  resectability: ["resectable", "borderline", "locally-advanced", "metastatic"],
+  clinicalStage: ["I", "II", "III", "IV"],
+};
+
+function branchEligibilityLite(
+  optionBranches: readonly SituationLite[],
+  patient: SituationLite,
+  cancerParents: ReadonlyMap<string, string> | undefined,
+  openSets?: string[][],
+): EligibilityLite {
+  const missing = new Set<string>();
+  let undetermined = false;
+  const normPatient = normalizeLite(patient, cancerParents);
+  branch: for (const rule of optionBranches) {
+    if (patient.cancer !== rule.cancer && (hasAncestor(rule.cancer, patient.cancer, cancerParents)
+      || !hasAncestor(patient.cancer, rule.cancer, cancerParents))) continue;
+    if (excludesSubtype(rule, patient.cancer, cancerParents)) continue;
+
+    const implied = normalizeLite(rule, cancerParents);
+    const open: string[] = [];
+    for (const d of dimensions) {
+      const allowed = implied[d];
+      if (!allowed) continue;
+      const known = normPatient[d];
+      if (!known) {
+        open.push(d);
+        continue;
+      }
+      if (!known.some(v => allowed.includes(v))) continue branch;
+      if (!known.every(v => allowed.includes(v))) open.push(d);
+    }
+    if (open.length === 0) return { eligibility: "applies", missingDimensions: [] };
+    undetermined = true;
+    openSets?.push(open);
+    const written = open.filter(d => Array.isArray(rule[d]));
+    for (const d of (written.length ? written : open)) missing.add(d);
+  }
+  return undetermined
+    ? { eligibility: "undetermined", missingDimensions: dimensions.filter(d => missing.has(d)) }
+    : { eligibility: "ineligible", missingDimensions: [] };
+}
+
+/** Build once per aid. Each key encodes a complete answer tuple in input order.
+ * The browser needs only the ordered card ids for each key. */
+export function compileLookupTable<Key extends string>(
+  answerKeys: readonly Key[],
+  decideFn: (key: Key) => readonly string[],
+): Record<string, string[]> {
+  const table: Record<string, string[]> = Object.create(null);
+  for (const key of answerKeys) {
+    if (Object.hasOwn(table, key)) throw new Error("Duplicate answer key: " + key);
+    table[key] = [...decideFn(key)];
+  }
+  return table;
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+/**
+ * THE SMALLEST SET OF TESTS THAT DECIDES AN OPTION.
+ *
+ * An undetermined option names the dimensions whose values would decide it. Naming every dimension an open branch
+ * leaves open is complete, but not always necessary. Metastatic triple-negative SG is eligible at PD-L1 CPS below 10 OR
+ * when a checkpoint inhibitor is ruled out, in first line. For a CPS-below-10 patient whose line is not recorded, both
+ * branches are open, and the old answer named the line and checkpoint eligibility. The line alone decides it: first
+ * line, the CPS branch applies; later line, both branches are contradicted. A tumour board told to establish checkpoint
+ * eligibility is sent for an answer that cannot change anything.
+ *
+ * `minimizeMissing` keeps a named dimension only when the others cannot decide without it: with every combination of
+ * single values for the other named dimensions, at least one still leaves the option undetermined. It removes
+ * dimensions greedily in the order given. The result is complete (filling it always decides) and 1-minimal (dropping
+ * any one of it leaves a filling that does not decide), given that learning more never reverses a decided answer,
+ * which the refinement probe checks. Several minimal sets can exist; the order given (schema order) picks one.
+ *
+ * It lives in this dependency-free file so that the browser mirror and the engine (`decision.ts`, which imports it from
+ * here) share the one algorithm and agree exactly. Each supplies its own evaluator and candidate values.
+ */
+
+export type Tri = "applies" | "ineligible" | "undetermined";
+
+/**
+ * A value no branch names. It stands for every value of a dimension that no branch of the option lists, which all
+ * behave alike against those branches. Where the branches list every value of a dimension, it stands for a patient
+ * the dimension cannot classify (a failed assay), which the engine also treats as possible.
+ */
+export const OTHER_VALUE = "\u0000other";
+
+/** Above this many combinations a check is not run and the dimension is kept: naming one test too many is the safe error. */
+export const MINIMIZE_CAP = 256;
+
+export type MinimizeInput = {
+  /** The named dimensions, in the order removal is tried. */
+  missing: readonly string[];
+  /** Single values a dimension can be filled with: the patient's own listed values, or one per class of branch values. */
+  candidates: (dimension: string) => readonly string[];
+  /** Eligibility with these dimensions filled, one value each, and everything else as the patient has it. */
+  decide: (fill: Readonly<Record<string, string>>) => Tri;
+  /**
+   * True when every undetermined branch leaves this dimension open. Then the dimension is necessary without search:
+   * fill the others so that one such branch holds on them, and it is still open on this one, and no branch applies.
+   */
+  necessaryByStructure?: (dimension: string) => boolean;
+  cap?: number;
+};
+
+/** Whether filling `dims` with single values always decides. False when the product of candidates exceeds the cap. */
+function decidesAlways(dims: readonly string[], input: MinimizeInput, candidates: (d: string) => readonly string[]): boolean {
+  const cap = input.cap ?? MINIMIZE_CAP;
+  const lists: (readonly string[])[] = [];
+  let size = 1;
+  for (const d of dims) {
+    const l = candidates(d);
+    size *= Math.max(1, l.length);
+    if (size > cap) return false;
+    lists.push(l);
+  }
+  const fill: Record<string, string> = {};
+  const walk = (i: number): boolean => {
+    if (i === dims.length) return input.decide(fill) !== "undetermined";
+    for (const v of lists[i]) {
+      fill[dims[i]] = v;
+      if (!walk(i + 1)) return false;
+    }
+    delete fill[dims[i]];
+    return true;
+  };
+  return walk(0);
+}
+
+export function minimizeMissing(input: MinimizeInput): string[] {
+  let kept = [...input.missing];
+  if (kept.length < 2) return kept;
+  const memo = new Map<string, readonly string[]>();
+  const candidates = (d: string) => memo.get(d) ?? memo.set(d, input.candidates(d)).get(d)!;
+  for (const d of input.missing) {
+    if (kept.length < 2) break;
+    if (input.necessaryByStructure?.(d)) continue;
+    const rest = kept.filter(x => x !== d);
+    if (decidesAlways(rest, input, candidates)) kept = rest;
+  }
+  return kept;
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+
+/**
+ * Mirror of `readDimensions` and `unreadFactsFor` in patient-safety.ts, for the browser: the dimensions a patient
+ * states that no option branch and not the model's own situation restricts, once declared implications are applied
+ * (a pancreatic stage is read by a model that reads resectability). A full-domain restriction of an exhaustive dimension
+ * states nothing and is not reported. In schema order.
+ */
+export function unreadDimensionsLite(
+  optionBranches: readonly (readonly SituationLite[])[],
+  modelSituation: SituationLite | undefined,
+  patient: SituationLite,
+  cancerParents?: ReadonlyMap<string, string>,
+): string[] {
+  const read = new Set<string>();
+  for (const s of [...(modelSituation ? [modelSituation] : []), ...optionBranches.flat()]) {
+    const n = normalizeLite(s, cancerParents);
+    for (const d of dimensions) if (n[d]) read.add(d);
+  }
+  const stated = normalizeLite(patient, cancerParents);
+  return dimensions.filter(d => Array.isArray(patient[d]) && (patient[d] as readonly string[]).length > 0 && stated[d] && !read.has(d));
+}

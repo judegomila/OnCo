@@ -1,0 +1,129 @@
+import metastaticTnbc from "./paper-results-metastatic-tnbc-2026-12.json";
+import incidentalGallbladder from "./paper-results-incidental-gallbladder-2026-12.json";
+import metastaticProstate from "./paper-results-metastatic-prostate-2026-12.json";
+import rccTreatment from "./paper-results-rcc-2026-12.json";
+import { z } from "zod";
+import { PaperResultSchema, type PaperResult } from "@/lib/paper-result";
+import reviewed from "./paper-results.json";
+import metastaticNsclc from "./paper-results-metastatic-nsclc-2026-12.json";
+import lung from "./paper-results-lung.json";
+import ovarianMaintenance from "./paper-results-ovarian-maintenance-2026-12.json";
+import { ovarian } from "./reasoning/ovarian-recurrent/legacy";
+import ovarianRecurrent from "./paper-results-ovarian-recurrent-2026-12.json";
+import prostate from "./prostate-paper-results.json";
+import { colorectal } from "./reasoning/metastatic-colorectal/legacy";
+import metastaticColorectal from "./paper-results-metastatic-colorectal-2026-12.json";
+import tnbcResidual from "./paper-results-tnbc-residual-2026-12.json";
+import metastaticHer2 from "./paper-results-metastatic-her2-2026-12.json";
+import her2Residual from "./paper-results-her2-residual-2026-12.json";
+import nsclcResected from "./paper-results-nsclc-resected-2026-12.json";
+import metastaticHrpos from "./paper-results-metastatic-hrpos-2026-12.json";
+import hrPositiveCdk46 from "./paper-results-hr-positive-cdk46-2026-12.json";
+import breastAxillaRt from "./paper-results-breast-axilla-rt-2026-12.json";
+import breastSurgery from "./paper-results-breast-surgery-2026-12.json";
+import bccTreatment from "./paper-results-bcc-treatment-2026-12.json";
+import prostateLocalised from "./paper-results-prostate-localised-2026-12.json";
+import pancreaticFirst from "./paper-results-pancreatic-first-2026-12.json";
+import gallbladderPolyp from "./paper-results-gallbladder-polyp-2026-12.json";
+import rectalNeoadjuvant from "./paper-results-rectal-neoadjuvant-2026-12.json";
+import glioblastoma from "./paper-results-glioblastoma-2026-12.json";
+import colonAdjuvant from "./paper-results-colon-adjuvant-2026-12.json";
+import melanomaIo from "./paper-results-melanoma-io-2026-12.json";
+import dlbcl from "./paper-results-dlbcl-2026-12.json";
+import gynae from "./paper-results-gynae-endometrial-cervical.json";
+import biliaryTract from "./paper-results-biliary-tract.json";
+import urothelialTreatment from "./paper-results-urothelial-2026-12.json";
+import gastricGej from "./paper-results-gastric-gej.json";
+import myelomaTreatment from "./paper-results-myeloma-2026-12.json";
+import hccTreatment from "./paper-results-hcc.json";
+import ingestionBackfill from "./paper-results-backfill-2026-12.json";
+import ingestionBackfillWave8 from "./paper-results-backfill-wave8-2026-12.json";
+import wave9hBackfill from "./paper-results-backfill-wave9-gi-gu-2026-12.json";
+import mastectomyType from "./paper-results-mastectomy-type-2026-12.json";
+import breastRadiotherapy from "./paper-results-breast-radiotherapy-2026-12.json";
+import breastSurvivorship from "./paper-results-breast-survivorship-2026-12.json";
+import tnbcPerioperative from "./paper-results-tnbc-perioperative-2026-12.json";
+import ingestionBackfillWave9HemeGynae from "./paper-results-backfill-wave9-heme-gynae-2026-12.json";
+import hnscc from "./paper-results-hnscc.json";
+import oesophageal from "./paper-results-oesophageal-2026-12.json";
+import wave10hBreastResults from "./paper-results-backfill-wave10-breast-2026-12.json";
+import wave11c from "./paper-results-wave11c-2026-12.json";
+import wave11iBreastResults from "./paper-results-backfill-wave11-breast-2026-12.json";
+import sclc from "./paper-results-sclc-2026-12.json";
+import indolentMantleLymphoma from "./paper-results-indolent-mantle-lymphoma-2026-12.json";
+import hodgkinLymphoma from "./paper-results-hodgkin-lymphoma-2026-12.json";
+import thyroidTreatment from "./paper-results-thyroid-treatment-2026-12.json";
+import neuroendocrineTreatment from "./paper-results-neuroendocrine-treatment-2026-12.json";
+import pleuralMesothelioma from "./paper-results-pleural-mesothelioma-2026-12.json";
+import cll from "./paper-results-cll-2026-12.json";
+import stageThree from "./paper-results-nsclc-stage3-2026-12.json";
+import { bindLegacyResults } from "./reasoning/nsclc-stage3/inputs";
+import wave13b from "./paper-results-wave13b-2026-12.json";
+import amlMds from "./paper-results-aml-mds-2026-12.json";
+import allTreatment from "./paper-results-all-treatment-2026-12.json";
+import gistTreatment from "./paper-results-gist-treatment-2026-12.json";
+import mpnTreatment from "./paper-results-mpn-treatment-2026-12.json";
+import cmlTreatment from "./paper-results-cml-treatment-2026-12.json";
+import softTissueSarcoma from "./paper-results-soft-tissue-sarcoma-2026-12.json";
+import cutaneousSccMerkel from "./paper-results-cutaneous-scc-merkel-2026-12.json";
+import nasopharyngealCarcinoma from "./paper-results-nasopharyngeal-carcinoma-2026-12.json";
+import analScc from "./paper-results-anal-scc-2026-12.json";
+import testicularGct from "./paper-results-testicular-gct-2026-12.json";
+
+/**
+ * PubMed-keyed results read from each article. Each result carries the verbatim sentence it came from,
+ * and every number in it must appear in that sentence (src/lib/paper-result.test.ts).
+ * Later batches keep their own files; when two slices extract distinct results from a shared foundational paper
+ * (e.g. a pan-subtype pooled cohort), their arrays are merged here while duplicate result ids remain forbidden.
+ */
+const batches: Record<string, unknown[]>[] = [dlbcl, reviewed, lung, metastaticNsclc, ovarian, ovarianMaintenance, prostate, colorectal, tnbcResidual, tnbcPerioperative, metastaticTnbc, her2Residual, metastaticHer2, nsclcResected, hrPositiveCdk46, metastaticHrpos, colonAdjuvant, breastSurgery, breastAxillaRt, breastRadiotherapy, breastSurvivorship, bccTreatment, prostateLocalised, metastaticProstate, pancreaticFirst, gallbladderPolyp, rectalNeoadjuvant, incidentalGallbladder, glioblastoma, melanomaIo, rccTreatment, gynae, biliaryTract, urothelialTreatment, myelomaTreatment, gastricGej, hccTreatment, mastectomyType, ingestionBackfill, ingestionBackfillWave8, ingestionBackfillWave9HemeGynae, hnscc, wave10hBreastResults, wave11iBreastResults, oesophageal, cll, wave11c, metastaticColorectal, amlMds, sclc, stageThree, ovarianRecurrent, indolentMantleLymphoma, wave13b, hodgkinLymphoma, thyroidTreatment, neuroendocrineTreatment, pleuralMesothelioma, allTreatment, gistTreatment, mpnTreatment, softTissueSarcoma, cutaneousSccMerkel, cmlTreatment, nasopharyngealCarcinoma, analScc, testicularGct];
+const byPmid: Record<string, unknown[]> = {};
+for (const batch of batches) {
+  for (const [pmid, results] of Object.entries(batch)) {
+    byPmid[pmid] = byPmid[pmid] ? [...byPmid[pmid], ...results] : [...results];
+  }
+}
+
+// Where Wave 9H cites an already extracted result, attach graph metadata to that row. The full-text
+// extraction retains its source and any extra detail that an abstract does not carry.
+const wave9hLegacyRows: Readonly<Record<string, { index: number; startsWith: string }>> = {
+  "wave9h-pacific-os-hr": { index: 0, startsWith: "Updated OS was consistent" },
+  "wave9h-pacific-os-median": { index: 1, startsWith: "Median OS was 47.5" },
+  "wave9h-pacific-os-5y": { index: 2, startsWith: "Estimated 5-year rates" },
+  "wave9h-pacific-pfs-hr": { index: 3, startsWith: "Updated PFS was consistent" },
+  "wave9h-pacific-pfs-median": { index: 4, startsWith: "Median PFS was 16.9" },
+  "wave9h-pacific-pfs-5y": { index: 5, startsWith: "Estimated 5-year rates" },
+  "wave9h-stellar-dfs-3y": { index: 0, startsWith: "Three-year DFS was" },
+  "wave9h-stellar-dfs-hr": { index: 1, startsWith: "The HR for DFS between the two groups" },
+  "wave9h-stellar-os-3y": { index: 2, startsWith: "Three-year OS was" },
+  "wave9h-stellar-acute-grade3": { index: 8, startsWith: "The prevalence of acute grade III-V toxicities" },
+  "wave9h-splash-rpfs-median": { index: 21, startsWith: "The median (95% CI) rPFS was" },
+  "wave9h-splash-psa50": { index: 23, startsWith: "A PSA decline of ≥50%" },
+  "wave9h-splash-orr": { index: 24, startsWith: "Ten participants had evaluable disease" },
+};
+for (const [pmid, results] of Object.entries(wave9hBackfill)) {
+  const merged = (byPmid[pmid] ??= []);
+  for (const result of results) {
+    const match = wave9hLegacyRows[result.id];
+    if (!match) {
+      merged.push(result);
+      continue;
+    }
+    const existing = PaperResultSchema.parse(merged[match.index]);
+    if (existing.kind !== result.kind || !("endpoint" in existing) || existing.endpoint !== result.endpoint
+        || !existing.source.text.startsWith(match.startsWith) || existing.id) {
+      throw new Error(`Wave 9H could not match legacy result ${pmid} for ${result.id}`);
+    }
+    merged[match.index] = {
+      ...existing,
+      id: result.id,
+      cohort: result.cohort,
+      ...("timeOrigin" in result && { timeOrigin: result.timeOrigin }),
+      ...("supersedes" in result && { supersedes: result.supersedes }),
+    };
+  }
+}
+
+bindLegacyResults(byPmid);
+
+export const paperResults: Record<string, PaperResult[]> = z.record(z.string().regex(/^\d+$/), z.array(PaperResultSchema).min(1)).parse(byPmid);

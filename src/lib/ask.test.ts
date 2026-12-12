@@ -1,12 +1,14 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import MiniSearch from "minisearch";
 import { abbreviationOf, answerText, composeAnswer, NAMED_CONCEPT_KINDS, NAMED_CONCEPT_MIN, namedAbbreviations, namedConcepts, namedDrugs, namedLookup, recordFromEntity, retrieveIds, sentences, specificConceptName, type AskRecord } from "./ask";
 import { benchmark, scoreAnswer } from "@/data/benchmark";
 import { askEval, askEvalNew, scoreAskEval } from "@/data/ask-eval";
+import { EVIDENCE_PAPER_FILES, isEvidencePaper } from "./evidence-papers";
 import { graph } from "./graph";
 import { routeFor } from "./kinds";
 import { searchDocs, type SearchDoc } from "./search-index";
-import { SEARCH_INDEX_OPTIONS } from "./search-rank";
+import { recordWeight, SEARCH_INDEX_OPTIONS } from "./search-rank";
 import { askLexical } from "./search-client";
 import { buildSemanticIndex, semanticSearch } from "./semantic";
 import { semanticDocs } from "./semantic-docs";
@@ -705,6 +707,15 @@ describe("Ask OnCo end to end", () => {
     // 0.3903), and breaking fused ties towards one list (450 questions change, rubric 0.6870). The osimertinib loss
     // has no fix that is not a rule for one question, so it stands. The floor is unchanged and 0.0004 below.
     { date: "2026-11-30", recall: 0.4297, note: "DIPG deep dive (0.4272 alone) plus a technology named by its abbreviation in capitals placed with the named technologies; extractive rubric 0.6970" },
+    // 12 December 2026, on f4b8cd1de: 0.4194 and 0.6865, under the floor. Registering the three papers files the
+    // registry had missed (ALL, GIST, pleural mesothelioma) changed no question. pipe-90 ("What happened to
+    // tazemetostat in 2026?") had lost its one expected record, EZH2: the medicine was placed first as the question
+    // names it, and its trial, test and cancer records filled the other five places. Fixed in the ranking (ask.ts
+    // namedTarget): when the question names exactly one medicine whose record types exactly one target, and the
+    // concept search already holds that target in its twelve, the target follows the named records. The target
+    // travels on the medicine's search document (search-index.ts), so nothing in the browser imports the graph.
+    // Measured with scripts/ask-recall.ts: pipe-90 gains and no other benchmark question changes; rubric unchanged.
+    { date: "2026-12-12", recall: 0.4294, note: "three missing papers files registered (no change) plus a named medicine's one typed target placed after the named records; extractive rubric 0.6865" },
   ];
   /** Floors set since the ratchet began, in order. Each entry must be at least the one before it. */
   const EXTRACTIVE_FLOORS: ReadonlyArray<{ date: string; recall: number; rubric: number; change: string }> = [
@@ -719,6 +730,16 @@ describe("Ask OnCo end to end", () => {
     // minus 0.005; the rubric floor stays where it is, below the measurement.
     { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },
   ];
+
+  it("gives every reasoning slice's evidence papers the reduced provenance weight", () => {
+    const files = readdirSync("src/data/spikes").filter((f) => f.endsWith("-papers.ts"));
+    expect(EVIDENCE_PAPER_FILES, "a *-papers.ts file is missing from src/lib/evidence-papers.ts").toBe(files.length);
+    const registry = readFileSync("src/lib/evidence-papers.ts", "utf8");
+    for (const f of files) expect(registry, f).toContain(`from "@/data/spikes/${f.slice(0, -3)}";`);
+    expect(isEvidencePaper("paper-pacific-31622733")).toBe(true);
+    const doc = searchDocs().find((d) => d.id === "paper-pacific-31622733")!;
+    expect(recordWeight(doc.kind, doc.tags)).toBe(0.5);
+  });
 
   it("only ever raises the extractive floor", () => {
     for (let i = 1; i < EXTRACTIVE_FLOORS.length; i++) {

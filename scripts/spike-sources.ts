@@ -5,11 +5,26 @@
  * the pre-merge copies of any record two spikes both define. `scripts/audit.test.ts` checks that this
  * list matches the files on disk, so a new spike cannot be missed silently.
  */
+import indolentMantleLymphomaPapers from "../src/data/spikes/indolent-mantle-lymphoma-papers";
+import hodgkinLymphomaPapers from "../src/data/spikes/hodgkin-lymphoma-papers";
+import neuroendocrineTreatmentPapers from "../src/data/spikes/neuroendocrine-treatment-papers";
+import pleuralMesotheliomaPapers from "../src/data/spikes/pleural-mesothelioma-papers";
+import allTreatmentPapers from "../src/data/spikes/all-treatment-papers";
+import gistTreatmentPapers from "../src/data/spikes/gist-treatment-papers";
+import mpnTreatmentPapers from "../src/data/spikes/mpn-treatment-papers";
+import cmlTreatmentPapers from "../src/data/spikes/cml-treatment-papers";
+import softTissueSarcomaPapers from "../src/data/spikes/soft-tissue-sarcoma-papers";
+import cutaneousSccMerkelPapers from "../src/data/spikes/cutaneous-scc-merkel-papers";
+import nasopharyngealCarcinomaPapers from "../src/data/spikes/nasopharyngeal-carcinoma-papers";
+import analSccPapers from "../src/data/spikes/anal-scc-papers";
+import testicularGctPapers from "../src/data/spikes/testicular-gct-papers";
 import type { Spike } from "../src/data/spikes";
 import nsclc from "../src/data/spikes/nsclc";
 import prostate from "../src/data/spikes/prostate";
 import pancreatic from "../src/data/spikes/pancreatic";
 import glioblastoma from "../src/data/spikes/glioblastoma";
+import redTeamIntegrityPapers from "../src/data/spikes/red-team-integrity-papers";
+import glioblastomaReasoningPapers from "../src/data/spikes/glioblastoma-reasoning-papers";
 import breastHr from "../src/data/spikes/breast-hr-positive";
 import breastHer2 from "../src/data/spikes/breast-her2-positive";
 import hcc from "../src/data/spikes/hcc";
@@ -20,6 +35,7 @@ import headAndNeck from "../src/data/spikes/head-and-neck";
 import thyroid from "../src/data/spikes/thyroid";
 import colorectal from "../src/data/spikes/colorectal";
 import colorectalCore from "../src/data/spikes/colorectal-core";
+import colorectalFulltextPapers from "../src/data/spikes/colorectal-fulltext-papers";
 import gastric from "../src/data/spikes/gastric";
 import esophageal from "../src/data/spikes/esophageal";
 import sclc from "../src/data/spikes/sclc";
@@ -41,11 +57,34 @@ import gallbladderLiving from "../src/data/spikes/gallbladder-living";
 import gallbladderMolecular from "../src/data/spikes/gallbladder-molecular";
 import gallbladderCore from "../src/data/spikes/gallbladder-core";
 import gallbladderUk from "../src/data/spikes/gallbladder-uk";
+import incidentalGallbladderPapers from "../src/data/spikes/incidental-gallbladder-papers";
+import rccReasoningPapers from "../src/data/spikes/rcc-reasoning-papers";
+import dlbclReasoningPapers from "../src/data/spikes/dlbcl-reasoning-papers";
 import gallbladderEvidence from "../src/data/spikes/gallbladder-evidence";
+import gallbladderPolypPapers from "../src/data/spikes/gallbladder-polyp-papers";
 import gallbladderTreatment from "../src/data/spikes/gallbladder-treatment";
 import gallbladderGeography from "../src/data/spikes/gallbladder-geography";
 import tnbcCore from "../src/data/spikes/tnbc-core";
 import tnbcEvidence from "../src/data/spikes/tnbc-evidence";
+import bccTreatmentPapers from "../src/data/spikes/bcc-treatment-papers";
+import ovarianMaintenancePapers from "../src/data/spikes/ovarian-maintenance-papers";
+import ovarianRecurrentPapers from "../src/data/spikes/ovarian-recurrent-papers";
+import thyroidTreatmentPapers from "../src/data/spikes/thyroid-treatment-papers";
+import metastaticHrposPapers from "../src/data/spikes/metastatic-hrpos-papers";
+import gynaePapers from "../src/data/spikes/gynae-endometrial-cervical-papers";
+import gastricGejPapers from "../src/data/spikes/gastric-gej-papers";
+import biliaryTractPapers from "../src/data/spikes/biliary-tract-papers";
+import urothelialTreatmentPapers from "../src/data/spikes/urothelial-treatment-papers";
+import breastRadiotherapyPapers from "../src/data/spikes/breast-radiotherapy-papers";
+import myelomaTreatmentPapers from "../src/data/spikes/myeloma-treatment-papers";
+import hccPapers from "../src/data/spikes/hcc-papers";
+import breastSurvivorshipPapers from "../src/data/spikes/breast-survivorship-papers";
+import ingestionBackfillWave9HemePapers from "../src/data/spikes/ingestion-backfill-wave9-heme-gynae-papers";
+import melanomaIoPapers from "../src/data/spikes/melanoma-io-papers";
+import hrPositiveCdk46Adjuvant from "../src/data/spikes/hr-positive-cdk46-adjuvant-papers";
+import tnbcFulltextPapers from "../src/data/spikes/tnbc-fulltext-papers";
+import prostateFulltextPapers from "../src/data/spikes/prostate-fulltext-papers";
+import ovarianFulltextPapers from "../src/data/spikes/ovarian-fulltext-papers";
 import pancreaticEvidence from "../src/data/spikes/pancreatic-evidence";
 import tnbcUk from "../src/data/spikes/tnbc-uk";
 import pancreaticUk from "../src/data/spikes/pancreatic-uk";
@@ -80,6 +119,9 @@ import prostateCore from "../src/data/spikes/prostate-core";
 import prostateTreatment from "../src/data/spikes/prostate-treatment";
 import prostateGlossary from "../src/data/spikes/prostate-glossary";
 import breastCore from "../src/data/spikes/breast-core";
+import mastectomyTypePapers from "../src/data/spikes/mastectomy-type-papers";
+import breastAxillaRtPapers from "../src/data/spikes/breast-axilla-rt-papers";
+import breastSurgeryPapers from "../src/data/spikes/breast-surgery-papers";
 import breastTreatment from "../src/data/spikes/breast-treatment";
 import skinTreatment from "../src/data/spikes/skin-treatment";
 import lymphomaLiving from "../src/data/spikes/lymphoma-living";
@@ -104,17 +146,61 @@ import lymphomaTreatmentTcell from "../src/data/spikes/lymphoma-treatment-tcell"
 import breastResidualSubclones from "../src/data/spikes/breast-residual-subclones";
 import rnaTests from "../src/data/spikes/rna-tests";
 import dipgTreatment from "../src/data/spikes/dipg-treatment";
+import metastaticHer2Papers from "../src/data/spikes/metastatic-her2-papers";
+import her2ResidualAdjuvantPapers from "../src/data/spikes/her2-residual-adjuvant-papers";
+import wave9hPapers from "../src/data/spikes/ingestion-backfill-wave9-gi-gu-papers";
+import hnsccPapers from "../src/data/spikes/hnscc-papers";
+import orphanLinksWave10 from "../src/data/spikes/orphan-links-wave10";
+import wave10hBreastPapers from "../src/data/spikes/ingestion-backfill-wave10-breast-papers";
+import oesophagealPapers from "../src/data/spikes/oesophageal-papers";
+import cllPapers from "../src/data/spikes/cll-papers";
+import nsclcStage3Papers from "../src/data/spikes/nsclc-stage3-papers";
+import amlMdsPapers from "../src/data/spikes/aml-mds-papers";
 
 /** File stem -> spike, so the test can compare against `readdirSync("src/data/spikes")`. */
 export const SPIKE_FILES: Record<string, Spike> = {
+  "ingestion-backfill-wave10-breast-papers": wave10hBreastPapers,
+  "ingestion-backfill-wave9-gi-gu-papers": wave9hPapers,
   "dipg-evidence": dipgEvidence,
   "dipg-molecular": dipgMolecular,
   "lymphoma-uk": lymphomaUk, "dipg-geography": dipgGeography, "dipg-wiring": dipgWiring, "lymphoma-geography": lymphomaGeography, "lymphoma-evidence-entities": lymphomaEvidenceEntities,
   "breast-residual-subclones": breastResidualSubclones, "rna-tests": rnaTests,
   "dipg-treatment": dipgTreatment,
-  nsclc, prostate, pancreatic, "pancreatic-core": pancreaticCore, "pancreatic-uk": pancreaticUk, "colorectal-uk": colorectalUk, "lung-uk": lungUk, "prostate-evidence": prostateEvidence, glioblastoma, "breast-hr-positive": breastHr, "breast-her2-positive": breastHer2, hcc, cholangiocarcinoma, neuroendocrine, melanoma, "prostate-uk": prostateUk, "breast-uk": breastUk, "skin-uk": skinUk,
-  "head-and-neck": headAndNeck, thyroid, colorectal, "colorectal-core": colorectalCore, gastric, esophageal, sclc, mesothelioma, urothelial, rcc, ovarian, endometrial, cervical, aml, "all-leukemia": allLeukemia,
-  cll, dlbcl, "multiple-myeloma": multipleMyeloma, "hodgkin-lymphoma": hodgkin, sarcoma, neuroblastoma, "gallbladder-living": gallbladderLiving, "gallbladder-molecular": gallbladderMolecular, "gallbladder-core": gallbladderCore, "gallbladder-uk": gallbladderUk, "gallbladder-evidence": gallbladderEvidence, "gallbladder-treatment": gallbladderTreatment, "gallbladder-geography": gallbladderGeography, "tnbc-core": tnbcCore, "tnbc-evidence": tnbcEvidence, "tnbc-uk": tnbcUk, "tnbc-living": tnbcLiving, "tnbc-molecular": tnbcMolecular, "tnbc-treatment": tnbcTreatment, "pancreatic-living": pancreaticLiving, "pancreatic-evidence": pancreaticEvidence, "pancreatic-treatment": pancreaticTreatment, "pancreatic-molecular": pancreaticMolecular, "colorectal-living": colorectalLiving, "colorectal-molecular": colorectalMolecular, "colorectal-evidence": colorectalEvidence, "colorectal-treatment": colorectalTreatment, "lung-core": lungCore, "lung-living": lungLiving, "lung-evidence": lungEvidence, "lung-molecular": lungMolecular, "lung-treatment": lungTreatment, "prostate-core": prostateCore, "prostate-living": prostateLiving, "prostate-treatment": prostateTreatment, "prostate-glossary": prostateGlossary, "prostate-molecular": prostateMolecular, "breast-core": breastCore, "breast-treatment": breastTreatment, "breast-living": breastLiving, "skin-living": skinLiving, "skin-core": skinCore, "skin-treatment": skinTreatment, "lymphoma-living": lymphomaLiving, "lymphoma-treatment": lymphomaTreatment, "lymphoma-treatment-bcell": lymphomaTreatmentBcell, "lymphoma-treatment-hodgkin": lymphomaTreatmentHodgkin, "lymphoma-treatment-tcell": lymphomaTreatmentTcell, "lymphoma-evidence": lymphomaEvidence, "lymphoma-molecular": lymphomaMolecular, "lymphoma-core": lymphomaCore, "lymphoma-core-bcell": lymphomaCoreBcell, "lymphoma-core-tcell": lymphomaCoreTcell, "dipg-core": dipgCore, "dipg-living": dipgLiving,
+  "metastatic-her2-papers": metastaticHer2Papers,
+  "her2-residual-adjuvant-papers": her2ResidualAdjuvantPapers,
+  "gynae-endometrial-cervical-papers": gynaePapers,
+  "gastric-gej-papers": gastricGejPapers,
+  "biliary-tract-papers": biliaryTractPapers,
+  "urothelial-treatment-papers": urothelialTreatmentPapers,
+  "breast-radiotherapy-papers": breastRadiotherapyPapers,
+  "myeloma-treatment-papers": myelomaTreatmentPapers,
+  "indolent-mantle-lymphoma-papers": indolentMantleLymphomaPapers,
+  "hodgkin-lymphoma-papers": hodgkinLymphomaPapers,
+  "thyroid-treatment-papers": thyroidTreatmentPapers,
+  "neuroendocrine-treatment-papers": neuroendocrineTreatmentPapers,
+  "pleural-mesothelioma-papers": pleuralMesotheliomaPapers,
+  "all-treatment-papers": allTreatmentPapers,
+  "gist-treatment-papers": gistTreatmentPapers,
+  "mpn-treatment-papers": mpnTreatmentPapers,
+  "cml-treatment-papers": cmlTreatmentPapers,
+  "soft-tissue-sarcoma-papers": softTissueSarcomaPapers,
+  "cutaneous-scc-merkel-papers": cutaneousSccMerkelPapers,
+  "nasopharyngeal-carcinoma-papers": nasopharyngealCarcinomaPapers,
+  "anal-scc-papers": analSccPapers,
+  "testicular-gct-papers": testicularGctPapers,
+  "hcc-papers": hccPapers,
+  "breast-survivorship-papers": breastSurvivorshipPapers,
+  "ingestion-backfill-wave9-heme-gynae-papers": ingestionBackfillWave9HemePapers,
+  "melanoma-io-papers": melanomaIoPapers,
+  nsclc, prostate, pancreatic, "pancreatic-core": pancreaticCore, "pancreatic-uk": pancreaticUk, "colorectal-uk": colorectalUk, "lung-uk": lungUk, "prostate-evidence": prostateEvidence, glioblastoma, "glioblastoma-reasoning-papers": glioblastomaReasoningPapers, "red-team-integrity-papers": redTeamIntegrityPapers, "breast-hr-positive": breastHr, "breast-her2-positive": breastHer2, hcc, cholangiocarcinoma, neuroendocrine, melanoma, "prostate-uk": prostateUk, "breast-uk": breastUk, "skin-uk": skinUk,
+  "head-and-neck": headAndNeck, thyroid, colorectal, "colorectal-core": colorectalCore, "colorectal-fulltext-papers": colorectalFulltextPapers, gastric, esophageal, sclc, mesothelioma, urothelial, rcc, ovarian, endometrial, cervical, aml, "all-leukemia": allLeukemia,
+  cll, dlbcl, "multiple-myeloma": multipleMyeloma, "hodgkin-lymphoma": hodgkin, sarcoma, neuroblastoma, "gallbladder-living": gallbladderLiving, "gallbladder-molecular": gallbladderMolecular, "gallbladder-core": gallbladderCore, "gallbladder-uk": gallbladderUk, "gallbladder-evidence": gallbladderEvidence, "gallbladder-polyp-papers": gallbladderPolypPapers, "incidental-gallbladder-papers": incidentalGallbladderPapers, "rcc-reasoning-papers": rccReasoningPapers, "dlbcl-reasoning-papers": dlbclReasoningPapers, "gallbladder-treatment": gallbladderTreatment, "gallbladder-geography": gallbladderGeography, "tnbc-core": tnbcCore, "tnbc-evidence": tnbcEvidence, "bcc-treatment-papers": bccTreatmentPapers, "ovarian-maintenance-papers": ovarianMaintenancePapers, "ovarian-recurrent-papers": ovarianRecurrentPapers, "metastatic-hrpos-papers": metastaticHrposPapers, "hr-positive-cdk46-adjuvant-papers": hrPositiveCdk46Adjuvant, "tnbc-fulltext-papers": tnbcFulltextPapers, "prostate-fulltext-papers": prostateFulltextPapers, "ovarian-fulltext-papers": ovarianFulltextPapers, "tnbc-uk": tnbcUk, "tnbc-living": tnbcLiving, "tnbc-molecular": tnbcMolecular, "tnbc-treatment": tnbcTreatment, "pancreatic-living": pancreaticLiving, "pancreatic-evidence": pancreaticEvidence, "pancreatic-treatment": pancreaticTreatment, "pancreatic-molecular": pancreaticMolecular, "colorectal-living": colorectalLiving, "colorectal-molecular": colorectalMolecular, "colorectal-evidence": colorectalEvidence, "colorectal-treatment": colorectalTreatment, "lung-core": lungCore, "lung-living": lungLiving, "lung-evidence": lungEvidence, "lung-molecular": lungMolecular, "lung-treatment": lungTreatment, "prostate-core": prostateCore, "prostate-living": prostateLiving, "prostate-treatment": prostateTreatment, "prostate-glossary": prostateGlossary, "prostate-molecular": prostateMolecular, "breast-core": breastCore, "breast-treatment": breastTreatment, "breast-surgery-papers": breastSurgeryPapers, "mastectomy-type-papers": mastectomyTypePapers, "breast-axilla-rt-papers": breastAxillaRtPapers, "breast-living": breastLiving, "skin-living": skinLiving, "skin-core": skinCore, "skin-treatment": skinTreatment, "lymphoma-living": lymphomaLiving, "lymphoma-treatment": lymphomaTreatment, "lymphoma-treatment-bcell": lymphomaTreatmentBcell, "lymphoma-treatment-hodgkin": lymphomaTreatmentHodgkin, "lymphoma-treatment-tcell": lymphomaTreatmentTcell, "lymphoma-evidence": lymphomaEvidence, "lymphoma-molecular": lymphomaMolecular, "lymphoma-core": lymphomaCore, "lymphoma-core-bcell": lymphomaCoreBcell, "lymphoma-core-tcell": lymphomaCoreTcell, "dipg-core": dipgCore, "dipg-living": dipgLiving,
+  "hnscc-papers": hnsccPapers,
+  "orphan-links-wave10": orphanLinksWave10,
+  "oesophageal-papers": oesophagealPapers,
+  "cll-papers": cllPapers,
+  "nsclc-stage3-papers": nsclcStage3Papers,
+  "aml-mds-papers": amlMdsPapers,
 };
 
 /** Spike files that are not spikes (the registry itself, and gap-cancers which exports plain entities). */
@@ -123,7 +209,7 @@ export const NON_SPIKE_FILES = ["index", "gap-cancers",
   // Helpers of the dipg-evidence deep dive: shared constants, hand-written and registry trial lists, paper files and the roadmap.
   "dipg-evidence-shared", "dipg-evidence-trials", "dipg-evidence-registry-trials", "dipg-evidence-papers", "dipg-evidence-papers-foundations", "dipg-evidence-papers-trials-a", "dipg-evidence-papers-trials-b", "dipg-evidence-roadmap",
   // Not a cancer spike: the recovery and rejuvenation front's biological-ageing and frontier records, spread into src/data/index.ts.
-  "rejuvenation-frontier", "rejuvenation-transplant", "nci-paediatric", "nci-rare-solid", "nci-rare-other", "gallbladder-evidence-shared", "gallbladder-evidence-papers-surgery", "gallbladder-evidence-papers-epidemiology", "gallbladder-evidence-roadmap", "gallbladder-registry-trials", "tnbc-registry-trials", "tnbc-evidence-shared", "tnbc-evidence-papers-foundations", "tnbc-evidence-papers-treatment", "tnbc-evidence-roadmap", "pancreatic-evidence-shared", "pancreatic-evidence-papers-foundations", "pancreatic-evidence-papers-treatment", "pancreatic-evidence-roadmap", "pancreatic-registry-trials", "pancreatic-treatment-shared", "pancreatic-treatment-trials", "pancreatic-treatment-trials-advanced", "pancreatic-treatment-trials-targeted", "pancreatic-treatment-supplements", "colorectal-evidence-shared", "colorectal-evidence-papers-foundations", "colorectal-evidence-papers-treatment", "colorectal-evidence-roadmap", "colorectal-registry-trials", "colorectal-treatment-shared", "colorectal-treatment-trials", "colorectal-treatment-trials-advanced", "colorectal-treatment-trials-history", "colorectal-treatment-trials-rechallenge", "trial-sponsor-companies", "lung-evidence-shared", "lung-evidence-papers-epidemiology", "lung-evidence-papers-treatment", "lung-evidence-papers-immunotherapy", "lung-evidence-roadmap", "prostate-evidence-shared", "prostate-evidence-papers-hormonal", "prostate-evidence-papers-screening", "prostate-evidence-papers-genomics", "prostate-evidence-roadmap",
+  "rejuvenation-frontier", "rejuvenation-transplant", "nci-paediatric", "nci-rare-solid", "nci-rare-other", "gallbladder-evidence-shared", "gallbladder-evidence-papers-surgery", "gallbladder-evidence-papers-epidemiology", "gallbladder-evidence-roadmap", "gallbladder-registry-trials", "tnbc-registry-trials", "tnbc-evidence-shared", "tnbc-evidence-papers-foundations", "tnbc-evidence-papers-treatment", "tnbc-evidence-roadmap", "pancreatic-evidence-shared", "pancreatic-evidence-papers-foundations", "pancreatic-evidence-papers-treatment", "pancreatic-first-papers", "pancreatic-evidence-roadmap", "pancreatic-registry-trials", "pancreatic-treatment-shared", "pancreatic-treatment-trials", "pancreatic-treatment-trials-advanced", "pancreatic-treatment-trials-targeted", "pancreatic-treatment-supplements", "colorectal-evidence-shared", "colorectal-evidence-papers-foundations", "colorectal-evidence-papers-treatment", "colon-adjuvant-papers", "rectal-neoadjuvant-papers", "colorectal-evidence-roadmap", "colorectal-registry-trials", "colorectal-treatment-shared", "colorectal-treatment-trials", "colorectal-treatment-trials-advanced", "colorectal-treatment-trials-history", "colorectal-treatment-trials-rechallenge", "trial-sponsor-companies", "lung-evidence-shared", "lung-evidence-papers-epidemiology", "lung-evidence-papers-treatment", "lung-evidence-papers-immunotherapy", "lung-evidence-roadmap", "prostate-evidence-shared", "prostate-evidence-papers-hormonal", "prostate-evidence-papers-screening", "prostate-localised-papers", "metastatic-prostate-papers", "prostate-evidence-papers-genomics", "prostate-evidence-roadmap",
   // Helpers of the lung-treatment spike: shared constants, the hand-written trial lists, the registry snapshot and the sponsor backfill.
   "lung-treatment-shared", "lung-treatment-trials", "lung-treatment-trials-advanced", "lung-treatment-trials-sclc", "lung-registry-trials", "lung-trial-sponsors",
   // Helpers of the prostate-treatment spike: shared constants and the hand-written trial lists.
@@ -132,6 +218,8 @@ export const NON_SPIKE_FILES = ["index", "gap-cancers",
   "breast-treatment-shared", "breast-treatment-trials-surgery", "breast-treatment-trials-radiotherapy", "breast-treatment-trials-reconstruction",
   // Helpers of the skin-treatment spike: shared constants and the hand-written trial lists.
   "skin-treatment-shared", "skin-treatment-trials-local", "skin-treatment-trials-advanced",
+  // Paper helpers spread into the tnbc-evidence spike.
+  "tnbc-residual-adjuvant-papers", "tnbc-perioperative-papers", "metastatic-tnbc-papers",
   // Helper of the dipg-treatment spike: shared constants, the new drug records and the supplements.
   "dipg-treatment-drugs",
   // Helper of the lymphoma-treatment spikes: shared constants, source DOIs and the cancer-id map.
@@ -147,6 +235,8 @@ export const NON_SPIKE_FILES = ["index", "gap-cancers",
   "precision-molecular", "precision-radiation", "precision-surgery", "precision-dosing", "precision-roadmap", "protocol-upgrades-rt-surgery", "protocol-upgrades-care",
   // The care protocol fill rounds (11 November 2026): protocol-upgrade ideas, entity modules of the same shape.
   "protocol-upgrades-administration", "protocol-upgrades-pharmacy-access", "protocol-upgrades-fill-gi", "protocol-upgrades-fill-skin", "protocol-upgrades-fill-body",
+  // Helpers of the lung-evidence spike, including the resected-NSCLC argument pilot papers.
+  "nsclc-resected-adjuvant-papers", "metastatic-nsclc-papers",
   // Closing the census gaps (16 November 2026): protocol-upgrade ideas, same shape.
   "protocol-upgrades-census-b", "protocol-upgrades-census-d", "protocol-upgrades-census-e", "protocol-upgrades-census-g", "protocol-upgrades-census-h"];
 

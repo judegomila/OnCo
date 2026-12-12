@@ -218,6 +218,7 @@ const drugs: DrugInput[] = [
 // ======================= TRIALS =======================
 const trials: TrialInput[] = [
   t({ id: "protect", name: "ProtecT", nct: "NCT02044172", phase: "3", status: "completed", yearReported: 2016, sponsor: "UK NIHR (Oxford, Bristol)",
+    keyPapers: ["paper-protect-15-year-nejm-2023"],
     setting: "PSA-detected localised prostate cancer: active monitoring vs prostatectomy vs radiotherapy",
     tldr: "Showed that men with screen-detected prostate cancer die of it rarely, whether monitored or treated, establishing active surveillance.",
     summary: "ProtecT, trial NCT02044172 sponsored by the UK National Institute for Health Research through Oxford and Bristol, showed that men with PSA-detected localised prostate cancer rarely die of it over fifteen years whether monitored, operated on or irradiated, and it established active surveillance as a legitimate choice. It randomised 1,643 men to active monitoring, prostatectomy or radiotherapy; at fifteen years prostate cancer mortality was low and not significantly different between arms, treatment roughly halved metastasis (9.4% with monitoring against 4.7% and 5.0%) at the cost of side effects, and 24.4% of monitored men were alive at the end of follow-up without having had any prostate cancer treatment. OnCo links it to active surveillance, MRI-first screening, Freddie C. Hamdy and the bottleneck of overdiagnosis. Whether modern MRI and biomarkers can pick out the minority who need treatment from the start is the open question.",
@@ -246,7 +247,7 @@ const trials: TrialInput[] = [
     setting: "Metastatic hormone-sensitive prostate cancer: ADT + docetaxel vs ADT",
     tldr: "The first trial to show chemotherapy at the start of hormone therapy prolongs life in metastatic prostate cancer.",
     summary: "CHAARTED, ECOG-ACRIN trial E3805, NCT00309985, reported in 2015, was the first trial to show that giving docetaxel at the start of hormone therapy prolongs life in metastatic hormone-sensitive prostate cancer. It randomised 790 men to androgen deprivation with or without docetaxel and met its primary overall survival endpoint, but in long-term follow-up the benefit was confined to men with high-volume disease. OnCo links it to prostate cancer, docetaxel and Christopher J. Sweeney, and the result was replicated by arm C of the STAMPEDE platform, with the concentration of benefit in high-volume disease shaping how that distinction is used. Whether chemotherapy still earns its place now that triplet regimens and PSMA radioligands have entered this setting is the open question. Docetaxel has its own page.",
-    result: "OS HR 0.61 at the primary analysis (median 57.6 vs 44.0 months); at 53.7 months of follow-up HR 0.72 overall, 0.63 in high-volume disease, and 1.04 (no benefit) in low-volume disease.",
+    result: "Ten-year overall survival was 25.9% with docetaxel plus hormone therapy versus 22.5% with hormone therapy alone (HR 0.78). The benefit was clearest in high-volume disease (HR 0.67).",
     drugs: ["docetaxel"], cancers: ["prostate", "prostate-mhspc"], links: [ct("NCT00309985")], people: ["christopher-sweeney"] }),
   t({ id: "latitude", technologies: ["androgen-deprivation"], name: "LATITUDE", nct: "NCT01715285", phase: "3", status: "positive", yearReported: 2017, sponsor: "Janssen",
     setting: "High-risk de novo metastatic hormone-sensitive prostate cancer: ADT + abiraterone vs ADT",
@@ -258,7 +259,7 @@ const trials: TrialInput[] = [
     setting: "Metastatic hormone-sensitive prostate cancer: ADT + enzalutamide vs ADT",
     tldr: "Brought enzalutamide into first-line metastatic treatment, with an overall survival benefit confirmed in 2021.",
     summary: "ARCHES, trial NCT02677896 sponsored by Astellas and Pfizer and reported in 2019, brought enzalutamide into first-line treatment of metastatic hormone-sensitive prostate cancer, with an overall survival benefit confirmed in 2021. It randomised 1,150 men to androgen deprivation with enzalutamide or placebo, met its primary radiographic progression-free survival endpoint with a large effect, and later showed improved overall survival at the final analysis. OnCo links it to enzalutamide and to Andrew J. Armstrong, and the result was independently confirmed by ENZAMET and is consistent with TITAN for apalutamide, so the class effect is well replicated. Whether treatment intensity can be reduced in men who respond deeply is the open question the field has moved on to. Enzalutamide has its own page.",
-    result: "rPFS HR 0.39; OS HR 0.66.",
+    result: "Both groups received androgen deprivation. In a post hoc analysis, five-year overall survival was 66% with enzalutamide versus 53% with placebo (HR 0.70).",
     drugs: ["enzalutamide"], cancers: ["prostate", "prostate-mhspc"], links: [ct("NCT02677896")], people: ["andrew-armstrong"] }),
   t({ id: "arasens", technologies: ["androgen-deprivation"], name: "ARASENS", nct: "NCT02799602", phase: "3", status: "positive", yearReported: 2022, sponsor: "Bayer / Orion",
     setting: "Metastatic hormone-sensitive prostate cancer: ADT + docetaxel + darolutamide vs ADT + docetaxel",

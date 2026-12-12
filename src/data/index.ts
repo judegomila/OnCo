@@ -1,4 +1,12 @@
 import { companiesElicitMap } from "./companies-elicit-map";
+import { SubjectArticleSchema, type Paper, type SubjectArticle } from "@/lib/schema";
+import subjectEvidence from "./article-subject-evidence.json";
+import { articleReviewedFindings } from "./article-reviewed-findings";
+import { paperResults } from "./paper-results";
+import { applyProstateReading } from "./prostate-fulltext";
+import { paperAnalysisTiming } from "./paper-analysis-timing";
+import trialPublicationSources from "./trial-publication-sources.json";
+import paperIndexSnapshot from "./paper-pubmed-index.json";
 import { ucsfBreastTrials } from "./ucsf-breast-trials";
 import { trop2PreclinicalWatch } from "./trop2-preclinical-watch";
 import { trop2EmergingModalities } from "./trop2-emerging-modalities";
@@ -55,6 +63,7 @@ import type { DrugInput, EntityInput, TargetInput } from "@/lib/schema";
 import { withDerivedCrossLinks } from "./cross-links-derived";
 import { applySpikeSupplements, mergeSpikeInto, spikeEntities, unappliedSpikeSupplements, unpatchedSpikeCancers } from "./spikes";
 import { applyMergeSupplements, unappliedMergeSupplements } from "./merged-records";
+import { applyFulltextReview, unappliedFulltextReviews } from "./fulltext-reviews-lung";
 import { failures } from "./failures";
 import { pipelineTrials } from "./pipeline-trials";
 import { groups } from "./groups";
@@ -74,9 +83,13 @@ import { papersRareWave } from "./papers-rare-wave";
 import { papersPancreaticWave } from "./papers-pancreatic-wave";
 import { papersWatch202609 } from "./papers-watch-2026-09";
 import { papersWatch202611, trialsWatch202611 } from "./papers-watch-2026-11";
+import { wave11cPapers } from "./wave11c-papers";
 import { papersLandmark202612 } from "./papers-landmark-2026-12";
+import { papersIngestionPilot202612 } from "./papers-ingestion-pilot-2026-12";
+import { wave11BreastBackfillKeyPapers, wave11BreastBackfillPapers } from "./wave11-breast-backfill-papers";
 import { shasqiTechnologies, shasqiDrugs, shasqiTrials, shasqiPapers } from "./shasqi-depth";
 import { ivermectinDrugs, ivermectinTrials, ivermectinPapers } from "./ivermectin";
+import { sclcPapers } from "./sclc-papers";
 import { papersTrialsWave1 } from "./papers-trials-wave1";
 import { trialKeyPapersWave1 } from "./trial-key-papers-wave1";
 import { papersCitedWave7 } from "./papers-cited-wave7";
@@ -588,8 +601,9 @@ const RAW_INPUTS: EntityInput[] = [
   ...radiationPapersWave5,
   ...papersRareWave,
   ...papersPancreaticWave,
-  ...papersWatch202609, ...papersWatch202611, ...trialsWatch202611, ...papersLandmark202612, ...shasqiTechnologies, ...shasqiDrugs, ...shasqiTrials, ...shasqiPapers, ...ivermectinDrugs, ...ivermectinTrials, ...ivermectinPapers,
+  ...papersWatch202609, ...papersWatch202611, ...trialsWatch202611, ...papersLandmark202612, ...wave11cPapers, ...papersIngestionPilot202612, ...wave11BreastBackfillPapers, ...shasqiTechnologies, ...shasqiDrugs, ...shasqiTrials, ...shasqiPapers, ...ivermectinDrugs, ...ivermectinTrials, ...ivermectinPapers,
   ...papersTrialsWave1,
+  ...sclcPapers,
   ...papersCitedWave7,
   ...papersPeopleWave6,
   ...papersIdeasWave6,
@@ -735,6 +749,18 @@ const RAW_INPUTS: EntityInput[] = [
   ...protocols,
 ];
 
+const articlesBySubject = new Map<string, SubjectArticle[]>();
+for (const { subjects, ...citation } of subjectEvidence) {
+  for (const { id, basis, term } of subjects) {
+    const article = SubjectArticleSchema.parse({ ...citation, basis, term });
+    const existing = articlesBySubject.get(id);
+    if (existing) existing.push(article);
+    else articlesBySubject.set(id, [article]);
+  }
+}
+const publicationSources = new Map(Object.entries(trialPublicationSources));
+const paperIndex = new Map<string, NonNullable<Paper["pubmedIndex"]>>(Object.entries(paperIndexSnapshot));
+
 /** Readout ids by parent target id and by the drugs their current thresholds name (see the biomarker branch in ALL_INPUTS). */
 const ALL_READOUTS = [...biomarkerReadouts, ...biomarkerReadouts2, ...biomarkerReadouts3, ...biomarkerReadouts4];
 const READOUTS_BY_TARGET: Record<string, string[]> = {};
@@ -862,6 +888,15 @@ function withNewsweekRank<T extends EntityInput>(e: T): T {
   return { ...e, newsweekOncology2026: r.rank, links: links.some((l) => l.url === link.url) ? links : [...links, link] };
 }
 
+// Some registry numbers describe more than one graph record. Only a unique match can
+// identify a graph trial from a publication's ClinicalTrials.gov accession.
+const trialByRegistration = new Map<string, string | null>();
+for (const record of RAW_INPUTS_DEDUPED) {
+  if (record.kind === "trial" && record.nct) {
+    trialByRegistration.set(record.nct, trialByRegistration.has(record.nct) ? null : record.id);
+  }
+}
+
 const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   // Spike supplements (src/data/spikes/index.ts): partial records a cancer deep dive attaches to targets, readouts,
   // drugs and papers other files own; arrays append, scalars fill gaps. Applied before everything else.
@@ -870,11 +905,16 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   // drugs and papers other files own) come next; arrays append, scalars fill gaps.
   // Merge supplements (src/data/merged-records.ts): what a record retired as a duplicate carried and its survivor did
   // not. Applied on the same terms as a spike supplement, so retiring an id loses no relation.
-  const raw = withNewsweekRank(withCensusFillBacklinks(applyMergeSupplements(applySpikeSupplements(base.kind === "cancer" ? mergeSpikeInto(base) : base))));
+  const withProstateReading = applyProstateReading(base.kind === "cancer" ? mergeSpikeInto(base) : base);
+  const supplemented = applyMergeSupplements(applySpikeSupplements(withProstateReading));
+  // A full-text review can correct claims inherited from a supplement.
+  const raw = withNewsweekRank(withCensusFillBacklinks(applyFulltextReview(supplemented)));
   // Paper pages written for DOIs a record cites in its external links by scripts/fetch-cited-papers.ts (wave 7): the
   // citing record, whatever its kind, gains the paper in `keyPapers`. Applied first so the kind-specific steps below see it.
-  const cited = citedPaperLinksWave7[raw.id];
-  let e: EntityInput = cited ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
+  const cited = [...(citedPaperLinksWave7[raw.id] ?? []), ...(wave11BreastBackfillKeyPapers[raw.id] ?? [])];
+  let e: EntityInput = cited.length ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
+  const subjectArticles = articlesBySubject.get(e.id);
+  if (subjectArticles) e = { ...e, subjectArticles: [...(e.subjectArticles ?? []), ...subjectArticles] };
   const prs = PROTOCOLS_BY_RECORD[e.id];
   if (prs) e = { ...e, related: [...(e.related ?? []), ...prs.filter((id) => !(e.related ?? []).includes(id))] };
   // Patient education links (src/data/patient-education-links-2026-11.ts): NCCN Guidelines for Patients, NCI PDQ patient
@@ -928,9 +968,47 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   }
   if (e.kind === "drug" && READOUTS_BY_DRUG[e.id]) e = { ...e, related: [...(e.related ?? []), ...READOUTS_BY_DRUG[e.id].filter((id) => !(e.related ?? []).includes(id))] };
   if (e.kind === "cancer" && !e.parent && (cancerParents[e.id] ?? cancerParentsWave2Map[e.id])) return { ...e, parent: cancerParents[e.id] ?? cancerParentsWave2Map[e.id] };
+  if (e.kind === "paper") {
+    const indexed = paperIndex.get(e.id);
+    const doi = e.doi?.trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, "");
+    const sameIdentity = e.pmid ? e.pmid === indexed?.pmid : Boolean(doi && doi === indexed?.doi);
+    const doiConflict = doi && indexed?.doi && doi !== indexed.doi;
+    if (indexed && sameIdentity && !doiConflict) {
+      const trials = new Set(e.trials);
+      for (const registration of indexed.registrations) {
+        const trial = trialByRegistration.get(registration);
+        if (trial) trials.add(trial);
+      }
+      const reviewed = articleReviewedFindings[indexed.pmid];
+      e = {
+        ...e, trials: [...trials], pubmedIndex: indexed,
+        paperType: reviewed?.paperType ?? e.paperType,
+        analysisTiming: e.analysisTiming ?? paperAnalysisTiming[indexed.pmid],
+        findings: [...new Set([...(e.findings ?? []), ...(reviewed?.findings ?? [])])],
+        caveats: [...new Set([...(e.caveats ?? []), ...(reviewed?.caveats ?? [])])],
+      };
+    }
+    // A curated PubMed id, or one the index verified above, keys the article's reviewed results.
+    const resultsPmid = e.pmid ?? e.pubmedIndex?.pmid;
+    if (resultsPmid && paperResults[resultsPmid] && !e.reportedResults) e = { ...e, reportedResults: paperResults[resultsPmid] };
+  }
   if (e.kind === "trial") {
     let t = e;
+    // A curated report identifies both the trial and its registration (I-SPY 2 and 2.2 share an NCT).
+    const publications = publicationSources.get(t.id);
+    if (publications && publications.nct === t.nct) {
+      const links = [...(t.links ?? [])];
+      for (const report of publications.reports) {
+        const url = `https://pubmed.ncbi.nlm.nih.gov/${report.pmid}/`;
+        if (!links.some(link => link.url.replace(/\/$/, "") === url.slice(0, -1)
+          || (report.doi && link.url.toLowerCase().endsWith(report.doi.toLowerCase())))) {
+          links.push({ label: report.title, url });
+        }
+      }
+      t = { ...t, links };
+    }
     // Key papers found for trials by scripts/fetch-trial-papers.ts (wave 1), kept in one file rather than edited into every trial file.
+    if (t.id === "idea-collaboration") t = { ...t, keyPapers: [...(t.keyPapers ?? []), ...wave11cPapers.filter(p => p.trials?.includes(t.id)).map(p => p.id)] };
     if (trialKeyPapersWave1[t.id]) t = { ...t, keyPapers: [...(t.keyPapers ?? []), ...trialKeyPapersWave1[t.id].filter((id) => !(t.keyPapers ?? []).includes(id))] };
     // Sponsors verified through the ClinicalTrials.gov lead-sponsor field by scripts/fetch-company-drugs.ts (wave 6).
     if (trialCompaniesWave6[t.id]) t = { ...t, companies: [...(t.companies ?? []), ...trialCompaniesWave6[t.id].filter((id) => !(t.companies ?? []).includes(id))] };
@@ -996,6 +1074,8 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   if (unpatched.length) throw new Error(`Spike patches name cancers that do not exist: ${unpatched.join(", ")}`);
   const orphanedMerges = unappliedMergeSupplements();
   if (orphanedMerges.length) throw new Error(`Merge supplements name records that do not exist: ${orphanedMerges.join(", ")}`);
+  const orphanedReviews = unappliedFulltextReviews();
+  if (orphanedReviews.length) throw new Error(`Full-text reviews name records that do not exist: ${orphanedReviews.join(", ")}`);
   const ids = new Set(RECORDS.map((r) => r.id));
   const strayEdu = Object.keys(patientEducationLinks).filter((id) => !ids.has(id));
   if (strayEdu.length) throw new Error(`Patient education links name records that do not exist: ${strayEdu.join(", ")}`);

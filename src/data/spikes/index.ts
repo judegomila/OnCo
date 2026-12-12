@@ -10,6 +10,19 @@
  * Merge rules (see mergeSpikes, applied to cancers.ts and the NCI coverage lists): scalar fields override; array fields are appended and
  * de-duplicated (history is sorted by year after merge).
  */
+import indolentMantleLymphomaPapers from "./indolent-mantle-lymphoma-papers";
+import hodgkinLymphomaPapers from "./hodgkin-lymphoma-papers";
+import neuroendocrineTreatmentPapers from "./neuroendocrine-treatment-papers";
+import pleuralMesotheliomaPapers from "./pleural-mesothelioma-papers";
+import allTreatmentPapers from "./all-treatment-papers";
+import gistTreatmentPapers, { gistReadouts } from "./gist-treatment-papers";
+import mpnTreatmentPapers from "./mpn-treatment-papers";
+import softTissueSarcomaPapers, { sarcomaReadouts } from "./soft-tissue-sarcoma-papers";
+import cmlTreatmentPapers from "./cml-treatment-papers";
+import cutaneousSccMerkelPapers from "./cutaneous-scc-merkel-papers";
+import nasopharyngealCarcinomaPapers from "./nasopharyngeal-carcinoma-papers";
+import analSccPapers from "./anal-scc-papers";
+import testicularGctPapers from "./testicular-gct-papers";
 import type { CancerInput, EntityInput } from "@/lib/schema";
 import { TRIAL_OUTCOMES } from "../trial-outcomes";
 
@@ -30,6 +43,8 @@ import prostate from "./prostate";
 import pancreatic from "./pancreatic";
 import pancreaticCore from "./pancreatic-core";
 import glioblastoma from "./glioblastoma";
+import redTeamIntegrityPapers from "./red-team-integrity-papers";
+import glioblastomaReasoningPapers from "./glioblastoma-reasoning-papers";
 import breastHr from "./breast-hr-positive";
 import breastHer2 from "./breast-her2-positive";
 import hcc from "./hcc";
@@ -40,6 +55,7 @@ import headAndNeck from "./head-and-neck";
 import thyroid from "./thyroid";
 import colorectal from "./colorectal";
 import colorectalCore from "./colorectal-core";
+import colorectalFulltextPapers from "./colorectal-fulltext-papers";
 import gastric from "./gastric";
 import esophageal from "./esophageal";
 import sclc from "./sclc";
@@ -70,10 +86,33 @@ import prostateUk from "./prostate-uk";
 import breastUk from "./breast-uk";
 import skinUk from "./skin-uk";
 import prostateMolecular from "./prostate-molecular";
+import incidentalGallbladderPapers from "./incidental-gallbladder-papers";
+import rccReasoningPapers from "./rcc-reasoning-papers";
+import dlbclReasoningPapers from "./dlbcl-reasoning-papers";
 import gallbladderEvidence from "./gallbladder-evidence";
+import gallbladderPolypPapers from "./gallbladder-polyp-papers";
 import gallbladderTreatment from "./gallbladder-treatment";
 import gallbladderGeography from "./gallbladder-geography";
 import tnbcEvidence from "./tnbc-evidence";
+import bccTreatmentPapers from "./bcc-treatment-papers";
+import ovarianMaintenancePapers from "./ovarian-maintenance-papers";
+import ovarianRecurrentPapers from "./ovarian-recurrent-papers";
+import thyroidTreatmentPapers from "./thyroid-treatment-papers";
+import metastaticHrposPapers from "./metastatic-hrpos-papers";
+import gynaePapers from "./gynae-endometrial-cervical-papers";
+import gastricGejPapers from "./gastric-gej-papers";
+import biliaryTractPapers from "./biliary-tract-papers";
+import urothelialTreatmentPapers from "./urothelial-treatment-papers";
+import breastRadiotherapyPapers from "./breast-radiotherapy-papers";
+import myelomaTreatmentPapers from "./myeloma-treatment-papers";
+import hccPapers from "./hcc-papers";
+import breastSurvivorshipPapers from "./breast-survivorship-papers";
+import ingestionBackfillWave9HemePapers from "./ingestion-backfill-wave9-heme-gynae-papers";
+import melanomaIoPapers from "./melanoma-io-papers";
+import hrPositiveCdk46Adjuvant from "./hr-positive-cdk46-adjuvant-papers";
+import tnbcFulltextPapers from "./tnbc-fulltext-papers";
+import prostateFulltextPapers from "./prostate-fulltext-papers";
+import ovarianFulltextPapers from "./ovarian-fulltext-papers";
 import tnbcCore from "./tnbc-core";
 import tnbcLiving from "./tnbc-living";
 import tnbcMolecular from "./tnbc-molecular";
@@ -96,6 +135,9 @@ import prostateLiving from "./prostate-living";
 import prostateTreatment from "./prostate-treatment";
 import breastCore, { breastCoreHrPositiveSpike, breastCoreHer2PositiveSpike, breastCoreTnbcSpike, breastCoreDcisSpike, breastCoreLcisSpike, breastCoreNstSpike } from "./breast-core";
 import prostateGlossary, { prostateGlossaryLowRiskSpike, prostateGlossaryIntermediateRiskSpike, prostateGlossaryHighRiskSpike, prostateGlossaryBcrSpike, prostateGlossaryMhspcSpike, prostateGlossaryNmcrpcSpike, prostateGlossaryMcrpcSpike, prostateGlossaryNepcSpike } from "./prostate-glossary";
+import breastAxillaRtPapers from "./breast-axilla-rt-papers";
+import mastectomyTypePapers from "./mastectomy-type-papers";
+import breastSurgeryPapers from "./breast-surgery-papers";
 import breastTreatment from "./breast-treatment";
 import breastLiving from "./breast-living";
 import skinLiving, { bccLivingSpike, csccLivingSpike } from "./skin-living";
@@ -115,6 +157,8 @@ import dipgEvidence from "./dipg-evidence";
 import lymphomaUk from "./lymphoma-uk";
 import dipgGeography from "./dipg-geography";
 import dipgWiring from "./dipg-wiring";
+import metastaticHer2Papers from "./metastatic-her2-papers";
+import her2ResidualAdjuvantPapers from "./her2-residual-adjuvant-papers";
 import lymphomaTreatment, { lymphomaNonHodgkinSpike } from "./lymphoma-treatment";
 import lymphomaTreatmentBcell, { pmbclTreatmentSpike, burkittTreatmentSpike, pcnslTreatmentSpike, mzlTreatmentSpike, maltTreatmentSpike, smzlTreatmentSpike, nmzlTreatmentSpike, mclTreatmentSpike, wmTreatmentSpike } from "./lymphoma-treatment-bcell";
 import lymphomaTreatmentHodgkin, { hodgkinEarlyTreatmentSpike, hodgkinAdvancedTreatmentSpike, hodgkinRelapsedTreatmentSpike, nlphlTreatmentSpike } from "./lymphoma-treatment-hodgkin";
@@ -123,7 +167,17 @@ import skinTreatment, { bccTreatmentSpike, csccTreatmentSpike, merkelTreatmentSp
 import breastResidualSubclones from "./breast-residual-subclones";
 import rnaTests from "./rna-tests";
 import dipgTreatment from "./dipg-treatment";
-const spikes: Spike[] = [nsclc, prostate, pancreatic, pancreaticCore, pancreaticUk, glioblastoma, breastHr, breastHer2, hcc, cholangiocarcinoma, neuroendocrine, melanoma, headAndNeck, thyroid, colorectal, gastric, esophageal, sclc, mesothelioma, urothelial, rcc, ovarian, endometrial, cervical, aml, allLeukemia, cll, dlbcl, multipleMyeloma, hodgkin, sarcoma, neuroblastoma, tnbcCore, tnbcEvidence, tnbcUk, tnbcLiving, tnbcMolecular, tnbcTreatment, pancreaticLiving, pancreaticEvidence, pancreaticTreatment, pancreaticMolecular, colorectalLiving, colorectalUk, colorectalMolecular, colorectalEvidence, colorectalTreatment, colorectalCore, gallbladderCore, gallbladderLiving, gallbladderMolecular, gallbladderUk, gallbladderTreatment, gallbladderGeography, gallbladderEvidence, lungCore, nsclcCoreSpike, sclcTaxonomySpike, lungLiving, nsclcLivingSpike, sclcLivingSpike, lungEvidence, lungMolecular, lungTreatment, lungUk, prostateCore, prostateLowRiskSpike, prostateIntermediateRiskSpike, prostateHighRiskSpike, prostateBcrSpike, prostateMhspcSpike, prostateNmcrpcSpike, prostateMcrpcSpike, prostateNepcSpike, prostateLiving, prostateEvidence, prostateTreatment, prostateUk, prostateGlossary, prostateGlossaryLowRiskSpike, prostateGlossaryIntermediateRiskSpike, prostateGlossaryHighRiskSpike, prostateGlossaryBcrSpike, prostateGlossaryMhspcSpike, prostateGlossaryNmcrpcSpike, prostateGlossaryMcrpcSpike, prostateGlossaryNepcSpike, prostateMolecular, breastCore, breastCoreHrPositiveSpike, breastCoreHer2PositiveSpike, breastCoreTnbcSpike, breastCoreDcisSpike, breastCoreLcisSpike, breastCoreNstSpike, breastTreatment, breastLiving, breastUk, skinLiving, bccLivingSpike, csccLivingSpike, skinCore, skinCoreBccSpike, skinCoreCsccSpike, skinCoreMerkelSpike, skinTreatment, bccTreatmentSpike, csccTreatmentSpike, merkelTreatmentSpike, laBccTreatmentSpike, advCsccTreatmentSpike, skinUk, lymphomaTreatment, lymphomaNonHodgkinSpike, lymphomaTreatmentBcell, pmbclTreatmentSpike, burkittTreatmentSpike, pcnslTreatmentSpike, mzlTreatmentSpike, maltTreatmentSpike, smzlTreatmentSpike, nmzlTreatmentSpike, mclTreatmentSpike, wmTreatmentSpike, lymphomaTreatmentTcell, aitlTreatmentSpike, sezaryTreatmentSpike, lymphomaTreatmentHodgkin, hodgkinEarlyTreatmentSpike, hodgkinAdvancedTreatmentSpike, hodgkinRelapsedTreatmentSpike, nlphlTreatmentSpike, lymphomaLiving, dlbclLivingSpike, follicularLivingSpike, hodgkinLivingSpike, hodgkinAdvancedLivingSpike, hodgkinEarlyLivingSpike, hodgkinRelapsedLivingSpike, mantleCellLivingSpike, marginalZoneLivingSpike, waldenstromLivingSpike, ptclLivingSpike, lymphomaMolecular, dlbclMolecularSpike, flMolecularSpike, mclMolecularSpike, hodgkinMolecularSpike, pmbclMolecularSpike, burkittMolecularSpike, pcnslMolecularSpike, wmMolecularSpike, maltMolecularSpike, mzlMolecularSpike, ptclMolecularSpike, aitlMolecularSpike, ctclMolecularSpike, sezaryMolecularSpike, richterMolecularSpike, lymphomaCore, lymphomaCoreBcell, lymphomaCoreTcell, waldenstromTaxonomySpike, hodgkinTaxonomySpike, ctclHubSpike, mycosisFungoidesTreatmentSpike, enktlTreatmentSpike, atllTreatmentSpike, lymphomaEvidence, lymphomaEvidenceHodgkinSpike, lymphomaEvidenceHodgkinEarlySpike, lymphomaEvidenceHodgkinAdvancedSpike, lymphomaEvidenceDlbclSpike, lymphomaEvidenceFollicularSpike, lymphomaEvidenceMantleSpike, lymphomaEvidenceMarginalZoneSpike, lymphomaEvidenceTcellSpike, lymphomaEvidencePcnslSpike, lymphomaUk, lymphomaGeography, lymphomaEvidenceEntities, atllEvidenceSpike, alclPositiveEvidenceSpike, alclNegativeEvidenceSpike, hgblEvidenceSpike, mycosisFungoidesEvidenceSpike, breastResidualSubclones, rnaTests, dipgCore, dipgTreatment, dipgEvidence, dipgMolecular, dipgLiving, dipgGeography, dipgWiring];
+import wave9hPapers from "./ingestion-backfill-wave9-gi-gu-papers";
+import hnsccPapers from "./hnscc-papers";
+import wave10hBreastPapers from "./ingestion-backfill-wave10-breast-papers";
+import orphanLinksWave10 from "./orphan-links-wave10";
+import oesophagealPapers, { oesophagealReadouts } from "./oesophageal-papers";
+import metastaticColorectalPapers from "../metastatic-colorectal-papers";
+import cllPapers from "./cll-papers";
+import nsclcStage3Papers from "./nsclc-stage3-papers";
+import amlMdsPapers from "./aml-mds-papers";
+
+const spikes: Spike[] = [nsclc, prostate, pancreatic, pancreaticCore, pancreaticUk, glioblastoma, breastHr, breastHer2, hcc, cholangiocarcinoma, neuroendocrine, melanoma, headAndNeck, thyroid, colorectal, gastric, esophageal, sclc, mesothelioma, urothelial, rcc, ovarian, endometrial, cervical, aml, allLeukemia, cll, dlbcl, multipleMyeloma, hodgkin, sarcoma, neuroblastoma, tnbcCore, tnbcEvidence, tnbcFulltextPapers, prostateFulltextPapers, ovarianFulltextPapers, tnbcUk, tnbcLiving, tnbcMolecular, tnbcTreatment, pancreaticLiving, pancreaticEvidence, pancreaticTreatment, pancreaticMolecular, colorectalLiving, colorectalUk, colorectalMolecular, colorectalEvidence, colorectalTreatment, colorectalCore, colorectalFulltextPapers, gallbladderCore, gallbladderLiving, gallbladderMolecular, gallbladderUk, gallbladderTreatment, gallbladderGeography, gallbladderEvidence, gallbladderPolypPapers, lungCore, nsclcCoreSpike, sclcTaxonomySpike, lungLiving, nsclcLivingSpike, sclcLivingSpike, lungEvidence, lungMolecular, lungTreatment, lungUk, prostateCore, prostateLowRiskSpike, prostateIntermediateRiskSpike, prostateHighRiskSpike, prostateBcrSpike, prostateMhspcSpike, prostateNmcrpcSpike, prostateMcrpcSpike, prostateNepcSpike, prostateLiving, prostateEvidence, prostateTreatment, prostateUk, prostateGlossary, prostateGlossaryLowRiskSpike, prostateGlossaryIntermediateRiskSpike, prostateGlossaryHighRiskSpike, prostateGlossaryBcrSpike, prostateGlossaryMhspcSpike, prostateGlossaryNmcrpcSpike, prostateGlossaryMcrpcSpike, prostateGlossaryNepcSpike, prostateMolecular, breastCore, breastCoreHrPositiveSpike, breastCoreHer2PositiveSpike, breastCoreTnbcSpike, breastCoreDcisSpike, breastCoreLcisSpike, breastCoreNstSpike, breastTreatment, breastSurgeryPapers, breastAxillaRtPapers, breastLiving, breastUk, skinLiving, bccLivingSpike, csccLivingSpike, skinCore, skinCoreBccSpike, skinCoreCsccSpike, skinCoreMerkelSpike, skinTreatment, bccTreatmentSpike, csccTreatmentSpike, merkelTreatmentSpike, laBccTreatmentSpike, advCsccTreatmentSpike, skinUk, lymphomaTreatment, lymphomaNonHodgkinSpike, lymphomaTreatmentBcell, pmbclTreatmentSpike, burkittTreatmentSpike, pcnslTreatmentSpike, mzlTreatmentSpike, maltTreatmentSpike, smzlTreatmentSpike, nmzlTreatmentSpike, mclTreatmentSpike, wmTreatmentSpike, lymphomaTreatmentTcell, aitlTreatmentSpike, sezaryTreatmentSpike, lymphomaTreatmentHodgkin, hodgkinEarlyTreatmentSpike, hodgkinAdvancedTreatmentSpike, hodgkinRelapsedTreatmentSpike, nlphlTreatmentSpike, lymphomaLiving, dlbclLivingSpike, follicularLivingSpike, hodgkinLivingSpike, hodgkinAdvancedLivingSpike, hodgkinEarlyLivingSpike, hodgkinRelapsedLivingSpike, mantleCellLivingSpike, marginalZoneLivingSpike, waldenstromLivingSpike, ptclLivingSpike, lymphomaMolecular, dlbclMolecularSpike, flMolecularSpike, mclMolecularSpike, hodgkinMolecularSpike, pmbclMolecularSpike, burkittMolecularSpike, pcnslMolecularSpike, wmMolecularSpike, maltMolecularSpike, mzlMolecularSpike, ptclMolecularSpike, aitlMolecularSpike, ctclMolecularSpike, sezaryMolecularSpike, richterMolecularSpike, lymphomaCore, lymphomaCoreBcell, lymphomaCoreTcell, waldenstromTaxonomySpike, hodgkinTaxonomySpike, ctclHubSpike, mycosisFungoidesTreatmentSpike, enktlTreatmentSpike, atllTreatmentSpike, lymphomaEvidence, lymphomaEvidenceHodgkinSpike, lymphomaEvidenceHodgkinEarlySpike, lymphomaEvidenceHodgkinAdvancedSpike, lymphomaEvidenceDlbclSpike, lymphomaEvidenceFollicularSpike, lymphomaEvidenceMantleSpike, lymphomaEvidenceMarginalZoneSpike, lymphomaEvidenceTcellSpike, lymphomaEvidencePcnslSpike, lymphomaUk, lymphomaGeography, lymphomaEvidenceEntities, atllEvidenceSpike, alclPositiveEvidenceSpike, alclNegativeEvidenceSpike, hgblEvidenceSpike, mycosisFungoidesEvidenceSpike, breastResidualSubclones, rnaTests, dipgCore, dipgTreatment, dipgEvidence, dipgMolecular, dipgLiving, dipgGeography, dipgWiring, her2ResidualAdjuvantPapers, hrPositiveCdk46Adjuvant, bccTreatmentPapers, ovarianMaintenancePapers, metastaticHrposPapers, incidentalGallbladderPapers, glioblastomaReasoningPapers, redTeamIntegrityPapers, metastaticHer2Papers, melanomaIoPapers, rccReasoningPapers, dlbclReasoningPapers, gynaePapers, urothelialTreatmentPapers, myelomaTreatmentPapers, mastectomyTypePapers, breastRadiotherapyPapers, breastSurvivorshipPapers, gastricGejPapers, hccPapers, biliaryTractPapers, wave9hPapers, ingestionBackfillWave9HemePapers, hnsccPapers, wave10hBreastPapers, orphanLinksWave10, oesophagealPapers, cllPapers, metastaticColorectalPapers, amlMdsPapers, nsclcStage3Papers, ovarianRecurrentPapers, indolentMantleLymphomaPapers, hodgkinLymphomaPapers, thyroidTreatmentPapers, neuroendocrineTreatmentPapers, pleuralMesotheliomaPapers, allTreatmentPapers, gistTreatmentPapers, mpnTreatmentPapers, softTissueSarcomaPapers, cutaneousSccMerkelPapers, cmlTreatmentPapers, nasopharyngealCarcinomaPapers, analSccPapers, testicularGctPapers];
 
 /**
  * Spikes may overlap (two cancers adding the same drug). Duplicates are merged: the first full record's
@@ -147,6 +201,11 @@ function mergeDuplicates(list: EntityInput[]): EntityInput[] {
 }
 
 export const spikeEntities: EntityInput[] = mergeDuplicates(spikes.flatMap((s) => s.entities.map((e) => (e.kind === "trial" && TRIAL_OUTCOMES[e.id] ? { ...e, ...TRIAL_OUTCOMES[e.id] } : e))));
+// Apply updated result sentences to the merged copies, leaving the original trial records intact.
+for (const e of spikeEntities) {
+  if (e.kind === "trial" && oesophagealReadouts[e.id]) e.result = oesophagealReadouts[e.id];
+  if (e.kind === "trial" && gistReadouts[e.id]) e.result = gistReadouts[e.id];
+}
 
 const ARRAY_FIELDS = ["aka", "links", "tags", "related", "cancers", "sections", "technologies", "targets", "drugs", "companies", "institutions", "pathways", "terms", "trials", "people", "bottlenecks", "keyPapers", "journals", "notes", "subtypes", "biomarkers", "standardOfCare", "stateOfArt", "history", "pipeline", "openProblems"] as const;
 
@@ -194,6 +253,7 @@ export function applySpikeSupplements(e: EntityInput): EntityInput {
   if (!list) return e;
   supplementsApplied.add(e.id);
   const out: Record<string, unknown> = { ...e };
+  if (e.kind === "trial" && sarcomaReadouts[e.id]) Object.assign(out, sarcomaReadouts[e.id]);
   for (const sup of list) {
     for (const [k, v] of Object.entries(sup)) {
       if (k === "id" || v === undefined) continue;

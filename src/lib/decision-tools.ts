@@ -8,80 +8,67 @@ import { prostateLocalisedTool } from "@/data/decision-tools/prostate-localised"
 import { breastSurgeryChoiceTool } from "@/data/decision-tools/breast-surgery-choice";
 import { bccLowRiskTreatmentTool } from "@/data/decision-tools/bcc-low-risk-treatment";
 
+import { COMPILED_DECISION_TOOLS, COMPILED_MODEL_IDS, compiledToolConfig } from "@/lib/compiled-decision-tools";
+import { answerIndex, enumerateAnswers, type Answers, type ClientTool, type DecisionTool } from "@/lib/decision-tool-core";
+
+export * from "@/lib/decision-tool-core";
+
 /**
- * Decision aids (/tools/<id>/): a handful of questions, and for the answers given, the guideline statement that
- * applies, quoted word for word with the page it was read from. Each tool is data: its inputs, every card it can
- * show (each card carries one or more verbatim quotes with an https source), and a small pure function that maps
- * a complete set of answers to the cards in order. Nothing is inferred beyond that mapping; where a guideline is
- * silent the card says so and points at the multidisciplinary team.
+ * Decision aids (/tools/<id>/): a handful of questions, and for the answers given, the statements that apply, quoted
+ * word for word with the page they were read from. Two kinds, one shape (`DecisionTool` in decision-tool-core.ts):
  *
- * Tools are written in src/data/decision-tools/<id>.ts and registered in DECISION_TOOLS. The page renders any
- * registered tool; the cancer, subtype and term pages named in `entityIds` show a pill to it; the sitemap and the
- * mobile audit pick the routes up from here. Tests (src/lib/decision-tools.test.ts) walk every combination of
- * answers and check that every quote has an https URL and every card is reachable.
+ *  - Hand-written aids, in src/data/decision-tools/<id>.ts: every card quotes a guideline, and a small pure function
+ *    maps a complete set of answers to the cards in order. Nothing is inferred beyond that mapping; where a guideline
+ *    is silent the card says so and points at the multidisciplinary team.
+ *  - Aids compiled from a decision model in the argument graph (src/lib/compiled-decision-tools.ts): each card is one
+ *    of the model's options, quoting the cited papers, and the mapping is the model's eligibility rule.
+ *
+ * This module is the registry and is server-only, because the compiled aids reach the argument graph. The interactive
+ * view imports decision-tool-core.ts and receives `clientTool(tool)` and the card evidence as props. The cancer,
+ * subtype and term pages named in `entityIds` show a pill to an aid; the sitemap and the mobile audit pick the routes
+ * up from here. Tests (src/lib/decision-tools.test.ts) walk every combination of answers and check that every quote has
+ * an https URL and every card is reachable.
  */
 
-export type ToolSource = { label: string; url: string };
+/** Every hand-written aid, served or superseded. */
+export const HAND_WRITTEN_DECISION_TOOLS: DecisionTool[] = [gallbladderPolypTool, incidentalGallbladderCancerTool, tnbcAfterChemotherapyTool, pancreaticFirstTreatmentTool, colorectalAdjuvantChemotherapyTool, lungEarlyStageTool, prostateLocalisedTool, breastSurgeryChoiceTool, bccLowRiskTreatmentTool];
 
-/** A verbatim statement, with where it was read and (for guidelines) the grade the authors attached to it. */
-export type ToolQuote = { text: string; source: ToolSource; grade?: string };
+export { COMPILED_DECISION_TOOLS };
 
-export type ToolOption = { value: string; label: string; hint?: string };
+/**
+ * The compiled aids that are served. A config marked `status: "shadow"` is compiled and tested against the hand-written
+ * aid of the same id but never served in its place. Read from the configs, so listing the aids never builds the graph;
+ * a compiled aid's id is already its config's `toolId` when it has one (src/lib/compiled-decision-tools.ts).
+ */
+const SERVED_COMPILED_DECISION_TOOLS: DecisionTool[] = COMPILED_DECISION_TOOLS.filter((_, i) => compiledToolConfig(COMPILED_MODEL_IDS[i])?.status !== "shadow");
+const servedCompiled = new Map(SERVED_COMPILED_DECISION_TOOLS.map((t) => [t.id, t]));
+const handWrittenIds = new Set(HAND_WRITTEN_DECISION_TOOLS.map((t) => t.id));
 
-export type ToolIcon = "ruler" | "trend" | "shape" | "age" | "liver" | "globe" | "pain" | "layers" | "margin" | "vessel" | "bag" | "scalpel" | "watch" | "stop" | "talk" | "refer" | "info" | "scan" | "clock" | "flag" | "compass" | "polyp" | "question";
+/**
+ * Hand-written aids superseded by a served compiled aid of the same id. They are kept as the reference the compiled aid
+ * was proved equal to (src/data/decision-tools/<id>.test.ts and src/lib/reasoning/decision-compiler-batch2.test.ts),
+ * and are not served.
+ */
+export const REFERENCE_DECISION_TOOLS: DecisionTool[] = HAND_WRITTEN_DECISION_TOOLS.filter((t) => servedCompiled.has(t.id));
 
-export type ToolInput = { id: string; label: string; hint?: string; icon: ToolIcon; options: ToolOption[] };
+/** The hand-written aids still served: those no compiled aid has replaced. */
+export const CLASSIC_DECISION_TOOLS: DecisionTool[] = HAND_WRITTEN_DECISION_TOOLS.filter((t) => !servedCompiled.has(t.id));
 
-/** The colour and glyph of a card: what kind of statement it is. */
-export type ToolTone = "surgery" | "watch" | "stop" | "discuss" | "refer" | "info";
+/**
+ * Every hand-written aid's id, each as a reader gets it now: the hand-written aid, or the compiled aid served in its
+ * place, in the hand-written order. The safety audit, the model differential and Eval v3 walk these, so replacing an
+ * aid never drops its answer vectors from them (src/lib/reasoning/eval-v4-tool-safety.ts, tool-differential.ts).
+ */
+export const AUDITED_DECISION_TOOLS: DecisionTool[] = HAND_WRITTEN_DECISION_TOOLS.map((t) => servedCompiled.get(t.id) ?? t);
 
-export type ToolLink = { label: string; href: string };
+/**
+ * Every aid served, in the order /tools/ lists them: the hand-written aids, each in its own place whether served as
+ * written or replaced by its compiled aid, then the compiled aids that replace none.
+ */
+export const DECISION_TOOLS: DecisionTool[] = [...AUDITED_DECISION_TOOLS, ...SERVED_COMPILED_DECISION_TOOLS.filter((t) => !handWrittenIds.has(t.id))];
 
-export type ToolCard = {
-  id: string;
-  title: string;
-  tone: ToolTone;
-  /** The statements this card implements, word for word. At least one. */
-  quotes: ToolQuote[];
-  /** One plain line: what the statement means for the reader. */
-  meaning: string;
-  /** Questions this card adds to the list for the surgeon. */
-  questions?: string[];
-  /** Pages on OnCo that explain the words in the card. */
-  links?: ToolLink[];
-};
-
-export type Answers = Record<string, string>;
-
-export type DecisionTool = {
-  id: string;
-  cancerId: string;
-  /** Records whose pages show a pill to this tool: the cancer, its subtypes, the terms it decides about. */
-  entityIds: string[];
-  title: string;
-  /** For pills and the tools index. */
-  short: string;
-  lede: string;
-  icon: ToolIcon;
-  /** The guideline or consensus the tool implements. */
-  guideline: ToolSource;
-  /** Every source quoted anywhere in the tool, for the sources line. */
-  sources: ToolSource[];
-  inputs: ToolInput[];
-  cards: ToolCard[];
-  /** Card ids to show for a complete set of answers; the first is the headline. Pure. */
-  decide: (a: Answers) => string[];
-  /** Questions worth asking whatever the answers. */
-  questions: string[];
-  /** Caveats shown under every result. */
-  notes: string[];
-  links: ToolLink[];
-  asOf: string;
-};
-
-export const DECISION_TOOLS: DecisionTool[] = [gallbladderPolypTool, incidentalGallbladderCancerTool, tnbcAfterChemotherapyTool, pancreaticFirstTreatmentTool, colorectalAdjuvantChemotherapyTool, lungEarlyStageTool, prostateLocalisedTool, breastSurgeryChoiceTool, bccLowRiskTreatmentTool];
-
-export const toolRoute = (id: string) => `/tools/${id}/`;
+/** Whether the aid served under this id is compiled from a decision model. Read from the registry, never the graph. */
+export const isCompiledTool = (t: Pick<DecisionTool, "id">) => servedCompiled.has(t.id);
 
 export function toolById(id: string): DecisionTool | undefined {
   return DECISION_TOOLS.find((t) => t.id === id);
@@ -92,47 +79,31 @@ export function toolsFor(entityId: string): DecisionTool[] {
   return DECISION_TOOLS.filter((t) => t.entityIds.includes(entityId));
 }
 
-export function toolCard(tool: DecisionTool, id: string): ToolCard | undefined {
-  return tool.cards.find((c) => c.id === id);
+/**
+ * A tool as plain JSON for the interactive view. A hand-written tool's `decide` is run for every complete set of
+ * answers and each distinct result stored once; a compiled tool sends its eligibility program, which is smaller than
+ * its table and computes the same cards (src/lib/reasoning/decision-compiler.test.ts).
+ */
+export function clientTool(tool: DecisionTool): ClientTool {
+  const { decide: _decide, compiled, ...rest } = tool;
+  void _decide;
+  const base = { ...rest, cards: tool.cards, sources: tool.sources };
+  if (compiled) return { ...base, compiled: { model: compiled.model, unasked: compiled.unasked, incomparable: compiled.incomparable, ...(compiled.gapCard ? { gapCard: compiled.gapCard } : {}) }, logic: { kind: "program", ...compiled.program } };
+  const index = new Map(tool.cards.map((c, i) => [c.id, i]));
+  const rows: number[][] = [];
+  const seen = new Map<string, number>();
+  const all = enumerateAnswers(tool);
+  const table: number[] = new Array(all.length);
+  for (const a of all) {
+    const row = tool.decide(a).map((id) => {
+      const i = index.get(id);
+      if (i === undefined) throw new Error(`${tool.id}: decide returned unknown card ${id}`);
+      return i;
+    });
+    const key = row.join(",");
+    let r = seen.get(key);
+    if (r === undefined) { r = rows.length; rows.push(row); seen.set(key, r); }
+    table[answerIndex(tool, a as Answers)!] = r;
+  }
+  return { ...base, logic: { kind: "table", rows, table } };
 }
-
-export function isComplete(tool: DecisionTool, a: Answers): boolean {
-  return tool.inputs.every((i) => i.options.some((o) => o.value === a[i.id]));
-}
-
-/** Every complete set of answers, for tests and for the printed algorithm. */
-export function enumerateAnswers(tool: DecisionTool): Answers[] {
-  let out: Answers[] = [{}];
-  for (const i of tool.inputs) out = out.flatMap((a) => i.options.map((o) => ({ ...a, [i.id]: o.value })));
-  return out;
-}
-
-/** Every https URL a tool cites, deduplicated. */
-export function toolUrls(tool: DecisionTool): string[] {
-  const urls = new Set<string>();
-  urls.add(tool.guideline.url);
-  for (const s of tool.sources) urls.add(s.url);
-  for (const c of tool.cards) for (const q of c.quotes) urls.add(q.source.url);
-  return [...urls];
-}
-
-export const TONE_LABEL: Record<ToolTone, string> = {
-  surgery: "Operation recommended",
-  watch: "Follow-up scans",
-  stop: "No follow-up needed",
-  discuss: "For discussion",
-  refer: "Specialist referral",
-  info: "Context",
-};
-
-export const TONE_ICON: Record<ToolTone, ToolIcon> = { surgery: "scalpel", watch: "watch", stop: "stop", discuss: "talk", refer: "refer", info: "info" };
-
-/** Light-theme card and pill classes for each tone (accent pink for the operative decisions). */
-export const TONE_CLASS: Record<ToolTone, { card: string; pill: string }> = {
-  surgery: { card: "border-accent/40 bg-accent-soft/40", pill: "bg-accent-soft text-accent border-accent/40" },
-  watch: { card: "border-amber-200 bg-amber-50/60 dark:border-amber-900 dark:bg-amber-950/20", pill: "bg-amber-100 text-amber-900 border-amber-200 dark:bg-amber-900/40 dark:text-amber-100 dark:border-amber-900" },
-  stop: { card: "border-emerald-200 bg-emerald-50/60 dark:border-emerald-900 dark:bg-emerald-950/20", pill: "bg-emerald-100 text-emerald-900 border-emerald-200 dark:bg-emerald-900/40 dark:text-emerald-100 dark:border-emerald-900" },
-  discuss: { card: "border-sky-200 bg-sky-50/60 dark:border-sky-900 dark:bg-sky-950/20", pill: "bg-sky-100 text-sky-900 border-sky-200 dark:bg-sky-900/40 dark:text-sky-100 dark:border-sky-900" },
-  refer: { card: "border-violet-200 bg-violet-50/60 dark:border-violet-900 dark:bg-violet-950/20", pill: "bg-violet-100 text-violet-900 border-violet-200 dark:bg-violet-900/40 dark:text-violet-100 dark:border-violet-900" },
-  info: { card: "border-border bg-card", pill: "bg-foreground/5 text-muted border-border" },
-};

@@ -1,0 +1,195 @@
+import { REGULATORY_CLAIMS } from "./regulatory";
+import { incidentalGallbladder } from "./incidental-gallbladder";
+import { rccTreatment } from "./rcc-treatment";
+import { z } from "zod";
+import { paperResults } from "@/data/paper-results";
+import { graph } from "@/lib/graph";
+import {
+  ArgumentGraph, cancerParentsFrom, ClaimSchema, CohortSchema, ConsumerSchema, DefeaterSchema, ModelInputSchema, ResultBindingSchema, type CitedResult,
+} from "@/lib/reasoning/argument";
+import { DecisionModelSchema, type DecisionModel, type DecisionModelInput } from "@/lib/reasoning/decision";
+import { breastAxillaNodalRt } from "./breast-axilla-nodal-rt";
+import { breastSurgery } from "./breast-surgery";
+import { mastectomyType } from "./mastectomy-type";
+import { breastRadiotherapy } from "./breast-radiotherapy";
+import { breastSurvivorship } from "./breast-survivorship";
+import { hnsccTreatment } from "./hnscc-treatment";
+import { oesophagealTreatment } from "./oesophageal-treatment";
+import { metastaticColorectal } from "./metastatic-colorectal";
+import { sclcTreatment } from "./sclc-treatment";
+import { ovarianRecurrent } from "./ovarian-recurrent";
+import { indolentMantleLymphoma } from "./indolent-mantle-lymphoma";
+import { hodgkinLymphoma } from "./hodgkin-lymphoma";
+import { thyroidTreatment } from "./thyroid-treatment";
+import { neuroendocrineTreatment } from "./neuroendocrine-treatment";
+import { pleuralMesothelioma } from "./pleural-mesothelioma";
+import { allTreatment } from "./all-treatment";
+import { gistTreatment } from "./gist-treatment";
+import { mpnTreatment } from "./mpn-treatment";
+import { cmlTreatment } from "./cml-treatment";
+import { softTissueSarcoma } from "./soft-tissue-sarcoma";
+import { cutaneousSccMerkel } from "./cutaneous-scc-merkel";
+import { nasopharyngealCarcinoma } from "./nasopharyngeal-carcinoma";
+import { analScc } from "./anal-scc";
+import { testicularGct } from "./testicular-gct";
+import { cllTreatment } from "./cll-treatment";
+import { amlMdsTreatment } from "./aml-mds-treatment";
+import { metastaticHer2 } from "./metastatic-her2";
+import { her2Residual } from "./her2-residual";
+import { metastaticNsclc } from "./metastatic-nsclc";
+import { nsclcStage3 } from "./nsclc-stage3";
+import { nsclcResected } from "./nsclc-resected";
+import { metastaticHrpos } from "./metastatic-hrpos";
+import { hrPositiveCdk46 } from "./hr-positive-cdk46";
+import { metastaticTnbc } from "./metastatic-tnbc";
+import { tnbcResidual } from "./tnbc-residual";
+import { bccTreatment } from "./bcc-treatment";
+import { prostateLocalised } from "./prostate-localised";
+import { pancreaticFirst } from "./pancreatic-first";
+import { gallbladderPolyp } from "./gallbladder-polyp";
+import { rectalNeoadjuvant, resolveRectalCard } from "./rectal-neoadjuvant";
+import { metastaticProstate } from "./metastatic-prostate";
+import { ovarianMaintenance } from "./ovarian-maintenance";
+import { glioblastomaMgmt } from "./glioblastoma-mgmt";
+import { colonAdjuvant } from "./colon-adjuvant";
+import { melanomaIo } from "./melanoma-io";
+import { dlbclTreatment } from "./dlbcl-treatment";
+import { gynaeEndometrialCervical } from "./gynae-endometrial-cervical";
+import { biliaryTractTreatment } from "./biliary-tract-treatment";
+import { urothelialTreatment } from "./urothelial-treatment";
+import { gastricGejTreatment } from "./gastric-gej-treatment";
+import { myelomaTreatment } from "./myeloma-treatment";
+import { hccTreatment } from "./hcc-treatment";
+import { ingestionBackfill } from "./ingestion-backfill-2026-12";
+import { ingestionBackfillWave8 } from "./ingestion-backfill-wave8-2026-12";
+import { wave9hBackfill } from "./ingestion-backfill-wave9-gi-gu-2026-12";
+import { wave10hBreastBackfill } from "./ingestion-backfill-wave10-breast-2026-12";
+import { wave11iBreastBackfill } from "./ingestion-backfill-wave11-breast-2026-12";
+import { ingestionBackfillWave9HemeGynae } from "./ingestion-backfill-wave9-heme-gynae-2026-12";
+
+/**
+ * Argument graphs over the corpus's publication results, one folder per pilot slice. Each slice exports its claims,
+ * defeaters, typed result bindings, cohorts and the page cards that rest on its claims; src/lib/reasoning/gates.test.ts
+ * holds them to the rules.
+ */
+const rawSlices = [
+  ["tnbc-residual", tnbcResidual],
+  ["metastatic-tnbc", metastaticTnbc],
+  ["her2-residual", her2Residual],
+  ["metastatic-her2", metastaticHer2],
+  ["nsclc-resected", nsclcResected],
+  ["metastatic-nsclc", metastaticNsclc],
+  ["hr-positive-cdk46", hrPositiveCdk46],
+  ["metastatic-hrpos", metastaticHrpos],
+  ["colon-adjuvant", { ...colonAdjuvant, inputs: colonAdjuvant.inputs.map(resolveRectalCard) }],
+  ["rectal-neoadjuvant", rectalNeoadjuvant],
+  ["breast-surgery", breastSurgery],
+  ["breast-axilla-nodal-rt", breastAxillaNodalRt],
+  ["bcc-treatment", bccTreatment],
+  ["prostate-localised", prostateLocalised],
+  ["metastatic-prostate", metastaticProstate],
+  ["pancreatic-first", pancreaticFirst],
+  ["gallbladder-polyp", gallbladderPolyp],
+  ["ovarian-maintenance", ovarianMaintenance],
+  ["incidental-gallbladder", incidentalGallbladder],
+  ["glioblastoma-mgmt", glioblastomaMgmt],
+  ["melanoma-io", melanomaIo],
+  ["rcc-treatment", rccTreatment],
+  ["dlbcl-treatment", dlbclTreatment],
+  ["gynae-endometrial-cervical", gynaeEndometrialCervical],
+  ["biliary-tract-treatment", biliaryTractTreatment],
+  ["urothelial-treatment", urothelialTreatment],
+  ["myeloma-treatment", myelomaTreatment],
+  ["hcc-treatment", hccTreatment],
+  ["mastectomy-type", mastectomyType],
+  ["breast-radiotherapy", breastRadiotherapy],
+  ["breast-survivorship", breastSurvivorship],
+  ["gastric-gej-treatment", gastricGejTreatment],
+  ["hnscc-treatment", hnsccTreatment],
+  ["oesophageal-treatment", oesophagealTreatment],
+  ["cll-treatment", cllTreatment],
+  ["metastatic-colorectal", metastaticColorectal],
+  ["aml-mds-treatment", amlMdsTreatment],
+  ["sclc-treatment", sclcTreatment],
+  ["nsclc-stage3", nsclcStage3],
+  ["ovarian-recurrent", ovarianRecurrent],
+  ["indolent-mantle-lymphoma", indolentMantleLymphoma],
+  ["hodgkin-lymphoma", hodgkinLymphoma],
+  ["thyroid-treatment", thyroidTreatment],
+  ["neuroendocrine-treatment", neuroendocrineTreatment],
+  ["pleural-mesothelioma", pleuralMesothelioma],
+  ["all-treatment", allTreatment],
+  ["gist-treatment", gistTreatment],
+  ["mpn-treatment", mpnTreatment],
+  ["soft-tissue-sarcoma", softTissueSarcoma],
+  ["cutaneous-scc-merkel", cutaneousSccMerkel],
+  ["cml-treatment", cmlTreatment],
+  ["nasopharyngeal-carcinoma", nasopharyngealCarcinoma],
+  ["anal-scc", analScc],
+  ["testicular-gct", testicularGct],
+] as const;
+
+/**
+ * A slice with what the article-ingestion rounds added to it (docs/INGESTION-WORKFLOW.md): the additions live in their
+ * own files so that a backfill never rewrites a slice's hand-built claims.
+ */
+function extend<S extends { claims: readonly unknown[]; defeaters: readonly unknown[]; bindings: readonly unknown[]; cohorts: readonly unknown[] }>(name: string, slice: S): S {
+  const adds = [ingestionBackfill[name], ingestionBackfillWave8[name], wave9hBackfill[name], ingestionBackfillWave9HemeGynae[name], wave10hBreastBackfill[name], wave11iBreastBackfill[name]].filter((a): a is NonNullable<typeof a> => Boolean(a));
+  const regulatory = REGULATORY_CLAIMS[name] ?? [];
+  if (!adds.length && !regulatory.length) return slice;
+  return {
+    ...slice,
+    claims: [...slice.claims, ...adds.flatMap(a => a.claims), ...regulatory],
+    defeaters: [...slice.defeaters, ...adds.flatMap(a => a.defeaters)],
+    bindings: [...slice.bindings, ...adds.flatMap(a => a.bindings)],
+    cohorts: [...slice.cohorts, ...adds.flatMap(a => a.cohorts)],
+  };
+}
+
+export const namedSlices = rawSlices.map(([name, slice]) => [name, extend(name, slice)] as const) as unknown as typeof rawSlices;
+
+const slices = namedSlices.map(([, slice]) => slice);
+
+const decisionsOf = (s: (typeof slices)[number]): DecisionModelInput[] =>
+  "decisions" in s && Array.isArray(s.decisions) ? (s.decisions as DecisionModelInput[]) : [];
+
+/**
+ * Each slice by its folder name, with the decision models it holds, in registry order. The eval enumerates its
+ * per-slice probes from this and `decisionModels`, so a new slice is probed by being registered here.
+ */
+export const reasoningSlices: readonly { slice: string; decisionIds: readonly string[] }[] =
+  namedSlices.map(([slice, s]) => ({ slice, decisionIds: decisionsOf(s).map(d => d.id) }));
+
+/** Every publication result that carries an id, by id. */
+export function citableResults(): Map<string, CitedResult> {
+  const out = new Map<string, CitedResult>();
+  for (const [pmid, results] of Object.entries(paperResults)) {
+    for (const result of results) {
+      const rid = "id" in result ? result.id : undefined;
+      if (!rid) continue;
+      if (out.has(rid)) throw new Error(`Result id ${rid} is used by ${out.get(rid)!.pmid} and ${pmid}`);
+      out.set(rid, { pmid, result });
+    }
+  }
+  return out;
+}
+
+export const argumentData = {
+  claims: z.array(ClaimSchema).parse(slices.flatMap(s => s.claims)),
+  defeaters: z.array(DefeaterSchema).parse(slices.flatMap(s => s.defeaters)),
+  bindings: z.array(ResultBindingSchema).parse(slices.flatMap(s => s.bindings)),
+  cohorts: z.array(CohortSchema).parse(slices.flatMap(s => s.cohorts)),
+  consumers: z.array(ConsumerSchema).parse(slices.flatMap(s => s.consumers)),
+  inputs: z.array(ModelInputSchema).parse(slices.flatMap(s => s.inputs ?? [])),
+};
+
+export const decisionModels: DecisionModel[] = z.array(DecisionModelSchema).parse(slices.flatMap(decisionsOf));
+
+let cached: ArgumentGraph | undefined;
+/**
+ * The argument graph over every slice, comparing cancers through the corpus hierarchy (`parent` links of the cancer
+ * records), so that a colorectal trial cited for a colon claim is broader, not different, for every caller.
+ */
+export function argumentGraph(): ArgumentGraph {
+  return (cached ??= new ArgumentGraph(argumentData, citableResults(), { cancerParents: cancerParentsFrom(graph().kind("cancer")) }));
+}

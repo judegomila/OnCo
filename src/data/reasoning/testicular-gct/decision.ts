@@ -74,15 +74,15 @@ export const decisions: DecisionModelInput[] = [{
       argumentsAgainst: [reason("culine-os", "There were more deaths, a difference that could be chance.")],
     },
     {
-      id: tgctId("bep-four-cycles"), label: "Four cycles of BEP for intermediate or poor prognosis metastatic disease",
+      id: tgctId("bep-four-cycles"), label: "Four cycles of BEP for intermediate-risk or poor-risk metastatic disease",
       appliesTo: s.higherRiskBleomycin, intervention: bep, conflictsWith: [tgctId("dose-dense")],
       argumentsFor: [reason("igcccg-ns-int-os", "Modern survival figures for intermediate-prognosis non-seminoma."),
-        reason("igcccg-ns-poor-os", "Modern survival figures for poor-prognosis non-seminoma."),
+        reason("igcccg-ns-poor-os", "Modern survival figures for poor-risk non-seminoma."),
         reason("igcccg-sem-int-os", "Modern survival figures for intermediate-prognosis seminoma.")],
       argumentsAgainst: [lung, reason("getug13-pfs-5y-hr", "When markers fall slowly, intensified treatment delayed progression more.")],
     },
     {
-      id: tgctId("dose-dense"), label: "Switching to dose-dense chemotherapy when markers fall slowly (poor-prognosis non-seminoma)",
+      id: tgctId("dose-dense"), label: "Switching to dose-dense chemotherapy when markers fall slowly (poor-risk non-seminoma)",
       appliesTo: s.slowDeclineBleomycin, intervention: arms.getug13.intervention, conflictsWith: [tgctId("bep-four-cycles")],
       argumentsFor: [reason("getug13-pfs-5y-hr", "It delayed progression compared with continuing BEP."),
         reason("getug13-salvage-hdct", "Fewer people later needed high-dose chemotherapy.")],

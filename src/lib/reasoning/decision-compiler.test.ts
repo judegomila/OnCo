@@ -119,19 +119,19 @@ describe("decision compiler: card evidence", () => {
 });
 
 describe("decision compiler: compiled aids", () => {
-  it("serves 47 compiled and eight classic aids covering every decision model", () => {
+  it("serves 49 compiled and eight classic aids covering every decision model", () => {
     expect([...COMPILED_MODEL_IDS].sort()).toEqual([
       "all-treatment-decision", "aml-mds-treatment-decision", "biliary-tract-treatment-decision", "breast-axilla-nodal-rt-decision", "breast-radiotherapy-decision", "breast-survivorship-decision",
-      "cll-treatment-decision", "cutaneous-scc-decision", "dlbcl-treatment-decision", "follicular-lymphoma-decision", "gallbladder-polyp-decision", "gastric-gej-treatment-decision", "gist-treatment-decision", "glioblastoma-1l-decision", "gyn-cervical-decision", "gyn-endometrial-decision",
+      "cll-treatment-decision", "cml-treatment-decision", "cutaneous-scc-decision", "dlbcl-treatment-decision", "follicular-lymphoma-decision", "gallbladder-polyp-decision", "gastric-gej-treatment-decision", "gist-treatment-decision", "glioblastoma-1l-decision", "gyn-cervical-decision", "gyn-endometrial-decision",
       "hcc-treatment-decision", "her2-residual-adjuvant-decision", "hnscc-treatment-decision", "hodgkin-lymphoma-decision", "hr-positive-cdk46-adjuvant-decision",
       "mantle-cell-lymphoma-decision", "mastectomy-type-decision", "melanoma-io-decision", "melanoma-stage-iii-perioperative-decision", "merkel-cell-decision", "metastatic-colorectal-decision", "metastatic-her2-decision",
       "metastatic-hrpos-sequencing-decision", "metastatic-nsclc-1l-decision", "metastatic-prostate-decision", "metastatic-tnbc-sequencing-decision", "mpn-treatment-decision",
-      "myeloma-treatment-decision", "neuroendocrine-treatment-decision", "nsclc-stage3-decision", "oesophageal-treatment-decision", "ovarian-maintenance-decision", "ovarian-recurrent-decision", "pleural-mesothelioma-decision", "rcc-treatment-decision", "rectal-neoadjuvant-decision",
+      "myeloma-treatment-decision", "nasopharyngeal-carcinoma-decision", "neuroendocrine-treatment-decision", "nsclc-stage3-decision", "oesophageal-treatment-decision", "ovarian-maintenance-decision", "ovarian-recurrent-decision", "pleural-mesothelioma-decision", "rcc-treatment-decision", "rectal-neoadjuvant-decision",
       "sclc-treatment-decision", "soft-tissue-sarcoma-decision", "thyroid-treatment-decision", "tnbc-neoadjuvant-backbone-decision", "urothelial-treatment-decision",
     ]);
     // The gallbladder polyp aid is compiled and served under the hand-written aid's id, in its slot.
-    expect(COMPILED_DECISION_TOOLS).toHaveLength(47);
-    expect(DECISION_TOOLS).toHaveLength(55);
+    expect(COMPILED_DECISION_TOOLS).toHaveLength(49);
+    expect(DECISION_TOOLS).toHaveLength(57);
     expect(CLASSIC_DECISION_TOOLS).toHaveLength(8);
     expect(DECISION_TOOLS.slice(0, 9).map((t) => t.id)).toEqual(HAND_WRITTEN_DECISION_TOOLS.map((t) => t.id));
     // A count alone could hide a missing model. The classic colorectal aid maps to different models by answer.
@@ -140,9 +140,9 @@ describe("decision compiler: compiled aids", () => {
       for (const a of enumerateAnswers(t)) covered.add(TOOL_ADAPTERS[t.id].adapt(a).modelId);
     }
     const notYet = decisionModels.map(m => m.id).filter(id => !covered.has(id)).sort();
-    expect(notYet).toEqual(["cml-treatment-decision", "nasopharyngeal-carcinoma-decision"]);
+    expect(notYet).toEqual([]);
     expect(decisionModels).toHaveLength(57);
-    expect(covered.size).toBe(55);
+    expect(covered.size).toBe(57);
     for (const id of COMPILED_MODEL_IDS) {
       const config = compiledToolConfig(id)!;
       const t = toolById(config.toolId ?? id)!;
@@ -370,6 +370,74 @@ describe("decision compiler: compiled aids", () => {
     expect(meta["csccm-adjuvant-nivolumab-merkel"].claims.map(c => c.id)).toContain("csccm-admec-dfs");
     expect(meta[pair[0]].claims.map(c => c.id)).toContain("csccm-jav-b-orr");
     expect(meta["csccm-avelumab-after-chemotherapy"].claims.map(c => c.id)).toContain("csccm-jav-a-orr");
+  });
+
+  it("separates first-line CML, ASCEMBL and the two separate T315I studies", () => {
+    const t = toolById("cml-treatment-decision")!;
+    const first = { setting: "first", mutation: "unknown", response: "unknown", monitoring: "unknown" };
+    expect(t.decide(first)).toEqual(["cml-imatinib", "cml-dasatinib", "cml-nilotinib", "cml-bosutinib", "cml-asciminib-first"]);
+    const later = { ...first, setting: "later", mutation: "neither" };
+    expect(t.decide(later)).toEqual(["cml-asciminib-later", "cml-bosutinib-later", "cml-ponatinib-later"]);
+    expect(t.decide({ ...later, setting: "second" })).toEqual([GAP_CARD_ID]);
+    expect(t.decide({ ...later, mutation: "v299l" })).toEqual(["cml-ponatinib-later"]);
+    expect(t.compiled!.status({ ...later, mutation: "unknown" })["cml-asciminib-later"].eligibility).toBe("undetermined");
+    const pair = ["cml-ponatinib-t315i", "cml-asciminib-t315i-option"];
+    for (const setting of ["second", "later"]) expect(t.decide({ ...later, setting, mutation: "t315i" })).toEqual(pair);
+    expect(t.compiled!.incomparable).toContainEqual(pair);
+    const meta = metaFor(t);
+    expect(meta["cml-asciminib-first"].claims.map(c => c.id)).toContain("cml-asc4first-mmr");
+    expect(meta["cml-asciminib-later"].claims.map(c => c.id)).toContain("cml-ascembl-96w");
+    expect(meta[pair[0]].claims.map(c => c.id)).toContain("cml-optic-t315i");
+    expect(meta[pair[1]].claims.map(c => c.id)).toContain("cml-asciminib-t315i");
+  });
+
+  it("requires monitoring for both EURO-SKI and STIM1 withdrawal histories", () => {
+    const t = toolById("cml-treatment-decision")!;
+    const stop = { setting: "stop", mutation: "unknown", response: "insufficient", monitoring: "yes" };
+    expect(t.decide(stop)).toEqual([GAP_CARD_ID]);
+    for (const [response, card] of [["euro", "cml-tfr"], ["stim", "cml-tfr-imatinib"]]) {
+      const a = { ...stop, response };
+      expect(t.decide(a)).toEqual([card]);
+      expect(t.compiled!.status(a)[card].eligibility).toBe("applies");
+      expect(t.decide({ ...a, monitoring: "no" })).toEqual([GAP_CARD_ID]);
+      expect(t.compiled!.status({ ...a, monitoring: "unknown" })[card].eligibility).toBe("undetermined");
+    }
+  });
+
+  it("uses the presenting NPC stage for GEM2012 and CONTINUUM and the completed regimen for DIPPER", () => {
+    const t = toolById("nasopharyngeal-carcinoma-decision")!;
+    const local = { setting: "local", stage: "high", prior: "unknown", checkpoint: "none" };
+    const induction = ["npc-cisplatin-radiotherapy", "npc-gp-induction"];
+    expect(t.decide(local)).toEqual([...induction, "npc-sintilimab-curative"]);
+    expect(t.decide({ ...local, stage: "t3n1" })).toEqual(induction);
+    expect(t.decide({ ...local, stage: "other" })).toEqual(["npc-cisplatin-radiotherapy"]);
+    const after = { ...local, setting: "after" };
+    const card = "npc-camrelizumab-adjuvant";
+    expect(t.decide(after)).toEqual([card]);
+    expect(t.compiled!.status(after)[card].eligibility).toBe("applies");
+    expect(t.compiled!.status({ ...after, setting: "after-unknown" })[card].eligibility).toBe("undetermined");
+    expect(t.decide({ ...after, stage: "t3n1" })).toEqual([GAP_CARD_ID]);
+    expect(t.decide({ ...after, setting: "other" })).toEqual([GAP_CARD_ID]);
+    const meta = metaFor(t);
+    expect(meta["npc-gp-induction"].claims.map(c => c.id)).toContain("npc-gem2012-rfs-hr");
+    expect(meta["npc-sintilimab-curative"].claims.map(c => c.id)).toContain("npc-cont-efs-hr");
+    expect(meta[card].claims.map(c => c.id)).toContain("npc-dipper-efs-hr");
+  });
+
+  it("separates JUPITER-02, CAPTAIN-1st and RATIONALE-309 from KEYNOTE-122 and POLARIS-02 after platinum", () => {
+    const t = toolById("nasopharyngeal-carcinoma-decision")!;
+    const first = { setting: "spread", stage: "unknown", prior: "none", checkpoint: "none" };
+    expect(t.decide(first)).toEqual(["npc-gp-first-line", "npc-toripalimab-gp", "npc-camrelizumab-gp", "npc-tislelizumab-gp"]);
+    expect(t.decide({ ...first, checkpoint: "given" })).toEqual(["npc-gp-first-line"]);
+    const later = { ...first, prior: "platinum" };
+    expect(t.decide(later)).toEqual(["npc-pembrolizumab-later", "npc-toripalimab-later"]);
+    expect(t.decide({ ...later, checkpoint: "given" })).toEqual([GAP_CARD_ID]);
+    expect(t.compiled!.status({ ...later, checkpoint: "unknown" })["npc-toripalimab-later"].eligibility).toBe("undetermined");
+    const meta = metaFor(t);
+    for (const [card, claim] of [
+      ["npc-toripalimab-gp", "npc-jup-os-hr"], ["npc-camrelizumab-gp", "npc-cap-os-hr"], ["npc-tislelizumab-gp", "npc-r309-pfs-hr"],
+      ["npc-pembrolizumab-later", "npc-kn122-os-hr"], ["npc-toripalimab-later", "npc-polaris-orr"],
+    ]) expect(meta[card].claims.map(c => c.id), card).toContain(claim);
   });
 
   it("makes each option a card that quotes its cited results word for word", () => {

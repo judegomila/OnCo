@@ -2848,6 +2848,110 @@ const INLINE_CONFIGS: Record<string, CompileConfig> = {
     ],
     asOf: "2026-12-12",
   },
+  "cml-treatment-decision": {
+    cancerId: "cml-chronic-phase",
+    entityIds: ["cml", "cml-chronic-phase"],
+    title: "Treatment for chronic myeloid leukaemia (CML) in chronic phase",
+    short: "Starting, changing or stopping treatment for CML",
+    lede: `Explore the studies behind a first treatment, a change of medicine or a monitored attempt to stay in remission without treatment. ${LEDE_END}`,
+    icon: "compass",
+    guideline: model("cml-treatment", "cml-treatment-decision"),
+    questions: [
+      { id: "setting", label: "What are you discussing with your team?", hint: "The medicines here are called tyrosine kinase inhibitors (TKIs).", icon: "layers", options: [
+        { value: "first", label: "Choosing a first TKI after diagnosis", set: { cmlSetting: ["newly-diagnosed"] } },
+        { value: "second", label: "Changing treatment after one TKI did not work or caused intolerable side effects", set: { cmlSetting: ["resistant-or-intolerant-after-one"] } },
+        { value: "later", label: "Changing treatment after two or more TKIs did not work or caused intolerable side effects", set: { cmlSetting: ["resistant-or-intolerant-after-multiple"] } },
+        { value: "stop", label: "Considering stopping treatment in remission", set: { cmlSetting: ["considering-discontinuation"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "mutation", label: "Has a BCR::ABL1 mutation test found either of these changes?", hint: "This matters when changing treatment.", icon: "flag", options: [
+        { value: "t315i", label: "T315I", set: { cmlMutation: ["t315i"] } },
+        { value: "v299l", label: "V299L", set: { cmlMutation: ["v299l"] } },
+        { value: "neither", label: "Tested and neither was found", set: { cmlMutation: ["neither"] } },
+        { value: "unknown", label: "Not tested, not known or does not apply" },
+      ] },
+      { id: "response", label: "If considering stopping, which history has your team confirmed?", icon: "clock",
+        hint: "EURO-SKI required at least three years on a TKI without treatment failure and at least one year of confirmed deep molecular response.",
+        options: [
+          { value: "stim", label: "I meet those criteria and CML was undetectable for at least two years on imatinib", set: { cmlTfrHistory: ["euro-ski-and-stim1"] } },
+          { value: "euro", label: "I meet the EURO-SKI criteria alone", set: { cmlTfrHistory: ["euro-ski"] } },
+          { value: "insufficient", label: "I do not meet the EURO-SKI criteria", set: { cmlTfrHistory: ["insufficient"] } },
+          { value: "unknown", label: "Not known or not considering stopping" },
+        ] },
+      { id: "monitoring", label: "Could you have regular BCR::ABL1 blood tests after stopping?", icon: "watch", options: [
+        { value: "yes", label: "Yes, monitoring is available", set: { cmlMonitoring: ["available"] } },
+        { value: "no", label: "No, monitoring is unavailable", set: { cmlMonitoring: ["unavailable"] } },
+        { value: "unknown", label: "Not known or not considering stopping" },
+      ] },
+    ],
+    unasked: [],
+    toolQuestions: [
+      "How do my other health conditions affect the choice of TKI?",
+      "What do my BCR::ABL1 results tell us about how well treatment is working?",
+      "If we stop treatment, how often will I have blood tests and what result would mean restarting?",
+    ],
+    notes: [
+      "The studies in people with T315I did not compare ponatinib and asciminib directly.",
+      "The stopping studies followed people closely. Discuss monitoring and when to restart with your team before making any change.",
+    ],
+    links: [
+      { label: "Chronic myeloid leukaemia in chronic phase", href: "/cancers/cml-chronic-phase/" },
+      { label: "EURO-SKI", href: "/trials/cml-euro-ski/" },
+      { label: "STIM1", href: "/trials/cml-stim1/" },
+    ],
+    asOf: "2026-12-12",
+  },
+  "nasopharyngeal-carcinoma-decision": {
+    cancerId: "nasopharyngeal",
+    entityIds: ["nasopharyngeal"],
+    title: "Treatment for nasopharyngeal carcinoma",
+    short: "Nasopharyngeal cancer by stage of care",
+    lede: `See which studies match your stage and previous treatment, including studies for cancer that has come back or spread. ${LEDE_END}`,
+    icon: "compass",
+    guideline: model("nasopharyngeal-carcinoma", "nasopharyngeal-carcinoma-decision"),
+    questions: [
+      { id: "setting", label: "Where are you in treatment?", icon: "layers", options: [
+        { value: "local", label: "Locally or regionally advanced cancer, before any treatment", set: { npcSetting: ["locoregionally-advanced-untreated"] } },
+        { value: "after", label: "Finished gemcitabine and cisplatin followed by radiotherapy with cisplatin", set: { npcSetting: ["after-induction-chemoradiotherapy"] }, drugs: ["gemcitabine", "cisplatin"] },
+        { value: "after-unknown", label: "Finished chemotherapy followed by chemoradiotherapy, medicines unknown", set: { npcSetting: ["after-induction-chemoradiotherapy"] }, priorUnknown: true },
+        { value: "spread", label: "The cancer has come back or spread to distant sites", set: { npcSetting: ["recurrent-or-metastatic"] } },
+        { value: "other", label: "I completed a different course of treatment, or none of these applies", set: { npcSetting: ["other"] } },
+        { ...NOT_KNOWN, priorUnknown: true },
+      ] },
+      { id: "stage", label: "What were the T and N stages before treatment?", hint: "T describes the tumour and N describes nearby lymph nodes. Check the stage with your team.", icon: "scan", options: [
+        { value: "high", label: "N2 or N3, or T4 with N1", set: { npcRiskGroup: ["n2-3-or-t4n1"] } },
+        { value: "t3n1", label: "T3 with N1", set: { npcRiskGroup: ["t3n1"] } },
+        { value: "other", label: "Another combination", set: { npcRiskGroup: ["other"] } },
+        NOT_KNOWN,
+      ] },
+      { id: "prior", label: "Have you had drug treatment for cancer that came back or spread?", hint: "Count only medicines given for the recurrence or spread.", icon: "clock", options: [
+        { value: "none", label: "No, this would be the first treatment for it", set: { npcPriorSystemic: ["none"] } },
+        { value: "platinum", label: "Yes, the cancer grew after platinum chemotherapy", set: { npcPriorSystemic: ["platinum"] } },
+        { value: "unknown", label: "Not known or does not apply" },
+      ] },
+      { id: "checkpoint", label: "Have you had a PD-1 or PD-L1 immunotherapy at any stage?", icon: "flag", options: [
+        { value: "none", label: "No", set: { npcPriorPd1: ["none"] } },
+        { value: "given", label: "Yes", set: { npcPriorPd1: ["given"] } },
+        NOT_KNOWN,
+      ] },
+    ],
+    unasked: [],
+    toolQuestions: [
+      "Which studies included people with my tumour and lymph node stage?",
+      "How do the medicines I have already had affect my options now?",
+      "Which side effects would I need to report straight away?",
+    ],
+    notes: [
+      "Starting immunotherapy before radiotherapy and starting it after chemoradiotherapy were studied separately.",
+      "The studies adding immunotherapy to first treatment for cancer that came back or spread did not compare the immunotherapies directly.",
+    ],
+    links: [
+      { label: "Nasopharyngeal carcinoma", href: "/cancers/nasopharyngeal/" },
+      { label: "DIPPER", href: "/trials/dipper/" },
+      { label: "JUPITER-02", href: "/trials/jupiter-02/" },
+    ],
+    asOf: "2026-12-12",
+  },
 };
 
 const CONFIGS: Record<string, CompileConfig> = { ...INLINE_CONFIGS, ...COMPILED_TOOL_CONFIGS };

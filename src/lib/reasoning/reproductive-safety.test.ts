@@ -94,6 +94,10 @@ describe("Wave 17B2: the labels Wave 16J found missing or misread", () => {
     const [topical, ...rest] = pregnancyAlerts(drugs, pregnant, { optionId: "bcc-fluorouracil" });
     expect(rest).toEqual([]);
     expect(topical).toMatchObject({ gate: "pregnancy-contraindicated", severity: "contraindicated", drugs: ["fluorouracil-topical"] });
+    for (const text of [topical.detail, topical.basis, topical.sources[0].label]) {
+      expect(text).toContain("topical fluorouracil");
+      expect(text).not.toMatch(/fluorouracil-topical|bcc-fluorouracil|pregnancyStatus/);
+    }
     expect(topical.sources[0].text).toBe("EFUDEX is contraindicated in women who are or may become pregnant during therapy.");
     expect(topical.sources[0].url).toContain("35de1c1c-bef5-46c5-b6f8-ea032147411c");
     expect(topical.sources.map(s => s.text).join(" ")).not.toMatch(/FAVLYXA/);
@@ -138,6 +142,21 @@ describe("Wave 17B2: the labels Wave 16J found missing or misread", () => {
 
 describe("pregnancyAlerts", () => {
   const pregnant = P({ pregnancyStatus: ["pregnant"] });
+
+  it("uses medicine names in prose while keeping each product's ID, label URL and exact quote", () => {
+    for (const [id, name] of [
+      ["ropeginterferon-alfa-2b", "ropeginterferon alfa-2b"], ["cpx-351", "CPX-351"],
+      ["trifluridine-tipiracil", "trifluridine/tipiracil"], ["nab-paclitaxel", "albumin-bound paclitaxel"],
+      ["trastuzumab-deruxtecan", "trastuzumab deruxtecan"], ["liposomal-irinotecan", "liposomal irinotecan"],
+    ]) {
+      const [alert] = pregnancyAlerts([id], pregnant);
+      expect(alert.drugs).toEqual([id]);
+      expect(alert.detail).toContain(name);
+      expect(alert.sources[0].label).toContain(name);
+      expect(alert.sources[0].url).toContain(DAILYMED_SETIDS[id]);
+      expect(alert.sources[0].text).toBe(FETAL_HARM_TEXT[id]);
+    }
+  });
 
   it("contraindicates a drug the label contraindicates in pregnancy, and holds one that can harm a fetus", () => {
     expect(pregnancyAlerts(["daratumumab", "lenalidomide", "dexamethasone"], pregnant)).toMatchObject([

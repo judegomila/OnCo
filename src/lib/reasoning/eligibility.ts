@@ -122,6 +122,7 @@ const dimensions = [
   "mfRisk", "mfPlatelets", "mfAnaemia", "mfPriorJak", "pvRisk", "pvHydroxyurea", "pvSpleen", "pvPhlebotomy",
   "csccSetting", "mccSetting", "mccPriorSystemic",
   "npcSetting", "npcRiskGroup", "npcPriorSystemic", "npcPriorPd1",
+  "analExtent", "analPriorPd1", "analHsilPopulation",
 ];
 
 /** Exhaustive quantity dimensions whose full-domain restriction equals leaving the dimension open. */

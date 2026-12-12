@@ -1,4 +1,4 @@
-{"fetched":"2026-12-09","source":"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi; https://api.crossref.org/works",
+{"fetched":"2026-12-10","source":"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi; https://api.crossref.org/works",
 "ids":{
 "653575":{"title":"Preservation of the pylorus in pancreaticoduodenectomy","year":1978,"journal":"Surg Gynecol Obstet"},
 "959840":{"title":"The clonal evolution of tumor cell populations","year":1976,"journal":"Science","doi":"10.1126/science.959840"},

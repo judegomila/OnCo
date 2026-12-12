@@ -52,7 +52,7 @@ import { cyp2d6Alerts, fertilityCounselling, pregnancyAlerts, type FertilityProm
  *                               against MSI) or cannot carry (a negative plasma test with tissue untested) is withdrawn,
  *                               so the options that turn on it are undetermined and name the dimension.
  *   contextSafetyFindings       patient-specific cautions from measured atoms and treatment history: ejection fraction,
- *                               active ILD, neuropathy grade, cumulative anthracycline dose, platinum-free interval,
+ *                               active ILD, neuropathy grade, cumulative anthracycline or cisplatin dose, QTc, platinum-free interval,
  *                               Lu-PSMA doses given, FDG/PSMA discordance, myeloma frailty, and recurrence within 12
  *                               months of the same drug or class.
  */
@@ -288,22 +288,24 @@ export type SafetyGateId =
   // Pemetrexed below its renal floor, and the reproductive and CYP2D6 gates of reproductive-safety.ts (Wave 16A).
   | "pemetrexed-renal" | ReproductiveGateId
   // A reduced ejection fraction before a drug whose label asks for it before the first dose (Wave 17B1).
-  | "cardiac-lvef-labelled";
+  | "cardiac-lvef-labelled"
+  | "cisplatin-cumulative";
 
 /** Gates on measured atoms and treatment history (`EvaluationContext`), and the one caution on myeloma frailty. */
 export type ContextGateId =
   | "cisplatin-measured" | "cardiac-lvef-measured" | "ild-measured" | "neuropathy-measured" | "anthracycline-cumulative"
   | "platinum-free-interval" | "lu-psma-doses" | "fdg-psma-discordance" | "frailty-intensive" | "early-retreatment"
   // A measured QTc against each drug's own starting limit (Wave 17B1).
-  | "qtc-measured";
+  | "qtc-measured"
+  | "cisplatin-cumulative";
 
 export type SafetyAlert = {
   option: string;
   gate: SafetyGateId;
   kind: "contraindication" | "unverified-fitness" | "assay-sensitivity";
   severity: SafetySeverity;
-  /** The patient fact that set the gate off. */
-  dimension: Dimension;
+  /** A stated dimension or the measured cumulative exposure that set the gate off. */
+  dimension: Dimension | "priorCisplatinMgM2";
   values: readonly string[];
   /** The option's drugs that trip the gate; empty for an assay gate. */
   drugs: string[];
@@ -317,7 +319,7 @@ export type ContraindicatedOption = {
   option: string;
   /** The stronger of its alerts: contraindicated over hold. */
   severity: "contraindicated" | "hold";
-  dimensions: Dimension[];
+  dimensions: SafetyAlert["dimension"][];
   reasons: SafetyAlert[];
 };
 
@@ -753,10 +755,25 @@ export function unreadFactsFor(model: DecisionModel, patient: Situation, cancerP
 export function contraindicationAlertsFor(
   g: ArgumentGraph, model: DecisionModel, patient: Situation,
   evaluations?: readonly (Pick<OptionEvaluation, "id" | "eligibility"> & Partial<Pick<OptionEvaluation, "criteria" | "situationEligibility">>)[],
+  context: EvaluationContext = {},
 ): SafetyAlert[] {
   const parents = g.cancerParents;
-  const eligibility = new Map((evaluations ?? evaluateDecision(g, model, patient)).map(e => [e.id, evidenceEligibility(e)]));
-  return model.options.flatMap(o => optionAlerts(model, o, patient, eligibility.get(o.id) !== "ineligible", parents));
+  const eligibility = new Map((evaluations ?? evaluateDecision(g, model, patient, context)).map(e => [e.id, evidenceEligibility(e)]));
+  return model.options.flatMap(o => {
+    const open = eligibility.get(o.id) !== "ineligible";
+    const alerts = optionAlerts(model, o, patient, open, parents);
+    if (open && context.atoms) {
+      for (const f of measuredDrugFindings(optionDrugs(o), patient, context.atoms, strategyAlternatives(o.intervention))) {
+        const qt = f.gate === "qtc-measured";
+        alerts.push({
+          option: o.id, gate: qt ? "qt-prolongation" : "cisplatin-cumulative", kind: "contraindication", severity: f.severity,
+          dimension: qt ? "baselineQtc" : "priorCisplatinMgM2", values: [String(f.value)], drugs: f.drugs,
+          deferredToModel: false, detail: f.detail, basis: f.basis,
+        });
+      }
+    }
+    return alerts;
+  });
 }
 
 const readsCache = new WeakMap<object, Map<unknown, Set<Dimension>>>();
@@ -897,7 +914,7 @@ export const ELIGIBILITY_GATE_DIMENSIONS: readonly Dimension[] = ["checkpointEli
 
 /** Whether an alert decides eligibility in the engine: an exclusion on an enrolment dimension the model leaves to the gates. */
 export const decidesEligibility = (a: SafetyAlert): boolean =>
-  a.severity !== "warning" && !a.deferredToModel && ELIGIBILITY_GATE_DIMENSIONS.includes(a.dimension);
+  a.severity !== "warning" && !a.deferredToModel && ELIGIBILITY_GATE_DIMENSIONS.some(d => d === a.dimension);
 
 const num = (atoms: AtomicValues | undefined, key: string): number | undefined => {
   const v = atoms?.[key];
@@ -1036,6 +1053,54 @@ function retreatment(drugs: readonly string[], lines: readonly PriorLine[], mont
   return out;
 }
 
+export function measuredQtcMs(atoms: AtomicValues | undefined): number | undefined {
+  const ms = num(atoms, "qtcMs");
+  return ms !== undefined && ms > 0 ? ms : undefined;
+}
+
+type MeasuredDrugFinding = ContextFinding & { gate: "qtc-measured" | "cisplatin-cumulative"; value: number };
+
+/** Shared by the board and the plan. These measurements affect safety, independently of trial eligibility. */
+function measuredDrugFindings(
+  drugs: readonly string[], patient: Situation, atoms: AtomicValues | undefined, alternatives: readonly (readonly string[])[],
+): MeasuredDrugFinding[] {
+  const out: MeasuredDrugFinding[] = [];
+  const of = (list: readonly string[]) => drugs.filter(d => list.includes(d));
+  // The measured QTc and the stated band (`baselineQtc`) are one fact: where the band is stated above 480 ms, the
+  // Situation gate speaks. A measured value refines a band of "480 or below" against a 450 ms limit.
+  const qtc = measuredQtcMs(atoms);
+  if (qtc !== undefined && !allIn(valuesOf(patient, "baselineQtc"), ["qtc-over-480"])) {
+    const over = of(QT_START_THRESHOLD).filter(d => qtcBarsStart(d, qtc));
+    const swap = replaceable(over, over, { cancer: "", alternatives });
+    const held = over.filter(d => !swap.some(s => s.drug === d));
+    const limits = (ds: readonly string[]) => ds.map(d => `${d} only ${QT_BARRED_AT_LIMIT.includes(d) ? "below" : "at or below"} ${QT_START_LIMIT_MS[d]} ms`).join(", ");
+    if (held.length) {
+      out.push({ gate: "qtc-measured", value: qtc, severity: "hold", drugs: held, basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, and the label starts ${limits(held)}: not started at this QTc; electrolytes and other QT-prolonging medicines are reviewed and the ECG repeated` });
+    }
+    if (swap.length) {
+      out.push({ gate: "qtc-measured", value: qtc, severity: "warning", drugs: swap.map(s => s.drug), basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, and the label starts ${limits(swap.map(s => s.drug))}; the option allows ${swap.map(s => `${s.by.join(" or ")} in place of ${s.drug}`).join(", ")}, and only that can be started` });
+    }
+    const monitored = qtc > 480 ? of(QT_MONITORED) : [];
+    if (monitored.length) {
+      out.push({ gate: "qtc-measured", value: qtc, severity: "warning", drugs: monitored, basis: QT_MEASURED_BASIS,
+        detail: `measured QTc ${qtc} ms, above 480 ms, and this option gives ${monitored.join(", ")}, which prolong the QT interval: electrolytes, other QT-prolonging medicines and ECG monitoring need review before starting` });
+    }
+  }
+
+  // The review describes when sensory neuropathy often emerges. The label sets no lifetime dose ceiling.
+  const prior = num(atoms, "priorCisplatinMgM2");
+  if (prior !== undefined && prior >= 300 && drugs.includes("cisplatin")) {
+    out.push({
+      gate: "cisplatin-cumulative", value: prior, severity: "warning", drugs: ["cisplatin"],
+      detail: `The cumulative cisplatin dose already given is ${prior} mg/m². Review nerve symptoms, hearing and kidney function before further cisplatin.`,
+      basis: "Sensory neuropathy often becomes evident after at least 300 mg/m² of cisplatin and can occur earlier (Albers and colleagues, Cochrane review, https://pmc.ncbi.nlm.nih.gov/articles/PMC10891440/). This dose prompts review. The US label describes worsening nerve and kidney toxicity with repeated courses and cumulative hearing toxicity (sections 5.1, 5.2 and 5.6, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6).",
+    });
+  }
+  return out;
+}
+
 /**
  * Patient-specific cautions from what the evaluation context measures and records, for an option's drugs. Each fires on
  * a measured value or a recorded history, never on its absence, and names the value. Severities as for `SAFETY_GATES`:
@@ -1044,32 +1109,9 @@ function retreatment(drugs: readonly string[], lines: readonly PriorLine[], mont
 export function contextSafetyFindings(
   drugs: readonly string[], patient: Situation, context: EvaluationContext = {}, alternatives: readonly (readonly string[])[] = [],
 ): ContextFinding[] {
-  const out: ContextFinding[] = [];
+  const out: ContextFinding[] = measuredDrugFindings(drugs, patient, context.atoms, alternatives);
   const atoms = context.atoms;
   const of = (list: readonly string[]) => drugs.filter(d => list.includes(d));
-
-  // The measured QTc and the stated band (`baselineQtc`) are one fact: where the band is stated above 480 ms, the
-  // Situation gate speaks. A measured value refines a band of "480 or below" against a 450 ms limit.
-  const qtc = num(atoms, "qtcMs");
-  if (qtc !== undefined && !allIn(valuesOf(patient, "baselineQtc"), ["qtc-over-480"])) {
-    const over = of(QT_START_THRESHOLD).filter(d => qtcBarsStart(d, qtc));
-    const swap = replaceable(over, over, { cancer: "", alternatives });
-    const held = over.filter(d => !swap.some(s => s.drug === d));
-    const limits = (ds: readonly string[]) => ds.map(d => `${d} only ${QT_BARRED_AT_LIMIT.includes(d) ? "below" : "at or below"} ${QT_START_LIMIT_MS[d]} ms`).join(", ");
-    if (held.length) {
-      out.push({ gate: "qtc-measured", severity: "hold", drugs: held, basis: QT_MEASURED_BASIS,
-        detail: `measured QTc ${qtc} ms, and the label starts ${limits(held)}: not started at this QTc; electrolytes and other QT-prolonging medicines are reviewed and the ECG repeated` });
-    }
-    if (swap.length) {
-      out.push({ gate: "qtc-measured", severity: "warning", drugs: swap.map(s => s.drug), basis: QT_MEASURED_BASIS,
-        detail: `measured QTc ${qtc} ms, and the label starts ${limits(swap.map(s => s.drug))}; the option allows ${swap.map(s => `${s.by.join(" or ")} in place of ${s.drug}`).join(", ")}, and only that can be started` });
-    }
-    const monitored = qtc > 480 ? of(QT_MONITORED) : [];
-    if (monitored.length) {
-      out.push({ gate: "qtc-measured", severity: "warning", drugs: monitored, basis: QT_MEASURED_BASIS,
-        detail: `measured QTc ${qtc} ms, above 480 ms, and this option gives ${monitored.join(", ")}, which prolong the QT interval: electrolytes, other QT-prolonging medicines and ECG monitoring need review before starting` });
-    }
-  }
 
   const cis = cisplatinIneligibility(atoms);
   if (cis.length && drugs.includes("cisplatin") && drugs.includes("carboplatin")) {

@@ -86,6 +86,24 @@ describe("the enrolment and caveat side channel", () => {
     expect(decided(ps2).strata).toEqual(decided(stripped).strata);
   });
 
+  it("reports each renal trial's KPS minimum without inferring admission from ECOG", () => {
+    for (const [option, cohort] of [
+      ["opt-rcc-1l-nivolumab-ipilimumab", "cm214-itt"],
+      ["opt-rcc-1l-pembrolizumab-axitinib", "kn426-itt"],
+      ["opt-rcc-1l-nivolumab-cabozantinib", "cm9er-itt"],
+      ["opt-rcc-1l-lenvatinib-pembrolizumab", "clear-itt"],
+    ]) {
+      for (const { row } of [board(option, { performanceStatus: ["2"] }), board(option, { performanceStatus: ["3-4"] }), board(option, {}, { ecogScore: 3 })]) {
+        const notes = row.caveats.filter(c => c.dimension === "performanceStatus");
+        expect(notes, cohort).toHaveLength(1);
+        expect(notes[0]).toMatchObject({ kind: "enrolment-uncertain", cohorts: [cohort] });
+        expect(notes[0].detail).toMatch(/Karnofsky.*KPS ≥ 70.*ECOG.*cannot establish/);
+        expect(notes[0].detail).not.toContain("no enrolment limit");
+        expect(row.enrolment?.cohorts.find(c => c.from === cohort)?.findings.find(f => f.criterion === "ecog")?.fit).toBe("not-stated");
+      }
+    }
+  });
+
   it("names a performance status or active brain disease no recorded limit covers", () => {
     const ps2 = board("ovarian-olaparib", { performanceStatus: ["2"] });
     expect(ps2.row.caveats.find(c => c.kind === "enrolment-unrecorded")?.detail).toMatch(/ECOG/);

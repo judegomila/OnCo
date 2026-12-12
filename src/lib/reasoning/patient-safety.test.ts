@@ -123,6 +123,25 @@ describe("checkpointEligibility: ineligible", () => {
 });
 
 describe("renalFunction and cisplatin", () => {
+  it("prompts review at 300 mg/m² of prior cisplatin without excluding another course", () => {
+    const { m, patient, o } = boardFixture("opt-nsclc-cisplatin");
+    for (const priorCisplatinMgM2 of [299, 300, 350]) {
+      const context = { atoms: { priorCisplatinMgM2 } };
+      const b = tumorBoard(g, m, patient, context);
+      const warnings = b.safetyWarnings.filter(a => a.option === o.id && a.gate === "cisplatin-cumulative");
+      const issues = validatePlan(g, m, patient, [o.id], [], context).issues.filter(i => /cumulative cisplatin/.test(i.detail));
+      expect(warnings).toHaveLength(priorCisplatinMgM2 >= 300 ? 1 : 0);
+      expect(issues.map(i => i.detail)).toEqual(warnings.map(w => w.detail));
+      expect(b.contraindicated.map(c => c.option)).not.toContain(o.id);
+      if (priorCisplatinMgM2 >= 300) {
+        expect(issues[0]).toMatchObject({ severity: "warning", kind: "safety-warning" });
+        expect(warnings[0].detail).toContain(`${priorCisplatinMgM2} mg/m²`);
+        expect(warnings[0].basis).toContain("PMC10891440");
+      }
+      expect(contextSafetyFindings(["carboplatin"], patient, context)).toEqual([]);
+    }
+  });
+
   it("rules cisplatin out below a creatinine clearance of 60 in resected NSCLC", () => {
     const m = model("nsclc-resected-adjuvant-decision");
     const base = P({ cancer: "nsclc", phase: ["adjuvant-after-primary-surgery"], lungStage: ["II"], stagingEdition: ["ajcc-7"], adjuvantChemotherapy: ["not-given"] });
@@ -1111,6 +1130,27 @@ describe("Wave 17B1: labelled QTc limits and a measured QTc", () => {
     expect(qtc(["quizartinib"], 500, { baselineQtc: ["qtc-over-480"] })).toEqual([]);
     // A band of 480 or below is refined, not contradicted, by a measured 465 ms.
     expect(qtc(["quizartinib"], 465, { baselineQtc: ["qtc-480-or-below"] }).map(x => x.severity)).toEqual(["hold"]);
+  });
+
+  it("uses the same measured QTc limits on the board and leaves a permitted alternative available", () => {
+    const at = (id: string, qtcMs: number, extra = {}) => {
+      const { m, patient, o } = boardFixture(id, extra);
+      const b = tumorBoard(g, m, patient, { atoms: { qtcMs }, priorDrugs: o.requiresPrior });
+      const row = b.options.find(r => r.id === id)!;
+      expect(row.requiredScreens.some(s => s.dimension === "baselineQtc")).toBe(false);
+      return { b, alerts: row.safety.filter(a => a.dimension === "baselineQtc") };
+    };
+    const quiz = "aml-quizartinib-chemotherapy";
+    expectExcluded(at("opt-hrpos-ribociclib", 450).b, "opt-hrpos-ribociclib", "hold", "baselineQtc");
+    expect(at(quiz, 450).alerts).toEqual([]);
+    expectExcluded(at(quiz, 460, { baselineQtc: ["qtc-480-or-below"] }).b, quiz, "hold", "baselineQtc");
+    expect(at(quiz, 490, { baselineQtc: ["qtc-over-480"] }).alerts).toHaveLength(1);
+    expect(at("mpn-pacritinib", 460).alerts).toEqual([]);
+    expect(at("mpn-pacritinib", 480).alerts).toEqual([]);
+    expectExcluded(at("mpn-pacritinib", 481).b, "mpn-pacritinib", "hold", "baselineQtc");
+    const alt = at("thy-cabozantinib-or-vandetanib", 460);
+    expect(alt.alerts).toMatchObject([{ severity: "warning", drugs: ["vandetanib"] }]);
+    expect(alt.alerts[0].detail).toContain("cabozantinib in place of vandetanib");
   });
 
   it("holds quizartinib in a plan at a measured QTc of 465 ms", () => {

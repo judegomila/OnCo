@@ -873,7 +873,8 @@
    "referenceGroup": "Placebo",
    "confidenceInterval": {
     "lower": 0.67,
-    "upper": 1.11
+    "upper": 1.11,
+    "levelPercent": 95
    },
    "maturity": {
     "note": "Secondary survival analysis"

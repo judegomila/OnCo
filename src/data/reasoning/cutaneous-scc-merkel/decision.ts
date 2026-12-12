@@ -31,7 +31,7 @@ export const decisions: DecisionModelInput[] = [{
       appliesTo: s.neoadjuvant, intervention: arms.cemiplimab.intervention,
       argumentsFor: [reason("neo-pcr", "In a single-group study, about half of tumours had no living cancer at surgery."),
         reason("neo-efs-54m", "Most people were still free of an event at the final analysis.")],
-      argumentsAgainst: [reason("neo-ae", "Some people had serious adverse events before or around surgery."), ...rejection],
+      argumentsAgainst: [reason("neo-ae", "Some people had adverse events of grade 3 or higher during the study."), ...rejection],
     },
     {
       id: csccm("cemiplimab-advanced"), label: "Cemiplimab for advanced disease that surgery or radiotherapy cannot cure",
@@ -39,7 +39,8 @@ export const decisions: DecisionModelInput[] = [{
       argumentsFor: [reason("emp-mets-orr", "Tumours shrank in about half of people with metastatic disease."),
         reason("emp-la-orr", "Responses also occurred in locally advanced disease."),
         reason("emp-final-orr", "The response rate held up with longer follow-up.")],
-      argumentsAgainst: [reason("emp-final-sae", "Serious side effects occurred in about a third of people."), ...rejection],
+      argumentsAgainst: [reason("emp-final-sae", "Serious side effects occurred in about a third of people."),
+        reason("emp-la-ae", "The locally advanced group had one treatment-related death after aspiration pneumonia developed."), ...rejection],
     },
     {
       id: csccm("pembrolizumab-advanced"), label: "Pembrolizumab for advanced disease that surgery or radiotherapy cannot cure",
@@ -72,7 +73,7 @@ export const decisions: DecisionModelInput[] = [{
       appliesTo: s.firstLineMcc, intervention: arms.pembrolizumab.intervention, uncertainties: [merkelGap.id],
       argumentsFor: [reason("kn17-orr", "More than half of people had a response in a single-group study."),
         reason("kn17-os-3y", "More than half were alive at three years.")],
-      argumentsAgainst: [reason("kn17-ae", "Serious side effects were common enough to stop treatment in some.")],
+      argumentsAgainst: [reason("kn17-ae", "Side effects led some people to stop pembrolizumab. The 2019 report included one treatment-related death.")],
     },
     {
       id: csccm("retifanlimab-first-line"), label: "Retifanlimab as first systemic treatment for advanced disease",

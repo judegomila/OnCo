@@ -3,7 +3,7 @@ import { assessorOf, endpointFamily, interactionSignificant, isModelBased, landm
 import { evaluateDecision, optionSituations, type DecisionModel, type DecisionOption, type EvaluationContext, type MissingDimension, type OptionEvaluation } from "./decision";
 import { interventionDrugs, interventionKey, payloadClassOf, type InterventionItem } from "./intervention";
 import { assayResolvedPatient, planSafetyIssues } from "./patient-safety";
-import { DIMENSION_NAMES, cancerRelation, dimensionRelation, normalizeSituation, within, type Dimension, type DimensionGap, type Situation } from "./situation";
+import { cancerRelation, dimensionRelation, normalizeSituation, situationDimensions, within, type Dimension, type DimensionGap, type Situation } from "./situation";
 
 /**
  * THE SEMI-FORMAL REASONER.
@@ -392,7 +392,7 @@ const keySet = (xs: readonly InterventionItem[]) => [...new Set(xs.map(intervent
 /** Whether nothing in the claim's situation contradicts the patient's: no dimension with no value in common, same cancer family. */
 function speaksFor(g: ArgumentGraph, situation: Situation, patient: Situation): boolean {
   if (cancerRelation(situation.cancer, patient.cancer, g.cancerParents) === "differs") return false;
-  return DIMENSION_NAMES.every(d => !situation[d] || dimensionRelation(situation, patient, d) !== "differs");
+  return situationDimensions(situation).every(d => !situation[d] || dimensionRelation(situation, patient, d) !== "differs");
 }
 
 /**
@@ -405,7 +405,7 @@ export function meetSituations(x: Situation, y: Situation, cancerParents?: Reado
   if (rel === "differs") return undefined;
   const nx = normalizeSituation(x, cancerParents), ny = normalizeSituation(y, cancerParents);
   const out: Record<string, unknown> = { cancer: rel === "narrower" ? y.cancer : x.cancer };
-  for (const d of DIMENSION_NAMES) {
+  for (const d of situationDimensions(nx, ny)) {
     const vx = nx[d] as readonly string[] | undefined, vy = ny[d] as readonly string[] | undefined;
     if (!vx && !vy) continue;
     const both = !vx ? [...vy!] : !vy ? [...vx] : vx.filter(v => vy.includes(v));
@@ -415,15 +415,37 @@ export function meetSituations(x: Situation, y: Situation, cancerParents?: Reado
   return out as Situation;
 }
 
+const freezeSituation = (s: Situation): Situation => {
+  for (const v of Object.values(s)) if (Array.isArray(v)) Object.freeze(v);
+  return Object.freeze(s);
+};
+const NO_PARENTS: ReadonlyMap<string, string> = new Map();
+const sharedMemo = new WeakMap<ReadonlyMap<string, string>, WeakMap<DecisionOption, WeakMap<DecisionOption, { a: unknown; b: unknown; shared: Situation[] }>>>();
+
 /**
  * The situations a person in both options' `appliesTo` can be in: one per pair of branches that share anyone. Empty
  * when the two options are for disjoint people.
  */
 export function sharedSituations(a: DecisionOption, b: DecisionOption, cancerParents?: ReadonlyMap<string, string>): Situation[] {
-  return optionSituations(a).flatMap(x => optionSituations(b).flatMap(y => {
-    const m = meetSituations(x, y, cancerParents);
-    return m ? [m] : [];
-  }));
+  // It does not depend on the patient, so it is kept per pair of options and cancer hierarchy. Each call gets its own
+  // array of frozen situations, so a caller cannot change a later answer, and the same situation objects come back,
+  // so `normalizeSituation`'s cache still hits on them. An option given a new `appliesTo` is read afresh.
+  let byParents = sharedMemo.get(cancerParents ?? NO_PARENTS);
+  if (!byParents) sharedMemo.set(cancerParents ?? NO_PARENTS, (byParents = new WeakMap()));
+  let byA = byParents.get(a);
+  if (!byA) byParents.set(a, (byA = new WeakMap()));
+  let hit = byA.get(b);
+  if (!hit || hit.a !== a.appliesTo || hit.b !== b.appliesTo) {
+    hit = {
+      a: a.appliesTo, b: b.appliesTo,
+      shared: optionSituations(a).flatMap(x => optionSituations(b).flatMap(y => {
+        const m = meetSituations(x, y, cancerParents);
+        return m ? [freezeSituation(m)] : [];
+      })),
+    };
+    byA.set(b, hit);
+  }
+  return [...hit.shared];
 }
 
 /**
@@ -438,10 +460,14 @@ function headToHead(g: ArgumentGraph, a: DecisionOption, b: DecisionOption, pati
   const cited = [...new Set([a, b].flatMap(o => [...o.argumentsFor, ...o.argumentsAgainst].map(x => x.claim)))];
   return cited.filter(id => {
     const c = g.claims.get(id);
-    if (!c || c.kind !== "effect" || !c.intervention.length || !speaksFor(g, c.situation, patient)) return false;
+    if (!c || c.kind !== "effect" || !c.intervention.length) return false;
+    // The intervention must be one option's before the claim can compare the two: the cheap test goes first.
+    const ci = keySet(c.intervention);
+    if (!((ka !== "" && ci === ka) || (kb !== "" && ci === kb))) return false;
+    if (!speaksFor(g, c.situation, patient)) return false;
     if (!shared.some(s => meetSituations(c.situation, s, g.cancerParents))) return false;
     if (!c.evidence.some(l => l.direction === "supports" && l.result && l.inference !== "cross-trial")) return false;
-    const ci = keySet(c.intervention), cc = keySet(c.comparator);
+    const cc = keySet(c.comparator);
     return (ka !== "" && ci === ka && cc === kb) || (kb !== "" && ci === kb && cc === ka);
   });
 }
@@ -613,7 +639,7 @@ function namesAsGiven(claim: Claim, drug: string, universe: Set<string>): boolea
   const own = interventionDrugs(claim.intervention), comparator = interventionDrugs(claim.comparator);
   if (comparator.includes(drug) && !own.includes(drug)) return false;
   if (own.includes(drug)) return true;
-  if (DIMENSION_NAMES.some(d => (claim.situation[d] as readonly string[] | undefined)?.includes(drug))) return true;
+  if (situationDimensions(claim.situation).some(d => (claim.situation[d] as readonly string[] | undefined)?.includes(drug))) return true;
   if ([...own, ...comparator].some(x => x.startsWith(`${drug}-`))) return false;
   const longer = [...universe].filter(u => u.startsWith(`${drug}-`)).map(u => u.slice(drug.length + 1).split("-").map(escape).join("[\\s-]+"));
   const tail = longer.length ? `(?![\\s-]+(?:${longer.join("|")})\\b)` : "";
@@ -770,7 +796,7 @@ export function validatePlan(g: ArgumentGraph, model: DecisionModel, patient: Si
 function measuredSequence(g: ArgumentGraph, earlier: string, later: string): string[] {
   return [...g.claims.values()].filter(c => c.kind !== "absence" && c.evidence.some(l => l.result)
     && interventionDrugs(c.intervention).includes(later)
-    && DIMENSION_NAMES.some(d => (c.situation[d] as readonly string[] | undefined)?.includes(earlier))).map(c => c.id);
+    && situationDimensions(c.situation).some(d => (c.situation[d] as readonly string[] | undefined)?.includes(earlier))).map(c => c.id);
 }
 
 /**

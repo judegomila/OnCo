@@ -594,6 +594,28 @@ export const DIMENSIONS = {
 
 export type Dimension = keyof typeof DIMENSIONS;
 export const DIMENSION_NAMES = Object.keys(DIMENSIONS) as Dimension[];
+const DIMENSION_INDEX = new Map<string, number>(DIMENSION_NAMES.map((d, i) => [d, i]));
+const byDimensionOrder = (a: Dimension, b: Dimension) => DIMENSION_INDEX.get(a)! - DIMENSION_INDEX.get(b)!;
+
+/**
+ * The dimensions any of the given situations holds a key for, each once, in `DIMENSION_NAMES` order: what a loop over
+ * every dimension that skips an absent one would visit, read from the few keys a situation has rather than all of the
+ * dimensions. A key whose value is undefined is included; callers test the value as they would have. Read afresh on
+ * each call, so a situation changed in place is read as it now is.
+ */
+export function situationDimensions(...situations: readonly Situation[]): Dimension[] {
+  const out: Dimension[] = [];
+  for (const s of situations) {
+    for (const k of Object.keys(s)) if (DIMENSION_INDEX.has(k) && !out.includes(k as Dimension)) out.push(k as Dimension);
+  }
+  return out.length > 1 ? out.sort(byDimensionOrder) : out;
+}
+
+/** The dimensions among `names`, each once, in `DIMENSION_NAMES` order: `DIMENSION_NAMES.filter(d => names has d)`. */
+export function inDimensionOrder(names: Iterable<string>): Dimension[] {
+  const out = [...new Set(names)].filter(d => DIMENSION_INDEX.has(d)) as Dimension[];
+  return out.length > 1 ? out.sort(byDimensionOrder) : out;
+}
 
 const dimensionShape = Object.fromEntries(
   DIMENSION_NAMES.map(d => [d, z.array(z.enum(DIMENSIONS[d] as unknown as [string, ...string[]])).min(1).optional()]),
@@ -960,13 +982,13 @@ export type ScopeViolation = { dimension: Dimension; cancer: string };
  * in colon cancer. Each branch of a union is checked against its own cancer. Empty when the situation is in scope.
  */
 export function validateSituationScope(s: SituationOrUnion, cancerParents?: ReadonlyMap<string, string>): ScopeViolation[] {
-  return situationBranches(s).flatMap(b => DIMENSION_NAMES.filter(d => b[d] !== undefined && !dimensionInScope(d, b.cancer, cancerParents)).map(d => ({ dimension: d, cancer: b.cancer })));
+  return situationBranches(s).flatMap(b => situationDimensions(b).filter(d => b[d] !== undefined && !dimensionInScope(d, b.cancer, cancerParents)).map(d => ({ dimension: d, cancer: b.cancer })));
 }
 
 /** How many of the given situations restrict each dimension; a dimension none restricts is dead. */
 export function dimensionLiveness(situations: Iterable<SituationOrUnion>): { live: Dimension[]; dead: Dimension[]; uses: Record<Dimension, number> } {
   const uses = Object.fromEntries(DIMENSION_NAMES.map(d => [d, 0])) as Record<Dimension, number>;
-  for (const s of situations) for (const b of situationBranches(s)) for (const d of DIMENSION_NAMES) if (b[d] !== undefined) uses[d]++;
+  for (const s of situations) for (const b of situationBranches(s)) for (const d of situationDimensions(b)) if (b[d] !== undefined) uses[d]++;
   return { live: DIMENSION_NAMES.filter(d => uses[d] > 0), dead: DIMENSION_NAMES.filter(d => uses[d] === 0), uses };
 }
 
@@ -1144,7 +1166,7 @@ export function situationGaps(claim: Situation, result: SituationOrUnion, cancer
   const gaps: DimensionGap[] = [];
   const cg = cancerGap(claim, branches, cancerParents);
   if (cg) gaps.push(cg);
-  for (const d of DIMENSION_NAMES) {
+  for (const d of situationDimensions(written)) {
     const c = valuesOf(written, d);
     if (!c) continue;
     const r = new Set<string>();
@@ -1165,7 +1187,7 @@ export function situationGaps(claim: Situation, result: SituationOrUnion, cancer
  */
 function wellFormed(s: Situation): Situation {
   let out: Record<string, unknown> | undefined;
-  for (const d of DIMENSION_NAMES) {
+  for (const d of situationDimensions(s)) {
     const v = (s as Record<string, unknown>)[d];
     if (v === undefined || (Array.isArray(v) && v.every(x => typeof x === "string"))) continue;
     out ??= { ...s };
@@ -1187,7 +1209,7 @@ function disjointUnionGaps(claim: Situation, branches: Situation[], gaps: Dimens
   if (branches.length < 2) return gaps;
   const outside = (b: Situation): (Dimension | "cancer")[] => [
     ...(cancerRelation(claim.cancer, b.cancer, cancerParents) === "differs" ? ["cancer" as const] : []),
-    ...DIMENSION_NAMES.filter(d => (valuesOf(claim, d) || valuesOf(b, d)) && relateSets(admitted(claim, d), admitted(b, d)) === "differs"),
+    ...situationDimensions(claim, b).filter(d => (valuesOf(claim, d) || valuesOf(b, d)) && relateSets(admitted(claim, d), admitted(b, d)) === "differs"),
   ];
   const per = branches.map(outside);
   if (per.some(x => x.length === 0)) return gaps;
@@ -1240,7 +1262,7 @@ const MAX_COVERAGE_CELLS = 50_000;
 export function jointCoverageGaps(claim: Situation, supporting: readonly SituationOrUnion[], cancerParents?: ReadonlyMap<string, string>): CoverageCell[] {
   const branches = supporting.flatMap(situationBranches).filter(b => cancerRelation(claim.cancer, b.cancer, cancerParents) !== "differs");
   if (!branches.length) return [];
-  const dims = DIMENSION_NAMES.filter(d => {
+  const dims = situationDimensions(claim).filter(d => {
     const c = valuesOf(claim, d);
     return c !== undefined && branches.some(b => {
       const v = valuesOf(b, d);
@@ -1264,7 +1286,7 @@ export function jointCoverageGaps(claim: Situation, supporting: readonly Situati
 /** One line per restricted dimension, for reports. A union prints its branches joined by OR. */
 export function describeSituation(s: SituationOrUnion): string {
   return situationBranches(s).map(b => {
-    const parts = [b.cancer, ...DIMENSION_NAMES.flatMap(d => (valuesOf(b, d) ? [`${d}=${valuesOf(b, d)!.join("|")}`] : []))];
+    const parts = [b.cancer, ...situationDimensions(b).flatMap(d => (valuesOf(b, d) ? [`${d}=${valuesOf(b, d)!.join("|")}`] : []))];
     return parts.join("; ");
   }).join("  OR  ");
 }

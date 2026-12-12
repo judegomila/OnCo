@@ -3,8 +3,8 @@ import { InterventionSchema, PRIOR_OUTCOMES, lineInClass, type PriorLine } from 
 import { excludesSubtype } from "./subtype-exclusions";
 import { OTHER_VALUE, minimizeMissing } from "./eligibility";
 import {
-  DIMENSIONS, DIMENSION_IMPLICATIONS, DIMENSION_NAMES, RequirementSchema, SituationOrUnionSchema, SituationSchema, cancerRelation, dimensionRelation, evaluateCompositeRequirement,
-  normalizeSituation, situationBranches, situationGaps, type AtomicValues, type Dimension, type DimensionGap, type Situation,
+  DIMENSIONS, DIMENSION_IMPLICATIONS, RequirementSchema, SituationOrUnionSchema, SituationSchema, cancerRelation, dimensionRelation, evaluateCompositeRequirement,
+  inDimensionOrder, normalizeSituation, situationBranches, situationDimensions, situationGaps, type AtomicValues, type Dimension, type DimensionGap, type Situation,
 } from "./situation";
 
 export { PriorLineSchema, type PriorLine } from "./intervention";
@@ -168,7 +168,7 @@ export function eligibilityOf(patient: Situation, appliesTo: Situation | readonl
   const narrowed = subtypes.map(cancer => sameCancerEligibility({ ...patient, cancer }, appliesTo, cancerParents)).filter(r => r.eligibility !== "ineligible");
   if (!narrowed.length) return own;
   const open = new Set<Dimension>([...own.missingDimensions, ...narrowed.flatMap(r => r.missingDimensions)] as Dimension[]);
-  return { eligibility: "undetermined", missingDimensions: ["cancer", ...DIMENSION_NAMES.filter(d => open.has(d))] };
+  return { eligibility: "undetermined", missingDimensions: ["cancer", ...inDimensionOrder(open)] };
 }
 
 /** The cancers a branch is written on that lie strictly below the patient's, in branch order, each once. */
@@ -218,7 +218,7 @@ export function minimalMissingDimensions(appliesTo: Situation | readonly Situati
     decide: fill => branchEligibility({ ...patient, ...Object.fromEntries(Object.entries(fill).map(([k, v]) => [k, [v]])) } as Situation, appliesTo, cancerParents).eligibility,
     necessaryByStructure: d => openSets.every(o => o.includes(d as Dimension)),
   });
-  return DIMENSION_NAMES.filter(d => kept.includes(d));
+  return inDimensionOrder(kept);
 }
 
 /**
@@ -234,7 +234,7 @@ export function openEligibilityOf(patient: Situation, appliesTo: Situation | rea
   const narrowed = subtypes.map(cancer => branchEligibility({ ...patient, cancer }, appliesTo, cancerParents)).filter(r => r.eligibility !== "ineligible");
   if (!narrowed.length) return own;
   const open = new Set<Dimension>([...own.missingDimensions, ...narrowed.flatMap(r => r.missingDimensions)]);
-  return { eligibility: "undetermined", missingDimensions: ["cancer", ...DIMENSION_NAMES.filter(d => open.has(d))] };
+  return { eligibility: "undetermined", missingDimensions: ["cancer", ...inDimensionOrder(open)] };
 }
 
 function branchEligibility(patient: Situation, appliesTo: Situation | readonly Situation[], cancerParents?: ReadonlyMap<string, string>, openSets?: Dimension[][]): { eligibility: Eligibility; missingDimensions: Dimension[] } {
@@ -247,8 +247,9 @@ function branchEligibility(patient: Situation, appliesTo: Situation | readonly S
     const open: Dimension[] = [];
     let contradicted = false;
     // A branch binds on what it writes and on what that implies (`normalizeSituation`).
+    // Only the dimensions either holds a key for are read: the rest are open on both, and bind nothing.
     const implied = normalizeSituation(b, cancerParents);
-    for (const d of DIMENSION_NAMES) {
+    for (const d of situationDimensions(b, implied)) {
       if (!b[d] && !implied[d]) continue;
       const rel = dimensionRelation(implied, patient, d, cancerParents);
       if (rel === "match" || rel === "narrower") continue;
@@ -265,7 +266,7 @@ function branchEligibility(patient: Situation, appliesTo: Situation | readonly S
     (written.length ? written : open).forEach(d => missing.add(d));
   }
   return undetermined
-    ? { eligibility: "undetermined", missingDimensions: DIMENSION_NAMES.filter(d => missing.has(d)) }
+    ? { eligibility: "undetermined", missingDimensions: inDimensionOrder(missing) }
     : { eligibility: "ineligible", missingDimensions: [] };
 }
 

@@ -1,0 +1,281 @@
+src/data/rare/generated/index.ts
+  ai_agent 3-5,7-12,14-17,30,44,50-51,55-56,58,63-65,70,82,84,88-90,96,98,100,104,106,108,111,114-117,119-126,133-135,146,156,164,169,176,178,193,196,200-201,204,206-214,216,221,223,225-227,230,232,234,237-241,245,252,257,262-263,273-274,277,289,291-292,297,308-309,325,336,338,340,353,355,366,369,372,375,378,380,388-389,396-397,405,407,424,428-430,432,434,437-438,442,444,446,453-454,456-457,461-464,468
+src/data/rare/generated/chediak-higashi-syndrome.json
+  ai_agent 1-1333
+src/data/rare/generated/omenn-syndrome.json
+  ai_agent 1-635
+src/data/rare/generated/x-linked-sideroblastic-anemia.json
+  ai_agent 1-903
+src/data/rare/generated/acquired-hemophilia-b.json
+  ai_agent 1-399
+src/data/rare/generated/macrophage-activation-syndrome.json
+  ai_agent 1-1379
+src/data/rare/generated/poikiloderma-with-neutropenia.json
+  ai_agent 1-1091
+src/data/rare/generated/activated-pi3k-delta-syndrome-1.json
+  ai_agent 1-783
+src/data/rare/generated/familial-cold-urticaria.json
+  ai_agent 1-733
+src/data/rare/generated/reticular-dysgenesis.json
+  ai_agent 1-468
+src/data/rare/generated/mixed-type-autoimmune-hemolytic-anemia.json
+  ai_agent 1-782
+src/data/rare/generated/immunodeficiency-by-defective-expression-of-mhc-class-i.json
+  ai_agent 1-532
+src/data/rare/generated/acquired-factor-v-deficiency.json
+  ai_agent 1-971
+src/data/rare/generated/hemophilia-b.json
+  ai_agent 1-1711
+src/data/rare/generated/x-linked-alpha-thalassemia-intellectual-disability-syndrome.json
+  ai_agent 1-692
+src/data/rare/generated/infection-related-hemolytic-uremic-syndrome.json
+  ai_agent 1-989
+src/data/rare/generated/antiphospholipid-syndrome.json
+  ai_agent 1-1604
+src/data/rare/generated/tafro-syndrome.json
+  ai_agent 1-1401
+src/data/rare/generated/thrombomodulin-related-bleeding-disorder.json
+  ai_agent 1-681
+src/data/rare/generated/herpes-simplex-virus-encephalitis.json
+  ai_agent 1-1293
+src/data/rare/generated/hemophilia-a.json
+  ai_agent 1-1509
+src/data/rare/generated/majeed-syndrome.json
+  ai_agent 1-804
+src/data/rare/generated/catastrophic-antiphospholipid-syndrome.json
+  ai_agent 1-1315
+src/data/rare/generated/mirage-syndrome.json
+  ai_agent 1-1262
+src/data/rare/generated/tumor-necrosis-factor-receptor-1-associated-periodic-syndrome.json
+  ai_agent 1-816
+src/data/rare/generated/whipple-disease.json
+  ai_agent 1-967
+src/data/rare/generated/imerslund-grasbeck-syndrome.json
+  ai_agent 1-846
+src/data/rare/generated/chronic-mucocutaneous-candidiasis.json
+  ai_agent 1-1284
+src/data/rare/generated/congenital-factor-x-deficiency.json
+  ai_agent 1-606
+src/data/rare/generated/bernard-soulier-syndrome.json
+  ai_agent 1-1100
+src/data/rare/generated/hellp-syndrome.json
+  ai_agent 1-1573
+src/data/rare/generated/hemoglobin-bart-s-fetalis-syndrome.json
+  ai_agent 1-844
+src/data/rare/generated/cinca-syndrome.json
+  ai_agent 1-976
+src/data/rare/generated/papillon-lefevre-syndrome.json
+  ai_agent 1-1183
+src/data/rare/generated/spontaneous-heparin-induced-thrombocytopenia.json
+  ai_agent 1-616
+src/data/rare/generated/lysinuric-protein-intolerance.json
+  ai_agent 1-1114
+src/data/rare/generated/activated-pi3k-delta-syndrome-2.json
+  ai_agent 1-764
+src/data/rare/generated/pearson-syndrome.json
+  ai_agent 1-1344
+src/data/rare/generated/autosomal-recessive-sideroblastic-anemia.json
+  ai_agent 1-395
+src/data/rare/generated/charge-syndrome.json
+  ai_agent 1-1677
+src/data/rare/generated/coats-plus-syndrome.json
+  ai_agent 1-641
+src/data/rare/generated/selective-igm-deficiency.json
+  ai_agent 1-967
+src/data/rare/generated/chronic-granulomatous-disease.json
+  ai_agent 1-1583
+src/data/rare/generated/thymoma-hypogammaglobulinemia-syndrome.json
+  ai_agent 1-916
+src/data/rare/generated/vici-syndrome.json
+  ai_agent 1-1251
+src/data/rare/generated/netherton-syndrome.json
+  ai_agent 1-1690
+src/data/rare/generated/familial-mediterranean-fever.json
+  ai_agent 1-1625
+src/data/rare/generated/l-ferritin-deficiency.json
+  ai_agent 1-257
+src/data/rare/generated/congenital-dyserythropoietic-anemia-type-i.json
+  ai_agent 1-689
+src/data/rare/generated/congenital-factor-xiii-deficiency.json
+  ai_agent 1-1314
+src/data/rare/generated/congenital-factor-v-deficiency.json
+  ai_agent 1-647
+src/data/rare/generated/acquired-hemophilia-a.json
+  ai_agent 1-1631
+src/data/rare/generated/acquired-von-willebrand-syndrome.json
+  ai_agent 1-826
+src/data/rare/generated/gray-platelet-syndrome.json
+  ai_agent 1-836
+src/data/rare/generated/hereditary-spherocytosis.json
+  ai_agent 1-1107
+src/data/rare/generated/aceruloplasminemia.json
+  ai_agent 1-1090
+src/data/rare/generated/hemoglobin-m-disease.json
+  ai_agent 1-624
+src/data/rare/generated/acquired-factor-x-deficiency.json
+  ai_agent 1-724
+src/data/rare/generated/autoimmune-hemolytic-anemia-warm-type.json
+  ai_agent 1-1390
+src/data/rare/generated/thrombocytopenia-absent-radius-syndrome.json
+  ai_agent 1-660
+src/data/rare/generated/sickle-cell-beta-thalassemia-disease.json
+  ai_agent 1-1081
+src/data/rare/generated/leukocyte-adhesion-deficiency.json
+  ai_agent 1-1455
+src/data/rare/generated/protein-s-acquired-deficiency.json
+  ai_agent 1-428
+src/data/rare/generated/congenital-fibrinogen-deficiency.json
+  ai_agent 1-983
+src/data/rare/generated/immunodeficiency-by-defective-expression-of-mhc-class-ii.json
+  ai_agent 1-885
+src/data/rare/generated/complement-component-3-deficiency.json
+  ai_agent 1-198
+src/data/rare/generated/hemoglobin-h-disease.json
+  ai_agent 1-645
+src/data/rare/generated/hemoglobin-c-disease.json
+  ai_agent 1-168
+src/data/rare/generated/immune-thrombocytopenia.json
+  ai_agent 1-1567
+src/data/rare/generated/scott-syndrome.json
+  ai_agent 1-369
+src/data/rare/generated/dehydrated-hereditary-stomatocytosis.json
+  ai_agent 1-800
+src/data/rare/generated/congenital-analbuminemia.json
+  ai_agent 1-974
+src/data/rare/generated/congenital-factor-vii-deficiency.json
+  ai_agent 1-1263
+src/data/rare/generated/graft-versus-host-disease.json
+  ai_agent 1-1457
+src/data/rare/generated/southeast-asian-ovalocytosis.json
+  ai_agent 1-544
+src/data/rare/generated/x-linked-reticulate-pigmentary-disorder.json
+  ai_agent 1-616
+src/data/rare/generated/immune-dysregulation-polyendocrinopathy-enteropathy-x-linked-syndrome.json
+  ai_agent 1-710
+src/data/rare/generated/blau-syndrome.json
+  ai_agent 1-1163
+src/data/rare/generated/sickle-cell-s-c-disease.json
+  ai_agent 1-608
+src/data/rare/generated/plummer-vinson-syndrome.json
+  ai_agent 1-886
+src/data/rare/generated/congenital-factor-ii-deficiency.json
+  ai_agent 1-698
+src/data/rare/generated/aggressive-periodontitis.json
+  ai_agent 1-1573
+src/data/rare/generated/hemoglobin-e-disease.json
+  ai_agent 1-445
+src/data/rare/generated/icf-syndrome.json
+  ai_agent 1-777
+src/data/rare/generated/thrombotic-thrombocytopenic-purpura.json
+  ai_agent 1-1626
+src/data/rare/generated/felty-syndrome.json
+  ai_agent 1-752
+src/data/rare/generated/autosomal-recessive-malignant-osteopetrosis.json
+  ai_agent 1-1088
+src/data/rare/generated/neonatal-alloimmune-neutropenia.json
+  ai_agent 1-673
+src/data/rare/generated/gne-myopathy.json
+  ai_agent 1-1165
+src/data/rare/generated/hereditary-orotic-aciduria.json
+  ai_agent 1-524
+src/data/rare/generated/x-linked-mendelian-susceptibility-to-mycobacterial-diseases.json
+  ai_agent 1-833
+src/data/rare/generated/congenital-dyserythropoietic-anemia-type-ii.json
+  ai_agent 1-697
+src/data/rare/generated/glanzmann-thrombasthenia.json
+  ai_agent 1-1690
+src/data/rare/generated/delta-beta-thalassemia.json
+  ai_agent 1-326
+src/data/rare/generated/ditra.json
+  ai_agent 1-851
+src/data/rare/generated/hoyeraal-hreidarsson-syndrome.json
+  ai_agent 1-562
+src/data/rare/generated/purine-nucleoside-phosphorylase-deficiency.json
+  ai_agent 1-498
+src/data/rare/generated/revesz-syndrome.json
+  ai_agent 1-1046
+src/data/rare/generated/paroxysmal-cold-hemoglobinuria.json
+  ai_agent 1-869
+src/data/rare/generated/white-platelet-syndrome.json
+  ai_agent 1-143
+src/data/rare/generated/acquired-methemoglobinemia.json
+  ai_agent 1-704
+src/data/rare/generated/cartilage-hair-hypoplasia.json
+  ai_agent 1-1394
+src/data/rare/generated/von-willebrand-disease.json
+  ai_agent 1-1601
+src/data/rare/generated/beta-thalassemia-major.json
+  ai_agent 1-1621
+src/data/rare/generated/congenital-amegakaryocytic-thrombocytopenia.json
+  ai_agent 1-552
+src/data/rare/generated/acquired-factor-xi-deficiency.json
+  ai_agent 1-142
+src/data/rare/generated/idiopathic-cd4-lymphocytopenia.json
+  ai_agent 1-892
+src/data/rare/generated/vaccine-induced-immune-thrombotic-thrombocytopenia.json
+  ai_agent 1-1144
+src/data/rare/generated/wt-limb-blood-syndrome.json
+  ai_agent 1-130
+src/data/rare/generated/hemoglobin-c-beta-thalassemia-syndrome.json
+  ai_agent 1-729
+src/data/rare/generated/x-linked-severe-congenital-neutropenia.json
+  ai_agent 1-885
+src/data/rare/generated/cherubism.json
+  ai_agent 1-1235
+src/data/rare/generated/hereditary-pulmonary-alveolar-proteinosis.json
+  ai_agent 1-719
+src/data/rare/generated/hermansky-pudlak-syndrome.json
+  ai_agent 1-1350
+src/data/rare/generated/evans-syndrome.json
+  ai_agent 1-1589
+src/data/rare/generated/hereditary-angioedema-with-normal-c1inh.json
+  ai_agent 1-1166
+src/data/rare/generated/transient-hypogammaglobulinemia-of-infancy.json
+  ai_agent 1-774
+src/data/rare/generated/twin-anemia-polycythemia-sequence.json
+  ai_agent 1-1029
+src/data/rare/generated/jacobsen-syndrome.json
+  ai_agent 1-704
+src/data/rare/generated/fetal-and-neonatal-alloimmune-thrombocytopenia.json
+  ai_agent 1-1188
+src/data/rare/generated/cyclic-neutropenia.json
+  ai_agent 1-1359
+src/data/rare/generated/congenital-factor-xi-deficiency.json
+  ai_agent 1-976
+src/data/rare/generated/abetalipoproteinemia.json
+  ai_agent 1-978
+src/data/rare/generated/acquired-factor-xiii-deficiency.json
+  ai_agent 1-869
+src/data/rare/generated/hemoglobin-e-beta-thalassemia-syndrome.json
+  ai_agent 1-585
+src/data/rare/generated/muckle-wells-syndrome.json
+  ai_agent 1-1288
+src/data/rare/generated/cohen-syndrome.json
+  ai_agent 1-1166
+src/data/rare/generated/combined-deficiency-of-factor-v-and-factor-viii.json
+  ai_agent 1-596
+src/data/rare/generated/lesch-nyhan-syndrome.json
+  ai_agent 1-1126
+src/data/rare/generated/methylmalonic-acidemia-with-homocystinuria.json
+  ai_agent 1-803
+src/data/rare/generated/ricin-poisoning.json
+  ai_agent 1-1119
+src/data/rare/generated/autoimmune-heparin-induced-thrombocytopenia.json
+  ai_agent 1-983
+src/data/rare/generated/congenital-erythropoietic-porphyria.json
+  ai_agent 1-940
+src/data/rare/generated/22q11-2-deletion-syndrome.json
+  ai_agent 1-2038
+src/data/rare/generated/barth-syndrome.json
+  ai_agent 1-1613
+src/data/rare/generated/pseudo-von-willebrand-disease.json
+  ai_agent 1-621
+src/data/rare/generated/beta-thalassemia-intermedia.json
+  ai_agent 1-985
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "f9ada739552305b01d5beb008e4c91aea5ec5488",
+  "prompts": {}
+}

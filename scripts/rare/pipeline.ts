@@ -50,8 +50,31 @@ const Second = z.object({ verdicts: z.array(z.object({ n: z.number(), supported:
 const Mend = z.object({ fixes: z.array(z.object({ n: z.number(), drop: z.boolean(), claimJson: z.string() })) });
 
 const MODEL = process.env.RARE_MODEL ?? "claude-opus-5-5";
+/**
+ * Drafting and mending can go to an open model on the owner's own GPU (owner, 14 December 2026: "lets setup for the
+ * linux box run on it"): an OpenAI-style endpoint such as vLLM, reached through an SSH tunnel. The second reader stays
+ * on Claude, so a weaker drafter costs more rejections, never a weaker page. Only the public source pack is sent.
+ *
+ *   RARE_DRAFT_URL=http://127.0.0.1:8000/v1 RARE_DRAFT_MODEL=gpt-oss-120b npx tsx scripts/rare/pipeline.ts <orpha>
+ */
+const DRAFT_URL = process.env.RARE_DRAFT_URL;
+const DRAFT_MODEL = process.env.RARE_DRAFT_MODEL ?? "local";
+function askLocal<T>(schema: z.ZodType<T>, system: string, prompt: string): T {
+  const body = JSON.stringify({
+    model: DRAFT_MODEL,
+    temperature: 0.2,
+    messages: [{ role: "system", content: system }, { role: "user", content: prompt }],
+    response_format: { type: "json_schema", json_schema: { name: "answer", strict: true, schema: z.toJSONSchema(schema, { target: "draft-7" }) } },
+  });
+  const r = spawnSync("curl", ["-sS", "--fail-with-body", "--max-time", "3600", "-H", "content-type: application/json", "--data-binary", "@-", `${DRAFT_URL}/chat/completions`], { input: body, encoding: "utf8", maxBuffer: 1 << 28 });
+  if (r.status !== 0) throw new Error(`local model: ${(r.stdout || r.stderr || String(r.error)).slice(0, 600)}`);
+  const content = JSON.parse(r.stdout).choices?.[0]?.message?.content;
+  if (typeof content !== "string") throw new Error(`local model: no answer: ${r.stdout.slice(0, 400)}`);
+  return schema.parse(JSON.parse(content));
+}
 let spent = 0;
-function ask<T>(schema: z.ZodType<T>, system: string, prompt: string, budget: number): T {
+function ask<T>(schema: z.ZodType<T>, system: string, prompt: string, budget: number, role: "draft" | "check" = "check"): T {
+  if (DRAFT_URL && role === "draft") return askLocal(schema, system, prompt);
   // An empty directory, no tools, no settings, no MCP servers: the model can read its prompt and answer, nothing else.
   const cwd = join(tmpdir(), "rare-pipeline");
   mkdirSync(cwd, { recursive: true });
@@ -131,7 +154,7 @@ async function main() {
   const dir = join(process.cwd(), ".cache", "rare", pack.slug);
   const title = (id: string) => (pack.sources.find((s) => s.id === id)?.label ?? id).replaceAll('"', "'");
   const sourceText = [`The disease: ${pack.name} (ORPHA:${code}).`, ...pack.sources.map((s) => `<source id="${s.id}" kind="${s.kind}" title="${title(s.id)}">\n${s.text}\n</source>`)].join("\n\n");
-  const draft = ask(Draft, DRAFT_SYSTEM, sourceText, 12);
+  const draft = ask(Draft, DRAFT_SYSTEM, sourceText, 12, "draft");
   writeFileSync(join(dir, "draft.json"), JSON.stringify(draft, null, 1));
 
   /** Steps 3 and 4: the claims that fail, with the reason. */
@@ -163,7 +186,7 @@ async function main() {
   for (let round = 0; round < 2 && bad.size; round++) {
     const back = [...bad.keys()];
     const list = back.map((c, n) => `<sent-back n="${n}">\nReason: ${bad.get(c)}\n${JSON.stringify(c)}\n</sent-back>`).join("\n");
-    for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}`, 8).fixes) {
+    for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}`, 8, "draft").fixes) {
       const c = back[f.n];
       if (f.drop || !c) continue;
       let fixed: Record<string, unknown>;
@@ -200,7 +223,7 @@ async function main() {
   if (Object.values(sources).filter((s) => s.kind !== "orphanet").length < 2) throw new Error("the page rests on Orphanet alone: fewer than two other sources survived the checks");
   const hub = await existing(pack.name, pack.synonyms, pack.slug);
   if (hub) console.log(`builds on the existing record ${hub}`);
-  const page = { ...(hub ? { hub } : {}), orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: MODEL, sources, ...kept };
+  const page = { ...(hub ? { hub } : {}), orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: DRAFT_URL ? `${DRAFT_MODEL} (draft), ${MODEL} (check)` : MODEL, sources, ...kept };
   writeFileSync(join(process.cwd(), "src/data/rare/generated", `${pack.slug}.json`), `${JSON.stringify(house(page), null, 1)}\n`);
   console.log(`wrote src/data/rare/generated/${pack.slug}.json`);
 }

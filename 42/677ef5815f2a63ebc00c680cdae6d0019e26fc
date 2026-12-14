@@ -1,0 +1,25 @@
+src/data/audit-floor.json
+  s_1e233a6be244f1::t_9b52581b499e0c 12
+scripts/audit.ts
+  s_1e233a6be244f1::t_148ff005a1ba37 100-104,110-111
+scripts/audit.test.ts
+  s_1e233a6be244f1::t_148ff005a1ba37 60-61
+src/lib/side-effects.ts
+  s_1e233a6be244f1::t_a708890d791f5b 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "42677ef5815f2a63ebc00c680cdae6d0019e26fc",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

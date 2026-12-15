@@ -585,6 +585,8 @@ import { dipgSoldTreatmentSchematicAliases } from "./schematic-aliases/dipg-sold
 
 export const SCHEMATIC_ALIAS: Record<string, string> = {
   cellgemma: "c2s-scale",
+  cellscribe: "c2s-scale",
+  "nv-reason-pathwsi": "titan",
   "stride-dna-break-detection": "wes-wgs",
   "gallbladder-cancer-surgery": "robotic-surgery",
   // Clonality testing is multiplex PCR or targeted sequencing of the immunoglobulin and T-cell receptor loci, so it

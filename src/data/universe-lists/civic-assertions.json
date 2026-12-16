@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "source": {
   "label": "CIViC: accepted assertions",
   "url": "https://civicdb.org/assertions/home"
  },
  "method": "CIViC GraphQL API (https://civicdb.org/api/graphql): every assertion with status accepted, the curated summary claims (predictive, diagnostic, prognostic, oncogenic, predisposing) built from several evidence items, with AMP/ASCO/CAP tier where given. One item per assertion: molecular profile, genes, disease and therapies. CC0 1.0.",
- "total": 197,
+ "total": 200,
  "licence": "CC0 1.0",
  "items": [
   {
@@ -2493,6 +2493,19 @@
    ]
   },
   {
+   "id": 274,
+   "name": "AID274",
+   "url": "https://civicdb.org/assertions/274/summary",
+   "type": "ONCOGENIC",
+   "significance": "ONCOGENIC",
+   "profile": "EGFR L858R",
+   "genes": [
+    "EGFR"
+   ],
+   "disease": "Lung Non-small Cell Carcinoma",
+   "therapies": []
+  },
+  {
    "id": 277,
    "name": "AID277",
    "url": "https://civicdb.org/assertions/277/summary",
@@ -2542,6 +2555,34 @@
     "BRAF"
    ],
    "disease": "Melanoma",
+   "therapies": []
+  },
+  {
+   "id": 282,
+   "name": "AID282",
+   "url": "https://civicdb.org/assertions/282/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_ONCOGENIC",
+   "profile": "LRRC71::NTRK1 Fusion",
+   "genes": [
+    "LRRC71",
+    "NTRK1"
+   ],
+   "disease": "Lung Squamous Cell Carcinoma",
+   "therapies": []
+  },
+  {
+   "id": 284,
+   "name": "AID284",
+   "url": "https://civicdb.org/assertions/284/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "CCDC171::NTRK1 Fusion",
+   "genes": [
+    "CCDC171",
+    "NTRK1"
+   ],
+   "disease": "Undifferentiated Pleomorphic Sarcoma",
    "therapies": []
   },
   {

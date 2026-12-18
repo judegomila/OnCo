@@ -63,7 +63,7 @@ export const CDX_FDA_ROWS: Record<string, CompanionDiagnostic[]> = {
   "her2-ihc-3-plus": [
     cdx("HercepTest", "Dako Denmark A/S", "Breast Cancer - Tissue", ["pertuzumab"], "P980018/S015 (06/08/2012)", "agilent"),
     cdx("HercepTest", "Dako Denmark A/S", "Breast Cancer - Tissue", ["trastuzumab-emtansine"], "P980018/S016 (02/22/2013)", "agilent"),
-    cdx("InSite Her-2/neu (CB11) Monoclonal Antibody", "Biogenex Laboratories, Inc.", "Breast Cancer - Tissue", ["trastuzumab"], "P040030 (12/22/2004)"),
+    cdx("InSite Her-2/neu (CB11) Monoclonal Antibody", "Biogenex Laboratories, Inc.", "Breast Cancer - Tissue", ["trastuzumab"], "P040030 (12/22/2004)", "biogenex"),
     cdx("PATHWAY anti-Her2/neu (4B5) Rabbit Monoclonal Primary Antibody", "Ventana Medical Systems, Inc.", "Breast Cancer - Tissue", ["trastuzumab-emtansine"], "P990081/S039 (05/03/2019)", "roche-genentech"),
   ],
   "her2-ish-amplified": [

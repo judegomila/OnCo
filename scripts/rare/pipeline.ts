@@ -224,8 +224,11 @@ async function main() {
   const hub = await existing(pack.name, pack.synonyms, pack.slug);
   if (hub) console.log(`builds on the existing record ${hub}`);
   const page = { ...(hub ? { hub } : {}), orpha: code, slug: pack.slug, name: pack.name, synonyms: pack.synonyms, generated: pack.gathered, model: DRAFT_URL ? `${DRAFT_MODEL} (draft), ${MODEL} (check)` : MODEL, sources, ...kept };
-  writeFileSync(join(process.cwd(), "src/data/rare/generated", `${pack.slug}.json`), `${JSON.stringify(house(page), null, 1)}\n`);
-  console.log(`wrote src/data/rare/generated/${pack.slug}.json`);
+  // RARE_OUT sends the page elsewhere, for comparing two drafters on a disease that already has a page.
+  const out = process.env.RARE_OUT ?? join(process.cwd(), "src/data/rare/generated");
+  mkdirSync(out, { recursive: true });
+  writeFileSync(join(out, `${pack.slug}.json`), `${JSON.stringify(house(page), null, 1)}\n`);
+  console.log(`wrote ${process.env.RARE_OUT ? out : "src/data/rare/generated"}/${pack.slug}.json`);
 }
 
 main().catch((e) => {

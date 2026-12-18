@@ -1,0 +1,444 @@
+{
+ "orpha": "251957",
+ "slug": "anaplastic-ganglioglioma",
+ "name": "Anaplastic ganglioglioma",
+ "synonyms": [],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Mallick 2018: Impact of surgery, adjuvant treatment, and other prognostic factors in the management of anaplastic ganglioglioma",
+   "url": "https://doi.org/10.1007/s00381-018-3780-3",
+   "kind": "guideline"
+  },
+  "S2": {
+   "label": "Kraus 2020: Diffuse midline glioma of the cervical spinal cord with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma: a case report and review of the literature",
+   "url": "https://doi.org/10.1007/s10014-020-00365-z",
+   "kind": "review"
+  },
+  "S4": {
+   "label": "Giglio 2022: Peritoneal metastasis of a brainstem anaplastic ganglioglioma in a 2-year-old boy: case report and literature review",
+   "url": "https://doi.org/10.1007/s00381-022-05516-5",
+   "kind": "review"
+  },
+  "S5": {
+   "label": "Bicocca 2018: Subtotal Resection of an Anaplastic Ganglioglioma in Pregnancy",
+   "url": "https://doi.org/10.1155/2018/4606354",
+   "kind": "study"
+  },
+  "S6": {
+   "label": "Rodríguez-Uranga 2003: [The onset of an anaplastic ganglioglioma during the post-natal period with signs of toxemia of pregnancy]",
+   "url": "https://doi.org/10.33588/rn.3705.2003224",
+   "kind": "study"
+  },
+  "S7": {
+   "label": "Capera 2022: Anaplastic ganglioglioma in pregnancy a cause of cerebral edema and maternal death",
+   "url": "https://doi.org/10.1515/crpm-2022-0002",
+   "kind": "study"
+  },
+  "S9": {
+   "label": "NCT03919071: Dabrafenib Combined With Trametinib After Radiation Therapy in Treating Patients With Newly-Diagnosed High-Grade Glioma",
+   "url": "https://clinicaltrials.gov/study/NCT03919071",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Anaplastic ganglioglioma is a rare brain tumour with both glial and nerve-cell parts. It commonly affects children and young adults, and surgery is the main treatment, with adjuvant radiation and chemotherapy sometimes added.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Anaplastic ganglioglioma (AGG) is a rare tumor with both glial and neuronal component accounting for less than 1% of all CNS tumors with limited information about the optimum treatment and outcome of these tumors."
+   },
+   {
+    "src": "S4",
+    "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
+   },
+   {
+    "src": "S1",
+    "quote": "Hence, surgery should remain the cornerstone of therapy. However, because of modest survival, there is enough opportunity to improve survival with addition of adjuvant radiation and chemotherapy."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Anaplastic ganglioglioma is a rare central nervous system tumour that contains both glial and neuronal cells. It accounts for less than 1% of all central nervous system tumours, and there is limited information about the best treatment and outcome.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Anaplastic ganglioglioma (AGG) is a rare tumor with both glial and neuronal component accounting for less than 1% of all CNS tumors with limited information about the optimum treatment and outcome of these tumors."
+    }
+   ]
+  },
+  {
+   "text": "The tumour commonly affects children and young adults. An unusual presentation below the tentorium, such as in the brainstem, is related to hydrocephalus and a worse prognosis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
+    }
+   ]
+  },
+  {
+   "text": "Surgery is the cornerstone of therapy. Surgical details were available for 64 patients. A gross total or near total resection was reported in 21 cases (32.8%), and subtotal resection or debulking was reported in 25 cases (39.1%). Pediatric age and a gross total resection of tumor confer a better progression-free survival and overall survival.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Surgical details were available for 64 patients. A gross total or near total resection was reported in 21 cases (32.8%), subtotal resection or debulking was reported in 25 cases (39.1%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Pediatric age and a gross total resection of tumor confer a better progression-free survival and OS. Hence, surgery should remain the cornerstone of therapy."
+    }
+   ]
+  },
+  {
+   "text": "Because of modest survival, there is an opportunity to improve survival with the addition of adjuvant radiation and chemotherapy. Whole genome sequencing and molecular characterization would help to derive the best treatment option.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "However, because of modest survival, there is enough opportunity to improve survival with addition of adjuvant radiation and chemotherapy. A whole genome sequencing and molecular characterization would help to derive the best treatment option."
+    }
+   ]
+  },
+  {
+   "text": "Comprehensive morphological and molecular workup, including methylome profiling, is important for advanced patient care. A case of a malignant glioma with an H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma highlights the need for this detailed workup.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "This case emphasizes the importance of comprehensive morphological and molecular workup including methylome profiling for advanced patient care."
+    },
+    {
+     "src": "S2",
+     "quote": "Thus, this is a very rare case of malignant glioma with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Anaplastic ganglioglioma (AGG) is a rare tumor with both glial and neuronal component accounting for less than 1% of all CNS tumors with limited information about the optimum treatment and outcome of these tumors."
+    }
+   ],
+   "value": "Less than 1% of all CNS tumors"
+  },
+  {
+   "text": "Who it affects",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
+    }
+   ],
+   "value": "Children and young adults"
+  },
+  {
+   "text": "Main treatment",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hence, surgery should remain the cornerstone of therapy."
+    }
+   ],
+   "value": "Surgery"
+  },
+  {
+   "text": "Median age in a study of 69 patients",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "A total of 40 publications found eligible with 69 patients for individual patient data analysis."
+    },
+    {
+     "src": "S1",
+     "quote": "Median age for the entire cohort was 16 years (range 0.2-77 years)."
+    }
+   ],
+   "value": "16 years"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "New abdominal symptoms in a patient with a central nervous system tumour and a ventriculoperitoneal shunt",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Even though rare, disease dissemination through VPS should be sought in patients with CNS tumors and VPS who develop new abdominal symptoms."
+    }
+   ],
+   "sign": "New abdominal symptoms"
+  },
+  {
+   "text": "Worsening headaches, nausea, vomiting, and mental status changes",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A 33-year-old woman, gravida 2 para 1, presented at 28 6/7 weeks with four months of worsening headaches, nausea, vomiting, and mental status changes due to a 7.5 cm anaplastic ganglioglioma."
+    }
+   ],
+   "sign": "Worsening headaches, nausea, vomiting, and mental status changes"
+  }
+ ],
+ "how": [
+  {
+   "text": "A rare tumour with both glial and neuronal cells develops in the central nervous system.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Anaplastic ganglioglioma (AGG) is a rare tumor with both glial and neuronal component accounting for less than 1% of all CNS tumors with limited information about the optimum treatment and outcome of these tumors."
+    }
+   ]
+  },
+  {
+   "text": "The tumour can cause symptoms such as epileptic seizures, which are usually present in gangliogliomas.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "They usually appear with epileptic seizures and prognosis after surgical excision is usually good."
+    }
+   ]
+  },
+  {
+   "text": "An unusual infratentorial presentation is related to hydrocephalus and a worse prognosis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
+    }
+   ]
+  },
+  {
+   "text": "The tumour can progress and spread, such as through a ventriculoperitoneal shunt to the peritoneum.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "We report a case of a brainstem AGG in a 2-year-old boy who underwent a ventriculoperitoneal shunting (VPS) and later presented peritoneal metastasis."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "A 2-year-old boy with a brainstem anaplastic ganglioglioma underwent a ventriculoperitoneal shunting and later presented peritoneal metastasis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "We report a case of a brainstem AGG in a 2-year-old boy who underwent a ventriculoperitoneal shunting (VPS) and later presented peritoneal metastasis."
+    }
+   ],
+   "age": "2 years",
+   "title": "2 years"
+  },
+  {
+   "text": "A 33-year-old pregnant woman presented with worsening headaches, nausea, vomiting, and mental status changes due to an anaplastic ganglioglioma.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A 33-year-old woman, gravida 2 para 1, presented at 28 6/7 weeks with four months of worsening headaches, nausea, vomiting, and mental status changes due to a 7.5 cm anaplastic ganglioglioma."
+    }
+   ],
+   "age": "33 years",
+   "title": "33 years"
+  }
+ ],
+ "body": [
+  {
+   "text": "An unusual presentation can be in the brainstem, which is related to hydrocephalus and a worse prognosis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
+    }
+   ],
+   "part": "Brainstem",
+   "name": "Brainstem"
+  },
+  {
+   "text": "A 2-year-old boy with a brainstem anaplastic ganglioglioma who underwent a ventriculoperitoneal shunting later presented peritoneal metastasis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "We report a case of a brainstem AGG in a 2-year-old boy who underwent a ventriculoperitoneal shunting (VPS) and later presented peritoneal metastasis."
+    }
+   ],
+   "part": "Peritoneum",
+   "name": "Peritoneum"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "In one case of a diffuse midline glioma with H3 K27M genotype that phenotypically mimicked anaplastic ganglioglioma, histological and immunohistochemical evaluation showed pleomorphic glial tumor cells, mitoses, calcifications, and atypical ganglioid cells compatible with the morphology of anaplastic ganglioglioma.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Histological and immunohistochemical evaluation showed pleomorphic glial tumor cells, mitoses, calcifications, and atypical ganglioid cells compatible with the morphology of anaplastic ganglioglioma (WHO Grade III)."
+    },
+    {
+     "src": "S2",
+     "quote": "The H3F3A K27M mutation assigned the tumor to the molecular group of diffuse midline glioma (WHO Grade IV)."
+    },
+    {
+     "src": "S2",
+     "quote": "Thus, this is a very rare case of malignant glioma with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma."
+    }
+   ]
+  },
+  {
+   "text": "A comprehensive morphological and molecular workup, including methylome profiling, is important to avoid misdiagnosis, as a malignant glioma with an H3 K27M genotype can phenotypically mimic anaplastic ganglioglioma.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "This case emphasizes the importance of comprehensive morphological and molecular workup including methylome profiling for advanced patient care."
+    },
+    {
+     "src": "S2",
+     "quote": "Thus, this is a very rare case of malignant glioma with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma."
+    }
+   ]
+  },
+  {
+   "text": "In the post-natal period, the onset of epileptic seizures means that the clinician has to resort to a broad differential diagnosis, as the tumour can be mistaken for other conditions like eclampsia.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The onset of epileptic seizures during the early post-natal period means that the clinician has to resort to a broad differential diagnosis."
+    },
+    {
+     "src": "S6",
+     "quote": "Transcranial echo Doppler scan showed medium speeds and suggested eclampsia."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "A malignant glioma with an H3 K27M genotype can phenotypically mimic anaplastic ganglioglioma. This case emphasizes the importance of comprehensive morphological and molecular workup including methylome profiling for advanced patient care.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Thus, this is a very rare case of malignant glioma with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma."
+    },
+    {
+     "src": "S2",
+     "quote": "This case emphasizes the importance of comprehensive morphological and molecular workup including methylome profiling for advanced patient care."
+    }
+   ],
+   "name": "Diffuse midline glioma with H3 K27M genotype"
+  },
+  {
+   "text": "In the post-natal period, the onset of epileptic seizures can be mistaken for eclampsia, a condition related to pregnancy.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The onset of epileptic seizures during the early post-natal period means that the clinician has to resort to a broad differential diagnosis."
+    },
+    {
+     "src": "S6",
+     "quote": "Transcranial echo Doppler scan showed medium speeds and suggested eclampsia."
+    }
+   ],
+   "name": "Eclampsia"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Dabrafenib and trametinib are being studied in a phase II trial for children and young adults with high-grade glioma who have a BRAF V600 mutation. The combination may stop the growth of tumor cells by blocking BRAF and MEK.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "This phase II trial studies how well the combination of dabrafenib and trametinib works after radiation therapy in children and young adults with high grade glioma who have a genetic change called BRAF V600 mutation."
+    },
+    {
+     "src": "S9",
+     "quote": "Dabrafenib and trametinib may stop the growth of tumor cells by blocking BRAF and MEK, respectively, which are enzymes that tumor cells need for their growth."
+    }
+   ],
+   "name": "Dabrafenib and trametinib",
+   "use": "For high-grade glioma with BRAF V600 mutation",
+   "watch": "Phase II trial",
+   "standing": "In trials"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "The diagnosis of a central nervous system malignancy in the early 3rd trimester presents management challenges to both neurosurgeons and obstetricians. In one case, subtotal tumor debulking was a viable means of prolonging gestation.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The diagnosis of a central nervous system malignancy in the early 3rd trimester presents management challenges to both neurosurgeons and obstetricians."
+    },
+    {
+     "src": "S5",
+     "quote": "This case underscores the importance of timely diagnostic imaging in pregnant women and demonstrates subtotal tumor debulking as a viable means of prolonging gestation."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "In pregnancy, symptoms of anaplastic ganglioglioma are nonspecific, and the outcome for the mother can be fatal. A protocol for these cases has not yet been reported.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Anaplastic ganglioglioma is an aggressive counterpart of Glial tumors; in pregnancy they are rare and symptoms are nonspecific."
+    },
+    {
+     "src": "S7",
+     "quote": "The outcome for the mother in this case fatal and a protocol for these cases has not yet been reported."
+    }
+   ],
+   "title": "Pregnancy"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "Diagnosis",
+   "qs": [
+    "What is the exact type and grade of the tumour?",
+    "What molecular tests have been done, and what do they show?",
+    "Could this tumour be mistaken for another condition?"
+   ]
+  },
+  {
+   "when": "Treatment",
+   "qs": [
+    "What is the goal of the surgery, and what are the risks?",
+    "What adjuvant treatments are recommended, and why?",
+    "Are there any clinical trials that might be suitable?"
+   ]
+  },
+  {
+   "when": "Follow-up",
+   "qs": [
+    "How often will scans be needed, and what are we looking for?",
+    "What symptoms should we watch for that might mean the tumour is coming back?",
+    "How will the treatment affect daily life and school or work?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "There is limited information about the optimum treatment and outcome of anaplastic ganglioglioma.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Anaplastic ganglioglioma (AGG) is a rare tumor with both glial and neuronal component accounting for less than 1% of all CNS tumors with limited information about the optimum treatment and outcome of these tumors."
+    }
+   ]
+  },
+  {
+   "text": "A protocol for managing anaplastic ganglioglioma in pregnancy has not yet been reported.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The outcome for the mother in this case fatal and a protocol for these cases has not yet been reported."
+    }
+   ]
+  }
+ ]
+}

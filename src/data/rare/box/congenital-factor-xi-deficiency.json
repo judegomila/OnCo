@@ -1,0 +1,322 @@
+{
+ "orpha": "329",
+ "slug": "congenital-factor-xi-deficiency",
+ "name": "Congenital factor XI deficiency",
+ "synonyms": [
+  "Hemophilia C",
+  "PTA deficiency",
+  "Plasma thromboplastin antecedent deficiency",
+  "Rosenthal factor deficiency",
+  "Rosenthal syndrome"
+ ],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:329",
+   "url": "https://www.orpha.net/en/disease/detail/329",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Jayakrishnan 2019: Hemophilia C: A Case Report With Updates on Diagnosis and Management of a Rare Bleeding Disorder",
+   "url": "https://doi.org/10.14740/jh522",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Kamel 2024: Diagnosis and management of factor XI alloinhibitors in patients with congenital factor XI deficiency-A large single-centre experience",
+   "url": "https://doi.org/10.1111/hae.15081",
+   "kind": "guideline"
+  }
+ },
+ "tldr": {
+  "text": "Congenital factor XI deficiency, also called hemophilia C, is a rare inherited bleeding disorder. It is caused by low levels of a blood protein called factor XI, which helps the body form clots. People with this condition may bleed more than expected after procedures, but the amount of bleeding does not always match the blood test results.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Congenital factor XI deficiency. ORPHA:329. Also called: Hemophilia C; PTA deficiency; Plasma thromboplastin antecedent deficiency; Rosenthal factor deficiency; Rosenthal syndrome."
+   },
+   {
+    "src": "S2",
+    "quote": "Hemophilia C or factor XI deficiency is a rare clotting disorder with prevalence of only 1 per 1 million."
+   },
+   {
+    "src": "S2",
+    "quote": "It is recognized that factor XI deficiency does not correlate very well with the degree of bleeding and is often a diagnosis made prospectively after excessive bleeding is encountered unexpectedly during procedures"
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Congenital factor XI deficiency is a rare inherited bleeding disorder caused by mutations in the F11 gene on chromosome 4. It is also known as hemophilia C or Rosenthal syndrome. The condition is characterized by low levels of factor XI, a protein involved in the coagulation cascade. Factor XI is thought to play a role in amplifying thrombin generation and stabilizing clots by inhibiting fibrinolysis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The disorder is a result of mutations in the factor XI gene (f11) on chromosome 4 which consists of 15 exons spanning a genomic region of 23 kb."
+    },
+    {
+     "src": "S2",
+     "quote": "The role of factor XI in coagulation is thought to involve amplification of thrombin generation via positive feedback and stabilization of new clots by inhibiting fibrinolysis."
+    },
+    {
+     "src": "S1",
+     "quote": "Congenital factor XI deficiency. ORPHA:329. Also called: Hemophilia C; PTA deficiency; Plasma thromboplastin antecedent deficiency; Rosenthal factor deficiency; Rosenthal syndrome."
+    }
+   ]
+  },
+  {
+   "text": "The prevalence of factor XI deficiency is estimated at 1 in 1 million in the general population, but it is significantly higher in certain groups, such as Ashkenazi Jews, where it can reach 8-9%. The inheritance pattern can be autosomal dominant or autosomal recessive. A key clinical challenge is that the severity of bleeding does not correlate well with the measured factor XI levels.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The estimated prevalence is about 1 in 1 million with increased prevalence among certain populations such as Ashkenazi Jews (8-9%) due to consanguinity"
+    },
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+    },
+    {
+     "src": "S2",
+     "quote": "It is recognized that factor XI deficiency does not correlate very well with the degree of bleeding and is often a diagnosis made prospectively after excessive bleeding is encountered unexpectedly during procedures"
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis is typically confirmed by a factor XI assay, as the activated partial thromboplastin time (aPTT) may be normal in mild cases. Patients are often classified into severe, intermediate, or mild categories based on their factor XI levels. However, the clinical phenotype (bleeder vs. non-bleeder) is considered more useful for management than the laboratory levels. Bleeding tends to occur in areas with high fibrinolytic activity, such as the oral cavity, pharynx, and genitourinary tract, particularly after surgical procedures.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Factor XI assay helps confirm the diagnosis. Factor XI deficiency may prolong the aPTT, though a normal aPTT does not exclude mild deficiency and can result in false negative results"
+    },
+    {
+     "src": "S2",
+     "quote": "patients are generally classified into three categories based on the levels: severe (< 15-20% of normal), intermediate (20-40%) and mild (> 40%)"
+    },
+    {
+     "src": "S2",
+     "quote": "making the phenotypic classification into bleeder vs. non-bleeder more useful in managing these patients"
+    },
+    {
+     "src": "S2",
+     "quote": "Bleeding in individuals with factor XI deficiency usually happens at areas of high fibrinolytic activity such oral cavity, pharynx, genitourinary tract usually in conjunction with surgical procedures"
+    }
+   ]
+  },
+  {
+   "text": "Management is individualized based on the patient's bleeding history and the nature of the procedure. For major surgeries, especially in patients with severe deficiency or a history of significant bleeding, factor XI levels are monitored and replenished using factor XI concentrates or fresh frozen plasma (FFP). FFP is the primary modality for replacing factor XI. Therapeutic plasma exchange (TPE) is an alternative for patients at risk of volume overload from FFP. Topical anti-fibrinolytics like tranexamic acid can also be used to avoid systemic side effects.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The management of factor-XI deficiency is based on history of bleeding and nature of the procedure."
+    },
+    {
+     "src": "S2",
+     "quote": "For major procedures in individuals with severe factor XI deficiency or significant bleeding history, monitoring of factor XI activity in the perioperative period with replenishment using factor XI concentrates or FFP is recommended"
+    },
+    {
+     "src": "S2",
+     "quote": "Therefore FFP is the primary modality for replacing factor XI"
+    },
+    {
+     "src": "S2",
+     "quote": "In case of concern for volume overload from simple infusion, therapeutic plasma exchange (TPE) can be considered"
+    },
+    {
+     "src": "S2",
+     "quote": "Topical preparations of anti-fibrinolytics such as ε-amino caproic acid or tranexamic acid can also be used and avoids the systemic side effects such as thromboembolism"
+    }
+   ]
+  },
+  {
+   "text": "In women, factor XI deficiency can lead to menorrhagia (heavy menstrual bleeding) and an increased risk of postpartum hemorrhage. Management during pregnancy and delivery requires a multidisciplinary approach, with treatment individualized based on the patient's bleeding phenotype. Recombinant factor VIIa has also been used successfully in some cases. There is no demonstrated risk of abortions associated with the condition.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Females with factor XI deficiency suffer from menorrhagia as well as increased postpartum hemorrhage but no risk of abortions have been demonstrated"
+    },
+    {
+     "src": "S2",
+     "quote": "The general consensus is that a multidisciplinary team should be involved in the care of pregnant patient with factor XI deficiency, and the treatment should be individualized based on patient’s bleeding phenotype."
+    },
+    {
+     "src": "S2",
+     "quote": "Recombinant factor VII has also been successfully used in these cases"
+    }
+   ]
+  },
+  {
+   "text": "A complication is the development of an inhibitor, an antibody that neutralizes factor XI. In one centre's cohort, this was only observed in patients with severe deficiency who are homozygous for the p.Glu135* null allele and have been exposed to plasma or factor XI concentrates. The prevalence of inhibitors in this specific group was 30%. Inhibitors may disappear over time, and adequate hemostasis in the perioperative setting can be achieved with low doses of recombinant factor VIIa.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "FXI inhibitors were only observed in severe FXI deficient patients homozygous for p.Glu135* (null allele) upon plasma or FXI concentrate exposure, with a 30% prevalence."
+    },
+    {
+     "src": "S5",
+     "quote": "The bleeding phenotype was not altered and inhibitors may disappear with time. Adequate haemostasis in the perioperative setting is achievable with low doses of rFVIIa."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The estimated prevalence is about 1 in 1 million with increased prevalence among certain populations such as Ashkenazi Jews (8-9%) due to consanguinity"
+    }
+   ],
+   "value": "1 in 1 million"
+  },
+  {
+   "text": "Inheritance",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+    }
+   ],
+   "value": "Autosomal dominant or recessive"
+  },
+  {
+   "text": "Bleeding correlation",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It is recognized that factor XI deficiency does not correlate very well with the degree of bleeding and is often a diagnosis made prospectively after excessive bleeding is encountered unexpectedly during procedures"
+    }
+   ],
+   "value": "Poor"
+  },
+  {
+   "text": "Common bleeding sites",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Bleeding in individuals with factor XI deficiency usually happens at areas of high fibrinolytic activity such oral cavity, pharynx, genitourinary tract usually in conjunction with surgical procedures"
+    }
+   ],
+   "value": "Oral cavity, pharynx, genitourinary tract"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A mutation in the F11 gene on chromosome 4 leads to low or absent levels of factor XI in the blood.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The disorder is a result of mutations in the factor XI gene (f11) on chromosome 4 which consists of 15 exons spanning a genomic region of 23 kb."
+    }
+   ]
+  },
+  {
+   "text": "Factor XI is thought to be needed to amplify the production of thrombin and to stabilize the clot by preventing it from breaking down too quickly.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The role of factor XI in coagulation is thought to involve amplification of thrombin generation via positive feedback and stabilization of new clots by inhibiting fibrinolysis."
+    }
+   ]
+  }
+ ],
+ "ages": [],
+ "body": [
+  {
+   "text": "Bleeding is most common in the mouth, throat, and urinary tract, especially after procedures.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Bleeding in individuals with factor XI deficiency usually happens at areas of high fibrinolytic activity such oral cavity, pharynx, genitourinary tract usually in conjunction with surgical procedures"
+    }
+   ],
+   "part": "Oral cavity, pharynx, genitourinary tract",
+   "name": "High fibrinolytic areas"
+  },
+  {
+   "text": "Bleeding into the joints (hemarthrosis) is very rare but can occur with repetitive trauma, such as from sports.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Joint hemorrhage: Very rare (<4-1%)."
+    },
+    {
+     "src": "S2",
+     "quote": "It is less commonly associated with spontaneous bleeds such as hemarthrosis, but may occur in the setting of repetitive trauma such as in individuals engaged in sports"
+    }
+   ],
+   "part": "Joints",
+   "name": "Joints"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "The diagnosis is confirmed with a specific blood test called a factor XI assay. A standard clotting test (aPTT) may be normal in people with mild deficiency, which can lead to a missed diagnosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Factor XI assay helps confirm the diagnosis. Factor XI deficiency may prolong the aPTT, though a normal aPTT does not exclude mild deficiency and can result in false negative results"
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [],
+ "family": [
+  {
+   "text": "The prevalence is much higher in the Ashkenazi Jewish population, where it is mainly caused by two specific variants. This is partly due to consanguinity (marriage between close relatives) in some communities.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Factor (F) XI deficiency is an inherited bleeding disorder with increased prevalence in Ashkenazi Jews where it is mainly caused by two variants, p.Glu135* (type II, leading to a null allele) and p.Phe301Leu (type III, missense variant)."
+    },
+    {
+     "src": "S2",
+     "quote": "The estimated prevalence is about 1 in 1 million with increased prevalence among certain populations such as Ashkenazi Jews (8-9%) due to consanguinity"
+    }
+   ],
+   "q": "Is it more common in certain groups?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Bleeding into the joints is rare but can happen with repetitive trauma, such as from playing sports. This is a consideration for physical activity.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It is less commonly associated with spontaneous bleeds such as hemarthrosis, but may occur in the setting of repetitive trauma such as in individuals engaged in sports"
+    }
+   ],
+   "title": "Movement and sports"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "About diagnosis and risk",
+   "qs": [
+    "What is my child's factor XI level, and what does that mean for their bleeding risk?",
+    "Does my child's bleeding history suggest they are a 'bleeder' or a 'non-bleeder'?",
+    "Are there any other tests that can help predict bleeding risk better than the factor XI level?"
+   ]
+  },
+  {
+   "when": "About treatment and procedures",
+   "qs": [
+    "What is the plan for managing bleeding if my child needs surgery or dental work?",
+    "Which treatment is best for my child: fresh frozen plasma, factor XI concentrate, or something else?",
+    "What are the signs of a serious bleed that should make us go to the emergency room?"
+   ]
+  },
+  {
+   "when": "About family and the future",
+   "qs": [
+    "Should other family members be tested for factor XI deficiency?",
+    "What are the implications for my child's future, such as for sports or pregnancy?",
+    "Is there a risk that my child could develop an inhibitor to factor XI?"
+   ]
+  }
+ ],
+ "unknowns": []
+}

@@ -1,0 +1,541 @@
+{
+ "orpha": "191",
+ "slug": "cockayne-syndrome",
+ "name": "Cockayne syndrome",
+ "synonyms": [],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:191",
+   "url": "https://www.orpha.net/en/disease/detail/191",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Wilson 2016: The Cockayne Syndrome Natural History (CoSyNH) study: clinical findings in 102 individuals and recommendations for care",
+   "url": "https://doi.org/10.1038/gim.2015.110",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Gaddam 2014: Dental Management of a 14-Year-Old with Cockayne Syndrome under General Anesthesia",
+   "url": "https://doi.org/10.1155/2014/925258",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Isneina 2026: Surgical correction of severe rigid equinovarus deformity in Cockayne syndrome: perioperative challenges and multidisciplinary management-a case report",
+   "url": "https://doi.org/10.1093/jscr/rjag732",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Spoden 2026: Swallowing and Communication in Cockayne Syndrome: Clinical Characteristics and Management",
+   "url": "https://doi.org/10.1002/ajmg.a.70101",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Karikkineth 2017: Cockayne syndrome: Clinical features, model systems and pathways",
+   "url": "https://doi.org/10.1016/j.arr.2016.08.002",
+   "kind": "review"
+  },
+  "S7": {
+   "label": "Natale 2017: Xeroderma pigmentosum-Cockayne syndrome complex",
+   "url": "https://doi.org/10.1186/s13023-017-0616-2",
+   "kind": "review"
+  },
+  "S9": {
+   "label": "Vessoni 2020: Cockayne Syndrome: The many challenges and approaches to understand a multifaceted disease",
+   "url": "https://doi.org/10.1590/1678-4685-gmb-2019-0085",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Kou 2018: Novel frame shift mutation in ERCC6 leads to a severe form of Cockayne syndrome with postnatal growth failure and early death: A case report and brief literature review",
+   "url": "https://doi.org/10.1097/md.0000000000011636",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Paccosi 2022: A matter of delicate balance: Loss and gain of Cockayne syndrome proteins in premature aging and cancer",
+   "url": "https://doi.org/10.3389/fragi.2022.960662",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Bilkis 2025: ATP-Dependent Chromatin Remodeler CSB Couples DNA Repair Pathways to Transcription with Implications for Cockayne Syndrome and Cancer Therapy",
+   "url": "https://doi.org/10.3390/cells14040239",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Hunaut 2022: Hepatotoxicity of metronidazole in Cockayne syndrome: A clinical report",
+   "url": "https://doi.org/10.1016/j.ejmg.2021.104388",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Calmels 2018: Functional and clinical relevance of novel mutations in a large cohort of patients with Cockayne syndrome",
+   "url": "https://doi.org/10.1136/jmedgenet-2017-104877",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Cockayne syndrome is a rare inherited condition that causes slow growth, a small head, and early signs of aging.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Cockayne syndrome (CS) is a rare, autosomal-recessive disorder characterized by microcephaly, impaired postnatal growth, and premature pathological aging."
+   },
+   {
+    "src": "S6",
+    "quote": "It has been considered a progeria, and many of the clinical features resemble accelerated aging."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Cockayne syndrome (CS) is a rare autosomal recessive multisystem disorder. It is characterized by prenatal or postnatal growth failure, progressive neurological dysfunction, ocular and skeletal abnormalities, and premature ageing.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Cockayne syndrome (CS) is a rare, autosomal recessive multisystem disorder characterised by prenatal or postnatal growth failure, progressive neurological dysfunction, ocular and skeletal abnormalities and premature ageing."
+    }
+   ]
+  },
+  {
+   "text": "The condition is caused by mutations in the ERCC6 (CSB) or ERCC8 (CSA) genes, which impair transcription-coupled nucleotide excision repair (TC-NER). This is a DNA repair process that fixes damage in actively transcribed genes.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Cockayne syndrome (CS) is a rare progeroid disorder caused by biallelic pathogenic variants in ERCC6 or ERCC8 , impairing transcription-coupled nucleotide excision repair (TC-NER)"
+    },
+    {
+     "src": "S9",
+     "quote": "Both genes play a critical role in the transcription-coupled nucleotide excision repair (TC-NER) of damaged DNA"
+    }
+   ]
+  },
+  {
+   "text": "Clinical features vary in severity. The most valuable prognostic factor is the presence of early cataracts. The condition is often divided into three types.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "We confirm that the most valuable prognostic factor in CS is the presence of early cataracts."
+    },
+    {
+     "src": "S9",
+     "quote": "The phenotype of the patients can range from mild to very severe and is subdivided into three types."
+    }
+   ]
+  },
+  {
+   "text": "Speech-language pathologists should be included on teams caring for individuals with CS. Metronidazole should be strictly avoided due to the risk of liver toxicity.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Qualitative documentation of swallowing and communication impairments reported to date supports speech-language pathologists' inclusion on multidisciplinary teams caring for individuals with CS."
+    },
+    {
+     "src": "S15",
+     "quote": "Analysis of this case highlights the probable responsibility of MTZ and adds support to the recommendation to strictly avoid the prescription of this drug in CS patients."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "It is an autosomal recessive disorder, with a prevalence of approximately 2.5 per million."
+    }
+   ],
+   "value": "2.5 per million"
+  },
+  {
+   "text": "Genes involved",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "We assigned 39 patients to the ERCC8/CSA and 85 to the ERCC6/CSB genes."
+    }
+   ],
+   "value": "ERCC6 and ERCC8"
+  },
+  {
+   "text": "Key prognostic factor",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "We confirm that the most valuable prognostic factor in CS is the presence of early cataracts."
+    }
+   ],
+   "value": "Early cataracts"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Jaundice (yellowing of the skin or eyes) after taking metronidazole.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "We report here the case of a 21-year-old CS patient who presented with jaundice following one week of treatment with MTZ combined with spiramycin for dental care."
+    }
+   ],
+   "sign": "Jaundice after taking metronidazole"
+  },
+  {
+   "text": "Difficulty swallowing.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Our review indicates that individuals with CS experience significant early delays and later declines in communication and swallowing abilities."
+    }
+   ],
+   "sign": "Difficulty swallowing"
+  }
+ ],
+ "how": [
+  {
+   "text": "Mutations in the ERCC6 or ERCC8 genes lead to a lack of functional CSA or CSB proteins.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Cockayne Syndrome (CS) is an autosomal recessive inheritance caused by inactivating mutations in CSA and CSB genes."
+    }
+   ]
+  },
+  {
+   "text": "The CSB protein is essential for a type of DNA repair called transcription-coupled nucleotide excision repair (TC-NER), which rapidly removes DNA damage that stalls RNA polymerase II.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "CSB is best known for its essential function in transcription-coupled nucleotide excision repair (TC-NER), a process that rapidly removes helix-distorting DNA lesions that stall RNA polymerase II"
+    }
+   ]
+  },
+  {
+   "text": "Without the CSA or CSB protein, RNA polymerase II arrest persists, leading to p53 activation and cell death, which explains the extreme sensitivity of CS cells to UV damage.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In the absence of the CSA or CSB protein, the arrest of RNA pol II persists, an event that leads to p53 activation and cell death, thus explaining the extreme sensitivity of CS cells to UV damage"
+    }
+   ]
+  },
+  {
+   "text": "The clinical features of CS include a triad of postnatal growth failure, progressive neurodegeneration, and cutaneous photosensitivity, accompanied by broader multisystem involvement.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Its clinical triad of postnatal growth failure, progressive neurodegeneration, and cutaneous photosensitivity is accompanied by broader multisystem involvement"
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Infancy: Feeding difficulties are frequent.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+    }
+   ],
+   "age": "Infancy",
+   "title": "Infancy"
+  },
+  {
+   "text": "Progressive microcephaly and progressive sensorineural hearing impairment are very frequent.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Progressive microcephaly: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Progressive sensorineural hearing impairment: Very frequent (99-80%)."
+    }
+   ],
+   "age": "All ages",
+   "title": "All ages"
+  },
+  {
+   "text": "Progressive gait ataxia is frequent. In one case, progressive spasticity led to complete loss of ambulation by age ten, with severe rigid bilateral equinovarus deformity.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Progressive gait ataxia: Frequent (79-30%)."
+    },
+    {
+     "src": "S4",
+     "quote": "progressive spasticity culminated in the complete loss of ambulation by age ten, with severe rigid bilateral equinovarus deformity"
+    }
+   ],
+   "age": "All ages",
+   "title": "All ages"
+  }
+ ],
+ "body": [
+  {
+   "text": "Brain and nerves: Progressive microcephaly, cerebral calcification, and progressive gait ataxia are common.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Progressive microcephaly: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Cerebral calcification: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Progressive gait ataxia: Frequent (79-30%)."
+    }
+   ],
+   "part": "Brain and nerves",
+   "name": "Brain and nerves"
+  },
+  {
+   "text": "Ears: Progressive sensorineural hearing impairment is very frequent. High-frequency sensorineural hearing impairment is frequent.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Progressive sensorineural hearing impairment: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "High-frequency sensorineural hearing impairment: Frequent (79-30%)."
+    }
+   ],
+   "part": "Ears",
+   "name": "Ears"
+  },
+  {
+   "text": "Skin: Cutaneous photosensitivity is a frequent feature, meaning the skin is very sensitive to sunlight.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Cutaneous photosensitivity: Frequent (79-30%)."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin"
+  },
+  {
+   "text": "Bones and muscles: Severe short stature, cachexia, and contractures of the large joints are common.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Severe short stature: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Cachexia: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Contractures of the large joints: Frequent (79-30%)."
+    }
+   ],
+   "part": "Bones and muscles",
+   "name": "Bones and muscles"
+  },
+  {
+   "text": "Mouth and teeth: Dental caries (tooth decay) and enamel hypoplasia (underdeveloped tooth enamel) are frequent findings.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Dental caries is a common finding."
+    },
+    {
+     "src": "S1",
+     "quote": "Enamel hypoplasia: Frequent (79-30%)."
+    }
+   ],
+   "part": "Mouth and teeth",
+   "name": "Mouth and teeth"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Continuous orthopedic surveillance is warranted, as recurrent contractures and new joint deformities are expected even after successful surgery.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Continuous orthopedic surveillance is warranted, as recurrent contractures and new joint deformities are expected even after successful surgery"
+    }
+   ],
+   "organ": "Bones and joints",
+   "test": "Orthopedic review",
+   "who": "Individuals with CS",
+   "start": "After surgery",
+   "repeat": "As recommended by the care team"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "A four-centre clinical, molecular and cellular analysis of 124 patients with CS has been carried out.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "We have carried out a four-centre clinical, molecular and cellular analysis of 124 patients with CS."
+    }
+   ]
+  },
+  {
+   "text": "About half of the patients with symptoms diagnostic for CS show cutaneous photosensitivity and an abnormal cellular response to UV light due to mutations in either the ERCC8 / CSA or ERCC6 / CSB gene.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "About half of the patients with symptoms diagnostic for CS show cutaneous photosensitivity and an abnormal cellular response to UV light due to mutations in either the ERCC8 / CSA or ERCC6 / CSB gene."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Xeroderma pigmentosum (XP): The clinical features of XP-CS are very similar to those of CS without XP, with the exception of skin cancers in XP-CS. Patients with XP/CS manifest, in addition to CS features, the classical XP characteristics (skin pigmentation and extremely high skin cancer predisposition).",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Overall, the clinical features of XP-CS are very similar to those of CS without XP, with the exception of skin cancers in XP-CS."
+    },
+    {
+     "src": "S9",
+     "quote": "Patients that fall in this category (termed XP/CS) manifest, in addition to CS features, the classical XP characteristics (skin pigmentation and extremely high skin cancer predisposition)"
+    }
+   ],
+   "name": "Xeroderma pigmentosum (XP)"
+  },
+  {
+   "text": "Other progeroid syndromes: Cockayne syndrome has been considered a progeria, and many of the clinical features resemble accelerated aging.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "It has been considered a progeria, and many of the clinical features resemble accelerated aging."
+    }
+   ],
+   "name": "Other progeroid syndromes"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Metronidazole is an antibiotic that should be strictly avoided in people with CS due to the risk of severe liver damage (hepatotoxicity).",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Analysis of this case highlights the probable responsibility of MTZ and adds support to the recommendation to strictly avoid the prescription of this drug in CS patients."
+    }
+   ],
+   "name": "Metronidazole",
+   "use": "To be avoided",
+   "watch": "Severe hepatotoxicity",
+   "standing": "Approved"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "School and work: Global developmental delay and cognitive impairment are frequent in Cockayne syndrome.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Global developmental delay: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Cognitive impairment: Frequent (79-30%)."
+    }
+   ],
+   "title": "School and work"
+  },
+  {
+   "text": "Movement: In one case, at the six-month follow-up after surgery, the patient was able to stand with support and remained engaged in structured physiotherapy.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "At the six-month follow-up, the patient was able to stand with support and remained engaged in structured physiotherapy"
+    }
+   ],
+   "title": "Movement"
+  },
+  {
+   "text": "Genetic counseling is integral to care, informing realistic family expectations.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Genetic counseling is integral to care: the delineation of mutations, carrier status, and genotype–phenotype correlations—illustrated by the sister’s leukemia-associated death—informs realistic family expectations"
+    }
+   ],
+   "title": "Genetic counseling"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Genotype-phenotype correlation",
+   "a": {
+    "text": "Some studies suggest that the type of mutation can influence the severity of the condition. For example, truncated mutations in ERCC6 may lead to a more severe phenotype.",
+    "evidence": [
+     {
+      "src": "S11",
+      "quote": "Our findings indicate truncated mutation in CS lead to more severe CS phenotype and add to the genotype-phenotype correlations in CS."
+     }
+    ]
+   },
+   "b": {
+    "text": "Other large studies have found it difficult to establish clear genotype-phenotype relationships, noting that the same mutation can cause different forms of CS in different patients.",
+    "evidence": [
+     {
+      "src": "S16",
+      "quote": "Studies performed thus far have failed to delineate clear genotype-phenotype relationships."
+     },
+     {
+      "src": "S9",
+      "quote": "Another interesting observation is that the same mutation may cause different forms of CS in different patients."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What specific gene mutation does my child have, and what does that mean for their prognosis?",
+    "What is the most valuable prognostic factor for my child's case?",
+    "Can we be referred to a multidisciplinary team that specializes in Cockayne syndrome?"
+   ]
+  },
+  {
+   "when": "During ongoing care",
+   "qs": [
+    "What are the main risks we should watch for, and what are the early signs?",
+    "How often should we have eye, ear, and orthopedic check-ups?",
+    "Are there any medications we should strictly avoid?"
+   ]
+  },
+  {
+   "when": "For the family",
+   "qs": [
+    "What is the risk of this condition in future pregnancies?",
+    "Can we have genetic counseling and testing for other family members?",
+    "What support services are available for our family?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The genetic background may be a key factor that needs to be taken into account in studies on the development, diversification of forms, and manifestations of the disease.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "This unexpected difference in phenotypes suggests that the genetic background may be a key factor that also needs to be taken into account in studies on the development, diversification of forms, and manifestations of the disease."
+    }
+   ]
+  },
+  {
+   "text": "There is a significant knowledge gap regarding the clinical complications of swallowing and communication in CS, as larger cohort studies have not systematically assessed these areas.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "We did not find larger cohort reports systematically assessing these domains quantitatively, indicating significant knowledge gaps regarding clinical complications impacting quality of life."
+    }
+   ]
+  }
+ ]
+}

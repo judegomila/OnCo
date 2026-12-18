@@ -1,0 +1,643 @@
+{
+ "orpha": "745",
+ "slug": "severe-hereditary-thrombophilia-due-to-congenital-protein-c-deficiency",
+ "name": "Severe hereditary thrombophilia due to congenital protein C deficiency",
+ "synonyms": [
+  "Autosomal recessive thrombophilia due to PC deficiency",
+  "Autosomal recessive thrombophilia due to congenital protein C deficiency"
+ ],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:745",
+   "url": "https://www.orpha.net/en/disease/detail/745",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Cooper 2020: Recommendations for clinical laboratory testing for protein C deficiency, for the subcommittee on plasma coagulation inhibitors of the ISTH",
+   "url": "https://doi.org/10.1111/jth.14667",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Pescatore 2001: Clinical management of protein C deficiency",
+   "url": "https://doi.org/10.1517/14656566.2.3.431",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Sanz-Rodriguez 1999: Long-term management of homozygous protein C deficiency: replacement therapy with subcutaneous purified protein C concentrate",
+   "url": "https://doi.org/10.1055/s-0037-1614593",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Minford 2014: Subcutaneous protein C concentrate in the management of severe protein C deficiency--experience from 12 centres",
+   "url": "https://doi.org/10.1111/bjh.12640",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Watanabe 2019: Management of severe congenital protein C deficiency with a direct oral anticoagulant, edoxaban: A case report",
+   "url": "https://doi.org/10.1002/pbc.27686",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Dinarvand 2019: Protein C Deficiency",
+   "url": "https://doi.org/10.5858/arpa.2017-0403-rs",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Ghassemi 2020: Ophthalmic manifestations of congenital protein C deficiency: a case report and mini review",
+   "url": "https://doi.org/10.1186/s12886-020-01424-x",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Tang 2022: Clinical and genetic features of Chinese pediatric patients with severe congenital protein C deficiency who first presented with purpura fulminans: A case series study and literature review",
+   "url": "https://doi.org/10.1016/j.thromres.2021.12.026",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Li 2019: Genotypic and phenotypic character of Chinese neonates with congenital protein C deficiency: a case report and literature review",
+   "url": "https://doi.org/10.1186/s12959-019-0208-6",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Siffel 2024: Comprehensive literature review of protein C concentrate use in patients with severe congenital protein C deficiency",
+   "url": "https://doi.org/10.1016/j.rpth.2024.102542",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Miyauchi 2025: Onset and Outcome of Ocular Lesions in Neonatal Severe Protein C Deficiency: Case Report and Literature Review",
+   "url": "https://doi.org/10.1002/pbc.31518",
+   "kind": "review"
+  },
+  "S20": {
+   "label": "Manco-Johnson 2016: Efficacy and safety of protein C concentrate to treat purpura fulminans and thromboembolic events in severe congenital protein C deficiency",
+   "url": "https://doi.org/10.1160/th15-10-0786",
+   "kind": "study"
+  },
+  "S22": {
+   "label": "Alhenc-Gelas 2020: Genotype-Phenotype Relationships in a Large French Cohort of Subjects with Inherited Protein C Deficiency",
+   "url": "https://doi.org/10.1055/s-0040-1714100",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Trauscht-Van 1992: Pregnancy loss and thrombosis with protein C deficiency",
+   "url": "https://doi.org/10.1016/s0002-9378(12)80021-4",
+   "kind": "study"
+  },
+  "S32": {
+   "label": "FDA label: CEPROTIN",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926914a9-78b2-40ea-b37d-2a55c09bf275",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Severe congenital protein C deficiency is a rare inherited condition where the body makes little or no protein C, a protein that stops blood clots. Babies often develop purpura fulminans, a life-threatening skin condition, within hours of birth. Treatment with protein C concentrate can prevent clots and heal skin lesions.",
+  "evidence": [
+   {
+    "src": "S17",
+    "quote": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by either homozygous or compound heterozygous mutations in the PROC gene located on chromosome 2(q13-14) []. Patients with SCPCD typically present with purpura fulminans and disseminated intravascular coagulation within hours after birth, although symptoms can also develop later in infancy [,]."
+   },
+   {
+    "src": "S17",
+    "quote": "Treatment outcomes with protein C concentrate were generally favorable, including the prevention of coagulopathy and thrombosis and the healing of cutaneous lesions."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by homozygous or compound heterozygous mutations in the PROC gene. It is distinct from heterozygous protein C deficiency, which is more common. SCPCD typically presents in the neonatal period with purpura fulminans and disseminated intravascular coagulation (DIC).",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by either homozygous or compound heterozygous mutations in the PROC gene located on chromosome 2(q13-14) []. Patients with SCPCD typically present with purpura fulminans and disseminated intravascular coagulation within hours after birth, although symptoms can also develop later in infancy [,]."
+    },
+    {
+     "src": "S10",
+     "quote": "Heterozygous and acquired PC deficiencies are more common than homozygous deficiency."
+    }
+   ]
+  },
+  {
+   "text": "In one case, a diagnosis of homozygous protein C deficiency was established based on undetectable plasma protein C activity and antigen, and was later confirmed by protein C gene analysis. Genetic testing of the PROC gene can identify specific mutations. PC deficiency may also be acquired, often due to vitamin K antagonist treatment or liver disease.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "A diagnosis of homozygous protein C deficiency was established based upon undetectable plasma protein C activity and antigenemia in the newborn infant, and was later confirmed by protein C gene analysis."
+    },
+    {
+     "src": "S14",
+     "quote": "Molecular testing revealed a compound heterozygous mutation of the PROC gene: From the father, a c._262 G > T p. ASP88Tyr mutation in exon 4; from the mother, a C. 400 + 5G mutation in intron 5 that had been previously reported as likely pathogenic."
+    },
+    {
+     "src": "S2",
+     "quote": "In addition, PC deficiency may be acquired, often due to vitamin K antagonist treatment or liver disease."
+    }
+   ]
+  },
+  {
+   "text": "Long-term management is centered on replacement therapy with protein C concentrate. The International Society on Thrombosis and Haemostasis (ISTH) recommends protein C concentrate as the preferred option for long-term prophylaxis. Subcutaneous administration is preferred over intravenous to avoid the complications of central venous lines, although Ceprotin is approved only for intravenous use.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "The International Society on Thrombosis and Haemostasis recommendations and guidelines for the diagnosis and management of SCPCD recommend protein C concentrate as the preferred option for long-term prophylaxis (LTP) in the management of patients with SCPCD []."
+    },
+    {
+     "src": "S17",
+     "quote": "Subcutaneous (s.c.) rather than intravenous (i.v.) administration is also recommended as the preferred administration route for protein C concentrate owing to problems associated with central venous line devices []."
+    },
+    {
+     "src": "S17",
+     "quote": "Although Ceprotin is approved only for i.v. administration [,], s.c. administration has been reported in clinical practice [, , ]."
+    }
+   ]
+  },
+  {
+   "text": "Complications of SCPCD can be severe and include cerebral infarction and retinal vessel thrombosis leading to blindness. The eyes are often the first organ affected. Neurodevelopmental handicap is common in survivors, with blindness affecting the majority of patients in some series.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Cerebral vessel thrombosis can result in cerebral infarction, often with secondary hemorrhage and hydrocephalus, causing long-term neurologic sequelae []. Patients with SCPCD are also at risk of blindness as a result of retinal vessel thrombosis []."
+    },
+    {
+     "src": "S18",
+     "quote": "The eyes are the first organ affected by heritable severe PC deficiency."
+    },
+    {
+     "src": "S7",
+     "quote": "The incidence of neurodevelopmental handicap was high with blindness affecting the majority of patients."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+    }
+   ],
+   "value": "1-9 per 1 000 000"
+  },
+  {
+   "text": "Age of onset",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Neonatal."
+    }
+   ],
+   "value": "Neonatal"
+  },
+  {
+   "text": "Inheritance pattern",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by either homozygous or compound heterozygous mutations in the PROC gene located on chromosome 2(q13-14) []."
+    }
+   ],
+   "value": "Autosomal recessive"
+  },
+  {
+   "text": "Gene involved",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Hereditary PC deficiency is caused by mutation in the PC ( PROC ) gene located on chromosome 2q14.3."
+    }
+   ],
+   "value": "PROC"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Purpura fulminans is a hematological emergency that can be caused by severe congenital protein C deficiency. It presents with small ecchymoses that rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions become necrotic and life-threatening.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Purpura fulminans (PF) is a hematological emergency that can be caused by severe congenital protein C (PC) deficiency."
+    },
+    {
+     "src": "S17",
+     "quote": "The lesions associated with purpura fulminans initially present as small ecchymoses, which rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions ultimately become necrotic and life-threatening []."
+    }
+   ],
+   "sign": "Rapidly spreading purple-black skin lesions with blisters"
+  },
+  {
+   "text": "Disseminated intravascular coagulation (DIC) is a life-threatening condition associated with SCPCD. It can lead to organ failure and death.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Severe congenital protein C (PC) deficiency (SCPCD) is associated with disseminated intravascular coagulation (DIC), purpura fulminans (PF), and vascular thromboembolic events (TE), often leading to organ failure and death."
+    }
+   ],
+   "sign": "Disseminated intravascular coagulation (DIC)"
+  }
+ ],
+ "how": [
+  {
+   "text": "A baby is born with two faulty copies of the PROC gene, one from each parent. This means the body cannot make enough protein C, a protein that normally stops blood clots from forming.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by either homozygous or compound heterozygous mutations in the PROC gene located on chromosome 2(q13-14) []."
+    },
+    {
+     "src": "S4",
+     "quote": "Protein C (PC) is a vitamin K-dependent plasma protein that is structurally similar to other coagulation factors such as prothrombin and Factor X."
+    },
+    {
+     "src": "S4",
+     "quote": "Activated PC (APC) prevents the formation of blood clots by specifically inactivating factors Va and VIIIa in the clotting cascade."
+    }
+   ]
+  },
+  {
+   "text": "Without enough protein C, the body's natural anticoagulant system is impaired. This leads to decreased downregulation of thrombin generation, a key enzyme in the clotting process.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "A deficiency in protein C results in decreased downregulation of thrombin generation by factor (F)Va and FVIIIa during the augmentation phase of coagulation activation []."
+    }
+   ]
+  },
+  {
+   "text": "The lesions associated with purpura fulminans initially present as small ecchymoses, which rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions ultimately become necrotic and life-threatening.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "The lesions associated with purpura fulminans initially present as small ecchymoses, which rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions ultimately become necrotic and life-threatening []."
+    }
+   ]
+  },
+  {
+   "text": "Disseminated intravascular coagulation (DIC) is associated with SCPCD and can lead to organ failure and death.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Severe congenital protein C (PC) deficiency (SCPCD) is associated with disseminated intravascular coagulation (DIC), purpura fulminans (PF), and vascular thromboembolic events (TE), often leading to organ failure and death."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Neonatal period: Most babies with SCPCD present with purpura fulminans and DIC within hours of birth. Some may develop symptoms later in infancy.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Patients with SCPCD typically present with purpura fulminans and disseminated intravascular coagulation within hours after birth, although symptoms can also develop later in infancy [,]."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "Purpura fulminans and DIC"
+  },
+  {
+   "text": "Adolescence and adulthood: Some individuals with SCPCD can reach adulthood. Pregnancy in protein C-deficient women is associated with an increased risk of thromboembolism.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Two publications reported solely on adult patients (≥18 years old) with SCPCD [,]."
+    },
+    {
+     "src": "S24",
+     "quote": "Thromboembolism during pregnancy in protein C--deficient women was 33% (45% in those not receiving prophylactic anticoagulation) versus 5% in controls (odds ratio 7.37, p = 0.026)."
+    }
+   ],
+   "age": "Adolescence and adulthood",
+   "title": "Long-term management and pregnancy"
+  }
+ ],
+ "body": [
+  {
+   "text": "Skin: Purpura fulminans causes small bruises that rapidly turn into large, purple-black, blistering lesions. These lesions become necrotic (tissue death) if not treated. Healing of these lesions is a key outcome of treatment.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "The lesions associated with purpura fulminans initially present as small ecchymoses, which rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions ultimately become necrotic and life-threatening []."
+    },
+    {
+     "src": "S17",
+     "quote": "Treatment outcomes with protein C concentrate were generally favorable, including the prevention of coagulopathy and thrombosis and the healing of cutaneous lesions."
+    }
+   ],
+   "part": "Skin",
+   "name": "Purpura fulminans"
+  },
+  {
+   "text": "Blood vessels: Severe congenital protein C deficiency is associated with disseminated intravascular coagulation (DIC), purpura fulminans, and vascular thromboembolic events. Venous thrombosis and pulmonary embolism are also reported.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Severe congenital protein C (PC) deficiency (SCPCD) is associated with disseminated intravascular coagulation (DIC), purpura fulminans (PF), and vascular thromboembolic events (TE), often leading to organ failure and death."
+    },
+    {
+     "src": "S1",
+     "quote": "Venous thrombosis: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Pulmonary embolism: Occasional (29-5%)."
+    }
+   ],
+   "part": "Blood vessels",
+   "name": "Thrombosis and DIC"
+  },
+  {
+   "text": "Brain: Cerebral vessel thrombosis can cause cerebral infarction (stroke), often with secondary hemorrhage and hydrocephalus. This can lead to long-term neurologic sequelae, including neurodevelopmental handicap.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Cerebral vessel thrombosis can result in cerebral infarction, often with secondary hemorrhage and hydrocephalus, causing long-term neurologic sequelae []."
+    },
+    {
+     "src": "S7",
+     "quote": "The incidence of neurodevelopmental handicap was high with blindness affecting the majority of patients."
+    }
+   ],
+   "part": "Brain",
+   "name": "Cerebral infarction"
+  },
+  {
+   "text": "Eyes: Patients with SCPCD are at risk of blindness as a result of retinal vessel thrombosis. The eyes are often the first organ affected, and prenatal-onset ocular lesions have been reported.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Patients with SCPCD are also at risk of blindness as a result of retinal vessel thrombosis []."
+    },
+    {
+     "src": "S18",
+     "quote": "The eyes are the first organ affected by heritable severe PC deficiency."
+    },
+    {
+     "src": "S18",
+     "quote": "Prenatal-onset ocular lesions occurred in 11 cases (29% [corneal opacities, n = 7; bilateral persistent hyperplastic primary vitreous, n = 1; both, n = 3])."
+    }
+   ],
+   "part": "Eyes",
+   "name": "Retinal vessel thrombosis"
+  },
+  {
+   "text": "Kidneys: Kidney infarction before birth has been reported in one case of severe congenital protein C deficiency.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Other symptoms were intracranial thrombosis or hemorrhage (4, 33.3%), ocular lesions (2, 16.7%), gastrointestinal hemorrhage (2, 16.7%) and kidney infarction before birth (1, 8.3%)."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Kidney infarction"
+  }
+ ],
+ "checks": [
+  {
+   "text": "In one case report, d-dimer and fibrin/fibrinogen degradation product levels were closely monitored when using a direct oral anticoagulant (DOAC).",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "His d-dimer and fibrin/fibrinogen degradation product levels were closely monitored."
+    }
+   ],
+   "organ": "Blood",
+   "test": "D-dimer and fibrin/fibrinogen degradation products",
+   "who": "One patient on a DOAC",
+   "start": "",
+   "repeat": ""
+  },
+  {
+   "text": "The potential for protein C deficiency should be assessed in all infants with leukocoria, anterior segment dysgenesis, retinal detachment and retinal dysplasia.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The potential for protein C deficiency should be assessed in all infants with leukocoria, anterior segment dysgenesis, retinal detachment and retinal dysplasia."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Assessment for protein C deficiency",
+   "who": "Infants with leukocoria, anterior segment dysgenesis, retinal detachment and retinal dysplasia",
+   "start": "",
+   "repeat": ""
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Initial laboratory tests measure protein C activity using either clot-based or chromogenic methods. In one newborn, a diagnosis of homozygous protein C deficiency was established based upon undetectable plasma protein C activity and antigenemia.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "The recommended initial laboratory test measures PC activity using either clot-based or chromogenic methods."
+    },
+    {
+     "src": "S6",
+     "quote": "A diagnosis of homozygous protein C deficiency was established based upon undetectable plasma protein C activity and antigenemia in the newborn infant, and was later confirmed by protein C gene analysis."
+    }
+   ]
+  },
+  {
+   "text": "Genetic testing of the PROC gene can identify specific mutations and improve the diagnosis of inherited protein C deficiency.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Molecular testing revealed a compound heterozygous mutation of the PROC gene: From the father, a c._262 G > T p. ASP88Tyr mutation in exon 4; from the mother, a C. 400 + 5G mutation in intron 5 that had been previously reported as likely pathogenic."
+    },
+    {
+     "src": "S22",
+     "quote": "Altogether, our findings confirm that diagnosing PC inherited deficiency based on plasma measurement may be difficult but show that diagnosis can be improved by PROC genotyping."
+    }
+   ]
+  },
+  {
+   "text": "PC deficiency may be acquired, often due to vitamin K antagonist treatment or liver disease.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In addition, PC deficiency may be acquired, often due to vitamin K antagonist treatment or liver disease."
+    }
+   ]
+  },
+  {
+   "text": "The chromogenic assay is recommended for its good specificity, but it can fail to detect the rare type 2b deficiency. Pre-analytical variables, such as a partially clotted sample, can affect the results.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Chromogenic assay is recommended due to its good specificity, but this assay fails to detect the rare type 2b deficiency where the defect is due to poor interaction with calcium ions, phospholipid, protein S, and factor Va and factor VIIIa."
+    },
+    {
+     "src": "S2",
+     "quote": "Pre-analytical variables in the specimen affect measurement of PC, and can be assay-dependent; for example, a partially clotted sample will have falsely raised PC level by chromogenic assay but reduced level by clotting-based assay."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Acquired protein C deficiency: This can be caused by liver disease or vitamin K antagonist treatment.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In addition, PC deficiency may be acquired, often due to vitamin K antagonist treatment or liver disease."
+    }
+   ],
+   "name": "Acquired protein C deficiency"
+  },
+  {
+   "text": "Heterozygous protein C deficiency: This is more common than SCPCD. Inherited protein C deficiency increases risk of venous thromboembolism by 5 to 10-fold in thrombosis-prone families; however, heterozygous PC deficiency alone does not determine that a subject has thrombophilia.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Inherited protein C (PC) deficiency increases risk of venous thromboembolism (VTE) by 5 to 10-fold in thrombosis-prone families; however, heterozygous PC deficiency alone does not determine that a subject has thrombophilia."
+    },
+    {
+     "src": "S10",
+     "quote": "Heterozygous and acquired PC deficiencies are more common than homozygous deficiency."
+    }
+   ],
+   "name": "Heterozygous protein C deficiency"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Ceprotin (Protein C Concentrate, Human) is an anticoagulant indicated for neonates, pediatric, and adult patients with severe congenital Protein C deficiency for the prevention and treatment of venous thrombosis and purpura fulminans.",
+   "evidence": [
+    {
+     "src": "S32",
+     "quote": "CEPROTIN ® , Protein C Concentrate (Human), is an anticoagulant indicated for neonates, pediatric and adult patients with severe congenital Protein C deficiency for the prevention and treatment of venous thrombosis and purpura fulminans."
+    }
+   ],
+   "name": "Ceprotin (Protein C Concentrate, Human)",
+   "use": "Prevention and treatment of venous thrombosis and purpura fulminans",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Protexel is another replacement therapy available in Europe. It is indicated in neonates with SCPCD experiencing venous thrombosis and in adults with SCPCD switching from heparin to vitamin K antagonists.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Protein C concentrate (Protexel, LFB Biomedicaments) is another replacement therapy available in Europe that is indicated in neonates with SCPCD experiencing venous thrombosis and in adults with SCPCD switching from heparin to vitamin K antagonists []."
+    }
+   ],
+   "name": "Protexel (Protein C Concentrate)",
+   "use": "Indicated in neonates with SCPCD experiencing venous thrombosis and in adults with SCPCD switching from heparin to vitamin K antagonists",
+   "watch": "",
+   "standing": "Approved"
+  }
+ ],
+ "family": [
+  {
+   "text": "SCPCD is an autosomal recessive disorder. This means that a child must inherit two faulty copies of the PROC gene, one from each parent, to have the condition. The parents are typically carriers (heterozygous) and do not have the severe form of the disease.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by either homozygous or compound heterozygous mutations in the PROC gene located on chromosome 2(q13-14) []."
+    },
+    {
+     "src": "S14",
+     "quote": "Both parents were found to have heterozygous mutations for PC deficiency."
+    }
+   ],
+   "q": "How is it inherited?"
+  },
+  {
+   "text": "Affected infants are often in families with no history of PC deficiency or thrombosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In contrast, homozygous or compound heterozygous PC deficiencies are rare and serious disorders, and affected infants are often in families with no history of PC deficiency or thrombosis."
+    }
+   ],
+   "q": "Why didn't we know we were carriers?"
+  }
+ ],
+ "living": [
+  {
+   "text": "School and work: Some individuals with SCPCD can reach adulthood. However, they may have neurodevelopmental handicap or visual impairment.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The incidence of neurodevelopmental handicap was high with blindness affecting the majority of patients."
+    },
+    {
+     "src": "S17",
+     "quote": "Two publications reported solely on adult patients (≥18 years old) with SCPCD [,]."
+    }
+   ],
+   "title": "School and work"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is subcutaneous administration of protein C concentrate approved?",
+   "a": {
+    "text": "No, it is not approved. Ceprotin is approved only for intravenous administration. However, subcutaneous administration has been reported in clinical practice and is recommended as the preferred route due to problems with central venous lines.",
+    "evidence": [
+     {
+      "src": "S17",
+      "quote": "Although Ceprotin is approved only for i.v. administration [,], s.c. administration has been reported in clinical practice [, , ]."
+     },
+     {
+      "src": "S17",
+      "quote": "Subcutaneous (s.c.) rather than intravenous (i.v.) administration is also recommended as the preferred administration route for protein C concentrate owing to problems associated with central venous line devices []."
+     }
+    ]
+   },
+   "b": {
+    "text": "Yes, it is used in clinical practice. Subcutaneous administration appears to be safe and effective as maintenance treatment for severe protein C deficiency. It avoids the need for central venous access devices.",
+    "evidence": [
+     {
+      "src": "S7",
+      "quote": "Subcutaneous protein C concentrate on its own or combined with an oral anticoagulant appears to be safe and effective as maintenance treatment of severe protein C deficiency. A major advantage is the avoidance of central venous access devices."
+     },
+     {
+      "src": "S6",
+      "quote": "Due to the hazards related to prolonged venous access, we are currently using subcutaneous infusion of protein C concentrate for the long-term management of this condition, with satisfactory results."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the specific mutation in the PROC gene, and what does it mean for my child's condition?",
+    "What are the chances of having another child with this condition?",
+    "What are the immediate treatment options, and what are the risks and benefits of each?"
+   ]
+  },
+  {
+   "when": "During long-term management",
+   "qs": [
+    "How often will my child need to have their protein C levels checked?",
+    "What are the signs of a breakthrough clot or bleeding problem, and what should we do if we see them?",
+    "Can my child have a normal life, and what support is available for any developmental or visual problems?"
+   ]
+  },
+  {
+   "when": "For parents planning a family",
+   "qs": [
+    "What are the options for prenatal or preimplantation genetic testing?",
+    "What is the risk of thrombosis during pregnancy, and how can it be managed?",
+    "What support is available for us as a family, and how can we help our other children understand what is happening?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "Dosing regimens for protein C concentrate varied across publications, and treatment may be tailored to each individual patient.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Dosing regimens varied across all 11 publications ()."
+    },
+    {
+     "src": "S17",
+     "quote": "This variation might suggest that treatment was tailored to each individual patient."
+    }
+   ]
+  }
+ ]
+}

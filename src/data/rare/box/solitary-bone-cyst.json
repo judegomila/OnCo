@@ -1,0 +1,500 @@
+{
+ "orpha": "83468",
+ "slug": "solitary-bone-cyst",
+ "name": "Solitary bone cyst",
+ "synonyms": [
+  "Juvenile bone cyst"
+ ],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:83468",
+   "url": "https://www.orpha.net/en/disease/detail/83468",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Delarue 2024: Management of a solitary bone cyst using a custom-made surgical guide for a minimally invasive approach: technical note and case report",
+   "url": "https://doi.org/10.1186/s12903-024-04308-4",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Kondoch 2002: [Calcifying solitary bone cyst of the sacrum--A rare type of bone cyst and its unknown localisation, differential diagnosis and management]",
+   "url": "https://doi.org/10.1055/s-2002-31544",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Funayama 2017: Solitary bone cyst of a lumbar vertebra treated with percutaneous steroid injection: a case report and review of literature",
+   "url": "https://doi.org/10.1007/s00586-016-4736-5",
+   "kind": "review"
+  },
+  "S5": {
+   "label": "Hoshi 2023: Pathological fracture of a solitary bone cyst in the calcaneus: a case series and literature review",
+   "url": "https://doi.org/10.1007/s00402-021-04202-6",
+   "kind": "review"
+  },
+  "S6": {
+   "label": "Hardes 2009: [The juvenile bone cyst: treatment with continuous decompression using cannulated screws]",
+   "url": "https://doi.org/10.1007/s00132-009-1407-9",
+   "kind": "study"
+  },
+  "S7": {
+   "label": "Gál 2009: [Synthetic biocompatible degradable material for juvenile bone cyst treatment]",
+   "url": "https://doi.org/10.55095/achot2009/090",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "A solitary bone cyst is a benign cavity in the bone, usually in a child or young adult. It can weaken the bone and cause a fracture.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "It is a bony defect found in the metaphysis of long bones as well as in the jaws."
+   },
+   {
+    "src": "S2",
+    "quote": "the prevalence is higher in children and young adults around the 2nd and 3rd decades"
+   },
+   {
+    "src": "S7",
+    "quote": "Juvenile bone cysts are benign lytic lesions posing a threat to bone compactness in childhood."
+   },
+   {
+    "src": "S1",
+    "quote": "Pathologic fracture: Frequent (79-30%)."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "The condition is most common in children and young adults, with a peak in the second and third decades of life. There appears to be no gender predilection. In the jaw, over 90% of cases occur in the mandible. Many cysts are asymptomatic and found incidentally on X-rays, while others present with bone pain or a pathologic fracture.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "There appears to be no gender predilection, but the prevalence is higher in children and young adults around the 2nd and 3rd decades."
+    },
+    {
+     "src": "S2",
+     "quote": "there is a strong predilection for the mandible, with over 90% of lesions found there"
+    },
+    {
+     "src": "S2",
+     "quote": "80% of SBCs are asymptomatic and discovered incidentally on X-rays."
+    },
+    {
+     "src": "S1",
+     "quote": "Bone pain: Frequent (79-30%). Pathologic fracture: Frequent (79-30%)."
+    }
+   ]
+  },
+  {
+   "text": "Outcomes vary by treatment. In a study of 17 patients treated with curettage and cannulated screws, complete healing occurred in 2, a persistent defect after healing in 6, a persistent lesion in 6, and a recurrent cyst in 3. In a study of 31 patients treated with chronOs Inject, 100% achieved cyst healing without additional surgery. Follow-up is necessary to confirm complete re-ossification.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The clinical and radiographic follow-up of 17 patients with UBCs treated by curettage and mechanical decompression using cannulated screws was evaluated retrospectively."
+    },
+    {
+     "src": "S6",
+     "quote": "complete healing of the lesion (n=2), persistent defect after healing (n=6), persistent lesion (n=6), and recurrent cyst after temporary remodeling (n=3)."
+    },
+    {
+     "src": "S7",
+     "quote": "31 patients with the same diagnosis were treated by minimally invasive application of chronOs Inject."
+    },
+    {
+     "src": "S7",
+     "quote": "100% cyst healing without necessity of additional surgery was achieved."
+    },
+    {
+     "src": "S2",
+     "quote": "follow-up is necessary to confirm the complete reossification of the bony defect"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Benign pseudocyst",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "SBC is actually a pseudo-cyst. The bone cavity is not lined by an epithelial membrane."
+    }
+   ],
+   "value": "Benign pseudocyst"
+  },
+  {
+   "text": "Most common in children and young adults, with a peak in the second and third decades of life.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "the prevalence is higher in children and young adults around the 2nd and 3rd decades"
+    }
+   ],
+   "value": "Children and young adults"
+  },
+  {
+   "text": "In the jaw, over 90% of solitary bone cysts are found in the mandible.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "there is a strong predilection for the mandible, with over 90% of lesions found there"
+    }
+   ],
+   "value": "Over 90% in the mandible"
+  },
+  {
+   "text": "About 80% of solitary bone cysts are asymptomatic and discovered incidentally on X-rays.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "80% of SBCs are asymptomatic and discovered incidentally on X-rays."
+    }
+   ],
+   "value": "80% asymptomatic"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A solitary bone cyst may be caused by an intraosseous venous obstruction, leading to the accumulation of interstitial fluid in the bone.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "A unicameral bone cyst (UBC) may be caused by an intraosseous venous obstruction with the accumulation of interstitial fluid."
+    }
+   ]
+  },
+  {
+   "text": "The cyst is a bony defect found in the metaphysis of long bones and in the jaws. The bone cavity is not lined by an epithelial membrane.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It is a bony defect found in the metaphysis of long bones as well as in the jaws."
+    },
+    {
+     "src": "S2",
+     "quote": "The bone cavity is not lined by an epithelial membrane."
+    }
+   ]
+  },
+  {
+   "text": "Usually, a solitary bone cyst is radiolucent and unilocular with no or only slight expansion of bone and cortical thinning.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Usually, SBC is radiolucent and unilocular with no or only slight expansion of bone and cortical thinning."
+    }
+   ]
+  },
+  {
+   "text": "Bone pain and pathologic fracture are frequent signs of solitary bone cyst.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Bone pain: Frequent (79-30%). Pathologic fracture: Frequent (79-30%)."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Childhood: The condition is more common in children and young adults, with a peak in the second and third decades of life. These cysts are usually diagnosed between five and twenty years of age.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "the prevalence is higher in children and young adults around the 2nd and 3rd decades"
+    },
+    {
+     "src": "S7",
+     "quote": "These cysts are usually diagnosed between; five and twenty years of age"
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "Young adulthood: The condition can also occur in young adults, particularly in the third decade of life.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "the prevalence is higher in children and young adults around the 2nd and 3rd decades"
+    }
+   ],
+   "age": "Young adulthood",
+   "title": "Young adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "Long bones: The cyst frequently affects the humeral diaphysis and the proximal femoral metaphysis. It can cause bone pain and a pathologic fracture.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormality of the humeral diaphysis: Frequent (79-30%). Proximal femoral metaphyseal abnormality: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Bone pain: Frequent (79-30%). Pathologic fracture: Frequent (79-30%)."
+    }
+   ],
+   "part": "Long bones",
+   "name": "Long bones"
+  },
+  {
+   "text": "Jaw: In the jaw, there is a strong predilection for the mandible, with over 90% of lesions found there. Cases that are not asymptomatic may be revealed by dental sensitivities, bone pain, intra-oral swelling or facial asymmetry.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "there is a strong predilection for the mandible, with over 90% of lesions found there"
+    },
+    {
+     "src": "S2",
+     "quote": "The remaining cases may be revealed by dental sensitivities, bone pain, intra-oral swelling or facial asymmetry"
+    }
+   ],
+   "part": "Jaw",
+   "name": "Jaw"
+  },
+  {
+   "text": "Calcaneus: Cysts in the heel bone (calcaneus) are often asymptomatic but can be associated with microfractures or complete fractures.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Solitary bone cysts in the calcaneus (calcaneal bone cysts) are often asymptomatic."
+    },
+    {
+     "src": "S5",
+     "quote": "Computed tomography revealed no fracture in 12 cases, microfracture in eight and complete fracture in one."
+    }
+   ],
+   "part": "Calcaneus",
+   "name": "Calcaneus"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "The solitary bone cyst appears on standard imaging exams (X-rays and CBCT) as a mostly unilocular radiolucency but may sometimes exhibit intralesional septa.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The SBC appears on standard imaging exams (X-rays and CBCT) as a mostly unilocular radiolucency but may sometimes exhibit intralesional septa."
+    }
+   ]
+  },
+  {
+   "text": "MRI can help confirm the cystic nature by showing fluid, fibrous connective tissue and/or gas. In a case series of 21 patients with calcaneal bone cysts, fluid levels were observed in 52% on MRI.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "MRI demonstrates presence of fluid, fibrous connective tissue and/or gas. It confirms its cystic nature"
+    },
+    {
+     "src": "S5",
+     "quote": "On magnetic resonance imaging (MRI), fluid levels were observed in 11 of 21 (52%) patients."
+    }
+   ]
+  },
+  {
+   "text": "Definitive diagnosis relies on the intraoperative view, which reveals a bony cavity containing serous or sero-haemorrhagic fluid.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In all cases, for SBCs, the definitive diagnosis relies on the intraoperative clinical view."
+    },
+    {
+     "src": "S2",
+     "quote": "The intralesional surgical observation reveals a bony cavity containing a characteristic serous or sero-hematic fluid."
+    }
+   ]
+  },
+  {
+   "text": "In rare cases, such as a calcifying cyst in the sacrum, an incisional biopsy may be required if the radiological features are not clear enough for classification.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "the radiologic feature of this osseogenic process was not clear enough for classification. Hence, an incisional biopsy was essentially required."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "In the jaw, MRI features of solitary bone cyst were highly characteristic and might allow them to be differentiated from other jaw diseases.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "MRI features of SBC were highly characteristic and might allow them to be differentiated from others jaw diseases"
+    }
+   ],
+   "name": "Other jaw cysts"
+  },
+  {
+   "text": "In a case of a calcifying solitary bone cyst in the sacrum, a neurogenic tumor could be eliminated by the absence of neurological disorders, and the operating surgeon could macroscopically exclude a chordoma, known to be of soft consistency.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "a neurogenic tumor could be eliminated by the absence of neurological disorders"
+    },
+    {
+     "src": "S3",
+     "quote": "the operating surgeon could macroscopically exclude an chordom a (known to be soft consistency)."
+    }
+   ],
+   "name": "Neurogenic tumor or chordoma"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Intralesional steroid injection (e.g., Depo-Medrol) is a treatment for juvenile bone cysts. In a study of 24 patients, 50% achieved cyst healing without further surgery, but 69 applications were needed in total.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Of the 24 patients treated with Depo-Medrol, 12 patients (50%) showed cyst healing wit no further surgery required. A total of 69 applications were needed."
+    },
+    {
+     "src": "S7",
+     "quote": "The aim of the study was to compare these two methods of juvenile cyst therapy, i.e., the most widely used method of repetitive Depo-Medrol applications against the novel method based on filling the cyst with chronOs Inject, a synthetic biocompatible resorbable material."
+    }
+   ],
+   "name": "Intralesional steroid injection",
+   "use": "Long bone cysts",
+   "watch": "May require multiple applications and additional surgery.",
+   "standing": "In use"
+  },
+  {
+   "text": "Continuous decompression using cannulated screws is described as a possible causal therapeutic approach for unicameral bone cysts. In a study of 17 patients, complete healing occurred in 2, and treatment failures were common.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "continuous decompression of the fluid using cannulated screws would represent a causal therapeutic approach."
+    },
+    {
+     "src": "S6",
+     "quote": "The clinical and radiographic follow-up of 17 patients with UBCs treated by curettage and mechanical decompression using cannulated screws was evaluated retrospectively."
+    },
+    {
+     "src": "S6",
+     "quote": "complete healing of the lesion (n=2), persistent defect after healing (n=6), persistent lesion (n=6), and recurrent cyst after temporary remodeling (n=3)."
+    },
+    {
+     "src": "S6",
+     "quote": "However, treatment failures are common and comparable to other therapeutic approaches."
+    },
+    {
+     "src": "S6",
+     "quote": "Because of poor results and long-term disability related to weight bearing, treatment of UBCs with cannulated screws cannot be recommended in lesions located in the proximal femur."
+    }
+   ],
+   "name": "Decompression with cannulated screws",
+   "use": "Long bone cysts",
+   "watch": "Treatment failures are common, and it is not recommended for proximal femur lesions.",
+   "standing": "In use"
+  },
+  {
+   "text": "For spinal cysts, percutaneous steroid injection may be considered if there is no evidence of thinned cortex or pathological fracture. In a case report, the patient was asymptomatic at 7 months with beginning bony healing.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Local steroid injection should be considered as a minimally invasive intervention for a solitary bone cyst involving the spinal column with no evidence of thinned cortex or pathological fracture."
+    },
+    {
+     "src": "S4",
+     "quote": "At the final follow-up 7 months after treatment, the patient was asymptomatic and the beginning of bony healing was evident."
+    }
+   ],
+   "name": "Percutaneous steroid injection",
+   "use": "Spinal cysts",
+   "watch": "Only for cysts without thinned cortex or fracture.",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "Follow-up is necessary to confirm the complete re-ossification of the bony defect.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "follow-up is necessary to confirm the complete reossification of the bony defect"
+    }
+   ],
+   "title": "Follow-up"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is decompression with cannulated screws a good treatment for long bone cysts?",
+   "a": {
+    "text": "One study suggests continuous decompression using cannulated screws can be applied in unicameral bone cysts of the proximal humerus in patients with recurrent fractures and subjective complaints, but notes that treatment failures are common and comparable to other approaches.",
+    "evidence": [
+     {
+      "src": "S6",
+      "quote": "Continuous decompression using cannulated screws can be applied in UBCs of the proximal humerus in patients with recurrent fractures and subjective complaints. However, treatment failures are common and comparable to other therapeutic approaches."
+     }
+    ]
+   },
+   "b": {
+    "text": "The same study concludes that because of poor results and long-term disability related to weight bearing, treatment with cannulated screws cannot be recommended for lesions in the proximal femur.",
+    "evidence": [
+     {
+      "src": "S6",
+      "quote": "Because of poor results and long-term disability related to weight bearing, treatment of UBCs with cannulated screws cannot be recommended in lesions located in the proximal femur."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "Diagnosis",
+   "qs": [
+    "What is the exact location and size of the cyst?",
+    "Is there a risk of a pathologic fracture?",
+    "What other conditions could this be, and how do we rule them out?"
+   ]
+  },
+  {
+   "when": "Treatment",
+   "qs": [
+    "What are the pros and cons of each treatment option for my child's specific case?",
+    "How many treatments or injections might be needed?",
+    "What are the signs of a successful treatment?"
+   ]
+  },
+  {
+   "when": "Follow-up",
+   "qs": [
+    "How often will we need to have X-rays or other scans?",
+    "What activities should my child avoid to prevent a fracture?",
+    "What should we do if the pain returns?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact cause of solitary bone cyst is not fully understood, although intraosseous venous obstruction has been suggested.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The variety of these names to describe a single lesion reflects the poor understanding of its etiopathogenesis."
+    },
+    {
+     "src": "S6",
+     "quote": "A unicameral bone cyst (UBC) may be caused by an intraosseous venous obstruction with the accumulation of interstitial fluid."
+    }
+   ]
+  },
+  {
+   "text": "The point prevalence of solitary bone cyst worldwide is unknown.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "How common: Point prevalence, Worldwide: Unknown."
+    }
+   ]
+  }
+ ]
+}

@@ -32,7 +32,7 @@ const src = (c: Claim) => c.evidence[0].src;
 
 export type GeneratedPage = { slug: string; hub: string; generated: string; signed?: Signoff; dossier: Dossier; schedule?: Schedule };
 
-function page(g: Generated): GeneratedPage {
+export function page(g: Generated): GeneratedPage {
   const signed = SIGNED[g.slug];
   const parts = [...new Set(g.body.map((b) => b.part))];
   const dossier: Dossier = {

@@ -1,0 +1,530 @@
+{
+ "orpha": "168816",
+ "slug": "peritoneal-inclusion-cyst",
+ "name": "Peritoneal inclusion cyst",
+ "synonyms": [
+  "Benign multicystic peritoneal mesothelioma",
+  "Multicystic mesothelioma",
+  "Multilocular peritoneal inclusion cyst",
+  "Peritoneal cyctic mesothelioma"
+ ],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:168816",
+   "url": "https://www.orpha.net/en/disease/detail/168816",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Rapisarda 2018: Benign multicystic mesothelioma and peritoneal inclusion cysts: are they the same clinical and histopathological entities? A systematic review to find an evidence-based management",
+   "url": "https://doi.org/10.1007/s00404-018-4728-2",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Stallone 2017: Rapamycin Treatment for Benign Multicystic Peritoneal Mesothelioma: A Rare Disease with a Difficult Management",
+   "url": "https://doi.org/10.12659/ajcr.903548",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Javaid 2026: Recurrent Peritoneal Inclusion Cyst With Persistent Pelvic Pain Despite Radiologic Improvement: A Management Challenge",
+   "url": "https://doi.org/10.7759/cureus.111867",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Amine 2023: Surgical management of a benign multicystic peritoneal mesothelioma: A case report",
+   "url": "https://doi.org/10.1016/j.ijscr.2023.108308",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Luna-Abanto 2020: Benign Multicystic Peritoneal Mesothelioma in a Male Teen: Case Report and Review of the Literature",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32663922/",
+   "kind": "review"
+  },
+  "S7": {
+   "label": "Coulibaly 2023: [Rectal mass revealing peritoneal inclusion cyst with peritoneal endometriosis incidentally discovered: About a case and review of the literature]",
+   "url": "https://doi.org/10.1016/j.annpat.2023.04.001",
+   "kind": "review"
+  },
+  "S9": {
+   "label": "Incesu 2024: Benign Multicystic Peritoneal Mesothelioma: Two Rare Cases and Review of the Literature",
+   "url": "https://doi.org/10.2174/0115734056246439231023111720",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Lipp 2017: [Benign multicystic peritoneal mesothelioma (BMPM) - a surprising differential diagnosis in case of an expected intraabdominal abscess formation]",
+   "url": "https://doi.org/10.1055/s-0043-100104",
+   "kind": "review"
+  }
+ },
+ "tldr": {
+  "text": "Peritoneal inclusion cysts are rare, benign fluid-filled sacs in the lining of the abdomen. They often form after surgery, endometriosis, or pelvic infection and can cause pain, bloating, and pressure on nearby organs. They are not cancer, but they can come back after treatment.",
+  "evidence": [
+   {
+    "src": "S4",
+    "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease. They arise from the accumulation of peritoneal fluid within adhesions and are associated with high recurrence rates despite available treatment options."
+   },
+   {
+    "src": "S5",
+    "quote": "Symptoms are nonspecific as they are due to its mass effect: abdominal distension, abdominal and pelvic pain, digestive and urinary compression."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Peritoneal inclusion cysts (PICs), also called benign multicystic peritoneal mesothelioma, are rare benign cystic lesions of the peritoneum. They are most common in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease, though cases in men have been reported. The cysts arise from the accumulation of peritoneal fluid within adhesions.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease. They arise from the accumulation of peritoneal fluid within adhesions and are associated with high recurrence rates despite available treatment options."
+    },
+    {
+     "src": "S5",
+     "quote": "BMPM is a rare peritoneal neoplasm that develops mainly in women, during sexual activity."
+    },
+    {
+     "src": "S10",
+     "quote": "Most frequently, young women in reproductive age are affected by this disease. Nevertheless, there are known cases of multicystic peritoneal mesothelioma in male patients."
+    }
+   ]
+  },
+  {
+   "text": "Symptoms are nonspecific and result from the mass effect of the cysts. Common presentations include abdominal distension, abdominal and pelvic pain, constipation, urinary symptoms, and a palpable abdominal mass. In women, symptoms can include heavy or irregular periods and pain during intercourse.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Symptoms are nonspecific as they are due to its mass effect: abdominal distension, abdominal and pelvic pain, digestive and urinary compression."
+    },
+    {
+     "src": "S3",
+     "quote": "Clinical presentation depends on the size and location of the cysts, and is usually represented by abdominal tenderness, dyspareunia, constipation, urinary symptoms, and the detection of a palpable abdominal mass."
+    },
+    {
+     "src": "S1",
+     "quote": "Menorrhagia: Frequent (79-30%). Weight loss: Frequent (79-30%). Constipation: Very frequent (99-80%). Abdominal pain: Very frequent (99-80%). Peritonitis: Very frequent (99-80%). Neoplasm: Very frequent (99-80%). Abdominal distention: Very frequent (99-80%). Dyspareunia: Frequent (79-30%). Metrorrhagia: Frequent (79-30%)."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis is challenging because imaging findings are not specific. On CT scan, the cysts typically appear as a hypodense, multicystic, multilocular mass with thin septa that displaces neighbouring organs without invading them. These features can be mistaken for cystic lymphangioma or other cystic peritoneal lesions. Pathological examination of the surgical specimen can confirm the diagnosis, showing mesothelial cells lining the cysts.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "On the CT-scan, BMPM presents usually as a hypodense, multicystic, and multilocular neoplasm, with thin septa displacing neighboring organs without invading them . However, these findings are far from being specific to BMPM. Indeed, several cystic peritoneal lesions may be evoked when facing these aspects especially cystic lymphangiomas (CL) ."
+    },
+    {
+     "src": "S5",
+     "quote": "Pathological examination of the surgical specimen confirmed the diagnosis of benign cystic peritoneal mesothelioma."
+    },
+    {
+     "src": "S3",
+     "quote": "The histological and immunohistochemical evaluation of the peritoneal cysts showed positivity for mesothelial cells markers and for calretinin and confirmed the clinical hypothesis of BMPM."
+    }
+   ]
+  },
+  {
+   "text": "Treatment is individualised. Surgical resection is used to remove the cysts, with complete (R0) resection recommended to reduce recurrence. R0 resection with hyperthermic intraperitoneal chemotherapy (HIPEC) is the most recommended treatment. For recurrent cases, image-guided drainage with alcohol sclerotherapy has been used. In one case report, low-dose rapamycin (an mTOR inhibitor) led to complete and stable remission, but this is not an established treatment. Because recurrence rates are high, the goal of treatment should not be necessarily complete eradication, but symptomatic relief through individualized treatment, particularly in young women where aggressive treatment could affect fertility.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The most recommended treatment is an R0 resection with HIPEC. This makes preoperative diagnosis mandatory in order to perform an optimal surgery. HIPEC is believed to extend disease-free survival. Indeed, R0 resection alone is associated with a recurrence rate of 50–60 %."
+    },
+    {
+     "src": "S4",
+     "quote": "The patient underwent surgical excision followed by image-guided drainage and alcohol sclerotherapy for recurrent disease."
+    },
+    {
+     "src": "S3",
+     "quote": "Long-term mTOR inhibition resulted in a complete and stable remission of BMPM."
+    },
+    {
+     "src": "S2",
+     "quote": "The high rates of recurrence suggest that the goal of treatment should not be necessarily complete eradication, but symptomatic relief through individualized treatment. This is a topic of particular importance, especially in young female where recurrence rates could be lower than those reported in adults and where an improperly aggressive treatment could have repercussions on fertility."
+    }
+   ]
+  },
+  {
+   "text": "Follow-up is important because recurrence is common, with rates reported up to 50%. Malignant transformation is very rare but has been reported, so close follow-up in centres with surgical and oncological expertise is advised. In one case, radiographic improvement did not correlate with symptom resolution, highlighting the need to consider both imaging findings and patient-reported symptoms when evaluating treatment response.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Despite its benignity, it presents a high risk of recurrence, up to 50 % of cases."
+    },
+    {
+     "src": "S10",
+     "quote": "Although malignant transformation is detected very rarely a close follow up in centers with high surgical and oncological expertise is recommended."
+    },
+    {
+     "src": "S4",
+     "quote": "Although follow-up imaging demonstrated interval reduction in cyst size without concerning radiologic features, she continued to experience significant pelvic pain requiring ongoing management. This case highlights the challenges associated with recurrent PICs and demonstrates that radiographic improvement may not necessarily correlate with symptom resolution."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Benign multicystic peritoneal mesothelioma is rare, with around 200 cases reported in the literature."
+    }
+   ],
+   "value": "Around 200 cases reported"
+  },
+  {
+   "text": "Who is most affected",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease."
+    }
+   ],
+   "value": "Women with prior surgery, endometriosis, or pelvic infection"
+  },
+  {
+   "text": "Recurrence after surgery",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Indeed, R0 resection alone is associated with a recurrence rate of 50–60 %."
+    }
+   ],
+   "value": "50-60% after R0 resection alone"
+  },
+  {
+   "text": "Malignant transformation",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Although malignant transformation is detected very rarely a close follow up in centers with high surgical and oncological expertise is recommended."
+    }
+   ],
+   "value": "Very rare"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Prior surgery, endometriosis, or pelvic infection are associated with the condition, and chronic inflammation of the peritoneum, the thin lining of the abdominal cavity, is suggested as a crucial factor.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease."
+    },
+    {
+     "src": "S5",
+     "quote": "This suggests that the chronic inflammation of the peritoneum is a crucial factor for the proliferation and metaplasia of mesothelial cells ."
+    }
+   ]
+  },
+  {
+   "text": "The cysts arise from the accumulation of peritoneal fluid within adhesions, which are bands of scar tissue that stick the peritoneal surfaces together.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "They arise from the accumulation of peritoneal fluid within adhesions and are associated with high recurrence rates despite available treatment options."
+    }
+   ]
+  },
+  {
+   "text": "Peritoneal fluid, which normally lubricates the abdominal cavity, becomes trapped within these adhesions.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "They arise from the accumulation of peritoneal fluid within adhesions and are associated with high recurrence rates despite available treatment options."
+    }
+   ]
+  },
+  {
+   "text": "The condition forms a multiloculated cystic mass originating from the peritoneum.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Benign multicystic peritoneal mesothelioma is a multiloculated cystic mass which originates from the peritoneum."
+    }
+   ]
+  },
+  {
+   "text": "As the cysts grow, they press on nearby organs, causing abdominal distension, abdominal and pelvic pain, and digestive and urinary compression.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Symptoms are nonspecific as they are due to its mass effect: abdominal distension, abdominal and pelvic pain, digestive and urinary compression."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Most commonly affects women of reproductive age, though cases in men have been reported.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Most frequently, young women in reproductive age are affected by this disease. Nevertheless, there are known cases of multicystic peritoneal mesothelioma in male patients."
+    },
+    {
+     "src": "S5",
+     "quote": "It develops mainly in women, during sexual activity, with very few reports of this disease in females over the age of 30 ."
+    }
+   ],
+   "age": "Reproductive age (most common)",
+   "title": "Reproductive age"
+  },
+  {
+   "text": "Cases in men have been reported, including a 15-year-old male and a 65-year-old male.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The case of a Peruvian 15-year-old male with a left-flank abdominal mass suspected to be a peritoneal pseudomyxoma is presented. The patient underwent a R0 surgery, and the pathology review showed a benign multicystic peritoneal mesothelioma."
+    },
+    {
+     "src": "S3",
+     "quote": "A 65-year-old male with end-stage renal disease on hemodialysis for seven years presented with BMPM."
+    }
+   ],
+   "age": "All ages (rare in men)",
+   "title": "All ages (rare in men)"
+  }
+ ],
+ "body": [
+  {
+   "text": "The cysts form in the peritoneum, the thin membrane that lines the inside of the abdomen and covers the abdominal organs. They can develop in the parietal peritoneum (lining the abdominal wall) or the omentum (a fold of tissue that drapes over the intestines).",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "There was a large multi-cystic formation that seemed to develop at the expense of the parietal peritoneum and the greater omentum."
+    },
+    {
+     "src": "S9",
+     "quote": "Benign multicystic peritoneal mesothelioma is a multiloculated cystic mass which originates from the peritoneum."
+    }
+   ],
+   "part": "Peritoneum and omentum",
+   "name": "Peritoneum and omentum"
+  },
+  {
+   "text": "As the cysts grow, they can press on the bowel, causing constipation and abdominal pain. They can also press on the bladder, causing urinary symptoms.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Symptoms are nonspecific as they are due to its mass effect: abdominal distension, abdominal and pelvic pain, digestive and urinary compression."
+    },
+    {
+     "src": "S3",
+     "quote": "Clinical presentation depends on the size and location of the cysts, and is usually represented by abdominal tenderness, dyspareunia, constipation, urinary symptoms, and the detection of a palpable abdominal mass."
+    }
+   ],
+   "part": "Bowel and bladder",
+   "name": "Bowel and bladder"
+  },
+  {
+   "text": "In women, symptoms can include pelvic pain, pain during intercourse, and changes in menstrual bleeding.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Menorrhagia: Frequent (79-30%). Weight loss: Frequent (79-30%). Constipation: Very frequent (99-80%). Abdominal pain: Very frequent (99-80%). Peritonitis: Very frequent (99-80%). Neoplasm: Very frequent (99-80%). Abdominal distention: Very frequent (99-80%). Dyspareunia: Frequent (79-30%). Metrorrhagia: Frequent (79-30%)."
+    },
+    {
+     "src": "S3",
+     "quote": "Clinical presentation depends on the size and location of the cysts, and is usually represented by abdominal tenderness, dyspareunia, constipation, urinary symptoms, and the detection of a palpable abdominal mass."
+    }
+   ],
+   "part": "Pelvic organs",
+   "name": "Pelvic organs"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Regular monitoring with clinical examination and CT scans every 6 months has been used in one case to check for recurrence.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "In the past two years, the patient had regular monitoring at the outpatient clinic via clinical examination and CT scans every 6 months that showed no signs of recurrence so far."
+    }
+   ],
+   "organ": "Abdomen",
+   "test": "Clinical examination and CT scan",
+   "who": "People with a history of peritoneal inclusion cyst",
+   "start": "After treatment",
+   "repeat": "Every 6 months"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Pathological examination of the surgical specimen can confirm the diagnosis. The cysts are lined by mesothelial cells, which can be confirmed with immunohistochemical markers such as calretinin. In one case, the diagnosis was only made after surgery, when the pathology report confirmed the condition.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Pathological examination of the surgical specimen confirmed the diagnosis of benign cystic peritoneal mesothelioma."
+    },
+    {
+     "src": "S3",
+     "quote": "The histological and immunohistochemical evaluation of the peritoneal cysts showed positivity for mesothelial cells markers and for calretinin and confirmed the clinical hypothesis of BMPM."
+    }
+   ]
+  },
+  {
+   "text": "The condition can be missed or misdiagnosed before surgery. In one case, a woman was operated on for a suspected cystic lymphangioma, but the pathology report confirmed peritoneal inclusion cyst. In another case, a woman presented with a rectal mass, and the diagnosis was only made after exploratory laparoscopy and histopathological examination.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "It was a 47-years-old female patient, with no past medical history, who consulted for an abdominal distension evolving for one year."
+    },
+    {
+     "src": "S5",
+     "quote": "The diagnosis of cystic lymphangioma was retained. Surgical resection was decided. We performed a mid-line laparotomy. There was a voluminous multi-cystic formation with clear liquid content. It seemed to develop at the expense of the parietal peritoneum and the great omentum. It didn't invade any abdominal structure (). These inoperative findings were more suggestive of a BMPM. Thus, an en-bloc resection of the tumor and great omentum was performed (). Postoperative courses were eventless. Pathological examination of the surgical specimen confirmed the diagnosis of benign cystic peritoneal mesothelioma."
+    },
+    {
+     "src": "S7",
+     "quote": "We report the case of a 29-year-old woman presenting a rectal mass for which the analysis of echo-endoscopic samples was not contributory. The PET-scan revealed a rectal submucosal mass and deep adenopathy. An exploratory laparoscopy was performed, and allowed to remove cystic inflammatory areas and lymph nodes. The histopathological study confirmed the diagnosis of peritoneal inclusion cyst with endometriosis and reactive adenitis."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Endometriosis is a condition that can be associated with peritoneal inclusion cysts. In one case, a woman was diagnosed with peritoneal inclusion cyst with endometriosis after exploratory laparoscopy.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The histopathological study confirmed the diagnosis of peritoneal inclusion cyst with endometriosis and reactive adenitis."
+    },
+    {
+     "src": "S4",
+     "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease."
+    }
+   ],
+   "name": "Endometriosis"
+  },
+  {
+   "text": "Peritoneal pseudomyxoma: This is a condition where jelly-like fluid accumulates in the abdomen. In one case, a 15-year-old male with a left-flank abdominal mass was suspected to have peritoneal pseudomyxoma, but the pathology review showed peritoneal inclusion cyst.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The case of a Peruvian 15-year-old male with a left-flank abdominal mass suspected to be a peritoneal pseudomyxoma is presented. The patient underwent a R0 surgery, and the pathology review showed a benign multicystic peritoneal mesothelioma."
+    }
+   ],
+   "name": "Peritoneal pseudomyxoma"
+  }
+ ],
+ "treatments": [],
+ "family": [],
+ "living": [
+  {
+   "text": "Fertility: In young women, improperly aggressive treatment could have repercussions on fertility.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "This is a topic of particular importance, especially in young female where recurrence rates could be lower than those reported in adults and where an improperly aggressive treatment could have repercussions on fertility."
+    }
+   ],
+   "title": "Fertility"
+  },
+  {
+   "text": "Pain management: In one case, a woman experienced persistent pelvic pain even after the cysts had shrunk on imaging, highlighting that radiographic improvement may not necessarily correlate with symptom resolution.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Although follow-up imaging demonstrated interval reduction in cyst size without concerning radiologic features, she continued to experience significant pelvic pain requiring ongoing management. This case highlights the challenges associated with recurrent PICs and demonstrates that radiographic improvement may not necessarily correlate with symptom resolution."
+    }
+   ],
+   "title": "Pain management"
+  },
+  {
+   "text": "Follow-up: In one case, the patient had regular monitoring with clinical examination and CT scans every 6 months.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "In the past two years, the patient had regular monitoring at the outpatient clinic via clinical examination and CT scans every 6 months that showed no signs of recurrence so far."
+    }
+   ],
+   "title": "Follow-up"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is peritoneal inclusion cyst a neoplastic (tumour) or reactive (inflammatory) condition?",
+   "a": {
+    "text": "Most authors consider the cysts to be of reactive origin, linked to prior surgery or inflammatory disease. The term \"peritoneal inclusion cyst\" is preferred because most authors consider the lesions non-neoplastic.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "Since there is often a history of prior surgery or inflammatory disease, most authors consider PMC of reactive origin. However, in some cases they occur without any documentable signs of disease or injury."
+     },
+     {
+      "src": "S2",
+      "quote": "Most authors consider them non-neoplastic; thus the designation of \"peritoneal inclusion cyst\" is preferable."
+     }
+    ]
+   },
+   "b": {
+    "text": "Some authors consider the cysts to be a neoplastic condition, based on the slow but progressive growth of the lesions, the tendency to recur after surgical resection, and the high disease-related mortality in advanced stages. In one case, hyper-phosphorylation of p70S6 kinase in the cyst cells may support the neoplastic hypothesis.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "The hypothesis of a neoplastic origin is based on the slow, but progressive growth of the lesions, the tendency to recur after surgical resection, and the high disease-related mortality in advanced stages [,]."
+     },
+     {
+      "src": "S3",
+      "quote": "Our observation of a hyper-phosphorylation of p70S6 kinase in the cells obtained from the BMPM cysts may support the neoplastic hypothesis suggesting an activation of mesothelial cells resembling the one observed in mesothelioma."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the most likely cause of my cysts, and is there any link to my previous surgery or endometriosis?",
+    "What are the chances of the cysts coming back after treatment?",
+    "What are the different treatment options, and what are the pros and cons of each?"
+   ]
+  },
+  {
+   "when": "Before treatment",
+   "qs": [
+    "Will the treatment affect my fertility or ability to have children in the future?",
+    "What are the risks of surgery, and what is the recovery like?",
+    "If I choose HIPEC, what is the evidence that it will reduce my risk of recurrence?"
+   ]
+  },
+  {
+   "when": "During follow-up",
+   "qs": [
+    "How often will I need to have scans and check-ups?",
+    "What symptoms should I watch for that might suggest the cysts are coming back?",
+    "If my pain continues even though the cysts have shrunk on imaging, what can we do to help?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact cause and pathogenesis of peritoneal inclusion cyst are still largely unclear. It is not known whether the cysts are a neoplastic or reactive process, and there is no uniform treatment strategy.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The etiology and pathogenesis are still largely unclear as well as its treatment [–]."
+    },
+    {
+     "src": "S3",
+     "quote": "It is still a matter of debate whether BMPM is a neoplastic disease or a reactive process [,]."
+    },
+    {
+     "src": "S2",
+     "quote": "The absence of a uniform treatment strategy and lack of long-term follow-up often hinder the accurate definition leading to unnecessary or unnecessarily aggressive therapy."
+    }
+   ]
+  },
+  {
+   "text": "There is a lack of long-term follow-up data to guide treatment decisions.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The absence of a uniform treatment strategy and lack of long-term follow-up often hinder the accurate definition leading to unnecessary or unnecessarily aggressive therapy."
+    }
+   ]
+  }
+ ]
+}

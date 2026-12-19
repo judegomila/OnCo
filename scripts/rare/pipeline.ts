@@ -108,7 +108,7 @@ The parts, each as long as the sources support and no longer:
 - checks: recommended check-ups. "repeat" is how often, exactly as recommended. Only from a guideline or consensus.
 - diagnosis: how it is found, including what can be missed.
 - alike: conditions it can be mistaken for, and how to tell.
-- treatments: every medicine with an FDA label among the sources must be here, then other medicines, procedures, therapies and trials. "use" is what for, "text" what it has been shown to do, "watch" the main risk or limit, or an empty string if no source gives one. "Approved" only where a source says a regulator approved it for this disease.
+- treatments: every medicine with an FDA label among the sources must be here, then other medicines, procedures, therapies and trials. "use" is what for, "text" what it has been shown to do, "watch" the main risk or limit, or an empty string if no source gives one. "standing" is "Approved" only where a quoted passage says a regulator approved it, or is an FDA label for it, for this disease; a procedure, machine or supportive care in ordinary practice is "In use", something only studied is "In trials", something given up or shown not to work is "Stopped".
 - family: inheritance and family questions.
 - living: school, work, pregnancy, mental health, movement, getting older.
 - differ: real disagreements between sources, one claim for each side.
@@ -217,9 +217,12 @@ async function main() {
       try { fixed = JSON.parse(f.claimJson); } catch { continue; }
       const ev = E.safeParse(fixed.evidence);
       if (!ev.success) continue;
-      // Only the claim's own fields, and only as text: a mend cannot add a field or change a treatment's standing.
+      // Only the claim's own fields, and only as text: a mend cannot add a field. It may lower a treatment from
+      // "Approved", never raise one to it: all seven treatments for ARDS were lost because ventilation had been called
+      // approved and the mender could not say otherwise (19 December 2026).
       const target = c as unknown as Record<string, unknown>;
       for (const k of Object.keys(c)) if (k !== "evidence" && k !== "standing" && typeof fixed[k] === "string") target[k] = fixed[k];
+      if (target.standing === "Approved" && ["In use", "In trials", "Stopped"].includes(String(fixed.standing))) target.standing = fixed.standing;
       c.evidence = ev.data;
     }
   };

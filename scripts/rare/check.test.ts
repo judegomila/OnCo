@@ -15,6 +15,13 @@ describe("the claim check", () => {
     expect(check({ text: "4 of 122, by the age of 2.", evidence: [a, b] }, pack)).toEqual({ ok: true });
     expect(check({ text: "4 of 122.", evidence: [a, { src: "S1", quote: "and every one was cured" }] }, pack).ok).toBe(false);
   });
+  it("reads the Lancet's raised-dot decimal as the same figure, and still drops a different one", () => {
+    const lancet = { ...pack, sources: [{ ...pack.sources[0], text: "The adjusted mean difference was 1·57 cm/year in favour of vosoritide." }] } as Pack;
+    const at = (text: string, quote: string) => check({ text, evidence: [{ src: "S1", quote }] }, lancet).ok;
+    expect(at("It added 1.57 cm a year.", "difference was 1·57 cm/year in favour of vosoritide")).toBe(true);
+    expect(at("It added 1.75 cm a year.", "difference was 1·57 cm/year in favour of vosoritide")).toBe(false);
+    expect(at("It added 57 cm a year.", "difference was 1·57 cm/year in favour of vosoritide")).toBe(false);
+  });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);
     expect(c("5 of 122 people.", "Of 122 patients, four developed Wilms tumour").ok).toBe(false);

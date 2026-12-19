@@ -8,8 +8,11 @@ export type Evidence = { src: string; quote: string };
 export type Claim = { text: string; evidence: Evidence[] };
 export type Verdict = { ok: true } | { ok: false; why: string };
 
-/** Spacing, case, dashes and quotation marks differ between a page and a copy of it; words and figures may not. */
-export const norm = (s: string) => s.normalize("NFKC").toLowerCase().replace(/[‐-―−]/g, "-").replace(/[‘’“”"'`]/g, "").replace(/\s+/g, " ").replace(/ ([,.;:)%])/g, "$1").trim();
+/**
+ * Spacing, case, dashes and quotation marks differ between a page and a copy of it; words and figures may not. The
+ * Lancet prints 1.57 as 1·57, the same figure: read as 1 and 57, it cost achondroplasia its approved medicine.
+ */
+export const norm = (s: string) => s.normalize("NFKC").replace(/(\d)[·∙⋅](?=\d)/g, "$1.").toLowerCase().replace(/[‐-―−]/g, "-").replace(/[‘’“”"'`]/g, "").replace(/\s+/g, " ").replace(/ ([,.;:)%])/g, "$1").trim();
 
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
 const numbers = (s: string) => new Set([...norm(s).replace(/(\d),(?=\d{3}\b)/g, "$1").matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0]))));

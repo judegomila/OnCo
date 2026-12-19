@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "source": {
   "label": "ClinicalTrials.gov: interventional studies, condition 'cancer'",
   "url": "https://clinicaltrials.gov/search?cond=cancer&aggFilters=studyType:int"
  },
  "method": "ClinicalTrials.gov API v2 with query.cond=cancer and countTotal=true: interventional studies; of those, phase 3; of those, recruiting. Sponsors: distinct lead sponsor names (class INDUSTRY) across all phase 3 interventional cancer studies, so subsidiaries and name variants count separately.",
- "total": 98666,
- "phase3": 11135,
- "recruiting": 14391,
+ "total": 98812,
+ "phase3": 11155,
+ "recruiting": 14426,
  "industryPhase3": {
-  "studies": 4310,
+  "studies": 4320,
   "sponsors": 946
  },
  "items": [
@@ -39,7 +39,7 @@
   },
   {
    "name": "GlaxoSmithKline",
-   "studies": 104
+   "studies": 107
   },
   {
    "name": "Amgen",
@@ -174,20 +174,20 @@
    "studies": 15
   },
   {
+   "name": "BeOne Medicines",
+   "studies": 15
+  },
+  {
+   "name": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
+   "studies": 15
+  },
+  {
    "name": "Endo USA Inc., a Keenova Therapeutics Company",
    "studies": 15
   },
   {
    "name": "Jazz Pharmaceuticals",
    "studies": 15
-  },
-  {
-   "name": "BeOne Medicines",
-   "studies": 14
-  },
-  {
-   "name": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
-   "studies": 14
   },
   {
    "name": "Exelixis",
@@ -250,6 +250,10 @@
    "studies": 11
   },
   {
+   "name": "Hansoh BioMedical R&D Company",
+   "studies": 11
+  },
+  {
    "name": "LEO Pharma",
    "studies": 11
   },
@@ -296,10 +300,6 @@
   {
    "name": "Taiho Oncology, Inc.",
    "studies": 9
-  },
-  {
-   "name": "Hansoh BioMedical R&D Company",
-   "studies": 8
   },
   {
    "name": "Helsinn Healthcare SA",
@@ -466,6 +466,10 @@
    "studies": 6
   },
   {
+   "name": "Summit Therapeutics",
+   "studies": 6
+  },
+  {
    "name": "Swedish Orphan Biovitrum",
    "studies": 6
   },
@@ -555,10 +559,6 @@
   },
   {
    "name": "SecuraBio",
-   "studies": 5
-  },
-  {
-   "name": "Summit Therapeutics",
    "studies": 5
   },
   {
@@ -979,6 +979,10 @@
   },
   {
    "name": "Shandong Lanjin Pharmaceuticals Co.,Ltd",
+   "studies": 3
+  },
+  {
+   "name": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
    "studies": 3
   },
   {
@@ -1579,10 +1583,6 @@
   },
   {
    "name": "Sesen Bio, Inc.",
-   "studies": 2
-  },
-  {
-   "name": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
    "studies": 2
   },
   {

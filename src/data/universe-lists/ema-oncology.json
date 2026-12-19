@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "source": {
   "label": "European Medicines Agency: medicines report (centrally authorised human medicines)",
   "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data"
  },
  "method": "EMA's daily 'Medicines output: medicines report' spreadsheet (https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx): human medicines whose status is authorised, that are neither generics nor biosimilars, and whose ATC code is L01 or L02 (antineoplastic or endocrine therapy) or whose therapeutic area (MeSH) names a neoplasm, carcinoma, leukaemia, lymphoma, myeloma, melanoma, sarcoma, glioma, blastoma, myelodysplasia, tumour or cancer. One item per medicine (brand); several brands can share one active substance. Reproduced with acknowledgement of the European Medicines Agency, as its legal notice requires.",
- "total": 269,
- "substances": 250,
+ "total": 270,
+ "substances": 251,
  "licence": "EMA legal notice: reproduction authorised with the source acknowledged",
  "items": [
   {
@@ -242,7 +242,7 @@
   {
    "name": "Ayvakyt",
    "inn": "avapritinib",
-   "holder": "Blueprint Medicines (Netherlands) B.V.",
+   "holder": "Sanofi-Aventis Ireland Limited",
    "authorised": "2020-09-24",
    "conditional": true,
    "orphan": true,
@@ -816,6 +816,17 @@
    "atc": "L01FA03",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro",
    "indication": "Chronic lymphocytic leukaemia (CLL)&nbsp;Gazyvaro in combination with chlorambucil is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL) and with comorbidities making them unsuitable for full-dose fludarabine based therapy."
+  },
+  {
+   "name": "Gevalka",
+   "inn": "ensartinib",
+   "holder": "SFL Pharmaceuticals Deutschland GmbH",
+   "authorised": "2026-11-16",
+   "conditional": false,
+   "orphan": false,
+   "atc": "L01ED06",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
+   "indication": "Gevalka is indicated as monotherapy: for the treatment of adult patients with anaplastic lymphoma kinase (ALK) positive advanced non small cell lung cancer (NSCLC) previously not treated with an ALK inhibitor; for the treatment of adult patients with ALK positive advanced NSCLC p"
   },
   {
    "name": "Giotrif",

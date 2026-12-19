@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "source": {
   "label": "CIViC: genes with accepted clinical evidence (levels A and B)",
   "url": "https://civicdb.org/features/home"
  },
  "method": "CIViC GraphQL API (https://civicdb.org/api/graphql): every accepted evidence item, grouped by the gene of its molecular profile (a gene feature, or each named partner gene of a fusion feature); one item per gene, with its accepted evidence count and the count at each evidence level (A validated to E inferential); kept when at least one item is level A (validated) or B (clinical evidence). Fusions count for both partner genes. CIViC content is CC0 1.0; cite Griffith et al., Nat Genet 2017.",
- "total": 351,
- "genesAnyLevel": 538,
- "evidenceItems": 5039,
+ "total": 353,
+ "genesAnyLevel": 541,
+ "evidenceItems": 5050,
  "licence": "CC0 1.0",
  "items": [
   {
@@ -151,12 +151,12 @@
    "name": "FGFR3",
    "id": 23,
    "url": "https://civicdb.org/features/23/summary",
-   "evidence": 87,
+   "evidence": 89,
    "levels": {
     "A": 2,
     "B": 6,
     "C": 10,
-    "D": 69
+    "D": 71
    }
   },
   {
@@ -212,11 +212,11 @@
    "name": "NTRK3",
    "id": 3985,
    "url": "https://civicdb.org/features/3985/summary",
-   "evidence": 61,
+   "evidence": 62,
    "levels": {
     "A": 5,
     "B": 13,
-    "C": 35,
+    "C": 36,
     "D": 8
    }
   },
@@ -237,10 +237,10 @@
    "name": "BRCA2",
    "id": 7,
    "url": "https://civicdb.org/features/7/summary",
-   "evidence": 49,
+   "evidence": 50,
    "levels": {
     "A": 9,
-    "B": 28,
+    "B": 29,
     "C": 10,
     "D": 2
    }
@@ -641,6 +641,17 @@
    }
   },
   {
+   "name": "STK11",
+   "id": 5534,
+   "url": "https://civicdb.org/features/5534/summary",
+   "evidence": 14,
+   "levels": {
+    "B": 7,
+    "C": 1,
+    "D": 6
+   }
+  },
+  {
    "name": "WT1",
    "id": 49,
    "url": "https://civicdb.org/features/49/summary",
@@ -696,17 +707,6 @@
    }
   },
   {
-   "name": "STK11",
-   "id": 5534,
-   "url": "https://civicdb.org/features/5534/summary",
-   "evidence": 13,
-   "levels": {
-    "B": 6,
-    "C": 1,
-    "D": 6
-   }
-  },
-  {
    "name": "AKT1",
    "id": 2,
    "url": "https://civicdb.org/features/2/summary",
@@ -726,6 +726,16 @@
    "levels": {
     "B": 5,
     "D": 7
+   }
+  },
+  {
+   "name": "KMT2A",
+   "id": 3537,
+   "url": "https://civicdb.org/features/3537/summary",
+   "evidence": 12,
+   "levels": {
+    "A": 1,
+    "B": 11
    }
   },
   {
@@ -1067,16 +1077,6 @@
     "B": 3,
     "C": 2,
     "D": 3
-   }
-  },
-  {
-   "name": "KMT2A",
-   "id": 3537,
-   "url": "https://civicdb.org/features/3537/summary",
-   "evidence": 8,
-   "levels": {
-    "A": 1,
-    "B": 7
    }
   },
   {
@@ -1588,6 +1588,15 @@
    "levels": {
     "B": 1,
     "C": 4
+   }
+  },
+  {
+   "name": "AFDN",
+   "id": 3541,
+   "url": "https://civicdb.org/features/3541/summary",
+   "evidence": 4,
+   "levels": {
+    "B": 4
    }
   },
   {
@@ -3052,6 +3061,15 @@
    "name": "FGF3",
    "id": 1873,
    "url": "https://civicdb.org/features/1873/summary",
+   "evidence": 1,
+   "levels": {
+    "B": 1
+   }
+  },
+  {
+   "name": "FGF4",
+   "id": 1874,
+   "url": "https://civicdb.org/features/1874/summary",
    "evidence": 1,
    "levels": {
     "B": 1

@@ -118,7 +118,8 @@ async function main() {
     }
     while (running.size >= parallel) await Promise.race(running);
     if (!running.size) began = Date.now();
-    const d = i < queue.length ? queue[i] : retry.shift();
+    const again = retry.shift(), d = again ?? queue[i];
+    if (again) i--;
     if (!d) { if (running.size) await Promise.race(running); continue; }
     await drafterUp();
     // Every page in flight could cost as much as the dearest so far.

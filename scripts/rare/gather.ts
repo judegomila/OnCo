@@ -22,7 +22,9 @@ export const slugOf = (name: string) => name.toLowerCase().normalize("NFD").repl
  */
 async function get(url: string): Promise<Response | null> {
   for (let i = 0; i < 5; i++) {
-    const r = await fetch(url, { headers: { "User-Agent": "rare-pipeline" }, signal: AbortSignal.timeout(120_000) }).catch(() => null);
+    // The whole answer is read here, so one that stalls halfway is asked for again (achondroplasia, 19 December 2026).
+    const r = await fetch(url, { headers: { "User-Agent": "rare-pipeline" }, signal: AbortSignal.timeout(120_000) })
+      .then(async (x) => new Response(x.status === 204 || x.status === 304 ? null : await x.arrayBuffer(), { status: x.status, headers: x.headers })).catch(() => null);
     if (r?.ok) return r;
     if (r && r.status < 500 && r.status !== 429) return null;
     await new Promise((f) => setTimeout(f, 5000 * (i + 1)));

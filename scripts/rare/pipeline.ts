@@ -187,6 +187,12 @@ async function main() {
       if (long.length) c.evidence = long;
       const v = check({ text: said(c), evidence: c.evidence }, pack);
       if (!v.ok) out.set(c, `check: ${v.why}`);
+      // Four treatments for alpha-1-antitrypsin deficiency had only their own name as what they were shown to do.
+      else if ((draft.treatments as Row[]).includes(c) && c.text.split(/\s+/).length < 5) out.set(c, 'check: "text" must say in a sentence what the treatment has been shown to do, not repeat its name');
+      // Fluoride and composite fillings were called "Approved" for amelogenesis imperfecta and the second reader let it
+      // pass (19 December 2026), so the program asks for an FDA label or a passage that speaks of approval.
+      else if ((c as Row & { standing?: string }).standing === "Approved" && !c.evidence.some((e) => pack.sources.find((x) => x.id === e.src)?.kind === "label" || /approv|licen[sc]ed|authori[sz]ed|authori[sz]ation/i.test(e.quote)))
+        out.set(c, 'check: no passage says a regulator approved it. If it is ordinary practice its "standing" is "In use"; if only studied, "In trials"; if given up, "Stopped"');
     }
     const left = rows.filter((c) => !out.has(c));
     for (let i = 0; i < left.length; i += 30) {

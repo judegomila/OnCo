@@ -1,0 +1,13 @@
+scripts/rare/check.test.ts
+  ai_agent 25-30
+scripts/rare/check.ts
+  ai_agent 13-14,16
+scripts/rare/pipeline.ts
+  ai_agent 217,219,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "64f05bfe38a407c9426b6a12a51e9f35c5e95c7d",
+  "prompts": {}
+}

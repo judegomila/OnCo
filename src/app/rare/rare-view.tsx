@@ -100,14 +100,17 @@ const NAV = [
  * A rare disease's page. With `preview`, the page is drawn from a draft that is not published (/rare/box/, owner,
  * 19 December 2026: "put on a hidden url for now"): its own opening, a banner saying what it is, and a link to the live page.
  */
-export function RareView({ id, preview }: { id: string; preview?: { page: GeneratedPage; tldr: string; banner: React.ReactNode } }) {
-  const r = rareDiseases().find((x) => x.slug === id);
+export function RareView({ id, preview }: { id: string; preview?: { page: GeneratedPage; name: string; tldr: string; banner: React.ReactNode } }) {
+  // A draft of a disease with no published page builds on the record the pipeline found for it, or stands alone.
+  const listed = rareDiseases().find((x) => x.slug === id);
+  const found = listed?.hub ?? (preview ? graph().get(preview.page.hub) : undefined);
+  const r = found ? { slug: id, hub: found } : undefined;
   const made = preview?.page ?? generatedPages.find((x) => x.slug === id);
   const d = preview ? preview.page.dossier : DOSSIERS[id] ?? made?.dossier;
-  if (!r || !d) notFound();
-  const sections = rareSections(r);
+  if (!(r || preview) || !d) notFound();
+  const sections = r ? rareSections(r) : [];
   const of = (kind: string) => sections.find((s) => s.kind === kind)?.items ?? [];
-  const sched = preview ? made?.schedule : scheduleFor(id) ?? scheduleFor(r.hub.id) ?? made?.schedule;
+  const sched = preview ? made?.schedule : scheduleFor(id) ?? (r && scheduleFor(r.hub.id)) ?? made?.schedule;
 
   const checks: StaticRow[] = (sched?.checks ?? []).map((c, i) => ({ id: String(i), organ: c.organ, test: { text: c.test, strong: true }, who: c.who, start: c.start, then: thenLabel(c) }));
   const treats: StaticRow[] = d.treatments.map((t) => ({ id: t.name, name: { text: t.name, strong: true, href: href(t.ref) }, use: t.use, shows: t.shows, watch: t.watch, standing: t.standing, src: ext(d.sources[t.src]) }));
@@ -144,7 +147,7 @@ export function RareView({ id, preview }: { id: string; preview?: { page: Genera
 
   return (
     <>
-      <PageHeader kicker={<Link href="/rare/" className="kicker hover:text-foreground">Rare diseases</Link>} title={r.hub.name} lede={preview?.tldr ?? r.hub.tldr} />
+      <PageHeader kicker={<Link href="/rare/" className="kicker hover:text-foreground">Rare diseases</Link>} title={r?.hub.name ?? preview?.name} lede={preview?.tldr ?? r?.hub.tldr} />
       <Container className="pb-16">
         {preview && <div role="note" className="mb-6 rounded-xl border-2 border-accent bg-card p-4 text-[15px]">{preview.banner}</div>}
         <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -300,7 +303,7 @@ export function RareView({ id, preview }: { id: string; preview?: { page: Genera
           <ol className="max-w-3xl divide-y divide-border">{d.history.map((h) => <li key={h.year + h.text} className="grid grid-cols-[4rem_1fr] gap-3 py-2.5"><span className="font-semibold tabular-nums">{h.year}</span><span className="text-[15px]">{h.text} <Source d={d} k={h.src} /></span></li>)}</ol>
         </Part>
 
-        <Section id="all" title="Everything on this condition">
+        {r && <Section id="all" title="Everything on this condition">
           {papers.length > 0 && <><h3 className="mb-3 font-semibold">Key papers</h3><StaticTable rows={papers} columns={PAPER_COLS} noun="papers" scroll /></>}
           <div className="mt-6 space-y-3">
             {sections.filter((s) => s.kind !== "paper" && s.kind !== "trial").map((s) => (
@@ -308,7 +311,7 @@ export function RareView({ id, preview }: { id: string; preview?: { page: Genera
             ))}
           </div>
           <p className="mt-4 text-sm"><Link href={routeFor(r.hub)} className="underline">The medical summary of {r.hub.name}, with its sources</Link></p>
-        </Section>
+        </Section>}
         <p className="mt-10 text-sm text-muted">This page is information, not medical advice. Last checked {made?.generated ?? "8 December 2026"}.</p>
       </Container>
     </>

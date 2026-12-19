@@ -8,6 +8,16 @@
  * in .cache/rare/batch.json, so a second run picks up where the first stopped and never pays for a page twice. A
  * failure (an approved medicine missing, an opening sentence that did not survive) is recorded and not retried; run
  * the pipeline on that disease by hand to see why. src/data/rare/generated/index.ts is rewritten after every page.
+ *
+ * On the owner's own computer (owner, 19 December 2026: "continue on the linux box but only use 40% of its capability"):
+ *
+ *   RARE_DRAFT_URL=http://127.0.0.1:8100/v1 RARE_DRAFT_MODEL=qwen3.8-27b RARE_OUT=src/data/rare/box \
+ *     npx tsx scripts/rare/batch.ts --budget 2325 --parallel 2 --rest 0.25
+ *
+ * The pages go to the hidden /rare/box/ list, not the published one. A disease whose draft could not reach the box (the
+ * tunnel dropped, the model was restarting) is not recorded, so it is tried again. With --rest,
+ * diseases run in groups of --parallel, and after each group everything rests for that share of the time the group took:
+ * resting each slot on its own left the GPU busy throughout. .cache/rare/rest, when present, overrides it while running.
  */
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -15,15 +25,32 @@ import { join } from "node:path";
 
 const ROOT = process.cwd();
 const STATE = join(ROOT, ".cache", "rare", "batch.json");
-const GEN = join(ROOT, "src", "data", "rare", "generated");
+const GEN = process.env.RARE_OUT ? join(ROOT, process.env.RARE_OUT) : join(ROOT, "src", "data", "rare", "generated");
+const BOXED = !!process.env.RARE_OUT;
+const DRAFT_URL = process.env.RARE_DRAFT_URL;
 const arg = (k: string, d: number) => { const i = process.argv.indexOf(k); return i > 0 ? Number(process.argv[i + 1]) : d; };
-const budget = arg("--budget", 0), parallel = arg("--parallel", 3);
+const budget = arg("--budget", 0), parallel = arg("--parallel", 3), restArg = arg("--rest", 0);
+const REST = join(ROOT, ".cache", "rare", "rest");
+const rest = () => { const n = existsSync(REST) ? Number(readFileSync(REST, "utf8").trim()) : NaN; return Number.isFinite(n) && n >= 0 ? n : restArg; };
+const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+/** Waits until the drafting model answers, so a dropped tunnel costs time, not diseases. */
+async function drafterUp() {
+  if (!DRAFT_URL) return;
+  for (let i = 0; ; i++) {
+    try { if ((await fetch(`${DRAFT_URL}/models`, { signal: AbortSignal.timeout(15000) })).ok) return; } catch { /* down */ }
+    if (i % 10 === 0) console.log(`waiting for the drafting model at ${DRAFT_URL}`);
+    await sleep(60000);
+  }
+}
+const tries: Record<string, number> = {};
 if (!(budget > 0)) throw new Error("give a budget in dollars, for example --budget 250");
 
 type Done = { status: "written" | "failed"; name: string; slug?: string; spent: number; error?: string; at: string };
 const state: Record<string, Done> = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : {};
 const queue = (JSON.parse(readFileSync(join(ROOT, "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; name: string; route?: string }>).filter((d) => !state[d.orpha] && d.route !== "cancer-page");
-const total = () => Object.values(state).reduce((n, d) => n + d.spent, 0);
+let retried = 0;
+const retry: Array<{ orpha: string; name: string }> = [];
+const total = () => Object.values(state).reduce((n, d) => n + d.spent, 0) + retried;
 /** The most one page has cost so far, as the margin kept below the budget before starting another. */
 const margin = () => Math.max(5, ...Object.values(state).map((d) => d.spent));
 
@@ -32,24 +59,39 @@ function writeIndex() {
   const files = readdirSync(GEN).filter((f) => f.endsWith(".json")).sort();
   const name = (f: string) => f.replace(/\.json$/, "").replace(/-(\w)/g, (_, c: string) => c.toUpperCase()).replace(/^(\d)/, "_$1");
   writeFileSync(join(GEN, "index.ts"), [
-    "/** Every page the pipeline has written. Rewritten by scripts/rare/batch.ts; nothing appears until it is listed here. */",
+    BOXED
+      ? `/**
+ * Unpublished drafts of rare-disease pages (owner, 19 December 2026: "give me that data in the site format so i can see it
+ * on the site, just put on a hidden url for now"). Drafted by an open model on the owner's own GPU, then checked claim by
+ * claim by a program and by Claude, as every published page is. Shown only at /rare/box/. Rewritten by
+ * scripts/rare/batch.ts.
+ */`
+      : "/** Every page the pipeline has written. Rewritten by scripts/rare/batch.ts; nothing appears until it is listed here. */",
     'import type { Generated } from "../generated";',
     ...files.map((f) => `import ${name(f)} from "./${f}";`),
     "",
-    `export const GENERATED: Generated[] = [${files.map(name).join(", ")}];`,
+    `export const ${BOXED ? "BOX" : "GENERATED"}: Generated[] = [${files.map(name).join(", ")}];`,
     "",
   ].join("\n"));
 }
 
 function run(d: { orpha: string; name: string }): Promise<void> {
-  return new Promise((done) => {
+  return new Promise<void>((done) => {
     const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha], { cwd: ROOT });
     let out = "";
     child.stdout.on("data", (b) => { out += b; });
     child.stderr.on("data", (b) => { out += b; });
     child.on("close", (code) => {
-      const slug = /wrote src\/data\/rare\/generated\/([^.]+)\.json/.exec(out)?.[1];
+      const slug = /wrote \S*\/([^/.]+)\.json/.exec(out)?.[1];
       const spent = Number([...out.matchAll(/\$(\d+\.\d\d)/g)].pop()?.[1] ?? 0);
+      // The draft never reached the box, or a public source timed out (Achondroplasia, 19 December 2026): what was spent
+      // still counts, and the disease is tried again (three times at most).
+      if (code !== 0 && /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 3) {
+        retried += spent;
+        console.log(`again later ${d.name} (ORPHA:${d.orpha}) $${spent.toFixed(2)}: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
+        retry.push(d);
+        return done();
+      }
       state[d.orpha] = code === 0 && slug
         ? { status: "written", name: d.name, slug, spent, at: new Date().toISOString() }
         : { status: "failed", name: d.name, spent, error: out.trim().split("\n").slice(-2).join(" ").slice(0, 400), at: new Date().toISOString() };
@@ -66,8 +108,17 @@ async function main() {
   // far as loading the corpus failed on the missing file, ADA-SCID among them (13 December 2026).
   writeIndex();
   const running = new Set<Promise<void>>();
-  for (const d of queue) {
+  let began = Date.now();
+  for (let i = 0; i < queue.length || retry.length || running.size; i++) {
+    if (running.size >= parallel && rest() > 0) {
+      await Promise.all(running);
+      await sleep((Date.now() - began) * rest());
+    }
     while (running.size >= parallel) await Promise.race(running);
+    if (!running.size) began = Date.now();
+    const d = i < queue.length ? queue[i] : retry.shift();
+    if (!d) { if (running.size) await Promise.race(running); continue; }
+    await drafterUp();
     // Every page in flight could cost as much as the dearest so far.
     if (total() + margin() * (running.size + 1) > budget) { console.log(`stopping: $${total().toFixed(2)} spent of $${budget}`); break; }
     const p = run(d).finally(() => running.delete(p));

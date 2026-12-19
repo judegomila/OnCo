@@ -63,12 +63,15 @@ function askLocal<T>(schema: z.ZodType<T>, system: string, prompt: string): T {
   const body = JSON.stringify({
     model: DRAFT_MODEL,
     temperature: 0.2,
+    // Without a limit one answer was still running after 24 minutes (adult respiratory distress syndrome, 19 December 2026).
+    max_tokens: 32000,
     messages: [{ role: "system", content: system }, { role: "user", content: prompt }],
     response_format: { type: "json_schema", json_schema: { name: "answer", strict: true, schema: z.toJSONSchema(schema, { target: "draft-7" }) } },
   });
   const r = spawnSync("curl", ["-sS", "--fail-with-body", "--max-time", "3600", "-H", "content-type: application/json", "--data-binary", "@-", `${DRAFT_URL}/chat/completions`], { input: body, encoding: "utf8", maxBuffer: 1 << 28 });
   if (r.status !== 0) throw new Error(`local model: ${(r.stdout || r.stderr || String(r.error)).slice(0, 600)}`);
-  const content = JSON.parse(r.stdout).choices?.[0]?.message?.content;
+  const choice = JSON.parse(r.stdout).choices?.[0], content = choice?.message?.content;
+  if (choice?.finish_reason === "length") throw new Error("the drafting model's answer ran past its length limit");
   if (typeof content !== "string") throw new Error(`local model: no answer: ${r.stdout.slice(0, 400)}`);
   return schema.parse(JSON.parse(content));
 }

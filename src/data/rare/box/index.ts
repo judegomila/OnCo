@@ -1,7 +1,8 @@
 /**
- * Unpublished drafts of rare-disease pages, for comparing drafters (owner, 19 December 2026: "give me that data in the
- * site format so i can see it on the site, just put on a hidden url for now"). Drafted by an open model on the owner's
- * own GPU, then checked claim by claim by a program and by Claude, as every published page is. Shown only at /rare/box/.
+ * Unpublished drafts of rare-disease pages (owner, 19 December 2026: "give me that data in the site format so i can see it
+ * on the site, just put on a hidden url for now"). Drafted by an open model on the owner's own GPU, then checked claim by
+ * claim by a program and by Claude, as every published page is. Shown only at /rare/box/. Rewritten by
+ * scripts/rare/batch.ts.
  */
 import type { Generated } from "../generated";
 import anaplasticGanglioglioma from "./anaplastic-ganglioglioma.json";

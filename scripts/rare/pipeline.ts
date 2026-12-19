@@ -20,7 +20,7 @@ import { house } from "./house";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { z } from "zod";
-import { check } from "./check";
+import { check, norm } from "./check";
 import { gather } from "./gather";
 
 const E = z.array(z.object({ src: z.string(), quote: z.string() }));
@@ -160,10 +160,31 @@ async function main() {
   const draft = ask(Draft, DRAFT_SYSTEM, sourceText, 12, "draft");
   writeFileSync(join(dir, "draft.json"), JSON.stringify(draft, null, 1));
 
+  /**
+   * For a quotation that is not in its source: what the source says from the point where the two part, so the mender
+   * can copy it instead of guessing again. Only the mender sees this; the check itself is unchanged.
+   */
+  const actual = (c: Row): string => c.evidence.flatMap(({ src, quote }) => {
+    const s = pack.sources.find((x) => x.id === src);
+    if (!s) return [];
+    const text = norm(s.text), words = norm(quote).split(" ");
+    if (text.includes(words.join(" "))) return [];
+    // The longest run of words, from the quotation's start, that the source does contain.
+    let n = words.length - 1;
+    while (n >= 4 && !text.includes(words.slice(0, n).join(" "))) n--;
+    if (n < 4) return [`${src} has nothing that begins like "${quote.slice(0, 80)}". Use another passage.`];
+    const at = text.indexOf(words.slice(0, n).join(" "));
+    return [`${src} really says: "${text.slice(at, at + 400)}"`];
+  }).join("\n");
+
   /** Steps 3 and 4: the claims that fail, with the reason. */
   const failing = (rows: Row[]): Map<Row, string> => {
     const out = new Map<Row, string>();
     for (const c of rows) {
+      // A quotation too short to count ("Inheritance: Autosomal recessive.") is left out when the claim has others; what
+      // remains must still support all of it.
+      const long = c.evidence.filter((e) => e.quote.split(/\s+/).length >= 4);
+      if (long.length) c.evidence = long;
       const v = check({ text: said(c), evidence: c.evidence }, pack);
       if (!v.ok) out.set(c, `check: ${v.why}`);
     }
@@ -186,9 +207,9 @@ async function main() {
   let bad = failing(claims);
   console.log(`${claims.length} claims, ${bad.size} sent back`);
   const sentBack = bad.size;
-  for (let round = 0; round < 2 && bad.size; round++) {
-    const back = [...bad.keys()];
-    const list = back.map((c, n) => `<sent-back n="${n}">\nReason: ${bad.get(c)}\n${JSON.stringify(c)}\n</sent-back>`).join("\n");
+  /** One round of mending for these claims. */
+  const mend = (back: Row[]) => {
+    const list = back.map((c, n) => [`<sent-back n="${n}">`, `Reason: ${bad.get(c)}`, actual(c), JSON.stringify(c), "</sent-back>"].filter(Boolean).join("\n")).join("\n");
     for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}`, 8, "draft").fixes) {
       const c = back[f.n];
       if (f.drop || !c) continue;
@@ -201,7 +222,20 @@ async function main() {
       for (const k of Object.keys(c)) if (k !== "evidence" && k !== "standing" && typeof fixed[k] === "string") target[k] = fixed[k];
       c.evidence = ev.data;
     }
+  };
+  for (let round = 0; round < 2 && bad.size; round++) {
+    const back = [...bad.keys()];
+    mend(back);
     bad = failing(back);
+  }
+  // Without its opening or an approved medicine there is no page, and an open model mends one claim better than forty
+  // (three of the first three diseases of ring 4 were lost this way, 19 December 2026): these get three more tries, alone.
+  const medicines = pack.sources.filter((s) => s.kind === "label" && !s.label.endsWith(": medicine"));
+  const vital = [...bad.keys()].filter((c) => c === draft.tldr || (draft.treatments as Row[]).includes(c) && c.evidence.some((e) => medicines.some((m) => m.id === e.src)));
+  for (const c of DRAFT_URL ? vital : []) for (let round = 0; round < 3 && bad.has(c); round++) {
+    mend([c]);
+    const why = failing([c]).get(c);
+    if (why) bad.set(c, why); else bad.delete(c);
   }
   writeFileSync(join(dir, "dropped.json"), JSON.stringify([...bad].map(([claim, why]) => ({ why, claim })), null, 1));
   console.log(`${sentBack - bad.size} mended, ${bad.size} dropped, ${claims.length - bad.size} kept; $${spent.toFixed(2)}`);

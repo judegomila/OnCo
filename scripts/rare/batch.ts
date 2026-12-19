@@ -45,9 +45,10 @@ async function drafterUp() {
 const tries: Record<string, number> = {};
 if (!(budget > 0)) throw new Error("give a budget in dollars, for example --budget 250");
 
-type Done = { status: "written" | "failed"; name: string; slug?: string; spent: number; error?: string; at: string };
+/** "again": tried, paid for, and to be tried once more; what it cost is carried into the next attempt. */
+type Done = { status: "written" | "failed" | "again"; name: string; slug?: string; spent: number; error?: string; at: string };
 const state: Record<string, Done> = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : {};
-const queue = (JSON.parse(readFileSync(join(ROOT, "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; name: string; route?: string }>).filter((d) => !state[d.orpha] && d.route !== "cancer-page");
+const queue = (JSON.parse(readFileSync(join(ROOT, "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; name: string; route?: string }>).filter((d) => (!state[d.orpha] || state[d.orpha].status === "again") && d.route !== "cancer-page");
 let retried = 0;
 const retry: Array<{ orpha: string; name: string }> = [];
 const total = () => Object.values(state).reduce((n, d) => n + d.spent, 0) + retried;
@@ -83,15 +84,16 @@ function run(d: { orpha: string; name: string }): Promise<void> {
     child.stderr.on("data", (b) => { out += b; });
     child.on("close", (code) => {
       const slug = /wrote \S*\/([^/.]+)\.json/.exec(out)?.[1];
-      const spent = Number([...out.matchAll(/\$(\d+\.\d\d)/g)].pop()?.[1] ?? 0);
+      const cost = Number([...out.matchAll(/\$(\d+\.\d\d)/g)].pop()?.[1] ?? 0);
       // The draft never reached the box, or a public source timed out (Achondroplasia, 19 December 2026): what was spent
       // still counts, and the disease is tried again (three times at most).
       if (code !== 0 && /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 3) {
-        retried += spent;
-        console.log(`again later ${d.name} (ORPHA:${d.orpha}) $${spent.toFixed(2)}: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
+        retried += cost;
+        console.log(`again later ${d.name} (ORPHA:${d.orpha}) $${cost.toFixed(2)}: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
         retry.push(d);
         return done();
       }
+      const spent = cost + (state[d.orpha]?.spent ?? 0);
       state[d.orpha] = code === 0 && slug
         ? { status: "written", name: d.name, slug, spent, at: new Date().toISOString() }
         : { status: "failed", name: d.name, spent, error: out.trim().split("\n").slice(-2).join(" ").slice(0, 400), at: new Date().toISOString() };

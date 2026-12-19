@@ -214,9 +214,9 @@ async function main() {
   console.log(`${claims.length} claims, ${bad.size} sent back`);
   const sentBack = bad.size;
   /** One round of mending for these claims. */
-  const mend = (back: Row[]) => {
+  const mend = (back: Row[], note = "") => {
     const list = back.map((c, n) => [`<sent-back n="${n}">`, `Reason: ${bad.get(c)}`, actual(c), JSON.stringify(c), "</sent-back>"].filter(Boolean).join("\n")).join("\n");
-    for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}`, 8, "draft").fixes) {
+    for (const f of ask(Mend, MEND_SYSTEM, `${sourceText}\n\n${list}${note}`, 8, "draft").fixes) {
       const c = back[f.n];
       if (f.drop || !c) continue;
       let fixed: Record<string, unknown>;
@@ -242,7 +242,7 @@ async function main() {
   const medicines = pack.sources.filter((s) => s.kind === "label" && !s.label.endsWith(": medicine"));
   const vital = [...bad.keys()].filter((c) => c === draft.tldr || (draft.treatments as Row[]).includes(c) && c.evidence.some((e) => medicines.some((m) => m.id === e.src)));
   for (const c of DRAFT_URL ? vital : []) for (let round = 0; round < 3 && bad.has(c); round++) {
-    mend([c]);
+    mend([c], "\n\nThe page cannot go out without this claim, so do not drop it. Cut it to the one or two plain sentences its passages state outright, in every field: take out each detail the reason objects to, and any other detail no passage gives. Leave \"watch\" empty rather than add to it.");
     const why = failing([c]).get(c);
     if (why) bad.set(c, why); else bad.delete(c);
   }

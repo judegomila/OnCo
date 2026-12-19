@@ -22,6 +22,12 @@ describe("the claim check", () => {
     expect(at("It added 1.75 cm a year.", "difference was 1·57 cm/year in favour of vosoritide")).toBe(false);
     expect(at("It added 57 cm a year.", "difference was 1·57 cm/year in favour of vosoritide")).toBe(false);
   });
+  it("ignores a space beside a hyphen, as labels print it, but not a changed word", () => {
+    const label = { ...pack, sources: [{ ...pack.sources[0], text: "Emphysema due to severe deficiency of Alpha 1 -PI (alpha 1 -antitrypsin deficiency)." }] } as Pack;
+    const at = (quote: string) => check({ text: "It is inherited.", evidence: [{ src: "S1", quote }] }, label).ok;
+    expect(at("severe deficiency of Alpha 1-PI (alpha 1-antitrypsin deficiency)")).toBe(true);
+    expect(at("severe deficiency of Alpha 1-PI (alpha 1-antichymotrypsin deficiency)")).toBe(false);
+  });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);
     expect(c("5 of 122 people.", "Of 122 patients, four developed Wilms tumour").ok).toBe(false);

@@ -104,7 +104,7 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     // Full text where it is open, for the few papers that say how to care for someone.
     if (kind !== "study" && full < 4 && h.pmcid && h.isOpenAccess === "Y") {
       const x = await get(`https://www.ebi.ac.uk/europepmc/webservices/rest/${h.pmcid}/fullTextXML`).catch(() => null);
-      if (x) { const body = /<body>([\s\S]*?)<\/body>/.exec(await x.text())?.[1]; if (body) { text += "\n" + plain(body.replace(/<xref[^>]*>[\s\S]*?<\/xref>/g, "")).slice(0, 55_000); full++; } }
+      if (x) { const body = /<body>([\s\S]*?)<\/body>/.exec(await x.text())?.[1]; if (body) { text += "\n" + plain(body.replace(/<xref[^>]*>[\s\S]*?<\/xref>/g, "")).replace(/ ?(?:\[[\s,;–-]*\]|\([\s,;]*\))/g, "").slice(0, 55_000); full++; } }
     }
     add(kind, label, h.doi ? `https://doi.org/${h.doi}` : `https://pubmed.ncbi.nlm.nih.gov/${h.pmid}/`, text);
   }

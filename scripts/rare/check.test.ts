@@ -28,6 +28,25 @@ describe("the claim check", () => {
     expect(at("severe deficiency of Alpha 1-PI (alpha 1-antitrypsin deficiency)")).toBe(true);
     expect(at("severe deficiency of Alpha 1-PI (alpha 1-antichymotrypsin deficiency)")).toBe(false);
   });
+  it("ignores the empty brackets a removed reference leaves, but not brackets that say something", () => {
+    const cited = { ...pack, sources: [{ ...pack.sources[0], text: "Since the trial of Jeppesen et al [] in 2003, fluid loss of 6-8 L[,] was reduced[-]. Antibody (-) patients [not all] were left out." }] } as Pack;
+    const at = (quote: string) => check({ text: "It helped.", evidence: [{ src: "S1", quote }] }, cited).ok;
+    expect(at("Since the trial of Jeppesen et al in 2003, fluid loss of 6-8 L was reduced.")).toBe(true);
+    expect(at("Antibody patients [not all] were left out")).toBe(false);
+    expect(at("Antibody (-) patients were left out")).toBe(false);
+  });
+  it("takes a whole line of Orphanet's record, however short, but not part of one or the same words elsewhere", () => {
+    const at = (kind: string, quote: string) => check({ text: "It is inherited.", evidence: [{ src: "S1", quote }] }, { ...pack, sources: [{ ...pack.sources[0], kind, text: "Age of onset: Infancy.\nInheritance: Autosomal recessive.\n" }] } as Pack).ok;
+    expect(at("orphanet", "Inheritance: Autosomal recessive.")).toBe(true);
+    expect(at("orphanet", "Inheritance: Autosomal dominant.")).toBe(false);
+    expect(at("orphanet", "Autosomal recessive")).toBe(false);
+    expect(at("study", "Inheritance: Autosomal recessive.")).toBe(false);
+  });
+  it("reads 0-2 years as the first 2 years, and still drops other figures", () => {
+    expect(c("Ages 0-2 years.", "All were diagnosed by 2 years of age").ok).toBe(true);
+    expect(c("Ages 0-3 years.", "All were diagnosed by 2 years of age").ok).toBe(false);
+    expect(c("10-2 of them.", "All were diagnosed by 2 years of age").ok).toBe(false);
+  });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);
     expect(c("5 of 122 people.", "Of 122 patients, four developed Wilms tumour").ok).toBe(false);

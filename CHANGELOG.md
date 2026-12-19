@@ -6,7 +6,21 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 19 December 2026
+- Rare disease drafts at the hidden address: six more, and pages for diseases with no published page
+- Rare disease drafts: a lung complication kept, without the figure on deaths
+- Rare disease drafts at the hidden address: six more, a warning no longer listed as a treatment, and survival figures left out
+- Rare disease pipeline: a space beside a hyphen is spacing, and a claim the page needs is cut to what its passages say
+- Rare disease check: a raised-dot decimal is the same figure as one with a full stop
+- Rare disease pipeline: Approved needs a label or a passage that says so, and a treatment must say what it does
+- Rare disease pipeline: a mend may lower a treatment from Approved, never raise one
+- Rare disease pipeline: a download that stalls halfway is asked for again, and a retried disease goes next
+- Rare disease drafts from the box: rejected quotations go back with the source's own wording, and the opening and approved medicines get three more tries each
+- Rare disease drafts from the box: rests between pairs, a length limit on answers, retries when a source times out, and hidden pages for diseases with no published page
+- chore: draft change proposals that need review (#592)
+
 ### 18 December 2026
+- Rare disease drafts at a hidden address, for comparing an open-model drafter with Claude
 - Rare disease drafts at a hidden address: six pages drafted by an open model on OnCo's own computer, checked like every page, shown at /rare/box/ beside the published ones
 - Rare disease ring 4 queued: the 5,635 other Orphanet rare diseases, commoner first; RARE_OUT writes a page elsewhere for comparing drafters
 - chore: draft change proposals that need review (#591)

@@ -6,11 +6,28 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 18 December 2026
+- Rare disease drafts at a hidden address: six pages drafted by an open model on OnCo's own computer, checked like every page, shown at /rare/box/ beside the published ones
+- Rare disease ring 4 queued: the 5,635 other Orphanet rare diseases, commoner first; RARE_OUT writes a page elsewhere for comparing drafters
+- chore: draft change proposals that need review (#591)
+
+### 17 December 2026
+- chore: weekly roadmap registry check (public/roadmap-watch.json)
+- chore: draft change proposals that need review (#588)
+
+### 16 December 2026
+- chore: draft change proposals that need review (#585)
+
+### 15 December 2026
+- chore: list new AI models for the record-writing run (#583)
+- chore: draft change proposals that need review (#581)
+
 ### 14 December 2026
-- Rare disease pages: ring 3, 146 rare blood and immune diseases
+- Rare pipeline: drafting and mending can go to an open model on the owner's GPU through an OpenAI-style endpoint; the second reader stays on Claude
 - chore: draft change proposals that need review (#577)
 
 ### 13 December 2026
+- Rare disease pages: ring 3, 146 rare blood and immune diseases
 - Ring 3 gates: a short word (numeral, gene) tells two names apart, so factor VII and XI deficiency are not one disease; the anaemia pattern no longer fires inside methaemoglobinaemia
 - Rare disease pages: ring 3, 17 more found by searching each disease by its cause
 - Rare batch: rewrite the page list before the first disease, so a held page cannot break the corpus

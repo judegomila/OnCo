@@ -5,7 +5,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * institutions were written from the Ministry of Health's National Cancer Control Plan Suriname 2019-2028 (PDF text,
  * ICCP portal copy), the Netherlands Enterprise Agency's page on export rules for Suriname, the State Health
  * Insurance Fund's home page and the Ministry's own pages on gov.sr (all read in Dutch), all read raw on 16 November 2026. DOIs were resolved through Europe
- * PMC and the figures in `findings` are taken from the indexed abstracts.
+ * PMC and the original findings came from indexed abstracts. The screening study was checked against PMC13075976 and the linkage study against PMC11552060.
  *
  * Inbound links: the Ministry and the Fund list each other and the existing record for the Academic Hospital
  * Paramaribo; the Ministry lists the five papers through keyPapers and each paper lists the Ministry or the hospital.
@@ -90,23 +90,76 @@ const papers: PaperInput[] = [
     cancers: ["prostate"], institutions: ["azp-suriname", "moh-suriname"], related: [MANS, BISHESHAR],
     links: [doi("10.1200/go-26-00274", "DOI"), pubmed("42814916")] }),
 
-  p({ id: STIJNBERG, name: "HIV prevalence among cervical (pre)cancer diagnoses in Suriname: a retrospective population study",
-    journal: "Revista Panamericana de Salud Pública", year: 2024, doi: "10.26633/rpsp.2024.122", pmid: "39529690", authors: "Stijnberg D, Charles R, Mc Kee M, et al.", paperType: "observational", participants: 2901,
-    tldr: "Of 2,901 diagnoses of cervical precancer or cancer in Suriname from 2010 to 2020, 57.5% of the women had an HIV test on record, and 5.8% of those tested were HIV positive.",
-    summary: "A retrospective population study of all women diagnosed with cervical intraepithelial neoplasia or cervical cancer in Suriname's only pathology department from 2010 to 2020, matched with the national HIV test database, with retention in HIV care followed to 2022. The open full text states that Suriname has no formal national screening programme for cervical cancer.",
-    findings: ["2,901 diagnoses: 1,395 CIN I, 396 CIN II, 444 CIN III and 666 cervical cancers.", "HIV test coverage was 57.5% and the positivity ratio 5.8%, with no difference between stages.", "HIV not previously diagnosed was found in 1.6% of women with precancer and 2.9% of women with cancer.", "Among women with cervical cancer and HIV, median time in HIV care was 8 months for those not on antiretroviral therapy and 4 years for those who started it."],
-    whatItMeans: "The authors recommend offering an HIV test to every woman diagnosed with cervical precancer or cancer, and starting treatment when it is positive.",
-    caveats: ["Record linkage of two databases; women never tested for HIV could not be classified.", "Counts are of pathology diagnoses, so cervical cancers never biopsied are missing."],
+  { kind: "paper", asOf: "2026-12-13", id: STIJNBERG, name: "HIV prevalence among cervical (pre)cancer diagnoses in Suriname: a retrospective population study",
+    journal: "Revista Panamericana de Salud Pública", year: 2024, doi: "10.26633/rpsp.2024.122", pmid: "39529690", authors: "Stijnberg D, Charles R, Mc Kee M, et al.", paperType: "observational", studyRole: "primary-report", participants: 2901,
+    tldr: "In Suriname, 1,667 of 2,901 women diagnosed with cervical precancer or cancer had an HIV test on record. The researchers counted tests regardless of when they took place.",
+    summary: "Researchers linked records from Suriname's only pathology laboratory to national HIV records. They included each woman once, using her most severe cervical diagnosis from 2010 to 2020. They counted any recorded HIV test and used the one closest to diagnosis when several were available. They followed contact with HIV care through 2022. At the time of the study, Suriname had no formal national cervical screening programme.",
+    studyDesign: { allocation: { method: "non-randomized", designType: "cohort", country: "Suriname", sampling: "population-based", retrospective: true, period: "2010 to 2020" } },
+    cohorts: [
+      { name: "Women with cervical precancer or cancer", role: "study-cohort", n: 2901, subgroups: [
+        { label: "CIN I", n: 1395 }, { label: "CIN II", n: 396 }, { label: "CIN III", n: 444 }, { label: "Cervical cancer", n: 666 },
+      ] },
+      { name: "HIV test on record", role: "study-cohort", n: 1667, from: "Table 2", subgroups: [
+        { label: "CIN I", n: 778 }, { label: "CIN II", n: 224 }, { label: "CIN III", n: 263 }, { label: "Cervical cancer", n: 402 },
+      ] },
+      { name: "No HIV test on record", role: "study-cohort", n: 1234, from: "Table 2", subgroups: [
+        { label: "CIN I", n: 617 }, { label: "CIN II", n: 172 }, { label: "CIN III", n: 181 }, { label: "Cervical cancer", n: 264 },
+      ] },
+      { name: "Women identified as having HIV", role: "study-cohort", n: 100, from: "Table 3", subgroups: [
+        { label: "CIN I", n: 41 }, { label: "CIN II", n: 18 }, { label: "CIN III", n: 18 }, { label: "Cervical cancer", n: 23 },
+      ] },
+      { name: "Cervical cancer with known stage at diagnosis", role: "study-cohort", n: 317, from: "Women with cervical cancer" },
+    ],
+    endpoints: [
+      { name: "HIV test coverage", assessmentWindow: "Any time in the linked records", definition: "A test on record, regardless of its date relative to cervical diagnosis." },
+      { name: "HIV positivity", definition: "A positive test or a match in the HIV patient index. The analysis of previously unrecognised HIV excluded women already diagnosed with HIV." },
+      { name: "Time in HIV care", clockStart: "Cervical diagnosis", assessmentWindow: "Through 2022", definition: "Time to the last contact in the HIV patient index." },
+    ],
+    findings: [
+      "The authors reported 57.5% test coverage and 5.8% HIV positivity. They found no statistically significant difference by cervical diagnosis for either measure.",
+      "After excluding women already known to have HIV, the authors reported HIV in 1.6% of women with precancer and 2.9% of women with cancer.",
+      "Among women with HIV and cervical cancer, median time in HIV care was 4.3 years for those who started antiretroviral therapy and 8 months for those who did not. For precancer, the full text reports means of 10 and 5 years, respectively.",
+    ],
+    whatItMeans: "The authors recommend offering HIV testing when cervical precancer or cancer is diagnosed. The records cannot show why some women had no test recorded or stopped attending care.",
+    caveats: [
+      "The 100 women identified as having HIV and the 1,667 with a recorded test do not give the reported 5.8%. Table 3 also accounts for fewer test results than Table 2. Some subgroup percentages disagree with their counts.",
+      "Women without a biopsy could be missed. Only 317 of 666 cancers had a recorded stage. Among the 23 women with cancer and HIV, 10 were missing from the radiotherapy database.",
+      "Treatment was observational. Time in care measures recorded contact, and the comparison cannot establish how much treatment itself changed retention.",
+    ],
     cancers: ["cervical"], institutions: ["azp-suriname", "moh-suriname"], related: [WOITTIEZ],
-    links: [doi("10.26633/rpsp.2024.122", "DOI"), pubmed("39529690")] }),
+    links: [doi("10.26633/rpsp.2024.122", "DOI"), pubmed("39529690"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11552060/" }] },
 
   p({ id: WOITTIEZ, name: "Cervical Cancer Screening in Women Living With HIV in Suriname",
     journal: "Cureus", year: 2026, doi: "10.7759/cureus.105234", pmid: "41982595", authors: "Woittiez L, Soekdew A, Dams E, et al.", paperType: "observational", participants: 195,
-    tldr: "Among 195 women living with HIV who attended one clinic in Paramaribo over six weeks in 2023, 69% had ever had cervical screening and 39.5% had been screened in the previous three years.",
-    summary: "A single-centre study at the HIV outpatient clinic of the Academic Hospital Paramaribo. The date of each woman's last cervical screening was recorded for all women attending during six weeks in 2023, and the women were asked to complete a questionnaire on factors linked to screening.",
-    findings: ["195 women attended; 134 (68.7%) had ever had cervical screening and 77 (39.5%) had been screened in the past three years.", "134 women completed the questionnaire; 99 of them (73.9%) were not aware that women living with HIV have a higher risk of cervical cancer."],
-    whatItMeans: "Most of these women were not being screened as often as WHO advises, and most were not aware of their higher risk.",
-    caveats: ["One clinic and six weeks, so the women are those already in HIV care.", "The abstract does not say how the date of each woman's last screening was established."],
+    tldr: "At one HIV clinic in Paramaribo, 77 of 195 women (39.5%) said they had cervical screening less than three years before their visit. Another 57 reported earlier screening and 61 had never been screened.",
+    summary: "From 5 September to 13 October 2023, researchers asked women aged 25 to 65 who had lived with HIV for at least six months when they last had cervical screening. Women who declined the longer questionnaire still reported their screening history. The researchers chose a three-year interval for international comparisons. They did not measure adherence to the annual schedule described in the national guidelines.",
+    sampleFlow: [
+      { stage: "Women attending the clinic who reported screening history", n: 195, unit: "patients" },
+      { stage: "Women who took part in the questionnaire", n: 134, unit: "patients" },
+      { stage: "Respondents who had never had cervical screening", n: 49, unit: "patients" },
+      { stage: "Never screened and knew about screening", n: 34, unit: "patients" },
+    ],
+    cohorts: [
+      { name: "Women attending the Academic Hospital Paramaribo HIV clinic", role: "study-cohort", n: 195, period: "5 September to 13 October 2023", subgroups: [
+        { label: "Urban", n: 169 }, { label: "Rural coast", n: 16 }, { label: "Rural interior", n: 9 }, { label: "Residence unknown", n: 1 },
+      ] },
+      { name: "Questionnaire respondents", from: "Women attending the Academic Hospital Paramaribo HIV clinic", role: "study-cohort", n: 134, subgroups: [
+        { label: "Screened less than three years ago", n: 45 }, { label: "Screened at least three years ago", n: 40 }, { label: "Never screened", n: 49 },
+      ] },
+      { name: "Never screened", from: "Questionnaire respondents", role: "study-cohort", n: 49, subgroups: [
+        { label: "Had never heard of screening", n: 15 }, { label: "Knew about screening", n: 34 },
+      ] },
+    ],
+    findings: [
+      "Of all 195 women, 134 (68.7%) reported screening at least once. Among the 134 questionnaire respondents, 85 (63.4%) reported screening at least once and 45 (33.6%) within the past three years.",
+      "Of the 134 respondents, 20 knew that women living with HIV have a higher risk of cervical cancer, 99 did not and 15 answers were unknown. Eleven said a doctor had mentioned screening, 51 said no and 72 answers were unknown.",
+      "Of the 49 respondents who had never been screened, 15 had never heard of screening. Among the other 34, 16 did not know what the test was for, 7 doubted its usefulness and 7 feared the test or the result. No one cited cost or transport as the main reason.",
+    ],
+    whatItMeans: "Most women at this clinic had been screened at some point, but fewer than half reported screening in the previous three years. Some women who knew about screening still had questions about its purpose.",
+    caveats: [
+      "Women reported their own screening dates. The study did not collect screening results. Women who attended less regularly may have been missed during the six weeks, so screening could be less common outside this group.",
+      "The questionnaire was voluntary. The reasons women gave for missing screening can overlap, and the researchers recorded many answers as unknown.",
+    ],
     cancers: ["cervical"], institutions: ["azp-suriname"], related: [STIJNBERG],
     links: [doi("10.7759/cureus.105234", "DOI"), pubmed("41982595")] }),
 ];

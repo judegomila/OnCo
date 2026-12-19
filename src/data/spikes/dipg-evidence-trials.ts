@@ -23,7 +23,7 @@ import { papersByPmid as pp } from "./dipg-evidence-papers";
  * trial, the Pediatric Oncology Group hyperfractionation trial POG-9239, the nimotuzumab phase 3 study) are held as
  * paper records only, because a phase 3 trial record needs a registry id.
  */
-type T = Omit<TrialInput, "kind" | "asOf">;
+type T = Omit<TrialInput, "kind" | "asOf"> & Partial<Pick<TrialInput, "asOf">>;
 const t = (x: T): TrialInput => ({ kind: "trial", asOf, tags: ["dipg-evidence"], related: [DIPG_ROADMAP], ...x });
 const epmcPmc = (id: string, label: string) => link(label, `https://europepmc.org/article/PMC/${id}`);
 
@@ -206,13 +206,14 @@ const targeted: TrialInput[] = [
 
   t({ id: "nct00996723", name: "Vandetanib and dasatinib during and after radiotherapy for diffuse intrinsic pontine glioma (St. Jude phase 1)", aka: ["SJBG09"], nct: "NCT00996723", phase: "1", status: "completed",
     sponsor: "St. Jude Children's Research Hospital", started: "2009-10", yearReported: 2013, enrolled: 25,
-    setting: "Children with newly diagnosed diffuse intrinsic pontine glioma, given dasatinib from the start of radiotherapy and vandetanib from day 8",
-    tldr: "Two targeted tablets, vandetanib and dasatinib, were given together with radiotherapy to 25 children with diffuse intrinsic pontine glioma. The combination was tolerated at 65 mg per square metre of each. Only about 2 per cent of the blood level of either drug was found in spinal fluid in the two children tested.",
-    summary: "A single-centre phase 1 study of 25 children, pairing vandetanib with dasatinib, which inhibits PDGFR. Dasatinib started with radiotherapy and vandetanib eight days later, at 65 or 85 mg per square metre of each. Median treatment duration was 184 days. Diarrhoea was the most significant toxicity and three patients had substantial suppression of blood counts.\n\nThe maximum tolerated dose was 65 mg per square metre for each drug. In two patients with paired samples, exposure to both drugs in cerebrospinal fluid was about 2 per cent of that in blood, a measure of how little of either crosses into the central nervous system. The abstract reports no survival figure.",
-    result: "Maximum tolerated dose 65 mg per square metre of each drug; cerebrospinal fluid exposure about 2 per cent of plasma exposure in two patients.",
+    asOf: "2026-12-13",
+    setting: "Children with newly diagnosed brainstem glioma, starting dasatinib with radiotherapy and adding vandetanib on day 9",
+    tldr: "This dose-finding study enrolled 24 children with diffuse intrinsic pontine glioma and one with another brainstem tumour. Side effects that appeared after the first six weeks helped the team decide which doses were tolerable.",
+    summary: "At St Jude, children started dasatinib with radiotherapy and added vandetanib on day 9. One child withdrew before starting vandetanib. The median time on treatment was 184 days. Six of the 24 children continuing beyond six weeks needed a dose reduction because of side effects, most often diarrhoea.\n\nAcross all 25 children, estimated survival was 52% one year after treatment began and 9% at two years. The study had no comparison group, so it cannot show whether the combination extended survival.",
+    result: "The maximum tolerated doses were 65 mg per square metre of vandetanib once daily and 65 mg per square metre of dasatinib twice daily. In two children, spinal fluid exposure was about 2% of plasma exposure for each drug.",
     cancers: [CX.dipg], drugs: ["vandetanib", "dasatinib"], institutions: ["st-jude"], terms: ["blood-brain-barrier"], bottlenecks: ["b-brain-delivery"],
     keyPapers: pp("23536435"), related: [DIPG_ROADMAP, "nct00472017"],
-    links: [ct("NCT00996723")] }),
+    links: [ct("NCT00996723"), epmcPmc("PMC3685168", "Full trial report")] }),
 
   t({ id: "nct01393912", name: "Crenolanib during and after radiotherapy for diffuse intrinsic pontine glioma and for recurrent high-grade glioma (St. Jude phase 1)", aka: ["SJPDGF"], nct: "NCT01393912", phase: "1", status: "completed",
     sponsor: "St. Jude Children's Research Hospital", started: "2011-07", yearReported: 2021,
@@ -248,9 +249,9 @@ const targeted: TrialInput[] = [
   t({ id: "nct01922076", name: "Adavosertib with radiotherapy for newly diagnosed diffuse intrinsic pontine glioma (ADVL1217)", aka: ["ADVL1217", "COG-ADVL1217", "AZD1775 with radiotherapy"], nct: "NCT01922076", phase: "1", status: "completed",
     sponsor: "National Cancer Institute (NCI)", started: "2013-09-03", startedType: "actual", yearReported: 2022, enrolled: 46,
     setting: "Children aged 3 to 21 with newly diagnosed diffuse intrinsic pontine glioma, given the Wee1 inhibitor adavosertib on the days of radiotherapy",
-    tldr: "Adavosertib, a tablet meant to stop tumour cells repairing radiation damage, was given on radiotherapy days to 46 children with diffuse intrinsic pontine glioma. It was well tolerated, and median survival was 11.1 months, no different from earlier patients.",
-    summary: "A Children's Oncology Group phase 1 consortium study. Seven dose levels were tested with radiotherapy of 54 Gy in 30 fractions; the recommended phase 2 dose was 200 mg per square metre on radiotherapy days. Two dose-limiting toxicities occurred, a rise in a liver enzyme and a low neutrophil count.\n\nIn 46 eligible patients (median age 6 years) overall survival was 11.1 months (95 per cent confidence interval 9.4 to 12.5) and did not differ from historical controls. This is a median for that group; half of those children lived longer.",
-    result: "Recommended phase 2 dose 200 mg per square metre on radiotherapy days; overall survival 11.1 months (95 per cent confidence interval 9.4 to 12.5), not different from historical controls.",
+    tldr: "Adavosertib, a tablet meant to stop tumour cells repairing radiation damage, was given on radiotherapy days to 46 children with diffuse intrinsic pontine glioma. Median survival was 11.8 months, with no statistically significant difference from earlier patients.",
+    summary: "A Children's Oncology Group phase 1 consortium study. Seven dose levels were tested with radiotherapy of 54 Gy in 30 fractions; the recommended phase 2 dose was 200 mg per square metre on radiotherapy days. Two dose-limiting toxicities occurred, a rise in a liver enzyme and a low neutrophil count.\n\nMedian overall survival from enrolment was 11.8 months (95 per cent confidence interval 9 to 13.9). The historical comparison group had a median survival of 11.1 months (9.4 to 12.5).",
+    result: "Recommended phase 2 dose 200 mg per square metre on radiotherapy days. Median overall survival was 11.8 months in the trial and 11.1 months in historical controls. The difference was not statistically significant.",
     cancers: [CX.dipg], drugs: ["adavosertib"], targets: ["wee1"], companies: ["childrens-oncology-group"],
     keyPapers: pp("35733515"),
     links: [ct("NCT01922076")] }),
@@ -268,11 +269,12 @@ const targeted: TrialInput[] = [
 
   t({ id: "nct01012609", name: "Cetuximab with radiotherapy, then cetuximab and irinotecan, for diffuse pontine glioma and high-grade astrocytoma", aka: ["POETIC cetuximab and irinotecan phase 2", "09-014"], nct: "NCT01012609", phase: "2", status: "negative",
     sponsor: "Memorial Sloan Kettering Cancer Center", started: "2009-10-30", startedType: "actual", yearReported: 2017,
-    enrolled: 45, enrolledBasis: "analysed", enrolledNote: "The registry entry records 47 participants; 45 evaluable patients are reported in the publication.",
-    setting: "Patients aged 3 to 21 with newly diagnosed diffuse intrinsic pontine glioma or high-grade astrocytoma, given the EGFR antibody cetuximab with radiotherapy and then cetuximab with irinotecan for 30 weeks",
-    tldr: "The antibody cetuximab was given with radiotherapy and then with the chemotherapy drug irinotecan to 25 children with diffuse intrinsic pontine glioma. Six had not progressed at one year, which met the trial's target, but overall survival was not clearly better than in earlier patients and the authors did not recommend further study.",
-    summary: "A Pediatric Oncology Experimental Therapeutics Investigators' Consortium phase 2 trial of 45 evaluable patients, 25 with diffuse intrinsic pontine glioma and 20 with high-grade astrocytoma. Radiotherapy was 59.4 Gy with cetuximab, followed by weekly cetuximab and irinotecan on five days a week for two weeks of every three.\n\nSix patients with diffuse intrinsic pontine glioma were free of progression at one year, a one-year progression-free survival of 29.6 per cent, which met the pre-set threshold of at least six of 25. Side effects were mostly grade 1 and 2 fatigue, gut symptoms, salt imbalances and rash. The authors wrote that overall survival was not markedly improved from historical controls and that the regimen does not merit further study in this population.",
-    result: "One-year progression-free survival 29.6 per cent in 25 patients with diffuse intrinsic pontine glioma (threshold met); overall survival not markedly better than historical controls.",
+    asOf: "2026-12-13",
+    enrolled: 45, enrolledBasis: "analysed", enrolledNote: "The registry lists 47 participants. The paper reports 48 enrolled, 45 treated and assessed for side effects, and 44 eligible for the main analysis.",
+    setting: "Patients aged 3 to 21 with newly diagnosed diffuse intrinsic pontine glioma or high-grade astrocytoma. Treatment began with cetuximab and radiotherapy, with cetuximab and irinotecan then planned for 30 weeks.",
+    tldr: "Six of 25 patients with diffuse intrinsic pontine glioma were alive without progression at one year. That met the trial's target, but overall survival was similar to earlier reports. The group with high-grade astrocytoma closed early because it could no longer meet its target.",
+    summary: "In this phase 2 trial, 25 patients with diffuse intrinsic pontine glioma and 20 with high-grade astrocytoma started treatment. One patient received only a partial dose of cetuximab. The main analysis included 25 and 19 patients respectively.\n\nAt one year from treatment start, six patients with diffuse intrinsic pontine glioma and five with high-grade astrocytoma were alive without progression. Allowing for incomplete follow-up, the estimated one-year progression-free survival was 29.6% and 18% respectively. Median overall survival was 12.1 and 17.4 months from treatment start. There was no comparison group.",
+    result: "The one-year count met the target for diffuse intrinsic pontine glioma only. Overall survival was not clearly better than in earlier reports.",
     cancers: [CX.dipg, CX.phgg], drugs: ["cetuximab", "irinotecan"], targets: ["egfr"], institutions: ["mskcc"],
     keyPapers: pp("28544128"),
     links: [ct("NCT01012609")] }),
@@ -280,8 +282,8 @@ const targeted: TrialInput[] = [
   t({ id: "nct01222754", name: "Lenalidomide with radiotherapy for diffuse intrinsic pontine glioma and high-grade glioma (National Cancer Institute phase 1)", aka: ["10-C-0219"], nct: "NCT01222754", phase: "1", status: "completed",
     sponsor: "National Cancer Institute (NCI)", started: "2010-11-23", startedType: "actual", yearReported: 2020, enrolled: 29,
     setting: "Children and young adults with newly diagnosed diffuse intrinsic pontine glioma or high-grade glioma, given lenalidomide daily during six weeks of radiotherapy",
-    tldr: "Lenalidomide, a myeloma tablet that acts on the immune system and on blood vessels, was given with radiotherapy to 29 children with diffuse intrinsic pontine glioma or high-grade glioma to find a safe dose. Children tolerated far higher doses than adults; this was a dose-finding study, not a test of benefit.",
-    summary: "Twenty-nine patients aged 4 to 19 were enrolled and 24 were evaluable for dose finding, 13 with diffuse intrinsic pontine glioma and 11 with high-grade glioma. The maximum tolerated dose was not reached at up to 116 mg per square metre per day, which became the recommended phase 2 dose. The main toxicity was suppression of blood counts.\n\nThe authors noted exceptional responses in some patients with diffuse intrinsic pontine glioma and gliomatosis cerebri, mostly at higher doses and higher blood concentrations. The abstract gives no response rate and no survival figure, so no estimate of benefit can be taken from it.",
+    tldr: "This dose-finding trial enrolled 29 young people with diffuse intrinsic pontine glioma or high-grade glioma. Of these, 28 received lenalidomide during radiotherapy. The trial had no comparison group to show whether adding the drug helped.",
+    summary: "Of the 24 people assessed for dose finding, 13 had diffuse intrinsic pontine glioma and 11 had high-grade glioma. The researchers did not reach the maximum tolerated dose. They chose the highest dose tested, 116 mg per square metre daily, for phase 2. Two of 12 people assessed at that dose stopped lenalidomide during radiotherapy because of side effects.\n\nMedian survival from diagnosis was 11.1 months for 14 people with diffuse intrinsic pontine glioma and 26.7 months for 11 people with high-grade glioma. The researchers described one exceptional response in each group. The trial cannot establish a survival benefit.",
     result: "Maximum tolerated dose not reached; recommended phase 2 dose 116 mg per square metre per day with radiotherapy.",
     cancers: [CX.dipg, CX.phgg], drugs: ["lenalidomide"],
     keyPapers: pp("33040274"),

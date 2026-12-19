@@ -37,9 +37,8 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { graph } from "../src/lib/graph";
-import { GLOBOCAN_MAP } from "../src/data/globocan-map";
-import { TRIAL_REGISTRY_OUTCOMES } from "../src/data/trial-registry-outcomes";
+import { pathToFileURL } from "node:url";
+import { exactGroups, type Measure, type Measurement, type Denom } from "./registry-measures";
 import type { Cancer, Trial, TrialInput } from "../src/lib/schema";
 
 const args = process.argv.slice(2);
@@ -65,15 +64,6 @@ const today = new Date().toISOString().slice(0, 10);
 // ---------------------------------------------------------------------------------------------------------------------
 // Registry record types (the slice of the v2 schema this script reads)
 // ---------------------------------------------------------------------------------------------------------------------
-type Measurement = { groupId: string; value?: string; lowerLimit?: string; upperLimit?: string; spread?: string; comment?: string };
-type Category = { title?: string; measurements?: Measurement[] };
-type Denom = { units?: string; counts?: Array<{ groupId: string; value?: string }> };
-type MeasureClass = { title?: string; denoms?: Denom[]; categories?: Category[] };
-type Analysis = { groupIds?: string[]; pValue?: string; paramType?: string; paramValue?: string; ciPctValue?: string; ciLowerLimit?: string; ciUpperLimit?: string; nonInferiorityType?: string };
-type Measure = {
-  type?: string; title?: string; reportingStatus?: string; paramType?: string; dispersionType?: string; unitOfMeasure?: string;
-  groups?: Array<{ id: string; title?: string }>; denoms?: Denom[]; classes?: MeasureClass[]; analyses?: Analysis[];
-};
 type Study = {
   hasResults?: boolean;
   protocolSection?: {
@@ -205,8 +195,7 @@ export function measureToOutcome(m: Measure, nct: string, posted: string | undef
 
   const out: Outcome = { endpoint, ...(primary ? { primary: true } : {}), ...(unit ? { unit } : {}), arms, source: `https://clinicaltrials.gov/study/${nct}?tab=results` };
   // Statistical analysis: only when it covers exactly the arms shown (so a pairwise HR is not attached to a three-arm row).
-  const sameGroups = (a: Analysis) => !!a.groupIds && a.groupIds.length === armIds.length && armIds.every((id) => a.groupIds!.includes(id));
-  const analyses = (m.analyses ?? []).filter(sameGroups);
+  const analyses = (m.analyses ?? []).filter(a => exactGroups(armIds, a.groupIds));
   const hrA = analyses.find((a) => /hazard ratio/i.test(a.paramType ?? "") && num(a.paramValue) !== undefined);
   if (hrA) {
     out.hr = num(hrA.paramValue);
@@ -289,34 +278,37 @@ async function fetchStudies(ncts: string[]): Promise<Map<string, Study>> {
 // ---------------------------------------------------------------------------------------------------------------------
 // Scope and order
 // ---------------------------------------------------------------------------------------------------------------------
-const g = graph();
-const cancers = g.kind("cancer");
-const rootOf = (c: Cancer): Cancer => { let cur = c; const seen = new Set<string>(); while (cur.parent && !seen.has(cur.id)) { seen.add(cur.id); const p = g.get(cur.parent) as Cancer | undefined; if (!p) break; cur = p; } return cur; };
-const globocan = JSON.parse(readFileSync("public/globocan/countries.json", "utf8")) as { countries: Record<string, { data: Record<string, number[]> }> };
-const worldCases = new Map<number, number>();
-for (const [code, cell] of Object.entries(globocan.countries.WORLD.data)) worldCases.set(Number(code), cell[0] ?? 0);
-const familyCases = new Map<string, number>();
-for (const root of cancers.filter((c) => !c.parent)) {
-  const members = [root, ...cancers.filter((x) => x.id !== root.id && rootOf(x).id === root.id)];
-  const own = GLOBOCAN_MAP[root.id];
-  const maps = own?.codes.length ? [own] : members.map((c) => GLOBOCAN_MAP[c.id]).filter((m) => m?.codes.length);
-  const codes = new Set<number>(maps.flatMap((m) => m.codes));
-  const cases = [...codes].reduce((s, code) => s + (worldCases.get(code) ?? 0), 0);
-  for (const c of members) familyCases.set(c.id, cases);
-}
-const burden = (t: Trial) => Math.max(0, ...t.cancers.map((id) => familyCases.get(id) ?? 0));
-const phaseRank = (t: Trial) => ({ "3": 0, "2/3": 1, "2": 2, "1/2": 3, "1": 4 } as Record<string, number>)[t.phase] ?? 5;
-
-/**
- * Trials with an NCT id whose outcomes, if any, come from this side file: every registry-ingested trial (tag
- * `ctgov-ingest`) and every hand-written trial that records no outcomes of its own. src/data/index.ts merges an
- * entry only while the trial still has no outcomes, so a hand-written outcome table added later always wins.
- */
-const scope = g.kind("trial")
-  .filter((t) => t.nct && /^NCT\d{8}$/.test(t.nct) && (t.outcomes.length === 0 || TRIAL_REGISTRY_OUTCOMES[t.id]))
-  .sort((a, b) => burden(b) - burden(a) || phaseRank(a) - phaseRank(b) || a.id.localeCompare(b.id));
-
 async function main() {
+  const { graph } = await import("../src/lib/graph");
+  const { GLOBOCAN_MAP } = await import("../src/data/globocan-map");
+  const { TRIAL_REGISTRY_OUTCOMES } = await import("../src/data/trial-registry-outcomes");
+  const g = graph();
+  const cancers = g.kind("cancer");
+  const rootOf = (c: Cancer): Cancer => { let cur = c; const seen = new Set<string>(); while (cur.parent && !seen.has(cur.id)) { seen.add(cur.id); const p = g.get(cur.parent) as Cancer | undefined; if (!p) break; cur = p; } return cur; };
+  const globocan = JSON.parse(readFileSync("public/globocan/countries.json", "utf8")) as { countries: Record<string, { data: Record<string, number[]> }> };
+  const worldCases = new Map<number, number>();
+  for (const [code, cell] of Object.entries(globocan.countries.WORLD.data)) worldCases.set(Number(code), cell[0] ?? 0);
+  const familyCases = new Map<string, number>();
+  for (const root of cancers.filter((c) => !c.parent)) {
+    const members = [root, ...cancers.filter((x) => x.id !== root.id && rootOf(x).id === root.id)];
+    const own = GLOBOCAN_MAP[root.id];
+    const maps = own?.codes.length ? [own] : members.map((c) => GLOBOCAN_MAP[c.id]).filter((m) => m?.codes.length);
+    const codes = new Set<number>(maps.flatMap((m) => m.codes));
+    const cases = [...codes].reduce((s, code) => s + (worldCases.get(code) ?? 0), 0);
+    for (const c of members) familyCases.set(c.id, cases);
+  }
+  const burden = (t: Trial) => Math.max(0, ...t.cancers.map((id) => familyCases.get(id) ?? 0));
+  const phaseRank = (t: Trial) => ({ "3": 0, "2/3": 1, "2": 2, "1/2": 3, "1": 4 } as Record<string, number>)[t.phase] ?? 5;
+
+  /**
+   * Trials with an NCT id whose outcomes, if any, come from this side file: every registry-ingested trial (tag
+   * `ctgov-ingest`) and every hand-written trial that records no outcomes of its own. src/data/index.ts merges an
+   * entry only while the trial still has no outcomes, so a hand-written outcome table added later always wins.
+   */
+  const scope = g.kind("trial")
+    .filter((t) => t.nct && /^NCT\d{8}$/.test(t.nct) && (t.outcomes.length === 0 || TRIAL_REGISTRY_OUTCOMES[t.id]))
+    .sort((a, b) => burden(b) - burden(a) || phaseRank(a) - phaseRank(b) || a.id.localeCompare(b.id));
+
   mkdirSync(CACHE_DIR, { recursive: true });
   const fetchScope = tag ? scope.filter((t) => t.tags.includes(tag)) : scope;
   const uncached = fetchScope.filter((t) => !readCache(t.nct!));
@@ -401,4 +393,6 @@ ${absent.map((id) => `  ${JSON.stringify(id)},`).join("\n")}
   console.log(`wrote ${OUT} (${data.length} trials, ${absent.length} with no results posted)`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((e) => { console.error(e); process.exit(1); });
+}

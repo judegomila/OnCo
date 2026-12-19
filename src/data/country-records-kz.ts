@@ -100,15 +100,15 @@ const institutions: InstitutionInput[] = [
 const papers: PaperInput[] = [
   p({ id: "paper-ishkinin-covid-screening-sites-kazakhstan-fonc-2024", name: "COVID-19 and the epidemiology of breast, cervical, colon and rectal cancer in Kazakhstan, 2017 to 2022",
     journal: "Frontiers in Oncology", year: 2024, doi: "10.3389/fonc.2024.1481242", pmid: "39950102", authors: "Ishkinin Y, Kaidarova D, Nazarbek S, et al.", paperType: "observational",
-    tldr: "Using national oncology service data, the authors found that detection of breast, cervical and colon cancer fell during the COVID-19 restrictions, with different patterns for people diagnosed before and after age 50.",
+    tldr: "Using national oncology service data, the authors found that detection of breast and cervical cancer fell during the COVID-19 restrictions, while colon and rectal cancer detection rose at ages 20 to 49 and fell at ages 50 and older.",
     summary: "Published as \"COVID-19 pandemic shifted epidemiology for cancer screening sites: breast, cervix, colon, and rectum\". The study used data from the oncological service of the Republic of Kazakhstan for 2017 to 2022, comparing early-onset cancers (diagnosed at ages 20 to 49) with late-onset cancers (50 and over) for the four cancers covered by screening, and calculated annual and average annual percentage changes.",
     findings: [
-      "Breast cancer detection rose by 22.8% for early-onset and 15.9% for late-onset cancer from 2017 to 2022, but fell by 6.1% and 15.6% during the COVID-19 restriction period.",
+      "Recorded breast cancer cases rose in both age groups from 2017 to 2022. During the restrictions, the authors report falls of 6.1% at ages 20 to 49 and 15.6% at ages 50 and older.",
       "Cervical cancer detection rose by 2.3% (early onset) and 7.5% (late onset) over the period, and fell by 11.3% and 3.1% during the restrictions.",
-      "Colon cancer detection fell during the restrictions by 14.4% (early onset) and 5.8% (late onset); rectal cancer detection rose by 18.6% for early-onset and fell by 12.0% for late-onset cancer.",
+      "During the restrictions colon cancer detection rose by 14.4% for early-onset and fell by 5.8% for late-onset cancer; rectal cancer detection rose by 18.6% and fell by 12.0%.",
     ],
-    whatItMeans: "Fewer breast, cervical and colon cancers were detected in Kazakhstan during the COVID-19 restrictions; the abstract does not say whether cancers were then found at a later stage.",
-    caveats: ["Detection rates from routine service data, not a survival analysis; the abstract does not give stage."],
+    whatItMeans: "At ages 20 to 49, recorded colon cancer cases rose from 167 in 2019 to 191 in 2020. The authors report a 38% rise in men and a 3.1% fall in women. They did not test whether those changes differed by sex.",
+    caveats: ["Detection figures come from routine service reports and are changes in case counts, not a survival analysis; stage by age is not reported.", "The abstract says early-onset colon cancer detection fell during the restrictions; the results section and the case counts show it rose.", "Several printed changes do not follow from the paper's own case counts: for breast cancer from 2017 to 2022 the counts give rises of about 13.6% and 12.3%, not 22.8% and 15.9%."],
     institutions: ["kazior"], cancers: ["breast-cancer", "cervical", "colorectal"],
     links: [doi("10.3389/fonc.2024.1481242", "Front Oncol 2024"), pubmed("39950102")] }),
 
@@ -128,15 +128,21 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-akhmedullin-cancer-mortality-kazakhstan-bmc-cancer-2024", name: "Cancer mortality trends in Kazakhstan, 2014 to 2022, from the national electronic health system",
     journal: "BMC Cancer", year: 2024, doi: "10.1186/s12885-024-13128-2", pmid: "39482619", authors: "Akhmedullin R, Aimyshev T, Zhakhina G, et al.", paperType: "observational", participants: 123622,
-    tldr: "Across 123,622 cancer deaths recorded in 2014 to 2022, lung, stomach and colorectal cancer caused over a third; mortality fell in people aged 45 to 74 but rose in adults aged 18 to 44.",
+    tldr: "From 2014 to 2022, death rates from cancer and other neoplasms in Kazakhstan fell in people aged 45 to 74 but rose in adults aged 18 to 44.",
     summary: "Published as \"In-depth analysis and trends of cancer mortality in Kazakhstan: a joinpoint analysis of nationwide healthcare data 2014-2022\". The authors used Kazakhstan's Unified National Electronic Health System and joinpoint regression to estimate average annual percent changes in cancer mortality, and also examined mortality-to-incidence ratios.",
     findings: [
-      "123,622 cancer death reports were analysed; trachea, bronchus and lung (16.01%), stomach (11.43%) and colon and rectum (10.05%) together caused 37.48% of cancer deaths.",
+      "The largest shares in Table 1 were cancers of the trachea, bronchus and lung (16.01%), stomach (11.43%) and colon and rectum (10.05%). These percentages do not match the table’s overall death count.",
       "Mortality rose in people aged 18 to 44 (average annual change 1.36%) and fell in those aged 45 to 59 (minus 2.02%) and 60 to 74 (minus 2.10%).",
-      "Oesophageal cancer mortality fell in women and men, ovarian cancer mortality rose by 0.95% a year, and the Kyzylorda region showed a pronounced increase.",
+      "Oesophageal cancer mortality fell in women and men and ovarian cancer mortality rose by 0.95% a year.",
+      "The Kyzylorda region showed a 27.18% yearly rise, which the authors suspect reflects errors in the low death reports for 2014 and 2015; for 2016 to 2022 the estimate was 16.65% and not statistically significant.",
     ],
     whatItMeans: "The authors conclude that overall cancer mortality trends in Kazakhstan were stable over 2014 to 2022, and that adults aged 18 to 44, ovarian cancer and regional differences need attention.",
-    caveats: ["Routine health system data; the mortality-to-incidence ratio rose in 2020 and 2021."],
+    caveats: [
+      "The trends use crude rates, which are not adjusted for the changing age of the population, and death certificates can name the wrong cause.",
+      "The deaths counted include benign, in situ and uncertain neoplasms (ICD-10 D00 to D48), which are not all cancers.",
+      "The paper's totals do not agree: Table 1 counts 123,622 deaths, but its site percentages and the yearly supplement match 123,077. The difference equals the thyroid cancer row; the paper does not explain it.",
+      "The discussion lists West Kazakhstan among the fastest rising regions, but the supplement table shows no rise there (minus 0.93% a year, not significant).",
+    ],
     institutions: [], cancers: ["lung-cancer", "gastric", "colorectal"],
     links: [doi("10.1186/s12885-024-13128-2", "BMC Cancer 2024"), pubmed("39482619")] }),
 
@@ -155,16 +161,16 @@ const papers: PaperInput[] = [
     links: [doi("10.1177/0969141320902482", "J Med Screen 2021"), pubmed("31980007")] }),
 
   p({ id: "paper-dyussupov-semipalatinsk-cancer-mortality-ijerph-2026", name: "Radiation exposure and cancer mortality around the Semipalatinsk nuclear test site",
-    journal: "International Journal of Environmental Research and Public Health", year: 2026, doi: "10.3390/ijerph23081037", pmid: "42652352", authors: "Dyussupov A, Kissina R, Chaizhunussova N, et al.", paperType: "observational", participants: 2192,
-    tldr: "Among people living near the former Semipalatinsk nuclear test site, cancer mortality was higher in exposed districts than in a low-dose district, and the risk rose with radiation dose.",
-    summary: "Published as \"Radiation Exposure and Cancer Mortality in Populations Living Around the Semipalatinsk Nuclear Test Site in Kazakhstan\". The study used the mortality sub-register of the population living near the test site, comparing residents of the Abay (1,300) and Beskaragay (414) districts with 478 residents of the Kokpekty district, where doses were minimal.",
+    journal: "International Journal of Environmental Research and Public Health", year: 2026, doi: "10.3390/ijerph23081037", pmid: "42652352", authors: "Dyussupov A, Kissina R, Chaizhunussova N, et al.", paperType: "observational",
+    tldr: "The study found higher cancer death rates in two districts near the former Semipalatinsk test site than in a district with lower radiation exposure.",
+    summary: "Published as \"Radiation Exposure and Cancer Mortality in Populations Living Around the Semipalatinsk Nuclear Test Site in Kazakhstan\". The authors compared cancer mortality in Abay and Beskaragay with mortality in Kokpekty from 1949 to 2024. The register listed 11,955 people, including 2,192 deaths attributed to cancer.",
     findings: [
       "The median effective dose was 864 mSv in the exposed group and 67 mSv in the control group.",
       "Relative risks of cancer mortality were highest in 1965 to 1969 and 1970 to 1974 (both 6.14), and age-standardised mortality was significantly higher in the exposed group.",
-      "Each 10 mSv increase in dose was associated with a 0.9% higher risk of cancer death (odds ratio 1.009).",
+      "The association between radiation dose and the odds of cancer death persisted after the authors accounted for age at death, sex and birth cohort.",
     ],
     whatItMeans: "Among people who lived near the test site, deaths from cancer were more frequent where radiation doses were higher; the relative risks were highest in 1965 to 1974.",
-    caveats: ["A small cohort from one sub-register; the abstract does not say how other causes of cancer were accounted for."],
+    caveats: ["The methods describe dose increases of 1 mSv and the results use 10 mSv. The demographic table also accounts for fewer people than the reported number of cancer deaths.", "Smoking, occupational exposures and changes in diagnosis over time could affect these comparisons."],
     institutions: ["kazakhstan-ministry-of-health"], cancers: [],
     links: [doi("10.3390/ijerph23081037", "Int J Environ Res Public Health 2026"), pubmed("42652352")] }),
 ];

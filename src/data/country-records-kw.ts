@@ -106,7 +106,7 @@ const papers: PaperInput[] = [
       "The paper cites Kuwait Cancer Registry data: 2,710 colorectal cancers from January 2010 to December 2019, about 10.2% of all cancers, and a rate of 13.2 per 100,000.",
     ],
     whatItMeans: "It gives Kuwait's health planners a local estimate in favour of a stool-test-first screening programme, and records that the reach of the Ministry's 2015 early diagnosis programme is not known.",
-    caveats: ["A model, not a trial: it rests on several stated assumptions, such as an equal chance of each stage at diagnosis, and the cost of setting up a national programme was not included.", "Costs are from the provider's side only; costs to patients, such as travel and lost earnings, were left out."],
+    caveats: ["A model, not a trial: it rests on several stated assumptions, such as an equal chance of each stage at diagnosis, and the cost of setting up a national programme was not included.", "Costs are from the provider's side only; costs to patients, such as travel and lost earnings, were left out.", "The paper does not agree with itself throughout: its strategy table gives a lifetime horizon and two sigmoidoscopy intervals, while its results cover 10 years after diagnosis and one sigmoidoscopy strategy."],
     institutions: ["kuwait-cancer-registry", "kuwait-ministry-of-health"], cancers: ["colorectal"],
     links: [doi(SCIREP_2025, "Sci Rep 2025"), pubmed("40025065")] }),
 
@@ -120,7 +120,7 @@ const papers: PaperInput[] = [
       "Women living outside the Capital governorate had 60% lower odds of screening (odds ratio 0.4, 0.3 to 0.6).",
     ],
     whatItMeans: "Kuwait has no organised cervical screening programme, and this is the measure of what testing on request reaches. The authors call for an organised, physician-endorsed programme that fits Kuwait's cultural norms.",
-    caveats: ["Kuwaiti citizens only.", "The survey data were collected in 2014, eleven years before the paper was published."],
+    caveats: ["Kuwaiti citizens only.", "The survey data were collected in 2014, eleven years before the paper was published.", "Some figures in the abstract and running text differ from the paper's own tables; the results recorded here keep both."],
     institutions: ["kuwait-ministry-of-health"], cancers: ["cervical"],
     links: [doi(APJCP_2025, "Asian Pac J Cancer Prev 2025"), pubmed("40156402")] }),
 ];

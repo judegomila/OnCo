@@ -1,0 +1,18 @@
+{
+  "name": "onco-convex-mirror",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ops": "bun run src/ops.ts",
+    "mirror": "bun run src/mirror.ts",
+    "evidence": "bun run src/evidence-cli.ts",
+    "shadow": "bun run src/shadow-sync.ts",
+    "sync": "bun run src/explorer-sync.ts sync",
+    "status": "bun run src/explorer-sync.ts status",
+    "verify": "bun run src/explorer-sync.ts verify",
+    "test": "bun test src/"
+  },
+  "dependencies": {
+    "convex": "1.51.2"
+  }
+}

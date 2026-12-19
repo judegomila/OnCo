@@ -240,7 +240,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-ascent-nejm-2021", name: "ASCENT: sacituzumab govitecan doubles survival in heavily pretreated metastatic triple-negative breast cancer",
     tldr: "In triple-negative breast cancer that had already been through at least two treatments, the TROP2 antibody-drug conjugate sacituzumab govitecan roughly doubled the time patients lived compared with standard chemotherapy.",
     summary: "Open-label phase 3 trial of 529 patients with relapsed or refractory metastatic triple-negative breast cancer after two or more prior chemotherapy regimens, randomised to sacituzumab govitecan or single-agent chemotherapy (eribulin, vinorelbine, capecitabine or gemcitabine). The primary endpoint was PFS in the 468 patients without brain metastases.\n\nMedian PFS was 5.6 vs 1.7 months (HR 0.41) and median overall survival 12.1 vs 6.7 months (HR 0.48). It converted the 2020 accelerated approval into a full approval and was the first ADC to show a survival benefit in TNBC.",
-    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2028485",
+    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2028485", pmid: "33882206",
     authors: "Bardia A, Hurvitz SA, Tolaney SM, et al.", paperType: "rct", participants: 529, changedPractice: true,
     findings: [
       "Median PFS 5.6 vs 1.7 months; HR 0.41 (95% CI 0.32-0.52).",
@@ -501,25 +501,20 @@ export const papersSolidTumours: PaperInput[] = [
 
   p({ id: "paper-harmoni-2-lancet-2025", name: "HARMONi-2: ivonescimab, a PD-1 x VEGF bispecific, beats pembrolizumab head-to-head in PD-L1-positive lung cancer",
     tldr: "In the first randomised trial to beat pembrolizumab directly, a single antibody that blocks both PD-1 and VEGF nearly doubled the time to progression in PD-L1-positive lung cancer, though survival data were still immature.",
-    summary: "Double-blind phase 3 trial conducted in China of 398 patients with untreated, PD-L1-positive (TPS 1% or more) advanced NSCLC without EGFR or ALK alterations, randomised to ivonescimab or pembrolizumab monotherapy. Primary endpoint was PFS by blinded review.\n\nMedian PFS was 11.1 vs 5.8 months (HR 0.51), with benefit in squamous and non-squamous histology and in PD-L1 1-49% and 50% or more. Overall survival was immature at publication and a later interim analysis did not reach statistical significance. It is the first time any agent has beaten pembrolizumab head-to-head in lung cancer and it revived interest in PD-(L)1 x VEGF bispecifics, with several Western companies licensing similar molecules.",
+    summary: "Double-blind phase 3 trial conducted in China of 398 patients with untreated, PD-L1-positive (TPS 1% or more) advanced NSCLC without EGFR or ALK alterations, randomised to ivonescimab or pembrolizumab monotherapy. Primary endpoint was PFS by blinded review. At the planned interim analysis, masked independent reviewers assessed progression-free survival in all randomised patients.\n\nMedian PFS was 11.1 vs 5.8 months (HR 0.51), with benefit in squamous and non-squamous histology and in PD-L1 1-49% and 50% or more. Overall survival was immature at publication and a later interim analysis did not reach statistical significance. It is the first time any agent has beaten pembrolizumab head-to-head in lung cancer and it revived interest in PD-(L)1 x VEGF bispecifics, with several Western companies licensing similar molecules.",
     journal: "The Lancet", year: 2025, doi: "10.1016/S0140-6736(24)02722-3", pmid: "40057343",
-    authors: "Zhou C, Chen J, Wu L, et al.", paperType: "rct", participants: 398, changedPractice: false,
-    findings: [
-      "Median PFS 11.1 vs 5.8 months; HR 0.51 (95% CI 0.38-0.69).",
-      "Objective response 50.0% vs 38.5%.",
-      "Benefit seen in PD-L1 TPS 1-49% (HR 0.54) and 50% or more (HR 0.46), and in squamous (HR 0.48) and non-squamous (HR 0.54) tumours.",
-      "Grade 3 or higher treatment-related adverse events 29.4% vs 15.6%, largely VEGF-related (proteinuria, hypertension) with no excess of severe bleeding in squamous tumours.",
-      "Overall survival immature at primary analysis; a subsequent interim OS analysis showed a hazard ratio below 1 that was not statistically significant.",
-    ],
-    whatItMeans: "For the first time a new drug has beaten pembrolizumab, the global first-line standard, in a randomised lung cancer trial, and it did so by combining checkpoint blockade with anti-angiogenesis in one molecule. For patients outside China nothing changes yet: the drug is not approved in the West, the trial was single-country, and survival benefit has not been shown. If confirmed in the global HARMONi-3 and HARMONi-7 trials, PD-1 x VEGF bispecifics could replace PD-1 antibodies as the immunotherapy backbone.",
-    caveats: [
-      "Single-country (China) trial; generalisability to other populations is untested.",
-      "Progression-free survival only; overall survival has not reached significance, and pembrolizumab's own benefit is defined by OS.",
-      "Comparator was pembrolizumab monotherapy, whereas many PD-L1 1-49% patients would receive chemo-immunotherapy.",
-      "VEGF-class toxicities and the cost of a novel bispecific are additional considerations.",
-    ],
+    authors: "Xiong A, Wang L, Chen J, et al.", paperType: "rct", participants: 398, changedPractice: false,
+    studyRole: "primary-report",
+    registrations: [{"registry": "ClinicalTrials.gov", "id": "NCT05499390", "url": "https://clinicaltrials.gov/study/NCT05499390", "statedIn": "abstract", "relation": "primary-study"}],
+    sampleFlow: [{"stage": "Screened", "n": 879}, {"stage": "Randomised", "n": 398}],
+    studyDesign: {"allocation": {"method": "randomized", "ratio": "1:1", "masking": "double-blind", "country": "China", "sites": 55, "stratifiedBy": ["Histology", "Clinical stage", "PD-L1 expression"]}, "arms": [{"name": "Ivonescimab", "role": "experimental", "n": 198, "description": "20 mg/kg intravenously every three weeks"}, {"name": "Pembrolizumab", "role": "active-comparator", "n": 200, "description": "200 mg intravenously every three weeks"}]},
+    findings: ["Median progression-free survival was 11.1 versus 5.8 months (hazard ratio 0.51, 95% confidence interval 0.38 to 0.69).", "Objective response 50.0% vs 38.5%.", "The hazard ratios were 0.54 for PD-L1 scores of 1 to 49% and 0.48 in the higher group.", "Hazard ratios for progression were 0.48 in squamous and 0.54 in non-squamous tumours.", "Grade 3 or higher treatment-related adverse events 29.4% vs 15.6%, largely VEGF-related (proteinuria, hypertension) with no excess of severe bleeding in squamous tumours.", "Overall survival immature at primary analysis; a subsequent interim OS analysis showed a hazard ratio below 1 that was not statistically significant."],
+    whatItMeans: "For the first time a new drug has beaten pembrolizumab, the global first-line standard, in a randomised lung cancer trial, and it did so by combining checkpoint blockade with anti-angiogenesis in one molecule. For patients outside China nothing changes yet: the drug is not approved in the West, the trial was single-country, and survival benefit has not been shown. If confirmed in the global HARMONi-3 and HARMONi-7 trials, PD-1 x VEGF bispecifics could replace PD-1 antibodies as the immunotherapy backbone. The abstract reports no overall survival result. The subgroup results do not establish that benefit differs by PD-L1 level.",
+    caveats: ["Abstract only. The full text was not available to us.", "Several statements here come from our earlier summary of this paper and are not in the abstract: that this was the first randomised trial to beat pembrolizumab, the response rate, the histology hazard ratios, the detail on side effects, the later survival analysis, and the remarks on approval and licensing. We have not checked them against the full text or another source.", "The abstract gives no subgroup sizes or interaction test. It prints “50% of higher” for the higher PD-L1 group.", "Single-country (China) trial; generalisability to other populations is untested.", "Progression-free survival only; overall survival has not reached significance, and pembrolizumab's own benefit is defined by OS.", "Comparator was pembrolizumab monotherapy, whereas many PD-L1 1-49% patients would receive chemo-immunotherapy.", "VEGF-class toxicities and the cost of a novel bispecific are additional considerations.", "The Lancet printed a correction to this paper in its 1 November 2025 issue (linked below). The publisher's page refused our request, so we could not read the correction and do not know which figures it changes."],
+    trials: ["harmoni-2"],
     links: [
-      { label: "PubMed search: HARMONi-2 ivonescimab Lancet", url: "https://pubmed.ncbi.nlm.nih.gov/?term=HARMONi-2+ivonescimab+pembrolizumab+Lancet" },
+      { label: "Correction, Lancet 2025", url: "https://doi.org/10.1016/s0140-6736(25)02154-3" },
+      { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/40057343/" },
       { label: "ClinicalTrials.gov NCT05499390", url: "https://clinicaltrials.gov/study/NCT05499390" },
     ],
     cancers: ["nsclc"], drugs: ["ivonescimab", "pembrolizumab"], targets: ["pd1", "vegf"], technologies: ["bispecific-antibody", "checkpoint-inhibitor", "antiangiogenic"],
@@ -771,9 +766,9 @@ export const papersSolidTumours: PaperInput[] = [
       { label: "ClinicalTrials.gov NCT03511664", url: "https://clinicaltrials.gov/study/NCT03511664" },
     ],
     cancers: ["prostate"], drugs: ["pluvicto"], targets: ["psma"], technologies: ["radioligand-therapy", "psma-pet", "pet-ct"],
-    trials: ["vision", "psmafore"], terms: ["theranostics", "alpha-vs-beta", "dosimetry", "os", "pfs"], companies: ["novartis"],
+    trials: ["vision"], terms: ["theranostics", "alpha-vs-beta", "dosimetry", "os", "pfs"], companies: ["novartis"],
     people: ["johann-de-bono", "karim-fizazi", "michael-morris"], bottlenecks: ["b-global-access", "b-workforce", "b-trial-design"],
-    related: ["psma-pet-to-rlt"], journals: ["nejm"] }),
+    related: ["psma-pet-to-rlt", "psmafore"], journals: ["nejm"] }),
 
   p({ id: "paper-stampede-abiraterone-nejm-2017", name: "STAMPEDE: adding abiraterone to hormone therapy at diagnosis of advanced prostate cancer",
     tldr: "Giving the hormone-pathway drug abiraterone from the start, alongside standard testosterone suppression, cut deaths by more than a third in men newly diagnosed with high-risk or metastatic prostate cancer.",
@@ -1182,7 +1177,7 @@ export const papersSolidTumours: PaperInput[] = [
       { label: "ClinicalTrials.gov NCT03897881", url: "https://clinicaltrials.gov/study/NCT03897881" },
     ],
     cancers: ["melanoma"], drugs: ["intismeran-autogene", "pembrolizumab"], targets: ["pd1"], technologies: ["neoantigen-mrna-vaccine", "checkpoint-inhibitor", "wes-wgs"],
-    trials: ["interpath-001"], terms: ["neoantigen", "tmb", "neoadjuvant-adjuvant"], companies: ["moderna", "merck"],
+    trials: ["nct03897881"], related: ["interpath-001"], terms: ["neoantigen", "tmb", "neoadjuvant-adjuvant"], companies: ["moderna", "merck"],
     people: ["ryan-sullivan"], bottlenecks: ["b-immunotherapy-response", "b-manufacturing-cell-therapy", "b-trial-design"], journals: ["lancet"] }),
 
   // ---------------------------------------------------------------- Brain
@@ -1574,7 +1569,7 @@ export const papersSolidTumours: PaperInput[] = [
   "kind": "paper",
   "name": "NRG-BR002: metastasis-directed ablation during first-line therapy for limited metastatic breast cancer",
   "tldr": "NRG-BR002 did not show improved progression-free or overall survival from adding metastasis-directed ablation in its selected breast-cancer population. This result is distinct from local palliation.",
-  "summary": "Randomised phase 2/3 design in breast cancer with no more than four metastases, a controlled primary and no progression during up to twelve months of first-line systemic treatment. All visible metastases had to be amenable to SBRT or surgery. The 2026 report enrolled 129 patients and analysed 125 eligible participants; 79 percent had HR-positive, HER2-negative disease. Ablation was SBRT in 93 percent.\n\nWith median follow-up 29.9 months and 72 progression events, the study did not meet the progression endpoint needed to proceed to phase 3. Its outcome does not establish that ablation is incapable of local control or symptom relief, or answer every breast subtype, later therapy or metastatic setting.",
+  "summary": "Randomised phase 2/3 design in breast cancer with no more than four metastases, a controlled primary and no progression during up to twelve months of first-line systemic treatment. All visible metastases had to be amenable to SBRT or surgery. The 2026 report enrolled 129 patients and analysed 125 eligible participants; 79 percent had HR-positive, HER2-negative disease. Ablation was SBRT in 93 percent.\n\nWith median follow-up of 29.9 months and 72 events (66 progressions and 6 deaths), the study did not meet the progression endpoint needed to proceed to phase 3. Its outcome does not establish that ablation is incapable of local control or symptom relief, or answer every breast subtype, later therapy or metastatic setting.",
   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
   "year": 2026,
   "doi": "10.1200/jco-26-00201",
@@ -1585,10 +1580,11 @@ export const papersSolidTumours: PaperInput[] = [
   "findings": [
     "Median progression-free survival: 23.0 months without ablation versus 19.5 with it; hazard ratio 0.92, 95 percent confidence interval 0.57 to 1.47.",
     "The report gives one-sided p=0.36 and stratified p=0.42 for progression. These are different reported analyses, not a value to silently interchange.",
-    "Overall-survival hazard ratio 1.07, 95 percent confidence interval 0.60 to 1.89; no statistically significant difference was shown.",
+    "At a median follow-up of 57.5 months (4 September 2025 cutoff), the Results report an overall survival hazard ratio of 0.94 (95% CI 0.56 to 1.60) for ablation compared with no ablation. The difference in overall survival was not statistically significant.",
     "No grade 5 toxicity was reported; this does not mean no lower-grade harms occurred."
   ],
   "caveats": [
+    "For overall survival, the abstract reports a hazard ratio of 1.07 (95% CI 0.60 to 1.89). It does not specify the reference group or a separate cutoff. The extended survival plot uses no ablation as the reference.",
     "Most participants had HR-positive, HER2-negative cancer; the result does not independently settle every TNBC subgroup.",
     "The trial did not proceed to phase 3. A planned phase 2/3 label is not evidence that the phase 3 portion was completed.",
     "Exploratory circulating-tumour-cell findings do not establish a validated local-ablation selection rule.",
@@ -1621,7 +1617,7 @@ export const papersSolidTumours: PaperInput[] = [
       "url": "https://clinicaltrials.gov/study/NCT02364557"
     }
   ],
-  "asOf": "2026-11-09",
+  "asOf": "2026-12-16",
   "tags": [
     "education-audit",
     "local-treatment"

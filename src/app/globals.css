@@ -1,34 +1,36 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------------------------------------
-   OnCo design tokens
-   Serious, scientific, warm: a quiet garden. One accent (the pink long used by cancer groups) for meaning:
-   primary actions, active state, focus. Neutrals are warm stone with a breath of sage so the kind and status
-   colours still carry the information. `--garden-*` are wash tints for backgrounds and `--garden-ink` is the
-   stroke colour of the botanical line art (src/components/Garden.tsx); none of them is ever used for text.
-   Contrast (WCAG): light body 15.1:1 on background, muted 5.5:1 (5.1:1 on surface); dark body 14.8:1, muted 8:1.
+   OnCo design tokens: the oncobase reader palette (oncobase packages/wiki-shell/src/theme.css), so the reference
+   and the reader read as one product. Indigo on neutral grays by day, deep navy by night. One accent for meaning:
+   primary actions, active state, focus. Cards are white on a faint gray page, as the reader's panels sit on its
+   sidebar gray. `--garden-*` are quiet slate washes and `--garden-ink` strokes the line art (src/components/Garden.tsx);
+   none of them is ever used for text. src/lib/design-tokens.ts holds the same values for /design/, where every
+   token is shown with its contrast; src/lib/design-tokens.test.ts keeps the two in step.
+   Contrast (WCAG): light body 16.2:1 on background, muted 5.9:1 (5.6:1 on surface), accent 6.0:1;
+   dark body 16.2:1, muted 7.7:1 (6.6:1 on surface), accent 6.4:1.
    ------------------------------------------------------------------------------------------------ */
 :root {
-  --background: #f5f4ee;
-  --foreground: #1b1f1c;
-  --muted: #5b655e;
-  --border: #e0ded4;
-  --border-strong: #c9c6b9;
-  --card: #fcfbf8;
-  --surface: #eeece4;
-  --accent: #c2185b;
-  --accent-solid: #d6336c;
+  --background: #f8f9fa;
+  --foreground: #1a1a2e;
+  --muted: #5b6072;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --card: #ffffff;
+  --surface: #f1f2f6;
+  --accent: #4f46e5;
+  --accent-solid: #4f46e5;
   --accent-fg: #ffffff;
-  --accent-soft: #fce7f0;
-  --ring: #d6336c;
+  --accent-soft: #eef2ff;
+  --ring: #4f46e5;
   --wire-hot: #b45309;
-  --garden-1: #9db59a;
-  --garden-2: #6d8a68;
-  --garden-3: #d9d2bf;
-  --garden-ink: #3f5c3d;
-  --shadow-1: 0 1px 2px rgb(31 40 33 / 0.04), 0 2px 6px -2px rgb(31 40 33 / 0.05);
-  --shadow-2: 0 10px 24px -12px rgb(31 40 33 / 0.16), 0 2px 6px -2px rgb(31 40 33 / 0.06);
-  --shadow-3: 0 20px 44px -20px rgb(31 40 33 / 0.26), 0 4px 12px -4px rgb(31 40 33 / 0.08);
+  --garden-1: #c7cbe6;
+  --garden-2: #9aa0c8;
+  --garden-3: #e4e6f2;
+  --garden-ink: #6b7299;
+  --shadow-1: 0 1px 2px rgb(26 26 46 / 0.04), 0 2px 6px -2px rgb(26 26 46 / 0.05);
+  --shadow-2: 0 10px 24px -12px rgb(26 26 46 / 0.16), 0 2px 6px -2px rgb(26 26 46 / 0.06);
+  --shadow-3: 0 20px 44px -20px rgb(26 26 46 / 0.24), 0 4px 12px -4px rgb(26 26 46 / 0.08);
   --header-h: 3.5rem;
   --sticky-top: var(--header-h);
   /* No saved theme: form controls, scrollbars and the canvas follow the device too. Each data-theme sets its own. */
@@ -50,7 +52,7 @@
   --color-garden-1: var(--garden-1);
   --color-garden-2: var(--garden-2);
   --color-garden-3: var(--garden-3);
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --text-small: 0.8125rem;
   --text-small--line-height: 1.25rem;
@@ -61,26 +63,26 @@
   --shadow-pop: var(--shadow-3);
 }
 
-/* Dark: a night garden. Deep green-grey (never pure black), cards a step lighter, borders visible, pale fronds. */
+/* Dark: the reader's deep navy (never pure black), cards a step lighter, borders visible, a pale indigo accent. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #121816;
-    --foreground: #e6e9e6;
-    --muted: #a6afa9;
-    --border: #2b3431;
-    --border-strong: #3c4642;
-    --card: #1a201e;
-    --surface: #212927;
-    --accent: #f9a8d4;
-    --accent-solid: #db2777;
-    --accent-fg: #ffffff;
-    --accent-soft: #3b1a2b;
-    --ring: #f9a8d4;
+    --background: #0f0f1a;
+    --foreground: #ececf4;
+    --muted: #a0a4b8;
+    --border: #2d2d44;
+    --border-strong: #3d3d5c;
+    --card: #161625;
+    --surface: #1e1e32;
+    --accent: #818cf8;
+    --accent-solid: #818cf8;
+    --accent-fg: #0f0f1a;
+    --accent-soft: #1e1b4b;
+    --ring: #818cf8;
     --wire-hot: #fbbf24;
-    --garden-1: #3d5a45;
-    --garden-2: #5f7f63;
-    --garden-3: #2a3330;
-    --garden-ink: #c3d3bf;
+    --garden-1: #2a2d4a;
+    --garden-2: #3d4170;
+    --garden-3: #1c1c30;
+    --garden-ink: #a5abd6;
     --shadow-1: 0 1px 2px rgb(0 0 0 / 0.35);
     --shadow-2: 0 8px 20px -10px rgb(0 0 0 / 0.6);
     --shadow-3: 0 18px 40px -18px rgb(0 0 0 / 0.7);
@@ -89,18 +91,18 @@
 
 /* Themes (ThemeToggle sets data-theme on <html>; default follows prefers-color-scheme above). */
 [data-theme="light"] {
-  --background: #f5f4ee; --foreground: #1b1f1c; --muted: #5b655e; --border: #e0ded4; --border-strong: #c9c6b9; --card: #fcfbf8; --surface: #eeece4;
-  --accent: #c2185b; --accent-solid: #d6336c; --accent-fg: #ffffff; --accent-soft: #fce7f0; --ring: #d6336c; --wire-hot: #b45309;
-  --garden-1: #9db59a; --garden-2: #6d8a68; --garden-3: #d9d2bf; --garden-ink: #3f5c3d;
-  --shadow-1: 0 1px 2px rgb(31 40 33 / 0.04), 0 2px 6px -2px rgb(31 40 33 / 0.05);
-  --shadow-2: 0 10px 24px -12px rgb(31 40 33 / 0.16), 0 2px 6px -2px rgb(31 40 33 / 0.06);
-  --shadow-3: 0 20px 44px -20px rgb(31 40 33 / 0.26), 0 4px 12px -4px rgb(31 40 33 / 0.08);
+  --background: #f8f9fa; --foreground: #1a1a2e; --muted: #5b6072; --border: #e5e7eb; --border-strong: #d1d5db; --card: #ffffff; --surface: #f1f2f6;
+  --accent: #4f46e5; --accent-solid: #4f46e5; --accent-fg: #ffffff; --accent-soft: #eef2ff; --ring: #4f46e5; --wire-hot: #b45309;
+  --garden-1: #c7cbe6; --garden-2: #9aa0c8; --garden-3: #e4e6f2; --garden-ink: #6b7299;
+  --shadow-1: 0 1px 2px rgb(26 26 46 / 0.04), 0 2px 6px -2px rgb(26 26 46 / 0.05);
+  --shadow-2: 0 10px 24px -12px rgb(26 26 46 / 0.16), 0 2px 6px -2px rgb(26 26 46 / 0.06);
+  --shadow-3: 0 20px 44px -20px rgb(26 26 46 / 0.24), 0 4px 12px -4px rgb(26 26 46 / 0.08);
   color-scheme: light;
 }
 [data-theme="dark"] {
-  --background: #121816; --foreground: #e6e9e6; --muted: #a6afa9; --border: #2b3431; --border-strong: #3c4642; --card: #1a201e; --surface: #212927;
-  --accent: #f9a8d4; --accent-solid: #db2777; --accent-fg: #ffffff; --accent-soft: #3b1a2b; --ring: #f9a8d4; --wire-hot: #fbbf24;
-  --garden-1: #3d5a45; --garden-2: #5f7f63; --garden-3: #2a3330; --garden-ink: #c3d3bf;
+  --background: #0f0f1a; --foreground: #ececf4; --muted: #a0a4b8; --border: #2d2d44; --border-strong: #3d3d5c; --card: #161625; --surface: #1e1e32;
+  --accent: #818cf8; --accent-solid: #818cf8; --accent-fg: #0f0f1a; --accent-soft: #1e1b4b; --ring: #818cf8; --wire-hot: #fbbf24;
+  --garden-1: #2a2d4a; --garden-2: #3d4170; --garden-3: #1c1c30; --garden-ink: #a5abd6;
   --shadow-1: 0 1px 2px rgb(0 0 0 / 0.35);
   --shadow-2: 0 8px 20px -10px rgb(0 0 0 / 0.6);
   --shadow-3: 0 18px 40px -18px rgb(0 0 0 / 0.7);
@@ -162,6 +164,23 @@
 
 /* Rules used by one page live beside that page and are imported by it alone, so they stay out of the stylesheet every
    page carries: timeline, virotherapy, explained, mechanics, graph, prep (appointment sheet) and the engine pages. */
+
+/* ------------------------------------------------------------------------------------------------
+   Rows a long page repeats dozens of times, one short class each in place of the utility list, which the reader
+   downloaded twice per row (markup and hydration payload). `@utility`, not the components layer, so each keeps the
+   place in the cascade its utilities had: over .card and .chip. Do not fold `flex-wrap`, `text-[..px]`, `grid` or
+   `line-clamp-*` into one: the reading preferences and print rules below select on those names.
+   ------------------------------------------------------------------------------------------------ */
+@utility pill-link { @apply inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1 text-sm hover:border-accent hover:bg-accent-soft; }
+@utility count-pill { @apply inline-flex items-center gap-1.5 border bg-card border-border text-sm; }
+@utility see-all { @apply inline-flex items-center gap-1.5 rounded-lg bg-accent-solid px-3.5 py-1.5 text-sm font-medium text-accent-fg hover:opacity-90; }
+@utility lead-link { @apply font-medium underline decoration-dotted decoration-foreground/30 underline-offset-[3px] hover:decoration-foreground; }
+@utility quiet-link { @apply underline decoration-foreground/20 hover:decoration-foreground; }
+@utility source-link { @apply underline break-words; }
+@utility block-title { @apply shrink-0 max-w-full text-lg font-semibold tracking-tight; }
+@utility domain-link { @apply flex h-full items-center gap-2 px-3 py-2.5 hover:shadow-md transition; }
+@utility domain-name { @apply text-sm font-medium leading-snug min-w-0 flex-1; }
+@utility domain-count { @apply text-xs text-muted tabular-nums shrink-0; }
 
 /* ------------------------------------------------------------------------------------------------
    Components. Kept in the components layer so Tailwind utilities on the same element still win.
@@ -303,8 +322,37 @@
   .yr-h { @apply flex flex-wrap items-baseline gap-x-2 gap-y-1; }
   .yr-d { @apply tabular-nums text-xs text-muted w-36 shrink-0; }
   .yr-t { @apply text-[15px] min-w-0; }
+  .yr-t > a { @apply hover:underline; }
   .yr-n { @apply text-sm text-muted mt-0.5 sm:ms-[9.5rem]; }
   .yr-r { @apply flex flex-wrap gap-1 mt-1 sm:ms-[9.5rem]; }
+
+  /* The evidence-standing section on a record page (src/components/ReasoningStandingSection.tsx). A medicine's section
+     repeats a claim's furniture dozens of times, so each part is one short class with the utilities it stood for. .rs-c
+     follows .chip in this layer, so its size and background win over the chip's own, as the utilities did. The
+     section's markup budget is in src/lib/reasoning/entity-views.test.ts. */
+  .rs-c { @apply bg-foreground/5 text-xs; }
+  .rs-dot { @apply h-2 w-2 rounded-full; }
+  .rs-leg { @apply flex items-center gap-1.5; }
+  .rs-leg > span { @apply tabular-nums text-muted; }
+  .rs-sum { @apply cursor-pointer p-3 text-[13px] leading-snug; }
+  .rs-body { @apply space-y-2 border-t border-border p-3 text-xs text-muted; }
+  .rs-ul { @apply list-disc space-y-1 ps-5; }
+  .rs-n { @apply tabular-nums font-normal; }
+  .rs-more { @apply cursor-pointer text-xs text-muted; }
+
+  /* Furniture a cancer hub repeats on every row, one short class each for the reason .rs-* and .yr-* exist: the
+     utilities were a measured share of /cancers/breast-cancer/ against its ceiling in src/data/page-weight.json.
+     Each holds exactly the utilities it replaced, and follows .card and .chip in this layer so it wins over them as
+     the utilities did. .gl* is the guideline chip row (GuidelineChip.tsx), .soc-a a standard-of-care approach line
+     (CancerRecord.tsx), .blk-h a block's title row (record-blocks.tsx), .pr-* a protocol card (ProtocolDetail.tsx). */
+  .gl { @apply flex flex-wrap gap-1.5 items-center max-w-full min-w-0; }
+  .gl-a { @apply hover:opacity-90; }
+  .gl-c { @apply bg-foreground/5 text-muted max-w-full; }
+  .soc-a { @apply text-[15px] text-foreground/85 mt-1; }
+  .blk-h { @apply flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3; }
+  .pr-c { @apply block h-full p-3 hover:shadow-md transition; }
+  .pr-i { @apply h-4 w-4 mt-0.5 shrink-0 text-accent; }
+  .pr-t { @apply block text-sm text-muted mt-1 line-clamp-2; }
 
   /* Header controls share one 40px height and one look. */
   .ctl {
@@ -597,7 +645,7 @@ html[data-text] .text-\[9px\] { font-size: 0.5625rem; }
 html[data-text] .text-\[10px\] { font-size: 0.625rem; }
 html[data-text] .text-\[11px\] { font-size: 0.6875rem; }
 html[data-text] .text-\[12px\] { font-size: 0.75rem; }
-html[data-text] .text-\[13px\] { font-size: 0.8125rem; }
+html[data-text] :is(.text-\[13px\], .rs-sum) { font-size: 0.8125rem; }
 html[data-text] .text-\[15px\] { font-size: 0.9375rem; }
 html[data-text] .text-\[17px\] { font-size: 1.0625rem; }
 /* Reading spacing, relaxed: WCAG 1.4.12 text spacing on running text (letter 0.12em, word 0.16em, 2em after a
@@ -613,8 +661,8 @@ html[data-spacing=relaxed] main :is(p, li, dd, dt, blockquote, figcaption):lang(
    Languages. The layer writes the site language to <html lang>, <html dir> and `data-lang`; TldrText sets `lang`
    on each TL;DR for the language it is actually in. Right-to-left scripts flip direction and alignment; when the
    whole site is Arabic, <html dir="rtl"> flips the chrome too (components use logical utilities: ps-/pe-/ms-/me-,
-   start/end). CJK, Devanagari and Arabic get system font stacks with the glyphs, since Geist has none. On <html>
-   itself Geist stays first so Latin names, codes and numbers keep the site face.
+   start/end). CJK, Devanagari and Arabic get system font stacks with the glyphs. On <html> itself the site face
+   stays first so Latin names, codes and numbers keep it.
    ------------------------------------------------------------------------------------------------ */
 [lang="ar"], [lang="he"], [lang="fa"], [lang="ur"] { direction: rtl; unicode-bidi: isolate; text-align: start; }
 [lang="ar"] { font-family: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", Tahoma, var(--font-sans); line-height: 1.8; }
@@ -623,7 +671,7 @@ html[lang="ja"] { font-family: var(--font-sans), "Hiragino Sans", "Hiragino Kaku
 html[lang="zh"] { font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
 html[lang="hi"] { font-family: var(--font-sans), "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; }
 /* Latin-script identifiers inside an RTL page keep their own direction. */
-html[dir="rtl"] code, html[dir="rtl"] kbd, html[dir="rtl"] .tabular-nums { unicode-bidi: isolate; }
+html[dir="rtl"] code, html[dir="rtl"] kbd, html[dir="rtl"] :is(.tabular-nums, .rs-n) { unicode-bidi: isolate; }
 [lang="ja"] { font-family: var(--font-sans), "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Meiryo", sans-serif; line-height: 1.75; }
 [lang="zh"] { font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; }
 [lang="hi"] { font-family: var(--font-sans), "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; line-height: 1.75; }

@@ -47,6 +47,8 @@ Discussion is separate from change: questions, interpretations and "is anyone wo
 
 ## Adding an object
 
+While the switchover to Convex as source of truth is in progress, records are still edited under `src/data/` as described below; see [docs/convex/CUTOVER.md](docs/convex/CUTOVER.md) for current cutover status and where records are edited.
+
 0. Check the corpus does not already hold it. A paper is its DOI and its PubMed id, a trial is its registry id: if one of those is already on a record, add your links to that record instead of writing a second one. Two records for one thing is the commonest data bug here and `docs/DUPLICATE-RECORDS.md` is the rule, the survey (`npx tsx scripts/dedupe-survey.ts`) and the merge that undoes it.
 1. Pick the kind: `src/data/<kind>.ts` (products live in `drugs.ts`; people under `src/data/people/`; deep cancer material under `src/data/spikes/`).
 2. Scaffold it: `npm run new -- --kind <kind> --name "<name>"` writes `src/data/drafts/<id>.ts`, a schema-valid stub with every required field filled with a `TODO` placeholder and a checklist in the header. Or copy a neighbouring record. Ids are kebab-case and globally unique across all kinds; the scaffolder refuses an id that exists.
@@ -100,6 +102,17 @@ Companies and institutions may propose changes to their own records through "Sug
 ## Code
 
 TypeScript strict, Next.js App Router, static export, Tailwind 4. Keep components small; keep data out of components; keep shared-file edits (schema, layout, `EntityDetail`) separate from data PRs. `npm run typecheck`, `npm run lint`, `npm test`, and `npm run build` must pass; CI runs them on every pull request.
+
+## Larger contributions
+
+Beyond single-record edits and cancer deep dives, four areas have their own workflows and gates:
+
+- **Full-text paper ingestion:** Extracting structured result rows from primary publications, verifying source spans and logging ingestion runs. Start with [docs/INGESTION-WORKFLOW.md](docs/INGESTION-WORKFLOW.md) and the folder guide in [docs/ingestion/README.md](docs/ingestion/README.md).
+- **Argument graph and decision models:** Authoring claims, bindings, cohorts, defeaters and claim-backed decision models under `src/data/reasoning/` and `src/lib/reasoning/`. Read [docs/REASONING.md](docs/REASONING.md) before adding a slice or claim.
+- **Running gates, evals and Modal:** CI runs on GitHub Actions; corpus-loading gates and eval suites are documented in [docs/TESTING.md](docs/TESTING.md) (including the Modal runner and load-sensitive render tests) and [docs/evals/README.md](docs/evals/README.md).
+- **Releases.** Requested product and data changes can ship after the same automated checks. Data-only jobs stay within their assigned paths. Use a proposal for an optional review and preview. See the [release guide](docs/PRODUCT-APPROVAL.md).
+
+For the full map of product, technical and editorial documentation, see [docs/README.md](docs/README.md).
 
 ## Conduct and security
 

@@ -3,7 +3,8 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 /**
  * Benin: the hospital and papers behind /countries/bj/ (wave 14) that the corpus did not hold. The hospital record was
  * written from the Government of Benin's own pages of 2 November 2025 and 25 April 2026, read raw on 16 November 2026;
- * the papers' DOIs were resolved through Europe PMC that day and their figures are taken from the indexed abstracts.
+ * the papers' DOIs were resolved through Europe PMC that day and the original figures came from the abstracts.
+ * Both breast cancer studies were checked against the full papers on 13 December 2026.
  * The ministry, the regulator, the two registries and the two teaching hospitals already exist in
  * src/data/institutions/countries-2026-11-west-central-africa.ts and are linked, not rewritten.
  *
@@ -14,7 +15,7 @@ const asOf = "2026-11-16";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
 type P = Omit<PaperInput, "kind" | "asOf">;
-const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
+const p = (x: P, reviewed = asOf): PaperInput => ({ kind: "paper", asOf: reviewed, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
 
@@ -50,23 +51,48 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-gnangnon-breast-cancer-cotonou-registry-aso-2026", name: "Epidemiology and clinical features of breast cancer in Cotonou, 2014 to 2019: a population-based registry study",
     journal: "Annals of Surgical Oncology", year: 2026, doi: "10.1245/s10434-025-18976-1", pmid: "41521374", authors: "Gnangnon FHR, Parenté A, Allayambaye TE, et al.", paperType: "observational", participants: 277,
-    tldr: "Among 277 women with breast cancer in the Cotonou registry, the mean age at diagnosis was 49.6 years and most were diagnosed at stage III or IV. Overall survival was 57% at one year and 37% at five years.",
-    summary: "A retrospective cohort of women living in Cotonou with breast cancer registered in the population-based registry between 1 January 2014 and 31 December 2019, with overall survival estimated by the Kaplan-Meier method.",
-    findings: ["Crude incidence rose from 16.8 per 100,000 in 2014 to 24.7 in 2019, with a peak of 38.9 in 2018.", "The mean age at diagnosis was 49.6 years (standard deviation 11.9).", "Most patients were diagnosed at stage III or IV, with T4 tumours the most frequent presentation; triple-negative breast cancer was the most prevalent subtype.", "Overall survival was 57% at 1 year and 37% at 5 years."],
-    whatItMeans: "Breast cancer in Cotonou affects relatively young women and is usually found late; the authors call for earlier detection as a public health priority.",
-    caveats: ["The abstract gives no percentages for stage or subtype.", "One city, and diagnoses from 2014 to 2019, before the government reported radiotherapy opening in Benin."],
+    tldr: "Researchers found medical records for 277 of 528 women with breast cancer in the Cotonou registry. At diagnosis, 91 had stage III disease and 65 had stage IV. The records gave no stage for 69 women.",
+    summary: "The registry counted breast cancers diagnosed among women living in Cotonou from 2014 to 2019. The researchers used the records they could trace to describe the women and their care. They checked whether women were still alive through records, phone calls and home visits.",
+    findings: [
+      "The city recorded 16.8 new cases per 100,000 women in 2014 and 24.7 in 2019, with a peak of 38.9 in 2018.",
+      "Among the 277 women whose records were found, the mean age at diagnosis was 49.6 years. The most common tumour category was T4, recorded for 115 women.",
+      "Of 144 women with tumour staining results, 49 had triple-negative breast cancer, the most common subtype in that group. The records gave no subtype for 133 women.",
+      "The researchers estimated that 57% of women were alive at one year and 37% at five years.",
+    ],
+    whatItMeans: "Many women in this study already had advanced breast cancer when they were diagnosed. The authors call for earlier detection in Cotonou.",
+    caveats: [
+      "Women whose records could be found may differ from those whose records were missing. The results describe one city and cannot establish rates for all of Benin.",
+      "Table 3 includes women with missing stage in the total. The text describes the percentages as if they applied only to women with a known stage.",
+      "The study stopped counting follow-up for women whose vital status was unknown. It does not specify when the survival clock began. The reported median of 37 months is hard to reconcile with only 44% alive at three years.",
+    ],
     cancers: ["breast-cancer", "tnbc"], institutions: ["cotonou-cancer-registry"], related: ["paper-egue-cotonou-cancer-incidence-canep-2019", "paper-schantz-oncology-access-benin-bmc-cancer-2025"],
-    links: [doi("10.1245/s10434-025-18976-1", "DOI"), pubmed("41521374")] }),
+    links: [doi("10.1245/s10434-025-18976-1", "DOI"), pubmed("41521374"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13083357/" }] }, "2026-12-13"),
 
-  p({ id: "paper-schantz-oncology-access-benin-bmc-cancer-2025", name: "Barriers and opportunities in access to oncology care in Benin: a qualitative study on breast cancer",
-    journal: "BMC Cancer", year: 2025, doi: "10.1186/s12885-025-14325-3", pmid: "40426065", authors: "Schantz C, Gnangnon FHR, Aboubakar M, et al.", paperType: "observational", participants: 56,
-    tldr: "Interviews with women with breast cancer, the people treating them and associations in Benin found late diagnosis, services centralised in Cotonou and costs that lead to abandoned care. With no radiotherapy in the country at the time, patients who needed it travelled abroad.",
-    summary: "A qualitative study of 56 semi-structured interviews with caregivers treating cancer, women with breast cancer and representatives of associations, with 18 days of participant observation in a chemotherapy department and a palliative care department in Cotonou, analysed with Levesque's framework on access to care.",
-    findings: ["Women met delayed diagnosis, unequal access to information, and beliefs that favour traditional medicine and discourage mastectomy.", "Care was centralised in Cotonou, with too few specialised staff, so patients travelled long distances.", "The lack of radiotherapy at the time meant patients who needed it had to travel abroad.", "High costs of tests and treatment often led to care being abandoned.", "Positive changes included a diploma in gynaecological and breast oncology since 2013, expanding palliative care, and the planned opening of the Calavi International Hospital Centre."],
-    whatItMeans: "Reaching breast cancer care in Benin has depended on where a woman lives and what she can pay; the authors see growing commitment to improve it.",
-    caveats: ["Qualitative: it describes barriers, not how common each one is.", "The abstract gives 56 interviews in total and lists groups of 26, 23 and 2, which sum to 51.", "Written before the government reported radiotherapy opening at Calavi in April 2026."],
+  p({ id: "paper-schantz-oncology-access-benin-bmc-cancer-2025", name: "Barriers and opportunities related to access to oncology care in Benin: a qualitative study on breast cancer",
+    journal: "BMC Cancer", year: 2025, doi: "10.1186/s12885-025-14325-3", pmid: "40426065", authors: "Schantz C, Gnangnon FHR, Aboubakar M, et al.", paperType: "observational", participants: 51,
+    tldr: "Women in Benin described delays in getting a breast cancer diagnosis and the cost of travelling for care. Some went without tests or had to interrupt treatment because they could not pay.",
+    summary: "From December 2022 to April 2024, researchers interviewed 51 people about breast cancer care in Benin. Five health professionals gave a second interview six months later, bringing the total to 56 interviews. The team also spent 18 days observing care in Cotonou, in October and November 2022 and again from February to April 2024.",
+    cohorts: [
+      { name: "Health professionals", role: "study-cohort", n: 26, description: "31 interviews, including five repeat interviews." },
+      { name: "Women with breast cancer", role: "study-cohort", n: 23, description: "A surgeon in Cotonou helped recruit 20 women. The team met three others in oncology wards." },
+      { name: "Association representatives", role: "study-cohort", n: 2, description: "The associations worked on breast cancer and palliative care." },
+    ],
+    findings: [
+      "Women described delays in diagnosis, uneven access to information and fears about mastectomy. Some turned to traditional medicine.",
+      "Most specialist services were in Cotonou. During the study, women who needed radiotherapy had to travel abroad.",
+      "Some women went without tests to identify the type of breast cancer. Others missed chemotherapy visits while they tried to raise the money to continue.",
+      "The authors estimated a minimum of 1,257,000 CFA francs for diagnosis, surgery and chemotherapy. With radiotherapy in Abidjan, travel and accommodation, the estimate rose to 3,982,000 CFA francs.",
+      "The researchers also described growing palliative care services, specialist training in gynaecological and breast oncology and plans for the hospital at Calavi.",
+    ],
+    whatItMeans: "Where women lived and what their families could pay affected which tests and treatments they could get.",
+    caveats: [
+      "The researchers chose people for their experience of cancer care. The interviews cannot tell us how common each barrier was.",
+      "Table 1 counts 51 people and 56 interviews. The counts listed by interviewer add up to 57. The paper does not explain that difference.",
+      "The cost estimates illustrate what care could cost at the time. They come from interviews and observation, and prices can vary by place and date.",
+      "The study took place before the government reported the opening of radiotherapy services at Calavi in April 2026.",
+    ],
     cancers: ["breast-cancer"], institutions: ["chic-abomey-calavi"], related: ["paper-gnangnon-breast-cancer-cotonou-registry-aso-2026"],
-    links: [doi("10.1186/s12885-025-14325-3", "DOI"), pubmed("40426065")] }),
+    links: [doi("10.1186/s12885-025-14325-3", "DOI"), pubmed("40426065"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12107913/" }] }, "2026-12-13"),
 ];
 
 /** Records behind /countries/bj/ (wave 14). */

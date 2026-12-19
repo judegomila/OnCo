@@ -1,4 +1,13 @@
 import { companiesElicitMap } from "./companies-elicit-map";
+import { SubjectArticleSchema, type Paper, type SubjectArticle } from "@/lib/schema";
+import subjectEvidence from "./article-subject-evidence.json";
+import { articleReviewedFindings } from "./article-reviewed-findings";
+import { paperResults } from "./paper-results";
+import { applyProstateReading } from "./prostate-fulltext";
+import { paperAnalysisTiming } from "./paper-analysis-timing";
+import { paperReadings } from "./paper-readings";
+import trialPublicationSources from "./trial-publication-sources.json";
+import paperIndexSnapshot from "./paper-pubmed-index.json";
 import { ucsfBreastTrials } from "./ucsf-breast-trials";
 import { trop2PreclinicalWatch } from "./trop2-preclinical-watch";
 import { trop2EmergingModalities } from "./trop2-emerging-modalities";
@@ -55,6 +64,7 @@ import type { DrugInput, EntityInput, TargetInput } from "@/lib/schema";
 import { withDerivedCrossLinks } from "./cross-links-derived";
 import { applySpikeSupplements, mergeSpikeInto, spikeEntities, unappliedSpikeSupplements, unpatchedSpikeCancers } from "./spikes";
 import { applyMergeSupplements, unappliedMergeSupplements } from "./merged-records";
+import { applyFulltextReview, unappliedFulltextReviews } from "./fulltext-reviews-lung";
 import { failures } from "./failures";
 import { pipelineTrials } from "./pipeline-trials";
 import { groups } from "./groups";
@@ -74,15 +84,134 @@ import { papersRareWave } from "./papers-rare-wave";
 import { papersPancreaticWave } from "./papers-pancreatic-wave";
 import { papersWatch202609 } from "./papers-watch-2026-09";
 import { papersWatch202611, trialsWatch202611 } from "./papers-watch-2026-11";
+import { wave11cPapers } from "./wave11c-papers";
 import { papersLandmark202612 } from "./papers-landmark-2026-12";
+import { papersWave75Pool434, trialWave75Pool434 } from "./papers-wave75-pool434";
+import { papersIngestionPilot202612 } from "./papers-ingestion-pilot-2026-12";
+import { papersWave75Pool433 } from "./papers-wave75-pool433";
+import { papersWave76Pool436 } from "./papers-wave76-pool436";
+import { papersWave76Pool438 } from "./papers-wave76-pool438";
+import { papersWave77Pool439 } from "./papers-wave77-pool439";
+import { papersWave77Pool440, trialsWave77Pool440 } from "./papers-wave77-pool440";
+import { papersWave78Pool443 } from "./papers-wave78-pool443";
+import { papersWave77Pool441 } from "./papers-wave77-pool441";
+import { papersWave78Pool442 } from "./papers-wave78-pool442";
+import { papersWave78Pool444 } from "./papers-wave78-pool444";
+import { papersWave79Pool446 } from "./papers-wave79-pool446";
+import { papersWave79Pool447 } from "./papers-wave79-pool447";
+import { papersWave79Pool445 } from "./papers-wave79-pool445";
+import { papersWave80Pool450 } from "./papers-wave80-pool450-2026-12";
+import { papersWave80Pool451 } from "./papers-wave80-pool451-2026-12";
+import { papersWave82Pool456 } from "./papers-wave82-pool456-2026-12";
+import { papersWave83Pool459 } from "./papers-wave83-pool459-2026-12";
+import { papersWave83Pool460 } from "./papers-wave83-pool460-2026-12";
+import { papersWave80Pool448 } from "./papers-wave80-pool448";
+import { papersWave80Pool449 } from "./papers-wave80-pool449";
+import { papersWave81Pool454 } from "./papers-wave81-pool454";
+import { papers496, trials496 } from "./papers-trials-pool496-2026-12-18";
+import { papers503, falconBreast } from "./papers-trials-pool503-2026-12-18";
+import { papers519, trials519 } from "./papers-calgb-40601-2026-12-18";
+import { papers517, trials517 } from "./papers-trials-pool517-2026-12-18";
+import { papers499, trials499 } from "./papers-trials-pool499-2026-12-18";
+import { checkmate73l, phaseThreeReports493 } from "./papers-trials-pool493-2026-12-18";
+import { papersPool488, trialsPool488 } from "./papers-trials-pool488-2026-12-18";
+import { subgroupTrials, trialSubgroupPapers } from "./papers-trial-subgroups-2026-12-18";
+import { papersPool492, trialsPool492 } from "./papers-trials-pool492-2026-12-18";
+import { trialOutcomePapers, trialOutcomeStudies } from "./papers-morpho-combi-icwip-2026-12-18";
+import { phaseThreeFollowUpPapers, tasukiTrial } from "./papers-phase-three-follow-up-2026-12-18";
+import { papersPool495, trialsPool495 } from "./papers-trials-pool495-2026-12-18";
+import { papersPool480, trialsPool480 } from "./papers-trials-pool480-2026-12-18";
+import { papersPool485, trialsPool485 } from "./papers-trials-pool485-2026-12-18";
+import { papersWave90Pool483, trialsWave90Pool483 } from "./papers-wave90-pool483-2026-12";
+import { papersWave90Pool486, trialsWave90Pool486 } from "./papers-wave90-pool486-2026-12";
+import { papersWave90Pool489, trialsWave90Pool489 } from "./papers-wave90-pool489-2026-12";
+import { papersWave90Pool541, trialsWave90Pool541 } from "./papers-wave90-pool541-2026-12";
+import { papersWave90Pool549, trialsWave90Pool549 } from "./papers-wave90-pool549-2026-12";
+import { papersWave90Pool562, trialsWave90Pool562 } from "./papers-wave90-pool562-2026-12";
+import { papersWave90Pool568, trialsWave90Pool568 } from "./papers-wave90-pool568-2026-12";
+import { papersPembroVaccine202612, trialsPembroVaccine202612 } from "./papers-tnbc-pembro-vaccine-2026-12-19";
+import { papersWave84Pool463 } from "./papers-wave84-pool463-2026-12";
+import { papersPool502, trialsPool502 } from "./papers-pool502-trials-2026-12-18";
+import { papersPool490, rezorTrial } from "./papers-pool490-trials-2026-12-18";
+import { rialtoTrial, papersPool514 } from "./papers-pool514-trials-2026-12-18";
+import { epaHeadNeckTrial, papersPool528 } from "./papers-trials-pool528-2026-12-18";
+import { trialsPool479, papersPool479 } from "./papers-trial-outcomes-2026-12-18";
+import { papersPool487, trialsPool487 } from "./papers-trials-pool487-2026-12-18";
+import { papersWave90Pool482, trialsWave90Pool482 } from "./papers-wave90-pool482-2026-12";
+import { papersPool498, trialsPool498 } from "./papers-trials-pool498-2026-12-18";
+import { papersPool500, trialsPool500 } from "./papers-trials-pool500-2026-12-18";
+import { papersPool501, trialsPool501 } from "./papers-trials-pool501-2026-12-18";
+import { papersPool504, trialsPool504 } from "./papers-trials-pool504-2026-12-18";
+import { papersPool505, trialsPool505 } from "./papers-trials-pool505-2026-12-18";
+import { papersPool494, trialsPool494 } from "./papers-trials-pool494-2026-12-18";
+import { papersPool507, trialsPool507 } from "./papers-pool507-trials-2026-12-18";
+import { papersPool508 } from "./papers-pool508-trials-2026-12-18";
+import { papersPool511, trialsPool511 } from "./papers-pool511-trials-2026-12-18";
+import { papersPool481, trialsPool481 } from "./papers-pool481-trials-2026-12-18";
+import { papersPool509, trialsPool509 } from "./papers-trials-pool509-2026-12-18";
+import { papersPool510, trialsPool510 } from "./papers-trials-pool510-2026-12-18";
+import { papersPool506, trialsPool506 } from "./papers-trials-pool506-2026-12-18";
+import { papersPool512, trialsPool512 } from "./papers-trials-pool512-2026-12-18";
+import { papersPool516, trialsPool516 } from "./papers-trials-pool516-2026-12-18";
+import { papersPool513, trialsPool513 } from "./papers-trials-pool513-2026-12-18";
+import { papersPool515, trialsPool515 } from "./papers-trials-pool515-2026-12-18";
+import { papersPool521, trialsPool521 } from "./papers-trials-pool521-2026-12-18";
+import { papersPool518, trialsPool518 } from "./papers-trials-pool518-2026-12-18";
+import { papersPool520, trialsPool520 } from "./papers-trials-pool520-2026-12-18";
+import { papersPool524, trialsPool524 } from "./papers-trials-pool524-2026-12-18";
+import { papersPool523, trialsPool523 } from "./papers-trials-pool523-2026-12-18";
+import { papersPool531, trialsPool531 } from "./papers-trials-pool531-2026-12-18";
+import { papersPool526, trialsPool526 } from "./papers-trials-pool526-2026-12-18";
+import { papersPool522 } from "./papers-checkmate-649-2026-12-18";
+import { papersPool525, trialsPool525 } from "./papers-trials-pool525-2026-12-18";
+import { papersPool527, trialsPool527 } from "./papers-trials-pool527-2026-12-18";
+import { papersPool529, trialsPool529 } from "./papers-trials-pool529-2026-12-18";
+import { papersPool530, trialsPool530 } from "./papers-trials-pool530-2026-12-18";
+import { papersPool532, trialsPool532 } from "./papers-trials-pool532-2026-12-18";
+import { papersPool534, trialsPool534 } from "./papers-trials-pool534-2026-12-18";
+import { papersPool533, trialsPool533 } from "./papers-trials-pool533-2026-12-18";
+import { papersPool536, trialsPool536 } from "./papers-trials-pool536-2026-12-18";
+import { papersPool535, trialsPool535 } from "./papers-trials-pool535-2026-12-18";
+import { papersPool539, trialsPool539 } from "./papers-trials-pool539-2026-12-19";
+import { papersPool540, trialsPool540 } from "./papers-trials-pool540-2026-12-19";
+import { papersPool537, trialsPool537 } from "./papers-trials-pool537-2026-12-19";
+import { papersPool538, trialsPool538 } from "./papers-trials-pool538-2026-12-19";
+import { papersPool542, trialsPool542 } from "./papers-trials-pool542-2026-12-19";
+import { papersPool543, trialsPool543 } from "./papers-trials-pool543-2026-12-19";
+import { papersPool545, trialsPool545 } from "./papers-trials-pool545-2026-12-19";
+import { papersPool544, trialsPool544 } from "./papers-trials-pool544-2026-12-19";
+import { papersPool546, trialsPool546 } from "./papers-trials-pool546-2026-12-19";
+import { papersPool547, trialsPool547 } from "./papers-trials-pool547-2026-12-19";
+import { papersPool548, trialsPool548 } from "./papers-trials-pool548-2026-12-19";
+import { papersPool551, trialsPool551 } from "./papers-trials-pool551-2026-12-19";
+import { papersPool550, trialsPool550 } from "./papers-trials-pool550-2026-12-19";
+import { papersPool552, trialsPool552 } from "./papers-trials-pool552-2026-12-19";
+import { papersPool554, trialsPool554 } from "./papers-trials-pool554-2026-12-19";
+import { papersPool553, trialsPool553 } from "./papers-trials-pool553-2026-12-19";
+import { papersPool555, trialsPool555 } from "./papers-trials-pool555-2026-12-19";
+import { papersPool556, trialsPool556 } from "./papers-trials-pool556-2026-12-19";
+import { papersPool557, trialsPool557 } from "./papers-trials-pool557-2026-12-19";
+import { papersPool559 } from "./papers-trials-pool559-2026-12-19";
+import { papersPool558, trialsPool558 } from "./papers-trials-pool558-2026-12-19";
+import { papersPool561, trialsPool561 } from "./papers-trials-pool561-2026-12-19";
+import { papersPool560, trialsPool560 } from "./papers-trials-pool560-2026-12-19";
+import { papersPool564, trialsPool564 } from "./papers-trials-pool564-2026-12-19";
+import { papersPool563, trialsPool563 } from "./papers-trials-pool563-2026-12-19";
+import { papersPool565, trialsPool565 } from "./papers-trials-pool565-2026-12-19";
+import { papersPool567, trialsPool567 } from "./papers-trials-pool567-2026-12-19";
+import { papersPool566, trialsPool566 } from "./papers-trials-pool566-2026-12-19";
+import { papersWave82Pool457 } from "./papers-wave82-pool457";
+import { wave11BreastBackfillKeyPapers, wave11BreastBackfillPapers } from "./wave11-breast-backfill-papers";
 import { shasqiTechnologies, shasqiDrugs, shasqiTrials, shasqiPapers } from "./shasqi-depth";
 import { ivermectinDrugs, ivermectinTrials, ivermectinPapers } from "./ivermectin";
+import { sclcPapers } from "./sclc-papers";
 import { papersTrialsWave1 } from "./papers-trials-wave1";
 import { trialKeyPapersWave1 } from "./trial-key-papers-wave1";
 import { papersCitedWave7 } from "./papers-cited-wave7";
 import { citedPaperLinksWave7 } from "./cited-paper-links-wave7";
 import { TRIAL_REGISTRY_OUTCOMES } from "./trial-registry-outcomes";
 import { TRIAL_REGISTRY_STATUS } from "./trial-registry-status";
+import { TRIAL_REGISTRY_ARMS, withRegistryArms } from "./trial-registry-arms";
 import { applyRegistryStatus } from "@/lib/registry-status";
 import { papersPeopleWave6 } from "./papers-people-wave6";
 import { personPapersWave6 } from "./person-papers-wave6";
@@ -588,8 +717,114 @@ const RAW_INPUTS: EntityInput[] = [
   ...radiationPapersWave5,
   ...papersRareWave,
   ...papersPancreaticWave,
-  ...papersWatch202609, ...papersWatch202611, ...trialsWatch202611, ...papersLandmark202612, ...shasqiTechnologies, ...shasqiDrugs, ...shasqiTrials, ...shasqiPapers, ...ivermectinDrugs, ...ivermectinTrials, ...ivermectinPapers,
+  trialWave75Pool434, ...papersWave75Pool434, ...papersWave75Pool433, ...papersWave76Pool436, ...papersWave76Pool438,
+  ...papersWave77Pool439, ...trialsWave77Pool440, ...papersWave77Pool440, ...papersWave77Pool441, ...papersWave78Pool442,
+  ...papersWave78Pool443, ...papersWave78Pool444,
+  ...papersWave79Pool445, ...papersWave79Pool446, ...papersWave79Pool447,
+  ...papersWave80Pool450,
+  ...papersWave80Pool451,
+  ...papersWave82Pool456,
+  ...papersWave83Pool459,
+  ...papersWave83Pool460,
+  ...papersWave80Pool448,
+  ...papersWave80Pool449,
+  ...papersWave81Pool454,
+  ...papers496, ...trials496,
+  ...phaseThreeReports493, checkmate73l,
+  ...papersPool488, ...trialsPool488,
+  ...subgroupTrials, ...trialSubgroupPapers,
+  ...papers503, falconBreast,
+  ...papers517, ...trials517,
+  ...papers519, ...trials519,
+  ...papers499, ...trials499,
+  ...papersPool492, ...trialsPool492,
+  ...trialOutcomePapers, ...trialOutcomeStudies,
+  ...phaseThreeFollowUpPapers, tasukiTrial,
+  ...papersPool480, ...trialsPool480,
+  ...trialsPool485, ...papersPool485,
+  ...trialsWave90Pool483, ...papersWave90Pool483,
+  ...trialsWave90Pool486, ...papersWave90Pool486,
+  ...trialsWave90Pool489, ...papersWave90Pool489,
+  ...trialsWave90Pool541, ...papersWave90Pool541,
+  ...trialsWave90Pool549, ...papersWave90Pool549,
+  ...trialsWave90Pool562, ...papersWave90Pool562,
+  ...trialsWave90Pool568, ...papersWave90Pool568,
+  ...trialsPembroVaccine202612, ...papersPembroVaccine202612,
+  ...papersWave84Pool463,
+  ...papersPool495, ...trialsPool495,
+  ...papersPool487, ...trialsPool487,
+  ...papersWave90Pool482, ...trialsWave90Pool482,
+  ...trialsPool498, ...papersPool498,
+  ...trialsPool500, ...papersPool500,
+  ...trialsPool501, ...papersPool501,
+  ...trialsPool504, ...papersPool504,
+  ...trialsPool505, ...papersPool505,
+  ...trialsPool494, ...papersPool494,
+  ...trialsPool507, ...papersPool507,
+  ...papersPool508,
+  ...trialsPool511, ...papersPool511,
+  ...trialsPool481, ...papersPool481,
+  ...trialsPool509, ...papersPool509,
+  ...trialsPool510, ...papersPool510,
+  ...trialsPool506, ...papersPool506,
+  ...trialsPool512, ...papersPool512,
+  ...trialsPool516, ...papersPool516,
+  ...trialsPool513, ...papersPool513,
+  ...trialsPool515, ...papersPool515,
+  ...trialsPool521, ...papersPool521,
+  ...trialsPool518, ...papersPool518,
+  ...trialsPool520, ...papersPool520,
+  ...trialsPool523, ...papersPool523,
+  ...trialsPool531, ...papersPool531,
+  ...trialsPool526, ...papersPool526,
+  ...trialsPool535, ...papersPool535,
+  ...papersPool522,
+  ...trialsPool524, ...papersPool524,
+  ...trialsPool525, ...papersPool525,
+  ...trialsPool527, ...papersPool527,
+  ...trialsPool529, ...papersPool529,
+  ...trialsPool530, ...papersPool530,
+  ...trialsPool532, ...papersPool532,
+  ...trialsPool534, ...papersPool534,
+  ...trialsPool533, ...papersPool533,
+  ...trialsPool536, ...papersPool536,
+  ...trialsPool539, ...papersPool539,
+  ...trialsPool540, ...papersPool540,
+  ...trialsPool537, ...papersPool537,
+  ...trialsPool538, ...papersPool538,
+  ...trialsPool542, ...papersPool542,
+  ...trialsPool543, ...papersPool543,
+  ...trialsPool545, ...papersPool545,
+  ...trialsPool544, ...papersPool544,
+  ...trialsPool546, ...papersPool546,
+  ...trialsPool547, ...papersPool547,
+  ...trialsPool548, ...papersPool548,
+  ...trialsPool551, ...papersPool551,
+  ...trialsPool550, ...papersPool550,
+  ...trialsPool552, ...papersPool552,
+  ...trialsPool554, ...papersPool554,
+  ...trialsPool553, ...papersPool553,
+  ...trialsPool555, ...papersPool555,
+  ...trialsPool556, ...papersPool556,
+  ...trialsPool557, ...papersPool557,
+  ...papersPool559,
+  ...trialsPool558, ...papersPool558,
+  ...trialsPool561, ...papersPool561,
+  ...trialsPool560, ...papersPool560,
+  ...trialsPool564, ...papersPool564,
+  ...trialsPool563, ...papersPool563,
+  ...trialsPool565, ...papersPool565,
+  ...trialsPool567, ...papersPool567,
+  ...trialsPool566, ...papersPool566,
+  ...papersWave82Pool457,
+  ...trialsPool502, ...papersPool502,
+  rezorTrial, ...papersPool490,
+  rialtoTrial, ...papersPool514,
+  epaHeadNeckTrial, ...papersPool528,
+  ...trialsPool479, ...papersPool479,
+  ...papersWatch202609, ...papersWatch202611, ...trialsWatch202611, ...papersLandmark202612, ...wave11cPapers, ...papersIngestionPilot202612, ...wave11BreastBackfillPapers, ...shasqiTechnologies, ...shasqiDrugs, ...shasqiTrials, ...shasqiPapers, ...ivermectinDrugs, ...ivermectinTrials, ...ivermectinPapers,
   ...papersTrialsWave1,
+  ...sclcPapers,
   ...papersCitedWave7,
   ...papersPeopleWave6,
   ...papersIdeasWave6,
@@ -735,6 +970,18 @@ const RAW_INPUTS: EntityInput[] = [
   ...protocols,
 ];
 
+const articlesBySubject = new Map<string, SubjectArticle[]>();
+for (const { subjects, ...citation } of subjectEvidence) {
+  for (const { id, basis, term } of subjects) {
+    const article = SubjectArticleSchema.parse({ ...citation, basis, term });
+    const existing = articlesBySubject.get(id);
+    if (existing) existing.push(article);
+    else articlesBySubject.set(id, [article]);
+  }
+}
+const publicationSources = new Map(Object.entries(trialPublicationSources));
+const paperIndex = new Map<string, NonNullable<Paper["pubmedIndex"]>>(Object.entries(paperIndexSnapshot));
+
 /** Readout ids by parent target id and by the drugs their current thresholds name (see the biomarker branch in ALL_INPUTS). */
 const ALL_READOUTS = [...biomarkerReadouts, ...biomarkerReadouts2, ...biomarkerReadouts3, ...biomarkerReadouts4];
 const READOUTS_BY_TARGET: Record<string, string[]> = {};
@@ -862,6 +1109,15 @@ function withNewsweekRank<T extends EntityInput>(e: T): T {
   return { ...e, newsweekOncology2026: r.rank, links: links.some((l) => l.url === link.url) ? links : [...links, link] };
 }
 
+// Some registry numbers describe more than one graph record. Only a unique match can
+// identify a graph trial from a publication's ClinicalTrials.gov accession.
+const trialByRegistration = new Map<string, string | null>();
+for (const record of RAW_INPUTS_DEDUPED) {
+  if (record.kind === "trial" && record.nct) {
+    trialByRegistration.set(record.nct, trialByRegistration.has(record.nct) ? null : record.id);
+  }
+}
+
 const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   // Spike supplements (src/data/spikes/index.ts): partial records a cancer deep dive attaches to targets, readouts,
   // drugs and papers other files own; arrays append, scalars fill gaps. Applied before everything else.
@@ -870,11 +1126,16 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   // drugs and papers other files own) come next; arrays append, scalars fill gaps.
   // Merge supplements (src/data/merged-records.ts): what a record retired as a duplicate carried and its survivor did
   // not. Applied on the same terms as a spike supplement, so retiring an id loses no relation.
-  const raw = withNewsweekRank(withCensusFillBacklinks(applyMergeSupplements(applySpikeSupplements(base.kind === "cancer" ? mergeSpikeInto(base) : base))));
+  const withProstateReading = applyProstateReading(base.kind === "cancer" ? mergeSpikeInto(base) : base);
+  const supplemented = applyMergeSupplements(applySpikeSupplements(withProstateReading));
+  // A full-text review can correct claims inherited from a supplement.
+  const raw = withNewsweekRank(withCensusFillBacklinks(applyFulltextReview(supplemented)));
   // Paper pages written for DOIs a record cites in its external links by scripts/fetch-cited-papers.ts (wave 7): the
   // citing record, whatever its kind, gains the paper in `keyPapers`. Applied first so the kind-specific steps below see it.
-  const cited = citedPaperLinksWave7[raw.id];
-  let e: EntityInput = cited ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
+  const cited = [...(citedPaperLinksWave7[raw.id] ?? []), ...(wave11BreastBackfillKeyPapers[raw.id] ?? [])];
+  let e: EntityInput = cited.length ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
+  const subjectArticles = articlesBySubject.get(e.id);
+  if (subjectArticles) e = { ...e, subjectArticles: [...(e.subjectArticles ?? []), ...subjectArticles] };
   const prs = PROTOCOLS_BY_RECORD[e.id];
   if (prs) e = { ...e, related: [...(e.related ?? []), ...prs.filter((id) => !(e.related ?? []).includes(id))] };
   // Patient education links (src/data/patient-education-links-2026-11.ts): NCCN Guidelines for Patients, NCI PDQ patient
@@ -928,9 +1189,54 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   }
   if (e.kind === "drug" && READOUTS_BY_DRUG[e.id]) e = { ...e, related: [...(e.related ?? []), ...READOUTS_BY_DRUG[e.id].filter((id) => !(e.related ?? []).includes(id))] };
   if (e.kind === "cancer" && !e.parent && (cancerParents[e.id] ?? cancerParentsWave2Map[e.id])) return { ...e, parent: cancerParents[e.id] ?? cancerParentsWave2Map[e.id] };
+  if (e.kind === "paper") {
+    const indexed = paperIndex.get(e.id);
+    const doi = e.doi?.trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, "");
+    const sameIdentity = e.pmid ? e.pmid === indexed?.pmid : Boolean(doi && doi === indexed?.doi);
+    const doiConflict = doi && indexed?.doi && doi !== indexed.doi;
+    if (indexed && sameIdentity && !doiConflict) {
+      const trials = new Set(e.trials);
+      for (const registration of indexed.registrations) {
+        const trial = trialByRegistration.get(registration);
+        if (trial) trials.add(trial);
+      }
+      const reviewed = articleReviewedFindings[indexed.pmid];
+      e = {
+        ...e, trials: [...trials], pubmedIndex: indexed,
+        paperType: reviewed?.paperType ?? e.paperType,
+        analysisTiming: e.analysisTiming ?? paperAnalysisTiming[indexed.pmid],
+        findings: [...new Set([...(e.findings ?? []), ...(reviewed?.findings ?? [])])],
+        caveats: [...new Set([...(e.caveats ?? []), ...(reviewed?.caveats ?? [])])],
+      };
+    }
+    // A curated PubMed id, or one the index verified above, keys the article's reviewed results.
+    const resultsPmid = e.pmid ?? e.pubmedIndex?.pmid;
+    if (resultsPmid && paperResults[resultsPmid] && !e.reportedResults) e = { ...e, reportedResults: paperResults[resultsPmid] };
+    // Which version of the text was read, where the record itself does not say.
+    if (resultsPmid && !e.reading && paperReadings[resultsPmid]) e = { ...e, reading: paperReadings[resultsPmid] };
+  }
   if (e.kind === "trial") {
     let t = e;
+    // A curated report identifies both the trial and its registration (I-SPY 2 and 2.2 share an NCT).
+    const publications = publicationSources.get(t.id);
+    if (publications && publications.nct === t.nct) {
+      const links = [...(t.links ?? [])];
+      for (const report of publications.reports) {
+        const url = `https://pubmed.ncbi.nlm.nih.gov/${report.pmid}/`;
+        if (!links.some(link => link.url.replace(/\/$/, "") === url.slice(0, -1)
+          || (report.doi && link.url.toLowerCase().endsWith(report.doi.toLowerCase())))) {
+          links.push({ label: report.title, url });
+        }
+      }
+      t = { ...t, links };
+    }
+    // Arms read from the registry for trials whose record held none a paper's groups could name (./trial-registry-arms.ts).
+    if (TRIAL_REGISTRY_ARMS[t.id]) t = { ...t, arms: withRegistryArms(t.id, t.arms) };
     // Key papers found for trials by scripts/fetch-trial-papers.ts (wave 1), kept in one file rather than edited into every trial file.
+    if (t.id === "idea-collaboration") t = { ...t, keyPapers: [...(t.keyPapers ?? []), ...wave11cPapers.filter(p => p.trials?.includes(t.id)).map(p => p.id)] };
+    if (t.id === "penelope-b" || t.id === "nct05079230") {
+      t = { ...t, keyPapers: [...(t.keyPapers ?? []), ...papersPool513.filter(p => p.trials?.includes(t.id)).map(p => p.id)] };
+    }
     if (trialKeyPapersWave1[t.id]) t = { ...t, keyPapers: [...(t.keyPapers ?? []), ...trialKeyPapersWave1[t.id].filter((id) => !(t.keyPapers ?? []).includes(id))] };
     // Sponsors verified through the ClinicalTrials.gov lead-sponsor field by scripts/fetch-company-drugs.ts (wave 6).
     if (trialCompaniesWave6[t.id]) t = { ...t, companies: [...(t.companies ?? []), ...trialCompaniesWave6[t.id].filter((id) => !(t.companies ?? []).includes(id))] };
@@ -996,6 +1302,8 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   if (unpatched.length) throw new Error(`Spike patches name cancers that do not exist: ${unpatched.join(", ")}`);
   const orphanedMerges = unappliedMergeSupplements();
   if (orphanedMerges.length) throw new Error(`Merge supplements name records that do not exist: ${orphanedMerges.join(", ")}`);
+  const orphanedReviews = unappliedFulltextReviews();
+  if (orphanedReviews.length) throw new Error(`Full-text reviews name records that do not exist: ${orphanedReviews.join(", ")}`);
   const ids = new Set(RECORDS.map((r) => r.id));
   const strayEdu = Object.keys(patientEducationLinks).filter((id) => !ids.has(id));
   if (strayEdu.length) throw new Error(`Patient education links name records that do not exist: ${strayEdu.join(", ")}`);

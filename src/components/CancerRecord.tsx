@@ -49,6 +49,7 @@ import { Bullets } from "./ui";
 import { machineRoutes } from "@/lib/seo";
 import { protocolsFor } from "@/lib/members";
 import { ProtocolList } from "./ProtocolDetail";
+import { hasReasoningStanding, ReasoningStandingSection } from "./ReasoningStandingSection";
 
 /**
  * A cancer record as ten sections (src/lib/record-sections.ts). `cancerTabs` builds the hub page: each section is
@@ -97,7 +98,7 @@ const short = (name: string) => name.replace(/\s*\(.*?\)\s*$/, "");
 export const ROUTING_NOTE = /^Which page is mine/i;
 const routingNotes = (c: Cancer) => c.notes.filter((n) => ROUTING_NOTE.test(n));
 
-const FAMILY_CHIP = "inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1 text-sm hover:border-accent hover:bg-accent-soft";
+const FAMILY_CHIP = "pill-link";
 const FamilyChip = ({ x }: { x: Cancer | Entity }) => <Link href={routeFor(x)} className={FAMILY_CHIP}><CancerIcon cancerId={x.id} className="h-4 w-4 shrink-0" /><span>{x.name}</span></Link>;
 
 /**
@@ -287,7 +288,7 @@ export function CancerSection({ c, id, plan }: { c: Cancer; id: SectionId; plan?
           {c.standardOfCare.map((s, i) => (
             <div key={i} className="card p-4">
               <div className="font-medium">{s.setting}</div>
-              <p className="text-[15px] text-foreground/85 mt-1">{s.approach}</p>
+              <p className="soc-a">{s.approach}</p>
               {s.guideline && <div className="mt-2"><GuidelineChip g={s.guideline} /></div>}
               <SocRefs ids={s.refs} />
             </div>
@@ -316,6 +317,8 @@ export function CancerSection({ c, id, plan }: { c: Cancer; id: SectionId; plan?
           ))}
         </ol>
       </Block>}
+      {/* On the section's own page, the whole evidence-standing section: the hub prints its summary and links here (EntityDetail.tsx). */}
+      {p.placement === "page" && hasReasoningStanding(c) && <ReasoningStandingSection e={c} mode="full" />}
     </>); }
 
     case "science": { const targets = forMe.get("target") ?? []; const pathways = forMe.get("pathway") ?? []; const m = modelsFor(c.id); return (<>
@@ -399,12 +402,12 @@ export function SectionCard({ c, plan }: { c: Cancer; plan: SectionPlan }) {
       <p className="text-[15px] leading-relaxed max-w-3xl">{plan.def.purpose}</p>
       {plan.counts.length > 0 && (
         <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="What this section holds">
-          {plan.counts.map((x) => <li key={x.label} className="chip border bg-card border-border text-sm inline-flex items-center gap-1.5"><SectionGlyph name={plan.def.glyph} className="h-3.5 w-3.5 text-muted" /><span className="font-medium tabular-nums">{x.n.toLocaleString("en-GB")}</span><span className="text-muted">{x.label}</span></li>)}
+          {plan.counts.map((x) => <li key={x.label} className="chip count-pill"><SectionGlyph name={plan.def.glyph} className="h-3.5 w-3.5 text-muted" /><span className="font-medium tabular-nums">{x.n.toLocaleString("en-GB")}</span><span className="text-muted">{x.label}</span></li>)}
         </ul>
       )}
       {items.length > 0 && <div className="mt-3"><ChipList items={items} /></div>}
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <Link href={plan.route} className="inline-flex items-center gap-1.5 rounded-lg bg-accent-solid px-3.5 py-1.5 text-sm font-medium text-accent-fg hover:opacity-90" data-see-all={plan.def.id}><SectionGlyph name={plan.def.glyph} className="h-4 w-4" />See all: {plan.def.title} →</Link>
+        <Link href={plan.route} className="see-all" data-see-all={plan.def.id}><SectionGlyph name={plan.def.glyph} className="h-4 w-4" />See all: {plan.def.title} →</Link>
         {plan.pages.map((pg) => <Link key={pg.slug} href={pg.route} className="chip border bg-card border-border text-sm hover:bg-foreground/5">{pg.title} →</Link>)}
       </div>
     </div>

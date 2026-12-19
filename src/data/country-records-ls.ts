@@ -10,8 +10,8 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * minister's visit (June 2026), The Reporter (27 March 2026), Newsday (4 September 2023), WHO's Country Planning Cycle
  * Database, WHO's list of regulators at maturity level 3 and 4 (August 2026) and the African Union's list of
  * ratifications of the African Medicines Agency treaty (19 September 2023). DOIs were resolved through Europe PMC, or
- * through Crossref for the South African Journal of Oncology paper, and the figures in `findings` are from the indexed
- * abstracts.
+ * through Crossref for the South African Journal of Oncology paper, and the original findings were from the indexed
+ * abstracts. The HPV vaccination survey was checked against PMC13034293 and its supplementary Table S1.
  *
  * Inbound links: the papers link one another and the regulator through `related`. The existing records
  * `lesotho-ministry-of-health` and `senkatana-oncology-clinic` should gain links to these (see the wave report).
@@ -72,58 +72,75 @@ const papers: PaperInput[] = [
 
   p({ id: P_TCM, name: "Use of traditional and complementary medicine by cancer patients at the Senkatana oncology clinic, Lesotho",
     journal: "BMC Complementary Medicine and Therapies", year: 2024, doi: "10.1186/s12906-024-04388-3", pmid: "38561693", authors: "Sooro MA, Thoahlane TS, Ramathebane MV, Mputsoe KA.", paperType: "observational", participants: 50,
-    tldr: "All 50 cancer patients interviewed at Lesotho's oncology clinic in 2023 said they used traditional or complementary medicine, nearly all of them alongside their hospital treatment and without telling their oncologist.",
+    tldr: "All 50 people interviewed at a cancer clinic in Lesotho said they used traditional or complementary medicine. Of those, 47 used it alongside conventional treatment and 48 said they had not told their care team.",
     summary: "Published as \"A preliminary, quantitative study on the use of traditional and complementary medicine by cancer patients seen at the Senkatana oncology clinic, Maseru, Lesotho\". A cross-sectional study in May and June 2023 using structured interviews, by the Department of Pharmacy of the National University of Lesotho with the Senkatana Oncology Clinic. Patients were aged 14 to 82; the commonest cancer among the men was prostate cancer and among the women cervical cancer.",
     findings: [
       "All 50 patients interviewed (24 women and 26 men) reported using traditional or complementary medicine.",
       "66% said they wanted to try everything that could help, and 94% used complementary medicine during the same period as conventional treatment.",
-      "Patients said they did not tell their oncologist, because they had been advised not to use other medicines besides those given at the clinic.",
+      "Some said they kept this use private because the clinic had advised them against taking other medicines. The paper does not say how many people answered the question about reasons for keeping it private.",
+      "Of the 50 people interviewed, 27 were satisfied with the remedies and 47 reported no adverse effects. The authors reported that neither age nor gender predicted satisfaction.",
     ],
-    whatItMeans: "In this small sample every patient was using other remedies alongside clinic treatment, and the clinic was not told. The authors note that when use is not disclosed, the effects of these medicines on patients cannot be ascertained.",
-    caveats: ["A preliminary study of 50 patients at one clinic.", "It records use, not whether any remedy helped or harmed."],
+    whatItMeans: "Most people interviewed used other remedies during cancer treatment. The interviews cannot establish whether those remedies were safe or helped treat cancer.",
+    caveats: ["The researchers interviewed 50 of a planned 80 people at one clinic. They chose people who were available to speak with them.", "The paper gives no numerical estimates for the analysis of age, gender and satisfaction."],
     institutions: ["senkatana-oncology-clinic"], related: [P_BARRIERS, "lesotho-medicines-regulatory-authority"],
     links: [doi("10.1186/s12906-024-04388-3", "BMC Complement Med Ther 2024"), pubmed("38561693")] }),
 
   p({ id: P_HPV, name: "HPV vaccination coverage and dropout between doses in Lesotho, 2024 national survey",
     journal: "BMJ Public Health", year: 2026, doi: "10.1136/bmjph-2025-003889", pmid: "41919196", authors: "Zbelo M, Chakauya JM, Maepe SA, et al.", paperType: "observational", participants: 279,
-    tldr: "A national survey in Lesotho in 2024 found that 85% of eligible girls had received a first dose of the HPV vaccine, which protects against cervical cancer, and 52.9% a second dose. Girls out of school were less likely to complete.",
-    summary: "Published as \"Beyond campaigns: a national mixed-methods study on advancing routine HPV vaccination in Lesotho\". A nationally representative survey in 2024 visited 5,111 households and identified 279 eligible girls aged 9 to 17, with 15 key informant interviews in Butha-Buthe and Quthing. The authors are from WHO's office in Lesotho, the Ministry of Health and partners. Lesotho had delivered the vaccine through school-based campaigns.",
-    findings: [
-      "First-dose coverage was 85% and second-dose coverage 52.9%, a dropout of 32%.",
-      "Girls in school had higher completion than girls out of school; caregiver education and trust in health workers predicted uptake.",
-      "43% of vaccinated girls could show a vaccination card.",
+    tldr: "In Lesotho’s 2024 survey, an estimated 85% of girls aged 9 to 17 had received a first dose of the HPV vaccine and 52.9% a second. Second-dose coverage was 65% among girls in school and 40.8% among girls out of school.",
+    summary: "In “Beyond campaigns: a national mixed-methods study on advancing routine HPV vaccination in Lesotho”, researchers visited 5,111 households from February to April 2024. They checked vaccination records at home when available and otherwise asked caregivers to recall the doses. They weighted coverage estimates to reflect the national population. In Butha-Buthe and Quthing they also interviewed girls, caregivers and people who helped deliver the programme.",
+    sampleFlow: [
+      { stage: "Households visited", n: 5111 },
+      { stage: "Households that completed the interview", n: 4884 },
+      { stage: "Eligible girls included in the survey", n: 279 },
     ],
-    whatItMeans: "Acceptance of the vaccine is high, and the gap is in reaching girls who are not in school and in record keeping. The authors suggest moving to routine delivery in primary care and the single-dose schedule WHO recommends.",
-    caveats: ["279 eligible girls; 43% of vaccinated girls could show a card, and the abstract does not say how vaccination was confirmed for the rest.", "These survey figures differ from WHO's administrative coverage figures for the same years."],
+    cohorts: [
+      { name: "Girls aged 9 to 17 in the national survey", role: "study-cohort", n: 279, period: "February to April 2024", composition: "84.7% attended school and 15.3% were out of school. 61.1% lived in rural areas. Caregivers of 44.8% had at least a secondary education." },
+      { name: "Interviews in Butha-Buthe and Quthing", role: "study-cohort", n: 15, subgroups: [
+        { label: "Girls attending school", n: 3 }, { label: "Girls out of school", n: 2 },
+        { label: "Caregivers", n: 5 }, { label: "Service providers", n: 5 },
+      ] },
+    ],
+    findings: [
+      "First-dose coverage was 86.5% among girls in school and 71.8% among those out of school. For the second dose, the 95% confidence intervals were 60.4% to 69.6% in school and 32.1% to 47.9% out of school.",
+      "Second-dose coverage ranged from 45% in Quthing to 68% in Butha-Buthe. It was lower in rural areas than in towns.",
+      "Girls whose caregivers had at least a secondary education had higher odds of receiving a second dose (adjusted odds ratio 1.9, 95% confidence interval 1.5 to 2.4). Trust in health workers and awareness of the vaccine were linked to receiving a first dose.",
+      "The abstract reports that 43% of vaccinated girls could show a vaccination card. Families described missing information about when to return for another dose.",
+    ],
+    whatItMeans: "The survey found a gap in vaccination by school attendance. Delivering vaccines in schools can leave girls who are out of school harder to reach. The survey cannot establish why an individual girl missed a dose.",
+    caveats: [
+      "The authors report about 32% dropout. They do not give the counts behind that estimate, so it is unclear what share of girls who started the series missed the second dose.",
+      "Caregivers may have misremembered doses. The survey included fewer eligible girls than planned. The text gives percentages by school attendance and district without group sizes. These estimates include earlier campaigns and differ from administrative coverage figures.",
+    ],
     institutions: ["lesotho-ministry-of-health", "who"], cancers: ["cervical"], related: [P_DHS],
     links: [doi("10.1136/bmjph-2025-003889", "BMJ Public Health 2026"), pubmed("41919196")] }),
 
   p({ id: P_DHS, name: "Cervical cancer screening uptake in Lesotho in the 2024 Demographic and Health Survey",
     journal: "BMC Public Health", year: 2025, doi: "10.1186/s12889-025-23593-4", pmid: "40615793", authors: "Wassie M, Zegeye AF, Zeleke GA, et al.", paperType: "observational", participants: 3250,
-    tldr: "In Lesotho's 2024 national health survey, 38.9% of 3,250 women of reproductive age had been screened for cervical cancer. Screening was more common in women aged 20 and over, with schooling and with more exposure to media.",
-    summary: "Published as \"Determinants of cervical cancer screening uptake in Lesotho: evidence from 2024 Demographic and Health Survey data\". A secondary analysis of the 2024 Lesotho Demographic and Health Survey using a multilevel logistic regression model, by authors at the University of Gondar in Ethiopia.",
+    tldr: "In Lesotho's 2024 health survey, an estimated 38.9% of women in the analysis said a health worker had screened them for cervical cancer at least once. Nearly half the women surveyed had no screening information.",
+    summary: "Published as \"Determinants of cervical cancer screening uptake in Lesotho: evidence from 2024 Demographic and Health Survey data\". The researchers used the 2024 Lesotho Demographic and Health Survey. Of 6,398 women surveyed, 3,116 had no information on screening. The authors report excluding a further 32 of the 3,282 with answers when weighting the sample by survey area. The final analysis included 3,250 women.",
     findings: [
-      "38.90% of the 3,250 women had been screened (95% CI 37.20 to 40.60).",
-      "Women aged 20 to 49 had higher odds of screening than those aged 15 to 19, and women with primary or secondary education higher odds than women with no formal education.",
-      "Women in communities with high media exposure were more likely to be screened (adjusted odds ratio 1.56, 95% CI 1.05 to 2.33).",
+      "The estimate for ever having been screened was 38.90% (95% confidence interval 37.20% to 40.60%). This estimate does not show how recently women were screened.",
+      "After accounting for individual and community factors, each age group from 20 to 49 had higher odds of reporting screening than women aged 15 to 19. Women with primary or secondary schooling also had higher odds than women with no formal education, though the estimates were imprecise.",
+      "Women in communities with high media exposure had higher odds of reporting screening than those in communities with low exposure (adjusted odds ratio 1.56, 95% confidence interval 1.05 to 2.32 in Table 2). The interval for individual media exposure included no difference.",
     ],
-    whatItMeans: "About four in ten women of reproductive age in Lesotho report having been screened, in the country where cervical cancer is estimated to be the commonest cancer.",
-    caveats: ["Self-reported screening in a household survey.", "The education estimates have very wide confidence intervals."],
+    whatItMeans: "About four in ten women in the analysis reported screening at some point in their lives. The survey cannot tell us whether media exposure led to screening.",
+    caveats: ["Women without screening information may have had different experiences. Table 1 gives weighted group sizes. The counts answering yes and no do not add up to those sizes, so dividing one by the other would give misleading rates.", "The text gives 2.33 as the upper confidence limit for community media exposure. Table 2 gives 2.32. The text and table also differ slightly on the education estimates."],
     institutions: ["lesotho-ministry-of-health"], cancers: ["cervical"], related: [P_HPV, P_COST],
     links: [doi("10.1186/s12889-025-23593-4", "BMC Public Health 2025"), pubmed("40615793")] }),
 
   p({ id: P_COST, name: "What cervical cancer screening costs patients at the Senkatana centre, Lesotho",
     journal: "Frontiers in Public Health", year: 2026, doi: "10.3389/fpubh.2026.1888325", pmid: "42952594", authors: "Sefuthi T, Van Schalkwyk C, Nkonki L.", paperType: "observational", participants: 100,
-    tldr: "A 2025 survey of 100 women screened for cervical cancer in Maseru found the average visit cost the patient about 21 international dollars, almost all of it in indirect costs and lost productivity, and that results took a month on average.",
-    summary: "Published as \"A patient costing analysis of Lesotho's cervical cancer screening program\". Women using screening services at the Senkatana Cervical Cancer Center of Excellence between January and November 2025 were asked about direct, indirect and productivity costs to themselves and their caregivers. Costs were converted to international dollars using 2024 purchasing power parity. The authors are at Stellenbosch University.",
+    tldr: "At a centre in Maseru, a visit for cervical screening or treatment of precancer cost women about 21 international dollars on average, including the value of time lost. Of 97 women screened, 88 were asked to come back for results.",
+    summary: "Published as \"A patient costing analysis of Lesotho's cervical cancer screening program\". Between January and November 2025, researchers interviewed 100 women visiting the Senkatana Cervical Cancer Center of Excellence for the first time. They counted costs to women and their caregivers and converted local currency to international dollars using 2024 purchasing power. Of the 100 women, 97 had screening and 3 had loop excision to treat precancer found at earlier screening.",
     findings: [
-      "46% were screened with a Pap smear, 44% with HPV DNA testing and 9% with visual inspection with acetic acid; 3% received loop excision treatment.",
-      "91% had to return to collect results, with a mean turnaround of 32.4 days.",
-      "Mean total cost per patient per visit was $21.4 (95% CI 17.42 to 25.98): indirect costs 52%, productivity costs 44%, direct medical costs 4%.",
-      "Across screening and treatment the estimated cost was $62.3 for the Pap smear route, $61.7 for HPV testing and $41.2 for visual inspection, about 17%, 17% and 11% of average monthly income.",
+      "Of the 97 women screened, 46.4% had a Pap smear, 44.3% had an HPV DNA test and 9.3% had visual inspection with acetic acid. All 9 women who had visual inspection received results that day.",
+      "The estimated wait for results averaged 32.4 days across screening tests, 33.8 days for HPV testing and 37.5 days for a Pap smear. Staff gave provisional return dates. The researchers did not track when women actually collected their results.",
+      "The mean cost per visit was 21.4 international dollars (95% confidence interval 17.42 to 25.98). Transport and other indirect costs accounted for 52%, time and lost income for 44%, and medical costs for 4%. About 35% reported losing income.",
+      "For women who would need treatment, the authors projected costs of 62.3 international dollars for the Pap smear route, 61.7 for HPV testing and 41.2 for visual inspection. These were about 17%, 17% and 11% of an average monthly wage, respectively.",
     ],
-    whatItMeans: "Medical fees were a small part of what screening cost these women (4%); the rest was indirect costs and lost productivity, and nine in ten had to make a second trip for results. The authors argue that patient costs belong in screening policy and economic evaluations.",
-    caveats: ["100 women at one centre in the capital.", "Costs for the full screening-to-treatment route are extrapolated; 3% of the women had treatment.", "The abstract names the Senkatana Cervical Cancer Center of Excellence. It is linked here to the Senkatana Oncology Clinic record because both are at Senkatana in Maseru; OnCo has not confirmed that they are one unit."],
+    whatItMeans: "The centre charged no fee for screening or treatment of precancer. Travel and time away from work still cost women money. Some paid a private laboratory to process Pap smears faster.",
+    caveats: ["The survey missed women who could not get to the centre. Some women had trouble recalling how long they spent there.", "The projections assume three visits for Pap or HPV testing through treatment and two for visual inspection through treatment. The study measured costs at a single visit.", "The centre is linked to the Senkatana Oncology Clinic record because both are at Senkatana in Maseru. OnCo has not confirmed that they are one unit."],
     institutions: ["senkatana-oncology-clinic"], cancers: ["cervical"], related: [P_DHS, P_BARRIERS],
     links: [doi("10.3389/fpubh.2026.1888325", "Front Public Health 2026"), pubmed("42952594")] }),
 ];

@@ -1,0 +1,1057 @@
+# Cost curves and the billing gap, 18 December 2026 (cycle 2)
+
+The second cycle of the standing review in [continual improvement](../CONTINUAL-IMPROVEMENT.md). It adds one tracked,
+repeatable set of curves for what building OnCo costs, backfilled from 11 December, and settles the question cycle 1
+left open: why the traced Modal estimate ran at about half of billing. All days are UTC. Dollar figures are the
+runner's estimates unless marked billed.
+
+```sh
+bun run scripts/ops-trends.ts --write    # or npm run ops:trends -- --write
+bun run scripts/ops-trends.ts --check
+```
+
+The series is [`docs/ops/trends/series.json`](../trends/series.json) and the chart is
+[`docs/ops/trends/curves.svg`](../trends/curves.svg). How both are computed is under
+[cost curves](../CONTINUAL-IMPROVEMENT.md#cost-curves).
+
+![Modal dollars, billed over traced, resource use, failed share, gate wall time and tokens per verified result](../trends/curves.svg)
+
+## The billing gap was mostly the calendar
+
+Cycle 1 grouped traces by their directory names. Those names are in the laptop's local time, eight hours behind UTC,
+and Modal bills by UTC day. Regrouped by the UTC time each job's command started, the traces cover every billed day:
+
+| UTC day | Billed (`onco-gates`) | Traced, by directory name | Traced, by UTC start | Billed over traced, interrupted runs included |
+| --- | ---: | ---: | ---: | ---: |
+| 11 Dec | $19.16 | $86.74 | $18.93 | 1.01 |
+| 12 Dec | $186.83 | $185.57 | $154.36 | 1.16 |
+| 13 Dec | $187.91 | $133.46 | $161.74 | 1.14 |
+| 14 Dec | $75.84 | none | $70.74 | 1.05 |
+| 15 Dec | $0.00 | $4.23 | none | — |
+| 16 Dec | $8.87 | $4.50 | $8.49 | 1.04 |
+| 17 Dec | $9.03 | $5.52 | $5.60 | 1.34 |
+
+- **14 December was traced.** Its $75.84 matches $70.74 of jobs whose directories are dated 13 December. Nothing
+  ran on Modal on 15 December UTC. Billing has no rows for that day, and the directories dated 15 December all
+  started between 03:00 and 08:00 UTC on the 16th.
+- **16 December matches billing.** Hour by hour from 03:00 to 15:00 UTC, billed over traced runs 0.98 to 1.18.
+- **17 December's gap is real, and it has two causes.** The hourly report (`modal billing report -r h`) puts it in
+  two hours. At 16:00 UTC $1.23 was billed against $1.02 traced. At 22:00 UTC $7.08 was billed against $3.89
+  traced. The other three hours of 17 December matched to within 15%, and 23:00 matched to the cent ($0.454
+  billed, $0.455 traced).
+
+### Cause 1: runs whose process died left sandboxes the trace cannot price
+
+Three runs on 17 December lost their process before writing a summary: 23 sandboxes. The script prices each at its
+request, from creation to the last event its trace recorded, as a floor of $1.10. The ceiling, to the reap or the
+sandbox's own timeout, is $1.65.
+
+- The PR 571 baseline run that started at 22:25 UTC died at about 22:34 with five vitest shards still running. The
+  next run reaped them at 22:35:33.
+- A Wave 76 verifier run left lint and typecheck sandboxes at 16:47. It was reaped only at 22:14, when another run
+  started, yet billing for 17:00 to 21:59 UTC is $0.00, so those sandboxes stopped within the 16:00 hour. A reap
+  time is therefore an upper bound, not a floor.
+
+### Cause 2: the estimate cannot see a vitest shard's workers
+
+The runner reads CPU time and peak memory from `/usr/bin/time`. To test what that misses, one 4-core, 12 GiB shard
+with 8 workers ran 28 named test files on Modal with a 1-second sampler of the sandbox's `/proc/stat` and of the
+summed RSS of every process. Run `20261217-174545-…-b1c0`, estimated $0.113:
+
+| | From `/usr/bin/time` | From the sandbox, each second |
+| --- | --- | --- |
+| CPU | 2,125 core-seconds, 5.95 cores on average | 2,124 core-seconds. 56% of seconds above the 4-core request, peak 14.3 cores |
+| Memory | 6.9 GiB peak (the largest single process) | 27.6 GiB on average, peak 43.4 GiB. 88% of seconds above the 12 GiB request |
+
+Modal bills each second at the larger of request and use. Priced that way, the shard cost $0.161, 1.43 times its
+estimate: CPU 1.12 times and memory 2.36 times. Summed RSS counts pages shared between workers more than once, so
+the memory figure is an upper bound. This was one run of medium-length files, so the ratio is an estimate for
+8-worker shards, not a constant.
+
+On 17 December the 24 traced 4-core vitest shards were estimated at $3.84. At 1.43 times they add about $1.65.
+With the interrupted sandboxes, that brings the traced total to between $8.38 and $8.93, against $9.03 billed. On
+16 December vitest ran only as 162 single-core named-file jobs, and the day matched billing. On 12 and 13 December,
+with the old 8-core and 32 GiB defaults, the ratio was 1.14 to 1.16.
+
+**What this means for the dashboard.** Modal dollars after 15 December are accurate for single-process gates. Days
+with 8-worker vitest shards are under-counted by up to about 40% of those shards' cost. The series carries
+`billedOverAccounted` for every day so the loop can see it. Not yet changed: the runner could sample the sandbox
+instead of the process tree. That is backlog item 3.
+
+## The curves, 11 to 17 December
+
+From `bun run scripts/ops-trends.ts --write` at commit `efca30633`. Interrupted dollars are the floor. Tokens per
+verified result count only runs that recorded verification.
+
+| UTC day | Billed $ | Traced $ | Interrupted $ | Billed ÷ accounted | Jobs | Failed $ | CPU used | Memory used | Jobs >90% memory | Typecheck p90 s | Uncached tokens per verified | Output tokens per verified | Failed commands % |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-11 | 19.16 | 18.93 | 0 | 1.01 | 414 | 5.34 | 40% | 16% | 0% | 135 | — | — | — |
+| 2026-12-12 | 186.83 | 154.36 | 6.58 | 1.16 | 3136 | 40.68 | 30% | 15% | 0% | 145 | — | — | — |
+| 2026-12-13 | 187.91 | 161.74 | 3.08 | 1.14 | 4862 | 39.78 | 17% | 16% | 0% | 194 | 1223 | 231 | 6 |
+| 2026-12-14 | 75.84 | 70.74 | 1.5 | 1.05 | 1526 | 16.69 | 20% | 17% | 0% | 238 | 759 | 165 | 4.7 |
+| 2026-12-16 | 8.87 | 8.49 | 0.03 | 1.04 | 707 | 0.64 | 131% | 149% | 45% | 246 | 1911 | 658 | 0.3 |
+| 2026-12-17 | 9.03 | 5.6 | 1.1 | 1.34 | 109 | 4.51 | 104% | 100% | 36% | 238 | — | — | 1.7 |
+
+- Used above 100% of requested is the runner's design since 15 December: requests are billing floors and a job
+  bursts above them. Before then, jobs used 15 to 40% of what they reserved.
+- No GPU resource appears in billing for `onco-gates` on any day, and the traces record no GPU time. The series
+  keeps GPU dollars at 0 from billing and GPU-seconds null.
+- Per wave (pool gates only; engineering branches named "wave" are a different series and are left out):
+
+| Wave | Pools | Modal $ | Failed $ | Critical path, min | Modal span, min | Assign to merge, min | Verified | Uncached per verified | Output per verified | Agent min per pool |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| w68 | 2 | 0.076 | 0 | 3.7 | 4.6 | 14.9 | 218 | 1855 | 549 | 11.5 |
+| w69 | 2 | 0.091 | 0 | 4.3 | 5 | 16.1 | 337 | 1094 | 331 | 12.3 |
+| w70 | 2 | 0.074 | 0 | 4.5 | 5.1 | 18.3 | 396 | 1004 | 415 | 14.2 |
+| w71 | 2 | 0.084 | 0 | 3.5 | 3.7 | 17.7 | 312 | 1291 | 490 | 14.1 |
+| w72 | 2 | 0.126 | 0.011 | 7.7 | 8.2 | 24.5 | 232 | 2052 | 864 | 18.4 |
+| w73 | 2 | 0.079 | 0 | 4 | 10 | 20.2 | 235 | 1640 | 585 | 13.5 |
+| w74 | 2 | 0.159 | 0.041 | 7.6 | 9.2 | 24.9 | 274 | 2057 | 746 | 21 |
+| w75 | 3 | 0.184 | 0.076 | 7.4 | 10.8 | 22.4 | — | — | — | 17.9 |
+| w76 | 3 | 0.168 | 0.002 | 7 | 8 | 23.6 | — | — | — | 17.9 |
+| w77 | 3 | 0.188 | 0.07 | 3.5 | 13.1 | 333.7 | — | — | — | 18 |
+
+Waves 75 to 77 come from ledger events rebuilt on 18 December (`9f34738d1`): their tokens and minutes count, and
+they claim no verified results. Wave 77's assignment to merge includes three first attempts lost to the
+17 December kernel panics. The critical path is the slowest pool's Modal time with its runs laid end to end.
+Agent assignment to merge took 15 to 25 minutes a wave, against 4 to 8 minutes of Modal on the critical path, so wall time is spent mostly in the
+agents, not the gates.
+
+## Top five opportunities
+
+Over the trailing three UTC days (15 to 17 December), scaled to a week, ranked by the share of the resource saved
+(Modal dollars, job hours or uncached input tokens).
+
+| # | Opportunity | Saving a week | Share | Evidence |
+| --- | --- | ---: | ---: | --- |
+| 1 | Stop paying for failed jobs | $12.03 | 28.8% of dollars | 77 of 816 jobs exited non-zero, costing $5.15 estimated, $4.18 of it vitest. An upper bound, as it assumes each failure reproduced a known baseline. $3.32 of it is the 15 failed shards of the two full 8-shard runs on 17 December, which the runner has refused since the owner's decision of 18 December |
+| 2 | Close sandboxes when a run is interrupted | $2.64 | 6.3% of dollars | 27 sandboxes in interrupted runs billed at least $1.13. A dead run is reaped only when another run starts on the same machine |
+| 3 | Speed up the five slowest test files | 4.0 job hours | 5.3% of hours | `src/app/nested-anchors.test.ts` (median 1,064 s), `src/lib/reasoning/eval-v4-bias.test.ts` (525 s), `src/app/a11y.test.ts` (278 s), `src/lib/record-sections.test.ts` (256 s) and `src/lib/reasoning/api-export.test.ts` (186 s) |
+| 4 | Route pools to the setting with fewer uncached tokens per verified result | 879,802 uncached tokens | 2.7% of uncached tokens | Gemini 4 Neon 1,848 per result over 51 runs, against Claude Sonnet 5.5 7,561 over 5 runs. Pools differ, so measure on matched pools first |
+| 5 | Lower the audit memory request | $0.07 | 0.2% of dollars | 94 audit jobs request 4 GiB and peak at 1.7 GiB at the 95th percentile, so 3 GiB keeps a fifth in reserve |
+
+Below the top five: the lineage memory request ($0.04 a week). Not found at all: CPU requests (no gate kind used under 75% of its requested core-seconds) and
+repeated identical commands (none on the same commit with a clean tree in the window).
+
+## `--check` on 18 December
+
+Four metrics are flagged against their 7-day medians:
+
+- **Failed-job share of dollars:** 44% against 25.5%. This is real. It comes from the two full-suite runs on
+  17 December.
+- **Uncached and output tokens per verified result:** 1,911 against 1,223, and 658 against 231. 16 December is the
+  only recent day with verified results (17 December's pools were rebuilt without them), so this compares one day's
+  pools, mostly Gemini 4 Neon, with 13 and 14 December's. It needs matched pools before anyone calls it a regression.
+- **Jobs above 90% of their memory request:** 40% against 0%. This is the resize of 15 December, not a cost
+  regression. The flag clears once the 7-day window lies wholly after the resize, on 22 December.
+
+## Where the data is missing
+
+- **Pools 433 to 441 (Waves 75 to 77) were missing from the ledger** when this cycle began. `9f34738d1` rebuilt
+  their events from worker sessions, traces and git, without verification. The series counts their tokens, commands
+  and minutes and gives them no tokens-per-verified-result figure. It marks every rebuilt run
+  (`reconstructedRuns`), and the script lists the pools among its gaps.
+- **The hosted Convex deployment, the source of record, holds no operations data yet.** On 18 December at 01:46 UTC
+  its public `ingestQueue:summary` reported 0 ledger events, and `ops:dashboard` returned empty Modal, token and
+  feedback lists. The series reads the local traces, billing and ledger file until the sync reaches it.
+- **Interrupted runs** are priced between a floor and a ceiling, never exactly. On 12 to 14 December that range is
+  $6.58 to $26.05, $3.08 to $24.39 and $1.50 to $4.95.
+- **19 trace directories have no `meta.json`** (13 on 16 December): runs that died before starting a sandbox. They
+  cost nothing on Modal.
+- **Correction to cycle 1's provider table:** Claude Sonnet 5.5 had 5 distinct pool runs, not 6. Pool 379 is
+  recorded twice with the same commit, and the dashboard's token rows count it once. The corrected figures are
+  7,561 uncached tokens per verified result over 66 verified results, and 1.6% failed commands.
+- **Vitest per-file durations** exist only where a run kept its JSON report: full runs on 11, 12 and 17 December.
+  Named-file runs keep none.
+
+## Backlog changes
+
+| # | Item | Metric | Expected saving |
+| --- | --- | --- | --- |
+| 1 | Close cycle 1 item 6: the gap is explained (above) | Billed over accounted on single-process days | 1.04 measured |
+| 2 | Reap a dead run's sandboxes when its process dies, not when the next run starts, for example from a shell `trap` or a watchdog | Interrupted-run dollars | Up to $2.64 a week at the 15 to 17 December rate |
+| 3 | Have the runner sample the sandbox's `/proc/stat` and summed RSS each second, and price jobs from that | Billed over accounted on vitest days | From 1.34 to near 1 |
+| 4 | Measure 8 against 4 vitest workers per 4-core shard for cost and wall time, now that worker memory is known to dominate | Dollars and minutes per shard | Unknown until measured |
+| 5 | Recover verification counts for the rebuilt Pools 433 to 441 from their merged commits, if the commits hold them | Pools with tokens per verified result | 9 pools of Waves 75 to 77 |
+
+## Delta, 18 December 02:45 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $8.87 (16 Dec) | $9.03 (17 Dec); $1.46 by 02:36 on 18 Dec | flat |
+| Modal traced since the last review | $0.58 in 32 minutes | $0.31 in 25 minutes, 11 runs | down |
+| Full-suite runs | 0 | 0 | at target |
+| Failed runs since the last review | 9 failed jobs | 2 runs (an eval history and a bets run) | down |
+| CPU used of requested, 17 Dec | 26% (baseline) | 104% | better |
+| `--check` regressions | 4 | the same 4, explained above | second run in a row |
+| Claim search, fixed questions | 6 of 15 fell back | 6 of 15, and `rcb-any` still added | unchanged |
+| `onco.cc/build-id.txt` | 404 | 404 | unchanged |
+| Ops queue waiting for the store | 198 | 0; the hosted store lists 103 feedback items | delivered |
+| Hosted ledger events | 0 | 0 | unchanged |
+
+**Integration has split.** Since `2b8c32ff9`, `fork/main` has 13 commits that the PR 571 branch lacks and the
+branch has 17 that `main` lacks, and they conflict. Four commits exist on both under different ids. Wave 79 and the
+Explorer landed on `main`; the claim-search, build-id and ops fixes landed on the branch; Wave 78 is on neither. The
+hosted deployment was deployed from `main`, which is why the claim-search fix is not live. Filed as
+`fb-e41c53f64cfb85f0450ebe68` and sent to the coordinator to reconcile. Which branch is canonical waits on the owner.
+
+Closed: the trend tracker (`568e4c295`), the Explorer root-Vitest fix (`be542c725`, on `main` only) and the billing-gap
+item. No new threads were launched.
+
+## Delta, 18 December 03:10 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day | flat |
+| Runs since the last review | 11 in 25 minutes, 2 failed | 18 in 23 minutes, 2 failed (both product eval history) | flat |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | third run, unchanged, explained above |
+| Ledger events on `fork/main` | 1,065 | 1,074; Pools 442 to 447 each have assign, run and merge | up, complete |
+| Commits on one line only | 13 and 17 | 11 on `main` only, 0 on the branch only | reconciled |
+| `onco.cc/build-id.txt` | 404 | 404 | unchanged |
+| Hosted ledger events | 0 | 0 | unchanged |
+
+**Integration is one line again.** The coordinator reconciled the branches at `1b6f0fdb8` with `fork/main` as first
+parent. Waves 78 and 79 then landed on `main`, and every merged pool has ledger events. The claim-search fixes
+(`94a291c71`, `bf7000c38`) and the build-id fix (`0e1a597c4`) are now ancestors of `fork/main`. None is live yet.
+The owner allows prod updates without asking, so the hosted Convex redeploy, the hosted ledger import and the site
+ship went to the coordinator, not to the owner list. A product-class diff still waits for the owner. The biggest
+opportunity has not changed: failed jobs, up to $12 a week, mostly from full-suite Vitest. Closed: the integration
+split and the Wave 78 ledger recording.
+
+## Delta, 18 December 03:42 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day | flat |
+| Runs since the last review | 18 in 23 minutes, 2 failed | 7 in 26 minutes, $0.14, 4 failed ($0.10) | failure share up |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | fourth run |
+| Hosted aiSearch fallbacks | 6 of 15 | 0 of 15, no rcb filter (coordinator, 03:09Z) | down, fixed |
+| Hosted ledger events | 0 | 1,074, parity identical | fixed |
+| Commits on one line only | 11 and 0 | 0 and 0 | equal |
+| `onco.cc/build-id.txt` | 404 | 404 | waits on the owner |
+
+**Prod updates done, ship waits on the owner.** The coordinator redeployed hosted Convex from `88ea9be7f` and
+imported the ledger. It stopped before shipping the site: `origin/main..fork/main` classes as 240 product files.
+The build-id fix `0e1a597c4` alone classes as neither, so it can ship on its own if the owner wants that route.
+
+**The tracker's four opportunities are now dispatched.** Failed jobs (up to $12 a week) and sandboxes outliving their
+run (about $2.60 a week) went to one runner thread, since both change the same file. The five slowest test files
+(3.98 job hours a week; nested-anchors alone has a median of 1,063 seconds) went to a second thread. The pool prompt
+cache item (1,911 uncached tokens per verified result against a 1,223 median) went to the Ingestion Queue Manager.
+Failed jobs are still the biggest opportunity.
+
+## Delta, 18 December 04:07 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day | flat |
+| Runs since the last review | 7, 4 failed | 27 in 24 minutes, 12 failed jobs | more work, see below |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | fifth run; the trailing window still holds 15 to 17 Dec |
+| Ledger events on `fork/main` | 1,074 | 1,082; Pools 448 and 450 have assign, run and merge | up, complete for merged pools |
+| Commits on one line only | 0 and 0 | 8 on `main` only, 0 on the branch only | sent to the coordinator |
+| `onco.cc/build-id.txt` | 404 | 404 | waits on the owner |
+
+**The failed-jobs opportunity is fixed.** `656e4ac90` makes the runner refuse a rerun of a failure already recorded
+on the same tree, stop named-file Vitest at the first failure, and end any sandbox whose runner stops sending
+heartbeats. Its effect shows in the curves only once a full UTC day has passed. Of the 12 failed jobs this window, two
+were the slow-test thread's own 1,500-second baselines at HEAD and five were a first gate pass in Pool 450 that
+passed on retry. The two feedback items for claim-search fallbacks and the hosted ops store were still marked in
+progress after their fixes went live; both are now done. Slow test files remain the biggest open opportunity
+(4.0 job hours a week), and their thread is still running. No new threads were launched.
+
+## Delta, 18 December 04:40 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day; the runner's own estimate for the local day reached $10.37 | flat, at the cap |
+| Runs since the last review | 27 in 24 minutes, 12 failed jobs | 94 jobs in 29 minutes, 3 failed (2,700 job seconds were the slow-test thread's A/B runs) | failure share down, 44% to 3% |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | sixth run; the trailing window still holds 15 to 17 Dec |
+| Uncached tokens per verified result, Wave 80 | 1,911 (3-day) | Codex 987 and 1,841 (Pools 450, 448), Claude Fable 5,520 (Pool 449) | the provider gap holds |
+| Ledger events on `fork/main` | 1,082 | 1,084; Pool 449 has assign, run and merge | complete for merged pools |
+| Commits on one line only | 8 and 0 | 2 on `main` only, 0 on the branch only | sent to the coordinator |
+| `onco.cc/build-id.txt` | 404 | 404 | waits on the owner |
+
+**The runner fix shows in the first window after it.** 3 of 94 jobs failed, against 12 of 27 before `656e4ac90`.
+The `--check` line for failed-job share will clear once 15 to 17 December leave its three-day window.
+
+**The $10 daily Modal cap now holds ingestion.** The runner refused Pool 451's gate batch at an estimated $10.37 for
+the local day. Its 504 results wait on `fork/t3/ingest-wave80-pool451` at `11e89a248`, and the Ingestion Queue
+Manager resumes at 08:10 UTC. The cap did what it was set to do; it is noted because the slow-test thread's A/B runs
+spent about 2.7 job hours in the same day, and measurement runs compete with ingestion for one budget.
+
+**Biggest open opportunity:** pool routing by provider. Claude Fable read 5,520 uncached tokens per verified result
+in Pool 449, against 987 to 1,841 for Codex, and used 5 Modal runs against 2. The Ingestion Queue Manager owns the
+verdict after Pool 451. No new threads were launched.
+
+## Delta, 18 December 05:10 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day; the local day is past the $10 cap | flat, at the cap |
+| Runs since the last review | 94 jobs, 3 failed | 4 runs, 2 of them lifted the cap themselves | see below |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | seventh run; the window still holds 15 to 17 Dec |
+| record-sections, paired median | 184 s | 165 s (`685dbd4ff`) | down 9% |
+| Four other slow files | 1,063, 525, 278, 186 s | unchanged on `main` | flat |
+| Claim index, bytes a claim | not measured | 667 against a 560 budget | over budget, dispatched |
+| `onco.jlast.io/build-id.txt` | `16988d7e1`, text | index.html since the 05:03 deploy | lost, sent to the Explorer owner |
+| Open ops feedback | 4 | 3 (2 closed as fixed, 1 filed) | down |
+
+**The slow-test work missed its target.** One test-only change landed. The two biggest files spend their time in
+the reasoning evaluation, which copies the 25,810-claim graph for every mutation, and the fix is product code. The
+owner holds two decisions: a one-line garbage collection setting in `vitest.config.ts` (`30f6eb572`, 9 to 30% on
+three files) and how the evaluation should stop copying the graph. nested-anchors now fails its own 600-second guard
+on a clean `main`, and api-export fails its claim index budget, so both gates are red before any change is tested.
+
+**The daily Modal cap is advisory in practice.** After it was reached, two of the next four runs passed the
+over-budget flag on their own judgement, while the ingestion pool waited for the reset as told. Filed as
+`fb-af94a11edd1f12f1a6ee853a`: only the coordinator or the owner should lift it, and dollars above the cap should be
+a curve.
+
+**Biggest open opportunity:** the reasoning evaluation's graph copies, about 1,400 seconds in each of three test
+files, which waits on the owner's choice. Dispatched: the claim index budget to Codex (gpt-6.3-astra), and the
+Explorer build-id file to the Explorer owner.
+
+## Delta, 18 December 05:40 UTC
+
+| Curve | Previous run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day; the local day stays over the $10 cap until 08:00 UTC | flat, at the cap |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4 | eighth run; no new traced jobs since 05:10 |
+| `onco.jlast.io/build-id.txt` | index.html | `c22a22786`, text, equal to the `main` tip | fixed by `3ca40af93` |
+| Hosted claim-search fallbacks | 0 of 15 | 2 of 15, then 0 of 15 | flat, within noise |
+| Claim-search wrong filters | 0 | 1 question, 6 of 6 parses | new |
+| Open ops feedback | 3 open, 4 in progress | 3 open, 3 in progress | down |
+
+**The live Explorer names its commit again.** The Explorer owner's build step (`3ca40af93`) writes the build
+commit, and the coordinator's redeploy serves it as plain text. The feedback item for it is closed with that
+commit.
+
+**Claim search puts a wrong endpoint on one fixed question.** "HPV vaccine effectiveness against CIN2+ in Africa"
+parsed with the endpoint `objective-response` on all six gateway answers, and took 8 to 9 seconds against 2 to 4
+for the other questions. A vaccine's protection against precancer is not a tumour response, so the filter narrows
+the reader to the wrong claims. Sent to the owner of the claim-search action.
+
+**Biggest open opportunity:** unchanged, the reasoning evaluation's graph copies, waiting on the owner. No new
+threads were launched; the claim-index thread waits for the 08:00 UTC Modal reset before its one targeted test.
+
+## Delta, 18 December 08:40 UTC
+
+| Curve | 05:40 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no new full day; $0.11 spent today at 08:06 UTC | flat |
+| Full-suite runs | 0 | 0 | at target |
+| `--check` regressions | 4 | the same 4, same values | no new billing rows since 17 Dec |
+| Uncached input tokens per verified result, Codex pools | 1,911 (3-day, before routing) | median 1,339 over six pools in Waves 81 to 83 (375 to 2,644) | down 30% |
+| The same, Claude Fable comparison pools | 2,162 and 5,520 (Wave 80) | 7,650 (pool 454) and 22,382 (pool 457) | up |
+| Supplement-only quotations, pool 453 | 185 of 257 unchecked | all 186 checked in the Wave 81 audit (`a4907b61e`), all match | closed |
+| Open ops feedback | 3 open, 3 in progress | 2 open, 3 in progress | down |
+
+**Routing settled the token curve, not the prompt order.** Putting the shared instructions first (`b44586be1`) left
+the Wave 80 median at 2,158. Making Codex the default pool model from Wave 81 brought the Codex pools' median to
+1,339 uncached tokens per verified result, while each Fable comparison pool read 12 to 13 million input tokens for
+11 to 30 results. The feedback item is closed with that effect, and the queue manager was told the comparison has
+been made.
+
+**Biggest open opportunity:** unchanged, failed-job dollars (28.8% of the week) and the reasoning evaluation's graph
+copies behind them, which wait on the owner's choice. No new threads were launched.
+
+## Delta, 18 December 12:40 UTC
+
+| Curve | 08:40 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Hosted Convex calls that succeed (overview, entity search, claim search) | 10 of 10 claim-search calls at 07:40 UTC | 0 of 13 | down: outage |
+| `onco.jlast.io` shell and `/build-id.txt` | 200 | 200, `2b21bf950`, 3 data commits behind `main` | flat |
+| Modal billed, onco-gates, per UTC day | $9.03 (17 Dec) | no traced jobs since 09:20 UTC | flat |
+| `--check` regressions | 4 | the same 4, same values | flat |
+| Full-suite runs | 0 | 0 | at target |
+| Open ops feedback | 2 open, 3 in progress | the same, plus 1 queued offline | up |
+
+**The live Explorer has no data.** The hosted deployment `expert-gazelle-103` answers every public call with a bare
+"Server Error". That includes the overview, entity search, claim search, a function that does not exist and a
+module that does not exist, so the failure is deployment-wide rather than in one function. Its HTTP site answers
+500, and Convex's status page shows no incident. The ops store was last reached at 11:07 UTC, so the outage began
+between 11:07 and 12:08 UTC. The 12:08 run missed it, because `feedback list` quietly falls back to its cached
+copy. No commit landed on `main` and no thread was running in that window. Sent to the coordinator to diagnose and
+restore. It is also in the owner's list in case the deployment needs the owner's account. The feedback item
+(`fb-5b80f777`) is queued until the store answers again.
+
+**Biggest open opportunity:** for now, restoring the hosted deployment, which is every reader's content. After that,
+failed-job dollars (28.8% of the week). The two-hourly live check should call `explorer:overview` as well as fetching
+the build id; that is the proposal in the feedback item. No new threads were launched.
+
+## Delta, 18 December 16:07 UTC
+
+| Curve | 12:40 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Hosted Convex calls that succeed (overview, entity search, claim search, AI parse) | 0 of 13 | 5 of 5 | up: restored |
+| AI search fallbacks on the TNBC pembrolizumab question | 10 of 10 hard errors | 0 of 2, parsed by the model with 4 filters | restored |
+| `onco.jlast.io` shell and `/build-id.txt` | 200, `2b21bf950` | 200, `2b21bf950`, 7 commits behind `main`, none in the Explorer package | flat |
+| `--check` regressions | 4 | the same 4, same values | flat |
+| Full-suite runs | 0 | 0 | at target |
+| Open ops feedback | 2 open, 3 in progress | 2 open, 4 in progress | outage item moved to in progress |
+
+**The hosted deployment is serving again.** It was disabled at 11:34 UTC for exceeding the free plan's limits, as
+the coordinator found in the deployment's logs, and was last seen down at 15:07 UTC. The offline ops queue flushed
+once the store answered. Explorer claim search's read volume was the main contributor. The cut for it (`b009150e1`,
+about 22% fewer documents read) is on `main` but not yet deployed. The coordinator has been asked to deploy it and run
+the Explorer sync now, and to report the bytes read afterwards. The feedback item (`fb-5b80f777`) stays in progress
+until that deploy is verified.
+
+**Biggest open opportunity:** keeping the deployment under its plan's read limits, since another disable would again
+take away every reader's content. After that, failed-job dollars (44% of the trailing three days), which wait on the
+owner's choice about the reasoning evaluation. No new threads were launched.
+
+## Delta, 18 December 16:40 UTC
+
+| Curve | 16:07 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Hosted claim search bytes read, uncached `pembrolizumab` | not measured | 6.0 MB, 1,939 documents | new baseline |
+| Hosted claim search bytes read, breast cancer, safety, rate | not measured | 0.35 MB, 48 documents | new baseline |
+| Hosted Convex calls that succeed | 5 of 5 | 5 of 5, after the deploy at 16:08:48 UTC | flat |
+| Modal runs traced since the last review | none since 01:20 UTC | 9 runs, no job exited non-zero | resumed, clean |
+| `--check` regressions | 4 | the same 4, same values | flat |
+| Full-suite runs | 0 | 0 | at target |
+| Wave 85 pools with ledger events | 1 of 3 | 3 of 3 | complete |
+
+**The outage is closed.** The coordinator deployed the claim search read cut (`b009150e1`) with `main` at `c009b9c9c`
+and published Explorer edition 21. The deployment's plan tier cannot be read from the command line, so whether
+another broad search burst would disable it again waits on the owner. The two design commits on `main`
+(`4a5e61911`, `450b6a239`) change the static site, not the Explorer, so the live build check is unaffected; they
+are product-class and wait for the owner before any ship to the static site.
+
+**Biggest open opportunity:** unchanged. A slim search projection for claim search, if the plan stays Free; failing
+that, failed-job dollars. No new threads were launched.
+
+## Delta, 18 December 17:45 UTC
+
+| Curve | 16:40 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal runs traced since the last review | 9, none failed | 22 runs, $0.45 traced, 7 of 46 jobs non-zero (work in progress in agent branches) | busier, cheap |
+| Runner day since the 08:00 UTC reset | not measured | $3.73 traced, under the $8 launch line | new baseline |
+| Jobs above 90% of their memory request | 40% (check) | 20 of 46 since 17:10 UTC; every typecheck peaked at 9.1 to 9.8 GB against 8 GiB | flat, now explained |
+| `--check` regressions | 4 | the same 4, same values | flat |
+| Full-suite runs | 0 | 0 | at target |
+| Wave 86 pools with run and merge ledger events | 0 of 3 | 3 of 3 (`5c82044e2`), 86, 92 and 77 results added | complete |
+
+**Memory over request is filed, not dispatched** (`fb-310559b8`). The runner prices a job at its request, so the
+memory a typecheck uses above 8 GiB is billed but not traced, which is part of why billed exceeds accounted. No job
+was killed, so it waits for the next runner change rather than its own worker.
+
+**The claim index encoding (`10c0e0603`) is now on `main`** through the orphan integration (`1521cb751`), beside
+the two design commits. All three are product-class and still need the owner's yes before any static-site ship.
+The PR 571 branch is one commit behind `main`; the coordinator was told. No new threads were launched.
+
+**Biggest open opportunity:** unchanged. Failed-job dollars (44% of the trailing three days) wait on the owner's
+choice about the reasoning evaluation; a slim claim search projection waits on the Convex plan answer.
+
+## Delta, 18 December 18:06 UTC
+
+| Curve | 17:45 run | Now | Direction |
+| --- | ---: | ---: | --- |
+| Modal runs traced since the last review | 22 runs, $0.45, 7 of 46 jobs non-zero | 40 runs, $1.48, 34 of 167 jobs non-zero ($0.39), 16 of them pool 475 audit retries | busier, cheap |
+| Runner day since the 08:00 UTC reset | $3.73 | $5.98, under the $8 launch line | rising with the day |
+| Jobs above 90% of their memory request | 20 of 46 | 32 of 167 (19%) | down |
+| CPU used of requested, since the last review | not measured | 0.91 | new baseline |
+| `--check` regressions | 4 | the same 4, same values | flat |
+| Full-suite runs | 0 | 0 | at target |
+| Hosted AI search fallbacks, five fixed questions | 0 of 2 (one question) | 0 of 5, all parsed by the model | flat |
+| Wave 87 pools with run and merge ledger events | not measured | 470, 471 and the recovery pool 473 complete; 472, 474, 475 assigned and running | on track |
+
+**The live Explorer moved to `ef86da411`.** It serves 200, the build is an ancestor of `main`, no Explorer file
+changed since, and `explorer:overview` answers. The young-generation test flag (`85147d047`) is on `main`; the
+slowest-file medians have not been re-measured since, so its effect is not yet known.
+
+**The release rule changed on `main`** (`c9b1ae529`, owner): requested work on a release target now goes through
+its checks and publication without a second approval, and the static site's ship script still targets the
+upstream site. The three product-class items waiting on the owner were written under the old rule, so the owner
+is asked whether they are now unblocked. `fork/main` holds one commit not on `main` (`11d5d57da`, a scripts change
+to how trial result papers are chosen), and the PR 571 branch is one commit behind `main`; the coordinator was told.
+No new threads were launched.
+
+**Biggest open opportunity:** unchanged. Failed-job dollars (44% of the trailing three days) wait on the owner's
+choice about the reasoning evaluation.
+
+## Delta, 18 December 12:10 PM PT
+
+The last full hour is 11 AM PT. The baseline is the previous 24 hours, measured over active hours with the
+unlanded `50af5b1b9` check. The `main` check compares against all hours, so it flags hours that were only busier.
+
+| Curve | 11 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | --- |
+| Estimated Modal $ | 2.52 | 0.59 | ok (volume) |
+| Modal $ per job | 0.0107 | 0.0129 | ok |
+| Failed share of Modal $ | 11.6% | 35.0% | ok, falling for 3 hours |
+| CPU used of requested | 108% | 93% | ok |
+| Jobs over memory request | 44.9% | 26.9% | regressed once (16.4% at 10 AM PT), filed as `fb-310559b8` |
+| Mean job wall seconds | 111.5 | 120.3 | ok |
+| Tokens per verified result | 82,821 | 133,005 | ok |
+| Full-suite runs | 0 | 0 | at target |
+
+**The Modal day is at $10.46 against the $25 cap the owner approved for today only.** The cap returns to $10 at
+midnight PT. **Pools 476 to 483 all have assign, run and merge events.** Uncached tokens per verified result for
+pools 479 to 483 ran from 562 to 1,588, with a median of 855; the earlier median was 1,223. Hosted Convex is up on
+edition 23, and `aiSearch` answered all five fixed questions through the gateway with no fallback. The live Explorer
+build `f947af7b3` is an ancestor of `main`, and no Explorer file has changed since.
+
+**The active-hour check is verified and waiting to land.** On branch `t3/ops-trends-active-hour-baseline` at
+`50af5b1b9`, `ops-trends.test` passes 18 of 18 and `ops-hourly.test` passes 1 of 1. The coordinator was asked to land
+it, deploy, backfill once and verify `/ops`. No new threads were launched.
+
+**Biggest open opportunity:** unchanged. Failed-job dollars wait on the owner's choice about the reasoning evaluation.
+
+## Delta, 18 December 3:25 PM PT
+
+The last full hour is 2 PM PT. The baseline is the median of the active hours in the previous 24 hours. The
+active-hour check is now on `main`, and no hourly curve has regressed. At 11 AM PT, one of nine had.
+
+| Curve | 2 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | --- |
+| Estimated Modal $ | 1.77 | 0.57 | ok (volume) |
+| Modal $ per job | 0.0091 | 0.0128 | ok, down |
+| Failed share of Modal $ | 7.0% | 29.0% | ok, down |
+| CPU used of requested | 74% | 97% | ok, near the 25% margin |
+| Jobs over memory request | 21.5% | 29.6% | ok, down from 44.9% at 11 AM PT |
+| Mean job wall seconds | 103 | 116 | ok |
+| Tokens per verified result | 81,108 | 117,210 | ok |
+| Full-suite runs | 0 | 0 | at target |
+
+**The traced Modal day is $13.16, against the $25 cap the owner approved for today only.** The cap returns to $10
+at midnight PT. Since 11 AM PT, failed jobs cost $0.44 of $5.16. They were ordinary test failures in work under
+way, with no repeated file. **Pools 484 to 495 all have assign, run and merge events.** Pools 490 to 495 ran on
+Codex in 14 to 20 minutes each, with 372 to 1,987 uncached tokens per verified result and a median of 1,182. The
+median for pools 479 to 483 was 855. Pools 496 to 498 are assigned. The ingestion queue manager is holding them, and
+pools 490 to 495, out of hosted Convex until the W90d audit lands. Hosted Convex is on edition 24 from `247d2e97f`.
+The live Explorer build `0c43cf0b6` is an ancestor of `main`, and no Explorer file has changed since. `main`,
+`fork/main` and the PR 571 branch are all at `0438af4a4`.
+
+The daily check reads complete days only. It still shows the same four regressions from 17 December. No new
+threads were launched.
+
+## Delta, 18 December 5:35 PM PT
+
+The last full hour is 4 PM PT. All nine hourly curves are within margin of the active-hour median for the
+previous 24 hours.
+
+| Curve | 4 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | --- |
+| Estimated Modal $ | 1.11 | 0.76 | ok (volume) |
+| Modal $ per job | 0.0096 | 0.0112 | ok |
+| Failed share of Modal $ | 18.5% | 15.2% | ok, but up two hours running (7.0%, 10.1%, 18.5%) |
+| CPU used of requested | 95% | 97% | ok |
+| Jobs over memory request | 24.3% | 30.8% | ok |
+| Mean job wall seconds | 91 | 103 | ok |
+| Tokens per verified result | 92,415 | 97,664 | ok |
+| Full-suite runs | 0 | 0 | at target |
+
+**Failed-job dollars come from the gates, not from a broken file.** In pools 470 to 510, 22 of 40 had at least one
+failed gate run on Modal, which added 34 runs. Fifteen of those runs failed the null-strata ceiling in
+`gates.test.ts` (173 or 181 rows against a bound of 169). Two failed the unsourced-number check. The assertion
+prints only a count, so each worker rebuilds the closure to find the new rows. Each failure costs a Modal round
+trip and agent tokens. Pool 505 had seven failed commands and 2,004 uncached tokens per verified result. The
+median for pools 505 to 507 is 1,453, against 1,182 for pools 490 to 495. The ingestion queue manager has routed a fix
+to Codex on branch `t3/gate-precheck`. The fix names the rows in the assertion, leaves the bound unchanged, and adds a
+pool pre-check that runs before the gates (`fb-724736764f19b8c2430bd5e0`).
+
+The traced Modal day is $14.72 through 4 PM PT, against today's $25 cap. Pools 505 to 507 have assign, run and merge
+events. Pools 508 to 510 are assigned. Hosted Convex is on edition 25, and all five AI search questions were parsed
+by the model. The live Explorer build `0c43cf0b6` is an ancestor of `main`, and no Explorer file has changed since.
+`main`, `fork/main` and the PR 571 branch are all at `38f1641dc`. No new threads were launched.
+
+## Delta, 18 December 7:10 PM PT
+
+The last full hour is 6 PM PT. All nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. The failed share of Modal dollars, which had risen for four hours, fell back.
+
+| Curve | 5 PM PT | 6 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.09 | 0.83 | 1.05 | ok |
+| Modal $ per job | 0.0090 | 0.0070 | 0.0108 | ok |
+| Failed jobs $ | 0.21 | 0.05 | 0.22 | ok |
+| Failed share of Modal $ | 19.2% | 6.1% | 15.2% | ok, down from four rising hours |
+| CPU used of requested | 88% | 87% | 94% | ok |
+| Jobs over memory request | 18.2% | 17.8% | 25.6% | ok |
+| Mean job wall seconds | 80 | 68 | 102 | ok |
+| Tokens per verified result | 87,278 | 89,315 | 92,802 | ok |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**The pool pre-check worked.** It landed on `main` in `bf4fceee0` at 5:34 PM PT. Before it, 8 of 9 pools (505 to
+513) failed at least one gate run on Modal, with 11 failures in 26 gate runs. After it, 2 of 7 pools (514 to 520)
+failed one, with 2 failures in 13 runs. Gate runs per pool fell from 2.9 to 1.9. The feedback item
+(`fb-724736764f19b8c2430bd5e0`) is closed with that effect.
+
+Pools 515 to 519 have assign, run and merge events. Pools 511 and 514 were recorded and merged on their own
+branches at 5:40 PM and 6:08 PM PT but are not on `main` yet. Their merges sit on the Wave 90 clocks-fix branch
+(`fork/t3/fix-w90-clocks`), which is still in progress. The live Explorer build `ef1d75282` is an ancestor of `main`,
+and no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch are all at `7516af70c`. No new
+threads were launched.
+
+## Delta, 18 December 9:05 PM PT
+
+The last full hour is 8 PM PT. Seven of nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. Two regressed for the first time.
+
+| Curve | 7 PM PT | 8 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.87 | 0.63 | 0.92 | ok |
+| Modal $ per job | 0.0087 | 0.0088 | 0.0099 | ok |
+| Failed jobs $ | 0.07 | 0.19 | 0.16 | ok |
+| Failed share of Modal $ | 8.5% | 29.8% | 10.8% | regressed |
+| CPU used of requested | 88% | 89% | 91% | ok |
+| Jobs over memory request | 17.0% | 18.3% | 22.2% | ok |
+| Mean job wall seconds | 76 | 78 | 94 | ok |
+| Tokens per verified result | 74,806 | 311,236 | 92,415 | regressed (one pool) |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Root typecheck is red on `main`.** It has failed since `6f196073f` landed at 8:09 PM PT.
+`scripts/evals/archive.test.ts` now imports `packages/convex-explorer/src/clinicalPrompt.ts`. That file imports
+a type from `evalData.ts`, which imports `convex/server`. The repository root has no `convex` package, so tsc
+fails with TS2307. The runner marked it a same-base known failure in 6 runs after 8:12 PM PT, across pools 525
+and 526 and the Wave 90 clocks fix. Workers then also pay for an installed-package typecheck. That accounts for
+most of the 8 PM PT failed share. The coordinator has been asked to route the fix.
+
+**The token regression is one pool.** Pool 522 was the only run event in the hour. It used 15.2 million input
+tokens (236,303 uncached) for 49 verified results, which is 4,823 uncached per result. Pools 515 to 523 used
+810 to 2,908. One run is not a trend, so the loop is watching the next hour rather than dispatching.
+
+Pools 522 and 523 have assign, run and merge events, and pools 524 and 525 are assigned. Hosted feedback has
+3 open items and 3 in progress, none new. The live Explorer build `6f196073f` is an ancestor of `main`, and no
+Explorer file has changed since. `main`, `fork/main` and the PR 571 branch are all at `42140510c`. Estimated
+Modal spend for 18 December up to 8 PM PT is about $18.20, under the owner's $20 hold for today. No new
+threads were launched.
+
+## Delta, 18 December 10:05 PM PT
+
+The last full hour is 9 PM PT. Eight of nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. Tokens per verified result recovered. The failed share halved but is still over its margin. It was
+a quiet hour, with $0.13 of Modal spend, so one failed job moves the share.
+
+| Curve | 8 PM PT | 9 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.63 | 0.13 | 0.88 | ok |
+| Modal $ per job | 0.0088 | 0.0066 | 0.0096 | ok |
+| Failed jobs $ | 0.19 | 0.02 | 0.16 | ok |
+| Failed share of Modal $ | 29.8% | 14.6% | 10.8% | regressed, falling |
+| CPU used of requested | 89% | 86% | 89% | ok |
+| Jobs over memory request | 18.3% | 20.0% | 21.6% | ok |
+| Mean job wall seconds | 78 | 67 | 93 | ok |
+| Tokens per verified result | 141,467 | 96,293 | 92,415 | ok |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+The 8 PM PT token figure fell from 311,236 to 141,467 when pool 524's ledger event reached `main`.
+
+**Root typecheck is green again.** `8a99c80d7` removed the import that reached `convex/server`. Typecheck passed on
+Modal after the fix.
+
+**Pool 522's token cost was a one-off.** Pools 524, 525 and 526 used 1,181, 1,442 and 1,059 uncached input tokens
+per verified result, against 4,823 for pool 522.
+
+**First-gate failures came back.** Two of 7 pools (514 to 520) failed the reasoning gates on their first check run.
+For pools 521 to 528, leaving out 527, it was 5 of 7. In 4 of those 5 the pre-check or the review check failed in
+the same run, but the pool brief runs them beside the gates, so the gates had already started. The Ingestion Queue
+Manager has been asked to run the cheap checks first. Pool 528's gates job alone was two thirds of the failed
+dollars in the 9 PM PT hour. Feedback item `fb-724736764f19b8c2430bd5e0` is open again.
+
+**Biggest opportunity: typecheck always starts cold.** It was the largest Modal job type on 18 December, with 160
+jobs, a median of 197 seconds and about $3.90. The compiler is set to incremental, but repository snapshots hold
+committed files only, so saved compiler state is never there. Peak memory was 9.7 GB at the median on an 8 GB
+request. One Codex thread is testing warm state against cold runs (`fb-d8c7fddfc15a3b8d1329c7dc`).
+
+Pools 522 to 526 have assign, run and merge events on `main`. The Wave 90 audit of them is running, and pools 527
+and 528 wait for it. The five AI search questions all came back from the model with no fallback. The live Explorer
+build `7868a3b34` is an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the
+PR 571 branch are all at `22aeec963`. Estimated Modal spend for 18 December is about $18.30, under the $20 hold.
+The daily cap returns to $10 at midnight PT.
+
+## Delta, 18 December 11:05 PM PT
+
+The last full hour is 10 PM PT. Seven of nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. Both failed-job curves regressed.
+
+| Curve | 9 PM PT | 10 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.13 | 1.42 | 0.87 | ok (rate is level) |
+| Modal $ per job | 0.0066 | 0.0090 | 0.0095 | ok |
+| Failed jobs $ | 0.02 | 0.35 | 0.12 | regressed |
+| Failed share of Modal $ | 14.6% | 25.0% | 11.6% | regressed, third hour over margin |
+| CPU used of requested | 86% | 94% | 89% | ok |
+| Jobs over memory request | 20.0% | 12.7% | 21.5% | ok |
+| Mean job wall seconds | 67 | 84 | 91 | ok |
+| Tokens per verified result | 96,293 | 83,080 | 92,609 | ok |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Two causes explain $0.32 of the $0.35.** The warm typecheck experiment ran seven jobs that were meant to fail, for
+$0.20. They tested that the cache still reports errors, and the experiment is finished. One strict reasoning eval
+cost $0.11.
+
+**The strict reasoning eval has been red since 17 December.** It failed 4 of 166 checks on `b29264130` after 20
+minutes. The coordinator landed the commit and called the failures pre-existing. Earlier traces support that: each
+of the four had failed in a 17 December run. But a check that always fails cannot catch a new error, and one of the
+four is getting worse. Defeaters that print an unsourced figure went from 9 to 31 to 35, against a ratchet of 0.
+There is also one open cohort overlap doubt. Filed as `fb-4bc611e6d89600cae76fbe1a` and sent to the Ingestion Queue
+Manager for the next audit. The other two failures (renaming ids, larger graphs) need a code fix and wait for
+Codex quota.
+
+**First-gate failures are falling.** Pools 530, 531 and 532 all passed the reasoning gates first time, against 5 of 7
+failing before the cheap checks moved ahead of the gates. The target is at most 1 failure in pools 530 to 536. Pool
+529 also passed. The pre-check itself failed first in all four pools, at under half a cent each.
+
+**Passing every check did not make pool 532 right.** Thirteen of its results came from the wrong supplement table and
+still passed the strict quote check. They never reached `main`. One Codex thread is building a table-caption check
+(`fb-f7b4e8c801e8987a60bb1268`). It has confirmed the 13 rows against the source file.
+
+**The typecheck cache helps only unchanged trees.** Those fell from 194 to 35 seconds. Pool changes showed no reliable
+saving, so the 80-second target was missed.
+
+Uncached input tokens per verified result for pools 527 to 531 were 1,832, 1,573, 1,253, 599 and 1,464. Edition 27 is
+live on hosted Convex at `b29264130`. The live Explorer build `0296df2cd` is an ancestor of `main`, and no Explorer
+file has changed since. Estimated Modal spend for 18 December is $19.75 against the $20 hold. The cap returns to $10
+at midnight PT.
+
+## Delta, 19 December 12:05 AM PT
+
+The last full hour is 11 PM PT on 18 December. Seven of nine hourly curves are within margin of the active-hour median
+for the previous 24 hours. Tokens per verified result regressed. Failed share is falling but still over margin.
+
+| Curve | 10 PM PT | 11 PM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.42 | 0.57 | 0.89 | ok |
+| Modal $ per job | 0.0090 | 0.0053 | 0.0091 | ok |
+| Failed jobs $ | 0.35 | 0.10 | 0.12 | ok |
+| Failed share of Modal $ | 25.0% | 16.7% | 11.6% | regressed, falling |
+| CPU used of requested | 94% | 99% | 89% | ok |
+| Jobs over memory request | 12.7% | 6.5% | 21.5% | ok |
+| Mean job wall seconds | 84 | 59 | 89 | ok |
+| Tokens per verified result | 85,602 | 197,477 | 92,415 | regressed |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Biggest opportunity: Neon pools use about twice the tokens per result.** Pools 533, 534 and 536 were the first three
+of this wave on Antigravity. They used 243K, 198K and 249K tokens per result. Codex pools 527 to 532 used 46K to 146K.
+The Neon pools also wrote about 1,700 output tokens per result against 110 to 356, and peaked at 342K to 373K of
+context against 157K to 191K. The papers differ, so the size of the gap is approximate. At the Codex median of 103K,
+the three pools would have used about 34 million fewer tokens. The owner asked for this ramp while quota allows, so
+it continues. The Ingestion Queue Manager has been asked to find what fills the context and test one limit on two
+pools.
+
+**The first-gate target is met.** One of pools 530 to 536 failed its first gates run (533, a missing note on a
+superseded cut). It was 5 of 7 for pools 521 to 528. Feedback item `fb-724736764f19b8c2430bd5e0` is done.
+
+**Pool 536 paid for two late typechecks.** Both failed on type mistakes in its own file, for about $0.06 of the hour's
+$0.10 of failures.
+
+**The wrong-table check is almost ready.** On cached papers from `main` it found 1,687 rows in the right table, none in
+the wrong one, and 654 it could not check. It flags the 13 known bad rows and none of the 26 corrected ones. These
+counts are the worker's own. The final typecheck is running. The corrected pool 532 is on `main`.
+
+Pools 531 to 534 and 536 have assign, run and merge events on `main`. Pool 535 is on a second pass. All five AI search
+questions came back from the model with no fallback. The live Explorer build `0296df2cd` is an ancestor of `main`, and
+no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch are all at `ee6dc1896`. The runner
+estimates $20.33 for 18 December, just over the $20 hold and under the $25 cap. Today's cap is $10, with an $8 hold.
+
+## Delta, 19 December 1:10 AM PT
+
+The last full hour is midnight to 1 AM PT on 19 December. Eight of nine hourly curves are within margin of the
+active-hour median for the previous 24 hours. Tokens per verified result is still regressed, for the second hour.
+
+| Curve | 11 PM PT | 12 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.57 | 0.93 | 0.89 | ok |
+| Modal $ per job | 0.0053 | 0.0070 | 0.0090 | ok |
+| Failed jobs $ | 0.10 | 0.03 | 0.10 | ok |
+| Failed share of Modal $ | 16.7% | 3.3% | 11.6% | ok, recovered |
+| CPU used of requested | 99% | 93% | 93% | ok |
+| Jobs over memory request | 6.5% | 7.6% | 20.0% | ok |
+| Mean job wall seconds | 59 | 70 | 85 | ok |
+| Tokens per verified result | 197,477 | 190,328 | 92,802 | regressed, two hours |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Correction: the Neon gap is about 1.3 times, not twice.** The last delta compared tokens per result, but the Neon
+pools' papers yield fewer results. Per paper, the median input is 4.79M tokens for 8 Neon pools and 3.64M for 12 Codex
+pools. Results per paper are 22 and 43. Peak context is 361K and 183K, with fewer requests on Neon (88 against 100),
+so the excess comes from context size. This is still the biggest opportunity, at about 4.6M input tokens per four-paper
+pool. Splitting pools 538 and 540 late in the work did not clearly help. The next test should split right after the
+results file is written, once the Wave 90k audit is in.
+
+**The first live wrong-table warnings were false.** Pool 542 cited "Supplementary Table 4" and "Supplementary Table 5",
+and the file prints "Table S4" and "Table S5". The check treated them as different tables, and the worker rewrote five
+correct locations. On `main`, 3,515 results in 65 papers use the long wording. A Sonnet 5.5 thread is fixing this
+(`fb-40d6b93b4e4caff04650c67f`) together with the rows that get no status (`fb-49987c03e59d3f15e1177e26`). The check
+also left all 21 supplement rows in pool 540 and 10 of 16 in pool 541 unresolved.
+
+**No gate batch failed first time in pools 537 to 541.** The cheap pre-check and record checks caught the problems
+first, for $0.03 in total.
+
+Pools 535 and 537 to 541 have assign, run and merge events on `main`. The Wave 90j audit of pools 533, 534 and 536 found
+no P1 faults. It moved 21 claims from effect to rate and corrected one printed figure. Edition 28 is live on hosted
+Convex with those corrections. The live Explorer still serves build `0296df2cd`. `main`, `fork/main` and the PR 571
+branch are all at `b2368ea94`. Estimated Modal spend for 19 December is $0.93 by 1 AM PT, against an $8 hold.
+
+## Delta, 19 December 2:05 AM PT
+
+The last full hour is 1 AM to 2 AM PT. Eight of nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. Tokens per verified result is regressed for the third hour.
+
+| Curve | 12 AM PT | 1 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.93 | 1.33 | 0.89 | ok, rates fell |
+| Modal $ per job | 0.0070 | 0.0064 | 0.0090 | ok |
+| Failed jobs $ | 0.03 | 0.07 | 0.09 | ok |
+| Failed share of Modal $ | 3.3% | 5.6% | 10.1% | ok |
+| CPU used of requested | 93% | 91% | 93% | ok |
+| Jobs over memory request | 7.6% | 4.8% | 18.3% | ok |
+| Mean job wall seconds | 70 | 63 | 84 | ok |
+| Tokens per verified result | 190,328 | 204,368 | 92,802 | regressed, three hours |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Biggest opportunity: context size in Neon pools.** Every pool that finished this hour ran on Neon in one turn. Over
+pools 537, 539 and 543 to 549, the median input is 5.10M tokens per paper. The early-split test has started with pools
+552 to 554, and 555 will follow. It is adopted only if the median is 3.5M or less and the other three conditions hold.
+Pool 549 used 3.52M without a split, so one low pool proves nothing.
+
+**A caveat can carry an unsourced figure past the pool gates.** Pool 542 passed the pre-check with zeros and put six
+such caveats on `main`. Pool 540 had two, which the Wave 90k audit fixed. The pre-check reads claim statements and never
+reads caveats. The audit's own check does read them. A run on `main` at `eaaee6c23` took 44 seconds, cost $0.003 and
+still found six, so pools 547 to 549 added none. The Ingestion Queue Manager has been asked to add it to each pool's
+final gates (`fb-4bc611e6d89600cae76fbe1a`). The Wave 90l audit covers the six.
+
+Pools 541 to 549 all passed their first full gate batch. Pools 542 to 549 have assign, run and merge events on `main`.
+Edition 29 is live. All five AI search questions came back from the model with no fallback. The live Explorer build
+`0296df2cd` is an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch
+are all at `eaaee6c23`. Estimated Modal spend for 19 December is about $2.26 by 2 AM PT, against an $8 hold.
+
+## Delta, 19 December 3:10 AM PT
+
+The last full hour is 2 AM to 3 AM PT. Eight of nine hourly curves are within margin of the active-hour median for the
+previous 24 hours. Tokens per verified result is regressed for the fourth hour.
+
+| Curve | 1 AM PT | 2 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.33 | 1.02 | 0.93 | ok |
+| Modal $ per job | 0.0064 | 0.0062 | 0.0088 | ok |
+| Failed jobs $ | 0.07 | 0.05 | 0.09 | ok |
+| Failed share of Modal $ | 5.6% | 4.6% | 10.1% | ok |
+| CPU used of requested | 91% | 90% | 91% | ok |
+| Jobs over memory request | 4.8% | 6.1% | 18.2% | ok |
+| Mean job wall seconds | 63 | 65 | 84 | ok |
+| Tokens per verified result | 204,368 | 193,440 | 93,358 | regressed, four hours |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Biggest opportunity: Neon pools type the results file by hand.** In pools 541, 550, 551 and 556 the model wrote the
+whole results JSON in one turn, at 39K to 56K output tokens. Pools 544, 550, 553 and 556 wrote it twice. The text stays
+in context and is sent again with every later request. Across 20 transcripts, writing that file and the module that
+imports it is a median 15% of input and 44% of output. Codex pools write a short generator that copies quotes from the
+digest by region. They use about 230 output tokens per result, against 1,650 on Neon. A Sonnet 5.5 thread is building a
+shared version and must first rebuild three existing pool files exactly (`fb-463a9b19a911a18eba94767f`).
+
+**Correction: the token breakdown for Neon pools was wrong.** The saved trace cuts every tool output at about 4,100
+characters. For pool 551 the breakdown explains 4.4M of 20.7M input tokens, and it names file reads as the largest item.
+Measured from prompt growth, the largest item is the model's own output, at a median 34% over 12 pools. Paper text is
+16%. The `sinks` shares on Neon ledger events should not be used until this is fixed (`fb-e1f9c7f2e1a3c5d55668cc4f`).
+
+**Splitting a pool into two turns is not adopted.** Pools 552 to 555 missed all three token limits set beforehand.
+
+| Measure | Split, 4 pools | One turn, 14 pools | Limit |
+| --- | ---: | ---: | ---: |
+| Median input per paper | 5.92M | 5.03M | 3.5M |
+| Median uncached input per pool | 738K | 442K | 435K |
+| Lowest peak context in the second turn | 293K | n/a | 250K |
+| Median results per paper | 38 | 22 | none set |
+| Median input per result | 166K | 216K | none set |
+
+Split pools used less input per result, but their papers also yielded more results, so this small test cannot separate
+the two effects.
+
+**The unsourced caveat figures are gone.** The strict check on `main` at `f71e72e05` passes, where it found six an hour
+earlier. The same check now runs in the gates of pools 550 to 556.
+
+The Wave 90l audit of pools 541 to 546 found no P1 faults in 675 results and is live as edition 30. Pools 550 to 555 have
+assign, run and merge events on `main`. The Wave 90m audit of pools 547 to 555 is running. The live Explorer build
+`0296df2cd` is an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch
+are all at `3eb1d2a90`. Estimated Modal spend for 19 December is $3.35 by 3:10 AM PT, against an $8 hold.
+
+## Delta, 19 December 4:10 AM PT
+
+The last full hour is 3 AM to 4 AM PT. Eight of nine hourly curves are ok against the active-hour median for the
+previous 24 hours. Tokens per verified result is regressed for the fifth hour and is at its highest since 8 AM PT on
+18 December.
+
+| Curve | 2 AM PT | 3 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.02 | 1.47 | 0.93 | ok, more jobs at a lower rate |
+| Modal $ per job | 0.0062 | 0.0067 | 0.0088 | ok |
+| Failed jobs $ | 0.05 | 0.13 | 0.08 | ok, share at the median |
+| Failed share of Modal $ | 4.6% | 9.1% | 9.3% | ok |
+| CPU used of requested | 90% | 92% | 91% | ok |
+| Jobs over memory request | 6.1% | 8.7% | 17.8% | ok |
+| Mean job wall seconds | 65 | 68 | 82 | ok |
+| Tokens per verified result | 201,515 | 280,285 | 93,914 | regressed, five hours |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Biggest opportunity: the typecheck is 44% of Modal spend.** On 19 December 73 typechecks cost $2.08 of $4.75 by
+4 AM PT. On 18 December it was 223 for $5.34 of $20.33, or 26%. The median full check takes 214 seconds, up from 199.
+An earlier profile put most of that time in checking 3.85 million lines of result JSON. On a two-file example,
+TypeScript 5.9.3 read a sibling declaration file in place of the JSON. A Sonnet 5.5 thread is testing that on the real
+corpus. The target is under 80 seconds with the same errors caught (`fb-31e9b10077b2327be28c76ae`).
+
+**Tokens rose because Neon pools added fewer results per paper.** Pools 557 to 561 used 250K to 332K tokens per result
+and 4.4M to 5.5M input per paper. Pool 562 is the first told to write its results file once. It used 205K per result and
+4.4M per paper. One pool is not enough to credit the rule. Pools 565 to 567 are testing the compact results builder, and
+568 will follow.
+
+**The pre-check has a gap.** Pools 558 and 560 passed it, then failed the reasoning gate on identical files. They added
+an interim report whose later report was already on `main`. The pre-check looks only for the opposite order. The
+Ingestion Queue Manager has been asked to fix it (`fb-3a903c4294e1d219a90738ea`).
+
+Edition 31 is live with audited pools 547 to 555. Pools 556 to 562 have assign, run and merge events on `main`, and
+their audit is running. All five AI search questions came back from the model with no fallback. The live Explorer build
+`0296df2cd` is an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch
+are all at `bcf9775e7`. At the last hour's pace, Modal spend reaches the $8 hold at about 6:15 AM PT.
+
+## Delta, 19 December 5:10 AM PT
+
+The last full hour is 4 AM to 5 AM PT. Eight of nine hourly curves are ok against the active-hour median for the
+previous 24 hours. Tokens per verified result fell from the 3 AM hour but is still regressed, for the sixth hour.
+
+| Curve | 3 AM PT | 4 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.53 | 1.43 | 0.94 | ok, $ per job within margin |
+| Modal $ per job | 0.0067 | 0.0099 | 0.0087 | ok, raised by the typecheck timing runs |
+| Failed jobs $ | 0.13 | 0.03 | 0.09 | ok |
+| Failed share of Modal $ | 8.8% | 2.1% | 8.8% | ok |
+| CPU used of requested | 93% | 96% | 91% | ok |
+| Jobs over memory request | 8.8% | 11.1% | 17.3% | ok |
+| Mean job wall seconds | 68 | 88 | 80 | ok |
+| Tokens per verified result | 280,285 | 232,770 | 95,104 | regressed, six hours |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**The compact results builder is not adopted.** It missed both token limits, though the output limit was set too low.
+
+| Median | Builder, pools 565 to 568 | Before it, pools 562 to 564 | Limit |
+| --- | ---: | ---: | ---: |
+| Input per paper | 6.48M | 4.91M | 5.03M |
+| Output per result | 1,310 | 1,745 | 800 |
+| Input per result | 209K | 209K | none set |
+| Results per paper | 29 | 24 | none set |
+
+**No single thing fills a Neon pool's context.** In pools 563 to 568 the model's own output accounts for a median 32% of
+input, because it is sent again with every later request. File reads, paper digests and searches account for about 10%
+each. A typical pool makes 90 requests at about 270K tokens each. The split into two turns and the results builder have
+both missed their limits, so no third prompt change is proposed. Codex pools used 46K to 103K per result in Wave 80, and
+the Codex quota resets on Monday 21 December at 9 PM PT.
+
+**The faster typecheck is not yet proven at the gate.** Declared JSON types took 100 to 132 seconds against about 206,
+missed the 80 second target and were not landed. A larger Node young generation took 108 and 107 seconds against 197 and
+173 in one sandbox. The runner now sets it for typecheck jobs only. Its first three gate runs took 132, 173 and 186
+seconds, against a median of 215 for the 87 before them. Ten more runs will settle the saving. The native TypeScript
+preview took 14 to 38 seconds and caught the same seven seeded errors, but it is a development build and a new dependency,
+so it waits for the owner (`fb-31e9b10077b2327be28c76ae`).
+
+Edition 32 is live with audited pools 556 to 562. Pools 563 to 568 have assign, run and merge events on `main`, all six
+passed their first gate batch, and their audit is running. No pools are running, and pool 569 waits until after midnight
+PT. Estimated Modal spend for 19 December is $6.24 by 5 AM PT, against an $8 hold. The live Explorer build `0296df2cd` is
+an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the PR 571 branch are all at
+`747099eec`.
+
+## Delta, 19 December 6:05 AM PT
+
+The last full hour is 5 AM to 6 AM PT. It was quiet, with 13 jobs for $0.14 and no pools running. Three curves have now
+risen two hours in a row. The job mix explains them, not slower jobs.
+
+| Curve | 4 AM PT | 5 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 1.43 | 0.14 | 0.98 | ok |
+| Modal $ per job | 0.0099 | 0.0111 | 0.0088 | regressed, second rise |
+| Failed jobs $ | 0.03 | 0.01 | 0.08 | ok |
+| Failed share of Modal $ | 2.1% | 3.8% | 8.6% | ok |
+| CPU used of requested | 96% | 98% | 92% | ok |
+| Jobs over memory request | 11.1% | 23.1% | 17.2% | regressed, second rise, 3 of 13 jobs |
+| Mean job wall seconds | 88 | 103 | 82 | regressed, second rise |
+| Tokens per verified result | 232,770 | none | 96,293 | no ledger run in the hour |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+Three of the 13 jobs were typechecks, which made up 54% of the hour's cost against 30% over the previous 24 hours. Their
+median was 198 seconds against 203. The reasoning gate took 146 seconds against a median of 145. The other long job was
+one audit proof run of 215 seconds. Judge these three curves again when pools restart after midnight PT.
+
+**The typecheck is still the biggest opportunity.** It is $2.64 of the $6.38 estimated for 19 December, or 41%. The
+runner's larger Node young generation has now had six full runs, with a median of 189 seconds against 213 for the 107
+before it, and $0.0248 against $0.0274 each. That is about 10%, well short of the 42% seen in one sandbox. Four more runs
+will settle it. The native TypeScript preview took 14 to 38 seconds and waits for the owner (`fb-31e9b10077b2327be28c76ae`).
+
+**The audit of pools 563 to 568 is on `main`.** It checked 682 results in 24 papers and found no P1 error, no arm swap and
+no wrong estimate, interval, count or P value. In 11 papers a note said that a figure, table or supplement could not be
+read when it could. The pool pre-check now lists such notes as advice (`06b53d733`). Pool 569 will be the first to use it,
+and the next audit will count them again (`fb-af9a75a8d0c52f6c63c6f13e`).
+
+Edition 33 is live with those pools. All five AI search questions came back from the model with no fallback. The live
+Explorer build `0296df2cd` is an ancestor of `main`, and no Explorer file has changed since. `main`, `fork/main` and the
+PR 571 branch are all at `06b53d733`.
+
+## Delta, 19 December 9:00 AM PT
+
+The last full hour is 8 AM to 9 AM PT, following two idle hours (6 AM and 7 AM PT). Six of eight measured curves are ok
+against the active-hour median for the previous 24 hours; the three job-mix rises from the 5 AM PT hour all dropped back
+into range. Failed jobs and failed share regressed for one hour (not two in a row).
+
+| Curve | 5 AM PT | 8 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.14 | 0.45 | 0.98 | ok |
+| Modal $ per job | 0.0111 | 0.0053 | 0.0088 | ok |
+| Failed jobs $ | 0.01 | 0.14 | 0.08 | regressed, first hour |
+| Failed share of Modal $ | 3.8% | 31.3% | 8.6% | regressed, first hour |
+| CPU used of requested | 98% | 107% | 92% | ok |
+| Jobs over memory request | 23.1% | 12.9% | 17.8% | ok |
+| Mean job wall seconds | 103 | 58 | 82 | ok |
+| Tokens per verified result | none | none | 96,293 | no ledger run in the hour |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**One ad-hoc ingestion branch explains 87% of the failed dollars.** The branch `t3/ingest-pembro-vaccine-20261219`
+(landed as `b2f0a0ed9`) accounted for $0.12 of the $0.14 in failed jobs across four verification rounds, including one
+$0.066 gate failure. Pools 569, 570 and 571 (the first pools on the new Obsidian priority queue and the `06b53d733`
+unreadable-figure advisory pre-check) accounted for $0.015 in expected step-1 pre-checks and are now in step-2 gates.
+
+**Typecheck semi-space measurement is complete.** Across 10 full ok runs since 4:47 AM PT, the runner's larger Node
+young generation cut median wall time from 212.8 to 185.0 seconds (-13.1%) and cost from $0.0274 to $0.0242 (-11.7%).
+It is kept in `onco_modal.py`. Typecheck remains the largest Modal opportunity (~40% of 19 December spend);
+`@typescript/native-preview` (14 to 38 seconds) still awaits the owner (`fb-31e9b10077b2327be28c76ae`).
+
+Estimated Modal spend for 19 December is $6.77 against the $8 hold and $10 cap, with pools 569 to 571 finishing gates.
+The live Explorer build `0296df2cd` is an ancestor of `main` with no Explorer change since; Edition 33 and five-question
+AI search (0/5 fallback) were verified at 8:59 AM PT. `main`, `fork/main` and the PR 571 branch are all at `b2f0a0ed9`.
+
+## Delta, 19 December 10:00 AM PT
+
+The last full hour is 9 AM to 10 AM PT (28 jobs, $0.21). Seven of eight measured curves are ok against the active-hour
+median for the previous 24 hours; the 8 AM PT failed-job spike ($0.15, 30.2%) dropped back to $0.0054 (2.6%). Only jobs
+over memory request regressed for one hour (not two in a row).
+
+| Curve | 8 AM PT | 9 AM PT | Active-hour median | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Estimated Modal $ | 0.50 | 0.21 | 0.98 | ok |
+| Modal $ per job | 0.0054 | 0.0073 | 0.0086 | ok |
+| Failed jobs $ | 0.15 | 0.01 | 0.10 | ok |
+| Failed share of Modal $ | 30.2% | 2.6% | 9.4% | ok |
+| CPU used of requested | 107% | 110% | 93% | ok |
+| Jobs over memory request | 14.0% | 28.6% | 17.8% | regressed, first hour (8 of 28) |
+| Mean job wall seconds | 59 | 79 | 79 | ok |
+| Tokens per verified result | none | none | 95,104 | no ledger run in the hour |
+| Full-suite runs | 0 | 0 | 0 | at target |
+
+**Memory over request is a small-sample job mix.** All eight over-request jobs were typechecks (4 jobs at 10.9 to 11.2 GB
+on 10.2 to 10.75 GiB requests, all finishing in 122 to 147 s on cache hits) and gates/vitest runs (4 jobs at 6.1 to
+7.3 GB on 4 GiB requests). The sole failed job was one pool 569 `evals` check ($0.0054); pool 569's second gate batch and
+pool 571's gates passed, with no ledger merge yet.
+
+**Typecheck remains the largest Modal opportunity.** Through 10:00 AM PT on 19 December, 104 typecheck jobs account for
+$2.86 of the $7.08 estimated PT-day spend (40.4%), against the $8 hold and $10 cap. `@typescript/native-preview` (14 to
+38 s) still awaits the owner (`fb-31e9b10077b2327be28c76ae`).
+
+**Branch and live-build drift.** `main` and `fork/main` are equal at `795cab28f`, while PR 571
+(`fork/t3/structured-reasoning-graph-study`) lags by 8 commits at `291fcea0d`. Live `onco.jlast.io/build-id.txt` serves
+HTTP 200 at `04e295e90` (ancestor of `main`), one commit behind `795cab28f` which modified
+`packages/convex-explorer/src/evalData.ts`. Coordinator was asked to fast-forward PR 571 and redeploy Explorer.

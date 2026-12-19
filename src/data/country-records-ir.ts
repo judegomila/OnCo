@@ -24,7 +24,7 @@ const c = (x: C): CompanyInput => ({ kind: "company", asOf, ...x });
 type T = Omit<TrialInput, "kind" | "asOf">;
 const t = (x: T): TrialInput => ({ kind: "trial", asOf, ...x });
 type P = Omit<PaperInput, "kind" | "asOf">;
-const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
+const p = (x: P, checkedOn = asOf): PaperInput => ({ kind: "paper", asOf: checkedOn, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
 const ctgov = (nct: string) => ({ label: `ClinicalTrials.gov ${nct}`, url: `https://clinicaltrials.gov/study/${nct}` });
@@ -178,52 +178,89 @@ const papers: PaperInput[] = [
       "124,833 new cancers were registered in 2016; the sex-specific tables give 65,495 in men and 58,312 in women (a sum of 123,807).",
       "Age-standardised incidence was 192.96 per 100,000 in men and 162.33 in women, or 170.50 and 148.43 without non-melanoma skin cancer.",
       "In men the commonest were prostate (7,383 cases), stomach (7,104), colorectal (6,546), bladder (5,378) and lung (4,351); in women breast (15,333), colorectal (5,045), thyroid (4,477), stomach (3,442) and lung (1,887).",
-      "West Azarbaijan had the highest rate in men and Yazd in women; Sistan and Baluchistan had the lowest in both.",
+      "Without non-melanoma skin cancer, West Azarbaijan had the highest rate in men and Yazd in women; Sistan and Baluchistan had the lowest in both.",
     ],
     whatItMeans: "The most recent full national incidence report from the registry that OnCo could read in full. It shows prostate cancer overtaking stomach cancer in men since 2014 and a large number of non-melanoma skin cancers, which change totals depending on whether they are counted.",
-    caveats: ["The headline total (124,833) and the sum of the sex tables (123,807) differ by 1,026, which the paper does not explain.", "The authors note the registry holds no information on mortality, survival or recurrence."],
+    caveats: ["The headline total (124,833) and the sum of the sex tables (123,807) differ by 1,026, which the paper does not explain.", "The authors note the registry holds no information on mortality, survival or recurrence.", "The abstract calls two rates colon cancer that the paper's own table gives for colorectal cancer.", "The province tables do not reconcile with the national figures: their case counts add to far fewer cases than the national totals, and some printed populations and rates look wrong, Tehran and Isfahan among them.", "The sex and site table gives no figure for melanoma."],
     cancers: ["prostate", "gastric", "colorectal", "breast-cancer", "lung-cancer"], institutions: ["iran-mohme"], technologies: ["cancer-registries-surveillance"],
     links: [doi("10.1002/cnr2.1967", "Cancer Rep 2024"), pubmed("38148563")] }),
 
   p({ id: "paper-golestan-opium-cancer-lancet-glob-health-2020", name: "Opium use and subsequent incidence of cancer: results from the Golestan Cohort Study",
     journal: "The Lancet Global Health", year: 2020, doi: "10.1016/S2214-109X(20)30059-0", pmid: "32353313", authors: "Sheikh M, Shakeri R, Poustchi H, et al.", paperType: "observational", participants: 50045,
-    tldr: "In 50,045 adults followed for a median of ten years in north-east Iran, regular opium use was linked to more cancers of the gullet, stomach, lung, bladder and voice box, rising with dose.",
-    summary: "The Golestan Cohort Study enrolled 50,045 people aged 40 to 75 in north-east Iran and recorded opium use, diet, lifestyle and other exposures with validated questionnaires at enrolment. Over a median ten years of follow-up, 1,833 were diagnosed with cancer, and proportional hazards models estimated the association between opium use and each cancer. The study was funded by World Cancer Research Fund International, Cancer Research UK, Tehran University of Medical Sciences, the US National Cancer Institute and the International Agency for Research on Cancer.",
-    findings: [
-      "Opium use was associated with all cancers combined (hazard ratio 1.40, 95% CI 1.24 to 1.58), gastrointestinal cancers (1.31) and respiratory cancers (2.28), in a dose-dependent manner.",
-      "By site: oesophageal 1.38, gastric 1.36, lung 2.21, bladder 2.86 and laryngeal 2.53; only high-dose use was associated with pancreatic cancer (2.66).",
-      "Associations held among never and ever tobacco users, men and women, and lower and higher socioeconomic groups.",
+    tldr: "In northeast Iran, people who reported regular opium use were more likely to develop cancer during follow-up. The study followed participants for a median of ten years.",
+    summary: "The Golestan Cohort Study enrolled 50,045 adults aged 40 to 75. After excluding 11 people with a previous cancer, researchers followed 50,034 people. They asked about opium use at enrolment and defined regular use as at least once a week for at least six months. Over 531,789 person-years of follow-up, researchers confirmed 1,833 of 1,991 reported cancers. Fewer than 1% of participants were lost to follow-up.",
+    sampleFlow: [
+      { stage: "Enrolled", n: 50045, unit: "patients", excluded: [{ reason: "Cancer diagnosed before enrolment", n: 11 }] },
+      { stage: "Included in the main analysis", n: 50034, unit: "patients" },
+      { stage: "Cancer confirmed after review", n: 1833, unit: "patients" },
     ],
-    whatItMeans: "With the International Agency for Research on Cancer's 2020 classification of opium consumption as carcinogenic to humans, it makes opium a cancer-prevention target in Iran alongside tobacco.",
-    caveats: ["An observational cohort: opium use was self-reported at enrolment and residual confounding cannot be excluded.", "Results come from one region of Iran."],
+    cohorts: [
+      { name: "Golestan Cohort Study", role: "study-cohort", n: 50034, unit: "patients",
+        period: "Enrolled from January 2004 to June 2008",
+        description: "Adults without prior cancer. Follow-up began at enrolment. Researchers used age as the time scale and stopped counting at first cancer, death, last contact or the study cutoff.",
+        subgroups: [{ label: "Never used opium", n: 41548 }, { label: "Only smoked opium", n: 5810 }, { label: "Only ingested opium", n: 2156 }, { label: "Used both routes", n: 520 }] },
+      { name: "Ever used opium regularly", role: "study-cohort", n: 8486, unit: "patients",
+        description: "Part of the main cohort. In the dose analyses, people who used both routes contributed separately to smoking and ingestion.",
+        subgroups: [{ label: "Current use at enrolment", n: 7618 }, { label: "Former use at enrolment", n: 868 }] },
+    ],
+    studyDesign: {
+      allocation: { method: "non-randomized", designType: "cohort", sampling: "population-based", retrospective: false, country: "Iran" },
+      eligibility: { ageRange: { min: 40, max: 75 }, inclusion: ["Rural and urban residents of Golestan province"], exclusion: ["Temporary residents", "Previous upper gastrointestinal cancer", "People who declined participation"] },
+    },
+    endpoints: [{
+      name: "First primary cancer overall and by site", endpointType: "clinical", clockStart: "Age at enrolment",
+      definition: "Physicians reviewed reports independently and checked cases against the population cancer registry.",
+      assessmentWindow: "Annual telephone surveys and home visits until the first cancer diagnosis, death, last contact or 1 January 2019.",
+    }],
+    analysisTiming: {
+      dataCutoff: "2019-01-01",
+      additionalFollowUp: [{ statistic: "median", value: 10, unit: "years", population: "Golestan cohort",
+        source: { location: "Introduction", text: "After a median of 10 years' follow-up, we provide the first report from the GCS on the association between regular opium use and overall and site-specific cancer incidence" } }],
+    },
+    fundedBy: {
+      sources: ["World Cancer Research Fund International", "Cancer Research UK", "Tehran University of Medical Sciences", "US National Cancer Institute", "International Agency for Research on Cancer"],
+      industry: false, sponsorRole: { involved: false, note: "The authors report that the funders had no role in study design, data collection, analysis, interpretation or writing." },
+    },
+    findings: [
+      "Compared with people who never used opium, those who had used it regularly had a higher rate of cancer overall after adjustment for smoking and other factors (hazard ratio 1.40, 95% confidence interval 1.24 to 1.58). This ratio compares rates over time. It does not give the percentage of users who developed cancer.",
+      "The researchers found higher rates of cancer of the oesophagus, stomach, lung, bladder and voice box. For pancreatic cancer, only the highest quarter of cumulative use showed a clear increase.",
+      "For all cancers combined, the association persisted after excluding the first two years of follow-up and when counting only cancers confirmed by examining tissue.",
+      "Tests found no clear evidence that the overall association differed by tobacco use, sex or socioeconomic status. Some subgroups had very few cases.",
+    ],
+    whatItMeans: "This study links regular opium use to later cancer in one region of Iran. It cannot tell an individual their chance of developing cancer or estimate the risk from prescribed pain medicines.",
+    caveats: [
+      "Participants reported their previous use when they joined. Other differences between users and non-users may explain part of the association. The researchers did not test the opium for contaminants.",
+      "Of the confirmed cancers, 1,464 had tissue confirmation and 369 were identified from interviews after death and other medical records. Diet information was missing for 977 people and household fuel information for 544.",
+      "Some confidence limits differ slightly between the summary, main text and appendix. The main text and Table 4 swap the smoking and ingestion estimates for voice box cancer. The route counts for brain and pancreatic cancers also disagree with the totals. These discrepancies limit comparisons between routes.",
+    ],
     cancers: ["esophageal", "gastric", "lung-cancer", "urothelial"], institutions: ["iarc"], sections: ["prevention"],
-    links: [doi("10.1016/S2214-109X(20)30059-0", "Lancet Glob Health 2020"), pubmed("32353313"), doi("10.1016/S1470-2045(20)30611-2", "IARC Monographs Vol 126 group, Carcinogenicity of opium consumption (Lancet Oncol 2020)")] }),
+    links: [doi("10.1016/S2214-109X(20)30059-0", "Lancet Glob Health 2020"), pubmed("32353313"), { label: "Full text and appendix", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7196888/" }, doi("10.1016/S1470-2045(20)30611-2", "IARC Monographs Vol 126 group, Carcinogenicity of opium consumption (Lancet Oncol 2020)")] }, "2026-12-13"),
 
   p({ id: "paper-sanctions-cancer-care-iran-haghjou-2024", name: "The impact of economic sanctions on cancer diagnosis and treatment in Iran: a qualitative study",
     journal: "International Journal for Equity in Health", year: 2024, doi: "10.1186/s12939-024-02335-9", pmid: "39616398", authors: "Haghjou L, Mounesan L, Shamsi A, et al.", paperType: "observational", participants: 53,
-    tldr: "Interviews with 53 Iranian cancer specialists describe how economic sanctions led to shortages, lower-quality imported materials, higher prices, lost staff and delays in cancer diagnosis and treatment.",
-    summary: "In-depth qualitative interviews with 53 experts, including clinical and basic science specialists chosen by purposeful sampling, analysed by content analysis in MAXQDA 2020. The 900 codes were grouped into input, process and output categories with 13 subcategories.",
+    tldr: "In interviews in Iran, 53 experts described how shortages they linked to sanctions delayed cancer tests and forced changes to treatment.",
+    summary: "In 2020 and 2021, researchers interviewed 53 experts from a range of specialties, 30 in person and 23 remotely. They chose people with relevant experience and continued until no new themes emerged. They grouped 900 codes from the interviews into 13 themes covering resources, care and outcomes.",
     findings: [
-      "Inputs: instability in financing and regulations, shortages of materials, low-quality imported materials, high material prices and loss of human resources.",
-      "Process: delayed and inadequate care, non-adherence to guidelines, limited international collaboration and reduced provider satisfaction.",
-      "Outputs: lower effectiveness, more adverse events and wider equity gaps.",
+      "Experts described problems paying suppliers, shortages, lower-quality imports, higher prices and loss of staff.",
+      "Some described biopsy machines sitting idle for lack of needles and doctors having to leave unavailable drugs out of chemotherapy. They also reported less international collaboration and lower staff satisfaction.",
+      "Experts worried that treatment was less effective and caused more harm. They described patients paying more out of pocket or missing follow-up care because of the cost.",
     ],
-    whatItMeans: "Sanctions on Iran exempt medicines and food in principle, but these clinicians report that cancer patients still meet shortages, substitutions and delays, which is the practical context for Iran's push to make cancer medicines itself.",
-    caveats: ["Qualitative expert views, not measured outcomes; no counts of patients affected.", "Experts were chosen by purposeful sampling."],
+    whatItMeans: "Even where medicines were formally exempt from sanctions, experts described problems getting the supplies needed to diagnose and treat cancer.",
+    caveats: ["The researchers chose experts for their experience. Their views may differ from those of other care teams.", "The study did not count how many patients experienced delays or harm, or measure the effect of sanctions on survival."],
     institutions: ["tehran-cancer-institute"], bottlenecks: ["b-global-access"], technologies: ["global-oncology-access"],
-    links: [doi("10.1186/s12939-024-02335-9", "Int J Equity Health 2024"), pubmed("39616398")] }),
+    links: [doi("10.1186/s12939-024-02335-9", "Int J Equity Health 2024"), pubmed("39616398")] }, "2026-12-13"),
 
   p({ id: "paper-ifda-drug-lag-alipour-medicine-2024", name: "Assessing drug lag in new drug approvals by the Iran Food and Drug Administration compared to the U.S. FDA, EMA, and PMDA: a 20-year analysis (2001-2021)",
     journal: "Medicine", year: 2024, doi: "10.1097/MD.0000000000038142", pmid: "38905367", authors: "Alipour S, Nadimi Parashkouhi S, Mojahedian M, Abbasian H", paperType: "observational",
-    tldr: "New medicines approved in the United States from 2001 to 2021 reached approval in Iran, when they did at all, more than five years later on average, and cancer medicines were no faster.",
+    tldr: "For the 148 medicines approved in both countries in the study, Iran approved them just over five years later than the United States on average.",
     summary: "The authors compared new molecular entities approved by the US Food and Drug Administration, the European Medicines Agency, Japan's Pharmaceuticals and Medical Devices Agency and the Iran Food and Drug Administration between 2001 and 2021, using the Iranian government's official medicines list and the agencies' own records, and measured absolute and relative drug lag by therapeutic area of the Anatomical Therapeutic Chemical classification.",
     findings: [
       "Of 710 medicines approved by the US agency, 410 were approved by the European agency, 344 by the Japanese agency and 148 by the Iranian regulator.",
       "For the 148 approved by both, the mean relative lag behind the United States was 65.18 months (SD 61.56) and the maximum 237 months.",
       "For antineoplastic and immunomodulating agents (ATC group L) the mean relative lag was 77.2 months against the US agency, 63.96 against the European agency and 57.93 against the Japanese agency.",
     ],
-    whatItMeans: "It is the only published measure OnCo found of how long new cancer medicines take to be approved in Iran, and it puts the delay in years rather than months.",
-    caveats: ["Approval dates were taken as the start of the year when only the year was known.", "It measures registration, not when a medicine became available or reimbursed.", "It covers only medicines approved by both the US agency and the Iranian regulator, and excludes vaccines, combinations and new versions of medicines already approved."],
+    whatItMeans: "The study groups cancer medicines with medicines that affect the immune system. It gives no separate average delay for cancer medicines alone.",
+    caveats: ["Approval dates were taken as the start of the year when only the year was known.", "It measures registration, not when a medicine became available or reimbursed.", "Each lag counts only medicines approved by both the Iranian regulator and the agency it is compared with, and the study excludes vaccines, combinations and new versions of medicines already approved.", "The yearly and category tables each total 737 Iranian approvals. The discussion calls 148 the total, although Table 3 uses 148 for medicines also approved in the United States. The tables disagree on the totals for the other regulators."],
     institutions: ["iran-fda"], bottlenecks: ["b-global-access", "b-regulatory-fragmentation"],
     links: [doi("10.1097/MD.0000000000038142", "Medicine 2024"), pubmed("38905367")] }),
 

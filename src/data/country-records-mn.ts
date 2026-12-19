@@ -101,11 +101,11 @@ const papers: PaperInput[] = [
     links: [doi(REGISTRY_2017, "International Journal of Cancer 2017"), pubmed("27716912")] }),
 
   p({ id: "paper-tsogtgerel-mongolia-cervical-cancer-trends-2014-2024-front-oncol-2026", name: "Cervical cancer incidence and mortality in Mongolia, 2014 to 2024, and the fall in diagnoses during the pandemic",
-    journal: "Frontiers in Oncology", year: 2026, doi: CERVIX_2026, pmid: "42707334", authors: "Tsogtgerel NE, Adiyadorj D, Ganbaatar GE, et al.", paperType: "observational", participants: 3990,
-    tldr: "Mongolia's health information system recorded 3,990 cervical cancers and 1,370 deaths from 2014 to 2024. Diagnoses fell from 479 in 2016 to 145 in 2022 and rose to 541 in 2024, which the authors read as missed detection during the pandemic.",
+    journal: "Frontiers in Oncology", year: 2026, doi: CERVIX_2026, pmid: "42707334", authors: "Tsogtgerel NE, Adiyadorj D, Ganbaatar GE, et al.", paperType: "observational",
+    tldr: "The study reports 3,990 cervical cancer cases in Mongolia from 2014 to 2024, but the annual counts add up to 3,899. Diagnoses fell from 479 in 2016 to 145 in 2022 and rose to 541 in 2024, which the authors read as missed detection during the pandemic.",
     summary: "Published as \"Trends in cervical cancer incidence and mortality in Mongolia, 2014-2024: a population-based analysis of pandemic-related disruptions\". The authors used a de-identified extract of cervical cancer cases and deaths from the national health information system (H-Info), provided by the Center for Health Development, with populations from the National Statistics Office, and age-standardised the rates to the WHO world standard. OnCo read the open full text through Europe PMC. A correction published in October 2026 changed the name of the handling editor only.",
     findings: [
-      "3,990 cases and 1,370 deaths were recorded between 2014 and 2024.",
+      "The authors report 1,370 deaths between 2014 and 2024. They do not explain the difference between the case total and Table 1.",
       "Age-standardised incidence was 30.5 per 100,000 women in 2014, 45.3 in 2016, 27.6 in 2019, 11.4 in 2022, 38.7 in 2023 and 39.5 in 2024.",
       "Yearly cases were 479 in 2016, 328 in 2019, 274 in 2020, 210 in 2021, 145 in 2022, 508 in 2023 and 541 in 2024.",
       "Mortality fell gradually over the period and varied much less than incidence.",
@@ -119,14 +119,20 @@ const papers: PaperInput[] = [
   p({ id: "paper-tsedendorj-mongolia-colorectal-cancer-2018-2022-apjcp-2024", name: "Colorectal cancer incidence and mortality in Mongolia by province, 2018 to 2022",
     journal: "Asian Pacific Journal of Cancer Prevention", year: 2024, doi: CRC_2024, pmid: "39068562", authors: "Tsedendorj Y, Zorigtbaatar S, Davaasuren NE, et al.", paperType: "observational", participants: 1316,
     tldr: "Hospitals across Mongolia recorded 1,316 new colorectal cancers and 782 deaths from 2018 to 2022, about 7.9 new cases and 4.7 deaths per 100,000 people a year.",
-    summary: "Published as \"Incidence and Mortality due to Colorectal Cancer in Mongolia, 2018-2022\". A descriptive study from the Mongolian National University of Medical Sciences using data collected from the 21 provincial general hospitals, nine district general hospitals and the National Cancer Center. OnCo read the abstract through Europe PMC.",
+    summary: "Published as \"Incidence and Mortality due to Colorectal Cancer in Mongolia, 2018-2022\". A descriptive study from the Mongolian National University of Medical Sciences using data collected from the 21 provincial general hospitals, nine district general hospitals and the National Cancer Center. OnCo read the full text in PubMed Central.",
     findings: [
       "1,316 new colorectal cancers were diagnosed and 782 deaths recorded in the five years 2018 to 2022.",
       "Incidence was 7.9 per 100,000 and mortality 4.7 per 100,000 as a mean annual rate.",
       "Incidence was highest in Orkhon (12), Khentii (11) and the province the abstract calls Central (10); incidence did not differ significantly between men and women.",
+      "Of the 1,316 cases, 576 were stage III and 456 stage IV.",
     ],
     whatItMeans: "A province-by-province picture of a cancer that Mongolia's 2025 to 2028 programme has added to its early detection plans, with a stool blood test proposed every two years for people over 45.",
-    caveats: ["Abstract only read.", "A descriptive study of hospital returns; the abstract does not describe how complete they were."],
+    caveats: [
+      "A descriptive study of hospital returns; the paper does not say how complete they were.",
+      "The paper reports that incidence and deaths rose over the period but gives no test of the trend.",
+      "The regional figures disagree with each other: the western region is called lowest although its value equals that of Ulaanbaatar and is above the national figure, and two different national averages are printed.",
+      "The survival table does not say what its values measure, so OnCo does not report survival from this paper.",
+    ],
     institutions: ["national-cancer-center-mongolia"], cancers: ["colorectal"],
     links: [doi(CRC_2024, "Asian Pacific Journal of Cancer Prevention 2024"), pubmed("39068562")] }),
 ];

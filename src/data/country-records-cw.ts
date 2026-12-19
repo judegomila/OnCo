@@ -13,7 +13,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-16";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & { asOf?: string };
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -59,17 +59,17 @@ const institutions: InstitutionInput[] = [
 ];
 
 const papers: PaperInput[] = [
-  p({ id: "paper-hooi-hpv-genotypes-cervical-cancer-curacao-sti-2018", name: "HPV genotypes in cervical cancers and precancers of Curaçao",
+  p({ id: "paper-hooi-hpv-genotypes-cervical-cancer-curacao-sti-2018", asOf: "2026-12-16", name: "HPV genotypes in cervical cancers and precancers of Curaçao",
     journal: "Sexually Transmitted Infections", year: 2018, doi: "10.1136/sextrans-2017-053109", pmid: "29021405", authors: "Hooi DJ, Lissenberg-Witte BI, de Koning MNC, Pinedo HM, Kenter GG, Meijer CJ, Quint WG.", paperType: "observational",
     tldr: "Testing 104 cervical cancers from Curaçao, the authors found HPV types 16 and 18 in a smaller share than worldwide, with other high-risk types making a relatively large contribution, which matters for the choice of vaccine.",
     summary: "Published as \"High prevalence of high-risk HPV genotypes other than 16 and 18 in cervical cancers of Curaçao: implications for choice of prophylactic HPV vaccine\". Paraffin blocks of 104 cervical cancers and 120 precancerous lesions were analysed for HPV genotypes. The full text cites the Cancer Registry of Curaçao for a cervical cancer incidence of 13.4 per 100,000 women in 2004 to 2008, and says HPV vaccines were then not part of a national vaccination programme.",
     findings: [
       "HPV was found in 92 of 104 invasive cervical cancers (88.5%).",
       "The three most common types were 16 (38.5%), 18 (13.5%) and 45 (6.7%), together 58.7%.",
-      "High-risk vaccine genotypes 16, 18, 31, 35, 45, 52 and 58 were responsible for 73.1% of invasive cancers.",
+      "The authors attributed 73.1% of invasive cervical cancers to the seven high-risk HPV types covered by the nine-valent vaccine (16, 18, 31, 33, 45, 52 and 58).",
     ],
     whatItMeans: "The authors say the relatively high contribution of HPV types other than 16 and 18 should be taken into account when considering HPV vaccination in Curaçao.",
-    caveats: ["104 cancers from pathology archives.", "Written when HPV vaccines were not part of a national vaccination programme in Curaçao."],
+    caveats: ["The Results section of the abstract appears to misprint HPV type 33 as 35. Both the abstract objective and the Introduction list type 33.", "104 cancers from pathology archives.", "Written when HPV vaccines were not part of a national vaccination programme in Curaçao."],
     institutions: [], cancers: ["cervical"],
     links: [doi("10.1136/sextrans-2017-053109", "Sex Transm Infect 2018"), pubmed("29021405")] }),
 
@@ -89,16 +89,22 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-blake-colorectal-screening-decisions-curacao-bmc-public-health-2023", name: "How people in Curaçao decide about colorectal cancer screening",
     journal: "BMC Public Health", year: 2023, doi: "10.1186/s12889-023-16335-x", pmid: "37501171", authors: "Blake SN, Hugtenburg JG, van der Vlugt M, Dekker E, Fransen MP.", paperType: "observational",
-    tldr: "About 20% of people invited took part in the first year of Curaçao's colorectal cancer screening programme; interviews with 23 people not yet invited found trust in the organiser but little knowledge of the test.",
-    summary: "Published as \"Decision-making on colorectal cancer screening in Curaçao - interviews with the target population\". Semi-structured interviews with 23 individuals who had not yet been invited were recorded, transcribed and analysed.",
+    tldr: "Interviews in Curaçao with 23 people not yet invited to colorectal cancer screening found trust in the organiser but little knowledge of how the testing works. The authors report that about 20% of those invited took part in the programme's first year.",
+    summary: "Published as \"Decision-making on colorectal cancer screening in Curaçao - interviews with the target population\". Semi-structured interviews with 23 individuals who had not yet been invited, 13 men and 10 women with a mean age of 64.3 years, were held from September 2021 to February 2022, then recorded, transcribed and analysed. Twenty came from phone calls to a random sample and three were referred by other participants.",
     findings: [
-      "During the first year of the population-based programme about 20% of invitees participated.",
-      "Most respondents were aware of the programme but not familiar with the screening procedure.",
+      "Most respondents were aware of the programme but not familiar with its steps: most did not know that a stool test comes first and that colonoscopy follows only if it is positive.",
+      "Fear of learning of a cancer, shame and taboo, and ideas about manliness among men came up as possible barriers to taking part.",
+      "Respondents wanted to make the decision themselves, while also weighing the experiences of family and peers.",
       "The programme was regarded positively, which seemed related to trust in the Caribbean Prevention Center, the organiser.",
       "A personal approach, visual aids and media were the preferred sources of information.",
     ],
     whatItMeans: "The authors suggest presenting screening information in the context of personal health, with sensitivity to fear of cancer and respect for people's wish to decide for themselves.",
-    caveats: ["A qualitative study of 23 people.", "The participation figure is for the programme's first year."],
+    caveats: [
+      "A qualitative study of 23 people; it does not measure how common any view or barrier is.",
+      "The authors say people who agreed to be interviewed may be more health conscious, more positive about screening and more trusting of the organiser, and that being interviewed by a doctor may have shaped answers.",
+      "None had yet been invited, so some answers were hypothetical, and many remarks about barriers were about other people.",
+      "The 20% participation figure is the programme's, cited in the paper, not something this study measured.",
+    ],
     institutions: ["fundashon-prevenshon"], cancers: ["colorectal"],
     links: [doi("10.1186/s12889-023-16335-x", "BMC Public Health 2023"), pubmed("37501171")] }),
 

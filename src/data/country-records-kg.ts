@@ -8,7 +8,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * Sources, read raw on 16 November 2026: the Ministry of Health's order No. 1019 of 28 July 2021 approving the cancer
  * strategy for 2021 to 2025 (scanned PDF on the ICCP portal, read in Russian), the IAEA's summary of the March 2015
  * imPACT review, and the European Observatory's 2022 health system review (PDF text). DOIs were resolved through
- * Europe PMC and every figure in `findings` is taken from the indexed abstract.
+ * Europe PMC. The breast cancer registry paper was checked in full on 13 December 2026.
  *
  * Inbound links: the Ministry lists the Osh centre and all four papers; the Osh centre lists the Ministry and the two
  * papers that draw on its region or its records. The existing record kg-national-center-of-oncology-and-hematology
@@ -17,7 +17,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-16";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & Partial<Pick<PaperInput, "asOf">>;
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -82,17 +82,29 @@ const papers: PaperInput[] = [
     institutions: ["kg-ministry-of-health"],
     links: [doi("10.1200/go-26-00137", "JCO Glob Oncol 2026"), pubmed("42214045")] }),
 
-  p({ id: "paper-chokoev-breast-cancer-registry-kyrgyzstan-apjcp-2022", name: "Breast cancer incidence in Kyrgyzstan from 15 years of cancer registry data",
+  p({ id: "paper-chokoev-breast-cancer-registry-kyrgyzstan-apjcp-2022", asOf: "2026-12-13", name: "Breast cancer incidence in Kyrgyzstan from 15 years of cancer registry data",
     journal: "Asian Pacific Journal of Cancer Prevention", year: 2022, doi: "10.31557/apjcp.2022.23.5.1603", pmid: "35633544", authors: "Chokoev A, Akhunbaev S, Kudaibergenova I, et al.", paperType: "observational", participants: 7850,
-    tldr: "Kyrgyzstan's cancer registration recorded 7,850 new breast cancers from 2003 to 2017. The age-standardised rate averaged 24.0 per 100,000 women and was highest in Bishkek and Chuy region.",
-    summary: "Published as \"Breast Cancer Incidence in Kyrgyzstan: Report of 15 Years of Cancer Registry\". A retrospective study of registered breast cancers from 2003 to 2017, with crude, age-specific and age-standardised rates, trends, and a map of rates by region. The first author's affiliations are the International Higher School of Medicine and the Eurasian Institute for Cancer Research in Bishkek.",
-    findings: [
-      "7,850 new cases of breast cancer were registered during 2003 to 2017.",
-      "The average annual crude rate was 18.8 and the age-standardised rate 24.0 per 100,000 women; age-specific incidence peaked at 60 to 64 years (85.9 per 100,000).",
-      "Age-standardised rates were highest in Bishkek city (39.2), Chuy (31.3) and Osh city (27.1), and trends rose fastest in Osh and Jalal-Abad regions.",
+    cohorts: [
+      { name: "New breast cancer registrations", role: "study-cohort", n: 7850, unit: "patients", period: "2003 to 2017",
+        from: "Kyrgyz Ministry of Health annual reports", description: "The authors used female population estimates from the National Statistical Committee to calculate rates.",
+        subgroups: [
+          { label: "Batken region", n: 291 }, { label: "Jalal-Abad region", n: 855 }, { label: "Isıq-Kol region", n: 714 },
+          { label: "Narın region", n: 286 }, { label: "Osh region", n: 774 }, { label: "Talas region", n: 211 },
+          { label: "Chuy region", n: 1907 }, { label: "Osh city", n: 391 }, { label: "Bishkek city", n: 2421 },
+        ] },
     ],
-    whatItMeans: "Registered breast cancer is commonest around the capital, where diagnosis is most available, and rising in the south. A registry counts what is diagnosed and reported, so lower regional rates may partly reflect cancers that were not found.",
-    caveats: ["The IAEA's 2015 review described the registry as manual and paper-based and questioned its completeness.", "Ends in 2017."],
+    tldr: "Kyrgyzstan registered 7,850 new breast cancers from 2003 to 2017. After adjusting for age, the annual rate averaged 24.0 per 100,000 women. Bishkek and Chuy had the highest rates.",
+    summary: "The authors studied annual registry reports for seven regions and two cities. They calculated rates by age and location, then used the World Health Organization standard population to compare areas with different age profiles.",
+    findings: [
+      "The average age at registration was 53.8 years. The annual rate before adjustment was 18.8 per 100,000 women. It peaked at ages 60 to 64, with 85.9 cases per 100,000 women in that age group.",
+      "The highest average annual rates after adjustment were 39.2 per 100,000 women in Bishkek, 31.3 in Chuy and 27.1 in Osh city. The surrounding Osh region had a rate of 12.9.",
+      "After adjustment, the national rate was 23.7 per 100,000 women in 2003 and 23.0 in 2017. The trend across all years showed no clear change. The largest estimated annual increases were in Jalal-Abad and Osh regions.",
+    ],
+    whatItMeans: "A registry counts cancers that people find and report. Differences in access to diagnosis and in reporting could account for some of the variation between regions.",
+    caveats: [
+      "The reports end in 2017. The authors could not break down the figures by district or ethnicity, and the number of missed cases is unknown.",
+      "The text and Table 4 disagree about which regional changes were statistically significant. The table compares the first and last years separately from the trend across all years.",
+    ],
     institutions: ["kg-ministry-of-health", "kg-osh-interregional-oncology-centre"], cancers: ["breast-cancer"],
     links: [doi("10.31557/apjcp.2022.23.5.1603", "Asian Pac J Cancer Prev 2022"), pubmed("35633544")] }),
 
@@ -103,24 +115,25 @@ const papers: PaperInput[] = [
     findings: [
       "Overall high-risk HPV prevalence was 9.0% (109 of 1,213; 95% CI 7.5 to 10.7%).",
       "Prevalence was 9.8% in Sokuluk (56 of 570) and 7.8% in Bishkek (33 of 424); HPV16 was the commonest genotype at 2.5%.",
-      "Among women with HPV detected, 13.6% had a positive visual inspection result.",
+      "Visual inspection was positive in 14 of the 109 women with high-risk HPV (13%).",
     ],
     whatItMeans: "The authors argue for scaling up cervical screening based on HPV testing alongside vaccination. WHO's 2021 profile recorded no national cervical screening programme in Kyrgyzstan.",
-    caveats: ["One region and the capital, in three facilities; not a national sample.", "A single cross-sectional test cannot show which infections persist."],
+    caveats: ["One region and the capital, in three facilities; not a national sample. Women joined by answering a screening invitation.", "A single cross-sectional test cannot show which infections persist.", "The abstract says 13.6% of women with HPV had a positive visual inspection. That figure is 14 of the 103 women with a positive inspection; among the 109 women with HPV the text gives 13%.", "Several unadjusted odds ratios in the text differ from Table 1, and the text counts 124 women with two or more sexual partners where the table prints 23."],
     institutions: ["kg-ministry-of-health"], cancers: ["cervical"],
     links: [doi("10.1186/s13027-025-00727-2", "Infect Agent Cancer 2026"), pubmed("41484904")] }),
 
   p({ id: "paper-brandl-hepatitis-liver-cancer-kyrgyzstan-lanepe-2026", name: "Liver cirrhosis and liver cancer attributable to hepatitis B and C in Kyrgyzstan, 2019 to 2024",
-    journal: "The Lancet Regional Health - Europe", year: 2026, doi: "10.1016/j.lanepe.2026.101665", pmid: "41971035", authors: "Brandl M, Nurmatov Z, Sattarova G, et al.", paperType: "observational",
-    tldr: "Among 572 people with liver cancer in hospitals and oncology centres in Bishkek, Osh and Jalal-Abad, hepatitis B accounted for 32% and hepatitis C for 32%. Half of the liver cancer patients tested for hepatitis D antibodies were positive.",
-    summary: "Published as \"Liver cirrhosis and hepatocellular carcinoma attributable to hepatitis B and C in Kyrgyzstan, 2019-2024: a prospective and retrospective study\", led by the Robert Koch Institute in Berlin with Kyrgyz co-authors and funded by Germany's Global Health Protection Programme. The authors collected information on patients with cirrhosis or hepatocellular carcinoma from medical records in clinical hospitals and oncology centres in Bishkek, Osh and Jalal-Abad, prospectively from August 2023 to April 2024 and retrospectively from January 2019 to July 2023.",
+    journal: "The Lancet Regional Health - Europe", year: 2026, doi: "10.1016/j.lanepe.2026.101665", pmid: "41971035", authors: "Brandl M, Nurmatov Z, Sattarova G, et al.", paperType: "observational", participants: 1486,
+    tldr: "Among 572 people with liver cancer in the study, the researchers estimated that hepatitis B and hepatitis C each accounted for 32% of cases. They counted people with both infections in both estimates.",
+    summary: "Published as \"Liver cirrhosis and hepatocellular carcinoma attributable to hepatitis B and C in Kyrgyzstan, 2019-2024: a prospective and retrospective study\", led by the Robert Koch Institute in Berlin with Kyrgyz co-authors and funded by Germany's Global Health Protection Programme. The authors collected information on patients with cirrhosis or hepatocellular carcinoma from medical records in clinical hospitals and oncology centres in Bishkek, Osh and Jalal-Abad, during examinations from August 2023 to April 2024. They also reviewed earlier records through July 2023, starting in January 2019 for liver cancer and January 2022 for cirrhosis. They counted people with both conditions in the liver cancer group.",
     findings: [
       "Among 914 participants with cirrhosis, 46% of cases were attributable to hepatitis B (95% CI 42 to 49%) and 25% to hepatitis C (95% CI 22 to 28%).",
-      "Among 572 participants with hepatocellular carcinoma, the fractions attributable to hepatitis B (182) and hepatitis C (183) were both 32% (95% CI 28 to 36%).",
-      "Of those tested for hepatitis D antibodies, 78% of cirrhosis patients (306 of 390) and 50% of liver cancer patients (44 of 88) were positive.",
+      "Among 572 participants with hepatocellular carcinoma, the fractions attributable to hepatitis B (182) and hepatitis C (183) were both 32% (95% CI 28 to 36%). The 17 people with both infections contributed to both estimates.",
+      "Stage was recorded for 554 of the 572 people with liver cancer. Of those, 407 (73%) had stage 4 disease.",
+      "Among people who tested positive for hepatitis B surface antigen and had a hepatitis D antibody test, 78% of cirrhosis patients (306 of 390) and 50% of liver cancer patients (44 of 88) were positive.",
     ],
-    whatItMeans: "About six in ten of the liver cancers studied (348 of 572, counting the 17 people with both infections once) were attributed to hepatitis B or C, infections that can be prevented by vaccination or treated. The authors call for earlier testing and treatment. Liver cancer is the third commonest cause of cancer death in IARC's 2024 estimate for Kyrgyzstan.",
-    caveats: ["Hospital and oncology centre records in three cities, not a population sample.", "Not every patient was tested for every virus; the hepatitis D figures cover a subset."],
+    whatItMeans: "The authors used the share of patients with each infection to estimate how many cases it might explain. They call for earlier hepatitis testing and treatment.",
+    caveats: ["The hospitals saw many people with advanced disease. These estimates may differ from national figures, and the study was too small to draw firm conclusions about regional differences.", "The researchers found similar patterns of hepatitis diagnoses in the two study periods. Access to testing was more limited in the earlier period.", "The study cannot establish what caused an individual cancer. The treatment percentages in the main text do not agree with the counts printed beside them."],
     institutions: ["kg-ministry-of-health", "kg-national-center-of-oncology-and-hematology", "kg-osh-interregional-oncology-centre"], cancers: ["hcc"],
     links: [doi("10.1016/j.lanepe.2026.101665", "Lancet Reg Health Eur 2026"), pubmed("41971035")] }),
 ];

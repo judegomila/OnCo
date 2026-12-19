@@ -10,11 +10,16 @@
  * Pure and browser-safe. Reads regional approvals from src/data/regional-approvals.ts (already in the client
  * bundle through the region switcher).
  */
-import { composeAnswer, recordFromEntity, sentences, type Answer, type AskRecord, type Cited, type EntityLike, type Source } from "./ask";
+import type { PaperResult } from "./paper-result";
+import { asksForSafety, safetyConflict, stopped, adverse } from "./ask-safety";
+import { trialFigures, trialConflict, asksForTrialFigure, matchingOutcomes } from "./ask-trial-results";
+import { populationLabel } from "./ask-paper-results";
+import { composeAnswer, supplementResults, recordFromEntity, sentences, type Answer, type AskRecord, type Cited, type EntityLike, type Source } from "./ask";
 import { regionCode, regionFromQuestion, shortName, type AskIndexEntry } from "./ask-index";
 import { INTENT_LABEL, type Intent } from "./ask-intent";
 import { GRADE_META, gradeFromTags, type EvidenceGrade } from "./complementary";
 import { tokenize } from "./semantic";
+import { ASK_INDICATIONS, type ReasoningCard } from "./ask-reasoning";
 import type { Kind } from "./kinds";
 import { REGION_META, REGIONS, regionalApprovals, type Region, type RegionalEntry } from "@/data/regional-approvals";
 import { SURVIVAL_SITES } from "@/data/survival-map";
@@ -27,6 +32,7 @@ export type Neighbour = { id: string; kind: Kind; name: string; route: string };
 
 /** The entity JSON from /api/v1/entities/<id>.json, typed loosely: every kind-specific field is optional. */
 export type AskEntity = EntityLike & {
+  reportedResults?: readonly PaperResult[];
   aka?: string[]; status?: string; tags?: string[];
   brand?: string; code?: string; modality?: string; payload?: string; linker?: string; mechanismSteps?: string[];
   toxicity?: Array<{ event: string; anyGradePct?: number; grade3PlusPct?: number; note?: string }>;
@@ -66,6 +72,12 @@ export type AskAnswer = Answer & {
   /** One line on how the answer was built. */
   method: string;
   pair?: { question: string; source: string };
+  /**
+   * What the argument graph says about the drugs, trials and cancers the question named: certainty, open doubts, the
+   * latest data cut, ongoing trials. Present only when the pipeline was given a reasoning index and the question matched
+   * with high precision; it sits beside the answer and never changes a sentence of it.
+   */
+  reasoning?: ReasoningCard;
 };
 
 export type ComposeInput = {
@@ -107,7 +119,7 @@ export function hasSurvivalFigure(text: string): boolean {
 }
 
 /** Fields whose sentences may carry a survival figure: a trial's own results, and the survival disclosure itself. */
-const FIGURE_FIELDS = new Set(["result", "outcome", "replication", "findings", "survival disclosure"]);
+const FIGURE_FIELDS = new Set(["result", "outcome", "replication", "findings", "reported result", "source conflict", "survival disclosure"]);
 
 const toSource = (r: { entity: { id: string; kind: Kind; name: string }; route: string }): Source => ({ id: r.entity.id, kind: r.entity.kind, name: r.entity.name, route: r.route });
 const entrySource = (e: AskIndexEntry): Source => ({ id: e.id, kind: e.kind, name: e.name, route: e.route });
@@ -132,12 +144,14 @@ class Builder {
   }
   add(src: Source, text: string | undefined, field: string, score = 1): boolean {
     if (!text) return false;
-    const t = text.replace(/\s+/g, " ").trim();
-    if (!t || (isScopedEvidenceField(field) ? this.seen.has(t) : this.has(t))) return false;
+    const t = field === "source conflict" ? text : text.replace(/\s+/g, " ").trim();
+    // Distinct criteria or analysis populations can otherwise look like duplicate sentences.
+    const exact = isScopedEvidenceField(field) || field === "reported result" || field === "source conflict";
+    if (!t || (exact ? this.seen.has(t) : this.has(t))) return false;
     if (!FIGURE_FIELDS.has(field) && hasSurvivalFigure(t)) return false;
     this.seen.add(t);
     this.tokens.push(new Set(tokenize(t)));
-    this.sentences.push({ text: /[.!?]$/.test(t) ? t : `${t}.`, cite: this.citeOf(src), field, score });
+    this.sentences.push({ text: field === "source conflict" || /[.!?]$/.test(t) ? t : `${t}.`, cite: this.citeOf(src), field, score });
     return true;
   }
 }
@@ -505,8 +519,83 @@ function tTrials(c: Ctx, r: AskEntityRecord): boolean {
   return true;
 }
 
+function safetyNotes(question: string, rows: { row: { source: { text: string } }; report: AskEntityRecord }[]) {
+  const notes: string[] = [];
+  for (const { row } of rows) {
+    // Keep qualifications from the selected row itself, never a neighbouring event.
+    for (const line of sentences(row.source.text)) {
+      if (/\b(?:none (?:were )?fatal|no (?:fatal|deaths)|non[- ]?fatal)\b/i.test(line) ||
+          (/\bgrad(?:ed|ing)\b/i.test(question) && /\b(?:graded|grading|criteria)\b/i.test(line))) notes.push(line);
+    }
+  }
+  const paper = rows[0]?.report.entity;
+  if (stopped.test(question) && !rows.some(x => stopped.test(x.row.source.text))) {
+    const finding = paper?.findings?.flatMap(sentences).find(s => stopped.test(s) && adverse.test(s));
+    if (finding) notes.push(finding);
+  }
+  return notes;
+}
+
 function tResults(c: Ctx, r: AskEntityRecord): boolean {
   const s = toSource(r), e = r.entity;
+  const links = new Set(r.neighbours.paper?.map(p => p.id));
+  const reports = e.kind === "paper" ? [r] : dedupe([...c.related, ...c.retrieved.filter(x => links.has(x.entity.id))])
+    .filter(x => x.entity.kind === "paper");
+  if (e.kind === "trial" && e.reportedResults?.length) reports.push(r);
+  // The trial selector cannot express incidence, diagnostic accuracy or
+  // categorical distributions. Let the paper selector compare these rows
+  // with counts and percentages before a generic trial match scopes them out.
+  const observational = e.kind === "paper" && !asksForSafety(c.question.replace(/\b(?:deaths?|died)\b/gi, "mortality")) &&
+    (/\b(?:observational|real-world|epidemiology|registry|cohort|survey|screening|retrospective)\b/i.test(e.paperType ?? "") ||
+      e.reportedResults?.some(row => ["incidence-rate", "standardised-ratio", "diagnostic-accuracy"].includes(row.kind ?? "")));
+  if (!observational && (e.kind === "trial" || e.kind === "paper") && asksForTrialFigure(c.question)) {
+    const rows = trialFigures(c.question, reports, e.kind === "trial" ? e.name : "");
+    const addEfficacyOutcomes = () => {
+      for (const outcome of matchingOutcomes(c.question, r)) {
+        if (outcome.hits.some(w => /^(?:survival|response|preservation)$/.test(w))) c.b.add(s, outcome.text, "outcome");
+      }
+    };
+    if (rows.length) {
+      // Each selected report owns its population, notes and citation, even
+      // when the safety figures came from a different cut than efficacy.
+      for (const report of new Set(rows.map(x => x.report))) {
+        const selected = rows.filter(x => x.report === report);
+        const src = toSource(report);
+        const label = e.kind === "trial" ? short(r) : report.entity.authors?.split(",")[0];
+        const followUp = report.entity.name.match(/\b\d+[- ](?:year|month)s? (?:of )?follow[- ]?up\b/i)?.[0];
+        const title = [label, report.entity.year, followUp].filter(Boolean).join(", ");
+        let population = "";
+        for (const { row, text } of selected) {
+          const group = populationLabel(row);
+          if (population !== group) {
+            const analysis = row.analysisSet === "intention-to-treat" ? " (intention-to-treat analysis)" : "";
+            c.b.add(src, (population || !title ? "" : title + ". ") + group + analysis, "reported result");
+            population = group;
+          }
+          c.b.add(src, text, "reported result");
+          c.b.add(src, row.sourceConflict?.note, "source conflict");
+        }
+        if (selected.some(x => "coverage" in x) || asksForSafety(c.question)) {
+          for (const record of [report, r]) {
+            if (c.b.add(toSource(record), record.entity.caveats?.find(note => safetyConflict(note, c.question)), "source conflict")) break;
+          }
+          for (const note of safetyNotes(c.question, selected.filter(x => "coverage" in x))) c.b.add(src, note, "reported result");
+        }
+        if (selected.some(x => !("coverage" in x)) && !selected.some(x => x.row.sourceConflict)) {
+          for (const record of [report, r]) {
+            if (c.b.add(toSource(record), trialConflict(record, selected.map(x => x.text).join(" ")), "source conflict")) break;
+          }
+        }
+      }
+      if (rows.every(x => "coverage" in x)) addEfficacyOutcomes();
+      return true;
+    }
+    if (asksForSafety(c.question)) {
+      addEfficacyOutcomes();
+      c.b.add(s, "OnCo could not match this safety question to a reviewed result in the reports checked.", "reported result");
+      return true;
+    }
+  }
   if (e.kind === "trial") {
     c.b.add(s, e.tldr, "TL;DR");
     if (e.phase || e.setting) c.b.add(s, `${e.name} is a phase ${e.phase ?? "?"} trial${e.sponsor ? ` run by ${e.sponsor}` : ""}${e.enrolled ? ` with ${e.enrolled.toLocaleString()} participants` : ""}${e.setting ? `: ${e.setting}` : ""}.`, "setting");
@@ -519,8 +608,14 @@ function tResults(c: Ctx, r: AskEntityRecord): boolean {
         : `It opened in ${e.started}${e.startedType === "estimated" ? ", a date the registry still marks as estimated" : ""}.`, "start date");
     }
     c.b.add(s, e.result ? `Headline result: ${e.result}` : undefined, "result");
-    const rec = recordFromEntity(e, r.route);
-    for (const p of rec.passages.filter((x) => x.field === "outcome").slice(0, 3)) c.b.add(s, p.text, "outcome");
+    const matched = asksForTrialFigure(c.question) ? matchingOutcomes(c.question, r) : [];
+    const outcomes = matched.length ? matched : recordFromEntity(e, r.route).passages.filter(x => x.field === "outcome").slice(0, 3);
+    for (const p of outcomes) c.b.add(s, p.text, "outcome");
+    for (const line of c.b.sentences.filter(x => x.field === "result" || x.field === "outcome")) {
+      for (const record of [r, ...reports]) {
+        if (c.b.add(toSource(record), trialConflict(record, line.text), "source conflict")) break;
+      }
+    }
     for (const x of first(e.summary, 2)) c.b.add(s, x, "summary");
     c.b.add(s, e.replication ? `Replication: ${e.replication}` : undefined, "replication");
     for (const d of c.related.filter((x) => x.entity.kind === "drug").slice(0, 2)) c.b.add(toSource(d), d.entity.tldr, "TL;DR");
@@ -697,13 +792,56 @@ function tEvidence(c: Ctx, r: AskEntityRecord): boolean {
   return true;
 }
 
+// A product may still be licensed in the region for another cancer. Use exact
+// indications here, never an ancestor (e.g. a thyroid label for a medullary tumour).
+const indications = Object.values(ASK_INDICATIONS);
+function decisionsFor(cancer: string, region: Region) {
+  return indications.filter(x => x.cancer === cancer && regionCode(x.decision.authority) === region);
+}
+
+function citeDecision(c: Ctx, row: typeof indications[number], clarification?: string) {
+  const { authority, effectiveDate, url } = row.decision;
+  const summary = "indication" in row ? row.indication : row.decision.summary;
+  const drug = c.lookup(row.drug);
+  if (!drug) return;
+  const label = `${authority} record for ${drug.name} (${effectiveDate})`;
+  c.b.add(entrySource(drug), [label + ".", summary, clarification].filter(Boolean).join(" "), "regulatory claims");
+  c.readMore.push({ label, href: url });
+}
+
+/** Answer a named indication before any product-wide text, even without a reasoning card. */
+function tScopedApproval(c: Ctx, r: AskEntityRecord): boolean {
+  const region = regionFromQuestion(c.question) ?? c.region;
+  if (!region) return false;
+  const named = [r, ...c.secondary].map(x => x.entity);
+  const drugs = named.filter(e => e.kind === "drug").map(e => e.id);
+  const cancers = named.filter(e => e.kind === "cancer");
+  if (cancers.length !== 1) return false;
+  for (const row of decisionsFor(cancers[0].id, region)) {
+    if (!drugs.includes(row.drug)) continue;
+    if (drugs.length === 1) {
+      citeDecision(c, row);
+      continue;
+    }
+    // A combination question can only use a decision that accounts for all named drugs.
+    if (!("partners" in row)) continue;
+    const alternative = "alternative" in row ? row.alternative : undefined;
+    const known = new Set<string>([row.drug, ...row.partners]);
+    if (alternative) known.add(alternative.drug);
+    if (drugs.every(id => known.has(id))) citeDecision(c, row, alternative && drugs.includes(alternative.drug) ? alternative.text : undefined);
+  }
+  return c.b.sentences.length > 0;
+}
+
 /**
  * The products linked to a record that the index shows approved in a region. For the US and EU: standard-of-care
  * products first, then the rest. For any other region: the regulator's own approvals first (products approved there
  * but not in the US or EU, which is what "what did China approve" is after), then the standard of care, then the rest.
  */
 export function regionDrugs(r: AskEntityRecord, lookup: ComposeInput["lookup"], region: Region): Neighbour[] {
-  const linked = (r.neighbours.drug ?? []).filter((d) => lookup(d.id)?.regions?.includes(region));
+  const excluded = new Set<string>(decisionsFor(r.entity.id, region)
+    .filter(x => x.decision.status === "withdrawn").map(x => x.drug));
+  const linked = (r.neighbours.drug ?? []).filter(d => !excluded.has(d.id) && lookup(d.id)?.regions?.includes(region));
   const byName = (a: Neighbour, b: Neighbour) => a.name.localeCompare(b.name);
   const key = keyDrugs(r, lookup).filter((d) => linked.some((x) => x.id === d.id));
   const keyIds = new Set(key.map((d) => d.id));
@@ -723,6 +861,9 @@ function tRegionalApprovals(c: Ctx, r: AskEntityRecord): boolean {
   if (!region) return tApproval(c, r);
   c.b.add(s, e.tldr, "TL;DR");
   const label = regionName(region), reg = regulator(region);
+  for (const row of decisionsFor(e.id, region)) {
+    if (row.decision.status === "withdrawn") citeDecision(c, row);
+  }
   const all = regionDrugs(r, c.lookup, region);
   const loaded = c.related.filter((x) => x.entity.kind === "drug" && all.some((d) => d.id === x.entity.id));
   const describe = (id: string, name: string): string => {
@@ -922,7 +1063,7 @@ function addDetails(c: Ctx, records: AskEntityRecord[], max: number) {
   // With no template to lean on (general questions), every retrieved record may contribute, as the extractive path always did.
   const pool = c.intent === "general" ? records : records.filter((r) => named.has(r.entity.id) || (DETAIL_KINDS.has(r.entity.kind) && (!c.primary || linked.has(r.entity.id))));
   const recs: AskRecord[] = pool.map((r) => recordFromEntity(r.entity, r.route));
-  const a = composeAnswer(c.question, recs, { maxSentences: max + 4, perRecord: 2 });
+  const a = composeAnswer(c.question, recs, { maxSentences: max + 4, perRecord: 2, deferResults: true });
   let added = 0;
   for (const s of a.sentences) {
     if (added >= max) break;
@@ -948,6 +1089,7 @@ export function composeTemplated(input: ComposeInput): AskAnswer {
     // something else (a comparison, who makes it, cost, trials, the companies or investors around it).
     const GRADE_FIRST = new Set<Intent>(["define", "general", "treatments", "results", "side-effects", "approval", "mechanism", "biomarkers", "prognosis", "evidence", "regional-approvals"]);
     if (GRADE_FIRST.has(intent) && gradeOf(primary, input.lookup)) pick(tEvidence, "evidence");
+    if (!applied && (intent === "approval" || intent === "regional-approvals")) pick(tScopedApproval, "indication-status");
     if (!applied) switch (intent) {
       case "define": pick(tDefine, "define"); break;
       case "evidence": pick(tEvidence, "evidence"); break;
@@ -974,12 +1116,13 @@ export function composeTemplated(input: ComposeInput): AskAnswer {
     if (!applied && intent === "general") { if (b.add(toSource(primary), primary.entity.tldr, "TL;DR")) { template = "orientation"; applied = true; } }
   }
 
-  // The other records the question named, in one plain sentence each.
-  for (const r of input.secondary.slice(0, 2)) if (b.sentences.length < 9 && r.entity.id !== primary?.entity.id) b.add(toSource(r), r.entity.tldr, "TL;DR");
+  // Extra snippets could reintroduce an excluded approval or a different cohort or follow-up.
+  const scoped = template === "indication-status" || b.sentences.some(s => s.field === "reported result");
+  if (!scoped) for (const r of input.secondary.slice(0, 2)) if (b.sentences.length < 9 && r.entity.id !== primary?.entity.id) b.add(toSource(r), r.entity.tldr, "TL;DR");
 
   let answer: Answer;
   if (applied) {
-    addDetails(c, all, intent === "general" ? 5 : Math.max(0, Math.min(3, 7 - b.sentences.length)));
+    if (!scoped) addDetails(c, all, intent === "general" ? 5 : Math.max(0, Math.min(3, 7 - b.sentences.length)));
     const confidence: Answer["confidence"] = input.primaryStrong ? "high" : "medium";
     answer = { sentences: b.sentences, sources: b.sources, confidence, note: input.primaryStrong ? undefined : "No record in your question was recognised by name; the answer is built around the closest record search found. Check the chips above." };
   } else {
@@ -987,6 +1130,16 @@ export function composeTemplated(input: ComposeInput): AskAnswer {
     answer = composeAnswer(input.question, recs);
     if (!answer.sentences.length && !recs.length) answer.note = "OnCo has no record close to this question. Try naming a cancer, product, target, trial or term.";
   }
+
+  // A general prognosis page must not acquire a survival estimate from a
+  // loosely related cohort. Only study-specific questions can cross that boundary.
+  const study = /\b(?:registry|registries|cohort|study|paper|survey|series|analysis|screening|screened|reported|diagnosed|observed|genomic|sequencing|access|prevalence|incidence|observational|epidemiolog\w*|retrospective|disparities|population-based)\b/i.test(input.question);
+  const allowFigures = applied && !scoped && (primary?.entity.kind !== "trial" || template === "orientation" || study) &&
+    !["evidence", "approval", "regional-approvals"].includes(template) &&
+    (!["side-effects", "treatments", "mechanism", "prognosis"].includes(template) || study || primary?.entity.kind === "paper");
+  supplementResults(input.question, answer, all.map(r => ({
+    ...toSource(r), rows: r.entity.reportedResults, reports: r.neighbours.paper?.map(p => p.id),
+  })), allowFigures);
 
   // Read more: named records first, then the pages the template pointed at.
   const readMore: ReadMore[] = [];
@@ -1003,7 +1156,8 @@ export function composeTemplated(input: ComposeInput): AskAnswer {
   const method = [
     `Rules, not a model: the wording was read as “${INTENT_LABEL[intent]}”`,
     named.length ? `${named.length} record${named.length === 1 ? "" : "s"} resolved by name${input.resolvedNotes.length ? ` (${input.resolvedNotes.slice(0, 3).join("; ")})` : ""}` : "no record was named, so the closest records from word and concept search were used",
-    applied ? `the “${template}” template filled sentences from record fields` : "sentences were copied verbatim from the closest records",
+    answer.sentences.some(s => s.field === "reported result") ? "figures are drawn from reviewed results" :
+      applied ? `the “${template}” template filled sentences from record fields` : "sentences were copied verbatim from the closest records",
     input.pair ? `matched the curated question “${input.pair.question}” (${input.pair.source})` : "",
     "every sentence cites the record it came from; nothing is generated",
   ].filter(Boolean).join("; ") + ".";

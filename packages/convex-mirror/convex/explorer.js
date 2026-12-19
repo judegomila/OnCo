@@ -1,0 +1,1839 @@
+import {
+  internalMutationGeneric as internalMutation,
+  internalQueryGeneric as internalQuery,
+  queryGeneric as query,
+} from "convex/server";
+import { v } from "convex/values";
+import { sequence } from "./changesets.js";
+import { claimFacetFields, conflictFields } from "./explorerSchema.js";
+import { pick } from "./lib/canonical.js";
+
+const conflictSummary = doc => pick(doc, ["conflictKind", "conflictAffectsEstimate"]);
+
+function summaryArray(json) {
+  if (!json) return [];
+  try {
+    const rows = JSON.parse(json);
+    return Array.isArray(rows) ? rows : [];
+  } catch {
+    return [];
+  }
+}
+
+const entityFields = {
+  entityId: v.string(),
+  kind: v.string(),
+  name: v.string(),
+  tldr: v.string(),
+  searchText: v.string(),
+  pmid: v.optional(v.string()),
+  doi: v.optional(v.string()),
+  nctId: v.optional(v.string()),
+  year: v.optional(v.number()),
+  status: v.optional(v.string()),
+  phase: v.optional(v.string()),
+  paperType: v.optional(v.string()),
+  journal: v.optional(v.string()),
+  hasFullText: v.boolean(),
+  resultCount: v.number(),
+  conflictCount: v.number(),
+  edgeCount: v.number(),
+  tags: v.array(v.string()),
+  sha256: v.string(),
+  payload: v.string(),
+};
+
+const edgeFields = {
+  toId: v.string(),
+  toKind: v.string(),
+  toName: v.string(),
+  toTldr: v.optional(v.string()),
+  direction: v.union(v.literal("out"), v.literal("in")),
+  relation: v.string(),
+};
+
+const evidenceIndexFields = {
+  ...conflictFields,
+  kind: v.string(),
+  key: v.string(),
+  group: v.optional(v.string()),
+  rev: v.string(),
+  title: v.string(),
+  subtitle: v.optional(v.string()),
+  searchText: v.string(),
+  hasConflict: v.boolean(),
+  conflictNote: v.optional(v.string()),
+  resultKind: v.optional(v.string()),
+  entityId: v.optional(v.string()),
+};
+
+const claimFields = {
+  ...claimFacetFields,
+  claimKey: v.string(),
+  sliceId: v.string(),
+  claimId: v.string(),
+  rev: v.string(),
+  sha256: v.string(),
+  statement: v.string(),
+  claimKind: v.string(),
+  cancer: v.string(),
+  subtypes: v.array(v.string()),
+  settings: v.array(v.string()),
+  stages: v.array(v.string()),
+  rcb: v.array(v.string()),
+  drugs: v.array(v.string()),
+  strategies: v.optional(v.array(v.string())),
+  targets: v.array(v.string()),
+  payloads: v.array(v.string()),
+  endpoint: v.optional(v.string()),
+  signal: v.optional(v.string()),
+  isZeroCount: v.optional(v.boolean()),
+  hasConflict: v.optional(v.boolean()),
+  evidenceKey: v.optional(v.string()),
+  evidenceRev: v.optional(v.string()),
+  pmid: v.optional(v.string()),
+  paperId: v.optional(v.string()),
+  paperTitle: v.optional(v.string()),
+  paperYear: v.optional(v.number()),
+  openDefeatersCount: v.optional(v.number()),
+  defeatersJson: v.optional(v.string()),
+  evidenceRefsJson: v.optional(v.string()),
+  premisesJson: v.optional(v.string()),
+  decisionsJson: v.optional(v.string()),
+  inDecision: v.optional(v.boolean()),
+  premiseHasConflict: v.optional(v.boolean()),
+  isExtrapolated: v.optional(v.boolean()),
+  extrapolatedFrom: v.optional(v.string()),
+  rcbDirect: v.optional(v.boolean()),
+  priorityScore: v.optional(v.number()),
+  paperYearSort: v.optional(v.number()),
+  searchText: v.string(),
+};
+
+function facetToken(dim, value) {
+  return "fx" + dim + String(value).toLowerCase().replace(/[^a-z0-9]+/g, "") + "x";
+}
+
+function computeFallbackPriority(d) {
+  const yearBonus = d.paperYear ? Math.min(Math.max(d.paperYear - 1990, 0), 50) : 0;
+  return (
+    (d.inDecision ? 10000 : 0) +
+    (d.claimKind === "effect" || d.claimKind === "translation" || d.claimKind === "absence" ? 2000 : 0) +
+    (d.hasConflict ? 1000 : d.premiseHasConflict ? 500 : 0) +
+    (d.signal === "efficacy" ? 500 : d.signal === "safety" ? 300 : 0) -
+    (d.signal === "conduct" ? 1000 : 0) -
+    (d.isZeroCount ? 1500 : 0) +
+    yearBonus
+  );
+}
+
+function matchesFreeText(doc, queryText) {
+  const words = queryText
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean);
+  if (words.length === 0) return true;
+  const plain = doc.searchText.replace(/\bfx[a-z0-9]+x\b/g, " ").toLowerCase();
+  const tokens = plain.split(/[^a-z0-9]+/).filter(Boolean);
+  return words.every(w => tokens.some(t => t.startsWith(w)));
+}
+
+function relevanceScore(doc, queryText) {
+  const qLower = queryText.toLowerCase().trim();
+  const words = qLower.split(/[^a-z0-9]+/).filter(Boolean);
+  if (words.length === 0) return 0;
+  const stmt = (doc.statement ?? "").toLowerCase();
+  const meta = `${doc.claimId ?? ""} ${doc.paperTitle ?? ""} ${(doc.drugs ?? []).join(" ")}`.toLowerCase();
+  let score = 0;
+  if (stmt.includes(qLower)) score += 400;
+  for (const w of words) {
+    if (stmt.includes(w)) score += 80;
+    if (meta.includes(w)) score += 35;
+  }
+  return score;
+}
+
+function summaryOf(doc) {
+  return {
+    entityId: doc.entityId,
+    kind: doc.kind,
+    name: doc.name,
+    tldr: doc.tldr,
+    pmid: doc.pmid,
+    doi: doc.doi,
+    nctId: doc.nctId,
+    year: doc.year,
+    status: doc.status,
+    phase: doc.phase,
+    paperType: doc.paperType,
+    journal: doc.journal,
+    hasFullText: doc.hasFullText,
+    resultCount: doc.resultCount,
+    conflictCount: doc.conflictCount,
+    edgeCount: doc.edgeCount,
+    tags: doc.tags,
+  };
+}
+
+async function hydrateHeads(ctx, heads) {
+  const out = [];
+  for (const h of heads) {
+    if (h.status !== "live" || !h.rev) continue;
+    const body = await ctx.db.query("bodies").withIndex("by_rev", q => q.eq("rev", h.rev)).unique();
+    if (!body) continue;
+    let parsed = null;
+    try {
+      parsed = JSON.parse(body.json);
+    } catch {
+      parsed = null;
+    }
+    out.push({
+      kind: h.kind,
+      key: h.key,
+      group: h.group,
+      ordinal: h.ordinal,
+      rev: h.rev,
+      seq: h.seq,
+      body: parsed,
+    });
+  }
+  return out;
+}
+
+// ---------- Public Read-Only Queries (called live by convex/react Explorer) ----------
+
+export const overview = query({
+  args: {},
+  handler: async ctx => {
+    const stats = await ctx.db.query("explorerStats").withIndex("by_key", q => q.eq("key", "latest")).unique();
+    const editions = await ctx.db.query("dataEditions").withIndex("by_seq").order("desc").take(50);
+    const promotion = await sequence(ctx, "promotion");
+    const published = await sequence(ctx, "published");
+    return {
+      stats: stats
+        ? {
+            commit: stats.commit,
+            syncedAt: stats.syncedAt,
+            editionSeq: stats.editionSeq ?? null,
+            editionManifestSha256: stats.editionManifestSha256 ?? null,
+            editionContentSha256: stats.editionContentSha256 ?? null,
+            totalEntities: stats.totalEntities,
+            totalEdges: stats.totalEdges,
+            totalEvidenceRows: stats.totalEvidenceRows,
+            totalPaperResults: stats.totalPaperResults,
+            totalClaims: stats.totalClaims,
+            totalDefeaters: stats.totalDefeaters,
+            totalOpenDefeaters: stats.totalOpenDefeaters ?? null,
+            totalBindings: stats.totalBindings,
+            totalCohorts: stats.totalCohorts,
+            totalDecisionModels: stats.totalDecisionModels,
+            totalSlices: stats.totalSlices,
+            totalConflicts: stats.totalConflicts,
+            conflictPapers: stats.conflictPapers,
+            fullTextPapers: stats.fullTextPapers,
+            entityCounts: JSON.parse(stats.entityCountsJson),
+            evidenceCounts: JSON.parse(stats.evidenceCountsJson),
+            slices: JSON.parse(stats.slicesJson),
+            claimFacets: stats.claimFacetsJson ? JSON.parse(stats.claimFacetsJson) : null,
+          }
+        : null,
+      tip: {
+        seq: promotion?.value ?? 0,
+        inFlight: promotion?.inFlight ?? null,
+        published: published?.value ?? null,
+      },
+      editions: editions.map(e => ({
+        seq: e.seq,
+        manifestSha256: e.manifestSha256,
+        contentSha256: e.contentSha256,
+        rows: e.rows,
+        bytes: e.bytes,
+        parentSeq: e.parentSeq ?? null,
+      })),
+    };
+  },
+});
+
+export const searchEntities = query({
+  args: {
+    q: v.optional(v.string()),
+    kind: v.optional(v.string()),
+    hasFullText: v.optional(v.boolean()),
+    sort: v.optional(v.union(v.literal("name"), v.literal("results"), v.literal("conflicts"))),
+    limit: v.optional(v.number()),
+  },
+  handler: async (ctx, { q, kind, hasFullText, sort, limit }) => {
+    const take = Math.min(Math.max(limit ?? 40, 1), 100);
+    const text = (q ?? "").trim();
+
+    if (text) {
+      // Check exact entityId / PMID / NCT direct hit first so exact IDs always surface at #1
+      const exactHits = [];
+      const byId = await ctx.db.query("explorerEntities").withIndex("by_entity_id", idx => idx.eq("entityId", text)).unique();
+      if (byId && (!kind || byId.kind === kind) && (hasFullText === undefined || byId.hasFullText === hasFullText)) {
+        exactHits.push(byId);
+      }
+      if (/^\d{6,9}$/.test(text)) {
+        const byPmid = await ctx.db.query("explorerEntities").withIndex("by_pmid", idx => idx.eq("pmid", text)).take(3);
+        for (const hit of byPmid) {
+          if (!exactHits.some(x => x.entityId === hit.entityId) && (!kind || hit.kind === kind)) exactHits.push(hit);
+        }
+      }
+      if (/^NCT\d{6,10}$/i.test(text)) {
+        const byNct = await ctx.db.query("explorerEntities").withIndex("by_nct", idx => idx.eq("nctId", text.toUpperCase())).take(3);
+        for (const hit of byNct) {
+          if (!exactHits.some(x => x.entityId === hit.entityId) && (!kind || hit.kind === kind)) exactHits.push(hit);
+        }
+      }
+
+      const docs = await ctx.db
+        .query("explorerEntities")
+        .withSearchIndex("search_entities", sq => {
+          let builder = sq.search("searchText", text);
+          if (kind) builder = builder.eq("kind", kind);
+          if (hasFullText !== undefined) builder = builder.eq("hasFullText", hasFullText);
+          return builder;
+        })
+        .take(take);
+
+      const seen = new Set(exactHits.map(x => x.entityId));
+      const merged = [...exactHits, ...docs.filter(d => !seen.has(d.entityId))].slice(0, take);
+      return { items: merged.map(summaryOf), mode: "search" };
+    }
+
+    const activeKind = kind || "cancer";
+    const order = sort ?? (activeKind === "paper" || activeKind === "trial" ? "results" : "name");
+    let docs;
+    if (order === "results") {
+      docs = await ctx.db
+        .query("explorerEntities")
+        .withIndex("by_kind_results", idx => idx.eq("kind", activeKind))
+        .order("desc")
+        .take(hasFullText ? take * 2 : take);
+    } else if (order === "conflicts") {
+      docs = await ctx.db
+        .query("explorerEntities")
+        .withIndex("by_kind_conflicts", idx => idx.eq("kind", activeKind))
+        .order("desc")
+        .take(hasFullText ? take * 2 : take);
+    } else {
+      docs = await ctx.db
+        .query("explorerEntities")
+        .withIndex("by_kind_name", idx => idx.eq("kind", activeKind))
+        .order("asc")
+        .take(hasFullText ? take * 2 : take);
+    }
+    if (hasFullText !== undefined) docs = docs.filter(d => d.hasFullText === hasFullText);
+    return { items: docs.slice(0, take).map(summaryOf), mode: "browse" };
+  },
+});
+
+export const getEntity = query({
+  args: { entityId: v.string() },
+  handler: async (ctx, { entityId }) => {
+    let doc = await ctx.db.query("explorerEntities").withIndex("by_entity_id", q => q.eq("entityId", entityId)).unique();
+    if (!doc && /^\d{6,9}$/.test(entityId)) {
+      doc = await ctx.db.query("explorerEntities").withIndex("by_pmid", q => q.eq("pmid", entityId)).first();
+    }
+    if (!doc && /^NCT\d{6,10}$/i.test(entityId)) {
+      doc = await ctx.db.query("explorerEntities").withIndex("by_nct", q => q.eq("nctId", entityId.toUpperCase())).first();
+    }
+    if (!doc) return null;
+
+    const edges = await ctx.db.query("explorerEdges").withIndex("by_from", q => q.eq("fromId", doc.entityId)).take(350);
+    const grouped = {};
+    for (const edge of edges) {
+      (grouped[edge.toKind] ??= []).push({
+        toId: edge.toId,
+        toKind: edge.toKind,
+        toName: edge.toName,
+        toTldr: edge.toTldr,
+        direction: edge.direction,
+        relation: edge.relation,
+      });
+    }
+
+    // Hydrate live canonical paper-result rows directly from `heads` + `bodies`
+    let paperResults = [];
+    let linkedPmids = [];
+    if (doc.kind === "paper" && doc.pmid) {
+      linkedPmids = [doc.pmid];
+      const heads = await ctx.db
+        .query("heads")
+        .withIndex("by_kind_group", q => q.eq("kind", "paper-result").eq("group", doc.pmid))
+        .take(120);
+      paperResults = await hydrateHeads(ctx, heads);
+    } else if (doc.kind === "trial") {
+      // Find linked paper entities from edges, resolve their PMIDs, and pull top live results from `heads`+`bodies`
+      const paperEdges = (grouped.paper ?? []).slice(0, 6);
+      for (const pe of paperEdges) {
+        const pdoc = await ctx.db.query("explorerEntities").withIndex("by_entity_id", q => q.eq("entityId", pe.toId)).unique();
+        if (pdoc?.pmid && !linkedPmids.includes(pdoc.pmid)) linkedPmids.push(pdoc.pmid);
+      }
+      for (const pmid of linkedPmids.slice(0, 4)) {
+        const heads = await ctx.db
+          .query("heads")
+          .withIndex("by_kind_group", q => q.eq("kind", "paper-result").eq("group", pmid))
+          .take(40);
+        const rows = await hydrateHeads(ctx, heads);
+        paperResults.push(...rows);
+      }
+    }
+
+    return {
+      entity: summaryOf(doc),
+      payload: JSON.parse(doc.payload),
+      edgesByKind: grouped,
+      totalEdgesLoaded: edges.length,
+      linkedPmids,
+      paperResults,
+    };
+  },
+});
+
+export const getPaperResults = query({
+  args: {
+    pmid: v.string(),
+    onlyConflicts: v.optional(v.boolean()),
+    limit: v.optional(v.number()),
+  },
+  handler: async (ctx, { pmid, onlyConflicts, limit }) => {
+    const take = Math.min(Math.max(limit ?? 150, 1), 300);
+    const heads = await ctx.db
+      .query("heads")
+      .withIndex("by_kind_group", q => q.eq("kind", "paper-result").eq("group", pmid))
+      .take(take);
+    let rows = await hydrateHeads(ctx, heads);
+    if (onlyConflicts) {
+      rows = rows.filter(r => r.body && typeof r.body === "object" && r.body.sourceConflict);
+    }
+    const paper = await ctx.db.query("explorerEntities").withIndex("by_pmid", q => q.eq("pmid", pmid)).first();
+    return {
+      pmid,
+      paper: paper ? summaryOf(paper) : null,
+      rows,
+    };
+  },
+});
+
+export const searchEvidence = query({
+  args: {
+    q: v.optional(v.string()),
+    kind: v.optional(v.string()),
+    group: v.optional(v.string()),
+    hasConflict: v.optional(v.boolean()),
+    limit: v.optional(v.number()),
+  },
+  handler: async (ctx, { q, kind, group, hasConflict, limit }) => {
+    const take = Math.min(Math.max(limit ?? 30, 1), 80);
+    const text = (q ?? "").trim();
+    let docs;
+    if (text) {
+      docs = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withSearchIndex("search_evidence", sq => {
+          let builder = sq.search("searchText", text);
+          if (kind) builder = builder.eq("kind", kind);
+          if (group) builder = builder.eq("group", group);
+          if (hasConflict !== undefined) builder = builder.eq("hasConflict", hasConflict);
+          return builder;
+        })
+        .take(take);
+    } else if (hasConflict === true) {
+      docs = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_conflict", idx => {
+          const base = idx.eq("hasConflict", true);
+          if (kind && group) return base.eq("kind", kind).eq("group", group);
+          if (kind) return base.eq("kind", kind);
+          return base;
+        })
+        .take(take);
+    } else if (kind && group) {
+      docs = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_kind_group", idx => idx.eq("kind", kind).eq("group", group))
+        .take(take);
+    } else if (kind) {
+      docs = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_kind_group", idx => idx.eq("kind", kind))
+        .take(take);
+    } else {
+      docs = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_conflict", idx => idx.eq("hasConflict", true))
+        .take(take);
+    }
+
+    const hydrated = await Promise.all(
+      docs.map(async d => {
+        const body = await ctx.db.query("bodies").withIndex("by_rev", bq => bq.eq("rev", d.rev)).unique();
+        return {
+          kind: d.kind,
+          key: d.key,
+          group: d.group ?? null,
+          rev: d.rev,
+          title: d.title,
+          subtitle: d.subtitle ?? null,
+          hasConflict: d.hasConflict,
+          conflictNote: d.conflictNote ?? null,
+          ...conflictSummary(d),
+          resultKind: d.resultKind ?? null,
+          entityId: d.entityId ?? null,
+          body: body ? JSON.parse(body.json) : null,
+        };
+      }),
+    );
+    return { items: hydrated };
+  },
+});
+
+export const searchClaims = query({
+  args: {
+    q: v.optional(v.string()),
+    claimId: v.optional(v.string()),
+    claimKey: v.optional(v.string()),
+    cancer: v.optional(v.string()),
+    subtype: v.optional(v.string()),
+    setting: v.optional(v.string()),
+    stage: v.optional(v.string()),
+    rcb: v.optional(v.string()),
+    drug: v.optional(v.string()),
+    target: v.optional(v.string()),
+    payload: v.optional(v.string()),
+    endpoint: v.optional(v.string()),
+    claimKind: v.optional(v.string()),
+    sliceId: v.optional(v.string()),
+    signal: v.optional(v.string()),
+    hasConflict: v.optional(v.boolean()),
+    hideZero: v.optional(v.boolean()),
+    inDecision: v.optional(v.boolean()),
+    sort: v.optional(v.union(v.literal("priority"), v.literal("relevance"), v.literal("newest"))),
+    offset: v.optional(v.number()),
+    limit: v.optional(v.number()),
+  },
+  handler: async (
+    ctx,
+    {
+      q,
+      claimId,
+      claimKey,
+      cancer,
+      subtype,
+      setting,
+      stage,
+      rcb,
+      drug,
+      target,
+      payload,
+      endpoint,
+      claimKind,
+      sliceId,
+      signal,
+      hasConflict,
+      hideZero,
+      inDecision,
+      sort,
+      offset,
+      limit,
+    },
+  ) => {
+    const take = Math.min(Math.max(Math.floor(limit ?? 50), 1), 80);
+    const start = Math.max(0, Math.floor(offset ?? 0));
+    const text = (q ?? "").trim();
+    const exactKey = (claimKey ?? "").trim();
+    const exactId = (claimId ?? "").trim();
+    const exactSignal = signal && signal !== "clinical" ? signal : undefined;
+    const activeSort = sort ?? (text ? "relevance" : "priority");
+
+    // Load lightweight stats/checkpoints once when needed for global routing or O(1) deep offset seeks.
+    let cachedStats = null;
+    let cachedCp = null;
+    const loadCheckpoints = async () => {
+      if (cachedStats === null) {
+        cachedStats =
+          (await ctx.db.query("explorerStats").withIndex("by_key", sq => sq.eq("key", "latest")).unique()) ?? false;
+        if (cachedStats && cachedStats.claimCheckpointsJson) {
+          try {
+            cachedCp = JSON.parse(cachedStats.claimCheckpointsJson);
+          } catch {
+            cachedCp = null;
+          }
+        }
+      }
+      return cachedCp;
+    };
+
+    // Infer cancer automatically when any active structured facet belongs uniquely to a single cancer
+    // (e.g. triple-negative -> breast-cancer, rcb-ii -> breast-cancer) so global queries get exact B-tree completeness.
+    let effectiveCancer = cancer;
+    if (!effectiveCancer && !exactKey && !exactId && !sliceId && (subtype || rcb || drug || target || payload || stage)) {
+      const cp = await loadCheckpoints();
+      const sc = cp?.singleCancer;
+      const mapped =
+        (rcb && sc?.rcb?.[rcb]) ||
+        (subtype && (sc?.subtype?.[subtype] ?? cp?.subtypeToCancer?.[subtype])) ||
+        (payload && sc?.payload?.[payload]) ||
+        (drug && sc?.drug?.[drug]) ||
+        (target && sc?.target?.[target]) ||
+        (stage && sc?.stage?.[stage]);
+      if (mapped) effectiveCancer = mapped;
+    }
+
+    const matchesFilters = d => {
+      if (effectiveCancer && d.cancer !== effectiveCancer) return false;
+      if (claimKind && d.claimKind !== claimKind) return false;
+      if (endpoint && d.endpoint !== endpoint) return false;
+      if (sliceId && d.sliceId !== sliceId) return false;
+      if (exactSignal && d.signal !== exactSignal) return false;
+      if (signal === "clinical" && d.signal === "conduct") return false;
+      if (hasConflict !== undefined && Boolean(d.hasConflict) !== hasConflict) return false;
+      if (hideZero && d.isZeroCount) return false;
+      if (inDecision !== undefined && Boolean(d.inDecision) !== inDecision) return false;
+      if (subtype && !d.subtypes.includes(subtype)) return false;
+      if (setting && !d.settings.includes(setting) && !d.settingAliases?.includes(setting)) return false;
+      if (stage && !d.stages.includes(stage)) return false;
+      if (rcb && !d.rcb.includes(rcb)) return false;
+      if (drug && !d.drugs.includes(drug)) return false;
+      if (target && !d.targets.includes(target)) return false;
+      if (payload && !d.payloads.includes(payload)) return false;
+      if (text && !matchesFreeText(d, text)) return false;
+      return true;
+    };
+
+    let page = [];
+    let totalMatched = 0;
+    let hasMore = false;
+    let truncated = false;
+    let truncationReason = null;
+
+    const hasOtherArrayFacet = Boolean(subtype || stage || rcb || drug || target || payload);
+    const onlySetting = setting && !hasOtherArrayFacet;
+    const hasArrayFacet = Boolean(setting || hasOtherArrayFacet);
+    const useStreamingBrowse =
+      !exactKey &&
+      !exactId &&
+      !sliceId &&
+      !effectiveCancer &&
+      inDecision !== true &&
+      hasConflict !== true &&
+      exactSignal !== "conduct" &&
+      !text &&
+      (!hasArrayFacet || (onlySetting && Array.isArray((await loadCheckpoints())?.settingPriority?.[setting])));
+
+    if (useStreamingBrowse) {
+      const cp = await loadCheckpoints();
+      const step = (onlySetting && cp?.settingSteps?.[setting]) || cp?.step || 400;
+
+      // Helper: stream across 1..3 B-tree range segments starting at an exact checkpoint key.
+      const streamSegments = async (segments, skipCount, maxScan) => {
+        const collected = [];
+        let matched = 0;
+        let scanned = 0;
+        let hitEnd = true;
+        // An exact checkpoint total already answers hasMore.
+        const need = skipCount + take + (exactTotal === null ? 1 : 0);
+        outer: for (const seg of segments) {
+          const rows = exactTotal !== null && !onlySetting && singleFilterCount === 0
+            ? await seg.take(Math.min(need - matched, maxScan - scanned))
+            : seg;
+          for await (const d of rows) {
+            scanned++;
+            if (matchesFilters(d)) {
+              if (matched >= skipCount && collected.length < take) collected.push(d);
+              matched++;
+              if (matched >= need) {
+                hitEnd = false;
+                break outer;
+              }
+            }
+            if (scanned >= maxScan) {
+              hitEnd = false;
+              break outer;
+            }
+          }
+        }
+        return { collected, matched, hitEnd, hitScanCap: scanned >= maxScan };
+      };
+
+      const makePrioSegments = (indexName, eqPairs, cpScore, ck) => {
+        const applyEq = idx => {
+          let b = idx;
+          for (const [f, v] of eqPairs) b = b.eq(f, v);
+          return b;
+        };
+        return [
+          ctx.db
+            .query("explorerClaims")
+            .withIndex(indexName, idx => applyEq(idx).eq("priorityScore", cpScore).lte("claimKey", ck))
+            .order("desc"),
+          ctx.db
+            .query("explorerClaims")
+            .withIndex(indexName, idx => applyEq(idx).lt("priorityScore", cpScore))
+            .order("desc"),
+        ];
+      };
+
+      const makeNewestSegments = (indexName, eqPairs, cy, cpScore, ck) => {
+        const applyEq = idx => {
+          let b = idx;
+          for (const [f, v] of eqPairs) b = b.eq(f, v);
+          return b;
+        };
+        return [
+          ctx.db
+            .query("explorerClaims")
+            .withIndex(indexName, idx =>
+              applyEq(idx).eq("paperYearSort", cy).eq("priorityScore", cpScore).lte("claimKey", ck),
+            )
+            .order("desc"),
+          ctx.db
+            .query("explorerClaims")
+            .withIndex(indexName, idx => applyEq(idx).eq("paperYearSort", cy).lt("priorityScore", cpScore))
+            .order("desc"),
+          ctx.db
+            .query("explorerClaims")
+            .withIndex(indexName, idx => applyEq(idx).lt("paperYearSort", cy))
+            .order("desc"),
+        ];
+      };
+
+      // Eliminate mathematically redundant predicates for checkpoint routing (matchesFilters still checks all args).
+      let effSignal = signal;
+      let effExactSignal = exactSignal;
+      if (cp) {
+        if (
+          effSignal === "clinical" &&
+          ((endpoint && !cp.endpointHasConduct?.[endpoint]) || (claimKind && cp.kindPureClinical?.[claimKind]))
+        ) {
+          effSignal = "";
+        }
+        if (
+          effExactSignal &&
+          claimKind &&
+          endpoint &&
+          cp.kindEndpointPureSignal?.[`${claimKind}|${endpoint}`] === effExactSignal
+        ) {
+          effSignal = "";
+          effExactSignal = "";
+        }
+      }
+
+      const baseFilterCount =
+        (effSignal ? 1 : 0) +
+        (endpoint ? 1 : 0) +
+        (claimKind ? 1 : 0) +
+        (inDecision !== undefined ? 1 : 0) +
+        (hasConflict !== undefined ? 1 : 0);
+      const singleFilterCount = baseFilterCount + (hideZero ? 1 : 0);
+
+      let checkpointList = null;
+      let exactTotal = null;
+      let cpSpec = null;
+
+      if (cp) {
+        const isNewest = activeSort === "newest";
+        if (onlySetting) {
+          if (singleFilterCount === 0 && cp.settingPriority?.[setting]) {
+            checkpointList = isNewest ? cp.settingNewest?.[setting] : cp.settingPriority[setting];
+            exactTotal = cp.totals?.setting?.[setting] ?? null;
+            cpSpec = { isNewest, index: isNewest ? "by_newest" : "by_priority", eqPairs: [] };
+          }
+        } else if (singleFilterCount === 0) {
+          checkpointList = isNewest ? cp.newest : cp.priority;
+          exactTotal = cp.totals?.all ?? null;
+          cpSpec = { isNewest, index: isNewest ? "by_newest" : "by_priority", eqPairs: [] };
+        } else if (hideZero && baseFilterCount >= 1 && baseFilterCount <= 2) {
+          // Check precomputed non-zero checkpoints for high-volume single & 2-filter indexed combinations.
+          let nzKey = null;
+          let nzSpec = null;
+          if (baseFilterCount === 1) {
+            if (effExactSignal === "safety" || effExactSignal === "efficacy") {
+              nzKey = `sig:${effExactSignal}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_signal_newest" : "by_signal_priority",
+                eqPairs: [["signal", effExactSignal]],
+              };
+            } else if (claimKind) {
+              nzKey = `kind:${claimKind}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_kind_newest" : "by_kind_priority",
+                eqPairs: [["claimKind", claimKind]],
+              };
+            } else if (endpoint) {
+              nzKey = `ep:${endpoint}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_endpoint_newest" : "by_endpoint_priority",
+                eqPairs: [["endpoint", endpoint]],
+              };
+            }
+          } else if (baseFilterCount === 2) {
+            if (claimKind && endpoint) {
+              nzKey = `ke:${claimKind}|${endpoint}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_kind_endpoint_newest" : "by_kind_endpoint_priority",
+                eqPairs: [
+                  ["claimKind", claimKind],
+                  ["endpoint", endpoint],
+                ],
+              };
+            } else if (claimKind && effExactSignal) {
+              nzKey = `ks:${claimKind}|${effExactSignal}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_kind_signal_newest" : "by_kind_signal_priority",
+                eqPairs: [
+                  ["claimKind", claimKind],
+                  ["signal", effExactSignal],
+                ],
+              };
+            } else if (endpoint && effExactSignal) {
+              nzKey = `es:${endpoint}|${effExactSignal}`;
+              nzSpec = {
+                isNewest,
+                index: isNewest ? "by_endpoint_signal_newest" : "by_endpoint_signal_priority",
+                eqPairs: [
+                  ["endpoint", endpoint],
+                  ["signal", effExactSignal],
+                ],
+              };
+            }
+          }
+          if (nzKey && nzSpec) {
+            const nzList = isNewest ? cp.nonZeroNewestMap?.[nzKey] : cp.nonZeroPrioMap?.[nzKey];
+            if (nzList) {
+              checkpointList = nzList;
+              exactTotal = cp.totals?.nonZeroMap?.[nzKey] ?? null;
+              cpSpec = nzSpec;
+            }
+          }
+        } else if (singleFilterCount === 1) {
+          if (effExactSignal === "safety") {
+            checkpointList = isNewest ? cp.newestSignalSafety : cp.signalSafety;
+            exactTotal = cp.totals?.signal?.safety ?? null;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_signal_newest" : "by_signal_priority",
+              eqPairs: [["signal", "safety"]],
+            };
+          } else if (effExactSignal === "efficacy") {
+            checkpointList = isNewest ? cp.newestSignalEfficacy : cp.signalEfficacy;
+            exactTotal = cp.totals?.signal?.efficacy ?? null;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_signal_newest" : "by_signal_priority",
+              eqPairs: [["signal", "efficacy"]],
+            };
+          } else if (effSignal === "clinical") {
+            checkpointList = isNewest ? cp.newestSignalClinical : cp.signalClinical;
+            exactTotal = cp.totals?.signal?.clinical ?? null;
+            cpSpec = { isNewest, index: isNewest ? "by_newest" : "by_priority", eqPairs: [] };
+          } else if (inDecision === false) {
+            checkpointList = isNewest ? cp.newestInDecisionFalse : cp.inDecisionFalse;
+            exactTotal = cp.totals?.inDecision?.false ?? null;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_decision_newest" : "by_decision_priority",
+              eqPairs: [["inDecision", false]],
+            };
+          } else if (hasConflict === false) {
+            checkpointList = isNewest ? cp.newestHasConflictFalse : cp.hasConflictFalse;
+            exactTotal = cp.totals?.hasConflict?.false ?? null;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_conflict_newest" : "by_conflict_priority",
+              eqPairs: [["hasConflict", false]],
+            };
+          } else if (hideZero) {
+            checkpointList = isNewest ? cp.newestNonZero : cp.nonZero;
+            exactTotal = cp.totals?.nonZero ?? null;
+            cpSpec = { isNewest, index: isNewest ? "by_newest" : "by_priority", eqPairs: [] };
+          } else if (claimKind) {
+            checkpointList = isNewest ? cp.kindNewest?.[claimKind] : cp.kindPriority?.[claimKind];
+            exactTotal = cp.totals?.claimKind?.[claimKind] ?? 0;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_kind_newest" : "by_kind_priority",
+              eqPairs: [["claimKind", claimKind]],
+            };
+          } else if (endpoint) {
+            checkpointList = isNewest ? cp.endpointNewest?.[endpoint] : cp.endpointPriority?.[endpoint];
+            exactTotal = cp.totals?.endpoint?.[endpoint] ?? 0;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_endpoint_newest" : "by_endpoint_priority",
+              eqPairs: [["endpoint", endpoint]],
+            };
+          }
+        } else if (singleFilterCount === 2) {
+          if (claimKind && endpoint) {
+            const ke = `${claimKind}|${endpoint}`;
+            const list = isNewest ? cp.kindEndpointNewest?.[ke] : cp.kindEndpointPriority?.[ke];
+            if (list) {
+              checkpointList = list;
+              exactTotal = cp.totals?.kindEndpoint?.[ke] ?? null;
+              cpSpec = {
+                isNewest,
+                index: isNewest ? "by_kind_endpoint_newest" : "by_kind_endpoint_priority",
+                eqPairs: [
+                  ["claimKind", claimKind],
+                  ["endpoint", endpoint],
+                ],
+              };
+            }
+          } else if (claimKind && effExactSignal) {
+            const ks = `${claimKind}|${effExactSignal}`;
+            const list = isNewest ? cp.kindSignalNewest?.[ks] : cp.kindSignalPriority?.[ks];
+            if (list) {
+              checkpointList = list;
+              exactTotal = cp.totals?.kindSignal?.[ks] ?? null;
+              cpSpec = {
+                isNewest,
+                index: isNewest ? "by_kind_signal_newest" : "by_kind_signal_priority",
+                eqPairs: [
+                  ["claimKind", claimKind],
+                  ["signal", effExactSignal],
+                ],
+              };
+            }
+          } else if (endpoint && effExactSignal) {
+            const es = `${endpoint}|${effExactSignal}`;
+            const list = isNewest ? cp.endpointSignalNewest?.[es] : cp.endpointSignalPriority?.[es];
+            if (list) {
+              checkpointList = list;
+              exactTotal = cp.totals?.endpointSignal?.[es] ?? null;
+              cpSpec = {
+                isNewest,
+                index: isNewest ? "by_endpoint_signal_newest" : "by_endpoint_signal_priority",
+                eqPairs: [
+                  ["endpoint", endpoint],
+                  ["signal", effExactSignal],
+                ],
+              };
+            }
+          } else if (effExactSignal && inDecision === false && cp.signalDecFalsePriority?.[effExactSignal]) {
+            checkpointList = isNewest ? cp.signalDecFalseNewest?.[effExactSignal] : cp.signalDecFalsePriority[effExactSignal];
+            exactTotal = cp.totals?.signalDecFalse?.[effExactSignal] ?? null;
+            cpSpec = {
+              isNewest,
+              index: isNewest ? "by_signal_decision_newest" : "by_signal_decision_priority",
+              eqPairs: [
+                ["signal", effExactSignal],
+                ["inDecision", false],
+              ],
+            };
+          }
+        }
+      }
+
+      if (exactTotal !== null && start >= exactTotal) {
+        page = [];
+        totalMatched = exactTotal;
+        hasMore = false;
+        truncated = false;
+      } else if (checkpointList && checkpointList.length > 0 && cpSpec) {
+        const cpIdx = Math.min(Math.floor(start / step), checkpointList.length - 1);
+        const rem = start - cpIdx * step;
+        const entry = checkpointList[cpIdx];
+        const segments = cpSpec.isNewest
+          ? makeNewestSegments(cpSpec.index, cpSpec.eqPairs, entry[0], entry[1], entry[2])
+          : makePrioSegments(cpSpec.index, cpSpec.eqPairs, entry[0], entry[1]);
+        const res = await streamSegments(segments, rem, 3500);
+        page = res.collected;
+        totalMatched = exactTotal ?? cpIdx * step + res.matched;
+        truncated = res.hitScanCap && page.length < take;
+        if (truncated) truncationReason = "scan";
+        hasMore = exactTotal !== null ? !truncated && start + page.length < exactTotal : res.matched > rem + take;
+      } else {
+        // Fallback bounded stream for compound multi-filter global combinations (safe <= 3,500 docs so it never hits 16 MiB).
+        // Always choose the SMALLEST indexed candidate population using precomputed checkpoint counts so selective
+        // endpoints (e.g. early-death: 24, pCR: 211) or kind+signal pairs (rate+safety: 24) scan 100% completely.
+        const isNewest = activeSort === "newest";
+        const streamOptions = [];
+        if (claimKind && endpoint) {
+          const ke = `${claimKind}|${endpoint}`;
+          const cnt =
+            cp?.totals?.kindEndpoint?.[ke] ??
+            Math.min(cp?.totals?.endpoint?.[endpoint] ?? 400, cp?.totals?.claimKind?.[claimKind] ?? 400);
+          streamOptions.push({
+            count: cnt,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_kind_endpoint_newest" : "by_kind_endpoint_priority", idx =>
+                  idx.eq("claimKind", claimKind).eq("endpoint", endpoint),
+                )
+                .order("desc"),
+          });
+        }
+        if (claimKind && exactSignal) {
+          const ks = `${claimKind}|${exactSignal}`;
+          const cnt = cp?.totals?.kindSignal?.[ks] ?? 400;
+          streamOptions.push({
+            count: cnt,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_kind_signal_newest" : "by_kind_signal_priority", idx =>
+                  idx.eq("claimKind", claimKind).eq("signal", exactSignal),
+                )
+                .order("desc"),
+          });
+        }
+        if (endpoint && exactSignal) {
+          const es = `${endpoint}|${exactSignal}`;
+          const cnt =
+            cp?.totals?.endpointSignal?.[es] ??
+            Math.min(cp?.totals?.endpoint?.[endpoint] ?? 400, cp?.totals?.signal?.[exactSignal] ?? 400);
+          streamOptions.push({
+            count: cnt,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_endpoint_signal_newest" : "by_endpoint_signal_priority", idx =>
+                  idx.eq("endpoint", endpoint).eq("signal", exactSignal),
+                )
+                .order("desc"),
+          });
+        }
+        if (exactSignal && inDecision !== undefined) {
+          const cnt =
+            inDecision === false
+              ? (cp?.totals?.signalDecFalse?.[exactSignal] ?? cp?.totals?.signal?.[exactSignal] ?? 999999)
+              : (cp?.totals?.inDecision?.true ?? 999999);
+          streamOptions.push({
+            count: cnt,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_signal_decision_newest" : "by_signal_decision_priority", idx =>
+                  idx.eq("signal", exactSignal).eq("inDecision", inDecision),
+                )
+                .order("desc"),
+          });
+        }
+        if (endpoint) {
+          streamOptions.push({
+            count: cp?.totals?.endpoint?.[endpoint] ?? 999999,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_endpoint_newest" : "by_endpoint_priority", idx => idx.eq("endpoint", endpoint))
+                .order("desc"),
+          });
+        }
+        if (claimKind) {
+          streamOptions.push({
+            count: cp?.totals?.claimKind?.[claimKind] ?? 999999,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_kind_newest" : "by_kind_priority", idx => idx.eq("claimKind", claimKind))
+                .order("desc"),
+          });
+        }
+        if (exactSignal) {
+          streamOptions.push({
+            count: cp?.totals?.signal?.[exactSignal] ?? 999999,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_signal_newest" : "by_signal_priority", idx => idx.eq("signal", exactSignal))
+                .order("desc"),
+          });
+        }
+        if (inDecision !== undefined) {
+          streamOptions.push({
+            count: cp?.totals?.inDecision?.[String(inDecision)] ?? 999999,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_decision_newest" : "by_decision_priority", idx =>
+                  idx.eq("inDecision", inDecision),
+                )
+                .order("desc"),
+          });
+        }
+        if (hasConflict !== undefined) {
+          streamOptions.push({
+            count: cp?.totals?.hasConflict?.[String(hasConflict)] ?? 999999,
+            build: () =>
+              ctx.db
+                .query("explorerClaims")
+                .withIndex(isNewest ? "by_conflict_newest" : "by_conflict_priority", idx =>
+                  idx.eq("hasConflict", hasConflict),
+                )
+                .order("desc"),
+          });
+        }
+        streamOptions.sort((a, b) => a.count - b.count);
+        const bestStreamOpt = streamOptions[0];
+        const stream = bestStreamOpt
+          ? bestStreamOpt.build()
+          : ctx.db
+              .query("explorerClaims")
+              .withIndex(isNewest ? "by_newest" : "by_priority")
+              .order("desc");
+
+        // When the smallest candidate index fits within 3,500 docs, scan all of it so totalMatched is 100% exact!
+        const smallEnoughForExactCount = Boolean(bestStreamOpt && bestStreamOpt.count <= 3500);
+        let collected = [];
+        let matched = 0;
+        let scanned = 0;
+        let hitEnd = true;
+        const need = start + take + 1;
+        for await (const d of stream) {
+          scanned++;
+          if (matchesFilters(d)) {
+            if (matched >= start && collected.length < take) collected.push(d);
+            matched++;
+            if (!smallEnoughForExactCount && matched >= need) {
+              hitEnd = false;
+              break;
+            }
+          }
+          if (scanned >= 3500) {
+            hitEnd = false;
+            break;
+          }
+        }
+        page = collected;
+        totalMatched = matched;
+        truncated = !hitEnd;
+        if (truncated) truncationReason = "scan";
+        hasMore = matched > start + take || (truncated && page.length === take);
+      }
+    } else {
+      let docs = [];
+      let usedSearchIndex = false;
+      let mergedMultiWord = false;
+
+      if (exactKey) {
+        const one = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_claim_key", idx => idx.eq("claimKey", exactKey))
+          .unique();
+        docs = one ? [one] : [];
+      } else if (exactId) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_claim_id", idx => idx.eq("claimId", exactId))
+          .collect();
+      } else if (sliceId) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_slice_priority", idx => idx.eq("sliceId", sliceId))
+          .order("desc")
+          .collect();
+      } else if (effectiveCancer && inDecision === true) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_cancer_decision_priority", idx => idx.eq("cancer", effectiveCancer).eq("inDecision", true))
+          .order("desc")
+          .collect();
+      } else if (effectiveCancer && hasConflict === true) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_cancer_conflict_priority", idx => idx.eq("cancer", effectiveCancer).eq("hasConflict", true))
+          .order("desc")
+          .collect();
+      } else if (effectiveCancer && exactSignal) {
+        // Sync only stores kind/signal totals above 400. Probe unlisted
+        // pairs across cancers, falling back if the checkpoint is stale.
+        const counts = claimKind && (await loadCheckpoints())?.totals?.kindSignal;
+        const pair = counts && counts[`${claimKind}|${exactSignal}`] === undefined
+          ? await ctx.db
+              .query("explorerClaims")
+              .withIndex("by_kind_signal_priority", idx => idx.eq("claimKind", claimKind).eq("signal", exactSignal))
+              .take(401)
+          : null;
+        docs = pair && pair.length <= 400
+          ? pair
+          : await ctx.db
+              .query("explorerClaims")
+              .withIndex("by_cancer_signal_priority", idx => idx.eq("cancer", effectiveCancer).eq("signal", exactSignal))
+              .order("desc")
+              .collect();
+      } else if (effectiveCancer && claimKind) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_cancer_kind_priority", idx => idx.eq("cancer", effectiveCancer).eq("claimKind", claimKind))
+          .order("desc")
+          .collect();
+      } else if (effectiveCancer) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_cancer_priority", idx => idx.eq("cancer", effectiveCancer))
+          .order("desc")
+          .collect();
+      } else if (inDecision === true) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_decision_priority", idx => idx.eq("inDecision", true))
+          .order("desc")
+          .collect();
+      } else if (hasConflict === true) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_conflict_priority", idx => idx.eq("hasConflict", true))
+          .order("desc")
+          .collect();
+      } else if (exactSignal === "conduct" && inDecision !== undefined) {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_signal_decision_priority", idx => idx.eq("signal", "conduct").eq("inDecision", inDecision))
+          .order("desc")
+          .collect();
+      } else if (exactSignal === "conduct") {
+        docs = await ctx.db
+          .query("explorerClaims")
+          .withIndex("by_signal_priority", idx => idx.eq("signal", "conduct"))
+          .order("desc")
+          .collect();
+      } else {
+        // Global free-text or global array-facet search.
+        // Pick the smallest-cardinality structured facet token using precomputed global facet counts,
+        // and fan out per cancer when a selective facet spans 901..3,600 claims across multiple cancers.
+        usedSearchIndex = true;
+        const cp = await loadCheckpoints();
+        const candidates = [];
+        const pushCand = (dim, val) => {
+          if (!val) return;
+          const cnt = cp?.facetCounts?.[dim]?.[val];
+          candidates.push({
+            dim,
+            val,
+            token: facetToken(dim, val),
+            count: typeof cnt === "number" ? cnt : 999999,
+          });
+        };
+        pushCand("payload", payload);
+        pushCand("rcb", rcb);
+        pushCand("drug", drug);
+        pushCand("target", target);
+        pushCand("subtype", subtype);
+        pushCand("stage", stage);
+        pushCand("setting", setting);
+        candidates.sort((a, b) => a.count - b.count);
+
+        const best = candidates[0] ?? null;
+        const runSearch = (queryStr, cancerFilter, extraSignal = null, extraKind = null) =>
+          ctx.db
+            .query("explorerClaims")
+            .withSearchIndex("search_claims", sq => {
+              let builder = sq.search("searchText", queryStr);
+              if (cancerFilter !== null && cancerFilter !== undefined) builder = builder.eq("cancer", cancerFilter);
+              const useKind = extraKind ?? claimKind;
+              if (useKind) builder = builder.eq("claimKind", useKind);
+              if (endpoint) builder = builder.eq("endpoint", endpoint);
+              const useSig = extraSignal ?? exactSignal;
+              if (useSig) builder = builder.eq("signal", useSig);
+              return builder;
+            })
+            .take(1024);
+
+        const ALL_SIGNALS = ["efficacy", "safety", "conduct"];
+        const ALL_KINDS = ["safety", "rate", "effect", "practice", "prognosis", "absence", "translation", "mechanism"];
+
+        // A facet needs every partial bucket even on truncation. Single-word
+        // search instead falls back to the original relevance order as soon
+        // as complete recovery is impossible.
+        const recoverSaturatedBucket = async (token, cancerVal, parent, isText = false) => {
+          const fallback = async () => ({ docs: parent ?? await runSearch(token, cancerVal), truncated: true });
+          const signals = exactSignal ? [exactSignal] : ALL_SIGNALS;
+          const buckets = [];
+          let saturated = 0;
+          for (const sig of signals) {
+            // With an exact signal the parent already IS this partition.
+            const rows = exactSignal && parent ? parent : await runSearch(token, cancerVal, sig);
+            buckets.push(rows);
+            if (rows.length === 1024) saturated++;
+            if (isText && (saturated > 1 || (saturated && claimKind))) return fallback();
+          }
+          if (saturated > 1 || (saturated && claimKind)) return { docs: buckets.flat(), truncated: true };
+
+          // The sync hint never decides membership or order. If live partitions
+          // don't prove saturation, check the original index (including legacy
+          // rows with no signal) before replacing its native relevance order.
+          if (!parent && buckets.reduce((n, rows) => n + rows.length, 0) < 1024) {
+            const original = await runSearch(token, cancerVal);
+            if (original.length < 1024) return { docs: original, truncated: false };
+          }
+          const out = [];
+          let clipped = false;
+          for (const [i, rows] of buckets.entries()) {
+            if (rows.length < 1024) {
+              out.push(...rows);
+              continue;
+            }
+            for (const kind of ALL_KINDS) {
+              const part = await runSearch(token, cancerVal, signals[i], kind);
+              if (part.length === 1024) {
+                if (isText) return fallback();
+                clipped = true;
+              }
+              out.push(...part);
+            }
+          }
+          return { docs: out, truncated: clipped };
+        };
+
+        // Prefer the text driver whenever the best structured facet is very broad (> 3,600 rows, e.g. setting=metastatic)
+        // and free text (e.g. q=tnbc, q=sacituzumab, q=pembro tnbc) is present so selective text never gets clipped by a 1,024 cap.
+        const useFacetDriver = Boolean(best && (!text || best.count <= 3600));
+
+        if (useFacetDriver) {
+          const cancerList = best.count > 900 ? cp?.facetCancers?.[`${best.dim}:${best.val}`] : null;
+          if (cancerList && cancerList.length > 0) {
+            const buckets = await Promise.all(cancerList.map(c => runSearch(best.token, c)));
+            for (let i = 0; i < buckets.length; i++) {
+              let bucket = buckets[i];
+              const cancerVal = cancerList[i];
+              // 1. If a cancer bucket saturated 1,024, try alternative active structured facets first.
+              if (bucket.length >= 1024 && candidates.length > 1) {
+                for (let j = 1; j < candidates.length; j++) {
+                  const altBucket = await runSearch(candidates[j].token, cancerVal);
+                  if (altBucket.length < 1024) {
+                    bucket = altBucket;
+                    break;
+                  }
+                }
+              }
+              // 2. If all active facets saturated this cancer bucket (e.g. stage=III + setting=adjuvant in breast-cancer),
+              // sub-partition disjointly by indexed signal (and claimKind if needed) for 100% lossless recovery.
+              if (bucket.length >= 1024) {
+                const recovered = await recoverSaturatedBucket(best.token, cancerVal, bucket);
+                bucket = recovered.docs;
+                if (recovered.truncated) {
+                  truncated = true;
+                  truncationReason = "search";
+                }
+              }
+              for (const d of bucket) docs.push(d);
+            }
+          } else {
+            docs = await runSearch(best.token, null);
+            if (docs.length >= 1024) {
+              truncated = true;
+              truncationReason = "search";
+            }
+          }
+        } else {
+          // Free-text driven global search (pure free text OR broad facet > 3,600 + free text such as metastatic + tnbc).
+          // Uses efficacy-probe selection + disjoint 3-signal split so both 1-word (q=tnbc) and multi-word
+          // (pembro residual, pembro tnbc, metastatic + pembro tnbc) achieve symmetric complete recall within read budget.
+          const GENERIC_WORDS = new Set([
+            "cancer",
+            "breast",
+            "disease",
+            "patients",
+            "patient",
+            "trial",
+            "trials",
+            "study",
+            "treatment",
+            "therapy",
+            "triple",
+            "negative",
+            "tumor",
+            "tumour",
+            "with",
+            "after",
+            "for",
+            "and",
+            "the",
+            "in",
+            "of",
+          ]);
+          const qWords = [...new Set(text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean))];
+          if (qWords.length >= 2) {
+            mergedMultiWord = true;
+            const rankedWords = [...qWords].sort(
+              (a, b) =>
+                (GENERIC_WORDS.has(a) ? 1 : 0) - (GENERIC_WORDS.has(b) ? 1 : 0) ||
+                b.length - a.length ||
+                a.localeCompare(b),
+            );
+            const probeWords = rankedWords.slice(0, 2);
+            if (exactSignal) {
+              const wordBuckets = await Promise.all(probeWords.map(w => runSearch(w, null, exactSignal)));
+              const complete = wordBuckets.filter(b => b.length < 1024).sort((a, b) => a.length - b.length);
+              if (complete.length > 0) {
+                docs = complete[0];
+                truncated = false;
+              } else {
+                const seenKeys = new Set();
+                for (const b of wordBuckets) {
+                  for (const d of b) {
+                    if (!seenKeys.has(d.claimKey)) {
+                      seenKeys.add(d.claimKey);
+                      docs.push(d);
+                    }
+                  }
+                }
+                truncated = true;
+                truncationReason = "search";
+              }
+            } else {
+              // Probe "efficacy" for both specific words (<= 2,048 docs), pick the rarer word, then fetch only its
+              // remaining "safety" and "conduct" buckets (total <= ~3,900 docs, always well under 16 MiB).
+              const effBuckets = await Promise.all(probeWords.map(w => runSearch(w, null, "efficacy")));
+              const winIdx = effBuckets.length > 1 && effBuckets[1].length < effBuckets[0].length ? 1 : 0;
+              const winWord = probeWords[winIdx];
+              const [safBucket, conBucket] = await Promise.all([
+                runSearch(winWord, null, "safety"),
+                runSearch(winWord, null, "conduct"),
+              ]);
+              const winAll = [effBuckets[winIdx], safBucket, conBucket];
+              if (winAll.every(b => b.length < 1024)) {
+                for (const b of winAll) for (const d of b) docs.push(d);
+                truncated = false;
+              } else {
+                const seenKeys = new Set();
+                const allBuckets = [...winAll, ...(effBuckets.length > 1 ? [effBuckets[1 - winIdx]] : [])];
+                for (const b of allBuckets) {
+                  for (const d of b) {
+                    if (!seenKeys.has(d.claimKey)) {
+                      seenKeys.add(d.claimKey);
+                      docs.push(d);
+                    }
+                  }
+                }
+                truncated = true;
+                truncationReason = "search";
+              }
+            }
+          } else {
+            const probeSignalsFirst = !exactSignal && !claimKind && !endpoint &&
+              cp?.commonWords?.includes(text.toLowerCase());
+            const parent = probeSignalsFirst ? null : await runSearch(text, null);
+            if (parent && parent.length < 1024) {
+              docs = parent;
+            } else {
+              const recovered = await recoverSaturatedBucket(text, null, parent, true);
+              docs = recovered.docs;
+              truncated = recovered.truncated;
+              if (truncated) truncationReason = "search";
+            }
+          }
+        }
+      }
+
+      const filtered = docs.filter(matchesFilters);
+      const rankOf = d =>
+        (rcb && d.rcbDirect ? 250 : 0) +
+        (typeof d.priorityScore === "number" ? d.priorityScore : computeFallbackPriority(d));
+
+      if (activeSort === "relevance" && text) {
+        if (!usedSearchIndex || hasArrayFacet || mergedMultiWord) {
+          filtered.sort(
+            (a, b) =>
+              relevanceScore(b, text) - relevanceScore(a, text) ||
+              rankOf(b) - rankOf(a) ||
+              (a.claimKey < b.claimKey ? 1 : a.claimKey > b.claimKey ? -1 : 0),
+          );
+        }
+      } else if (activeSort === "newest") {
+        filtered.sort(
+          (a, b) =>
+            (b.paperYear ?? 0) - (a.paperYear ?? 0) ||
+            rankOf(b) - rankOf(a) ||
+            (a.claimKey < b.claimKey ? 1 : a.claimKey > b.claimKey ? -1 : 0),
+        );
+      } else {
+        filtered.sort(
+          (a, b) => rankOf(b) - rankOf(a) || (a.claimKey < b.claimKey ? 1 : a.claimKey > b.claimKey ? -1 : 0),
+        );
+      }
+
+      totalMatched = filtered.length;
+      page = filtered.slice(start, start + take);
+      hasMore = start + take < filtered.length || (truncated && page.length === take);
+    }
+
+    // Several claims on a page can cite the same immutable revision.
+    const bodies = new Map();
+    const readBody = async rev => {
+      if (!bodies.has(rev)) {
+        bodies.set(rev, ctx.db.query("bodies").withIndex("by_rev", bq => bq.eq("rev", rev)).unique());
+      }
+      return bodies.get(rev);
+    };
+    const hydrated = await Promise.all(
+      page.map(async d => {
+        const evRefs = d.evidenceRefsJson ? JSON.parse(d.evidenceRefsJson) : [];
+        const bodyPromise = readBody(d.rev);
+        const evPromises =
+          evRefs.length > 0
+            ? evRefs.map(async ref => {
+                const evBody = ref.rev
+                  ? await readBody(ref.rev)
+                  : null;
+                return { ...ref, body: evBody ? JSON.parse(evBody.json) : null };
+              })
+            : d.evidenceRev
+              ? [
+                  readBody(d.evidenceRev)
+                    .then(evBody => ({
+                      resultId: d.evidenceKey ?? "",
+                      key: d.evidenceKey ?? "",
+                      rev: d.evidenceRev,
+                      pmid: d.pmid ?? null,
+                      paperId: d.paperId ?? null,
+                      paperTitle: d.paperTitle ?? null,
+                      paperYear: d.paperYear ?? null,
+                      hasConflict: Boolean(d.hasConflict),
+                      ...conflictSummary(d),
+                      body: evBody ? JSON.parse(evBody.json) : null,
+                    })),
+                ]
+              : [];
+        const [body, evidenceItems] = await Promise.all([bodyPromise, Promise.all(evPromises)]);
+        return {
+          kind: "claim",
+          key: d.claimKey,
+          group: d.sliceId,
+          rev: d.rev,
+          sliceId: d.sliceId,
+          claimId: d.claimId,
+          statement: d.statement,
+          claimKind: d.claimKind,
+          cancer: d.cancer,
+          subtypes: d.subtypes,
+          settings: d.settings,
+          stages: d.stages,
+          rcb: d.rcb,
+          drugs: d.drugs,
+          ...pick(d, ["interventionDrugs", "comparatorDrugs", "isSingleArmDesign", "substantiveOpenDefeatersCount"]),
+          ...conflictSummary(d),
+          strategies: d.strategies ?? [],
+          targets: d.targets,
+          payloads: d.payloads,
+          endpoint: d.endpoint ?? null,
+          signal: d.signal ?? "efficacy",
+          isZeroCount: Boolean(d.isZeroCount),
+          hasConflict: Boolean(d.hasConflict),
+          premiseHasConflict: Boolean(d.premiseHasConflict),
+          isExtrapolated: Boolean(d.isExtrapolated),
+          extrapolatedFrom: d.extrapolatedFrom ?? null,
+          hasTypedAssumptions: Boolean(d.hasTypedAssumptions),
+          assumptions: summaryArray(d.assumptionsJson),
+          compositions: summaryArray(d.compositionsJson),
+          rcbDirect: Boolean(d.rcbDirect),
+          inDecision: Boolean(d.inDecision),
+          decisions: d.decisionsJson ? JSON.parse(d.decisionsJson) : [],
+          premises: d.premisesJson ? JSON.parse(d.premisesJson) : [],
+          evidenceKey: d.evidenceKey ?? null,
+          pmid: d.pmid ?? null,
+          paperId: d.paperId ?? null,
+          paperTitle: d.paperTitle ?? null,
+          paperYear: d.paperYear ?? null,
+          openDefeatersCount: d.openDefeatersCount ?? 0,
+          defeaters: d.defeatersJson ? JSON.parse(d.defeatersJson) : [],
+          evidenceItems,
+          body: body ? JSON.parse(body.json) : null,
+        };
+      }),
+    );
+
+    return { items: hydrated, totalMatched, offset: start, hasMore, truncated, truncationReason };
+  },
+});
+
+export const getSlice = query({
+  args: {
+    sliceId: v.string(),
+    kind: v.optional(v.string()),
+    limit: v.optional(v.number()),
+  },
+  handler: async (ctx, { sliceId, kind, limit }) => {
+    const take = Math.min(Math.max(limit ?? 60, 1), 150);
+    const activeKinds = kind
+      ? [kind]
+      : ["decision-model", "claim", "defeater", "cohort", "binding", "model-input", "consumer"];
+    const sections = {};
+    for (const k of activeKinds) {
+      const cap = kind ? take : Math.min(take, k === "decision-model" ? 20 : 30);
+      const heads = await ctx.db
+        .query("heads")
+        .withIndex("by_kind_group", q => q.eq("kind", k).eq("group", sliceId))
+        .take(cap);
+      sections[k] = await hydrateHeads(ctx, heads);
+    }
+    return { sliceId, sections };
+  },
+});
+
+export const getRevisionHistory = query({
+  args: { kind: v.string(), key: v.string() },
+  handler: async (ctx, { kind, key }) => {
+    const head = await ctx.db.query("heads").withIndex("by_kind_key", q => q.eq("kind", kind).eq("key", key)).unique();
+    const revisions = await ctx.db
+      .query("revisions")
+      .withIndex("by_kind_key_seq", q => q.eq("kind", kind).eq("key", key))
+      .order("desc")
+      .take(25);
+    const headBody = head?.rev
+      ? await ctx.db.query("bodies").withIndex("by_rev", q => q.eq("rev", head.rev)).unique()
+      : null;
+    return {
+      kind,
+      key,
+      head: head
+        ? {
+            status: head.status,
+            rev: head.rev ?? null,
+            seq: head.seq,
+            group: head.group ?? null,
+            ordinal: head.ordinal ?? null,
+          }
+        : null,
+      body: headBody ? JSON.parse(headBody.json) : null,
+      revisions: revisions.map(r => ({
+        op: r.op,
+        rev: r.rev ?? null,
+        bytes: r.bytes,
+        createdSeq: r.createdSeq,
+        supersededSeq: r.supersededSeq ?? null,
+        changeset: r.changeset,
+        author: r.author,
+      })),
+    };
+  },
+});
+
+// ---------- Authenticated Internal Sync Mutations (called via /mirror only) ----------
+
+export const entityHashes = internalQuery({
+  args: { cursor: v.optional(v.string()), numItems: v.optional(v.number()) },
+  handler: async (ctx, { cursor, numItems }) => {
+    const page = await ctx.db
+      .query("explorerEntities")
+      .paginate({ cursor: cursor ?? null, numItems: Math.min(numItems ?? 1000, 2000) });
+    return {
+      rows: page.page.map(d => ({ entityId: d.entityId, sha256: d.sha256 })),
+      isDone: page.isDone,
+      continueCursor: page.continueCursor,
+    };
+  },
+});
+
+export const upsertEntities = internalMutation({
+  args: { entries: v.array(v.object(entityFields)) },
+  handler: async (ctx, { entries }) => {
+    let inserted = 0, updated = 0, unchanged = 0;
+    for (const entry of entries) {
+      const existing = await ctx.db
+        .query("explorerEntities")
+        .withIndex("by_entity_id", q => q.eq("entityId", entry.entityId))
+        .unique();
+      if (!existing) {
+        await ctx.db.insert("explorerEntities", entry);
+        inserted++;
+      } else if (existing.sha256 !== entry.sha256) {
+        await ctx.db.patch(existing._id, entry);
+        updated++;
+      } else {
+        unchanged++;
+      }
+    }
+    return { inserted, updated, unchanged };
+  },
+});
+
+export const pruneEntities = internalMutation({
+  args: { entityIds: v.array(v.string()) },
+  handler: async (ctx, { entityIds }) => {
+    let deleted = 0;
+    for (const entityId of entityIds) {
+      const existing = await ctx.db
+        .query("explorerEntities")
+        .withIndex("by_entity_id", q => q.eq("entityId", entityId))
+        .unique();
+      if (existing) {
+        await ctx.db.delete(existing._id);
+        deleted++;
+      }
+      const edges = await ctx.db.query("explorerEdges").withIndex("by_from_only", q => q.eq("fromId", entityId)).collect();
+      for (const e of edges) await ctx.db.delete(e._id);
+    }
+    return { deleted };
+  },
+});
+
+export const replaceEntityEdges = internalMutation({
+  args: {
+    items: v.array(v.object({
+      fromId: v.string(),
+      edges: v.array(v.object(edgeFields)),
+    })),
+  },
+  handler: async (ctx, { items }) => {
+    let deleted = 0, inserted = 0;
+    for (const { fromId, edges } of items) {
+      const existing = await ctx.db.query("explorerEdges").withIndex("by_from_only", q => q.eq("fromId", fromId)).collect();
+      for (const e of existing) {
+        await ctx.db.delete(e._id);
+        deleted++;
+      }
+      for (const edge of edges) {
+        await ctx.db.insert("explorerEdges", { fromId, ...edge });
+        inserted++;
+      }
+    }
+    return { deleted, inserted };
+  },
+});
+
+export const evidenceIndexRevs = internalQuery({
+  args: { cursor: v.optional(v.string()), numItems: v.optional(v.number()) },
+  handler: async (ctx, { cursor, numItems }) => {
+    const page = await ctx.db
+      .query("explorerEvidenceIndex")
+      .paginate({ cursor: cursor ?? null, numItems: Math.min(numItems ?? 2000, 3000) });
+    return {
+      rows: page.page.map(d => ({ kind: d.kind, key: d.key, rev: d.rev, ...conflictSummary(d) })),
+      isDone: page.isDone,
+      continueCursor: page.continueCursor,
+    };
+  },
+});
+
+export const upsertEvidenceIndex = internalMutation({
+  args: { entries: v.array(v.object(evidenceIndexFields)) },
+  handler: async (ctx, { entries }) => {
+    let inserted = 0, updated = 0, unchanged = 0;
+    for (const entry of entries) {
+      const existing = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_kind_key", q => q.eq("kind", entry.kind).eq("key", entry.key))
+        .unique();
+      if (!existing) {
+        await ctx.db.insert("explorerEvidenceIndex", entry);
+        inserted++;
+      } else if (existing.rev !== entry.rev || existing.entityId !== entry.entityId ||
+                 existing.conflictKind !== entry.conflictKind ||
+                 existing.conflictAffectsEstimate !== entry.conflictAffectsEstimate) {
+        await ctx.db.replace(existing._id, entry);
+        updated++;
+      } else {
+        unchanged++;
+      }
+    }
+    return { inserted, updated, unchanged };
+  },
+});
+
+export const pruneEvidenceIndex = internalMutation({
+  args: { items: v.array(v.object({ kind: v.string(), key: v.string() })) },
+  handler: async (ctx, { items }) => {
+    let deleted = 0;
+    for (const { kind, key } of items) {
+      const existing = await ctx.db
+        .query("explorerEvidenceIndex")
+        .withIndex("by_kind_key", q => q.eq("kind", kind).eq("key", key))
+        .unique();
+      if (existing) {
+        await ctx.db.delete(existing._id);
+        deleted++;
+      }
+    }
+    return { deleted };
+  },
+});
+
+export const claimHashes = internalQuery({
+  args: { cursor: v.optional(v.string()), numItems: v.optional(v.number()) },
+  handler: async (ctx, { cursor, numItems }) => {
+    const page = await ctx.db
+      .query("explorerClaims")
+      .paginate({ cursor: cursor ?? null, numItems: Math.min(numItems ?? 2000, 3000) });
+    return {
+      rows: page.page.map(d => ({ claimKey: d.claimKey, sha256: d.sha256 })),
+      isDone: page.isDone,
+      continueCursor: page.continueCursor,
+    };
+  },
+});
+
+export const upsertClaims = internalMutation({
+  args: { entries: v.array(v.object(claimFields)) },
+  handler: async (ctx, { entries }) => {
+    let inserted = 0, updated = 0, unchanged = 0;
+    for (const entry of entries) {
+      const existing = await ctx.db
+        .query("explorerClaims")
+        .withIndex("by_claim_key", q => q.eq("claimKey", entry.claimKey))
+        .unique();
+      if (!existing) {
+        await ctx.db.insert("explorerClaims", entry);
+        inserted++;
+      } else if (existing.sha256 !== entry.sha256) {
+        await ctx.db.replace(existing._id, entry);
+        updated++;
+      } else {
+        unchanged++;
+      }
+    }
+    return { inserted, updated, unchanged };
+  },
+});
+
+export const pruneClaims = internalMutation({
+  args: { claimKeys: v.array(v.string()) },
+  handler: async (ctx, { claimKeys }) => {
+    let deleted = 0;
+    for (const claimKey of claimKeys) {
+      const existing = await ctx.db
+        .query("explorerClaims")
+        .withIndex("by_claim_key", q => q.eq("claimKey", claimKey))
+        .unique();
+      if (existing) {
+        await ctx.db.delete(existing._id);
+        deleted++;
+      }
+    }
+    return { deleted };
+  },
+});
+
+export const setStats = internalMutation({
+  args: {
+    commit: v.string(),
+    syncedAt: v.string(),
+    editionSeq: v.optional(v.number()),
+    editionManifestSha256: v.optional(v.string()),
+    editionContentSha256: v.optional(v.string()),
+    totalEntities: v.number(),
+    totalEdges: v.number(),
+    totalEvidenceRows: v.number(),
+    totalPaperResults: v.number(),
+    totalClaims: v.number(),
+    totalDefeaters: v.number(),
+    totalOpenDefeaters: v.optional(v.number()),
+    totalBindings: v.number(),
+    totalCohorts: v.number(),
+    totalDecisionModels: v.number(),
+    totalSlices: v.number(),
+    totalConflicts: v.number(),
+    conflictPapers: v.number(),
+    fullTextPapers: v.number(),
+    entityCountsJson: v.string(),
+    evidenceCountsJson: v.string(),
+    slicesJson: v.string(),
+    claimFacetsJson: v.optional(v.string()),
+    claimCheckpointsJson: v.optional(v.string()),
+  },
+  handler: async (ctx, args) => {
+    const existing = await ctx.db.query("explorerStats").withIndex("by_key", q => q.eq("key", "latest")).unique();
+    const doc = { key: "latest", ...args };
+    if (existing) await ctx.db.patch(existing._id, doc);
+    else await ctx.db.insert("explorerStats", doc);
+    return { ok: true };
+  },
+});

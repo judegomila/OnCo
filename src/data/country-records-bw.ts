@@ -3,15 +3,15 @@ import type { EntityInput, PaperInput } from "@/lib/schema";
 /**
  * Botswana: the papers behind /countries/bw/ (wave 15) that the corpus did not hold. The institutions the page relies
  * on already exist (src/data/institutions/countries-2026-11-east-southern-africa.ts) and are linked, not repeated.
- * Each DOI was resolved through Europe PMC on 16 November 2026 and the figures in `findings` are taken from the
- * indexed abstract; nothing here comes from a full text OnCo did not read.
+ * Each DOI was resolved through Europe PMC on 16 November 2026 against the indexed abstract.
+ * Ramogola-Masire and Martei were reviewed against the full text on 13 December 2026.
  *
  * Inbound links: the six papers list each other in `related`. No existing record links to them yet; the Botswana
  * registry and ministry records could carry them in `keyPapers`.
  */
 const asOf = "2026-11-16";
 type P = Omit<PaperInput, "kind" | "asOf">;
-const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
+const p = (x: P & { asOf?: string }): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
 
@@ -33,7 +33,7 @@ const papers: PaperInput[] = [
       "People living with HIV had raised standardised incidence ratios for cervical cancer, for Kaposi sarcoma in men and for some cancers that do not define AIDS.",
     ],
     whatItMeans: "The authors conclude that cancers rose among people living with HIV during the years in which HIV treatment expanded, and call for prevention and screening aimed at them together with timely HIV and cancer treatment.",
-    caveats: ["HIV status was unknown for more than a third of cases.", "Rising incidence in a registry can reflect better case finding as well as more cancer; the abstract does not separate the two."],
+    caveats: ["HIV status was unknown for more than a third of cases.", "The authors say better diagnosis and more complete reporting to the registry may explain part of the rise in recorded cases."],
     institutions: ["botswana-national-cancer-registry", "botswana-ministry-of-health"], cancers: ["cervical"], related: [DRYDEN, GROVER, "cancer-registries-surveillance"],
     links: [doi("10.3390/cancers17142374", "Cancers 2025"), pubmed("40723257")] }),
 
@@ -63,23 +63,47 @@ const papers: PaperInput[] = [
       "Two-year overall survival was 67%; later stage was associated with worse survival and a haemoglobin above 10 g/dL with better survival.",
     ],
     whatItMeans: "Most women needed radiotherapy or chemoradiation because of the stage at which they were diagnosed, and women living with HIV, almost all on antiretroviral therapy, did as well as other women.",
-    caveats: ["An observational cohort of enrolled patients, not every woman with cervical cancer in Botswana.", "The abstract does not say where patients were treated."],
+    caveats: ["An observational cohort of enrolled patients, not every woman with cervical cancer in Botswana.", "The study enrolled patients at Princess Marina Hospital and Gaborone Private Hospital. Patients who needed radiotherapy or chemoradiotherapy were referred to Gaborone Private Hospital."],
     institutions: ["botswana-ministry-of-health"], cancers: ["cervical"], related: [RAMOGOLA, MATHOMA],
     links: [doi("10.1016/j.gore.2022.101094", "Gynecologic Oncology Reports 2022"), pubmed("36337265")] }),
 
-  p({ id: RAMOGOLA, name: "See-and-treat cervical screening for women living with HIV in Gaborone, 2009 to 2011",
+  p({ id: RAMOGOLA, asOf: "2026-12-13", name: "See-and-treat cervical screening for women living with HIV in Gaborone, 2009 to 2011",
     journal: "Journal of Acquired Immune Deficiency Syndromes", year: 2012, doi: "10.1097/qai.0b013e3182426227", pmid: "22134146", authors: "Ramogola-Masire D, de Klerk R, Monare B, et al.", paperType: "real-world", participants: 2175,
-    tldr: "Nurses in Gaborone screened 2,175 women living with HIV by looking at the cervix after applying acetic acid, with photographs checked weekly by a specialist. About one in nine had early changes treated by freezing at the same visit.",
-    summary: "Published as \"Cervical cancer prevention in HIV-infected women using the 'see and treat' approach in Botswana\". A two-tier programme ran in community and hospital clinics in Gaborone from March 2009 to January 2011: nurses screened by visual inspection with acetic acid and enhanced digital imaging and treated low-grade lesions with cryotherapy on the same visit, and women with complex lesions were referred to a specialist clinic.",
-    findings: [
-      "Of 2,175 women screened, 253 (11.6%) had same-day cryotherapy, 1,347 were considered normal and 575 were referred for further evaluation.",
-      "Weekly review of the photographs led to 267 of the 1,347 women first considered normal being recalled.",
-      "264 cases of cervical intraepithelial neoplasia grade 2 or 3 were identified and treated, and 6 microinvasive cancers were referred on.",
+    tldr: "Nurses in Gaborone screened 2,175 women living with HIV for cervical cancer. They treated 253 by freezing early changes the same day. Of the 842 women asked to visit a specialist clinic, 709 attended.",
+    summary: "From March 2009 to January 2011, nurses examined the cervix after applying acetic acid and took photographs. They could treat small, low-grade changes at the community clinic or refer women directly to a specialist. Each week a gynaecologist reviewed the photographs with the nurses and could call women back even after a normal first examination.",
+    sampleFlow: [
+      { stage: "Screened in the community clinic", n: 2175, unit: "patients" },
+      { stage: "Recalled after review or referred directly", n: 842, unit: "patients" },
+      { stage: "Seen at the specialist clinic by the time of analysis", n: 709, unit: "patients" },
+      { stage: "Needed treatment at the specialist clinic", n: 506, unit: "patients" },
     ],
-    whatItMeans: "The authors judged the approach feasible and efficient and proposed it as an additional screening method for women with limited access to Pap testing; the health ministry's 2018 strategy records its expansion beyond Gaborone.",
-    caveats: ["One programme in one city, among women living with HIV.", "No comparison group and no long-term cancer outcomes."],
+    cohorts: [
+      { name: "Community screening in Gaborone", role: "study-cohort", n: 2175, unit: "patients", period: "March 2009 to January 2011", subgroups: [
+        { label: "Initial examination judged normal", n: 1347 }, { label: "Same-day cryotherapy", n: 253 }, { label: "Direct referral", n: 575 },
+      ] },
+      { name: "Recalled after an initially normal examination", role: "study-cohort", n: 267, unit: "patients", from: "Community screening in Gaborone", subgroups: [{ label: "Attended after recall", n: 210 }] },
+      { name: "Referred at the first visit", role: "study-cohort", n: 575, unit: "patients", from: "Community screening in Gaborone", subgroups: [{ label: "Attended after direct referral", n: 499 }, { label: "Pathology available after direct referral", n: 319 }] },
+      { name: "Loop excisions at the specialist clinic", role: "study-cohort", n: 425, subgroups: [{ label: "Pathology reports available at analysis", n: 340 }] },
+      { name: "Photographs selected for the agreement exercise", role: "study-cohort", n: 100, description: "The nurses assessed the same high-quality images twice, two weeks apart." },
+    ],
+    findings: [
+      "After photo review, the team recalled 267 of the 1,347 women whose first examination looked normal. Of these, 210 attended, and 164 needed no treatment.",
+      "Of the 575 women referred directly, 499 attended. Among the 319 with pathology results, 62 had grade 2 and 202 had grade 3 changes in the cells of the cervix.",
+      "The programme treated 264 women with these high-grade changes and referred 6 with microinvasive cancer for further care.",
+    ],
+    whatItMeans: "Nurses could screen women and treat some early changes in a single visit. Specialist review gave women a second chance to be assessed when a photograph was unclear or showed a possible lesion.",
+    caveats: [
+      "Table 2 and the overall attendance count support 499 direct referrals seen. A later sentence says 460. The printed percentage for direct referrals also disagrees with the counts.",
+      "Only 340 reports were available for 425 loop excisions. The authors give conflicting accounts of the tissue results after recall.",
+      "The study assessed how nurses decided whom to treat or refer. Counting every recall as undertreatment limits what the reported sensitivity can tell us about detecting cancer.",
+      "This single programme had no comparison group and did not measure whether fewer women developed cancer over time.",
+    ],
+    studyLimitations: [
+      { kind: "incomplete-data", detail: "Some women did not attend follow-up and some pathology reports were still outstanding." },
+      { kind: "short-follow-up", detail: "The first 23 months describe the programme's work. Individual follow-up times were not reported." },
+    ],
     institutions: ["botswana-ministry-of-health"], cancers: ["cervical"], related: [GROVER, SWART],
-    links: [doi("10.1097/qai.0b013e3182426227", "JAIDS 2012"), pubmed("22134146")] }),
+    links: [doi("10.1097/qai.0b013e3182426227", "JAIDS 2012"), pubmed("22134146"), { label: "Full text at PubMed Central", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884088/" }] }),
 
   p({ id: SWART, name: "Services at Botswana's four public oncology centres, surveyed in 2021",
     journal: "JCO Global Oncology", year: 2024, doi: "10.1200/go.24.00196", pmid: "39348622", authors: "Swart NC, Lebelonyane R, Gutterman EM, et al.", paperType: "observational",
@@ -96,18 +120,24 @@ const papers: PaperInput[] = [
     institutions: ["botswana-ministry-of-health", "gaborone-private-hospital"], related: [MARTEI, RAMOGOLA, "global-oncology-access"],
     links: [doi("10.1200/go.24.00196", "JCO Global Oncology 2024"), pubmed("39348622")] }),
 
-  p({ id: MARTEI, name: "Availability of essential cancer medicines in Botswana's public sector, 2015",
+  p({ id: MARTEI, asOf: "2026-12-13", name: "Availability of essential cancer medicines in Botswana's public sector, 2015",
     journal: "Journal of Global Oncology", year: 2018, doi: "10.1200/jgo.17.00063", pmid: "30241225", authors: "Martei YM, Chiyapo S, Grover S, et al.", paperType: "observational",
-    tldr: "Botswana's 2015 national list of essential cancer medicines matched four fifths of the World Health Organization's list. Even so, at least 40% of the essential cancer drugs were out of stock for a median of 30 days during that year.",
-    summary: "Published as \"Availability of WHO Essential Medicines for Cancer Treatment in Botswana\". The authors analysed the weekly stock catalogue that the government's Central Medical Store sends to pharmacy departments in government hospitals, compared prices with an international price guide, and interviewed key informants about the national essential medicines list and the public supply chain.",
+    tldr: "Botswana listed four fifths of the cancer medicines recommended by the World Health Organization in 2015. The central store ran out of at least 13 of the 33 drugs studied that year.",
+    summary: "Researchers compared Botswana's national list of essential cancer medicines with the World Health Organization's list. They checked weekly stock records from the central public store throughout 2015, compared government purchase prices with international prices and interviewed people involved in the supply chain. They excluded medicines for palliative and supportive care.",
+    cohorts: [
+      { name: "Cancer drugs in the stock review", role: "study-cohort", n: 33, period: "January to December 2015" },
+      { name: "Drugs with Botswana purchase prices", from: "Cancer drugs in the stock review", role: "study-cohort", n: 18,
+        subgroups: [{ label: "Ran out of stock", n: 7 }, { label: "Stayed in stock", n: 11 }] },
+    ],
     findings: [
       "The 2015 national essential medicines list for cancer had 80.5% alignment with WHO's list.",
-      "At least 40% of essential cancer drugs were out of stock for a median of 30 days in 2015.",
-      "Stock-outs affected chemotherapy in first-line regimens for cervical, breast and colorectal cancer and were not associated with the price of the drug.",
-      "The median price ratio was above 1 for 61% of the listed drugs, which the authors read as inefficient procurement.",
+      "For the 13 drugs with recorded shortages, the median time out of stock was 30 days. It was 29 days when the researchers excluded drugs that required a special order.",
+      "Shortages affected drugs used to treat cervical, breast, prostate and colorectal cancer. More drugs were out of stock towards the end of the year.",
+      "The researchers found no statistically significant link between estimated treatment cost and whether a drug ran out or how long a shortage lasted.",
+      "Among the 18 medicines with a recorded local price, 61% cost more than the international median for that medicine.",
     ],
     whatItMeans: "Having a medicine on the national list did not guarantee it was on the shelf. The authors propose using cancer registry data and treatment guidelines to forecast how much chemotherapy is needed.",
-    caveats: ["Data are for 2015 and the public sector only.", "The study measured stock at the central store, not what individual patients received."],
+    caveats: ["Central store records cannot show whether a patient missed a dose.", "The small number of drugs with prices could have obscured a link between costs and shortages.", "A pattern seen in one year may not hold in other years."],
     institutions: ["botswana-ministry-of-health", "botswana-national-cancer-registry"], related: [SWART, MATHOMA, "global-oncology-access"],
     links: [doi("10.1200/jgo.17.00063", "Journal of Global Oncology 2018"), pubmed("30241225")] }),
 ];

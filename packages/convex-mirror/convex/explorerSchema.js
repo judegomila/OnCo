@@ -1,0 +1,219 @@
+import { defineTable } from "convex/server";
+import { v } from "convex/values";
+
+// Additive read-model & full-corpus catalog tables powering the Convex-only OnCo Explorer.
+// Canonical paper-result and reasoning-graph bodies stay in `evidenceTables` (`heads`, `bodies`, `revisions`, `dataEditions`)
+// and are hydrated on demand by the explorer queries so full-text bodies are never duplicated.
+export const articleFiles = {
+  pdfStorageId: v.optional(v.id("_storage")),
+  pdfSha256: v.optional(v.string()),
+  pdfBytes: v.optional(v.number()),
+  pdfSourceUrl: v.optional(v.string()),
+  pdfStatus: v.optional(v.string()),
+  xmlStorageId: v.optional(v.id("_storage")),
+  xmlSha256: v.optional(v.string()),
+  xmlBytes: v.optional(v.number()),
+};
+
+export const conflictFields = {
+  conflictKind: v.optional(v.union(
+    v.literal("estimate"), v.literal("p-value"), v.literal("definition"),
+    v.literal("analysis-set"), v.literal("rounding"), v.literal("other"),
+  )),
+  conflictAffectsEstimate: v.optional(v.boolean()),
+};
+
+export const claimFacetFields = {
+  ...conflictFields,
+  interventionDrugs: v.optional(v.array(v.string())),
+  comparatorDrugs: v.optional(v.array(v.string())),
+  settingAliases: v.optional(v.array(v.string())),
+  isSingleArmDesign: v.optional(v.boolean()),
+  substantiveOpenDefeatersCount: v.optional(v.number()),
+  hasTypedAssumptions: v.optional(v.boolean()),
+  assumptionsJson: v.optional(v.string()),
+  compositionsJson: v.optional(v.string()),
+};
+
+export const explorerTables = {
+  explorerArticles: defineTable({
+    key: v.string(),
+    pmid: v.optional(v.string()),
+    doi: v.optional(v.string()),
+    sourceKind: v.optional(v.string()),
+    ...articleFiles,
+    pmcid: v.optional(v.string()),
+    fetchedAt: v.number(),
+    payloadJson: v.string(),
+  }).index("by_key", ["key"]).index("by_pmcid", ["pmcid"]),
+
+  explorerEntities: defineTable({
+    entityId: v.string(),
+    kind: v.string(),
+    name: v.string(),
+    tldr: v.string(),
+    searchText: v.string(),
+    pmid: v.optional(v.string()),
+    doi: v.optional(v.string()),
+    nctId: v.optional(v.string()),
+    year: v.optional(v.number()),
+    status: v.optional(v.string()),
+    phase: v.optional(v.string()),
+    paperType: v.optional(v.string()),
+    journal: v.optional(v.string()),
+    hasFullText: v.boolean(),
+    resultCount: v.number(),
+    conflictCount: v.number(),
+    edgeCount: v.number(),
+    tags: v.array(v.string()),
+    sha256: v.string(),
+    payload: v.string(),
+  })
+    .index("by_entity_id", ["entityId"])
+    .index("by_kind_name", ["kind", "name"])
+    .index("by_kind_results", ["kind", "resultCount"])
+    .index("by_kind_conflicts", ["kind", "conflictCount"])
+    .index("by_pmid", ["pmid"])
+    .index("by_nct", ["nctId"])
+    .searchIndex("search_entities", {
+      searchField: "searchText",
+      filterFields: ["kind", "hasFullText"],
+    }),
+
+  explorerEdges: defineTable({
+    fromId: v.string(),
+    toId: v.string(),
+    toKind: v.string(),
+    toName: v.string(),
+    toTldr: v.optional(v.string()),
+    direction: v.union(v.literal("out"), v.literal("in")),
+    relation: v.string(),
+  })
+    .index("by_from", ["fromId", "toKind", "toName"])
+    .index("by_from_only", ["fromId"]),
+
+  explorerEvidenceIndex: defineTable({
+    ...conflictFields,
+    kind: v.string(),
+    key: v.string(),
+    group: v.optional(v.string()),
+    rev: v.string(),
+    title: v.string(),
+    subtitle: v.optional(v.string()),
+    searchText: v.string(),
+    hasConflict: v.boolean(),
+    conflictNote: v.optional(v.string()),
+    resultKind: v.optional(v.string()),
+    entityId: v.optional(v.string()),
+  })
+    .index("by_kind_key", ["kind", "key"])
+    .index("by_kind_group", ["kind", "group"])
+    .index("by_conflict", ["hasConflict", "kind", "group"])
+    .searchIndex("search_evidence", {
+      searchField: "searchText",
+      filterFields: ["kind", "group", "hasConflict"],
+    }),
+
+  explorerClaims: defineTable({
+    ...claimFacetFields,
+    claimKey: v.string(),
+    sliceId: v.string(),
+    claimId: v.string(),
+    rev: v.string(),
+    sha256: v.string(),
+    statement: v.string(),
+    claimKind: v.string(),
+    cancer: v.string(),
+    subtypes: v.array(v.string()),
+    settings: v.array(v.string()),
+    stages: v.array(v.string()),
+    rcb: v.array(v.string()),
+    drugs: v.array(v.string()),
+    strategies: v.optional(v.array(v.string())),
+    targets: v.array(v.string()),
+    payloads: v.array(v.string()),
+    endpoint: v.optional(v.string()),
+    signal: v.optional(v.string()),
+    isZeroCount: v.optional(v.boolean()),
+    hasConflict: v.optional(v.boolean()),
+    evidenceKey: v.optional(v.string()),
+    evidenceRev: v.optional(v.string()),
+    pmid: v.optional(v.string()),
+    paperId: v.optional(v.string()),
+    paperTitle: v.optional(v.string()),
+    paperYear: v.optional(v.number()),
+    openDefeatersCount: v.optional(v.number()),
+    defeatersJson: v.optional(v.string()),
+    evidenceRefsJson: v.optional(v.string()),
+    premisesJson: v.optional(v.string()),
+    decisionsJson: v.optional(v.string()),
+    inDecision: v.optional(v.boolean()),
+    premiseHasConflict: v.optional(v.boolean()),
+    isExtrapolated: v.optional(v.boolean()),
+    extrapolatedFrom: v.optional(v.string()),
+    rcbDirect: v.optional(v.boolean()),
+    priorityScore: v.optional(v.number()),
+    paperYearSort: v.optional(v.number()),
+    searchText: v.string(),
+  })
+    .index("by_claim_key", ["claimKey"])
+    .index("by_claim_id", ["claimId"])
+    .index("by_cancer_priority", ["cancer", "priorityScore", "claimKey"])
+    .index("by_cancer_decision_priority", ["cancer", "inDecision", "priorityScore", "claimKey"])
+    .index("by_cancer_conflict_priority", ["cancer", "hasConflict", "priorityScore", "claimKey"])
+    .index("by_cancer_signal_priority", ["cancer", "signal", "priorityScore", "claimKey"])
+    .index("by_cancer_kind_priority", ["cancer", "claimKind", "priorityScore", "claimKey"])
+    .index("by_slice_priority", ["sliceId", "priorityScore", "claimKey"])
+    .index("by_signal_priority", ["signal", "priorityScore", "claimKey"])
+    .index("by_signal_newest", ["signal", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_signal_decision_priority", ["signal", "inDecision", "priorityScore", "claimKey"])
+    .index("by_signal_decision_newest", ["signal", "inDecision", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_kind_signal_priority", ["claimKind", "signal", "priorityScore", "claimKey"])
+    .index("by_kind_signal_newest", ["claimKind", "signal", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_kind_endpoint_priority", ["claimKind", "endpoint", "priorityScore", "claimKey"])
+    .index("by_kind_endpoint_newest", ["claimKind", "endpoint", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_endpoint_signal_priority", ["endpoint", "signal", "priorityScore", "claimKey"])
+    .index("by_endpoint_signal_newest", ["endpoint", "signal", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_decision_priority", ["inDecision", "priorityScore", "claimKey"])
+    .index("by_decision_newest", ["inDecision", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_conflict_priority", ["hasConflict", "priorityScore", "claimKey"])
+    .index("by_conflict_newest", ["hasConflict", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_endpoint_priority", ["endpoint", "priorityScore", "claimKey"])
+    .index("by_endpoint_newest", ["endpoint", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_kind_priority", ["claimKind", "priorityScore", "claimKey"])
+    .index("by_kind_newest", ["claimKind", "paperYearSort", "priorityScore", "claimKey"])
+    .index("by_priority", ["priorityScore", "claimKey"])
+    .index("by_newest", ["paperYearSort", "priorityScore", "claimKey"])
+    .searchIndex("search_claims", {
+      searchField: "searchText",
+      filterFields: ["cancer", "claimKind", "endpoint", "sliceId", "signal", "hasConflict", "inDecision"],
+    }),
+
+  explorerStats: defineTable({
+    key: v.string(),
+    commit: v.string(),
+    syncedAt: v.string(),
+    editionSeq: v.optional(v.number()),
+    editionManifestSha256: v.optional(v.string()),
+    editionContentSha256: v.optional(v.string()),
+    totalEntities: v.number(),
+    totalEdges: v.number(),
+    totalEvidenceRows: v.number(),
+    totalPaperResults: v.number(),
+    totalClaims: v.number(),
+    totalDefeaters: v.number(),
+    totalOpenDefeaters: v.optional(v.number()),
+    totalBindings: v.number(),
+    totalCohorts: v.number(),
+    totalDecisionModels: v.number(),
+    totalSlices: v.number(),
+    totalConflicts: v.number(),
+    conflictPapers: v.number(),
+    fullTextPapers: v.number(),
+    entityCountsJson: v.string(),
+    evidenceCountsJson: v.string(),
+    slicesJson: v.string(),
+    claimFacetsJson: v.optional(v.string()),
+    claimCheckpointsJson: v.optional(v.string()),
+  }).index("by_key", ["key"]),
+};

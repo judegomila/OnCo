@@ -9,7 +9,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * Sources, read raw on 16 November 2026: the Ministry of Health's National Cancer Control Strategic Plan 2025 to 2029,
  * its cervical cancer elimination acceleration plan and a Ministry presentation of 17 July 2024 (PDF text on the ICCP
  * portal), the IAEA's country fact sheet, and Applied Radiation Oncology's report of 2 January 2025. DOIs were resolved
- * through Europe PMC and the figures in `findings` are from the indexed abstracts.
+ * through Europe PMC. Both cost studies were checked against the full papers on 13 December 2026.
  *
  * Inbound links: the oncology unit lists the papers in keyPapers and the survival paper lists the unit in `related`.
  * The existing records `eswatini-ministry-of-health`, `eswatini-national-cancer-registry` and
@@ -19,7 +19,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-16";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & Partial<Pick<PaperInput, "asOf">>;
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -83,46 +83,65 @@ const papers: PaperInput[] = [
     institutions: ["eswatini-national-cancer-registry"], cancers: ["cervical"], related: [P_SURVIVAL],
     links: [doi("10.1016/j.canep.2026.103071", "Cancer Epidemiol 2026"), pubmed("41980368")] }),
 
-  p({ id: P_HPV, name: "Introduction of the HPV vaccine in Eswatini: the June 2023 school campaign",
+  p({ id: P_HPV, asOf: "2026-12-13", name: "Introduction of the HPV vaccine in Eswatini: the June 2023 school campaign",
     journal: "Asian Pacific Journal of Cancer Prevention", year: 2025, doi: "10.31557/apjcp.2025.26.6.1891", pmid: "40542751", authors: "Maseko TN, Dlamini X, Okello V, et al.", paperType: "observational",
-    tldr: "Eswatini's first national HPV vaccination campaign, in schools from 12 to 23 June 2023, vaccinated 46,512 girls aged 9 to 14, which was 55.9% of its target of 82,400.",
-    summary: "Published as \"Introduction of the HPV Vaccine among Young Girls to Reduce the Long-Term Risk of Cervical Cancer in Eswatini: Programmatic Decision and Roll Out\". A review by authors from the Ministry of Health, including its National Cancer Control Program, and the University of the Free State of how the school-based campaign was planned and run, with the lessons learned. The abstract describes a programme of two doses six months apart.",
+    tldr: "Eswatini recorded 46,512 girls aged 9 to 14 receiving an HPV vaccine during its school campaign in June 2023. Reported coverage was highest at age 11 and lowest at age 14.",
+    summary: "The authors reviewed national electronic records for the ten school days from 12 to 23 June 2023. They included girls aged 9 to 14 who received the vaccine during the campaign, whether or not they attended school. They excluded vaccinations before and after the campaign. The programme planned a second dose six months later. This review cannot tell us how many girls completed both doses.",
+    studyDesign: { allocation: { method: "non-randomized", country: "Eswatini", retrospective: true, period: "12 to 23 June 2023" } },
+    cohorts: [{ name: "Girls vaccinated during the school campaign", role: "study-cohort", n: 46512, from: "Eswatini Central Medical Information System", period: "12 to 23 June 2023" }],
+    endpoints: [{ name: "HPV vaccination during the campaign", assessmentWindow: "Ten school days from 12 to 23 June 2023", definition: "Vaccinations recorded in girls aged 9 to 14, including girls out of school." }],
     findings: [
-      "The national target was 82,400 girls aged 9 to 14; 46,512 were vaccinated, a coverage of 55.9%.",
-      "Coverage was highest in the Manzini region (60.1%) and lowest in Shiselweni (48.2%).",
-      "Misconceptions about who was eligible, and misinformation, held back uptake.",
+      "The authors report a target of 82,400 girls, 46,512 vaccinated and national coverage of 55.9%. The count divided by the target gives a different percentage.",
+      "Coverage ranged from 37.3% at age 14 to 66.2% at age 11. By region, it ranged from 48.2% in Shiselweni to 60.1% in Manzini.",
+      "The campaign vaccinated 182 girls on launch day and 5,832 on the second day.",
+      "The authors describe confusion about eligibility and misinformation as barriers to vaccination.",
     ],
-    whatItMeans: "It is the ministry's own account of the launch, and the baseline against which later coverage figures can be read.",
-    caveats: ["A programme review with authors from the Ministry of Health, which ran the campaign, not an independent survey.", "It covers the first campaign only."],
+    whatItMeans: "The review shows who the campaign reached. It did not measure subsequent HPV infections or cervical cancer rates.",
+    caveats: ["Ministry of Health staff who helped run the campaign were among the authors.", "The paper does not explain the mismatch in national coverage. The text gives no denominators for the age or regional percentages."],
     institutions: ["eswatini-ministry-of-health"], cancers: ["cervical"], related: [P_CX_COST],
     links: [doi("10.31557/apjcp.2025.26.6.1891", "Asian Pac J Cancer Prev 2025"), pubmed("40542751")] }),
 
-  p({ id: P_CX_COST, name: "The economic burden of cervical cancer in Eswatini, 2018",
+  p({ id: P_CX_COST, asOf: "2026-12-13", name: "The economic burden of cervical cancer in Eswatini, 2018",
     journal: "PLoS One", year: 2021, doi: "10.1371/journal.pone.0250113", pmid: "33857233", authors: "Ngcamphalala C, Östensson E, Ginindza TG.", paperType: "observational",
-    tldr: "Cervical cancer cost Eswatini's society an estimated 19 million US dollars in 2018, most of it the direct cost of treating invasive cancer at late stages.",
-    summary: "Published as \"The economic burden of cervical cancer in Eswatini: Societal perspective\". A cost-of-illness study using national clinical and registry data for 2018, counting direct medical costs, patients' travel costs, and productivity lost to illness and early death.",
+    tldr: "The authors estimated that cervical cancer cost Eswatini about 19 million US dollars in 2018. Treatment for stages III and IV accounted for more than half.",
+    summary: "The study used hospital and registry data to estimate what cervical screening, precancer and invasive cancer cost society in 2018. It included medical care, travel, time away from work and lost earnings from early deaths.",
     findings: [
-      "Total annual cost was $19 million (range $14 million to $24 million).",
-      "Direct costs were 72% ($13.7 million); treating pre-cancer was 0.7% of them ($94,161).",
-      "Treatment of stage III and stage IV disease cost $1.7 million and $8.7 million.",
-      "Indirect costs were 27% ($5.3 million), 67% of that from early death ($3.5 million).",
+      "The total estimate was $19,016,372. Varying costs by 25% in either direction gave a range of $14,262,279 to $23,770,465.",
+      "Direct health care costs came to $13,742,301. Tables 5 and 9 list $928,355 for screening and biopsy, $941,616 for precancer treatment and follow-up, and $11,872,330 for invasive cancer.",
+      "Among 268 women diagnosed with invasive cancer, the model assigned 54 to stage III and 161 to stage IV. Estimated treatment costs were $1,763,964 and $8,761,781 respectively.",
+      "The model allowed $64,320 for patient and companion travel, $1,672,401 for time away from work and $3,537,350 for earnings lost to early deaths.",
     ],
-    whatItMeans: "More than half of the total, $10.4 million of $19 million, is the cost of treating stage III and stage IV disease, and less than 1% of direct costs goes on treating pre-cancer. The authors conclude that HPV vaccination and screening should be prioritised.",
-    caveats: ["A model built from 2018 data, before the oncology unit at Manzini and before HPV vaccination.", "The abstract does not say how much of the cost was treatment abroad."],
+    whatItMeans: "The largest estimated cost was care for advanced disease. The authors call for vaccination against human papillomavirus and screening. The study did not estimate how much either would save.",
+    caveats: [
+      "The estimates assume treatment followed national guidelines. Staging took place mainly in South Africa, where women also received treatment for later stages. The paper gives no separate total for care abroad.",
+      "The abstract and results text give $94,161 for precancer care. The itemised costs in Table 5 add up to $941,616, the subtotal printed in both cost tables.",
+      "The range reflects assumptions about costs and missed cases. The estimate for travel draws on interviews with 19 patients at one hospital.",
+    ],
     institutions: ["eswatini-ministry-of-health"], cancers: ["cervical"], related: [P_PR_COST, P_HPV],
     links: [doi("10.1371/journal.pone.0250113", "PLoS One 2021"), pubmed("33857233")] }),
 
-  p({ id: P_PR_COST, name: "The economic burden of prostate cancer in Eswatini, 2018",
+  p({ id: P_PR_COST, asOf: "2026-12-13", name: "The economic burden of prostate cancer in Eswatini, 2018",
     journal: "BMC Health Services Research", year: 2022, doi: "10.1186/s12913-022-07817-6", pmid: "35410213", authors: "Ngcamphalala C, Östensson E, Ginindza TG.", paperType: "observational",
-    tldr: "Prostate cancer cost Eswatini's society an estimated 6.2 million US dollars in 2018. Radiotherapy was the largest cost per patient, followed by chemotherapy and then transport and lodging.",
-    summary: "Published as \"The economic burden of prostate cancer in Eswatini\". A prevalence-based cost-of-illness study from a societal perspective, using diagnosis-specific data from national registries for 2018 and counting health care use, transport, sick leave and early death.",
-    findings: [
-      "Total annual cost was $6.2 million (range $4.7 million to $7.8 million).",
-      "Average cost per patient was $16,648 for radiotherapy, $7,498 for chemotherapy and $5,959 for transport and lodging.",
-      "Costs rose with stage: $1.1 million for stage III and $1.9 million for stage IV.",
+    cohorts: [
+      { name: "Prostate cancer cases", role: "study-cohort", from: "Eswatini National Cancer Registry", period: "2018", n: 90, unit: "patients",
+        subgroups: [{ label: "Stage I", n: 10 }, { label: "Stage II", n: 17 }, { label: "Stage III", n: 23 }, { label: "Stage IV", n: 40 }] },
+      { name: "Deaths attributed to prostate cancer", role: "study-cohort", from: "Eswatini National Cancer Registry", period: "2018", n: 31, unit: "patients",
+        description: "The mortality calculation used the four deaths before age 60. The paper does not link deaths to individual cases." },
     ],
-    whatItMeans: "Radiotherapy, which is not available in Eswatini, is the largest cost per patient, and travel and lodging are a cost in their own right.",
-    caveats: ["A model built from 2018 data.", "The abstract does not say where the radiotherapy was given."],
+    tldr: "The authors estimated that prostate cancer cost Eswatini about 6.2 million US dollars in 2018. Radiotherapy was the largest single cost per patient. People travelled to South Africa for it.",
+    summary: "The authors used national registry counts and the prices of tests and treatments to estimate the cost to society. The model included travel, a year of follow-up care, time away from work and lost earnings from early deaths.",
+    findings: [
+      "Table 6 gives a total of $6,181,497. Varying costs by 25% in either direction gave a range of $4,636,123 to $7,726,871.",
+      "Of 90 cases, 10 were stage I, 17 stage II, 23 stage III and 40 stage IV. Table 6 gives treatment costs of $454,861, $772,278, $1,220,659 and $2,122,886 respectively.",
+      "The model allowed $16,648 per patient for radiotherapy, $7,498 for chemotherapy and $5,959 for travel and lodging in South Africa.",
+      "Of 31 deaths attributed to prostate cancer, four were in men younger than 60. The model counted lost earnings only up to that age.",
+    ],
+    whatItMeans: "The model puts a price on travel as well as care. The two latest stages had the same treatment cost per case. Stage IV cost more in total because more men had that diagnosis.",
+    caveats: [
+      "The model assumes care followed national guidelines and uses private prices. It draws on a breast cancer survey for travel to follow-up visits and earnings. The range reflects changes to assumptions about follow-up and missed cases.",
+      "The abstract gives lower totals for stages III and IV than Table 6. The heading in Table 3 says 91 patients, but the stage counts add up to 90.",
+      "The paper gives conflicting figures for sick leave, lost earnings from early deaths and years of work lost. It also uses different counts for follow-up care and travel without explaining the difference.",
+    ],
     institutions: ["eswatini-ministry-of-health"], cancers: ["prostate"], related: [P_CX_COST],
     links: [doi("10.1186/s12913-022-07817-6", "BMC Health Serv Res 2022"), pubmed("35410213")] }),
 ];

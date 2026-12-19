@@ -1,0 +1,374 @@
+import { makeFunctionReference } from "convex/server";
+
+export type Json = string | number | boolean | null | Json[] | Fields;
+export type Fields = { [field: string]: Json };
+export type Slice = {
+  id: string;
+  title: string;
+  claims: number;
+  defeaters: number;
+  openDefeaters?: number;
+  bindings: number;
+  cohorts: number;
+  decisions: number;
+  inputs: number;
+  consumers: number;
+};
+type Counts = { kind: string; count: number }[];
+export type FacetOption = { value: string; label: string; count: number };
+export type ClaimFacets = {
+  cancers: FacetOption[];
+  subtypes: FacetOption[];
+  settings: FacetOption[];
+  stages: FacetOption[];
+  rcb: FacetOption[];
+  drugs: FacetOption[];
+  targets: FacetOption[];
+  payloads: FacetOption[];
+  endpoints: FacetOption[];
+  claimKinds: FacetOption[];
+};
+export type ClaimDefeater = {
+  id: string;
+  kind: string;
+  status: string;
+  statement: string;
+};
+export type ClaimPremise = {
+  id: string;
+  sliceId: string;
+  kind: string;
+  statement: string;
+  evidenceCount: number;
+  searchesCount: number;
+  openDefeatersCount: number;
+  hasConflict?: boolean;
+  applicabilityNotes: string[];
+};
+export type ClaimDecision = {
+  sliceId: string;
+  id: string;
+  title: string;
+};
+export type ClaimEvidenceItem = {
+  resultId: string;
+  key: string;
+  rev: string;
+  pmid?: string | null;
+  paperId?: string | null;
+  paperTitle?: string | null;
+  paperYear?: number | null;
+  hasConflict: boolean;
+  direction?: string;
+  inference?: string;
+  applicability?: Record<string, string>;
+  overlapNote?: string;
+  quoteLabel?: string;
+  quoteUrl?: string;
+  quoteCheckedOn?: string;
+  quoteText?: string;
+  /** Optional (newer editions): what a source conflict is about, and whether it changes the kept estimate. */
+  conflictKind?: string | null;
+  conflictAffectsEstimate?: boolean | null;
+  body: Fields | null;
+};
+/** A typed transferability assumption on a claim (docs/TRANSFERABILITY-ASSUMPTIONS.md). Newer editions only. */
+export type ClaimAssumptionSummary = {
+  id: string;
+  /** TRANSFER_KINDS, e.g. "effect-homogeneity", "baseline-exchangeability", "endpoint-equivalence". */
+  kind: string;
+  statement: string;
+  /** Premise claim ids the estimate is carried from. */
+  from: string[];
+  /** The differences it crosses, as situation dimensions or "endpoint", "timeOrigin" and the like. */
+  bridges: string[];
+  /** "relative-effect" | "absolute-risk" | "hazard-shape" | "null-effect" | "direction-only". */
+  carries: string;
+  /** "no-effect" | "smaller-effect" | "source-does-not-apply" | "unknown-direction". */
+  failsTo: string;
+  status: "contested" | "qualified" | "unchallenged";
+  /** The absence claim whose searches found no direct test. */
+  untestedPer?: string | null;
+  /** Claims that argue the assumption holds. */
+  warrant?: string[];
+  parameter?: { value: number; unit: string; basis: string; claim?: string; note?: string } | null;
+  sourceSummary?: string | null;
+  targetSummary?: string | null;
+};
+export type ClaimCompositionScenario = {
+  label: string;
+  valuePercent: number;
+  kind: "central" | "assumption-fails" | "ci-lower" | "ci-upper";
+  assumption?: { claim: string; assumption: string } | null;
+};
+/** A model input composed from a baseline rate and carried ratios. Conditional: never a measured trial rate. */
+export type ClaimCompositionSummary = {
+  inputId: string;
+  label: string;
+  endpoint: string;
+  timeOrigin: string;
+  landmarkValue: number;
+  landmarkUnit: string;
+  baselineClaimId: string;
+  baselineGroup: string;
+  baselinePercent: number;
+  centralPercent: number;
+  standing: string;
+  scenarios: ClaimCompositionScenario[];
+};
+export type ClaimRow = Row & {
+  sliceId: string;
+  claimId: string;
+  statement: string;
+  claimKind: string;
+  cancer: string;
+  subtypes: string[];
+  settings: string[];
+  stages: string[];
+  rcb: string[];
+  drugs: string[];
+  strategies: string[];
+  targets: string[];
+  payloads: string[];
+  endpoint: string | null;
+  signal: string;
+  isZeroCount: boolean;
+  hasConflict: boolean;
+  premiseHasConflict?: boolean;
+  isExtrapolated?: boolean;
+  extrapolatedFrom?: string | null;
+  rcbDirect?: boolean;
+  inDecision: boolean;
+  decisions: ClaimDecision[];
+  premises: ClaimPremise[];
+  evidenceKey: string | null;
+  pmid: string | null;
+  paperId: string | null;
+  paperTitle: string | null;
+  paperYear: number | null;
+  openDefeatersCount: number;
+  defeaters: ClaimDefeater[];
+  evidenceItems: ClaimEvidenceItem[];
+  evidenceBody?: Fields | null;
+  /**
+   * Optional fields from newer editions. Each has a client-side fallback, so older data still renders:
+   * the design flag and substantive count separate "no control group" from a real open dispute, and the drug roles
+   * order intervention before comparator.
+   */
+  isSingleArmDesign?: boolean | null;
+  substantiveOpenDefeatersCount?: number | null;
+  interventionDrugs?: string[] | null;
+  comparatorDrugs?: string[] | null;
+  conflictKind?: string | null;
+  conflictAffectsEstimate?: boolean | null;
+  /** Optional (newer editions): typed transferability assumptions and the composed estimates the claim holds. */
+  hasTypedAssumptions?: boolean | null;
+  assumptions?: ClaimAssumptionSummary[];
+  compositions?: ClaimCompositionSummary[];
+};
+export type ClaimSort = "priority" | "relevance" | "newest";
+export type ClaimSearchArgs = {
+  q?: string;
+  claimId?: string;
+  claimKey?: string;
+  cancer?: string;
+  subtype?: string;
+  setting?: string;
+  stage?: string;
+  rcb?: string;
+  drug?: string;
+  target?: string;
+  payload?: string;
+  endpoint?: string;
+  claimKind?: string;
+  sliceId?: string;
+  signal?: string;
+  hasConflict?: boolean;
+  hideZero?: boolean;
+  inDecision?: boolean;
+  sort?: ClaimSort;
+  offset?: number;
+  limit?: number;
+};
+export type Stats = {
+  commit: string;
+  syncedAt: string;
+  editionSeq: number | null;
+  editionManifestSha256: string | null;
+  editionContentSha256: string | null;
+  totalEntities: number;
+  totalEdges: number;
+  totalEvidenceRows: number;
+  totalPaperResults: number;
+  totalClaims: number;
+  totalDefeaters: number;
+  totalOpenDefeaters?: number | null;
+  totalBindings: number;
+  totalCohorts: number;
+  totalDecisionModels: number;
+  totalSlices: number;
+  totalConflicts: number;
+  conflictPapers: number;
+  fullTextPapers: number;
+  entityCounts: Counts;
+  evidenceCounts: Counts;
+  slices: Slice[];
+  claimFacets?: ClaimFacets | null;
+};
+export type Edition = {
+  seq: number;
+  manifestSha256: string;
+  contentSha256: string;
+  rows: number;
+  bytes: number;
+  parentSeq: number | null;
+};
+export type OverviewData = {
+  stats: Stats | null;
+  tip: { seq: number; inFlight: string | null; published: number | null };
+  editions: Edition[];
+};
+export type Entity = {
+  entityId: string;
+  kind: string;
+  name: string;
+  tldr: string;
+  pmid?: string;
+  doi?: string;
+  nctId?: string;
+  year?: number;
+  status?: string;
+  phase?: string;
+  paperType?: string;
+  journal?: string;
+  hasFullText: boolean;
+  resultCount: number;
+  conflictCount: number;
+  edgeCount: number;
+  tags: string[];
+};
+export type Edge = {
+  toId: string;
+  toKind: string;
+  toName: string;
+  toTldr?: string;
+  direction: "out" | "in";
+  relation: string;
+};
+export type Identity = { kind: string; key: string };
+export type Row = Identity & { rev: string; group?: string | null; body: Fields | null };
+export type HeadRow = Row & { ordinal?: number; seq: number };
+export type Evidence = Row & {
+  group: string | null;
+  title: string;
+  subtitle: string | null;
+  hasConflict: boolean;
+  conflictNote: string | null;
+  resultKind: string | null;
+  entityId: string | null;
+};
+export type EntityDetail = {
+  entity: Entity;
+  payload: Fields;
+  edgesByKind: Record<string, Edge[]>;
+  totalEdgesLoaded: number;
+  linkedPmids: string[];
+  paperResults: HeadRow[];
+};
+export type HistoryData = Identity & {
+  head: {
+    status: "live" | "retired";
+    rev: string | null;
+    seq: number;
+    group: string | null;
+    ordinal: number | null;
+  } | null;
+  body: Fields | null;
+  revisions: {
+    op: "put" | "retire";
+    rev: string | null;
+    bytes: number;
+    createdSeq: number;
+    supersededSeq: number | null;
+    changeset: string;
+    author: string;
+  }[];
+};
+export type Sort = "name" | "results" | "conflicts";
+type SearchArgs = { q?: string; kind?: string; limit?: number };
+
+export type ArticleTable = {
+  type: "table";
+  id: string;
+  label?: string;
+  caption?: string;
+  headers: string[][];
+  rows: string[][];
+  spans?: Record<string, { colSpan: number; rowSpan: number }>;
+  foot?: string;
+};
+export type Article = {
+  pmid: string;
+  pmcid: string;
+  doi: string;
+  title: string;
+  journal: string;
+  authors: string;
+  year: string;
+  pubType: string;
+  isOpenAccess: boolean;
+  sourceKind: "pmc-fulltext" | "abstract-only" | "metadata-only";
+  truncated?: boolean;
+  pdfUrl?: string | null;
+  pdfBytes?: number | null;
+  pdfStatus?: "stored" | "unavailable" | "non-oa" | "error" | null;
+  externalUrls: { pubmed?: string; pmc?: string; doi?: string };
+  abstract: { id: string; heading?: string; text: string }[];
+  sections: {
+    id: string;
+    heading: string;
+    level: number;
+    blocks: (ArticleTable | { type: "paragraph"; id: string; text: string })[];
+  }[];
+};
+
+export const api = {
+  getArticle: makeFunctionReference<"action", { pmid?: string; pmcid?: string; url?: string }, Article | null>(
+    "articles:getArticle",
+  ),
+  overview: makeFunctionReference<"query", Record<string, never>, OverviewData>("explorer:overview"),
+  searchEntities: makeFunctionReference<
+    "query",
+    SearchArgs & { hasFullText?: boolean; sort?: Sort },
+    { items: Entity[]; mode: "browse" | "search" }
+  >("explorer:searchEntities"),
+  getEntity: makeFunctionReference<"query", { entityId: string }, EntityDetail | null>("explorer:getEntity"),
+  getPaperResults: makeFunctionReference<
+    "query",
+    { pmid: string; onlyConflicts?: boolean; limit?: number },
+    { pmid: string; paper: Entity | null; rows: HeadRow[] }
+  >("explorer:getPaperResults"),
+  searchEvidence: makeFunctionReference<
+    "query",
+    SearchArgs & { group?: string; hasConflict?: boolean },
+    { items: Evidence[] }
+  >("explorer:searchEvidence"),
+  searchClaims: makeFunctionReference<
+    "query",
+    ClaimSearchArgs,
+    {
+      items: ClaimRow[];
+      totalMatched: number;
+      offset: number;
+      hasMore: boolean;
+      truncated: boolean;
+      truncationReason?: "scan" | "search" | null;
+    }
+  >("explorer:searchClaims"),
+  getSlice: makeFunctionReference<
+    "query",
+    { sliceId: string; kind?: string; limit?: number },
+    { sliceId: string; sections: Record<string, HeadRow[]> }
+  >("explorer:getSlice"),
+  getRevisionHistory: makeFunctionReference<"query", Identity, HistoryData>("explorer:getRevisionHistory"),
+};

@@ -166,7 +166,7 @@ const papers: PaperInput[] = [
       "Adjuvant chemotherapy reached 82% of patients with stage III colon cancer; neoadjuvant chemoradiotherapy reached only 50% of patients with stage III rectal cancer for whom it was indicated.",
     ],
     whatItMeans: "Late stage at diagnosis and gaps in rectal cancer treatment are the main problems the authors identify; the National Cancer Control Programme's 2024 report calls colorectal cancer the third most prevalent cancer in Sri Lanka since 2021.",
-    caveats: ["One hospital's registry.", "The abstract does not give the reasons for non-concordance."],
+    caveats: ["One hospital's registry.", "The registry lacked information on patients' general fitness and other illnesses. The study did not examine in detail why some patients went without treatment."],
     institutions: ["apeksha-hospital-maharagama"], cancers: ["colorectal"],
     links: [doi("10.1200/GO.22.00004", "JCO Glob Oncol 2022"), pubmed("35623022")] }),
 
@@ -200,7 +200,7 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-nilaweera-economic-crisis-health-seeking-sri-lanka-bmchsr-2026", name: "Sri Lanka's 2022 economic crisis and chronic disease care in two provinces",
     journal: "BMC Health Services Research", year: 2026, doi: "10.1186/s12913-026-14599-8", pmid: "42050623", authors: "Nilaweera AI, Fernando DR, Adikaranayake PR, et al.", paperType: "observational", participants: 2059,
-    tldr: "In a 2022 survey in Western and Uva provinces, nearly a third of people with chronic disease reported fewer clinic visits, worse control and missed medicines during the economic crisis; use of private care fell and self-medication rose.",
+    tldr: "In a 2022 survey in Western and Uva provinces, about three in ten to over a third of people with chronic disease reported fewer clinic visits, and about a fifth to a third reported worse control or missed medicines, during the economic crisis; use of private care fell and self-medication rose.",
     summary: "Published as \"Impact of the economic crisis on general health-seeking behavior and chronic disease management: a comparative study of public perceptions in the Western and Uva Provinces of Sri Lanka\". A cross-sectional telephone survey in November and December 2022 compared adults' recall of January to May 2018 with January to May 2022; 1,043 people in Western and 1,016 in Uva province took part.",
     findings: [
       "Clinic visits declined for 29.6% of Western and 36.4% of Uva participants with chronic conditions.",
@@ -208,21 +208,21 @@ const papers: PaperInput[] = [
       "Use of private healthcare fell during the crisis (odds ratio 0.23), while Ayurveda (1.32) and self-medication (1.29) rose; use of government facilities was unchanged.",
     ],
     whatItMeans: "The public system held as the main source of care, but limited access to medicines and higher travel costs hurt people with long-term illness, more so in Uva than in Western province.",
-    caveats: ["Chronic disease in general, not cancer specifically.", "Self-reported recall by telephone."],
+    caveats: ["Chronic disease in general, not cancer specifically.", "Self-reported recall by telephone, months after the period asked about and four years or more after the comparison period.", "About two thirds of those invited took part, the age mix differed from the national population, and unreachable people were replaced without a count.", "The models adjusted for province and period only, not for age, sex, income, occupation or education.", "The change in use of government facilities differed between the provinces (interaction odds ratio 0.85), although the overall change was not significant.", "The abstract gives an odds ratio of 1.04 for government facilities where Table 3 gives 1.05."],
     institutions: ["sri-lanka-ministry-of-health"],
     links: [doi("10.1186/s12913-026-14599-8", "BMC Health Serv Res 2026"), pubmed("42050623")] }),
 
   p({ id: "paper-perera-hpv-prevalence-kalutara-bmcmed-2025", name: "HPV infection among 35-year-old women in Kalutara district, Sri Lanka",
     journal: "BMC Medicine", year: 2025, doi: "10.1186/s12916-025-04246-0", pmid: "40598371", authors: "Perera KCM, Mapitigama N, Abeysena HTCS.", paperType: "observational", participants: 822,
-    tldr: "Among ever-married 35-year-old women in Kalutara district tested in 2018, 6.2% had a cervicovaginal HPV infection and 1.94% had the high-risk types 16 or 18.",
+    tldr: "Among ever-married 35-year-old women in Kalutara district tested in 2018, 6.2% had a cervicovaginal infection with a high-risk HPV type; the authors report 1.94% for types 16 and 18.",
     summary: "Published as \"Prevalence and attributes of cervicovaginal human papillomavirus infection among a 35-year- age- cohort of ever-married women in a district of Sri Lanka: a cross-sectional study\". A community-based study from July to November 2018 tested cervical specimens with the cobas 4800 HPV DNA assay in the age cohort Sri Lanka's cervical screening programme targets.",
     findings: [
       "HPV prevalence was 6.2%; types 16 and 18 together 1.94%; 12 pooled high-risk types 4.14%.",
       "Marriage at 24 or younger, any abortion, hormonal contraception for 3 months or more and more than two vaginal deliveries were associated with infection.",
-      "Higher income and ever use of condoms by a spouse were protective.",
+      "Higher income and ever use of condoms by a spouse were associated with less infection.",
     ],
     whatItMeans: "Baseline data for the planned move of Sri Lanka's cervical screening programme from cytology to HPV DNA testing at age 35.",
-    caveats: ["One district; the abstract's very narrow confidence intervals are reproduced as published."],
+    caveats: ["One district, measured once, so the associations cannot show cause.", "The printed confidence intervals for prevalence are far narrower than this sample could support and are not recorded with the results.", "The adjusted estimates come from stepwise selection over 17 candidate variables with 51 infections, and several are much larger than the unadjusted ones, with wide intervals.", "Table 2 lists 15 women with three or more pregnancies but 54 with more than two vaginal deliveries, and its odds ratio for pregnancy history runs against its own counts."],
     institutions: ["sri-lanka-ministry-of-health"], cancers: ["cervical"],
     links: [doi("10.1186/s12916-025-04246-0", "BMC Med 2025"), pubmed("40598371")] }),
 ];

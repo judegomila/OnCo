@@ -1,12 +1,15 @@
+import { testMeasurement } from "../../scripts/evals/test-report";
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import MiniSearch from "minisearch";
 import { abbreviationOf, answerText, composeAnswer, NAMED_CONCEPT_KINDS, NAMED_CONCEPT_MIN, namedAbbreviations, namedConcepts, namedDrugs, namedLookup, recordFromEntity, retrieveIds, sentences, specificConceptName, type AskRecord } from "./ask";
 import { benchmark, scoreAnswer } from "@/data/benchmark";
 import { askEval, askEvalNew, scoreAskEval } from "@/data/ask-eval";
+import { EVIDENCE_PAPER_FILES, isEvidencePaper } from "./evidence-papers";
 import { graph } from "./graph";
 import { routeFor } from "./kinds";
 import { searchDocs, type SearchDoc } from "./search-index";
-import { SEARCH_INDEX_OPTIONS } from "./search-rank";
+import { recordWeight, SEARCH_INDEX_OPTIONS } from "./search-rank";
 import { askLexical } from "./search-client";
 import { buildSemanticIndex, semanticSearch } from "./semantic";
 import { semanticDocs } from "./semantic-docs";
@@ -516,36 +519,56 @@ describe("Ask OnCo end to end", () => {
     // Before (extractive only): benchmark rubric 0.69, recall 0.41; natural rubric 0.59, recall 0.59.
     // After (this pipeline): benchmark rubric 0.83, recall 1.00 (the benchmark questions are curated pairs; with pairs
     // switched off 0.70 and 0.57); natural rubric 1.00, recall 0.93. Floors sit below so regressions fail loudly.
+    const recordBenchmark = testMeasurement("benchmark-ask", "Open benchmark");
+    const openResults = [];
     let bScore = 0, bRecall = 0;
     for (const q of benchmark) {
       const a = await h.ask(q.question, "US");
-      bScore += scoreAnswer(q, answerText(a)).score;
+      const points = scoreAnswer(q, answerText(a));
+      bScore += points.score;
       const ids = a.consulted.map((s) => s.id);
-      bRecall += q.entities.length ? q.entities.filter((id) => ids.includes(id)).length / q.entities.length : 1;
+      const retrievalRecall = q.entities.length ? q.entities.filter((id) => ids.includes(id)).length / q.entities.length : 1;
+      bRecall += retrievalRecall;
+      openResults.push({ ...points, question: q.question, retrievalRecall, retrievedEntities: ids });
     }
-    expect(bScore / benchmark.length).toBeGreaterThanOrEqual(0.76);
-    expect(bRecall / benchmark.length).toBeGreaterThanOrEqual(0.9);
+    const benchmarkFloors = { rubric: 0.76, recall: 0.9 };
+    recordBenchmark({ summary: { meanScore: bScore / benchmark.length, meanRetrievalRecall: bRecall / benchmark.length },
+      floors: benchmarkFloors, results: openResults });
+    expect(bScore / benchmark.length).toBeGreaterThanOrEqual(benchmarkFloors.rubric);
+    expect(bRecall / benchmark.length).toBeGreaterThanOrEqual(benchmarkFloors.recall);
+    const recordNatural = testMeasurement("benchmark-ask", "Natural questions");
+    const naturalResults = [];
     let nScore = 0, nRecall = 0;
     for (const q of askEval) {
       const a = await h.ask(q.question, "US");
       const s = scoreAskEval(q, answerText(a), a.consulted.map((x) => x.id));
       nScore += s.score; nRecall += s.retrievalRecall;
+      naturalResults.push({ ...s, id: q.id, question: q.question, audience: q.audience });
     }
-    expect(nScore / askEval.length).toBeGreaterThanOrEqual(0.88);
-    expect(nRecall / askEval.length).toBeGreaterThanOrEqual(0.85);
+    const naturalFloors = { rubric: 0.88, recall: 0.85 };
+    recordNatural({ natural: { summary: { meanScore: nScore / askEval.length, meanRetrievalRecall: nRecall / askEval.length },
+      floors: naturalFloors, results: naturalResults } });
+    expect(nScore / askEval.length).toBeGreaterThanOrEqual(naturalFloors.rubric);
+    expect(nRecall / askEval.length).toBeGreaterThanOrEqual(naturalFloors.recall);
   });
 
   it("clears the floors on the second natural set (India and China, journals, KEGG, companies, investors, complementary, roadmaps; measured 2026-09-10)", { timeout: 120_000 }, async () => {
     // Before the September 2026 work: rubric 0.74, recall 0.92. After: rubric 1.00, recall 1.00. Floors sit below.
     const h = askHarness();
+    const recordSecond = testMeasurement("benchmark-ask", "Second natural set");
+    const secondResults = [];
     let score = 0, recall = 0;
     for (const q of askEvalNew) {
       const a = await h.ask(q.question, "US");
       const s = scoreAskEval(q, answerText(a), a.consulted.map((x) => x.id));
       score += s.score; recall += s.retrievalRecall;
+      secondResults.push({ ...s, id: q.id, question: q.question, audience: q.audience });
     }
-    expect(score / askEvalNew.length).toBeGreaterThanOrEqual(0.9);
-    expect(recall / askEvalNew.length).toBeGreaterThanOrEqual(0.9);
+    const secondFloors = { rubric: 0.9, recall: 0.9 };
+    recordSecond({ second: { meanScore: score / askEvalNew.length, meanRetrievalRecall: recall / askEvalNew.length,
+      floors: secondFloors, results: secondResults } });
+    expect(score / askEvalNew.length).toBeGreaterThanOrEqual(secondFloors.rubric);
+    expect(recall / askEvalNew.length).toBeGreaterThanOrEqual(secondFloors.recall);
   });
 
   /**
@@ -705,10 +728,34 @@ describe("Ask OnCo end to end", () => {
     // 0.3903), and breaking fused ties towards one list (450 questions change, rubric 0.6870). The osimertinib loss
     // has no fix that is not a rule for one question, so it stands. The floor is unchanged and 0.0004 below.
     { date: "2026-11-30", recall: 0.4297, note: "DIPG deep dive (0.4272 alone) plus a technology named by its abbreviation in capitals placed with the named technologies; extractive rubric 0.6970" },
+    // 12 December 2026, on f4b8cd1de: 0.4194 and 0.6865, under the floor. Registering the three papers files the
+    // registry had missed (ALL, GIST, pleural mesothelioma) changed no question. pipe-90 ("What happened to
+    // tazemetostat in 2026?") had lost its one expected record, EZH2: the medicine was placed first as the question
+    // names it, and its trial, test and cancer records filled the other five places. Fixed in the ranking (ask.ts
+    // namedTarget): when the question names exactly one medicine whose record types exactly one target, and the
+    // concept search already holds that target in its twelve, the target follows the named records. The target
+    // travels on the medicine's search document (search-index.ts), so nothing in the browser imports the graph.
+    // Measured with scripts/ask-recall.ts: pipe-90 gains and no other benchmark question changes; rubric unchanged.
+    { date: "2026-12-12", recall: 0.4294, note: "three missing papers files registered (no change) plus a named medicine's one typed target placed after the named records; extractive rubric 0.6865" },
     // 12 December 2026: the 247 ring 2 rare-disease pages alone measured 0.425 (heme-45 lost revumenib on an exact
     // fused tie after the word weights moved). A drug's class indexed with its tags (search-index.ts) restores it and
     // more. The floor is unchanged.
     { date: "2026-12-12", recall: 0.433, note: "ring 2 rare-disease pages plus a drug's class searchable; extractive rubric 0.693" },
+    // 15 December 2026, on 70c980c11: 0.4260 and 0.6840, under the floor (0.4227 and 0.6790 before 4960d02f8, as its
+    // message records). Against 7a25d605e (0.4294), measured question by question with the same path: three questions
+    // lost a record and two gained one, and no new record entered a top six by its own name. tech-58 lost
+    // vepdegestrant to the company Arvinas, tied with it at 0.152 in the concept list and ahead on the id; lung-17
+    // lost osimertinib to the LAURA trial, tied at 0.281 and ahead on the id, and then lost the sixth place on a fused
+    // tie, again by id; tnbc-01 lost ASCENT-04, whose own concept score fell from 0.304 to 0.290, so ASCENT took its
+    // place. gi-32 gained DYNAMIC and heme-45 gained revumenib. Fixed in the ranking (semantic.ts semanticSearch): a
+    // tie at the reported precision falls to the kind tier before the id, which is the tier's stated purpose. Measured
+    // 0.4310 and 0.6840 with it (scripts/ask-recall.ts); tech-58 gains, no question loses a record or a rubric point,
+    // and three others change their six without changing either score: io-39 puts TIL therapy above a person, tnbc-01
+    // puts the metastatic TNBC page above a trial tied with it at 0.358, and path-70 ("What is oncogene addiction?")
+    // takes as its sixth record an idea that now beats a person at 0.129 and so sits in both lists, in place of the
+    // proliferative-signalling hallmark.
+    // lung-17 is a tie between two tier-2 records and stands, as does tnbc-01. The floor is unchanged.
+    { date: "2026-12-15", recall: 0.4310, note: "paper result rows wired into Ask (0.4260) plus concept-search ties broken by kind tier before id; extractive rubric 0.6840" },
   ];
   /** Floors set since the ratchet began, in order. Each entry must be at least the one before it. */
   const EXTRACTIVE_FLOORS: ReadonlyArray<{ date: string; recall: number; rubric: number; change: string }> = [
@@ -723,6 +770,16 @@ describe("Ask OnCo end to end", () => {
     // minus 0.005; the rubric floor stays where it is, below the measurement.
     { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },
   ];
+
+  it("gives every reasoning slice's evidence papers the reduced provenance weight", () => {
+    const files = readdirSync("src/data/spikes").filter((f) => f.endsWith("-papers.ts"));
+    expect(EVIDENCE_PAPER_FILES, "a *-papers.ts file is missing from src/lib/evidence-papers.ts").toBe(files.length);
+    const registry = readFileSync("src/lib/evidence-papers.ts", "utf8");
+    for (const f of files) expect(registry, f).toContain(`from "@/data/spikes/${f.slice(0, -3)}";`);
+    expect(isEvidencePaper("paper-pacific-31622733")).toBe(true);
+    const doc = searchDocs().find((d) => d.id === "paper-pacific-31622733")!;
+    expect(recordWeight(doc.kind, doc.tags)).toBe(0.5);
+  });
 
   it("only ever raises the extractive floor", () => {
     for (let i = 1; i < EXTRACTIVE_FLOORS.length; i++) {
@@ -744,14 +801,20 @@ describe("Ask OnCo end to end", () => {
     ms.addAll(docs);
     const lookup = namedLookup(docs);
     const sem = buildSemanticIndex(semanticDocs());
+    const recordExtractive = testMeasurement("ask-recall");
+    const results = [];
     let score = 0, recall = 0;
     for (const q of benchmark) {
       const ids = retrieveIds(askLexical(ms, q.question, 12).map((id) => ({ id })), semanticSearch(sem, q.question, 12), 6, { question: q.question, lookup });
       const records = ids.map((id) => { const e = g.must(id); return recordFromEntity(e, routeFor(e)); });
-      score += scoreAnswer(q, answerText(composeAnswer(q.question, records))).score;
-      recall += q.entities.length ? q.entities.filter((id) => ids.includes(id)).length / q.entities.length : 1;
+      const rubric = scoreAnswer(q, answerText(composeAnswer(q.question, records))).score;
+      const found = q.entities.length ? q.entities.filter((id) => ids.includes(id)).length / q.entities.length : 1;
+      score += rubric;
+      recall += found;
+      results.push({ id: q.id, question: q.question, category: q.category, ids, recall: found, rubric });
     }
     const floor = EXTRACTIVE_FLOORS[EXTRACTIVE_FLOORS.length - 1];
+    recordExtractive({ recall: recall / benchmark.length, rubric: score / benchmark.length, results, floors: floor });
     // When this fails after a corpus change, run `npx tsx scripts/ask-retrieval-diag.ts` from scripts/ to see which
     // records outrank the expected ones and fix the ranking; then append the new measurement above. Do not lower the floor.
     expect(recall / benchmark.length).toBeGreaterThanOrEqual(floor.recall);

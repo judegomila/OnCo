@@ -97,7 +97,7 @@ const institutions: InstitutionInput[] = [
   i({ id: "saudi-council-of-health-insurance", name: "Council of Health Insurance, Saudi Arabia (CHI)", aka: ["CHI", "Council of Cooperative Health Insurance", "CCHI", "مجلس الضمان الصحي"],
     city: "Riyadh", country: "SA", lat: 24.72, lng: 46.66, institutionType: "government", website: "https://www.chi.gov.sa",
     tldr: "The government body that oversees Saudi Arabia's mandatory private health insurance. It defines who must be insured, accredits providers and oversees the NPHIES insurance platform, and publishes a mandatory policy document; in a 2018 survey nearly three quarters of foreign residents and one in eight Saudis had private insurance.",
-    summary: "The Council of Health Insurance describes itself as an independent government entity established by Cabinet Decision No. 71 of 27/4/1420 AH (11 August 1999) to oversee the Cooperative Health Insurance System. Under Cabinet Decision No. 85 of 28/01/1445 AH (2023) it enforces mandatory health insurance, defines the groups that must be covered, accredits the providers that serve insured people, supervises their compliance and oversees the operation of the NPHIES platform. Its site also lists a mandatory policy document, a drug formulary and statistics; the statistics are drawn by script and could not be read as text. The coordinates are an approximate Riyadh city point.\n\nCitizens are covered for government care free of charge. A 2026 analysis of the 2018 Saudi Family Health Survey found that 26.2% of adults had private health insurance, 72.8% of non-Saudis against 12.1% of Saudis, and a 2026 analysis of the Council's open data counted 102,048 cancer screening tests among privately insured people in 2023 and 159,496 in 2024.",
+    summary: "The Council of Health Insurance describes itself as an independent government entity established by Cabinet Decision No. 71 of 27/4/1420 AH (11 August 1999) to oversee the Cooperative Health Insurance System. Under Cabinet Decision No. 85 of 28/01/1445 AH (2023) it enforces mandatory health insurance, defines the groups that must be covered, accredits the providers that serve insured people, supervises their compliance and oversees the operation of the NPHIES platform. Its site also lists a mandatory policy document, a drug formulary and statistics; the statistics are drawn by script and could not be read as text. The coordinates are an approximate Riyadh city point.\n\nCitizens are covered for government care free of charge. A 2026 analysis of the 2018 Saudi Family Health Survey found that 26.2% of adults had private health insurance, 72.8% of non-Saudis against 12.1% of Saudis, and a 2026 analysis of the Council's open data counted 102,048 cancer screening records among privately insured people in 2023 and 159,496 in 2024.",
     programs: ["Mandatory (cooperative) private health insurance", "Accreditation of healthcare providers", "NPHIES platform", "CHI drug formulary"],
     institutions: ["saudi-ministry-of-health"],
     keyPapers: ["paper-althabaiti-private-insurance-saudi-plos-one-2026", "paper-alloghbi-insured-screening-saudi-front-oncol-2026"],
@@ -133,7 +133,7 @@ const papers: PaperInput[] = [
       "Increases were larger at ages 50 and over than under 50 (men 5.39% against 3.69% a year); the odds of a localised-stage diagnosis rose by 5.8% a year.",
     ],
     whatItMeans: "Colorectal cancer is now the commonest cancer in Saudi men, and the author argues for age-targeted screening, stronger early detection pathways and continuity of diagnostic services.",
-    caveats: ["Registry data on diagnosed cases; changes in diagnosis and registration affect trends.", "A single author's analysis."],
+    caveats: ["Registry data on diagnosed cases; changes in diagnosis and registration affect trends.", "A single author's analysis.", "Counts cover Saudi nationals only.", "The planned stage analysis that leaves out unknown stage is described, but its result is not printed.", "For women before 2020 the joinpoint interval spans no change, although the separate time-series analysis reports a significant rise."],
     institutions: ["saudi-cancer-registry"], cancers: ["colorectal"],
     links: [doi("10.1016/j.pmedr.2026.103505", "Prev Med Rep 2026"), pubmed("42199669")] }),
 
@@ -153,7 +153,7 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-alloghbi-insured-screening-saudi-front-oncol-2026", name: "Cancer screening among privately insured people in Saudi Arabia, 2023 to 2024",
     journal: "Frontiers in Oncology", year: 2026, doi: "10.3389/fonc.2026.1837321", pmid: "42729116", authors: "Alloghbi A.", paperType: "observational",
-    tldr: "Council of Health Insurance open data show breast, cervical and colorectal screening tests among privately insured people rising from 102,048 in 2023 to 159,496 in 2024, with April counts a third or more below prediction, around Ramadan and Eid.",
+    tldr: "Council of Health Insurance open data show breast, cervical and colorectal screening counts among privately insured people rising from 102,048 in 2023 to 159,496 in 2024, with April counts a third or more below prediction, around Ramadan and Eid.",
     summary: "Published as \"Cancer screening utilization among insured beneficiaries in Saudi Arabia, 2023-2024: a national analysis of trends, calendar variation, and distribution across breast, cervical, and colorectal screening programs\". The author analysed six publicly available Council of Health Insurance datasets of monthly screening counts.",
     findings: [
       "Total screening counts rose by 56.3%, from 102,048 in 2023 to 159,496 in 2024.",
@@ -161,7 +161,7 @@ const papers: PaperInput[] = [
       "April counts were 32.4% to 41.6% below predicted values, consistent with a Ramadan and Eid reduction; colorectal screening counts were about 1.5 times higher in men than women.",
     ],
     whatItMeans: "Screening through private insurance is growing, but without the number of eligible insured people nobody can yet say what share is being screened.",
-    caveats: ["Counts only, with no denominators, so not coverage or participation.", "Covers privately insured people, not the government system most citizens use."],
+    caveats: ["The article counts screening events. Each of the six spreadsheets counts a person once for that screening type and year, using their latest test. A person can appear in more than one screening programme.", "Covers privately insured people, not the government system most citizens use."],
     institutions: ["saudi-council-of-health-insurance"], cancers: ["breast-cancer", "cervical", "colorectal"],
     links: [doi("10.3389/fonc.2026.1837321", "Front Oncol 2026"), pubmed("42729116")] }),
 
@@ -181,15 +181,16 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-mulla-radiotherapy-access-saudi-front-oncol-2026", name: "Radiotherapy capacity, staffing and waiting times in Saudi Arabia",
     journal: "Frontiers in Oncology", year: 2026, doi: "10.3389/fonc.2026.1802072", pmid: "42052455", authors: "Mulla Z, Ghandourh W, Almerdhemah H, et al.", paperType: "observational",
-    tldr: "A 2025 survey of 20 radiotherapy units found public centres treating the most patients with fewer machines per patient, radical treatment waits often over 14 days and sometimes over 42, and 65% of centres hampered by tendering delays.",
-    summary: "Published as \"Unlocking radiotherapy access: the critical role of structural quality and radiation therapists in Saudi Arabia\". A mixed-methods survey sent to the supervisors and managers of 20 radiotherapy units in Saudi Arabia between 24 September and 23 October 2025, covering staffing, equipment, patient volumes and waiting times for January to December 2024.",
+    tldr: "In a 2025 survey answered by 17 of 20 radiotherapy centres, public centres carried the most patients per radiation therapist and more often reported long waits for radical treatment; 8 of 17 rated procurement delays severe or critical.",
+    summary: "Published as \"Unlocking radiotherapy access: the critical role of structural quality and radiation therapists in Saudi Arabia\". A mixed-methods survey sent to the radiation therapist chiefs or supervisors of 20 radiotherapy units in Saudi Arabia between 24 September and 23 October 2025, covering staffing, equipment, patient volumes and waiting times for January to December 2024. Nine public, five private, two mixed public and private and one military centre answered.",
     findings: [
-      "Public facilities treated the highest caseloads but had fewer linear accelerators per patient, higher clinician workloads and longer waits.",
-      "Waits for radical treatment often exceeded 14 days and in some cases 42 days; mixed public and private centres had the most machine capacity.",
-      "65% of centres, most of them public, said tendering delays for equipment severely or critically affected care.",
+      "Linear accelerators per 1,000 patients were 4.72 in private centres, 2.86 in the military centre, 2.44 in public centres and 2.33 in mixed centres.",
+      "Mean patients a year per radiation therapist were 133 in public, 84 in private and 93 in mixed centres; per medical physicist they were 118, 135 and 214.",
+      "Private departments were more likely to start radical radiotherapy within 14 days; public departments more often reported waits beyond three weeks.",
+      "Five departments rated the impact of procurement delays severe and three critically severe.",
     ],
-    whatItMeans: "Even in a high-income country, radiotherapy access depends on which sector treats you; the authors call for a strategic framework to strengthen capacity and reduce the gaps between sectors.",
-    caveats: ["The abstract gives no national count of machines or centres.", "Self-reported by unit managers."],
+    whatItMeans: "Even in a high-income country, radiotherapy access may depend on which sector treats you; the authors call for a strategic framework to strengthen capacity and reduce the gaps between sectors.",
+    caveats: ["Self-reported by unit supervisors; three of 20 units did not answer and several could not give complete operating data.", "No test compared the sectors, and there are only two mixed centres and one military centre.", "The abstract says public centres had fewer linear accelerators per patient; the paper's own table puts mixed centres lower.", "The abstract says 65% of centres were severely or critically affected by tendering delays; the counts in the results give 8 of 17.", "The abstract says most departments rated operational efficiency inadequate; the results say none rated it critically low and ten rated it 4 out of 5.", "The paper gives waiting times as a figure and in words, without counts."],
     institutions: ["saudi-ministry-of-health"],
     links: [doi("10.3389/fonc.2026.1802072", "Front Oncol 2026"), pubmed("42052455")] }),
 
@@ -200,10 +201,10 @@ const papers: PaperInput[] = [
     findings: [
       "1,502 studies; 75.5% interventional, with more late-phase (phase 3) than early-phase research.",
       "Non-industry sponsors registered 73.0%; half of trials planned 100 or fewer participants.",
-      "Activity concentrated in Riyadh, with smaller hubs in Jeddah and Dammam; 12.1% of studies had posted results; oncology was among the most represented areas.",
+      "Activity concentrated in Riyadh, with smaller hubs in Jeddah and Dammam; 12.1% of studies had posted results. Of the 1,502 studies, 238 (15.8%) were in oncology.",
     ],
     whatItMeans: "Saudi Arabia increasingly joins multinational late-phase trials, but early-phase capacity, research outside the big cities and results reporting lag.",
-    caveats: ["ClinicalTrials.gov only; the Saudi Clinical Trials Registry is not included.", "The abstract does not give an oncology count."],
+    caveats: ["ClinicalTrials.gov only; the Saudi Clinical Trials Registry is not included."],
     institutions: ["saudi-national-cancer-center"],
     links: [doi("10.1097/md.0000000000048740", "Medicine 2026"), pubmed("42152297")] }),
 

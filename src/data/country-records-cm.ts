@@ -21,7 +21,7 @@ const asOf = "2026-11-11";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
 type P = Omit<PaperInput, "kind" | "asOf">;
-const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
+const p = (x: P, reviewed = asOf): PaperInput => ({ kind: "paper", asOf: reviewed, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
 
@@ -136,17 +136,24 @@ const institutions: InstitutionInput[] = [
 const papers: PaperInput[] = [
   p({ id: "paper-saidu-cancer-medicines-barriers-cameroon-pgph-2026", name: "Barriers to good-quality cancer medicines in Cameroon, as regulators and frontline staff see them",
     journal: "PLOS Global Public Health", year: 2026, doi: "10.1371/journal.pgph.0005370", pmid: "41576006", authors: "Saidu Y, Makia MC, Frambo A, et al.", paperType: "observational", participants: 57,
-    tldr: "Interviews with 57 people across Cameroon's chemotherapy supply chain found weak regulation, underfunded regulatory work and high prices encouraging substandard cancer medicines and treatment.",
-    summary: "Published as \"Barriers to accessing high-quality cancer medicines in Cameroon. A qualitative study of the views and practices of regulators and frontline healthcare providers\". A cross-sectional qualitative study combining a document review with interviews of 57 stakeholders working in regulation, procurement, quality control and use of chemotherapy: 25 pharmacists, 14 medical oncologists, 12 oncology nurses, five drug distributors and one regulator, interviewed in Yaoundé and Douala in October 2023.",
-    findings: [
-      "Weak regulatory systems, inadequate funding for regulatory activities and a lack of core competencies among regulatory staff affected the quality of chemotherapy medicines.",
-      "The high cost of cancer medicines affected access to quality products and the care given to patients who could not afford high-priced products.",
-      "With no point-of-care testing tools, these weaknesses appeared to encourage substandard medicines and the use of substandard therapies or protocols.",
+    tldr: "In Cameroon, people who supply and use cancer medicines described how high prices and shortages can change the treatment patients receive. Staff also said they had few ways to check medicine quality at the bedside.",
+    summary: "From 9 to 25 October 2023, researchers interviewed 57 people in Yaoundé and Douala who regulate, supply or use cancer medicines. They selected people for their roles, excluded pilot interviews and checked accounts against documents. The study appeared as \"Barriers to accessing high-quality cancer medicines in Cameroon. A qualitative study of the views and practices of regulators and frontline healthcare providers\".",
+    cohorts: [
+      { name: "People working in the cancer medicine supply chain", role: "study-cohort", n: 57, period: "9 to 25 October 2023",
+        subgroups: [{ label: "Pharmacists", n: 25 }, { label: "Medical oncologists", n: 14 }, { label: "Oncology nurses", n: 12 }, { label: "Drug distributors", n: 5 }, { label: "Drug regulator", n: 1 }] },
     ],
-    whatItMeans: "Cancer medicines in Cameroon are often paid for by families, and the people who regulate and use them describe a market where cheaper products of uncertain quality fill the gap.",
-    caveats: ["Qualitative; it does not measure how many products are substandard."],
+    findings: [
+      "Everyone interviewed identified the price and availability of cancer medicines as problems for patients and families. Clinicians described changing treatment according to what patients could find and afford.",
+      "Nurses, oncologists and distributors raised concerns about substandard or falsified medicines. Among pharmacists, 19 of 25 saw no reason to question a medicine’s quality on the basis of irregular packaging.",
+      "Interviewees described gaps in funding and staff training for medicine regulation. Some staff checked packaging before giving treatment because they lacked tools to test medicines at the bedside.",
+    ],
+    whatItMeans: "These accounts show why families and health workers may struggle to find affordable cancer medicines and check their quality.",
+    caveats: [
+      "The researchers interviewed one regulator and no patients. They studied the formal supply chain, leaving the experiences of informal sellers outside the study.",
+      "The interviews describe concerns about medicine quality. The researchers did not test medicines or measure how often patients received substandard products.",
+    ],
     institutions: ["dpml-cameroon", "cameroon-ministry-of-public-health"],
-    links: [doi("10.1371/journal.pgph.0005370", "PLOS Glob Public Health 2026"), pubmed("41576006")] }),
+    links: [doi("10.1371/journal.pgph.0005370", "PLOS Glob Public Health 2026"), pubmed("41576006"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829877/" }] }, "2026-12-13"),
 
   p({ id: "paper-afungchwi-paediatric-oncology-shared-care-cameroon-jcpo-2026", name: "Setting up Cameroon's national shared care network for children with cancer",
     journal: "Journal of Cancer Policy", year: 2026, doi: "10.1016/j.jcpo.2026.100780", pmid: "42480902", authors: "Afungchwi GM, Pondy-Ongotsoyi A, Waindim Y, et al.", paperType: "observational",
@@ -178,15 +185,15 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-hesseling-burkitt-lymphoma-934-cameroon-plosone-2024", name: "Burkitt lymphoma in 934 children in Cameroon: age, sex, delay and one-year survival",
     journal: "PLOS ONE", year: 2024, doi: "10.1371/journal.pone.0299777", pmid: "38466670", authors: "Hesseling PB, Afungchwi GM, Njodzeka BW, et al.", paperType: "observational", participants: 934,
-    tldr: "Of 934 children with Burkitt lymphoma treated with cyclophosphamide and intrathecal methotrexate in Cameroon, 53% were alive at one year; most had stage III disease and the median delay to diagnosis was 31 days.",
+    tldr: "A Cameroon registry study of 934 children with Burkitt lymphoma included 908 in its one-year figures. It recorded 485 as alive (53.4%). Most children with a known stage had stage III disease.",
     summary: "Published as \"Burkitt lymphoma: The effect of age, sex and delay to diagnosis on treatment completion and outcome of treatment in 934 Patients in Cameroon\". Records of 934 children diagnosed with Burkitt lymphoma from 2004 to 2015 were taken from the Paediatric Oncology Networked Database registry.",
     findings: [
       "The median delay from first symptoms to diagnosis was 31 days; 71.5% of children had St Jude stage III disease and 16.2% stage IV.",
-      "Overall one-year survival was 53.45%: 77.1% for stage I, 67.9% for stage II, 55.1% for stage III and 32.4% for stage IV.",
-      "Survival did not differ significantly by sex or age group.",
+      "The shares recorded as alive at one year in Table 2 were 77.2% for stage I, 67.9% for stage II, 55.1% for stage III and 32.4% for stage IV.",
+      "The event-free survival curves showed no statistically significant difference by sex or age group.",
     ],
-    whatItMeans: "Burkitt lymphoma can be cured with simple chemotherapy, but in Cameroon it is usually found late; survival fell with each stage at diagnosis, while age and sex made no significant difference.",
-    caveats: ["One-year survival only.", "Hospital registry data from 2004 to 2015."],
+    whatItMeans: "In this registry, children with more advanced disease at diagnosis were less likely to be recorded as alive at one year.",
+    caveats: ["The counts for children alive, dead or lost to follow-up leave 41 of the 908 children unaccounted for.", "Hospital registry data from 2004 to 2015.", "The survival curves count death, abandonment of treatment and loss to follow-up as events.", "Stage, one-year status and delay to diagnosis were each missing for some children."],
     institutions: ["mbingo-baptist-hospital"], cancers: ["burkitt-lymphoma", "childhood-cancers"],
     links: [doi("10.1371/journal.pone.0299777", "PLOS ONE 2024"), pubmed("38466670")] }),
 
@@ -228,9 +235,14 @@ const papers: PaperInput[] = [
       "79.8% were treated at a single visit from diagnosis; follow-up was 96.4% at one month and 70.6% at six months.",
     ],
     whatItMeans: "HPV self-sampling with same-day testing and treatment, the approach WHO recommends, can work in a Cameroonian district; the hard part is reaching enough women.",
-    caveats: ["One district, early results.", "Run by a research programme, not the national health system."],
+    caveats: [
+      "One district, early seven-month pilot results reaching 8.4% of the estimated 10,000 target population.",
+      "Run by a research programme (NCT03757299), not the national health system.",
+      "Six-month follow-up (70.6%) included only women enrolled early enough to reach the visit, with 58.3% testing HPV-positive and 25% of those VIA/VILI-positive; exact numerators and denominators for single-visit treatment and follow-up are not printed in the text or tables.",
+      "Minor reporting errors appear in Results section 3.2: VIA/VILI positivity among the 166 HPV-positive women is printed as 50.0% (84/166) versus 50.6% in Tables 1 and 3 and section 3.4, and combined HPV infections (9/166) are printed as 4.1% rather than 5.4%.",
+    ],
     cancers: ["cervical"],
-    links: [doi("10.1002/cam4.3355", "Cancer Med 2020"), pubmed("32757469")] }),
+    links: [doi("10.1002/cam4.3355", "Cancer Med 2020"), pubmed("32757469"), { label: "ClinicalTrials.gov NCT03757299", url: "https://clinicaltrials.gov/study/NCT03757299" }] }),
 
   p({ id: "paper-woks-cervical-screening-disparities-cameroon-ijeh-2023", name: "Barriers to cervical screening in Cameroon: a scoping review",
     journal: "International Journal for Equity in Health", year: 2023, doi: "10.1186/s12939-023-01942-2", pmid: "37592286", authors: "Woks NIE, Anwi MM, Kefiye TB, et al.", paperType: "review",

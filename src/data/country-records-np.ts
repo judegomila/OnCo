@@ -8,7 +8,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * executive summary for 2022/23 (PDF text, read through the Internet Archive because hib.gov.np did not answer), the
  * Department of Drug Administration's about page (Internet Archive copy, June 2025), and BP Koirala Memorial Cancer
  * Hospital's about page (Internet Archive copy, August 2025). DOIs were resolved through Europe PMC and the figures in
- * `findings` are taken from the indexed abstracts.
+ * `findings` are taken from the indexed abstracts and, for the 2019 registry analysis, the full text and tables.
  *
  * Inbound links: the Ministry links the registry, NHRC, the insurer, the regulator and BP Koirala Memorial Cancer
  * Hospital; the registry links its three papers through keyPapers, and the Ministry links the two system papers.
@@ -117,16 +117,16 @@ const institutions: InstitutionInput[] = [
 
 const papers: PaperInput[] = [
   p({ id: "paper-subedi-kathmandu-valley-pbcr-2018-jgo-2021", name: "Cancer in Kathmandu Valley in 2018, from Nepal's first population-based cancer registry",
-    journal: "JCO Global Oncology", year: 2021, doi: "10.1200/go.20.00574", pmid: "33788597", authors: "Subedi R, Dhimal M, Budukh A, et al.", paperType: "observational", participants: 2156,
+    journal: "JCO Global Oncology", year: 2021, doi: "10.1200/go.20.00574", pmid: "33788597", authors: "Subedi R, Dhimal M, Budukh A, et al.", paperType: "observational",
     tldr: "Nepal's first population-based registry counted 2,156 new cancers in Kathmandu Valley in 2018, an age-adjusted rate of 95.7 per 100,000; lung and stomach cancer led in men, breast and lung cancer in women, and gallbladder cancer was in the top five for both.",
-    summary: "Published as \"Epidemiologic Pattern of Cancer in Kathmandu Valley, Nepal: Findings of Population-Based Cancer Registry, 2018\". It describes how the registry was set up and reports incidence and mortality for Kathmandu, Lalitpur and Bhaktapur districts, about 10.5% of Nepal's estimated 29 million people in 2018. Data came actively from hospitals, pathology laboratories, hospices, Ayurvedic centres, households (through enumerators and female community health volunteers) and the government division that subsidises cancer treatment for poor patients.",
+    summary: "Published as \"Epidemiologic Pattern of Cancer in Kathmandu Valley, Nepal: Findings of Population-Based Cancer Registry, 2018\". It describes how the registry was set up and reports incidence and mortality for Kathmandu, Lalitpur and Bhaktapur districts, about 10.5% of Nepal's estimated 29 million people in 2018. Data came actively from hospitals, pathology laboratories, hospices, Ayurvedic centres, households (through enumerators and female community health volunteers) and the government division that subsidises cancer treatment for poor patients. The registry covered an estimated 3,071,932 residents. It counted new cancers in people who had lived in the area for at least six months before diagnosis and excluded borderline, in situ and benign cases.",
     findings: [
       "2,156 new cancers were registered, an age-adjusted incidence of 95.7 per 100,000 (95.3 in men, 98.1 in women).",
       "Age-adjusted mortality was 36.3 per 100,000 in men (365 deaths) and 27.0 in women (305 deaths).",
       "The commonest cancers were lung and stomach in men and breast and lung in women; gallbladder cancer was among the five commonest in both sexes.",
     ],
     whatItMeans: "The authors describe this as Nepal's first population-based cancer registry; they write that the country lacked one until 2018.",
-    caveats: ["Kathmandu Valley is mainly urban and has most of the country's diagnostic services, so it may not represent rural Nepal.", "Cancer is not recorded as a cause of death in civil registration, so deaths are likely under-counted."],
+    caveats: ["Kathmandu Valley is mainly urban and has most of the country's diagnostic services, so it may not represent rural Nepal.", "The registry recorded 670 cancer deaths through health facilities and communities. Civil registration did not identify cancer deaths, so some may be missing.", "The conclusion reverses the sex differences in incidence and mortality and lists different cancer sites. The figures here follow the numerical results.", "The reported percentages for tobacco-related cancers disagree with the case counts."],
     institutions: ["nepal-population-based-cancer-registry", "nhrc-nepal"], cancers: ["nsclc", "gastric", "breast-cancer", "gallbladder"],
     links: [doi("10.1200/go.20.00574", "JCO Glob Oncol 2021"), pubmed("33788597")] }),
 
@@ -140,35 +140,41 @@ const papers: PaperInput[] = [
       "Breast cancer, the leading cancer in Kathmandu women, was eight times commoner than in Rukum, while cervical cancer was 30% less common in Kathmandu.",
     ],
     whatItMeans: "Nepal's cancer pattern differs by setting, and the authors say cancer control needs different policy priorities for urban and rural regions.",
-    caveats: ["One year of data from two registries; Rukum is small (87 cancers in 2018), so its rates are imprecise.", "Lower rural rates may partly reflect less diagnosis."],
+    caveats: ["The registries may have missed cases in their first year, especially in rural areas.", "In 2018, microscopic examination confirmed 56.3% of recorded cases in Rukum and 90.5% in Kathmandu Valley."],
     institutions: ["nepal-population-based-cancer-registry", "nhrc-nepal"], cancers: ["breast-cancer", "cervical", "nsclc", "gastric"],
     links: [doi("10.3332/ecancer.2021.1229", "ecancermedicalscience 2021"), pubmed("34158833")] }),
 
   p({ id: "paper-dahal-nepal-pbcr-cancer-risk-jce-2024", name: "Cancer risk across urban, suburban and rural Nepal from the population-based registries, 2019",
     journal: "Journal of Cancer Epidemiology", year: 2024, doi: "10.1155/2024/4687221", pmid: "40151163", authors: "Dahal UK, Khadka K, Neupane K, et al.", paperType: "observational",
-    tldr: "Across Nepal's population-based registries in 2019, age-adjusted cancer incidence was 65.6 and mortality 29 per 100,000; one in 14 men and one in 13 women would develop cancer before 75, with lung cancer the highest risk in men and breast cancer in women.",
-    summary: "Published as \"Cancer Risk in Nepal: An Analysis from Population-Based Cancer Registry of Urban, Suburban, and Rural Regions\". Cases registered from 1 January to 31 December 2019 by the Nepal Health Research Council's registries were verified for duplication and residence by telephone and analysed following International Association of Cancer Registries guidelines, with approval from the council's Ethical Review Board.",
+    tldr: "In nine districts of Nepal, registries recorded 3,295 new cancers and 1,427 cancer deaths in 2019. Lung cancer was the most common cancer in men and breast cancer in women.",
+    summary: "The registries covered about a fifth of Nepal’s population. Staff checked medical records, visited communities and checked for duplicate records. The researchers adjusted rates for age so they could compare urban, suburban and rural areas.",
     findings: [
-      "Age-adjusted incidence was 65.6 per 100,000 and age-adjusted mortality 29 per 100,000.",
-      "One in 14 men and one in 13 women were at risk of developing cancer before age 75, and one in 28 men and one in 33 women of dying from it.",
-      "Lung cancer carried the highest risk in men (1 in 80), followed by stomach and mouth; in women breast cancer (1 in 76) was commonest, followed by lung and cervix.",
+      "Across the nine districts, the age-adjusted rates per 100,000 people were 65.6 new cancers and 29 cancer deaths.",
+      "Using the rates for each age group in 2019, the authors estimated that about 1 in 14 men and 1 in 13 women would develop cancer before age 75. The estimates for dying of cancer before that age were 1 in 28 men and 1 in 33 women.",
+      "The highest estimated risks of developing cancer before age 75 were for lung cancer in men (1 in 80) and breast cancer in women (1 in 76).",
+      "Microscopic examination confirmed 91.7% of cases in urban areas, 51.6% in suburban areas and 60.2% in rural areas. The original site of the cancer was unknown in 2.8% of cases overall.",
     ],
-    whatItMeans: "A registry-based picture spanning urban, suburban and rural Nepal; the authors ask for screening, awareness and HPV vaccination to be government priorities.",
-    caveats: ["Registries cover nine of 77 districts.", "Cancer deaths are likely under-counted because civil registration does not record cause of death."],
+    whatItMeans: "The registries recorded higher rates in urban areas. Differences in access to diagnosis could explain some of the gap.",
+    caveats: ["The study covered nine of 77 districts for one year. The registries may have missed deaths because civil registration lacked information on the cause of death.", "The conclusion reverses the estimates for men and women. The figures here follow Table 1, the results and the abstract.", "Some ratios of deaths to new cases disagree with the counts in the paper. These ratios cannot tell us how long people lived after diagnosis."],
     institutions: ["nepal-population-based-cancer-registry", "nhrc-nepal"], cancers: ["nsclc", "gastric", "breast-cancer", "cervical"],
     links: [doi("10.1155/2024/4687221", "J Cancer Epidemiol 2024"), pubmed("40151163")] }),
 
   p({ id: "paper-kafle-dahal-tobacco-cancers-nepal-plosone-2024", name: "Tobacco-related cancers in urban, semi-urban and rural Nepal, 2019",
     journal: "PLoS One", year: 2024, doi: "10.1371/journal.pone.0300271", pmid: "38805435", authors: "Kafle Dahal U, Dhimal M, Budukh A, et al.", paperType: "observational",
-    tldr: "In Nepal's population-based registries for 2019, tobacco-related cancers were 35.3% of cancers in men and 17.3% in women; one in 36 men and one in 65 women would develop one before 75.",
+    tldr: "In Nepal's population-based registries for 2019, tobacco-related cancers were 35.3% of cancers in men and 17.3% in women; the estimated risk of developing one before 75 was one in 36 for men and one in 65 for women.",
     summary: "Published as \"Burden of tobacco-related cancers in urban, semi-urban and rural setting of Nepal: Findings from population-based cancer registries 2019\". Data from the Nepal Health Research Council's registries in nine districts were grouped into urban, semi-urban and rural regions and analysed for tobacco-associated cancers.",
     findings: [
       "Tobacco-related cancers made up 35.3% of cancers in men and 17.3% in women.",
-      "One in 36 men and one in 65 women developed a tobacco-related cancer before age 75; lung, mouth, oesophagus and larynx were among the five commonest.",
+      "The estimated risk of a tobacco-related cancer before age 75 was one in 36 for men and one in 65 for women; lung, mouth, oesophagus and larynx were among the five commonest sites in both.",
       "Incidence was highest in the urban region, 33.6 per 100,000 men and 17.0 per 100,000 women.",
     ],
     whatItMeans: "A large share of cancer in Nepal is tied to tobacco despite its tobacco control law, which the authors say needs better monitoring.",
-    caveats: ["Registry coverage of nine districts.", "The abstract does not give the definition of tobacco-related sites used."],
+    caveats: [
+      "Cancers were counted as tobacco-related by body site: lip, tongue, mouth, throat, oesophagus, voice box, lung and bladder. The registries did not record tobacco use, so these figures do not show how many cancers tobacco caused.",
+      "The registries covered nine districts, about a fifth of the national population, for one year. The rural registries recorded few cases.",
+      "The abstract says tobacco-related cancer deaths were significantly higher than new cases. The age-adjusted death rates in the results are lower than the incidence rates, and no test is reported.",
+      "The article disagrees with itself in places. The methods and tables give different codes for the oesophagus. The text and tables differ on some lung and oesophagus risks, and on whether urban or rural women had the higher lung cancer risk.",
+    ],
     institutions: ["nepal-population-based-cancer-registry", "nhrc-nepal"], cancers: ["nsclc", "oral-cavity-cancer"],
     links: [doi("10.1371/journal.pone.0300271", "PLoS One 2024"), pubmed("38805435")] }),
 

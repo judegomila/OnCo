@@ -88,7 +88,7 @@ const papers: PaperInput[] = [
       "The abstract gives the approval rate for patient permits to exit Gaza as 94% in 2012 and 54% in 2017.",
     ],
     whatItMeans: "A cohort study of mortality by the outcome of a first travel permit application, for people from Gaza referred for chemotherapy or radiotherapy elsewhere. It found a difference for 2015 to 2017 and none for 2008 to 2014. WHO's 2023 report on 2019 to 2021 cites it.",
-    caveats: ["An observational cohort: it compares groups and cannot rule out other differences between them.", "The data end in 2018. WHO's summary to 31 October 2026 describes a different route since October 2023, medical evacuation abroad.", "OnCo read the abstract, not the full text."],
+    caveats: ["An observational cohort: it compares groups and cannot rule out other differences between them.", "The data end in 2018. WHO's summary to 31 October 2026 describes a different route since October 2023, medical evacuation abroad.", "The researchers did not know whether patients received the chemotherapy or radiotherapy they were referred for."],
     institutions: ["who", "palestinian-ministry-of-health"],
     links: [doi(BOUQUET, "PLoS One 2021"), pubmed("34077436")], related: ["paper-alwaheidi-breast-cancer-gaza-jco-go-2024"] }),
 
@@ -113,11 +113,12 @@ const papers: PaperInput[] = [
     summary: "Published as \"Challenges of access to care for children with cancer living in the Gaza Strip/occupied Palestinian territory in 2022: a cross-sectional study\". The study drew on 51 key informant interviews and two focus groups with relatives, healthcare providers and Ministry of Health officials between November 2021 and January 2022, and on referral data for paediatric oncology care outside Gaza in 2021.",
     findings: [
       "The referral pathway began with a physician's referral, then approval by the Ministry of Health Service Purchasing Unit, then exit permit requests for the child and a companion.",
-      "In the 2021 referral data, 25% of children with cancer had permit delays of over one month.",
-      "8% died while waiting for an exit permit.",
+      "Ministry of Health data for 2021: of 271 children under 18 with cancer referred outside Gaza, 67 had approvals delayed by more than one month and one was denied.",
+      "In the same data, 21 of the 271 children (7.8%) died while waiting for a permit; 13 of those 21 had delayed referrals.",
+      "Separate hospital data for 217 children under 13 recorded 11 deaths (5.1%) in 2021, 6 of them after referral delays of more than 30 days.",
     ],
     whatItMeans: "A description of how children with cancer in Gaza reached specialised care before October 2023, and how long the steps took.",
-    caveats: ["Data are from 2021 and early 2022. WHO's summary to 31 October 2026 describes a different process since October 2023, medical evacuation abroad.", "Qualitative interviews with a small number of informants, plus one year of referral data.", "OnCo read the abstract, not the full text."],
+    caveats: ["Data are from 2021 and early 2022. WHO's summary to 31 October 2026 describes a different process since October 2023, medical evacuation abroad.", "Qualitative interviews with a small number of informants, plus one year of referral data.", "The Ministry and hospital datasets cover different age ranges and report deaths differently, so their figures cannot be added or compared directly."],
     cancers: ["childhood-cancers"], institutions: ["who", "palestinian-ministry-of-health"],
     links: [doi(MASSAD, "BMJ Global Health 2026"), pubmed("41500662")] }),
 

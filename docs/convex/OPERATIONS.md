@@ -1,0 +1,215 @@
+# Operating the Convex mirror
+
+Convex is the source of truth for content, by the owner's decision of 16 December 2026. Git holds the
+software and `convex-edition.lock.json`, which pins the edition a build reads. The switchover is not finished:
+the public site builds from the content modules under `src/data/` unless `ONCO_CONTENT_SOURCE=convex-edition`
+is set. [Cutover status](CUTOVER.md) lists what has landed and what still waits.
+
+Use the [Explorer checks](#check-the-explorer) for public queries, the [Git snapshot commands](#root-scripts)
+for files at a commit and the [edition commands](#build-from-an-edition) for the public site's build input.
+The [storage reference](STORAGE.md) explains what each stores.
+
+## Check the Explorer
+
+Run these [package scripts](../../packages/convex-mirror/package.json#L10) in `packages/convex-mirror/`.
+The public checks need [connection settings](#choose-the-endpoint). Only the tests ran here.
+
+| Command | What it checks |
+| --- | --- |
+| [bun run status](../../packages/convex-mirror/src/explorer-sync.ts#L728) | Reads the overview. Check the Git commit, sync time, promotion in flight and published sequence. The edition count covers the returned list. |
+| [bun run verify](../../packages/convex-mirror/src/explorer-sync.ts#L761) | Checks overview thresholds, drug and trial searches, a paper entity, conflict results, a reasoning slice and revision history. A failed check returns a nonzero exit status. It does not call the separate paper results query or compare every row with Git. |
+| [bun run test](../../packages/convex-mirror/package.json#L13) | Runs the Bun tests under `src/`. The [disposable ledger test](../../packages/convex-mirror/src/mirror.test.ts#L141) runs only with `ONCO_LEDGER_RACE=1`. |
+
+## Choose the endpoint
+
+All `.convex/` paths below are relative to `packages/convex-mirror/`. Git ignores this directory.
+Keep private settings out of the browser, command output shared with others and the repository.
+
+| Use | Local | Cloud |
+| --- | --- | --- |
+| Authenticated HTTP actions | Loopback port 3211 for `/mirror` and `/evidence` | The HTTP actions origin ending in `.convex.site` |
+| Public queries | Loopback port 3210 | The client origin ending in `.convex.cloud` |
+| [Vite client](../../packages/convex-explorer/src/main.tsx#L28) | The [dev script](../../packages/convex-explorer/package.json#L7) serves on loopback port 4173 and the app defaults to the local query port. | Set `VITE_CONVEX_URL` to the public client origin before starting Vite or building. It must contain no credentials. |
+
+For `explorer-sync.ts` and `edition-cutover.ts` the [config loader](../../packages/convex-mirror/src/client.ts#L39)
+takes `--config FILE` first. Otherwise it uses `ONCO_MIRROR_SITE` and `ONCO_MIRROR_TOKEN` together
+if both are set, then falls back to `.convex/onco-local.json`. A file needs `site` and `token` and may also have `convexUrl`.
+
+Both public checks go through that loader, even with `--convex-url URL`. The flag overrides the query
+address for `status` and `verify` only. With environment credentials the next choices are `VITE_CONVEX_URL`
+and `CONVEX_URL`, in that order. With file credentials the next choice is the file's `convexUrl`. Otherwise
+the loader [derives the query origin](../../packages/convex-mirror/src/client.ts#L31) from the site using the port or
+suffix above. The [public request](../../packages/convex-mirror/src/client.ts#L146) sends no bearer credential.
+
+[Evidence and recovery](../../packages/convex-mirror/src/evidence-cli.ts#L79) use a different lookup.
+For deployment calls, `--config FILE` supplies the settings directly. Otherwise `evidence-cli.ts` and
+`shadow-sync.ts` read `.convex/onco-evidence.json` if present, falling back to `.convex/onco-local.json`.
+The site comes from `ONCO_EVIDENCE_SITE`, then `ONCO_MIRROR_SITE`, then the file. The token comes
+from `ONCO_EVIDENCE_TOKEN`, then `ONCO_MIRROR_TOKEN`, then the file. The `evidence-cli.ts` option
+`--as SCOPE` selects
+`tokens[SCOPE]` from the file instead of the single token. [Recovery](../../packages/convex-mirror/src/shadow-sync.ts#L52)
+selects `stage`, `promote` and `export` separately when `tokens` exists and uses the single token otherwise.
+
+These four tools [require loopback](../../packages/convex-mirror/src/client.ts#L91) for authenticated
+calls unless you pass `--allow-remote`. Check the destination before enabling it. The public Explorer
+queries do not use this guard. The [phase0 and phase3](../../packages/convex-mirror/src/evidence-cli.ts#L363)
+and [phase3b](../../packages/convex-mirror/src/shadow-sync.ts#L696) drills still require loopback.
+
+[Snapshots](../../packages/convex-mirror/src/mirror.ts#L275) use `ONCO_MIRROR_SITE` and
+`ONCO_MIRROR_TOKEN`. With no site set they look for `.convex/onco-local.json`. Saved credentials
+require `http://127.0.0.1:PORT`. For a hosted destination supply an HTTPS `.convex.site` origin and
+token through the environment. The ops CLI differs: its store of record is the hosted deployment,
+found through the environment pair or a credentials file registered with `ops register FILE`,
+never `.convex/onco-local.json`. Its writes wait in one queue for the machine under `~/.onco-modal/ops/`
+([continual improvement](../ops/CONTINUAL-IMPROVEMENT.md#where-writes-go)). [Complete archives](../../packages/convex-mirror/src/mirror.ts#L246)
+(`ONCO_MIRROR_LOCAL_ARCHIVE=1`) require loopback. Neither command takes `--allow-remote`.
+
+## Sync the Explorer
+
+**Write operation, not run here.** [bun run sync](../../packages/convex-mirror/src/explorer-sync.ts#L579)
+loads the full corpus and can retire missing evidence, publish an edition and prune catalogue entries.
+Run it in the mirror package on a corpus runner with the intended checkout and destination. It imports
+the [corpus modules](EXPLORER.md#what-the-totals-count) and stamps the result with Git `HEAD`.
+Check the working files and `ONCO_CONTENT_SOURCE` before syncing.
+
+Sync [stages and promotes](../../packages/convex-mirror/src/evidence.ts#L306) changed results and graph rows.
+When the promotion sequence needs publication, the [edition writer](../../packages/convex-mirror/src/evidence.ts#L280)
+exports it twice in memory, compares the manifest hashes, records the edition and requests publication
+against the previous pointer. Sync then
+updates entities, edges and the evidence search index before writing statistics. Check the receipt and
+run the public checks again. Compare the reported commit, promotion sequence and published sequence.
+
+| [Sync option](../../packages/convex-mirror/src/explorer-sync.ts#L856) | Effect |
+| --- | --- |
+| `--allow-remote` | Permits the authenticated clients to use a non-loopback site. |
+| `--workers N` | Sets concurrency for selected reads and batch writes. The default is 4. |
+| `--skip-evidence` | Leaves the graph unchanged but still reads publication and tip through `/evidence`. It still writes the catalogue, search index and stats. Those can then describe a different corpus from the live heads. |
+| `--all-edges` | Replaces connections for every current entity. By default the initial sync writes all groups and later runs replace groups for changed entities. |
+| `--skip-edges` | Skips edge replacement even with `--all-edges`. Pruning stale entities still removes their own edge lists. Use a full edge refresh to catch up after skipping replacements. |
+
+The [evidence kinds](../../packages/convex-mirror/src/evidence.ts#L24) synced here exclude `entity`.
+Sync writes the Explorer catalogue separately. To include catalogue revisions in an edition, use
+[`promote-all`](#build-from-an-edition).
+
+## Which credentials work
+
+The [HTTP router](../../packages/convex-mirror/convex/http.js#L11) checks `ONCO_MIRROR_TOKEN` on
+`/mirror`. The [evidence route](../../packages/convex-mirror/convex/evidenceHttp.js#L22) checks the
+operation against [its scope table](../../packages/convex-mirror/convex/lib/auth.js#L11). Both require
+a bearer credential of at least 32 characters. An unknown credential returns 401. A known credential
+without the required evidence scope returns 403.
+
+| Evidence scope | Operations |
+| --- | --- |
+| Any recognised scope | `tip`, `changeset`, `history`, `review`, `published`, `edition` |
+| `stage` or `export` | `heads`, `live` |
+| `stage` | `tail`, `group`, `revs`, `open`, `stage`, `seal` |
+| `promote` | `promote`, forward `publish` |
+| `export` | `kinds`, `page`, `bodies`, `record` |
+| `admin` | All operations, including `validate` and [publication rollback](../../packages/convex-mirror/convex/lib/auth.js#L60) |
+
+When `ONCO_EVIDENCE_TOKENS` is unset or empty, the mirror credential has administrator access on
+`/evidence`. With a nonempty setting, access comes solely from its JSON map of scopes to SHA-256 hashes
+or lists of hashes. Invalid maps grant nothing. The [Explorer writer](../../packages/convex-mirror/src/explorer-sync.ts#L589)
+uses the same credential on both routes. A full sync needs that credential to work on `/mirror` and
+cover `stage`, `promote` and `export` on `/evidence`. The `promote-all` command uses one
+credential with the same three evidence scopes. Materialising an edition needs only `export`.
+
+## Root scripts
+
+From the repository root, use `npm run SCRIPT`. The [root scripts](../../package.json#L26) call Bun
+except for `mirror:local`, which invokes the Convex CLI. Each was checked with `--help`. The actions
+themselves were **not run here**.
+
+| Script | Action and effect |
+| --- | --- |
+| `mirror:local` | Starts the Convex development CLI in anonymous mode. It can update the local deployment. |
+| `mirror:plan` | Builds a snapshot plan from a Git revision offline. |
+| `mirror:status` | Reads the pending queue and the stored root digest for the revision. |
+| `mirror:verify` | Reads back snapshot objects, checks blob metadata and compares the root digest with Git. |
+| `mirror:sync` | Writes a Git snapshot. The Explorer catalogue is separate. |
+| `mirror:drain` | Retries queued snapshots for the destination and archive policy. |
+| `ops:feedback` | Reads feedback with `list`. The `submit` and `set-status` actions write or queue changes. |
+| `ops:sync` | Writes or queues aggregate measurements from Modal, token usage and billing. |
+| `ops:snapshot` | Writes `public/ops-dashboard.json`. When `NEXT_PUBLIC_OPS_CONVEX_URL` is set, `/admin/ops/` tries `ops:dashboard` first. It [falls back to the snapshot](../../src/lib/ops-dashboard.ts#L156) if unavailable or unconfigured. |
+
+When installed, the [post-commit hook](../../.githooks/post-commit#L4) runs `mirror.ts enqueue HEAD`
+if the site is set or the local mirror config exists. It queues a Git snapshot, leaving the build pin alone.
+
+## Bun command reference
+
+Run `bun run packages/convex-mirror/src/FILE ACTION` from the repository root. The first four entry
+points below printed `--help` at `8b7cedb4f`. The last two reject that flag. Their usage messages and
+argument parsers were checked instead. **Deployment calls and write actions were not run here.**
+
+| Entry point | Actions and options |
+| --- | --- |
+| [ops.ts](../../packages/convex-mirror/src/ops.ts#L593) | `feedback list [--status STATUS]`, `feedback submit` and `feedback set-status ID STATUS` manage feedback. `list` works offline from the shared queue. `drain` retries queued writes. `queue` prints queue counts. `register FILE` names the hosted store of record. `recover [--prune] DIR...` copies stranded per-checkout queues, and `restore-export DIR` queues an export of an earlier store. `sync`, `sync-modal`, `sync-tokens` and `sync-billing` take `--since YYYY-MM-DD`. `snapshot --out FILE [--local]` writes a file even when reading the public loopback query with `--local`. |
+| [mirror.ts](../../packages/convex-mirror/src/mirror.ts#L421) | `plan`, `status`, `verify`, `sync` and `enqueue` take a revision, default `HEAD`. `sync` and `verify` accept `--since ANCESTOR` for intervening changes. `enqueue` queues the revision and starts `drain`. `enable-local` checks a token from standard input and saves it with the site. `disable-local` removes that file. |
+| [evidence-cli.ts](../../packages/convex-mirror/src/evidence-cli.ts#L52) | `enable-local` verifies a token from standard input. `tokens` saves scoped credentials and prints their hashes. `status` reads the tip and publication. [Evidence commands](#evidence-and-recovery) plan, review and promote changes, cut exports and run drills. |
+| [shadow-sync.ts](../../packages/convex-mirror/src/shadow-sync.ts#L38) | `delta OLD.tsv.gz NEW.tsv.gz` compares dumps offline. `sync` imports a dump, `restore` writes to an explicit empty target and `phase3b` rehearses both. See [recovery options](#evidence-and-recovery). |
+| [explorer-sync.ts](../../packages/convex-mirror/src/explorer-sync.ts#L854) | `status` and `verify` accept `--convex-url URL`. [`sync`](#sync-the-explorer) updates evidence and the Explorer tables. |
+| [edition-cutover.ts](../../packages/convex-mirror/src/edition-cutover.ts#L381) | `promote-all`, `materialize` and `verify-parity` handle [build editions](#build-from-an-edition). |
+
+[Feedback submission](../../packages/convex-mirror/src/ops.ts#L333) requires `--area`, `--severity`,
+`--title` and `--observation`. Optional fields are `--evidence`, `--expected-saving`, `--proposal`,
+`--metric`, `--provider`, `--model` and `--role`. The `set-status` action accepts `--owner`,
+`--resolved-by SHA` and `--effect`. See the [ops reference](../ops/CONTINUAL-IMPROVEMENT.md).
+
+## Build from an edition
+
+To reproduce the pin already in Git, use the [connection settings](#choose-the-endpoint) above and
+run this from the repository root. It writes local files and was **not run here**.
+
+```sh
+bun run packages/convex-mirror/src/edition-cutover.ts materialize
+```
+
+To change the pin, first materialise a candidate with `--seq N`, check the returned directory with
+`verify-parity --dir DIR`, then use `materialize --seq N --write-lock` for that same sequence.
+Only `promote-all` writes to Convex.
+
+| Action | What it selects or changes |
+| --- | --- |
+| [promote-all](../../packages/convex-mirror/src/edition-cutover.ts#L236) | Reads the checkout with the Git reader even if the edition flag is set. It [promotes changes and retires missing rows](../../packages/convex-mirror/src/edition-cutover.ts#L123), checks the export against the input, reconstructs it, records it and requests publication. It leaves the repository lockfile alone. |
+| [materialize](../../packages/convex-mirror/src/edition-cutover.ts#L315) | Uses the repository pin if present, otherwise the published edition. `--seq N` selects a recorded sequence explicitly. It verifies the export and writes the manifest, catalogue, results, graph and a local lockfile under `.convex-edition/<manifestSha256>/`. `--out DIR` changes that destination. |
+| [verify-parity --dir DIR](../../packages/convex-mirror/src/edition-cutover.ts#L349) | Reads the directory's lockfile offline and compares entities, results, cohort protocols, graph fingerprints and row counts with the checkout and manifest. It does not render pages. |
+| [materialize --write-lock](../../packages/convex-mirror/src/edition-cutover.ts#L345) | Pins the published edition, or the recorded sequence specified by `--seq N`. It also writes the repository's `convex-edition.lock.json`. |
+
+For the opt-in build, materialise from the repository root without `--out`. The
+[loader](../../src/lib/convex-edition.ts#L106) looks only in the directory named by the pinned manifest
+hash. A recorded export needs all the expected kinds and [edition changeset provenance](../../packages/convex-mirror/src/edition-cutover.ts#L295)
+to materialise. Check these before choosing an export made by another writer.
+
+## Evidence and recovery
+
+Use `evidence-cli.ts` for individual changesets and file exports. The spelling `materialise` here is
+different from `materialize` in the build command.
+
+| Action | Inputs and effects |
+| --- | --- |
+| `plan-pool FILE`, `plan-assembled TSV.gz`, `plan-shadow DUMP.tsv.gz` | Supply `--changeset KEY --out FILE` to write a plan. `plan-raw --out DIR` writes initial raw plans. |
+| `stage FILE [--rows N]`, `promote KEY [--chunk N]` | Stage and seal a plan, then promote by changeset key. |
+| `diff KEY` | Review with `--stat`, `--limit N`, `--full` or `--json`. Reading changed bodies needs export access. |
+| [cut --out DIR](../../packages/convex-mirror/src/evidence.ts#L689) | Exports the tip twice and checks the manifest hashes before recording. `--publish` also requests publication. |
+| [publish SEQ](../../packages/convex-mirror/src/evidence.ts#L716) | Moves the published pointer. Moving back requires `--rollback` and administrator access. |
+| `materialise DIR --out FILE`, `materialise-graph DIR --out FILE` | Read an export directory such as `DIR/a` from `cut` and write results or the graph respectively. |
+| `compare DIR TSV.gz`, `compare-dump DIR DUMP.tsv.gz` | Compare an export with assembled results or a dump. |
+| `bench FILE...`, `normal-form TSV.gz` | Call the administrator validation mutation. |
+| `phase0 --assembled TSV.gz --out DIR [--expect-sha256 HEX]`, `phase3 --dump DUMP.tsv.gz --out DIR [--keep]` | Write test revisions to an empty disposable deployment. |
+
+Use `shadow-sync.ts` for dump integration and recovery. Both writers below accept `--git GIT.json`,
+`--keep` and either `--rebuild` or `--rebuilt FILE`. Check `DIR/receipt.json`. With `--keep` the
+export remains in `DIR/edition/a`.
+
+- `sync DUMP.tsv.gz --out DIR` checks the dump stamp, promotes changes, cuts and publishes the export
+  and verifies it. Options include `--previous OLD.tsv.gz`, `--commit SHA`, `--diff-rows N` and
+  the explicit `--allow-commit-mismatch` override.
+- `restore EDITION_DIR --config TARGET.json --out DIR` requires an explicit destination. Start with an empty deployment. The [restore checks](../../packages/convex-mirror/src/shadow-sync.ts#L414) also allow a retry of the same restore.
+
+The [phase3b drill](../../packages/convex-mirror/src/shadow-sync.ts#L686) uses separate empty source
+and target deployments. Supply `--old`, `--old-git`, `--old-commit`, `--new`, `--new-git`, `--new-commit`,
+`--target` and `--out`. It accepts `--rebuild` and `--keep`.
+
+The separate [Node helper](../../packages/convex-mirror/fingerprint.mjs#L42) reads a JSON file and prints
+its fingerprint. The read-only check `node fingerprint.mjs package.json` ran in the mirror package.

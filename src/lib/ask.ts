@@ -1,22 +1,37 @@
 /**
- * Ask OnCo: grounded, cited answers assembled from record text only.
+ * Ask OnCo: grounded, cited answers assembled from record text and reviewed rows.
  *
  * There is no language model. The pipeline is: retrieve records (lexical and concept search, fused),
  * split their text into sentences, score each sentence against the question, and return the best few,
- * each carrying a citation to the record it was copied from. Nothing is paraphrased or generated, so
- * nothing can be invented; a reader can check every sentence on the cited page.
+ * each carrying a citation. Quantitative answers may also format structured values from the same record.
  *
  * Pure and browser-safe. The retrieval step lives in the client component (it needs the search
  * indexes); this module turns retrieved records into an answer.
  */
 import type { Kind } from "./kinds";
+import type { PaperResult } from "./paper-result";
+import { asksForPaperResult, paperFigures, populationLabel, resultConflicts, resultWords } from "./ask-paper-results";
+import { asksForSafety, safetyFigures } from "./ask-safety";
 import { normaliseName } from "./search-rank";
 import { regionFromQuestion } from "./ask-index";
-import { fuseRanks, tokenize } from "./semantic";
+import { fuseRanks, GENERIC_WORDS, tokenize } from "./semantic";
 import { isScopedEvidenceField, scopedEvidencePassages, type ScopedFields } from "./scoped-evidence-text";
 
 export type Passage = { text: string; field: string };
-export type AskRecord = { id: string; kind: Kind; name: string; route: string; tldr: string; passages: Passage[] };
+/**
+ * A disagreement the source itself prints: a reported result whose publication gives a second, different reading
+ * (paper-result.ts `sourceConflict`), or a caveat on the record that restates one. `figures` are the figures the
+ * caveat is about; it travels with any answer sentence from the same record that states one of them, or, for a
+ * record-wide caveat (`scope: "record"`), with any sentence from the record that states a figure at all.
+ */
+export type Conflict = { text: string; field: string; figures: string[]; scope: "figure" | "record" };
+/**
+ * A paper's reviewed result row as Ask reads it: the figures its quote from the publication states, the kind of result
+ * (paper-result.ts), and the words of what it measures (measureWords of its endpoint), so Ask can tell a sentence that
+ * states the paper's own figure for a measure from one that rounds it or happens to share a number.
+ */
+export type VerifiedResult = { kind: string; figures: string[]; measures: string[] };
+export type AskRecord = { id: string; kind: Kind; name: string; route: string; tldr: string; passages: Passage[]; conflicts?: Conflict[]; results?: VerifiedResult[]; rows?: readonly PaperResult[] };
 export type Cited = { text: string; cite: number; field: string; score: number };
 export type Source = { id: string; kind: Kind; name: string; route: string };
 export type Answer = { sentences: Cited[]; sources: Source[]; confidence: "high" | "medium" | "low"; note?: string };
@@ -32,11 +47,21 @@ export type EntityLike = ScopedFields & {
   outcomes?: Array<{ endpoint: string; unit?: string; arms: Array<{ name: string; value?: number; n?: number }>; hr?: number; p?: string }>;
   approvals?: Array<{ region: string; year: number; indication: string }>;
   dosing?: { route: string; schedule: string };
+  /** A paper's reviewed result rows (src/data/paper-results.ts); Ask reads their kind, endpoint, quoted source and any recorded conflict. */
+  reportedResults?: ReadonlyArray<PaperResult | { kind?: string; endpoint?: string; source?: { text: string }; sourceConflict?: { text: string; location: string; note: string } }>;
 };
 
 /** Split prose into sentences; keeps abbreviations like "vs." and decimals intact well enough for display. */
 export function sentences(text: string): string[] {
   return text.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+(?=["(A-Z0-9])/).map((s) => s.trim()).filter((s) => s.length >= 25);
+}
+
+/** An arm size belongs to this endpoint, never to a different outcome or to the trial as a whole. */
+export function trialOutcome(name: string, o: NonNullable<EntityLike["outcomes"]>[number], includeSizes = false) {
+  const unit = o.unit === "%" ? "%" : o.unit ? ` ${o.unit}` : "";
+  const arms = o.arms.filter(a => a.value !== undefined).map(a =>
+    `${a.name} ${a.value}${unit}${includeSizes && a.n !== undefined ? ` (n = ${a.n})` : ""}`).join(" versus ");
+  if (arms) return `${name}, ${o.endpoint}: ${arms}${o.hr !== undefined ? `, hazard ratio ${o.hr}` : ""}${o.p ? `, p ${o.p}` : ""}.`;
 }
 
 /** Turn an entity record into passages, each labelled with the field it came from. */
@@ -49,10 +74,7 @@ export function recordFromEntity(e: EntityLike, route: string): AskRecord {
   add("result", e.result);
   addAll("state of the art", e.stateOfArt);
   e.standardOfCare?.forEach((s) => add("standard of care", `${s.setting}: ${s.approach}`));
-  for (const o of e.outcomes ?? []) {
-    const arms = o.arms.filter((a) => a.value !== undefined).map((a) => `${a.name} ${a.value}${o.unit === "%" ? "%" : o.unit ? ` ${o.unit}` : ""}`).join(" versus ");
-    if (arms) add("outcome", `${e.name}, ${o.endpoint}: ${arms}${o.hr !== undefined ? `, hazard ratio ${o.hr}` : ""}${o.p ? `, p ${o.p}` : ""}.`);
-  }
+  for (const o of e.outcomes ?? []) add("outcome", trialOutcome(e.name, o));
   if (e.approvals?.length) add("approvals", `${e.name} approvals: ${e.approvals.map((a) => `${a.region} ${a.year} for ${a.indication}`).join("; ")}.`);
   add("mechanism", e.mechanism);
   add("principle", e.principle);
@@ -80,20 +102,105 @@ export function recordFromEntity(e: EntityLike, route: string): AskRecord {
   // These statements retain the whole scoped observation. Sentence splitting could detach a threshold,
   // hypothesis or local recruitment claim from the subject, model, facility or date that qualifies it.
   p.push(...scopedEvidencePassages(e));
-  return { id: e.id, kind: e.kind, name: e.name, route, tldr: e.tldr, passages: p };
+  const conflicts = sourceConflicts(e, p);
+  // Older records may carry just an endpoint and a quote, usable only for prose verification.
+  const rows = e.reportedResults?.filter((r): r is PaperResult => "population" in r);
+  const results: VerifiedResult[] = (e.reportedResults ?? []).map((r) => ({ kind: r.kind ?? "", figures: figuresOf(r.source?.text ?? ""),
+    measures: measureWords("endpoint" in r ? r.endpoint ?? "" : "") })).filter((r) => r.figures.length && r.measures.length);
+  return { id: e.id, kind: e.kind, name: e.name, route, tldr: e.tldr, passages: p, ...(rows?.length ? { rows } : {}), ...(conflicts.length ? { conflicts } : {}), ...(results.length ? { results } : {}) };
 }
 
-/** Generic words that should not count as evidence that a sentence answers the question. */
-const GENERIC = new Set(["cancer", "patient", "treatment", "drug", "trial", "study", "use", "used", "also", "one", "two", "first", "new", "year", "high", "low", "cell", "disease"]);
+/**
+ * The figures a text states, as numbers with grouping commas and trailing zeros dropped: "1,365,248 (14.23%)" gives
+ * 1365248 and 14.23, "USD 990.40" gives 990.4. Whole numbers under ten and years (1900 to 2099) are not counted:
+ * they are counts of arms, grades and dates more often than results.
+ */
+export function figuresOf(text: string): string[] {
+  const out = new Set<string>();
+  for (const m of text.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?!\d|,\d{3})/g)) {
+    const whole = m[1].replace(/,/g, ""), n = Number(whole + (m[2] ?? ""));
+    if (!Number.isFinite(n)) continue;
+    if (!m[2] && (n < 10 || (n >= 1900 && n <= 2099 && whole.length === 4))) continue;
+    out.add(String(n));
+  }
+  return [...out];
+}
 
-export type ComposeOptions = { maxSentences?: number; perRecord?: number };
+/**
+ * The figures in a text that could only be a result: a decimal, a percentage, or a whole number of 100 or more.
+ * "Aged 16", "five regions" and "grade 3" are thresholds and counts that a result row may share by chance.
+ */
+export function distinctiveFigures(text: string): string[] {
+  const out = new Set<string>();
+  for (const m of text.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?!\d|,\d{3})(\s?%)?/g)) {
+    const whole = m[1].replace(/,/g, ""), n = Number(whole + (m[2] ?? ""));
+    if (!Number.isFinite(n) || (!m[2] && whole.length === 4 && n >= 1900 && n <= 2099)) continue;
+    if (m[2] || m[3] || n >= 100) out.add(String(n));
+  }
+  return [...out];
+}
+
+/**
+ * The words that name what a result measures, cut to six letters so "incident" and "incidence", "diagnosed" and
+ * "diagnoses" meet. Read from the row's endpoint only: its definition adds method words ("person-years", "recorded")
+ * that any sentence about the cohort shares.
+ */
+export function measureWords(text: string): string[] {
+  return [...new Set(tokenize(text).filter((t) => t.length > 3 && !GENERIC.has(t) && !/^\d/.test(t)).map((t) => t.slice(0, 6)))];
+}
+
+/** Fields that state what a paper found, as against its caveats and limitations. */
+const FINDING_FIELDS = new Set(["TL;DR", "summary", "result", "outcome", "findings", "what it means", "plain language"]);
+
+/**
+ * The disagreements a paper's own result rows record, as caveats Ask can carry beside a figure. A row's conflict note
+ * is about the figures it names that the row's quoted reading also holds; a caveat already on the record that names
+ * a figure from any conflict restates the disagreement for the paper as a whole. Notes repeated across rows are kept once.
+ */
+function sourceConflicts(e: EntityLike, passages: Passage[]): Conflict[] {
+  const rows = (e.reportedResults ?? []).flatMap(r => "sourceConflict" in r && r.sourceConflict?.note ? [{ structured: "population" in r, source: r.source, sourceConflict: r.sourceConflict }] : []);
+  if (!rows.length) return [];
+  const out: Conflict[] = [], seen = new Set<string>(), conflictFigures = new Set<string>();
+  for (const r of rows) {
+    const c = r.sourceConflict!;
+    for (const f of [...figuresOf(c.note), ...figuresOf(c.text)]) conflictFigures.add(f);
+    // Full rows are handled after composition with endpoint and grade checks.
+    // Only legacy quote-only records need this sentence-level fallback.
+    if (r.structured) continue;
+    const kept = new Set(figuresOf(r.source?.text ?? ""));
+    const text = sentences(c.note)[0];
+    const figures = figuresOf(text ?? "").filter((f) => kept.has(f));
+    if (!text || !figures.length || seen.has(text)) continue;
+    seen.add(text);
+    out.push({ text, field: "source conflict", figures, scope: "figure" });
+  }
+  for (const p of passages) {
+    if (p.field !== "caveats" || seen.has(p.text)) continue;
+    const figures = figuresOf(p.text).filter((f) => conflictFigures.has(f));
+    // Two shared figures, not one: a lone "12" or "95" can be anything.
+    if (figures.length >= 2) { seen.add(p.text); out.push({ text: p.text, field: p.field, figures, scope: "record" }); }
+  }
+  return out;
+}
+
+/** Generic words that should not count as evidence that a sentence answers the question (semantic.ts GENERIC_WORDS). */
+const GENERIC = GENERIC_WORDS;
+
+export type ComposeOptions = { maxSentences?: number; perRecord?: number; deferResults?: boolean };
 
 /**
  * Pick the sentences that best answer the question. Scoring per sentence:
  *   coverage  share of the question's informative tokens present (weighted by rarity across candidates)
  *   field     TL;DR +0.12, outcome or result +0.08 (they carry the numbers), plain language +0.04
  *   rank      +0.10 for the top retrieved record falling to 0 for the last
+ *   figure    +0.10 when the question asks for a quantity (asksForFigure) and the sentence states one (figuresOf)
  * Records are assumed to be in retrieval order. Near-duplicate sentences are dropped.
+ *
+ * Two rules then keep a figure whole, each adding at most one sentence per record. When the question asks for a
+ * quantity, a paper in the answer adds its best sentence stating a figure its reviewed results verify (verifiedFigures):
+ * the TL;DR often rounds ("about 990 US dollars") what a finding gives exactly (990.40), and rounding a figure away
+ * from its source turns it into a verdict (docs/TONE.md). And a disagreement the source prints about a figure the
+ * answer states travels with it (conflictsFor), so the reader is not handed one reading of a paper that gives two.
  */
 export function composeAnswer(question: string, records: AskRecord[], opts: ComposeOptions = {}): Answer {
   const maxSentences = opts.maxSentences ?? 6, perRecord = opts.perRecord ?? 2;
@@ -101,9 +208,10 @@ export function composeAnswer(question: string, records: AskRecord[], opts: Comp
   const sources: Source[] = records.map((r) => ({ id: r.id, kind: r.kind, name: r.name, route: r.route }));
   if (!records.length) return { sentences: [], sources, confidence: "low", note: "OnCo has no record close to this question." };
 
-  type Cand = { r: number; i: number; text: string; field: string; toks: Set<string>; score: number };
+  type Cand = { r: number; i: number; text: string; field: string; toks: Set<string>; score: number; figures: string[] };
   const cands: Cand[] = [];
-  records.forEach((r, ri) => r.passages.forEach((p, pi) => cands.push({ r: ri, i: pi, text: p.text, field: p.field, toks: new Set(tokenize(p.text)), score: 0 })));
+  const quantity = asksForFigure(question);
+  records.forEach((r, ri) => r.passages.forEach((p, pi) => cands.push({ r: ri, i: pi, text: p.text, field: p.field, toks: new Set(tokenize(p.text)), score: 0, figures: quantity ? figuresOf(p.text) : [] })));
   // Rarity of each question token across candidate sentences: a token in every sentence carries little.
   const df = new Map<string, number>();
   for (const t of qTokens) df.set(t, cands.filter((c) => c.toks.has(t)).length);
@@ -117,7 +225,8 @@ export function composeAnswer(question: string, records: AskRecord[], opts: Comp
     const field = c.field === "TL;DR" ? 0.12 : c.field === "outcome" || c.field === "result" ? 0.08 : c.field === "plain language" ? 0.04 : 0;
     const rank = 0.1 * (1 - c.r / Math.max(1, records.length));
     const named = nameHit[c.r] && c.field === "TL;DR" ? 0.15 : 0;
-    c.score = covered + field + rank + named;
+    const figure = c.figures.length ? FIGURE_BONUS : 0;
+    c.score = covered + field + rank + named + figure;
   }
   cands.sort((a, b) => b.score - a.score || a.r - b.r || a.i - b.i);
 
@@ -134,8 +243,15 @@ export function composeAnswer(question: string, records: AskRecord[], opts: Comp
     chosen.push(c);
     perRec.set(c.r, (perRec.get(c.r) ?? 0) + 1);
   }
+  if (!chosen.length && !opts.deferResults) {
+    const answer: Answer = { sentences: [], sources: [], confidence: "medium" };
+    supplementResults(question, answer, records);
+    if (answer.sentences.length) return answer;
+  }
   // Fall back to the top record's TL;DR so the reader always gets an orientation sentence.
   if (!chosen.length) { const t = cands.find((c) => c.r === 0 && c.field === "TL;DR"); if (t) chosen.push(t); }
+  if (quantity) chosen.push(...verifiedFigures(question, records, cands, chosen));
+  chosen.push(...conflictsFor(records, chosen));
 
   // Present in record order, then original order, with citation numbers in order of first appearance.
   chosen.sort((a, b) => a.r - b.r || a.i - b.i);
@@ -149,7 +265,181 @@ export function composeAnswer(question: string, records: AskRecord[], opts: Comp
   const best = chosen[0] ? Math.max(...chosen.map((c) => c.score)) : 0;
   const confidence: Answer["confidence"] = best >= 0.55 && used.length >= 2 ? "high" : best >= 0.35 ? "medium" : "low";
   const note = confidence === "low" ? "No record answers this directly. The sentences below are the closest OnCo has; check the linked pages." : undefined;
-  return { sentences: out, sources: used, confidence, note };
+  const answer = { sentences: out, sources: used, confidence, note };
+  if (!opts.deferResults) supplementResults(question, answer, records);
+  return answer;
+}
+
+type ResultSource = Source & { rows?: readonly PaperResult[]; reports?: string[] };
+
+/** Run after prose limits and template filters. A paper can be among the records read
+ * without contributing a single snippet. Never use another paper's prose as evidence
+ * that the figures or disclosures for this one are already present. */
+export function supplementResults(question: string, answer: Answer, records: ResultSource[], allowFigures = true) {
+  const lines = (id: string) => answer.sentences.filter(s => answer.sources[s.cite - 1].id === id);
+  const add = (record: Source, text: string, field: string) => {
+    let index = answer.sources.findIndex(s => s.id === record.id);
+    if (index < 0) {
+      const { id, kind, name, route } = record;
+      index = answer.sources.push({ id, kind, name, route }) - 1;
+    }
+    answer.sentences.push({ cite: index + 1, field, text, score: 0.5 });
+  };
+  const selected = new Map<string, string[]>();
+  const papers = records.filter(r => r.kind === "paper" && r.rows?.length);
+  if (allowFigures && (asksForFigure(question) || asksForPaperResult(question) || asksForSafety(question))) {
+    const asked = new Set(resultWords(question));
+    const reports = papers.flatMap(record => {
+      const rows = paperFigures(question, record.rows!);
+      const events = safetyFigures(question, record.rows!).map(item => ({
+        ...item, hits: resultWords(item.endpoint).filter(t => asked.has(t)),
+        context: resultWords(item.row.population).filter(t => asked.has(t)),
+      }));
+      const matches = [...events, ...rows].sort((a, b) => b.score - a.score);
+      if (!matches.length) return [];
+      const title = resultWords(record.name).filter(t => asked.has(t)).length;
+      const cited = lines(record.id).length > 0;
+      const first = matches[0];
+      if (!title && !cited && !first.context.length && first.hits.length < (papers.length === 1 ? 1 : 2)) return [];
+      return [{ record, rows: matches, score: first.score + title * 3 + Number(cited) * 2 }];
+    }).sort((a, b) => b.score - a.score);
+    // A second cited paper can answer a distinct measure. Do not repeat a
+    // lower-ranked estimate of the same thing from a different cohort.
+    const covered = new Set<string>();
+    for (const best of reports) {
+      if (selected.size && (!lines(best.record.id).length || !best.rows[0].hits.some(w => !covered.has(w)))) continue;
+      for (const item of best.rows) for (const hit of item.hits) covered.add(hit);
+      selected.set(best.record.id, best.rows.flatMap(({ row }) =>
+        "sourceConflict" in row && row.sourceConflict ? [row.sourceConflict.note] : []));
+      let previous = "";
+      for (const { row, text } of best.rows) {
+        const endpoint = "endpoint" in row ? resultWords(row.endpoint) : [];
+        if (lines(best.record.id).some(s => s.field !== "source conflict" && alreadyReported(text, s.text) &&
+            (!endpoint.length || endpoint.some(w => resultWords(s.text).includes(w))))) continue;
+        const population = populationLabel(row);
+        add(best.record, (population === previous ? "" : population + ". ") + text, "reported result");
+        previous = population;
+      }
+      if (selected.size === 2) break;
+    }
+  }
+
+  // A trial card can carry a finding from a linked paper. Attribute the disclosure
+  // to the publication, even when only the trial supplied the original sentence.
+  for (const record of records) {
+    if (record.kind !== "paper" && record.kind !== "trial") continue;
+    const spoken = lines(record.id).filter(s => s.field !== "source conflict").map(s => s.text).join(" ");
+    if (!spoken) continue;
+    const linked = record.kind === "trial" ? papers.filter(p => record.reports?.includes(p.id)) :
+      records.filter(t => t.kind === "trial" && t.rows?.length && t.reports?.includes(record.id));
+    for (const source of [record, ...linked]) {
+      const direct = selected.get(source.id) ?? [];
+      const targeted = lines(record.id).some(s => s.field === "reported result") ||
+        asksForSafety(question) || asksForFigure(question) || asksForPaperResult(question);
+      const disclosures = new Set([...direct, ...resultConflicts(source.rows ?? [], spoken,
+        source === record || (record.kind === "trial" && linked.length === 1), targeted, question)]);
+      for (const disclosure of disclosures) {
+        const existing = lines(source.id);
+        if (existing.some(s => s.text.includes(disclosure))) continue;
+        // Prose may already give both readings even when it phrases the note differently.
+        const figures = distinctiveFigures(disclosure);
+        if (figures.length >= 2 && existing.some(s => /\b(?:abstract|table|disagree\w*|conflict\w*)\b/i.test(s.text)
+          && figures.every(f => distinctiveFigures(s.text).includes(f)))) continue;
+        add(source, disclosure, "source conflict");
+      }
+    }
+  }
+}
+
+// Include small counts and integer percentages here. figuresOf deliberately omits
+// small numbers when ranking snippets, which could hide a missing numerator.
+function alreadyReported(text: string, prose: string) {
+  const values = (s: string) => [...s.replace(/(?<=\d),(?=\d{3}\b)/g, "").matchAll(/\d+(?:\.\d+)?\s*%?/g)]
+    .map(m => m[0].trim().replace(/\s/g, ""));
+  const said = new Set(values(prose));
+  const figures = values(text);
+  return figures.length > 0 && figures.every(f => said.has(f));
+}
+
+/** Score added to a sentence that states a figure, when the question asks for one. */
+const FIGURE_BONUS = 0.1;
+
+/**
+ * Whether a question asks for a quantity: how many, how much, how often, how common or how far; a rate, a count, a
+ * share, a cost or a risk; or a comparison that only a figure settles (more common, fewer, sooner, rising, the most).
+ */
+export function asksForFigure(question: string): boolean {
+  return /\bhow\s+(?:many|much|often|common|frequent|rare|far|long|likely|high|low|big|large)\b/i.test(question)
+    || /\b(?:rates?|incidence|prevalence|proportion|percentage|share|number|numbers|costs?|expenditure|odds|risk)\b/i.test(question)
+    || /\b(?:more|less|fewer|most|least|commonest|higher|lower|sooner|faster|rise|rising|fall|falling|increase|increasing|decrease|decreasing|grow|growing|drop|dropping)\b/i.test(question);
+}
+
+/**
+ * The result kinds (paper-result.ts) a question's form asks for: whether people die sooner or live longer is a
+ * comparison of survival or mortality; how often something happens, or how common it is, is a rate or a proportion.
+ * Other questions prefer no kind.
+ */
+const EFFECT_KINDS = ["relative-effect", "median-time-to-event", "landmark-rate", "restricted-mean-time", "comparison-test", "relative-change", "score-difference", "stated-comparison"];
+const RATE_KINDS = ["incidence-rate", "observed-proportion", "reported-percentage", "landmark-rate", "standardised-ratio", "model-estimated-proportion", "event-count"];
+export function resultKindsAsked(question: string): string[] {
+  if (asksForSafety(question)) return ["observed-proportion", "reported-percentage", "event-count", "adverse-event-table"];
+  if (/\b(?:die|dies|died|dying|death|deaths|mortality|surviv\w*|sooner|live longer|hazard)\b/i.test(question)) return EFFECT_KINDS;
+  if (/\bhow\s+(?:often|common|frequent|rare|likely)\b|\b(?:incidence|rates?|prevalence|risk)\b/i.test(question)) return RATE_KINDS;
+  return [];
+}
+
+/**
+ * On a question that asks for a quantity, each paper already in the answer gives a figure its reviewed results
+ * verify and the answer does not yet state: its best sentence that does is added, placed with that record. The TL;DR
+ * may round ("about 990 US dollars") what a finding states exactly (990.40), or orient the reader without the number
+ * the question asked for. A figure counts as verified only when a result row quotes it and that row measures something
+ * the sentence names (a word of its endpoint), so a sentence does not borrow a number that a different measure
+ * happens to share. Sentences whose verified figures are of the kind the question asks for (resultKindsAsked) come
+ * first, then by score.
+ */
+function verifiedFigures<C extends { r: number; i: number; text: string; field: string; toks: Set<string>; score: number; figures: string[] }>(question: string, records: AskRecord[], cands: C[], chosen: C[]): C[] {
+  const out: C[] = [];
+  const said = new Set(chosen.flatMap((c) => c.figures));
+  const asked = new Set(resultKindsAsked(question));
+  for (const r of new Set(chosen.map((c) => c.r))) {
+    const results = records[r].results;
+    if (!results?.length) continue;
+    const ranked = cands.filter((c) => c.r === r && FINDING_FIELDS.has(c.field) && !chosen.includes(c)).map((c) => {
+      const words = new Set(measureWords(c.text));
+      const rows = results.filter((x) => x.measures.some((t) => words.has(t)));
+      const fresh = distinctiveFigures(c.text).filter((f) => !said.has(f));
+      const verified = rows.filter((x) => x.figures.some((f) => fresh.includes(f)));
+      return { c, verified: verified.length > 0, kindMatch: verified.some((x) => asked.has(x.kind)) };
+    }).filter((x) => x.verified).sort((a, b) => Number(b.kindMatch) - Number(a.kindMatch) || b.c.score - a.c.score || a.c.i - b.c.i);
+    const best = ranked[0]?.c;
+    if (best) { out.push(best); for (const f of best.figures) said.add(f); }
+  }
+  return out;
+}
+
+/**
+ * The recorded disagreements that travel with the chosen sentences: for each record, the conflict about a figure its
+ * chosen sentences state (the one naming most of them), else a record-wide one when they state any figure at all. A
+ * conflict whose other reading the answer already gives ("71.7 per 100,000 (the abstract's conclusion gives 71.1)") is
+ * already said. At most one per record, placed after that record's sentences.
+ */
+function conflictsFor<C extends { r: number; i: number; text: string; field: string; score: number; figures: string[] }>(records: AskRecord[], chosen: C[]): C[] {
+  const out: C[] = [];
+  const byRecord = new Map<number, C[]>();
+  for (const c of chosen) byRecord.set(c.r, [...(byRecord.get(c.r) ?? []), c]);
+  for (const [r, cs] of byRecord) {
+    const conflicts = records[r].conflicts;
+    if (!conflicts?.length) continue;
+    const said = new Set(cs.flatMap((c) => figuresOf(c.text)));
+    if (!said.size) continue;
+    const texts = new Set(cs.map((c) => c.text));
+    const alreadySaid = (k: Conflict) => { const other = figuresOf(k.text).filter((f) => !k.figures.includes(f)); return other.length > 0 && other.every((f) => said.has(f)); };
+    const open = conflicts.filter((k) => !texts.has(k.text) && !alreadySaid(k));
+    const about = open.filter((k) => k.scope === "figure").map((k) => ({ k, n: k.figures.filter((f) => said.has(f)).length })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n)[0]?.k
+      ?? open.find((k) => k.scope === "record");
+    if (about) out.push({ ...cs[0], i: records[r].passages.length + 1, text: about.text, field: about.field, figures: [] });
+  }
+  return out;
 }
 
 /**
@@ -159,12 +449,12 @@ export function composeAnswer(question: string, records: AskRecord[], opts: Comp
  * (product-class.ts), to tell whether a medicine is approved at all and whether a product was approved when and
  * where a question asks.
  */
-export type NamedLookup = (id: string) => { kind: string; names: string[]; status?: string; approved?: string[]; cls?: string } | undefined;
+export type NamedLookup = (id: string) => { kind: string; names: string[]; status?: string; approved?: string[]; cls?: string; target?: string } | undefined;
 
 /** A NamedLookup over search documents (`aka`, one alias a line, brand included) or Ask index entries (`aliases`). */
-export function namedLookup(entries: Iterable<{ id: string; kind: string; name: string; aka?: string; aliases?: string[]; status?: string; approved?: string[]; cls?: string }>): NamedLookup {
-  const m = new Map<string, { kind: string; names: string[]; status?: string; approved?: string[]; cls?: string }>();
-  for (const e of entries) m.set(e.id, { kind: e.kind, names: [e.name, ...(e.aliases ?? []), ...(e.aka ? e.aka.split("\n") : [])], status: e.status, approved: e.approved, cls: e.cls });
+export function namedLookup(entries: Iterable<{ id: string; kind: string; name: string; aka?: string; aliases?: string[]; status?: string; approved?: string[]; cls?: string; target?: string }>): NamedLookup {
+  const m = new Map<string, { kind: string; names: string[]; status?: string; approved?: string[]; cls?: string; target?: string }>();
+  for (const e of entries) m.set(e.id, { kind: e.kind, names: [e.name, ...(e.aliases ?? []), ...(e.aka ? e.aka.split("\n") : [])], status: e.status, approved: e.approved, cls: e.cls, target: e.target });
   return (id) => m.get(id);
 }
 
@@ -336,6 +626,17 @@ export function namedAbbreviations(question: string, lexical: Array<{ id: string
 }
 
 /**
+ * The one typed target of the one medicine a question names, when the concept search already ranks it in its top 12;
+ * otherwise nothing. Inferred, not named, so it follows the records the reader named. Reads the target from the lookup
+ * (search-index.ts carries it on the medicine's document), so nothing here needs the graph.
+ */
+export function namedTarget(drugs: string[], semantic: Array<{ id: string }>, lookup: NamedLookup): string[] {
+  if (drugs.length !== 1) return [];
+  const target = lookup(drugs[0])?.target;
+  return target && semantic.slice(0, NAMED_DEPTH).some((h) => h.id === target) ? [target] : [];
+}
+
+/**
  * Merge lexical and concept-search hits into one ordered id list (reciprocal rank fusion), capped at `k`. With
  * `named`, a medicine the question names (namedDrugs) comes first, so a reader who asks about Enhertu gets Enhertu's
  * page even when near-ties in the two lists would have left it seventh; then a technology the question names by its
@@ -345,14 +646,40 @@ export function namedAbbreviations(question: string, lexical: Array<{ id: string
  * (approvedFirst), and when the question asks what was approved in a period ("in the US in July 2026"), the products
  * approved then and there come ahead of the rest of the hits (approvedThen), after any named technology. A technology
  * named by its abbreviation in capitals (namedAbbreviations) counts as a named technology and follows the one-word names.
+ * When the question names exactly one medicine, its record types exactly one target, and the concept search already
+ * holds that target in its twelve, the target follows what the reader named (namedTarget): "What happened to
+ * tazemetostat in 2026?" keeps EZH2, which the fused list had left seventh.
  */
 export function retrieveIds(lexical: Array<{ id: string }>, semantic: Array<{ id: string }>, k = 6, named?: { question: string; lookup: NamedLookup }): string[] {
   const fused = fuseRanks([lexical, semantic]).map((h) => h.id);
   if (!named) return fused.slice(0, k);
   const drugs = namedDrugs(named.question, lexical, named.lookup);
   const concepts = [...new Set([...namedConcepts(named.question, lexical, named.lookup), ...namedAbbreviations(named.question, lexical, named.lookup)])];
-  if (drugs.length) return [...new Set([...drugs, ...concepts, ...fused])].slice(0, k);
+  if (drugs.length) return [...new Set([...drugs, ...concepts, ...namedTarget(drugs, semantic, named.lookup), ...fused])].slice(0, k);
+  // Fusion can bury a paper ranked first or second by word search beneath
+  // generic records present in both lists. Reserve the last place only for
+  // a long title phrase and an independent topic match in a quantity question.
   const checked = approvedFirst(named.question, fused, named.lookup);
+  if (k >= 6 && !concepts.length && !APPROVAL_SENSE.test(named.question) && asksForFigure(named.question)) {
+    const query = normaliseName(named.question).split(" ");
+    for (const { id } of lexical.slice(0, 2)) {
+      const index = checked.indexOf(id);
+      const record = named.lookup(id);
+      if (index < k || record?.kind !== "paper" || !record.names[0]) continue;
+      const title = " " + normaliseName(record.names[0]) + " ";
+      const terms = new Set(title.split(" "));
+      if (query.some((_, i) => {
+        const phrase = query.slice(i, i + 4);
+        return phrase.length === 4 && title.includes(" " + phrase.join(" ") + " ") &&
+          phrase.filter(w => w.length > 3).length >= 3 &&
+          query.some(w => !phrase.includes(w) && w.length > 3 && !GENERIC.has(w) && terms.has(w));
+      })) {
+        checked.splice(index, 1);
+        checked.splice(k - 1, 0, id);
+        break;
+      }
+    }
+  }
   return [...new Set([...concepts, ...approvedThen(named.question, checked, named.lookup), ...checked])].slice(0, k);
 }
 

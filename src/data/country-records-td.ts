@@ -17,7 +17,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-11";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & { asOf?: string };
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -104,26 +104,27 @@ const institutions: InstitutionInput[] = [
 const papers: PaperInput[] = [
   p({ id: "paper-ragomzingba-essential-medicines-chad-pamj-2025", name: "Availability, prices and affordability of essential medicines in Chad, 2023",
     journal: "Pan African Medical Journal", year: 2025, doi: PAMJ_DOI, pmid: "41064686", authors: "Ragomzingba FEZ, Haroun SH, Ngabéré C, et al.", paperType: "observational",
-    tldr: "A June to July 2023 survey using the WHO and Health Action International method found essential medicines in stock in 52.6% of public health facilities on average, with the lowest availability in Batha, Kanem, Lac and Hadjer Lamis.",
+    tldr: "A June to July 2023 survey using the WHO and Health Action International method found many essential medicines out of stock. Its text gives average availability in public health facilities as 52.6%, but its own table gives 44.6%.",
     summary: "Published as \"National availability, prices and affordability of essential medicines: a comprehensive analysis using WHO/HAI methodology in Chad\". A descriptive cross-sectional study of public, private and contracted (religious) outlets, carried out from 1 June to 31 July 2023 by WHO's Chad office with staff of the General Directorate of Pharmacy, Medicines and Laboratories. Availability was the share of surveyed outlets holding each medicine, and prices were expressed as median price ratios. The introduction describes the regulatory system: the Directorate acts as the national regulator, the authors rate its maturity at level 1 on a scale of 1 to 4, and the country has no medicines manufacturer. It was the first such survey in Chad since 2004.",
     findings: [
-      "Average availability across all public health institutions was 52.6%, from roughly 46% at health centres to 61.4% at provincial supply pharmacies.",
+      "Average availability across public hospitals and health centres is 52.6% in the text and 44.6% in Table 2. For basic health centres the text says about 46% and the table 38.8%. Provincial supply pharmacies stood at 61.4%.",
       "In the private sector availability was around 38% at wholesalers, 48% at pharmacies and 58.4% at pharmaceutical depots; the contracted sector was 48%.",
       "Batha, Kanem, Lac and Hadjer Lamis had the lowest availability, between 39 and 43%; the lowest-priced generics cost 9 times less than originator brands in the contracted sector, 4 times less in the public sector and 2 times less in the private sector.",
     ],
-    whatItMeans: "The survey covers essential medicines in general, not cancer medicines, but it shows the supply system cancer care in Chad depends on: about half of listed medicines in stock in public facilities, and generics far cheaper than brands.",
-    caveats: ["Convenience sampling of outlets.", "Not specific to cancer medicines; the abstract gives no figure for any cancer drug."],
+    whatItMeans: "The survey covers essential medicines in general, not cancer medicines, but it shows the supply system cancer care in Chad depends on: many of the surveyed medicines were not in stock, and generics were far cheaper than brands.",
+    caveats: ["Convenience sampling of outlets.", "Not specific to cancer medicines: the two tables listing the surveyed items name no anticancer medicine.", "The text and tables disagree on several figures, including public-sector availability, and the paper does not say how many outlets were surveyed in each province.", "The days' wages quoted for affordability cannot be reproduced from the paper's price table, so they are not repeated here."],
     institutions: ["dgpml-chad", "chad-ministry-of-public-health", "who"],
     links: [{ label: "Pan Afr Med J 2025", url: "https://www.panafrican-med-journal.com/content/article/51/72/full/" }, pubmed("41064686"), { label: "Full text (PDF, WHO Africa)", url: "https://afro.who.int/sites/default/files/2025-10/Article%20Dispo%26Prix%20Med_Chad%20PAMJ%202025.pdf" }] }),
 
-  p({ id: "paper-mboumba-bouassa-hpv-ndjamena-plosone-2019", name: "High-risk HPV infection in adult women in N'Djamena, Chad",
+  p({ id: "paper-mboumba-bouassa-hpv-ndjamena-plosone-2019", asOf: "2026-12-16", name: "High-risk HPV infection in adult women in N'Djamena, Chad",
     journal: "PLoS One", year: 2019, doi: "10.1371/journal.pone.0217486", pmid: "31158254", authors: "Mboumba Bouassa RS, Nodjikouambaye ZA, Sadjoli D, et al.", paperType: "observational", participants: 253,
-    tldr: "In a 2018 survey of 253 women in N'Djamena, 15.8% carried a high-risk type of human papillomavirus, the virus that causes cervical cancer, and about two thirds of the types found are covered by the nine-valent HPV vaccine.",
+    tldr: "In a 2018 survey of 253 women in N'Djamena, 40 (15.8%) carried a high-risk type of human papillomavirus (HPV). Of those 40 women, 27 carried at least one high-risk type covered by the nine-valent vaccine.",
     summary: "Published as \"High prevalence of cervical high-risk human papillomavirus infection mostly covered by Gardasil-9 prophylactic vaccine in adult women living in N'Djamena, Chad\". In 2018 the authors surveyed women aged 25 to 65 from five of the city's ten districts, recruited by peer educators through church communities and women's associations and seen at a women's sexual health clinic, La Renaissance Plus. HPV DNA in endocervical swabs was genotyped.",
     findings: [
       "253 women were enrolled (mean age 35.0 years), 3.5% of them HIV-positive.",
       "HPV prevalence was 22.9%, and high-risk HPV prevalence 15.8% (95% CI 11.3 to 20.3); the commonest high-risk types were HPV-58, 35, 56, 31, 16, 45, 52 and 18.",
-      "Types targeted by the nine-valent vaccine were found in 67.5% of infections, and HIV infection was strongly associated with high-risk HPV (adjusted odds ratio 13.2).",
+      "Of the 40 swabs positive for high-risk HPV, 27 (67.5%) contained at least one high-risk type covered by Gardasil-9. Of all 58 HPV-positive swabs, 29 (50.0%) contained at least one type covered by Gardasil-9.",
+      "HIV infection was strongly associated with high-risk HPV (adjusted odds ratio 13.2).",
     ],
     whatItMeans: "The authors argue that the high share of vaccine-preventable types is the rationale for introducing HPV vaccination for young adolescent girls in Chad, which WHO's data still record as not introduced.",
     caveats: ["Women were recruited through community networks, not a random population sample.", "One city; 253 women."],
@@ -154,7 +155,7 @@ const papers: PaperInput[] = [
       "Financial sustainability, including co-financing and the transition away from Gavi support, remained a core concern despite policy commitment.",
     ],
     whatItMeans: "It places Chad among the countries still preparing to introduce the HPV vaccine in 2024 and names why that is hard.",
-    caveats: ["Qualitative interviews; the abstract does not separate findings by country."],
+    caveats: ["Qualitative interviews with a small, purposively chosen group. They report what officials and partners said, not how often each barrier occurs.", "The text gives 8 interviews in countries yet to introduce the vaccine (of 32 people invited) and four at regional level. The participant table lists six national and six regional people for those groups, and no national participant from the Republic of Congo.", "The authors write that Chad's application to Gavi has been approved since the interviews, with introduction planned for late 2026."],
     institutions: ["chad-ministry-of-public-health"], cancers: ["cervical"],
     links: [doi("10.1016/j.vaccine.2025.128030", "Vaccine 2026"), pubmed("41313895")] }),
 ];

@@ -105,7 +105,7 @@ const papers: PaperInput[] = [
       "The seven districts with the most cancers were Luangwa, Kabwe, Lusaka, Monze, Mongu, Katete and Chipata; the authors report an association between cancer and HIV.",
     ],
     whatItMeans: "One of the few published analyses of the national registry's data, showing the same leading cancers that IARC estimates, though at different rates.",
-    caveats: ["The abstract does not say what population the rates are per or how the catchment denominators were built; the cervical rate is more than twice IARC's estimate.", "Before 2015 the registry relied on notification forms from hospitals, and a later study found many cases missing."],
+    caveats: ["The authors report cervical cancer incidence per 100,000 women. They used population figures from Zambia's Central Statistics Office and kept the original district populations where figures for new districts were unavailable.", "Before 2015 the registry relied on notification forms from hospitals, and a later study found many cases missing."],
     institutions: ["zambia-national-cancer-registry"], cancers: ["cervical", "prostate", "breast-cancer", "kaposi-sarcoma"],
     links: [doi("10.4314/mmj.v33i3.6", "Malawi Med J 2021"), pubmed("35233276")] }),
 
@@ -167,15 +167,21 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-lubeya-zamphia-cervical-screening-cancercontrol-2024", name: "Cervical screening uptake in Zambia in the 2021 ZAMPHIA survey",
     journal: "Cancer Control", year: 2024, doi: "10.1177/10732748241307361", pmid: "39710618", authors: "Lubeya MK, Sinyani A, Mukosha M, et al.", paperType: "observational", participants: 8801,
-    tldr: "In Zambia's 2021 population-based HIV impact survey, 22.2% of 8,801 women aged 15 to 49 said they had ever been screened for cervical cancer, far below the WHO target of 70%.",
+    tldr: "In Zambia's 2021 population-based HIV impact survey, 1,954 of 8,801 women aged 15 to 49 (22.2%) said they had ever been screened for cervical cancer.",
     summary: "Published as \"Self-Reported Cervical Cancer Screening Uptake Among Women of Reproductive Age in Zambia: Evidence from the 2021 Zambia Population-Based HIV Impact Assessment (ZAMPHIA) Survey\". A two-stage cluster sample across all ten provinces; women aged 15 to 49 were asked whether they had been screened, and HIV status was tested from biological samples.",
     findings: [
       "22.2% of 8,801 surveyed women reported cervical cancer screening.",
-      "Screening was more likely among women living with HIV than HIV-negative women (adjusted odds ratio 3.92) and among women aged 35 to 49 (2.65) than younger women.",
+      "The adjusted odds of reporting screening were higher among women living with HIV than among HIV-negative women (odds ratio 3.92) and among women aged 35 to 49 compared with those aged 15 to 24 (2.65).",
       "Marital status, education and number of live births were also associated with screening.",
     ],
-    whatItMeans: "A national, survey-based measure of screening coverage, close to the 16.4% the Ministry quotes from its 2017 STEPS survey and far from the 70% target.",
-    caveats: ["Self-reported; the age range 15 to 49 includes young women not yet eligible for screening."],
+    whatItMeans: "The survey counted women who reported ever having screening. It cannot tell us how many were up to date with screening.",
+    caveats: [
+      "Self-reported; the age range 15 to 49 includes young women not yet eligible for screening.",
+      "The question was whether a woman had ever been screened, asked at one interview. Traits such as marital status were recorded then, possibly long after the screening.",
+      "The paper does not say clearly whether the 22.2% is weighted to the national population; it equals the 1,954 screened divided by the 8,801 surveyed.",
+      "The text and the tables differ slightly on several adjusted odds ratios and their intervals.",
+      "The abstract says the study describes treatment after screening, and the methods mention a model of abnormal results, but neither is reported.",
+    ],
     institutions: ["zambia-ministry-of-health"], cancers: ["cervical"],
     links: [doi("10.1177/10732748241307361", "Cancer Control 2024"), pubmed("39710618")] }),
 
@@ -231,7 +237,7 @@ const papers: PaperInput[] = [
       "Target timelines were not well followed at department or agency level.",
     ],
     whatItMeans: "An inside view of the regulator's review process, written as ZAMRA works towards WHO maturity level 3.",
-    caveats: ["Self-reported by the Authority's own assessors; two of the five authors give ZAMRA as an affiliation."],
+    caveats: ["Self-reported by the Authority's own assessors; two of the five authors give ZAMRA as an affiliation.", "The abstract says 5 assessors (42%) reported full adoption across the agency; the results section describes their department's daily practice, and one assessor gave two answers.", "Several percentages in the results do not match their counts, and the number answering varies between questions.", "The study is about how medicine applications are reviewed in general and reports nothing about cancer or cancer medicines."],
     institutions: ["zamra-zambia"],
     links: [doi("10.3389/fmed.2025.1706139", "Front Med 2025"), pubmed("41306499")] }),
 ];

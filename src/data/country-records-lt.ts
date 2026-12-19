@@ -9,7 +9,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * December 2021 through the Internet Archive. The Lithuanian government sites on lrv.lt (Ministry of Health, National
  * Health Insurance Fund, State Medicines Control Agency) answered a plain request with a bot challenge and were not read
  * live; otherwise what these records say about those bodies comes from the Country Cancer Profile. DOIs were resolved through Europe PMC and the figures in `findings` are taken from the
- * indexed abstracts.
+ * indexed abstracts. The mammography record was checked against PMC6327347 on 13 December 2026.
  *
  * Inbound links: the Ministry links the registry, the insurer, the regulator, POLA and the four cancer hospitals; the
  * registry links the National Cancer Institute and its papers. The National Cancer Institute, Santaros Klinikos, Kauno
@@ -19,7 +19,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-11";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & Partial<Pick<PaperInput, "asOf">>;
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -101,16 +101,16 @@ const institutions: InstitutionInput[] = [
 const papers: PaperInput[] = [
   p({ id: "paper-patasius-lithuania-psa-screening-jcm-2020", name: "Ten years of Lithuania's population-based PSA early detection programme for prostate cancer",
     journal: "Journal of Clinical Medicine", year: 2020, doi: "10.3390/jcm9123826", pmid: "33255919", authors: "Patasius A, Krilaviciute A, Smailyte G.", paperType: "observational",
-    tldr: "In Lithuania's PSA testing programme for men aged 50 to 74, 70% of the men eligible were tested at least once in the first ten years, and men who took part were more likely to be diagnosed while the cancer was still confined to the prostate.",
-    summary: "Published as \"Prostate Cancer Screening with PSA: Ten Years' Experience of Population Based Early Prostate Cancer Detection Programme in Lithuania\". A retrospective analysis of screening activity recorded in 2006 to 2015 among men aged 50 to 74, estimating coverage, cancer detection, compliance with biopsy and positive predictive values in each screening round, inside and outside the target population.",
+    tldr: "In Lithuania, 70% of men aged 50 to 74 had at least one PSA screening test in ten years. Among men diagnosed with prostate cancer, fewer screened men had stage IV disease at diagnosis.",
+    summary: "The researchers linked screening records to the Lithuanian Cancer Registry for 2006 to 2015. Of 655,487 men in the target age group, 459,667 had at least one screening test. The programme recorded 1,179,283 PSA tests across all ages, including 1,044,448 in the target age group. For men tested more than once per round, the analysis kept the most advanced finding.",
     findings: [
-      "16,061 prostate cancers were registered within the programme in its first ten years, 10,202 among screened men but reported outside the programme, and 1,455 in men never screened.",
-      "Coverage reached up to 45.5% of the target population in recent rounds; 70% of the target population was screened at least once in ten years.",
-      "The share of PSA-positive men fell from 16.9% in 2006 to 10.7% in 2014 to 2015; up to 40.0% of PSA-positive men had a biopsy, and 42.0% of biopsies found cancer.",
-      "Screening participants were more likely than non-participants to be diagnosed with organ-confined disease.",
+      "The authors counted 16,061 cancers registered within the programme, 10,202 registered outside it in screened men and 1,455 in men never screened. The two counts for screened men do not add up to the separately reported total of 26,896.",
+      "Participation ranged from 22.4% to 28.8% in annual rounds and from 39.5% to 45.5% in two-year rounds. The share testing positive fell from 16.9% in 2006 to 10.7% in 2014 to 2015.",
+      "The highest biopsy rate after a positive test was 40.0% in 2009. The highest reported share of biopsies finding cancer was 42.0% in 2014 to 2015. The reported percentages do not match the listed cancer and biopsy counts.",
+      "Stage IV accounted for 1.2% of cancers registered in screening, 2.6% of cancers registered outside the programme in screened men and 12.4% of cancers in men never screened.",
     ],
-    whatItMeans: "Lithuania has offered PSA testing through a national programme since 2006; this is an account, from the National Cancer Institute's cancer epidemiology laboratory, of what the programme did in its first decade.",
-    caveats: ["The authors describe the screening as unorganised, with low coverage in each round.", "The study reports detection and stage, not deaths prevented, and does not measure overdiagnosis."],
+    whatItMeans: "The longer rounds gave men more time to attend. The study cannot tell how many deaths screening prevented or how many cancers would never have caused symptoms.",
+    caveats: ["Screening was offered during visits to a general practitioner. Family history was unavailable to estimate coverage among men aged 45 to 49.", "The researchers could not link tests and follow-up procedures outside the programme. Exact PSA levels, rectal examination findings and biopsy Gleason scores were unavailable."],
     institutions: ["lithuanian-cancer-registry", "nci-vilnius"], cancers: ["prostate"],
     links: [doi("10.3390/jcm9123826", "J Clin Med 2020"), pubmed("33255919")] }),
 
@@ -129,16 +129,27 @@ const papers: PaperInput[] = [
     links: [doi("10.1186/s12889-022-14207-4", "BMC Public Health 2022"), pubmed("36151551")] }),
 
   p({ id: "paper-steponaviciene-lithuania-mammography-stage-cancer-control-2019", name: "Breast cancer stage at diagnosis before and during Lithuania's mammography screening programme",
-    journal: "Cancer Control", year: 2019, doi: "10.1177/1073274818821096", pmid: "30808202", authors: "Steponaviciene L, Briediene R, Vanseviciute R, Smailyte G.", paperType: "observational",
-    tldr: "Using registry data from 1998 to 2012, the authors found that early breast cancers were already being found more often before mammography screening began in Lithuania, and that the programme's introduction did not significantly change the trends in early and advanced disease.",
-    summary: "Published as \"Trends in Breast Cancer Incidence and Stage Distribution Before and During the Introduction of the Mammography Screening Program in Lithuania\". Incidence of localised and advanced breast cancer was compared between a prescreening period (1998 to 2005) and the implementation period (2006 to 2012) in three age groups, including the target group aged 50 to 69.",
-    findings: [
-      "In the target group, stage I breast cancer incidence rose by 10.3% a year, from 3.3 per 100,000 in 1998 to 12.2 per 100,000 in 2012.",
-      "The rise in localised cancers was faster before the programme (10.3% a year) than during its introduction (5.7%).",
-      "Advanced breast cancer fell slightly over the whole period (by 1.1% a year), with no significant change during the programme's introduction.",
+    asOf: "2026-12-13",
+    cohorts: [
+      { name: "Invasive breast cancer diagnoses before organised screening", role: "study-cohort", from: "Lithuanian Cancer Registry, Table 1", period: "1998 to 2005", n: 10252,
+        subgroups: [{ label: "Stage I", n: 1915 }, { label: "Stage II or higher", n: 8033 }, { label: "Stage unspecified", n: 304 }] },
+      { name: "Invasive breast cancer diagnoses during introduction", role: "study-cohort", from: "Lithuanian Cancer Registry, Table 1", period: "2006 to 2012", n: 10492,
+        subgroups: [{ label: "Stage I", n: 3054 }, { label: "Stage II or higher", n: 6687 }, { label: "Stage unspecified", n: 751 }] },
     ],
-    whatItMeans: "In its first years the programme did not by itself shift breast cancers to earlier stages; awareness and better diagnosis may explain the trends.",
-    caveats: ["Covers the programme's first seven years only, when participation was lower than later.", "Registry stage data, not outcomes."],
+    journal: "Cancer Control", year: 2019, doi: "10.1177/1073274818821096", pmid: "30808202", authors: "Steponaviciene L, Briediene R, Vanseviciute R, Smailyte G.", paperType: "observational",
+    tldr: "In Lithuania, the rate of new stage I breast cancer diagnoses was rising before organised mammography began. Among women aged 50 to 69, the study found no statistically significant change in the rate of advanced cancer during the programme's first seven years.",
+    summary: "The Lithuanian Cancer Registry recorded invasive breast cancers diagnosed in women from 1998 to 2012. The researchers compared trends before organised screening (1998 to 2005) and during its introduction (2006 to 2012). They looked at women in the target age group of 50 to 69 and at younger and older women. They counted stage II or higher as advanced disease.",
+    findings: [
+      "Among women aged 50 to 69, the rate of stage I diagnoses rose from 3.3 per 100,000 in 1998 to 12.2 per 100,000 in 2012.",
+      "In that age group the rate rose by 10.3% a year before the programme and 5.7% a year during its introduction.",
+      "Across all ages the share of cancers with no stage recorded rose from 3.0% to 7.2% between the two periods.",
+    ],
+    whatItMeans: "The study could not separate the effects of screening from greater awareness and better diagnosis. It did not measure whether screening prevented deaths.",
+    caveats: [
+      "Participation was low, some women had screening before the programme began and follow-up was short. The registry did not systematically record cancers in situ.",
+      "The text reports 13,874 cases overall, which conflicts with the separate totals of 10,252 and 10,492 in Table 1. The text and tables also differ on the earlier share of stage I cancers and the age boundary for the oldest group.",
+      "For women aged 50 to 69 the abstract and results give different annual changes over the full study period. Several confidence intervals in Table 2 have reversed limits or exclude their estimate.",
+    ],
     institutions: ["lithuanian-cancer-registry", "nci-vilnius"], cancers: ["breast-cancer"],
     links: [doi("10.1177/1073274818821096", "Cancer Control 2019"), pubmed("30808202")] }),
 
@@ -149,11 +160,11 @@ const papers: PaperInput[] = [
     findings: [
       "Only 35 to 42% of cancer patients received radiotherapy, below the 50% recommendation; in Lithuania the share was around 40%.",
       "Linear accelerators ranged from 3.8 to 5.1 per million inhabitants, about half the level of EU countries with higher GDP per head; Lithuania had 3.8, the only Baltic State below the ESTRO-QUARTS guideline of one per 250,000 people.",
-      "Lithuania had the highest rate of external beam treatment, 252 patients per 100,000 inhabitants in 2023, and nearly double the treatments per machine of its neighbours.",
+      "Lithuania treated the most patients for its size in 2023, 252 per 100,000 inhabitants. The authors say its machines delivered nearly double the external beam treatments of its neighbours' machines.",
       "Use of IMRT, VMAT and stereotactic radiotherapy rose quickly, while staffing stayed static; the mortality-to-incidence ratio was lower where radiotherapy capacity was higher.",
     ],
     whatItMeans: "Lithuanian radiotherapy machines are modern and heavily used, but there are too few of them for the number of patients who could benefit.",
-    caveats: ["Centre questionnaires, cross-validated but self-reported; the Lithuania figures here are from the full text, not only the abstract.", "The comparison countries were chosen by the authors."],
+    caveats: ["Centre questionnaires, cross-validated but self-reported; the Lithuania figures here are from the full text, not only the abstract.", "The comparison countries were chosen by the authors.", "The text calls 252 per 100,000 an external beam rate, but the appendix counts show that it includes every kind of radiotherapy.", "The appendix counts give Lithuania about 1.5 to 1.6 times as many patients per linear accelerator as the other two countries, which is less than nearly double.", "The appendix has no count of new cancer cases for Lithuania in 2020 or 2021, or for any country in 2022 or 2023. The case projections extend incidence trends up to 2017."],
     institutions: ["klaipeda-university-hospital", "lithuanian-cancer-registry", "nci-vilnius", "iarc"],
     links: [doi("10.2340/ao.v65.45442", "Acta Oncol 2026"), pubmed("42043273"), { label: "Full text (Europe PMC)", url: "https://europepmc.org/articles/PMC13127107" }] }),
 ];

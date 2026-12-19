@@ -13,6 +13,8 @@
  * semantic-docs.ts; scripts/embed.ts writes the index to public/api/v1/embeddings.{bin,json}.
  */
 
+import { tierOf } from "./search-rank";
+
 export type SemanticDoc = { id: string; kind: string; text: string; /** Optional score multiplier; thin registry-ingested records sit below 1. */ weight?: number };
 export type SemanticHit = { id: string; score: number; matched: string[] };
 export type SemanticMeta = { version: 1; ids: string[]; kinds: string[]; vocab: string[]; idf: number[]; weights?: number[]; built?: string; method?: string };
@@ -68,6 +70,41 @@ function stem(t: string): string {
   if (t.endsWith("ed") && t.length > 5) return t.slice(0, -2);
   if (t.endsWith("s") && !t.endsWith("ss") && !t.endsWith("us") && !t.endsWith("is")) return t.slice(0, -1);
   return t;
+}
+
+/**
+ * Words too common in this corpus to show that a text is about what a question asks: Ask's composer does not count
+ * them as covering a question (ask.ts), and its word search does not count them when it asks whether a record's name
+ * states the question (search-client.ts). Compared with tokenize's output.
+ */
+export const GENERIC_WORDS: ReadonlySet<string> = new Set(["cancer", "patient", "treatment", "drug", "trial", "study", "use", "used", "also", "one", "two", "first", "new", "year", "high", "low", "cell", "disease"]);
+
+/**
+ * Whether a record's name states the question: it holds at least NAME_STATES_MIN of the question's informative words
+ * (askedWords) and at least NAME_STATES_SHARE of them. A fetched paper's title can restate a
+ * reader's question almost word for word ("How common is interstitial lung disease with trastuzumab deruxtecan?"
+ * against "Pooled analysis of drug-related interstitial lung disease and/or pneumonitis in nine trastuzumab deruxtecan
+ * monotherapy studies") and still fall out of the twelve, because papers keep under a third of their text score
+ * (search-rank.ts TIER_WEIGHT) and fetched ones 0.6 of that (recordWeight). Those weights are for titles that share a
+ * word or two with a question; this is the case they were not meant for. Measured 15 December 2026 with
+ * scripts/ask-recall.ts: extractive recall 0.4227 to 0.4260 and rubric 0.6790 to 0.6840 with the composer changes of
+ * the same day, gi-32 gaining the DYNAMIC paper and no question losing a record or a rubric point. A share of 0.6 was
+ * measured and not taken: it lifted a capivasertib paper whose title shares only the setting of tnbc-01 ("first-line
+ * metastatic triple-negative breast cancer") and cost that question ASCENT. Placing such records ahead of the fused list
+ * in retrieveIds, as the named medicines are, fired on 18 of the 100 benchmark questions and took recall to 0.4152.
+ */
+export function nameStatesQuestion(asked: readonly string[], name: string): boolean {
+  if (asked.length < NAME_STATES_MIN) return false;
+  const words = new Set(tokenize(name));
+  const shared = asked.filter((t) => words.has(t)).length;
+  return shared >= NAME_STATES_MIN && shared >= NAME_STATES_SHARE * asked.length;
+}
+export const NAME_STATES_MIN = 4;
+export const NAME_STATES_SHARE = 0.75;
+
+/** The informative words of a question for nameStatesQuestion: its content words (contentWords), tokenized, less GENERIC_WORDS. */
+export function askedWords(question: string): string[] {
+  return [...new Set(tokenize(contentWords(question)))].filter((t) => !GENERIC_WORDS.has(t));
 }
 
 /** Normalised tokens for a piece of text. Hyphenated compounds yield the compound and its parts. */
@@ -238,8 +275,12 @@ export function semanticSearch(index: SemanticIndex, query: string, k = 20, opts
   // tied at 0.243 (selpercatinib and a screening test, for "Which oncology drugs were approved in the US in July
   // 2026?"), which cost Ask a benchmark record. Ties at the reported precision now fall back to the record id, so
   // adding records that share none of the question's subject cannot reorder the ones that do.
+  // Before the id, a tie falls to the kind tier (search-rank.ts KIND_TIER), whose stated purpose is to break ties
+  // between records that matched equally well. By id alone, on 15 December 2026, the company Arvinas (0.152) took the
+  // place of the medicine vepdegestrant (0.152) for "How does a PROTAC differ from a conventional inhibitor?",
+  // because "a" sorts before "v".
   const shown = (x: number) => Math.round(x * 1000);
-  return [...scores].sort((a, b) => shown(b[1].s) - shown(a[1].s) || (index.ids[a[0]] < index.ids[b[0]] ? -1 : index.ids[a[0]] > index.ids[b[0]] ? 1 : 0)).slice(0, k)
+  return [...scores].sort((a, b) => shown(b[1].s) - shown(a[1].s) || tierOf(index.kinds[a[0]]) - tierOf(index.kinds[b[0]]) || (index.ids[a[0]] < index.ids[b[0]] ? -1 : index.ids[a[0]] > index.ids[b[0]] ? 1 : 0)).slice(0, k)
     .map(([di, { s, m }]) => ({ id: index.ids[di], score: Math.round(s * 1000) / 1000, matched: m.sort((a, b) => b[1] - a[1]).map(([t]) => t) }));
 }
 

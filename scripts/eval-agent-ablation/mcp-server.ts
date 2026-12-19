@@ -1,0 +1,187 @@
+/** One arm per process. No file, URL, code execution or arbitrary graph query tool. */
+import { appendFileSync, existsSync, readFileSync } from "node:fs";
+import { createInterface } from "node:readline";
+import { parseArgs } from "node:util";
+import { z } from "zod";
+
+export const arms = ["bare", "paper-rag", "entities", "full-graph"] as const;
+export type Arm = typeof arms[number];
+const key = z.string().trim().min(1).max(500);
+const limit = z.number().int().min(1).max(30).optional();
+const pmid = z.string().regex(/^\d{1,9}$/);
+const entity = ["entities", "full-graph"];
+const paper = ["paper-rag"];
+const full = ["full-graph"];
+const range = z.object({
+  offset: z.number().int().nonnegative().optional(),
+  find: z.string().trim().min(1).max(160).optional(),
+});
+function tool(allowed: string[], description: string, shape: z.ZodRawShape, paged = false) {
+  return {
+    allowed, paged,
+    description: description + (paged ? " Long responses are paged. Use offset=nextOffset for more or find for a literal, case-insensitive passage." : ""),
+    schema: z.strictObject(paged ? { ...shape, ...range.shape } : shape),
+  };
+}
+const spec = new Map([
+  ["search_papers", tool(paper, "Find papers by title, author, text or PMID.", { query: key, limit })],
+  ["read_paper", tool(paper, "Read one paper's available excerpts.", { pmid }, true)],
+  ["search_entities", tool(entity, "Find records by name, text, PMID or NCT. Optional kind e.g. paper, trial, drug.", { query: key, kind: key.optional(), limit })],
+  ["get_entity", tool(entity, "Read an entity by the exact id returned by search_entities. A PMID is not an entity id.", { id: key }, true)],
+  ["get_paper_results", tool(entity, "Read extracted numeric results by PMID digits. Use view=index to locate estimates across a long paper. Default gives source passages and context.", { pmid, view: z.enum(["index", "full"]).optional() }, true)],
+  ["search_claims", tool(full, "Find claims with cited PMIDs, cohort IDs and decision models by keywords. Filter by cancer or drug ID or kind (including absence, cohort, model).", { query: key.optional(), cancer: key.optional(), drug: key.optional(), kind: key.optional(), limit })],
+  ["get_claim", tool(full, "Open a claim with its evidence and limitations. Use view=map for linked premises, PMIDs, cohorts, objections and later results.", {
+    id: key, view: z.enum(["map", "full"]).optional(),
+  }, true)],
+  ["get_cohort", tool(full, "Read population relationships and protocol eligibility.", { id: key }, true)],
+  ["get_supersession", tool(full, "Trace earlier and later estimates by result ID or PMID.", { resultIdOrPmid: key }, true)],
+  ["evaluate_decision", tool(full, "Compare options and validate each plan. Supply modelId alone to see acceptable situation fields and options. Supply modelId and fieldQuery alone to find categorical input names and values by substring. Situation uses cancer ID and arrays of categorical values. Atoms are measurements or history.", {
+    modelId: key, fieldQuery: key.optional(), patientSituation: z.record(key, z.unknown()).optional(),
+    priorDrugs: z.array(key).optional(), atoms: z.record(key, z.union([key, z.number()])).optional(),
+    selectedOptionIds: z.array(key).min(1).optional(),
+  }, true)],
+]);
+
+// The graph arm can also use entity tools. Its name alone says nothing about
+// which evidence a model actually consulted.
+export function graphOnly(name: string) {
+  const rule = spec.get(name);
+  return !!rule && rule.allowed.includes("full-graph") && !rule.allowed.includes("entities");
+}
+
+export function listTools(arm: Arm) {
+  return [...spec].filter(([, t]) => t.allowed.includes(arm)).map(([name, t]) => ({
+    name, description: arm === "full-graph" && name === "get_paper_results"
+      ? t.description + " Follow citingClaims with get_claim to check objections and eligibility, and supersededBy for updates."
+      : t.description,
+    inputSchema: z.toJSONSchema(t.schema, { target: "draft-7" }),
+  }));
+}
+
+export async function invoke(arm: Arm, name: string, args: unknown, protocols = false) {
+  const t = spec.get(name);
+  if (!t?.allowed.includes(arm)) throw new Error("Tool unavailable");
+  const parsed = t.schema.safeParse(args);
+  if (!parsed.success || (parsed.data.fieldQuery && ["patientSituation", "priorDrugs", "atoms", "selectedOptionIds"]
+    .some(k => parsed.data[k] !== undefined))) throw new Error("Invalid arguments");
+  // Initialize stdio before loading the corpus. No benchmark tasks or grader imported.
+  const { lookup } = await import("./corpus");
+  return lookup(arm, name, parsed.data, protocols);
+}
+
+// Oversized MCP replies can be moved to a file by the CLI. The isolated model
+// has no file reader. Window the *already projected* output, never the source
+// records, so a text search cannot reveal fields hidden from this arm.
+export function readPage(text: string, options: z.infer<typeof range>) {
+  const size = 12_000, { find, offset = 0 } = options;
+  if (!offset && !find && text.length <= size) return text;
+  if (offset > 0 && offset >= text.length) throw Error("Invalid arguments");
+  let start = offset;
+  if (find) {
+    const exact = new RegExp(find.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "iu");
+    const index = text.slice(offset).search(exact);
+    if (index < 0) return "No literal match in the requested text range.";
+    start += Math.max(0, index - 1500);
+  }
+  // Keep surrogate pairs together. Repeating each returned nextOffset must
+  // reconstruct the original text byte for byte, including JSON punctuation.
+  const low = (i: number) => /[\uD800-\uDBFF]/.test(text.charAt(i - 1)) && /[\uDC00-\uDFFF]/.test(text.charAt(i));
+  if (low(start)) start--;
+  let end = Math.min(start + size, text.length);
+  if (low(end)) end--;
+  const more = end < text.length ? ", nextOffset=" + end : ", end of result";
+  return "[Text offset=" + start + more + "]\n" + text.slice(start, end);
+}
+
+// Diagnostic only. Count explicitly requested papers and identifiers visible
+// on a returned page, including pointers to other reports. Never load the
+// answer key here. A mention cannot establish that any claim was verified.
+export function identifiersInRead(tool: string, args: unknown, text: string) {
+  const ids = new Set<string>();
+  if (tool.startsWith("search_")) return [];
+  if ((tool === "get_paper_results" || tool === "read_paper") && args && typeof args === "object" &&
+    "pmid" in args && typeof args.pmid === "string") ids.add(args.pmid);
+  for (const m of text.matchAll(/\bNCT[- :#]*(\d{8})\b/gi)) ids.add("NCT" + m[1]);
+  for (const m of text.matchAll(/\bpmid\b["\s:#]*(\d{1,9})\b/gi)) ids.add(m[1]);
+  return [...ids];
+}
+
+const request = z.object({
+  jsonrpc: z.literal("2.0"), id: z.union([z.string(), z.number(), z.null()]).optional(),
+  method: z.string(), params: z.record(z.string(), z.unknown()).optional(),
+});
+
+// A transport reconnect cannot restore spent lookups. Each invocation has
+// its own log and one stdio server. There is no cross-question state.
+export function lookupBudget(limit: number, log?: string) {
+  const spent = log && existsSync(log) ? readFileSync(log, "utf8").split("\n").filter(Boolean).length : 0;
+  return { remaining: Math.max(0, limit - spent) };
+}
+export async function handle(arm: Arm, line: string, log?: string, budget?: ReturnType<typeof lookupBudget>, protocols = false) {
+  const failure = (code: number, message: string, id: unknown = null) =>
+    ({ jsonrpc: "2.0", id, error: { code, message } });
+  let raw: unknown;
+  try { raw = JSON.parse(line); } catch { return failure(-32700, "Parse error"); }
+  const parsed = request.safeParse(raw);
+  if (!parsed.success) return failure(-32600, "Invalid request");
+  const { id, method, params = {} } = parsed.data;
+  if (id === undefined) return;
+  const ok = (result: unknown) => ({ jsonrpc: "2.0", id, result });
+  switch (method) {
+    case "initialize":
+      return ok({
+        protocolVersion: ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"].includes(String(params.protocolVersion))
+          ? params.protocolVersion : "2025-11-25",
+        capabilities: { tools: {} }, serverInfo: { name: "onco", version: "1.0.0" },
+      });
+    case "ping": return ok({});
+    case "tools/list": return ok({ tools: listTools(arm) });
+    case "tools/call": {
+      const tool = typeof params.name === "string" ? params.name : "";
+      const args = params.arguments ?? {};
+      let text: string, originalBytes: number | undefined, isError = false, found = false;
+      const blocked = budget?.remaining === 0;
+      if (blocked) {
+        text = "Lookup allowance exhausted. Answer now using available evidence. Leave unknown fields null.";
+        isError = true;
+      } else try {
+        if (budget) budget.remaining--;
+        const value = await invoke(arm, tool, args, protocols);
+        found = value != null && value !== "" && !(Array.isArray(value) && !value.length) &&
+          !(typeof value === "object" && "invalidSituation" in value);
+        text = typeof value === "string" ? value : JSON.stringify(value ?? null);
+        if (spec.get(tool)?.paged) {
+          const page = readPage(text, range.parse(args));
+          if (page === "No literal match in the requested text range.") found = false;
+          if (page !== text) originalBytes = Buffer.byteLength(text);
+          text = page;
+        }
+      } catch (error) {
+        isError = true;
+        text = error instanceof Error && ["Tool unavailable", "Invalid arguments"].includes(error.message)
+          ? error.message : "Lookup failed. Check IDs and input schema.";
+      }
+      if (budget && !blocked) text += "\n[Evidence lookups remaining: " + budget.remaining + "]";
+      if (log) appendFileSync(log, JSON.stringify({
+        ts: new Date().toISOString(), arm, tool, args,
+        readIds: found && !isError ? identifiersInRead(tool, args, text) : [], resultBytes: Buffer.byteLength(text), originalBytes, isError, found, ...(budget && { blocked, remaining: budget.remaining }),
+      }) + "\n");
+      return ok({ content: [{ type: "text", text }], isError });
+    }
+    default: return failure(-32601, "Method not found", id);
+  }
+}
+
+async function main() {
+  const { values } = parseArgs({ options: { protocols: { type: "boolean" }, arm: { type: "string" }, log: { type: "string" }, lookups: { type: "string" } } });
+  const arm = z.enum(["paper-rag", "entities", "full-graph"]).parse(values.arm);
+  const budget = values.lookups === undefined ? undefined :
+    lookupBudget(z.coerce.number().int().positive().parse(values.lookups), values.log);
+  for await (const line of createInterface({ input: process.stdin, crlfDelay: Infinity })) {
+    if (!line.trim()) continue;
+    const response = await handle(arm, line, values.log, budget, values.protocols);
+    if (response) process.stdout.write(JSON.stringify(response) + "\n");
+  }
+}
+
+if (process.argv[1]?.endsWith("/mcp-server.ts")) void main();

@@ -207,11 +207,16 @@ const papers: PaperInput[] = [
     summary: "Published as \"National introduction of human papillomavirus (HPV) vaccine in Tanzania: Programmatic decision-making and implementation\". Key informant interviews in 2019 and a desk review of planning documents and administrative coverage data.",
     findings: [
       "The vaccine was introduced in April 2018 for a single age cohort of 14-year-old girls, through health facilities, outreach and schools.",
+      "Microplanning registered 734,859 girls aged 14, of whom 552,805 were in school and 182,054 were not.",
       "Over 6,000 health workers and 22,000 school staff were trained.",
-      "Administrative coverage at the end of 2019 was 78% for the first dose and 49% for the second; no adverse events following vaccination were reported to the national level.",
+      "Administrative coverage at the end of 2019 was 78% for the first dose and 49% for the second.",
     ],
-    whatItMeans: "Describes how the programme that now reaches nearly every eligible girl began, and why a second dose was the hard part, before Tanzania moved to a single dose in 2024.",
-    caveats: ["Administrative coverage depends on the accuracy of the target population estimate."],
+    whatItMeans: "Describes how Tanzania's national programme was decided and set up, and shows that fewer girls were recorded as receiving the second dose than the first.",
+    caveats: [
+      "Administrative coverage is doses given divided by an estimated number of eligible girls, so it depends on that estimate and does not follow individual girls.",
+      "The abstract says no adverse events after HPV vaccination were reported nationally. The results give 17 reports in 2019, one serious and unrelated to HPV vaccine, without saying which vaccines the others followed.",
+      "Interviews began about a year after the introduction, covered the national level only and missed some decision makers.",
+    ],
     cancers: ["cervical"], related: ["hpv-vaccine"],
     links: [doi("10.1016/j.vaccine.2021.04.025", "Vaccine 2022"), pubmed("33962839")] }),
 
@@ -235,11 +240,19 @@ const papers: PaperInput[] = [
     summary: "An analysis of 15,254 women aged 15 to 49 in the 2022 Tanzania Demographic and Health Survey, weighted according to DHS guidelines, looking at who had ever been screened for cervical cancer.",
     findings: [
       "7% (95% CI 6.58 to 7.93) of women aged 15 to 49 had ever been screened.",
-      "Screening was more likely among women aged 30 to 49 (aOR 3.56) and women living with HIV (aOR 5.72).",
+      "Women aged 30 to 49 and women living with HIV were more likely to report screening. The adjusted odds ratio for women living with HIV was 5.72.",
       "It was less likely among rural women (aOR 0.66), the poorest (aOR 0.49) and women never covered by health insurance (aOR 0.58).",
     ],
     whatItMeans: "Cervical screening reached very few Tanzanian women by 2022, far below WHO's 70% target, and least of all those with the fewest resources.",
-    caveats: ["Self-reported screening.", "The 15 to 49 age range includes women younger than the screening target age."],
+    caveats: [
+      "Self-reported screening.",
+      "The 15 to 49 age range includes women younger than the screening target age.",
+      "A one-time survey: it cannot show that any of these characteristics caused a woman to be screened or not. Wealth was measured on the day of the survey, which may be long after screening.",
+      "For ages 30 to 49, the abstract and results text give an adjusted odds ratio of 3.56, while Table 2 gives 3.65.",
+      "In Table 2 the primary education and middle wealth ratios do not agree with the screening percentages in Table 1. Table 2 also labels the smoking rows the other way round from the text.",
+      "The HIV status categories in Table 1 add to 12,204 of the 15,254 women, with no explanation of the rest. The paper does not say how many women the adjusted model included.",
+      "Screening by zone is given in the text for three of nine zones; the others appear only in a figure and were not read. No sensitivity analysis is reported, and no interaction estimates are printed.",
+    ],
     cancers: ["cervical"],
     links: [doi("10.1186/s13690-025-01629-w", "Arch Public Health 2025"), pubmed("40410900")] }),
 
@@ -259,15 +272,15 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-smith-out-of-pocket-childhood-cancer-kcmc-plosone-2025", name: "Out-of-pocket costs for families of children with cancer at KCMC, Tanzania",
     journal: "PLoS One", year: 2025, doi: "10.1371/journal.pone.0326755", pmid: "40569998", authors: "Smith ER, Espinoza P, Kajoka HD, et al.", paperType: "observational", participants: 13,
-    tldr: "Among 13 families of children treated for cancer at Kilimanjaro Christian Medical Centre, median out-of-pocket health spending was about 53 US dollars, every family was pushed further into poverty, and caregivers described the hardest costs as those before definitive care.",
+    tldr: "Among 13 families of children treated for cancer at Kilimanjaro Christian Medical Centre, the reported median out-of-pocket spending before reaching the centre was about 53 US dollars adjusted for purchasing power, and caregivers described the hardest costs as those before definitive care.",
     summary: "Published as \"Impact of out-of-pocket expenses on children with cancer in Tanzania: A mixed-methods economic study\". The authors measured out-of-pocket spending and interviewed caregivers of children receiving cancer care at KCMC, using the Three Delays Framework.",
     findings: [
-      "92% of the 13 families lived in rural areas and 68% were farmers or livestock keepers.",
-      "Median out-of-pocket health spending was 53.01 US dollars (IQR 26.50 to 106.01).",
-      "All families were pushed further into poverty; caregivers described selling assets to reach care.",
+      "92% of the 13 families lived in rural areas and 69% were farmers or livestock keepers.",
+      "Median out-of-pocket spending before reaching the centre was 53.01 US dollars adjusted to 2017 purchasing power (interquartile range 26.50 to 106.01).",
+      "Median daily income per person was 0.74 US dollars before this spending and 0.55 after it; caregivers described selling assets to reach care.",
     ],
     whatItMeans: "Even modest costs before a child reaches treatment can impoverish rural families, which delays diagnosis.",
-    caveats: ["Thirteen families at one hospital.", "Families reported higher costs in interviews than in the quantitative data."],
+    caveats: ["Thirteen families at one hospital, recalling costs and income at interview.", "Spending counts only the period before arrival; the centre covered treatment costs.", "One family lacked income data, leaving 12 in Table 2. The abstract says every family fell further into poverty, yet one of the 12 reported no spending and had no change in its poverty gap. The medians printed for medical and total costs also differ from those of the twelve listed rows.", "No count of families with catastrophic health spending is printed in the text or tables."],
     institutions: ["kilimanjaro-christian-medical-centre"], cancers: ["childhood-cancers"],
     links: [doi("10.1371/journal.pone.0326755", "PLoS One 2025"), pubmed("40569998")] }),
 

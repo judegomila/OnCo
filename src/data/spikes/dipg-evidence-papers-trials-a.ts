@@ -1,16 +1,15 @@
 import type { PaperInput } from "@/lib/schema";
-import { CX, asOf, doi, epmc, pubmed } from "./dipg-evidence-shared";
+import { CX, asOf, ct, doi, epmc, pubmed } from "./dipg-evidence-shared";
 
 /**
  * THE TRIAL REPORTS, PART A: one record per published clinical trial report in diffuse intrinsic pontine glioma and
  * diffuse midline glioma. Facet C of the deep dive.
  *
  * Every record carries the title, author string, journal, year, DOI and PubMed id of the Europe PMC record, and
- * every figure comes from that record's indexed abstract, read as raw text on 30 November 2026. Nothing here was
- * read from the full paper: where an abstract leaves something out (the size of an arm, the length of follow-up),
- * the record leaves it out too and says so in its caveats.
+ * the initial figures came from the indexed abstracts on 30 November 2026. The vandetanib and dasatinib
+ * report and the ONC201 expanded access series were checked against PMC3685168 and PMC7241441 respectively on 13 December 2026.
  */
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & Partial<Pick<PaperInput, "asOf">>;
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, tags: ["dipg-evidence"], ...x });
 
 export const dipgTrialPapersA: PaperInput[] = [
@@ -33,7 +32,7 @@ export const dipgTrialPapersA: PaperInput[] = [
     caveats: [
       "The drugs were compared with an earlier, non-randomised cohort of 66 children, not with a concurrent radiotherapy-only arm.",
       "Allocation depended on the tumour's markers, so the three arms are of unequal size (36, 102 and 95) and are not directly interchangeable.",
-      "The link between the mTOR pathway and response to everolimus is an association from tumour profiling, read here from the abstract only, and would need a prospective trial to confirm.",
+      "The link between the mTOR pathway and response to everolimus is an association from tumour profiling and would need a prospective trial to confirm.",
     ],
     links: [doi("10.1038/s41591-026-04354-1", "Nature Medicine 2026"), pubmed("42032072"), epmc("42032072")],
     cancers: [CX.dipg], drugs: ["erlotinib", "dasatinib", "everolimus"], targets: ["egfr", "mtor", "tp53"],
@@ -239,7 +238,9 @@ export const dipgTrialPapersA: PaperInput[] = [
     whatItMeans: "Low-dose pegylated interferon after radiotherapy did not significantly improve 2-year survival in children with diffuse intrinsic pontine glioma compared with a historical control population. The authors conclude it did delay progression, a claim that rests on comparison with other trials.",
     caveats: [
       "Single arm: both the survival and the time-to-progression comparisons are with historical or published groups, not a randomised control.",
-      "Thirty-two patients; the abstract does not give the historic cohort's survival figure.",
+      "The full paper takes the historic figures from a review of work from 1980 to 2000, with 2-year survival under 20 per cent, and the authors say those figures may be too high.",
+      "The abstract gives a median time to progression of 7.8 months; the Results give 235 days.",
+      "Quality of life was measured before the third cycle in only 7 of the 32 children.",
     ],
     links: [doi("10.1002/cncr.26659", "Cancer 2012"), pubmed("22086404"), epmc("22086404")],
     cancers: [CX.dipg], drugs: ["peginterferon-alfa-2b"], terms: ["radiotherapy"],
@@ -302,8 +303,9 @@ export const dipgTrialPapersA: PaperInput[] = [
     ],
     whatItMeans: "A drug intended to sensitise the tumour to radiation did not improve survival compared with historical controls in children with pontine glioma, so it did not become part of treatment.",
     caveats: [
-      "Single arm, compared with historical controls whose figures the abstract does not give.",
-      "The abstract reports no biopsy results or tumour biology.",
+      "Single arm, compared with an earlier trial. The planned test was on one-year event-free survival: 18 per cent against a historical 21.9 per cent (one-sided p=0.76).",
+      "The full text prints one-year overall survival of 53 per cent beside 32 per cent in the earlier CCG-9941 trial, and reports no test of that difference.",
+      "Biopsy was not required, so tumour type and biology were not confirmed.",
     ],
     links: [doi("10.1016/j.ijrobp.2012.09.004", "International Journal of Radiation Oncology, Biology, Physics 2013"), pubmed("23092726"), epmc("23092726")],
     cancers: [CX.dipg], terms: ["radiotherapy"],
@@ -358,21 +360,22 @@ export const dipgTrialPapersA: PaperInput[] = [
   p({ id: "paper-broniscer-vandetanib-dasatinib-newly-diagnosed-dipg-phase-1-clin-cancer-res-2013",
     name: "Phase I trial, pharmacokinetics, and pharmacodynamics of vandetanib and dasatinib in children with newly diagnosed diffuse intrinsic pontine glioma",
     aka: ["Broniscer 2013"],
-    tldr: "A dose-finding study combined two drugs, vandetanib and dasatinib, with radiotherapy in 25 children with newly diagnosed diffuse intrinsic pontine glioma. It found the highest tolerated doses, with diarrhoea the main side effect, and measured that only about 2 per cent of each drug reached the spinal fluid in the two children tested.",
-    summary: "A phase 1 trial of vandetanib, a VEGFR-2 inhibitor, combined with dasatinib, a PDGFR inhibitor, during and after radiotherapy in children with newly diagnosed diffuse intrinsic pontine glioma. Dasatinib was started with radiotherapy and vandetanib 8 days later. Increasing doses were tested: vandetanib at 65 and 85 mg per square metre once daily and dasatinib at 65 and 85 mg per square metre twice daily. Dose-limiting toxicities were assessed over the first 6 weeks, and drug levels were measured in blood and, where possible, in cerebrospinal fluid.\n\nTwenty-five patients were treated, for a median of 184 days. Treatment was reported as well tolerated; diarrhoea was the most significant toxicity, and three patients had substantial suppression of the bone marrow. Exposure to both drugs in cerebrospinal fluid was approximately 2 per cent of that in plasma in the 2 patients measured. The maximum tolerated dose of the combination was 65 mg per square metre for each drug. The abstract reports no survival or response results.",
+    asOf: "2026-12-13",
+    tldr: "This study tested doses of vandetanib and dasatinib with radiotherapy in 25 children with brainstem tumours. At one dose, serious side effects appeared just after the six weeks used to choose a dose. The study cannot tell us whether the drugs helped children live longer.",
+    summary: "Of 25 children, 24 had diffuse intrinsic pontine glioma and one had a glioblastoma in the medulla, another part of the brainstem. Dasatinib began with radiotherapy. Vandetanib started on day 9. The team checked for dose-limiting side effects during the first six weeks and followed children for later problems. The median time on treatment was 184 days.\n\nNone of the first three children at dose level 2b had a dose-limiting side effect in those six weeks. All three had significant side effects within the next month. The team judged that dose too toxic. Of the 24 children who continued beyond six weeks, six needed a dose reduction for side effects, including five for diarrhoea.",
     journal: "Clinical Cancer Research", year: 2013, doi: "10.1158/1078-0432.ccr-13-0306", pmid: "23536435",
-    authors: "Broniscer A, Baker SD, Wetmore C, et al.", paperType: "observational", participants: 25,
+    authors: "Broniscer A, Baker SD, Wetmore C, et al.", paperType: "nonrandomized-trial", studyRole: "primary-report", participants: 25,
     findings: [
-      "The maximum tolerated dose of vandetanib and dasatinib in combination was 65 mg per square metre for each drug.",
-      "Twenty-five patients were treated for a median of 184 days; diarrhoea was the most significant toxicity and three patients experienced substantial myelosuppression.",
-      "Cerebrospinal fluid to plasma exposure of vandetanib and dasatinib was approximately 2 per cent in 2 patients.",
+      "The highest tolerated dose in this study was 65 mg per square metre of vandetanib once daily and 65 mg per square metre of dasatinib twice daily.",
+      "In two children, exposure to each drug in spinal fluid was about 2% of its exposure in plasma over 24 hours.",
+      "Estimated overall survival from the start of treatment was 52% at one year and 9% at two years. All children had disease progression. One child was still alive at the time of the report.",
     ],
-    whatItMeans: "The combination could be given with radiotherapy at reduced doses of each drug. The study was about dose and safety, and it does not show whether the combination helps against diffuse intrinsic pontine glioma. The low drug levels in spinal fluid, measured in two children, bear on whether these drugs reach the tumour.",
+    whatItMeans: "The later side effects affected which dose the researchers chose. The survival figures describe the whole study group, including the child with a different brainstem tumour. There was no comparison group to show whether adding the drugs to radiotherapy changed survival.",
     caveats: [
-      "A phase 1 dose-finding study in 25 children with no comparison group and no survival figures in the abstract.",
-      "The cerebrospinal fluid measurement comes from 2 patients.",
+      "The dose groups were small and some children changed doses. One child withdrew after eight days of dasatinib, before vandetanib began.",
+      "Spinal fluid measurements in two children cannot establish how much drug reached the tumour. The supplementary methods for analysing drug levels were unavailable for this review.",
     ],
-    links: [doi("10.1158/1078-0432.ccr-13-0306", "Clinical Cancer Research 2013"), pubmed("23536435"), epmc("23536435")],
+    links: [doi("10.1158/1078-0432.ccr-13-0306", "Clinical Cancer Research 2013"), pubmed("23536435"), epmc("23536435"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3685168/" }],
     cancers: [CX.dipg], drugs: ["vandetanib", "dasatinib"], terms: ["radiotherapy"],
     trials: ["nct00996723"], journals: ["clinical-cancer-research"] }),
 
@@ -425,18 +428,18 @@ export const dipgTrialPapersA: PaperInput[] = [
     name: "Wee1 kinase inhibitor adavosertib with radiation in newly diagnosed diffuse intrinsic pontine glioma: A Children's Oncology Group phase I consortium study",
     aka: ["Mueller 2022", "AZD1775"],
     tldr: "A Children's Oncology Group dose-finding study gave the oral drug adavosertib on radiotherapy days to 46 children and young people with newly diagnosed diffuse intrinsic pontine glioma. It was well tolerated but, compared with historical controls, did not improve survival.",
-    summary: "A phase 1 study of adavosertib (AZD1775), an oral inhibitor of the Wee1 kinase that the authors describe as able to cross the blood-brain barrier, in newly diagnosed diffuse intrinsic pontine glioma. Seven dose levels were assessed, from 50 mg per square metre on alternating weeks up to 200 mg per square metre. Adavosertib was given only on days of cranial radiotherapy (54 Gy over 30 fractions in 6 weeks), and that 6-week period was the window for judging dose-limiting toxicity.\n\nForty-six eligible patients were enrolled, with a median age of 6 years (range 3 to 21); 52 per cent were female. The recommended phase 2 dose was 200 mg per square metre a day on radiotherapy days. Dose-limiting toxicities were a rise in the liver enzyme ALT in one patient at dose level 4 and neutropenia in one patient at dose level 7. Overall survival was reported as 11.1 months (95 per cent confidence interval 9.4 to 12.5) and did not differ from the historical control.",
+    summary: "A phase 1 study of adavosertib (AZD1775), an oral inhibitor of the Wee1 kinase that the authors describe as able to cross the blood-brain barrier, in newly diagnosed diffuse intrinsic pontine glioma. Seven dose levels were assessed, from 50 mg per square metre on alternating weeks up to 200 mg per square metre. Adavosertib was given only on days of cranial radiotherapy (54 Gy over 30 fractions in 6 weeks), and that 6-week period was the window for judging dose-limiting toxicity.\n\nForty-six eligible patients were enrolled, with a median age of 6 years (range 3 to 21); 52 per cent were female. The recommended phase 2 dose was 200 mg per square metre a day on radiotherapy days. Dose-limiting toxicities were a rise in the liver enzyme ALT in one patient at dose level 4 and neutropenia in one patient at dose level 7. Median overall survival from enrolment was 11.8 months. The difference from historical controls was not statistically significant.",
     journal: "Neuro-Oncology Advances", year: 2022, doi: "10.1093/noajnl/vdac073", pmid: "35733515",
     authors: "Mueller S, Cooney T, Yang X, et al.", paperType: "observational", participants: 46,
     findings: [
-      "Overall survival in 46 eligible patients was 11.1 months (95 per cent confidence interval 9.4 to 12.5) and did not differ from historical control.",
+      "Median overall survival was 11.8 months in the trial (95 per cent confidence interval 9 to 13.9) and 11.1 months in historical controls (9.4 to 12.5).",
       "The recommended phase 2 dose of adavosertib was 200 mg per square metre per day on days of cranial radiotherapy.",
       "Dose-limiting toxicity comprised ALT elevation in one patient at dose level 4 and neutropenia in one patient at dose level 7.",
     ],
     whatItMeans: "Adavosertib could be given safely alongside radiotherapy at the highest dose tested, but it did not lengthen survival compared with historical controls. The authors offer the results as a guide to designing future trials.",
     caveats: [
-      "A phase 1 study with no randomised control; survival was compared with a historical control whose figures the abstract does not give.",
-      "The abstract gives overall survival as a single figure of 11.1 months without saying it is a median; it reads as one.",
+      "The researchers compared survival with that of patients in two earlier trials. There was no randomised control group.",
+      "The abstract reports 11.1 months. The Results section assigns that figure to the historical controls and gives 11.8 months for the trial group.",
     ],
     links: [doi("10.1093/noajnl/vdac073", "Neuro-Oncology Advances 2022"), pubmed("35733515"), epmc("35733515")],
     cancers: [CX.dipg], drugs: ["adavosertib"], targets: ["wee1"], terms: ["radiotherapy", "blood-brain-barrier"],
@@ -497,7 +500,7 @@ export const dipgTrialPapersA: PaperInput[] = [
     tldr: "This dose-finding study gave oral panobinostat to children with diffuse intrinsic pontine glioma or diffuse midline glioma, either after the tumour had progressed or before. It established the highest tolerated dose on two schedules; low blood counts were the commonest side effect. The abstract reports no results on whether it worked.",
     summary: "A Pediatric Brain Tumor Consortium phase 1 trial of panobinostat, an oral inhibitor of several histone deacetylases that had shown activity in laboratory models of diffuse intrinsic pontine glioma. Its objectives were safety, tolerability, the maximum tolerated dose, the toxicity profile and drug levels. In stratum 1, children with progressive disease took panobinostat 3 days a week for 3 weeks on and 1 week off. The study was then amended to add stratum 2, children with non-progressive diffuse intrinsic pontine glioma or diffuse midline glioma, on an alternative schedule of 3 days a week every other week, in an effort to raise the dose.\n\nIn stratum 1, 19 subjects enrolled and 17 were evaluable for dose finding; the maximum tolerated dose was 10 mg per square metre per dose. Dose-limiting toxicities included low platelets and neutropenia, and posterior reversible encephalopathy syndrome was reported in one patient. In stratum 2, 34 eligible subjects enrolled and 29 were evaluable; the maximum tolerated dose on that schedule was 22 mg per square metre per dose, with dose-limiting toxicities of low platelets, neutropenia, prolonged intolerable nausea and a rise in the liver enzyme ALT. Suppression of the bone marrow was the most common toxicity on both schedules.",
     journal: "Neuro-Oncology", year: 2023, doi: "10.1093/neuonc/noad141", pmid: "37526549",
-    authors: "Monje M, Cooney T, Glod J, et al.", paperType: "observational",
+    authors: "Monje M, Cooney T, Glod J, et al.", paperType: "nonrandomized-trial",
     findings: [
       "In children with progressive disease (19 enrolled, 17 evaluable for dose finding), the maximum tolerated dose was 10 mg per square metre per dose, 3 times a week for 3 weeks on and 1 week off.",
       "In children treated before progression (34 eligible, 29 evaluable), the maximum tolerated dose was 22 mg per square metre per dose, 3 times a week for 1 week on and 1 week off.",
@@ -505,7 +508,7 @@ export const dipgTrialPapersA: PaperInput[] = [
       "The most common toxicity for both schedules was myelosuppression.",
     ],
     whatItMeans: "The trial establishes how much oral panobinostat children with diffuse intrinsic pontine glioma can take and what limits the dose. The abstract gives no response or survival results, so it does not say whether the drug works when given by mouth.",
-    caveats: [
+    studyRole: "primary-report", caveats: ["Abstract only. The full text was not available to us. The abstract lists dose-limiting toxicities but gives no counts by dose level or trial registration number.",
       "A phase 1 dose-finding study with no comparison group and no efficacy results in the abstract.",
       "The two strata used different schedules in different populations, so their doses are not directly comparable.",
     ],
@@ -566,7 +569,7 @@ export const dipgTrialPapersA: PaperInput[] = [
     tldr: "Fifty children with diffuse intrinsic pontine glioma received a radioactive antibody, omburtamab, infused directly into the brain stem after standard radiotherapy. The study set a highest tolerated dose. Median survival of the group was 15.29 months from diagnosis, in a trial with no comparison arm.",
     summary: "Published under the title \"Phase 1 dose-escalation trial using convection-enhanced delivery of radio-immunotheranostic 124I-Omburtamab for diffuse intrinsic pontine glioma\". A phase 1, open-label, dose-escalation trial that delivered radiolabelled 124I-omburtamab, an antibody targeting B7-H3, by magnetic-resonance-guided convection-enhanced delivery into the brain stem of children with diffuse intrinsic pontine glioma. The infusion was given after completion of standard external-beam radiotherapy. Fifty children were treated and evaluable. The radioactivity given was escalated from 0.25 to 10.0 mCi and the volume from 0.25 mL to 10.0 mL, with serial scans afterwards. Safety was the primary outcome, assessed for 30 days after the infusion; overall survival was a secondary outcome.\n\nThe maximum tolerated activity was determined to be 6 mCi (222 MBq). Eleven patients had treatment-related grade 3 toxicities of the central nervous system, with none of grade 4 or 5, and five dose-limiting toxicity events occurred. The dose absorbed by the lesion was on average 816 times that absorbed by the whole body. Median survival was 15.29 months from diagnosis (95 per cent confidence interval 12.20 to 16.83), a median of these 50 children, so half lived longer. Estimated survival at 1, 2 and 3 years was 65.4, 18.4 and 11.7 per cent.",
     journal: "Neuro-Oncology", year: 2025, doi: "10.1093/neuonc/noaf039", pmid: "39969230",
-    authors: "Souweidane MM, Bander ED, Zanzonico P, et al.", paperType: "observational", participants: 50,
+    authors: "Souweidane MM, Bander ED, Zanzonico P, et al.", paperType: "nonrandomized-trial", studyRole: "updated-analysis", registrations: [{"registry": "ClinicalTrials.gov", "id": "NCT01502917", "url": "https://clinicaltrials.gov/study/NCT01502917", "statedIn": "abstract"}], sampleFlow: [{"stage": "Treated and evaluable after radiotherapy", "n": 50}], participants: 50,
     findings: [
       "The maximum tolerated activity of 124I-omburtamab per study protocol was 6 mCi (222 MBq); five dose-limiting toxicity events occurred.",
       "Eleven of 50 patients had treatment-related grade 3 central nervous system toxicities, with no grade 4 or grade 5 central nervous system toxicities.",
@@ -575,12 +578,13 @@ export const dipgTrialPapersA: PaperInput[] = [
       "The mean absorbed dose in the lesion was 35.2 cGy per MBq (standard deviation 18), with a lesion-to-whole-body absorbed dose ratio averaging 816 across all activity levels.",
     ],
     whatItMeans: "The authors conclude that giving this radioactive antibody by direct infusion is safe for children with diffuse intrinsic pontine glioma and that a maximum dose has been identified. The trial was built to test safety: its survival figures have no control group to be compared against.",
-    caveats: [
+    caveats: ["Abstract only. The full text was not available to us.",
       "Single arm with no control group; survival was a secondary outcome.",
       "Children had to have completed radiotherapy before the infusion, which selects those well enough for a further procedure, and survival is counted from diagnosis.",
       "The authors describe the study as the first-in-human use of an iodine-124 radiopharmaceutical as imaging and therapy at once; that is their claim.",
+      "Neuro-Oncology published an erratum to this paper (linked below). It updates the funding statement and says the images of Figures 1 and 2 had been transposed. It reports no change to a result.",
     ],
-    links: [doi("10.1093/neuonc/noaf039", "Neuro-Oncology 2025"), pubmed("39969230"), epmc("39969230")],
+    links: [doi("10.1093/neuonc/noaf039", "Neuro-Oncology 2025"), doi("10.1093/neuonc/noaf138", "Erratum, Neuro-Oncology 2026"), pubmed("39969230"), epmc("39969230")],
     cancers: [CX.dipg], technologies: ["radioimmunotherapy"], terms: ["radiotherapy", "median-survival"],
     trials: ["nct01502917"], journals: ["neuro-oncology"],
     related: ["paper-souweidane-convection-enhanced-delivery-dipg-phase-1-lancet-oncol-2018"] }),
@@ -614,20 +618,28 @@ export const dipgTrialPapersA: PaperInput[] = [
   p({ id: "paper-chi-h3-k27m-diffuse-midline-glioma-onc201-j-neurooncol-2019",
     name: "Pediatric and adult H3 K27M-mutant diffuse midline glioma treated with the selective DRD2 antagonist ONC201",
     aka: ["Chi 2019", "ONC201 expanded access"],
-    tldr: "This report describes 18 patients with H3 K27M-mutant diffuse midline glioma, children and adults, given the weekly oral drug ONC201 (dordaviprone) outside a formal trial. Some tumours shrank, and two children with pontine tumours stayed free of progression for at least 53 and 81 weeks; the authors present it as preliminary proof of concept.",
-    summary: "A report of an expanded access programme, which supplies an unapproved drug to individual patients outside a trial. It was started after a durable response in the first patient with H3 K27M-mutant diffuse midline glioma to receive ONC201, a selective antagonist of the dopamine receptors D2 and D3, in trial NCT02525692. Patients with H3 K27M-mutant gliomas who had received at least prior radiation were eligible, and those with spread along the lining of the brain were excluded. All took ONC201 by mouth once a week. By August 2018, 18 patients with H3 K27M-mutant diffuse midline glioma or diffuse intrinsic pontine glioma were enrolled. Seven adults (over 20 years old) and seven children (under 20) started ONC201 with recurrent disease, and four children started it after radiation but before recurrence.\n\nAmong the 14 patients whose disease had recurred before starting ONC201, median progression-free survival was 14 weeks and median overall survival was 17 weeks, medians of that group of 14. Three adults among them remained on treatment and free of progression at a median follow-up of 49.6 weeks (range 41 to 76.1). Among the 4 children who started ONC201 after radiation, two with diffuse intrinsic pontine glioma remained free of progression for at least 53 and 81 weeks. Investigators reported tumour regressions on scans, including a complete response, in a subset of patients with thalamic and pontine gliomas, along with improvements in neurological symptoms.",
+    asOf: "2026-12-13",
+    cohorts: [
+      { name: "Recurrent disease at the first dose", role: "study-cohort", n: 14, unit: "patients",
+        subgroups: [{ label: "Adults over 20", n: 7 }, { label: "Children under 20", n: 7 }] },
+      { name: "Children starting after radiotherapy before recurrence", role: "study-cohort", n: 4, unit: "patients" },
+    ],
+    tldr: "Doctors reported tumour shrinkage in some of the 18 children and adults who received weekly ONC201 (dordaviprone) through expanded access. Everyone received the drug, so the study cannot tell us whether it helped people live longer.",
+    summary: "After a lasting response in the earlier trial NCT02525692, doctors offered weekly oral ONC201 through separate expanded access programmes. All 18 patients had already received radiotherapy. All but one had a confirmed H3 K27M mutation. Seven adults and seven children started treatment after their cancer had returned. Four children started after radiotherapy while their disease was stable.\n\nDoctors examined patients and checked blood tests every three or four weeks. They checked scans at the start and every six or eight weeks. They counted time without progression from the first dose until the cancer worsened on a scan, symptoms showed progression or the patient died. They used different criteria for diffuse intrinsic pontine glioma. At the reporting date of 25 April 2019, five patients were still taking the drug without progression.",
     journal: "Journal of Neuro-Oncology", year: 2019, doi: "10.1007/s11060-019-03271-3", pmid: "31456142",
     authors: "Chi AS, Tarapore RS, Hall MD, et al.", paperType: "observational", participants: 18,
     findings: [
-      "Among the 14 patients with recurrent disease before starting ONC201, median progression-free survival was 14 weeks and median overall survival was 17 weeks.",
-      "Three adults among the 14 recurrent patients remained on treatment progression-free with a median follow-up of 49.6 weeks (range 41 to 76.1).",
-      "Among the 4 paediatric patients who started adjuvant ONC201 following radiation, two with diffuse intrinsic pontine glioma remained progression-free for at least 53 and 81 weeks.",
-      "Radiographic regressions, including a complete response, were reported by investigators in a subset of patients with thalamic and pontine gliomas, along with improvements in disease-associated neurological symptoms.",
+      "Among the 14 patients with recurrent disease, median time without progression was 14 weeks from the first dose. It was 15 weeks in the seven adults and 13 weeks in the seven children.",
+      "The abstract reports median overall survival of 17 weeks in the recurrent group without specifying when that clock started.",
+      "Three adults with recurrent disease were still taking ONC201 without progression after a median follow-up of 49.6 weeks.",
+      "Of the four children who started before recurrence, two remained on treatment without progression for more than 53 and 81 weeks respectively. The other two had progression at 46.3 and 28.4 weeks.",
+      "Doctors reported no dose-limiting toxicity or treatment stops due to drug toxicity. They did not collect every side effect.",
     ],
-    whatItMeans: "This was the early clinical signal that led to formal trials of ONC201 in H3 K27M-mutant diffuse midline glioma. It is a series of 18 individually treated patients with responses judged by their own doctors, so it shows that responses happen, not how often or how long they last.",
+    whatItMeans: "One adult had a complete response on scans. These individual observations cannot show how often people respond or whether the drug works better in adults or children.",
     caveats: [
-      "Uncontrolled expanded access series of 18 patients; responses were assessed by investigators, not by central review.",
-      "Follow-up was short when the report was written.",
+      "The treating doctors judged responses themselves. Recent radiotherapy can make scans hard to interpret, and one patient also received bevacizumab for part of treatment.",
+      "The abstract describes both children still free of progression as having pontine tumours. The results describe one pontine and one thalamic tumour. The report also gives slightly different follow-up times for those still taking the drug.",
+      "The supplementary files could not be checked.",
     ],
     links: [doi("10.1007/s11060-019-03271-3", "Journal of Neuro-Oncology 2019"), pubmed("31456142"), epmc("31456142")],
     cancers: [CX.dipg], drugs: ["dordaviprone"], targets: ["drd2"], terms: ["h3k27m", "expanded-access", "median-survival"],
@@ -649,7 +661,7 @@ export const dipgTrialPapersA: PaperInput[] = [
     whatItMeans: "The trial established a children's dose of ONC201 and found it well tolerated. It was not designed to show whether the drug lengthens survival in diffuse midline glioma; the authors conclude that further investigation is warranted.",
     caveats: [
       "A phase 1 trial of 22 children with no comparison group.",
-      "The two-year survival figure is a count in a small, mixed group and cannot be compared with other series from the abstract alone.",
+      "Some children started ONC201 before the cancer came back and others afterwards. This makes the two-year survival figure hard to compare with studies that enrolled only one of these groups.",
     ],
     links: [doi("10.1093/noajnl/vdac143", "Neuro-Oncology Advances 2022"), pubmed("36382108"), epmc("36382108")],
     cancers: [CX.dipg], drugs: ["dordaviprone"], targets: ["drd2"], terms: ["h3k27m", "radiotherapy"],
@@ -658,23 +670,58 @@ export const dipgTrialPapersA: PaperInput[] = [
   p({ id: "paper-arrillaga-romany-action-phase-3-onc201-design-neuro-oncol-2024",
     name: "ACTION: a randomized phase 3 study of ONC201 (dordaviprone) in patients with newly diagnosed H3 K27M-mutant diffuse glioma",
     aka: ["ACTION", "Arrillaga-Romany 2024 (design)"],
-    tldr: "This paper describes the design of ACTION, a randomised, placebo-controlled phase 3 trial of dordaviprone (ONC201) after radiotherapy in newly diagnosed H3 K27M-mutant diffuse glioma. It reports no results. Its abstract states that patients with diffuse intrinsic pontine glioma are not eligible.",
-    summary: "A protocol description, not a results paper. ACTION (NCT05580562) is a randomised, double-blind, placebo-controlled, parallel-group, international phase 3 study of ONC201 (dordaviprone) in newly diagnosed H3 K27M-mutant diffuse glioma. Patients who have completed standard first-line radiotherapy are randomised in equal numbers to placebo, once-weekly dordaviprone, or twice-weekly dordaviprone on 2 consecutive days. The primary efficacy endpoints are overall survival and progression-free survival, the latter judged by blinded independent central review. Secondary objectives include safety, further efficacy endpoints, clinical benefit and quality of life.\n\nEligible patients have histologically confirmed H3 K27M-mutant diffuse glioma, a Karnofsky or Lansky performance status of 70 or more, and completed first-line radiotherapy. Eligibility is not restricted by age, but patients must weigh at least 10 kg at randomisation. The abstract states that patients with a primary spinal tumour, diffuse intrinsic pontine glioma, leptomeningeal disease or spread through the cerebrospinal fluid are not eligible. At the time of writing the trial was enrolling at multiple international sites.",
+    tldr: "This paper describes the design of ACTION, a randomised, placebo-controlled phase 3 trial of dordaviprone (ONC201) after radiotherapy in newly diagnosed H3 K27M-mutant diffuse glioma. It reports no results. The protocol excludes people with diffuse intrinsic pontine glioma.",
+    summary: "The 2024 ACTION protocol planned to screen about 530 people and randomly assign about 450 to three equal groups after radiotherapy. Everyone would take capsules on two consecutive days each week. One group would take dordaviprone on both days, one would take dordaviprone on the first day and placebo on the second, and one would take placebo on both days. The researchers planned to compare each dordaviprone schedule separately with placebo.\n\nThe two primary questions were how long people lived and how long they lived without the tumour getting worse. Independent reviewers who did not know the treatment assignments would assess the scans. The study would also track side effects, symptoms, daily function and quality of life.\n\nThe protocol required a tissue diagnosis of H3 K27M-mutant diffuse glioma, a Karnofsky or Lansky performance score of at least 70 and a weight of at least 10 kg, with no age limit. It excluded primary spinal tumours, diffuse intrinsic pontine glioma and disease that had spread to the membranes around the brain and spinal cord or through the cerebrospinal fluid.",
     journal: "Neuro-Oncology", year: 2024, doi: "10.1093/neuonc/noae031", pmid: "38445964",
     authors: "Arrillaga-Romany I, Lassman A, McGovern SL, et al.", paperType: "methods",
+    asOf: "2026-12-18",
+    registrations: [{ registry: "ClinicalTrials.gov", id: "NCT05580562", relation: "primary-study", statedIn: "multiple", url: ct("NCT05580562").url }],
+    studyDesign: {
+      allocation: { method: "randomized", ratio: "1:1:1", masking: "double-blind", designType: "parallel",
+        stratifiedBy: ["Age below 21 years or 21 years and older", "Risk based on enhancing tumour area of at least 10 square centimetres, multifocal lesions or brainstem location"],
+        assignmentNote: "Randomisation 2 to 6 weeks after radiotherapy and within 21 days of the scan after radiotherapy." },
+      arms: [
+        { name: "Twice-weekly dordaviprone", role: "experimental", regimen: [
+          { agent: "Dordaviprone", drugId: "dordaviprone", schedule: "Days 1 and 2 each week" },
+        ] },
+        { name: "Once-weekly dordaviprone", role: "experimental", regimen: [
+          { agent: "Dordaviprone", drugId: "dordaviprone", schedule: "Day 1 each week" },
+          { agent: "Placebo", schedule: "Day 2 each week" },
+        ] },
+        { name: "Placebo", role: "placebo-comparator", regimen: [{ agent: "Placebo", schedule: "Days 1 and 2 each week" }] },
+      ],
+      sampleSize: { target: 450, powerPercent: 80, design: "About 530 screened and about 450 randomised in the published protocol.",
+        assumption: "The design assumed hazard ratios of 0.65 for overall survival and 0.60 for progression-free survival, with at least 80% power.",
+        multiplicityControl: "Hochberg method for the two comparisons with placebo." },
+    },
+    endpoints: [
+      { name: "Overall survival", role: "primary", endpointType: "clinical", stoppingRule: "Planned interim analyses after 164 and 246 deaths and final analysis after 327 deaths." },
+      { name: "Progression-free survival", role: "primary", definition: "Blinded independent central review using RANO-HGG criteria.", stoppingRule: "Final analysis after 286 events." },
+      { name: "Safety and tolerability", role: "secondary", endpointType: "safety", components: ["Adverse events", "Changes in laboratory results"] },
+      { name: "Progression-free survival in measurable contrast-enhancing disease", role: "secondary", definition: "RANO-HGG criteria." },
+      { name: "Corticosteroid use and performance status", role: "secondary", endpointType: "clinical" },
+      { name: "Health-related quality of life", role: "secondary", endpointType: "patient-reported" },
+      { name: "Neurological function", role: "secondary", endpointType: "clinical" },
+      { name: "Dordaviprone concentrations and exposure in relation to efficacy and safety", role: "exploratory" },
+      { name: "Progression-free survival by RANO-LGG criteria", role: "exploratory" },
+      { name: "Tumour molecular profile in relation to survival and progression", role: "exploratory" },
+      { name: "Survival, progression and adverse events in selected subgroups", role: "exploratory" },
+      { name: "Use of health care resources", role: "exploratory" },
+    ],
     findings: [
-      "The paper describes a trial design and reports no results.",
+      "The authors planned to randomise about 450 people. The paper reports no treatment outcomes.",
       "Patients who have completed standard first-line radiotherapy are randomised 1:1:1 to placebo, once-weekly dordaviprone or twice-weekly dordaviprone on 2 consecutive days; the primary endpoints are overall survival and progression-free survival.",
       "Eligibility requires histologically confirmed H3 K27M-mutant diffuse glioma, a Karnofsky or Lansky performance status of 70 or more and a weight of at least 10 kg, with no restriction by age.",
       "Patients with a primary spinal tumour, diffuse intrinsic pontine glioma, leptomeningeal disease or cerebrospinal fluid dissemination are not eligible.",
     ],
-    whatItMeans: "ACTION is the randomised test of whether dordaviprone after radiotherapy lengthens life in newly diagnosed H3 K27M-mutant diffuse glioma, and it needs a tissue diagnosis. A family whose child has a pontine tumour should know this protocol, as its abstract describes it, does not take them; children with pontine tumours were included in the earlier paediatric phase 1 trial of the drug, which is reported separately.",
+    whatItMeans: "ACTION asks whether dordaviprone after radiotherapy helps people live longer. It cannot answer that question for children with diffuse intrinsic pontine glioma. The authors explain that other trials were already enrolling children with these tumours.",
     caveats: [
       "A design paper: there are no efficacy or safety results in it.",
-      "The abstract does not give the planned number of patients or the reason for each exclusion.",
+      "The registry update of 16 April 2026 estimates enrolment at 510. It lists overall survival as the sole primary endpoint and progression-free survival as secondary. The figures and endpoints above describe the 2024 protocol.",
       "Eligibility criteria can be amended after a protocol is published; the trial's registry entry is the place to check the current ones.",
     ],
-    links: [doi("10.1093/neuonc/noae031", "Neuro-Oncology 2024"), pubmed("38445964"), epmc("38445964")],
+    links: [doi("10.1093/neuonc/noae031", "Neuro-Oncology 2024"), pubmed("38445964"), epmc("38445964"),
+      { label: "Full text on PubMed Central", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066938/" }, ct("NCT05580562")],
     cancers: [CX.dipg], drugs: ["dordaviprone"], terms: ["h3k27m", "radiotherapy"],
     trials: ["action-dmg"], journals: ["neuro-oncology"],
     related: ["paper-gardner-onc201-paediatric-diffuse-midline-glioma-phase-1-neurooncol-adv-2022"] }),
@@ -694,10 +741,10 @@ export const dipgTrialPapersA: PaperInput[] = [
       "Four patients had major volumetric tumour reductions (52, 54, 91 and 100 per cent), and a further three had smaller reductions; one complete response was ongoing for over 30 months since enrolment.",
       "Nine patients demonstrated neurological benefit, as measured by a protocol-directed clinical improvement score.",
     ],
-    whatItMeans: "This early, uncontrolled trial shows that GD2-CAR T cells can shrink H3K27M-mutant diffuse midline gliomas and improve neurological function in some patients, including one complete and lasting response. It also shows the cost: every patient had neurotoxicity from inflammation of the tumour that needed intensive monitoring and care, and the abstract gives no survival comparison.",
+    whatItMeans: "This early, uncontrolled trial shows that GD2-CAR T cells can shrink H3K27M-mutant diffuse midline gliomas and improve neurological function in some patients, including one complete and lasting response. It also shows the cost: every patient had neurotoxicity from inflammation of the tumour that needed intensive monitoring and care, and the study had no comparison group.",
     caveats: [
       "A phase 1 trial reporting 11 treated patients with no comparison group; benefit was a secondary, preliminary assessment.",
-      "The abstract does not report overall survival for the group.",
+      "Median overall survival for patients treated in arm A was 20.6 months from diagnosis. The authors say the selection criteria made it impossible to compare this group with historical controls.",
       "Treatment needed intensive monitoring at a specialist centre, so the results describe what is possible there.",
     ],
     links: [doi("10.1038/s41586-024-08171-9", "Nature 2025"), pubmed("39537919"), epmc("39537919")],

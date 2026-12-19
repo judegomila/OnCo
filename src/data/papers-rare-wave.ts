@@ -1,7 +1,7 @@
 import type { PaperInput } from "@/lib/schema";
 
 const asOf = "2026-09-18";
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & { asOf?: string };
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 
 /**
@@ -76,15 +76,16 @@ export const papersRareWave: PaperInput[] = [
     cancers: ["localised-penile-cancer", "node-positive-penile-cancer"], journals: ["european-urology"] }),
 
   p({ id: "paper-pagliaro-neoadjuvant-tip-penile-cancer-jco-2010", name: "Neoadjuvant paclitaxel, ifosfamide and cisplatin (TIP) for penile cancer with bulky lymph node metastases",
-    tldr: "Giving three drugs before surgery to men with penile cancer that had spread to bulky groin or pelvic nodes shrank the cancer in half of them and allowed some to be cured, and TIP became the standard chemotherapy for node-positive penile cancer.",
-    summary: "Single-centre phase 2 study of 30 men with penile squamous cell carcinoma and bulky regional lymph node metastases (N2 to N3) treated with four cycles of paclitaxel, ifosfamide and cisplatin followed by lymphadenectomy where feasible.\n\nHalf of the patients had an objective response, 22 went on to surgery and three had no viable tumour in the resected nodes. Response to chemotherapy and absence of extranodal extension or bilateral disease at surgery predicted survival.",
+    tldr: "In a small study of people with bulky regional nodes and no distant spread, half had a response to chemotherapy before planned surgery.",
+    summary: "Single-centre phase 2 study of 30 men with penile squamous cell carcinoma and bulky regional lymph node metastases (N2 to N3) offered four cycles of paclitaxel, ifosfamide and cisplatin followed by lymphadenectomy where feasible.\n\nHalf of the patients had an objective response. Of the 22 who completed all four cycles and then had surgery, three had no viable tumour in the resected nodes. Median overall survival for the full group was 17.1 months.",
     journal: "Journal of Clinical Oncology", year: 2010, doi: "10.1200/JCO.2010.29.5477", pmid: "20625118",
-    authors: "Pagliaro LC, Williams DL, Daliani D, et al.", paperType: "observational", participants: 30, changedPractice: true,
-    findings: ["Objective response in 15 of 30 patients (50 percent) to neoadjuvant TIP.", "22 patients proceeded to lymphadenectomy; three had a complete pathological response."],
-    whatItMeans: "Neoadjuvant TIP followed by surgery is the standard approach to bulky node-positive penile cancer in guidelines, though its randomised test against surgery first is the InPACT trial.",
-    caveats: ["Single-arm study of 30 patients at one centre.", "Most patients still relapsed; long-term survival remained poor."],
+    authors: "Pagliaro LC, Williams DL, Daliani D, et al.", paperType: "nonrandomized-trial", participants: 30, changedPractice: true,
+    trials: ["penile-tip"], asOf: "2026-12-12",
+    findings: ["Objective response in 15 of 30 patients (50 percent) to neoadjuvant TIP.", "22 patients completed chemotherapy and proceeded to lymphadenectomy. Three had a complete pathological response."],
+    whatItMeans: "The results support discussing TIP before surgery for bulky regional nodes. Without a control group the study cannot tell us whether this sequence extends life.",
+    caveats: ["Single-arm study of 30 patients at one centre.", "The study excluded distant metastases. Its outcomes do not establish a benefit in that setting."],
     links: [{ label: "J Clin Oncol 2010", url: "https://doi.org/10.1200/JCO.2010.29.5477" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/20625118/" }],
-    cancers: ["node-positive-penile-cancer"], drugs: ["paclitaxel", "ifosfamide", "cisplatin"], journals: ["jco"] }),
+    cancers: ["penile", "node-positive-penile-cancer"], drugs: ["paclitaxel", "ifosfamide", "cisplatin"], journals: ["jco"] }),
 
   // ---------------------------------------------------------------------------------------------------------------------
   // Vulvar and vaginal cancer
@@ -318,16 +319,21 @@ export const papersRareWave: PaperInput[] = [
   // ---------------------------------------------------------------------------------------------------------------------
   // Histiocytoses
   // ---------------------------------------------------------------------------------------------------------------------
-  p({ id: "paper-ve-basket-vemurafenib-erdheim-chester-lch-jama-oncol-2018", name: "VE-BASKET: vemurafenib for BRAF V600-mutant Erdheim-Chester disease and Langerhans cell histiocytosis",
+  p({ id: "paper-ve-basket-vemurafenib-erdheim-chester-lch-jama-oncol-2018", asOf: "2026-12-16", name: "VE-BASKET: vemurafenib for BRAF V600-mutant Erdheim-Chester disease and Langerhans cell histiocytosis",
     tldr: "The BRAF inhibitor vemurafenib shrank disease in most adults with BRAF-mutant Erdheim-Chester disease, and the responses lasted, leading to the first drug approval for this histiocytosis.",
-    summary: "Analysis of the histiocytosis cohort of the histology-independent phase 2 VE-BASKET study: 26 patients (22 with Erdheim-Chester disease, 4 with Langerhans cell histiocytosis) with BRAF V600 mutations treated with vemurafenib.\n\nThe objective response rate was 61.5 percent, no patient progressed on treatment and median progression-free survival was not reached after about two years of follow-up; skin toxicity, arthralgia and secondary skin cancers were common. The FDA approved vemurafenib for Erdheim-Chester disease in 2017 on these data.",
+    summary: "In the non-randomised phase 2 VE-BASKET trial (NCT01524978), 22 people with Erdheim-Chester disease and 4 with Langerhans cell histiocytosis received vemurafenib. All had a BRAF V600 mutation.\n\nNo patient had progressive disease as their best response. Over the course of treatment, 24 of 26 patients (92%) remained free of progression. At a median follow-up of 28.8 months, median progression-free survival had not been reached.",
     journal: "JAMA Oncology", year: 2018, doi: "10.1001/jamaoncol.2017.5029", pmid: "29188284",
-    authors: "Diamond EL, Subbiah V, Lockhart AC, et al.", paperType: "observational", participants: 26, changedPractice: true,
-    findings: ["Objective response 61.5 percent; no progression on treatment at a median follow-up of about two years.", "Frequent skin toxicity and secondary cutaneous squamous cell carcinomas."],
-    whatItMeans: "Erdheim-Chester disease with a BRAF V600E mutation is treated first with a BRAF inhibitor; the first targeted approval in any histiocytosis.",
-    caveats: ["26 patients, single-arm.", "Disease usually returns when the drug is stopped, so treatment is long term."],
-    links: [{ label: "JAMA Oncol 2018", url: "https://doi.org/10.1001/jamaoncol.2017.5029" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/29188284/" }],
-    cancers: ["erdheim-chester-disease"], drugs: ["vemurafenib"], journals: ["jama-oncology"] }),
+    authors: "Diamond EL, Subbiah V, Lockhart AC, et al.", paperType: "nonrandomized-trial", participants: 26, changedPractice: true,
+    registrations: [{ registry: "ClinicalTrials.gov", id: "NCT01524978", url: "https://clinicaltrials.gov/study/NCT01524978", statedIn: "methods", relation: "primary-study" }],
+    findings: [
+      "The confirmed objective response rate was 61.5% across both diseases. No patient had progressive disease as their best response.",
+      "On study treatment, 24 of 26 patients (92%) remained free of progression. At two years, estimated progression-free survival was 86% and overall survival was 96%.",
+      "Common side effects included joint pain, rash and fatigue. Eight patients (31%) stopped treatment because of adverse events.",
+    ],
+    whatItMeans: "In 2017 the FDA approved vemurafenib for people with Erdheim-Chester disease and a BRAF V600 mutation.",
+    caveats: ["All 26 patients received vemurafenib. There was no comparison group, and only 4 patients had Langerhans cell histiocytosis."],
+    links: [{ label: "JAMA Oncol 2018", url: "https://doi.org/10.1001/jamaoncol.2017.5029" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/29188284/" }, { label: "FDA approval", url: "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/202429Orig1s016.pdf" }],
+    cancers: ["erdheim-chester-disease", "langerhans-cell-histiocytosis"], drugs: ["vemurafenib"], journals: ["jama-oncology"] }),
 
   p({ id: "paper-erdheim-chester-disease-consensus-recommendations-blood-2020", name: "Erdheim-Chester disease: consensus recommendations for evaluation, diagnosis and treatment in the molecular era",
     tldr: "International experts set out how to diagnose Erdheim-Chester disease, which scans and mutation tests to do, and when to use BRAF and MEK inhibitors, interferon or other drugs.",
@@ -382,14 +388,30 @@ export const papersRareWave: PaperInput[] = [
     cancers: ["lch-single-system", "lch-multisystem"], journals: ["blood"] }),
 
   p({ id: "paper-donadieu-vemurafenib-refractory-multisystem-lch-jco-2019", name: "Vemurafenib for refractory multisystem Langerhans cell histiocytosis in children: an international observational study",
-    tldr: "In children with life-threatening Langerhans cell histiocytosis that had not responded to chemotherapy, the BRAF inhibitor vemurafenib brought the disease under control in nearly all of them, though it usually returned when the drug was stopped.",
-    summary: "International observational study of 54 children with BRAF V600E-mutant multisystem LCH refractory to chemotherapy, most with risk-organ involvement, treated with vemurafenib.\n\nAll children responded and 38 (70 percent) had a complete response at eight weeks; no deaths occurred on treatment. Among those who stopped vemurafenib, about 80 percent relapsed, so most resumed treatment. Skin toxicity was common.",
+    asOf: "2026-12-17",
+    tldr: "All 54 children with refractory multisystem Langerhans cell histiocytosis responded to vemurafenib by eight weeks. The disease returned in 24 of the 30 who stopped without maintenance treatment.",
+    summary: "Donadieu and colleagues followed children from 12 countries whose disease carried the BRAF V600E mutation and had resisted chemotherapy. The study had no comparison group. Median follow-up from the start of vemurafenib was 22.1 months.\n\nAt eight weeks, 38 children had a complete response and 16 had a partial response. Among the 24 children whose disease returned after they stopped vemurafenib without maintenance treatment, the median time to its return was 0.9 months.",
     journal: "Journal of Clinical Oncology", year: 2019, doi: "10.1200/JCO.19.00456", pmid: "31513482",
-    authors: "Donadieu J, Larabi IA, Tardieu M, et al.", paperType: "observational", participants: 54, changedPractice: true,
-    findings: ["Complete response at eight weeks in 38 of 54 children (70 percent) with no on-treatment deaths.", "Relapse in about 80 percent of children after stopping vemurafenib."],
-    whatItMeans: "Vemurafenib rescues children with refractory BRAF-mutant multisystem LCH, but it controls rather than cures, and how to stop it safely is an open question.",
-    caveats: ["Observational compassionate-use series without a comparator.", "Long-term effects of BRAF inhibition in children are unknown."],
-    links: [{ label: "J Clin Oncol 2019", url: "https://doi.org/10.1200/JCO.19.00456" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/31513482/" }],
+    authors: "Donadieu J, Larabi IA, Tardieu M, et al.", paperType: "observational", studyRole: "primary-report", participants: 54, changedPractice: true,
+    analysisTiming: { dataCutoff: "2018-12-31", medianFollowUpMonths: 22.1, population: "From starting vemurafenib to the last examination" },
+    cohorts: [
+      { name: "International vemurafenib series", role: "study-cohort", n: 54, unit: "patients", subgroups: [{ label: "With risk organ involvement", n: 44 }, { label: "Without risk organ involvement", n: 10 }] },
+      { name: "Children who stopped without maintenance treatment", role: "study-cohort", n: 30, unit: "patients", from: "International vemurafenib series", subgroups: [{ label: "With risk organ involvement", n: 22 }, { label: "Without risk organ involvement", n: 8 }] },
+    ],
+    findings: [
+      "The estimated chance of being alive two years after starting vemurafenib was 98% (95% confidence interval 88% to 100%).",
+      "Of 54 children, 40 had an adverse event. The full report counts 37 children with a rash. One child died of sepsis and low blood cell counts while receiving clofarabine with vemurafenib after the disease returned.",
+      "The researchers observed no secondary cancers during follow-up.",
+      "In nine of 12 children tested after more than six months on treatment, the researchers could still detect the BRAF mutation in blood.",
+    ],
+    whatItMeans: "The disease often returned soon after treatment stopped. This study leaves open how long children should take vemurafenib and which treatment might keep the disease under control afterwards.",
+    caveats: [
+      "This uncontrolled study cannot compare vemurafenib with other treatments or establish long-term safety.",
+      "The abstract reports rash in 74% of children. The count in the Results gives a different proportion. The Results and the figure caption also disagree on the statistical tests for reactivation.",
+      "The data supplement was unavailable for this review.",
+    ],
+    studyLimitations: [{ kind: "unblinded-or-unrandomized", detail: "Observational series without a control group." }, { kind: "short-follow-up" }],
+    links: [{ label: "J Clin Oncol 2019", url: "https://doi.org/10.1200/JCO.19.00456" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/31513482/" }, { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6823889/" }],
     cancers: ["lch-multisystem"], drugs: ["vemurafenib"], journals: ["jco"] }),
 
   // ---------------------------------------------------------------------------------------------------------------------
@@ -418,21 +440,48 @@ export const papersRareWave: PaperInput[] = [
     cancers: ["advanced-systemic-mastocytosis"], drugs: ["midostaurin"], journals: ["nejm"] }),
 
   p({ id: "paper-explorer-avapritinib-advanced-systemic-mastocytosis-nat-med-2021", name: "EXPLORER: safety and efficacy of avapritinib in advanced systemic mastocytosis (phase 1)",
-    tldr: "The first study of avapritinib, a drug designed to hit the KIT D816V mutation that drives most mastocytosis, produced responses in three quarters of patients with advanced disease and set the dose for later trials.",
-    summary: "Phase 1 dose-escalation and expansion study of 86 patients with advanced systemic mastocytosis treated with avapritinib, a selective inhibitor of KIT D816V.\n\nThe overall response rate in response-evaluable patients was 75 percent with deep and durable responses, falls in serum tryptase and KIT D816V allele burden, and a recommended dose of 200 mg daily; cognitive effects and intracranial bleeding (mainly with severe thrombocytopenia) were the notable toxicities. The results, with PATHFINDER, led to approval of avapritinib for advanced systemic mastocytosis in 2021.",
+    tldr: "In this early trial of avapritinib, 40 of 53 people assessed for a response had lasting improvements in organ damage or a remission. Bleeding inside the skull was a concern, particularly in people with very low platelet counts.",
+    summary: "EXPLORER tested daily doses of avapritinib in 86 people. Central review confirmed advanced systemic mastocytosis in 69. The phase 1 trial focused on safety and dose selection. It found no maximum tolerated dose and selected 200 mg daily for the next phase.\n\nThe response analysis included 53 people. A committee confirmed responses lasting at least 12 weeks in 40 of them (75 percent). These included eight complete remissions with full recovery of blood counts, 11 with partial recovery, 18 partial remissions and three cases of clinical improvement. Median duration of response was 38 months.",
     journal: "Nature Medicine", year: 2021, doi: "10.1038/s41591-021-01538-9", pmid: "34873347",
-    authors: "DeAngelo DJ, Radia DH, George TI, et al.", paperType: "observational", participants: 86, changedPractice: true,
-    findings: ["Overall response 75 percent in evaluable patients; complete remissions with full or partial haematological recovery in a substantial minority.", "Intracranial haemorrhage occurred mainly in patients with platelet counts below 50,000 per microlitre, prompting a platelet threshold for treatment."],
-    whatItMeans: "Avapritinib is the most active drug in advanced systemic mastocytosis; platelet counts must be checked before and during treatment.",
-    caveats: ["Phase 1 without a comparator; response criteria changed between cohorts.", "Cognitive adverse effects are common and dose-related."],
-    links: [{ label: "Nat Med 2021", url: "https://doi.org/10.1038/s41591-021-01538-9" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/34873347/" }],
+    authors: "DeAngelo DJ, Radia DH, George TI, et al.", paperType: "nonrandomized-trial", studyRole: "primary-report", participants: 86, changedPractice: true,
+    asOf: "2026-12-13", trials: ["explorer"],
+    registrations: [{ registry: "ClinicalTrials.gov", id: "NCT02561988", statedIn: "multiple", relation: "primary-study" }],
+    analysisTiming: { dataCutoff: "2020-05-27", medianFollowUpMonths: 23, population: "Centrally confirmed advanced systemic mastocytosis" },
+    sampleFlow: [
+      { stage: "Enrolled and treated", n: 86, unit: "patients" },
+      { stage: "Advanced systemic mastocytosis confirmed centrally", n: 69, unit: "patients", excluded: [{ reason: "Indolent systemic mastocytosis", n: 14 }, { reason: "Smouldering systemic mastocytosis", n: 2 }, { reason: "Chronic myelomonocytic leukaemia", n: 1 }] },
+      { stage: "Eligible for the response analysis", n: 53, unit: "patients" },
+    ],
+    cohorts: [
+      { name: "All treated patients", role: "study-cohort", n: 86, unit: "patients", from: "EXPLORER", subgroups: [{ label: "Dose escalation", n: 32 }, { label: "Dose expansion", n: 54 }] },
+      { name: "Confirmed advanced disease", role: "study-cohort", n: 69, unit: "patients", description: "Safety and overall survival", subgroups: [{ label: "Aggressive systemic mastocytosis", n: 8 }, { label: "With an associated blood cancer", n: 48 }, { label: "Mast cell leukaemia", n: 13 }] },
+      { name: "Response and progression-free survival", role: "study-cohort", n: 53, unit: "patients", description: "Required sufficient follow-up and measurable organ damage at baseline, with an exception to the organ damage requirement for mast cell leukaemia.", subgroups: [{ label: "Aggressive systemic mastocytosis", n: 3 }, { label: "With an associated blood cancer", n: 37 }, { label: "Mast cell leukaemia", n: 13 }] },
+      { name: "Symptom diary at baseline", role: "reanalysis", n: 40, unit: "patients", description: "The change at cycle eleven was available for 20 participants. Missing scores were not imputed." },
+    ],
+    endpoints: [
+      { name: "Maximum tolerated dose", role: "primary", endpointType: "safety", definition: "Dose escalation did not identify a maximum tolerated dose." },
+      { name: "Recommended phase 2 dose", role: "primary", endpointType: "safety", definition: "Dose selection considered efficacy, tolerability and drug exposure." },
+      { name: "Safety", role: "primary", endpointType: "safety", assessmentWindow: "First dose through 30 days after the last dose. Related events counted regardless of onset. Missing onset dates were assigned to treatment start." },
+      { name: "Overall response", role: "secondary", endpointType: "clinical", definition: "Central adjudication under modified IWG-MRT-ECNM criteria, including clinical improvement.", assessmentWindow: "Confirmation after twelve weeks." },
+      { name: "Duration of response", role: "secondary", clockStart: "First documented response", definition: "Until progression, loss of response or death. Ongoing responses were censored at the last assessment showing continued response." },
+      { name: "Mast cell burden", role: "secondary", endpointType: "biomarker" },
+      { name: "Daily symptom diary", role: "secondary", endpointType: "patient-reported", population: "Patients in dose expansion who completed the diary." },
+      { name: "Progression-free survival", role: "exploratory", clockStart: "First dose", definition: "Until documented progression or death.", population: "Response-evaluable participants" },
+      { name: "Overall survival", role: "exploratory", clockStart: "First dose", population: "Confirmed advanced disease" },
+      { name: "Time to response", role: "exploratory", clockStart: "First dose" },
+    ],
+    safetyReporting: { status: "tabulated", note: "Table 2 reports adverse events among everyone treated and separately among those with confirmed advanced disease. These groups overlap." },
+    findings: ["Among the 69 people with confirmed advanced disease, 50 needed a dose reduction because of an adverse event and seven stopped because of a treatment-related event.", "Nine of 69 had bleeding inside the skull. Five cases were found on scans without symptoms. One person died after head trauma.", "At two years, estimated survival was 76 percent in the confirmed group. In the response analysis group, an estimated 63 percent were alive without progression."],
+    whatItMeans: "Responses occurred both in people who had taken midostaurin before and in those who had never taken it. The study cannot tell us which drug works better.",
+    caveats: ["This was a dose-finding trial without a comparison group. Prior treatment and starting dose were not randomly assigned.", "The protocol changed during the trial to exclude people with severely low platelet counts and to monitor platelets more closely.", "Table 2 gives inconsistent figures for low platelets in the full group. The count is smaller than in the subgroup with confirmed disease."],
+    links: [{ label: "Nat Med 2021", url: "https://doi.org/10.1038/s41591-021-01538-9" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/34873347/" }, { label: "Full text and supplementary tables", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674134/" }],
     cancers: ["advanced-systemic-mastocytosis"], drugs: ["avapritinib"], journals: ["nature-medicine"] }),
 
   p({ id: "paper-pathfinder-avapritinib-advanced-systemic-mastocytosis-nat-med-2021", name: "PATHFINDER: efficacy and safety of avapritinib in advanced systemic mastocytosis (phase 2 interim analysis)",
     tldr: "The confirmatory trial of avapritinib in advanced systemic mastocytosis again showed responses in three quarters of patients, with the drug clearing marrow mast cells and normalising tryptase in many, and it became the standard first-line targeted therapy.",
     summary: "Open-label single-arm phase 2 trial of avapritinib 200 mg daily in adults with advanced systemic mastocytosis; the pre-specified interim analysis included 62 patients, 32 evaluable for response.\n\nThe overall response rate was 75 percent, with complete remission with full or partial haematological recovery in 19 percent, and rapid reductions in marrow mast cells, serum tryptase and KIT D816V allele fraction; quality of life improved. Patients with platelets under 50,000 per microlitre were excluded to avoid intracranial bleeding.",
     journal: "Nature Medicine", year: 2021, doi: "10.1038/s41591-021-01539-8", pmid: "34873345",
-    authors: "Gotlib J, Reiter A, Radia DH, et al.", paperType: "observational", participants: 62, changedPractice: true,
+    authors: "Gotlib J, Reiter A, Radia DH, et al.", paperType: "nonrandomized-trial", participants: 62, changedPractice: true,
     findings: ["Overall response 75 percent in evaluable patients at the interim analysis, with complete remission with full or partial haematological recovery in 19 percent.", "Marrow mast cell burden and serum tryptase fell in most patients."],
     whatItMeans: "Avapritinib is the preferred first targeted therapy for advanced systemic mastocytosis in patients with adequate platelet counts.",
     caveats: ["Interim analysis of a single-arm trial.", "Excluded patients with severe thrombocytopenia, who are common in mast cell leukaemia and have few options."],
@@ -471,7 +520,7 @@ export const papersRareWave: PaperInput[] = [
     authors: "Johnson P, Federico M, Kirkwood A, et al.", paperType: "rct", participants: 1214, changedPractice: true,
     findings: ["Three-year progression-free survival 85.7 percent with continued ABVD versus 84.4 percent with AVD after a negative interim PET.", "Fewer pulmonary and other toxic effects without bleomycin; PET-positive patients escalated to BEACOPP had 67.5 percent three-year progression-free survival."],
     whatItMeans: "An interim PET scan after two cycles guides treatment of advanced Hodgkin lymphoma: drop bleomycin if negative, intensify if positive.",
-    caveats: ["The non-inferiority margin for AVD was not formally met in the intention-to-treat analysis, though the difference was small.", "Predates brentuximab vedotin and nivolumab combinations, which now often replace ABVD."],
+    caveats: ["The non-inferiority margin for AVD was not formally met in the intention-to-treat analysis, though the difference was small. It was met in a 2024 report with 7.3 years of follow-up (difference 1.3 points, 95% CI -3.0 to 4.7).", "Predates brentuximab vedotin and nivolumab combinations, which now often replace ABVD."],
     links: [{ label: "N Engl J Med 2016", url: "https://doi.org/10.1056/NEJMoa1510093" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/27332902/" }],
     cancers: ["advanced-stage-classical-hodgkin-lymphoma"], drugs: ["doxorubicin", "vinblastine", "dacarbazine"], trials: ["rathl"], journals: ["nejm"] }),
 
@@ -544,20 +593,20 @@ export const papersRareWave: PaperInput[] = [
     cancers: ["low-risk-gtn", "high-risk-gtn"] }),
 
   p({ id: "paper-gog-174-methotrexate-vs-dactinomycin-low-risk-gtn-jco-2011", name: "GOG 174: weekly methotrexate or pulsed dactinomycin for low-risk gestational trophoblastic neoplasia",
-    tldr: "In the only large randomised comparison of the two standard single drugs for low-risk GTN, dactinomycin given once a fortnight cured more women than weekly methotrexate, though both were followed by successful rescue in almost everyone.",
+    tldr: "Pulsed dactinomycin led to more complete responses than weekly methotrexate in low-risk GTN.",
     summary: "Gynecologic Oncology Group randomised phase 3 trial of 216 eligible women with low-risk gestational trophoblastic neoplasia (WHO score 0 to 6) assigned to weekly intramuscular methotrexate 30 mg/m2 or pulsed intravenous dactinomycin 1.25 mg/m2 every two weeks.\n\nComplete response occurred in 70 percent with dactinomycin against 53 percent with methotrexate; women with a score of 5 to 6 or with choriocarcinoma did poorly with either drug. Nearly all women who failed were cured with subsequent therapy.",
     journal: "Journal of Clinical Oncology", year: 2011, doi: "10.1200/JCO.2010.30.4386", pmid: "21263100",
-    authors: "Osborne RJ, Filiaci V, Schink JC, et al.", paperType: "rct", participants: 216, changedPractice: true,
+    authors: "Osborne RJ, Filiaci V, Schink JC, et al.", paperType: "rct", studyRole: "primary-report", trials: ["gog-0174"], participants: 216, changedPractice: true,
     findings: ["Complete response 70 percent with pulsed dactinomycin versus 53 percent with weekly methotrexate.", "Response rates were low with either drug in women with WHO scores of 5 to 6 or with choriocarcinoma."],
-    whatItMeans: "Pulsed dactinomycin is at least as good as weekly methotrexate for low-risk GTN, but many centres still prefer the multi-day methotrexate-folinic acid schedule, which was not tested here; overall cure approaches 100 percent whichever drug comes first.",
-    caveats: ["The weekly methotrexate schedule tested is less effective than the eight-day methotrexate-folinic acid regimen used in Europe.", "Dactinomycin causes more nausea and alopecia."],
+    whatItMeans: "The comparison applies to weekly methotrexate. Other schedules have separate evidence.",
+    caveats: ["The trial did not test the eight-day methotrexate and folinic acid regimen. Follow-up was incomplete."],
     links: [{ label: "J Clin Oncol 2011", url: "https://doi.org/10.1200/JCO.2010.30.4386" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/21263100/" }],
     cancers: ["low-risk-gtn"], drugs: ["methotrexate", "dactinomycin"], journals: ["jco"] }),
 
   // paper-trophimmun-avelumab-chemoresistant-gtn-jco-2020 merged into paper-trophimmun-avelumab-chemoresistant-gtn-you-jco-2020 on 2026-09-25: see src/data/merged-records.ts.
 
   p({ id: "paper-bower-ema-co-high-risk-gtn-charing-cross-jco-1997", name: "EMA/CO for high-risk gestational trophoblastic tumours: results from a cohort of 272 patients",
-    tldr: "The Charing Cross series that established EMA/CO, an alternating weekly combination of five drugs, as the standard treatment for high-risk gestational trophoblastic disease, curing more than eight in ten women.",
+    tldr: "The Charing Cross team reported long-term outcomes after EMA-CO for high-risk disease. The series had no comparison group.",
     summary: "Retrospective analysis of 272 women with high-risk gestational trophoblastic tumours treated at Charing Cross Hospital with EMA/CO (etoposide, methotrexate and dactinomycin alternating weekly with cyclophosphamide and vincristine) between 1979 and 1995.\n\nFive-year survival was about 86 percent, with complete remission in most and salvage of many who relapsed or were resistant using platinum-containing regimens and surgery; early deaths from disease and secondary leukaemia after etoposide were noted.",
     journal: "Journal of Clinical Oncology", year: 1997, doi: "10.1200/JCO.1997.15.7.2636", pmid: "9215835",
     authors: "Bower M, Newlands ES, Holden L, et al.", paperType: "observational", participants: 272, changedPractice: true,
@@ -578,18 +627,18 @@ export const papersRareWave: PaperInput[] = [
     cancers: ["high-risk-gtn", "placental-site-trophoblastic-tumour"], drugs: ["methotrexate", "dactinomycin", "etoposide", "cisplatin", "pembrolizumab"] }),
 
   p({ id: "paper-schmid-placental-site-trophoblastic-tumour-outcomes-lancet-2009", name: "Prognostic markers and long-term outcome of placental-site trophoblastic tumours: a retrospective observational study",
-    tldr: "The largest series of this rare trophoblastic tumour showed that women whose tumour appeared four or more years after the causative pregnancy did badly whatever the treatment, and that early-stage disease is cured by hysterectomy alone.",
-    summary: "Retrospective study of 62 women with placental-site trophoblastic tumour treated in the UK trophoblastic disease centres from 1976 to 2006.\n\nTen-year overall survival was about 70 percent; stage I disease was cured by hysterectomy without chemotherapy, stage II to IV disease required platinum-based chemotherapy (EP/EMA), and an interval of 48 months or more since the antecedent pregnancy was the strongest adverse prognostic factor, with almost no long-term survivors in that group.",
+    tldr: "In UK records, stage and time since pregnancy helped identify people at greater risk after a placental site tumour diagnosis.",
+    summary: "The UK series included 62 women with placental site trophoblastic tumours. Estimated ten-year overall survival was 70% across all stages and 90% in stage I. The interval since pregnancy was an independent predictor of outcome.",
     journal: "The Lancet", year: 2009, doi: "10.1016/S0140-6736(09)60618-8", pmid: "19552948",
     authors: "Schmid P, Nagai Y, Agarwal R, et al.", paperType: "observational", participants: 62, changedPractice: true,
-    findings: ["Ten-year overall survival about 70 percent; hysterectomy alone cured stage I disease.", "Interval of 48 months or more from the antecedent pregnancy predicted death from disease regardless of treatment."],
+    findings: ["The study supported surgery for stage I and combined treatment for more advanced disease.", "An interval of at least 48 months was associated with poorer outcomes."],
     whatItMeans: "Placental-site trophoblastic tumour is managed by hysterectomy for early disease and platinum chemotherapy for advanced disease, and the interval since pregnancy identifies women who need intensified or experimental treatment.",
     caveats: ["Retrospective series over thirty years with changing treatments.", "Numbers in the poor-prognosis group were small."],
     links: [{ label: "Lancet 2009", url: "https://doi.org/10.1016/S0140-6736(09)60618-8" }, { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/19552948/" }],
     cancers: ["placental-site-trophoblastic-tumour"], drugs: ["etoposide", "cisplatin"], journals: ["lancet"] }),
 
   p({ id: "paper-froeling-pstt-ett-intensified-therapy-bjc-2019", name: "Intensified therapies improve survival and identification of novel prognostic factors for placental-site and epithelioid trophoblastic tumours",
-    tldr: "An updated UK series of placental-site and epithelioid trophoblastic tumours found that more intensive treatment, including high-dose chemotherapy for the worst-prognosis women, improved survival, and refined the factors that predict outcome.",
+    tldr: "An updated UK series found poorer outcomes with stage IV disease or a long interval since pregnancy. Changes in treatment over time complicate comparisons.",
     summary: "Retrospective analysis of 125 women with placental-site or epithelioid trophoblastic tumour treated in the UK trophoblastic disease centres, extending the earlier Charing Cross series.\n\nSurvival improved in the later period with intensified platinum-based chemotherapy and, for women with an interval of 48 months or more since the antecedent pregnancy, high-dose chemotherapy with stem cell rescue; stage, interval and other factors such as hCG level and metastatic pattern were prognostic.",
     journal: "British Journal of Cancer", year: 2019, doi: "10.1038/s41416-019-0402-0", pmid: "30792530",
     authors: "Froeling FEM, Ramaswami R, Papanastasopoulos P, et al.", paperType: "observational", participants: 125, changedPractice: true,

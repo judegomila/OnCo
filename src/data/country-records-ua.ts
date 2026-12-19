@@ -103,7 +103,7 @@ const papers: PaperInput[] = [
       "Patients with melanoma were more likely to be evacuated (odds ratio 2.56) and patients with head and neck cancer less likely (odds ratio 0.20).",
     ],
     whatItMeans: "Ukraine kept some cancer patients on treatment during the first year of the full-scale war by sending them to EU hospitals, but those who were sicker were much less likely to go.",
-    caveats: ["Only 339 of 639 applications had enough data to analyse.", "Retrospective analysis of one ministry database over one year."],
+    caveats: ["Only 339 of 639 applications had enough data to analyse.", "Retrospective analysis of one ministry database over one year.", "Of the 58 applicants counted as not evacuated, 21 were still waiting for a decision when the data were taken.", "The paper's flowchart shows that 33 patients who declined evacuation and 12 with a pending decision were set aside before the 339, so the 82.9% is not the share of everyone who applied.", "Survival and quality of life after evacuation were not followed up.", "The supplement tables with the full regression results could not be retrieved, so the comparison group behind each odds ratio is not stated here."],
     related: ["paper-kovalyov-hpv-self-sampling-zaporizhzhia-2026"],
     links: [doi("10.1200/go-24-00363", "JCO Glob Oncol 2024"), pubmed("39388657")] }),
 
@@ -118,7 +118,7 @@ const papers: PaperInput[] = [
       "All women positive for HPV16 or HPV18 were contacted and referred; those who completed follow-up were assessed within 2 months.",
     ],
     whatItMeans: "HPV self-testing can start and keep running in a region under active war, a simpler route than clinic-based smear tests where services and people have been displaced.",
-    caveats: ["A pilot in one region with no comparison group.", "Follow-up is reported for those who completed it, not for every referred woman."],
+    caveats: ["A pilot in one region with no comparison group.", "By 5 December 2025 only 11 of the 22 women referred had completed colposcopy. Of the other 11, six were still within the two month window and five were past it.", "The abstract prints a kit return rate of 96.46% as 572 of 596, although it also says 589 kits were given out.", "The laboratory tests used were not formally validated for primary cervical screening."],
     cancers: ["cervical"], related: ["paper-huivaniuk-medevac-ukraine-cancer-2024"],
     links: [doi("10.1136/bmjgh-2026-023478", "BMJ Glob Health 2026"), pubmed("42049387"), { label: "ClinicalTrials.gov NCT07275333", url: "https://clinicaltrials.gov/study/NCT07275333" }] }),
 ];

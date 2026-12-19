@@ -8,11 +8,11 @@ import { CX, asOf, doi, epmc, pubmed } from "./dipg-evidence-shared";
  * of the deep dive.
  *
  * Every record was resolved on Europe PMC and carries that record's title, author string, journal, year, DOI and
- * PubMed id. Every figure comes from the indexed abstract, read as raw text; nothing was added from the full text
- * or from memory, which is why each record says it is an abstract-only reading. Two papers (Castel 2020 and Cooney
+ * PubMed id. The two registry reports by Veldhuijzen van Zanten and Baugh and the Broniscer autopsy study were checked against the full text.
+ * Other records draw on the indexed abstracts where available. Two papers (Castel 2020 and Cooney
  * 2017) have no indexed abstract and carry no figures.
  */
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & { asOf?: string };
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, tags: ["dipg-evidence"], ...x });
 
 export const dipgFoundationPapers: PaperInput[] = [
@@ -80,7 +80,6 @@ export const dipgFoundationPapers: PaperInput[] = [
     caveats: [
       "The abstract states the survival difference in words and gives no medians, counts or follow-up.",
       "42 tumours from a retrospective collection; a group difference is not a prediction for one child.",
-      "Read from the indexed abstract only.",
     ],
     links: [doi("10.1007/s00401-012-0998-0", "Acta Neuropathologica 2012"), pubmed("22661320"), epmc("22661320")],
     cancers: [CX.dipg], targets: ["h3-3a", "tp53", "atrx", "pdgfra"], terms: ["h3k27m", "prognosis"], pathways: ["myc"] }),
@@ -505,45 +504,46 @@ export const dipgFoundationPapers: PaperInput[] = [
   p({ id: "paper-veldhuijzen-van-zanten-siope-dipg-network-registry-j-neurooncol-2017",
     name: "Development of the SIOPE DIPG network, registry and imaging repository: a collaborative effort to optimize research into a rare and lethal disease",
     aka: ["Veldhuijzen van Zanten 2017", "SIOPE DIPG Registry"],
-    tldr: "European researchers and parents built a shared registry of children with diffuse intrinsic pontine glioma. By April 2016 it held 694 patients, whose median survival was 11.0 months; a median means half lived longer, and 10 per cent were alive at two years.",
-    summary: "A description of the SIOPE DIPG Network, set up in 2011 within the Brain Tumour Group of the European Society for Paediatric Oncology, and of its web-based registry and imaging repository for diffuse intrinsic pontine glioma. The network brings together biologists, clinicians and parents as patient representatives. The authors write that 40 years of mostly single-centre, often non-randomised trials had brought no improvement in survival, and present international collaboration as the response.\n\nBy April 2016, clinical data and MRI scans of 694 patients had been entered. In that group the median progression-free survival was 6.0 months (95 per cent confidence interval 5.6 to 6.4) and the median overall survival was 11.0 months (10.5 to 11.5). At two and five years after diagnosis, 10 and 2 per cent of patients were alive.",
+    tldr: "The SIOPE registry collected records for 694 patients with pontine glioma from six countries. Among the 691 included in the overall survival analysis, median survival was 11 months from diagnosis. Half lived longer.",
+    summary: "Clinicians, researchers and parents set up the SIOPE DIPG Network in 2011 within the European Society for Paediatric Oncology. The registry criteria covered patients aged 0 to 21 at diagnosis with diffuse or focal pontine glioma. By April 2016, six countries had sent earlier records for 694 patients from three national registries, two hospitals and one trial. The median age was 7 years.\n\nThe researchers counted progression from diagnosis until symptoms appeared or worsened, or an MRI scan showed tumour growth. They measured overall survival from diagnosis to death. The median time from progression to death was 4 months. This is a separate measure from the time each patient was followed.\n\nTreatment records varied in completeness. Of 691 patients with radiation information, 650 received radiation. Of 689 with information on chemotherapy at diagnosis, 498 received it. The table gives details of the drugs and how they were given for 495 patients.",
     journal: "Journal of Neuro-Oncology", year: 2017, doi: "10.1007/s11060-016-2363-y", pmid: "28110411",
     authors: "Veldhuijzen van Zanten SEM, Baugh J, Chaney B, et al.", paperType: "observational", participants: 694,
     findings: [
       "The SIOPE DIPG Network was established in 2011 within the European Society for Paediatric Oncology Brain Tumour Group.",
-      "By April 2016, clinical data and MRI scans of 694 patients had been entered into the registry and imaging repository.",
-      "Among those 694 patients, median progression-free survival was 6.0 months (95 per cent confidence interval 5.6 to 6.4) and median overall survival was 11.0 months (10.5 to 11.5).",
-      "At two and five years after diagnosis, 10 and 2 per cent of patients were alive.",
+      "The registry held 694 records. Tumour material was available for genetic analysis for 94 patients, from 86 biopsies and 8 autopsies.",
+      "Median time to progression was 6.0 months among 684 patients (95 per cent confidence interval 5.6 to 6.4). Median overall survival was 11.0 months among 691 patients (95 per cent confidence interval 10.5 to 11.5).",
+      "The estimated shares alive at two and five years after diagnosis were 10 and 2 per cent respectively.",
     ],
-    whatItMeans: "The registry gives researchers a common, centrally checked record of hundreds of children, which no single hospital could collect. Its survival figures describe everyone entered: half lived longer than the median, and 2 per cent were alive at five years.",
+    whatItMeans: "The registry gives families a picture of what happened to a group of patients who received different treatments. It cannot predict one child’s course or tell us which treatment worked best.",
     caveats: [
       "Registry figures cover patients entered by participating centres and are not a count of every child diagnosed.",
-      "The abstract does not give the period over which the 694 patients were diagnosed or how they were treated.",
-      "Read from the indexed abstract only.",
+      "The authors give no median length of follow-up. The numbers in the survival analyses describe the groups at the start of follow-up.",
+      "SIOPE worked with the separate International DIPG Registry. These reports do not say whether any patients appeared in both, so their totals should not be added.",
+      "Table 2 lists 9 of 45 for the ACVR1 mutation and 45 of 54 without it. The different denominators leave the frequency uncertain.",
     ],
-    links: [doi("10.1007/s11060-016-2363-y", "Journal of Neuro-Oncology 2017"), pubmed("28110411"), epmc("28110411")],
+    links: [doi("10.1007/s11060-016-2363-y", "Journal of Neuro-Oncology 2017"), pubmed("28110411"), epmc("28110411"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378734/" }],
     cancers: [CX.dipg], terms: ["median-survival", "prognosis"], journals: ["journal-of-neuro-oncology"] }),
 
   p({ id: "paper-baugh-international-dipg-registry-infrastructure-j-neurooncol-2017",
     name: "The international diffuse intrinsic pontine glioma registry: an infrastructure to accelerate collaborative research for an orphan disease",
     aka: ["Baugh 2017", "International DIPG Registry", "IDIPGR"],
-    tldr: "The International DIPG Registry, launched in 2012 with funding from 29 family foundations, had enrolled 670 patients with diffuse intrinsic pontine glioma from 55 hospitals by December 2016, with scans, tissue and genetic data that researchers can apply to use.",
-    summary: "A description of the International DIPG Registry for diffuse intrinsic pontine glioma, launched in 2012 by investigators funded by the DIPG Collaborative, a philanthropic partnership among 29 private foundations. The registry links de-identified clinical, imaging, pathology and genomic repositories, collects data on standard forms, and has its scans and pathology reviewed centrally. Tissue, genomic data and cell cultures derived from autopsies it coordinates are available to investigators for studies approved by its Scientific Advisory Committee.\n\nFrom April 2012 to December 2016, 670 patients were enrolled from 55 participating institutions in the US, Canada, Australia and New Zealand. The radiology repository held 3,558 studies from 448 patients. The pathology repository held tissue on 81 patients, with another 98 samples available for submission. Fresh tumour tissue from seven autopsies had been sent to investigators to develop cell cultures, and the bioinformatics repository held sequencing data on 66 tumours. Nine projects by 13 principal investigators were under way.",
+    tldr: "By December 2016 the International DIPG Registry had enrolled 670 patients whose hospitals had diagnosed diffuse intrinsic pontine glioma. Specialists reviewed scans for 438 of them and thought 29 were unlikely to have this tumour.",
+    summary: "Investigators launched the International DIPG Registry in 2012 with support from the DIPG Collaborative, a partnership of 29 private foundations. Patients of any age with a local diagnosis of diffuse intrinsic pontine glioma could enrol. Families could refer themselves, and participating institutions could provide records of patients who had died.\n\nFrom April 2012 to December 2016, 55 institutions in the United States, Canada, Australia and New Zealand enrolled 670 patients. Their mean age at diagnosis was 7.4 years, ranging from under 0.1 to 26.8 years. The registry links clinical records, scans, pathology and genetic data while removing identifying information. It developed shared clinical forms with the separate SIOPE registry. Its Scientific Advisory Committee approved nine studies using registry resources. The abstract counts 13 lead investigators across these projects.\n\nSpecialists reviewed scans centrally for 438 patients. They classified 300 as typical of diffuse intrinsic pontine glioma, 109 as having some unusual features and 29 as unlikely to be this disease.",
     journal: "Journal of Neuro-Oncology", year: 2017, doi: "10.1007/s11060-017-2372-5", pmid: "28093680",
     authors: "Baugh J, Bartels U, Leach J, et al.", paperType: "observational", participants: 670,
     findings: [
       "From April 2012 to December 2016, 670 patients diagnosed with diffuse intrinsic pontine glioma were enrolled from 55 participating institutions in the US, Canada, Australia and New Zealand.",
-      "The radiology repository contained 3,558 studies from 448 patients.",
-      "The pathology repository contained tissue on 81 patients, with another 98 samples available for submission; fresh tissue from seven autopsies had been sent to investigators to develop primary cell cultures.",
-      "The bioinformatics repository contained next-generation sequencing data on 66 tumours, and nine projects by 13 principal investigators were under way.",
+      "Table 1 lists 541 patients under neuroimaging, 448 under diagnostic imaging and 3,558 imaging studies in total.",
+      "The repository held tissue from 81 patients. About 98 more specimens were promised. Staff coordinated 24 autopsy donations and sent tissue from seven patients to researchers to develop laboratory models.",
+      "Sequencing data were available for 66 patients. Table 1 lists 21 with whole exome sequencing, 29 with whole genome sequencing and 16 with targeted sequencing only.",
     ],
-    whatItMeans: "For a rare disease, a shared registry is how enough cases are gathered to answer a question. This paper describes what the registry holds and how researchers reach it; it reports no survival or treatment results.",
+    whatItMeans: "A shared registry lets researchers study a rare disease across many hospitals. The review of scans shows why a hospital diagnosis and a diagnosis confirmed by specialists can give different counts. This report gives no survival or treatment results.",
     caveats: [
-      "A description of infrastructure, not a study of outcomes.",
+      "The abstract attributes all 3,558 scans to 448 patients. Table 1 gives that patient count for diagnostic imaging and lists 541 under neuroimaging. The authors do not explain the difference.",
       "Enrolment is from participating institutions and is not a count of every child diagnosed.",
-      "Read from the indexed abstract only.",
+      "The report gives no median follow-up. Patients may also appear in other studies using registry data. The two founding reports do not establish whether the International and SIOPE registries shared any patients.",
     ],
-    links: [doi("10.1007/s11060-017-2372-5", "Journal of Neuro-Oncology 2017"), pubmed("28093680"), epmc("28093680")],
+    links: [doi("10.1007/s11060-017-2372-5", "Journal of Neuro-Oncology 2017"), pubmed("28093680"), epmc("28093680"), { label: "Full text", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6343830/" }],
     cancers: [CX.dipg], journals: ["journal-of-neuro-oncology"] }),
 
   p({ id: "paper-cooney-contemporary-survival-endpoints-idipgr-neuro-oncol-2017",
@@ -672,23 +672,23 @@ export const dipgFoundationPapers: PaperInput[] = [
     cancers: [CX.dipg], targets: ["h3-3a"], technologies: ["liquid-biopsy"], terms: ["ctdna", "h3k27m", "radiotherapy"],
     journals: ["clinical-cancer-research"] }),
 
-  p({ id: "paper-cantor-serial-h3k27m-cell-free-dna-onc201-neuro-oncol-2022",
+  p({ id: "paper-cantor-serial-h3k27m-cell-free-dna-onc201-neuro-oncol-2022", asOf: "2026-12-16",
     name: "Serial H3K27M cell-free tumor DNA (cf-tDNA) tracking predicts ONC201 treatment response and progression in diffuse midline glioma",
     aka: ["Cantor 2022"],
     tldr: "In children with diffuse midline glioma taking ONC201 (dordaviprone) in an early trial, repeated tests for tumour DNA in spinal fluid and blood tracked the disease: a falling level went with a longer time before the tumour grew, and a sharp rise came before growth in about half of cases.",
-    summary: "A study within a multi-site phase 1 trial of ONC201 (dordaviprone) for children with H3 K27M-mutant glioma, the tumour classified as diffuse midline glioma (NCT03416530). The 24 patients on Arm D had repeated lumbar punctures to measure cell-free tumour DNA in cerebrospinal fluid, and patients on all arms at the University of Michigan had repeated plasma samples. The fraction of DNA carrying the mutation was measured by digital droplet PCR and compared with the change in tumour area on MRI.\n\nChange in the mutant fraction over time correlated with prolonged progression-free survival in both cerebrospinal fluid and plasma. Patients without recurrence whose cerebrospinal fluid level fell had longer progression-free survival (p = 0.0042); a fall in plasma showed a similar trend that did not reach significance (p = 0.085). A rise of at least 25 per cent preceded tumour progression in 8 of 16 cases (50 per cent) in plasma and 5 of 11 (45.4 per cent) in cerebrospinal fluid. In individual cases, an early reduction predicted clinical response lasting more than a year, and the level did not rise in cases later judged to be pseudo-progression, where a scan looks worse without true tumour growth.",
+    summary: "A study within a multi-site phase 1 trial of ONC201 (dordaviprone) for children with H3 K27M-mutant glioma, the tumour classified as diffuse midline glioma (NCT03416530). The 24 patients on Arm D had repeated lumbar punctures to measure cell-free tumour DNA in cerebrospinal fluid, and patients on all arms at the University of Michigan had repeated plasma samples. The fraction of DNA carrying the mutation was measured by digital droplet PCR and compared with the change in tumour area on MRI.\n\nChange in the mutant fraction over time correlated with prolonged progression-free survival in both cerebrospinal fluid and plasma. Patients without recurrence whose cerebrospinal fluid level fell had longer progression-free survival (P = 0.0042). The trend for a fall in plasma did not reach statistical significance (P = 0.06 in the Results for Figure 3D, P = 0.085 in the abstract). A rise of at least 25 per cent preceded tumour progression in 8 of 16 cases (50 per cent) in plasma and 5 of 11 (45.4 per cent) in cerebrospinal fluid. In individual cases, an early reduction predicted clinical response lasting more than a year, and the level did not rise in cases later judged to be pseudo-progression, where a scan looks worse without true tumour growth.",
     journal: "Neuro-Oncology", year: 2022, doi: "10.1093/neuonc/noac030", pmid: "35137228",
     authors: "Cantor E, Wierzbicki K, Tarapore RS, et al.", paperType: "translational", participants: 24,
     findings: [
       "Change in H3.3 K27M variant allele fraction over time correlated with prolonged progression-free survival in both cerebrospinal fluid and plasma samples.",
-      "Non-recurrent patients with a decrease in cerebrospinal fluid variant allele fraction had longer progression-free survival (p = 0.0042); a decrease in plasma showed a similar trend (p = 0.085).",
+      "Non-recurrent patients with a decrease in cerebrospinal fluid variant allele fraction had longer progression-free survival (P = 0.0042). For the plasma comparison, the Results give P = 0.06 (Figure 3D) and the abstract gives P = 0.085.",
       "Increases of at least 25 per cent in variant allele fraction preceded tumour progression in 8 of 16 cases (50 per cent) in plasma and 5 of 11 cases (45.4 per cent) in cerebrospinal fluid.",
       "In individual cases, early reduction predicted long-term clinical response (more than one year) to ONC201, and the fraction did not increase in cases of later-defined pseudo-progression.",
     ],
     whatItMeans: "Repeated fluid tests may add to scans in following this tumour during treatment, including in telling true growth from a misleading scan. The authors present this as feasibility and potential usefulness; a rise came before progression in only about half of cases.",
     caveats: [
       "Small numbers from an early-phase, uncontrolled trial; several results are described for individual cases.",
-      "The plasma result was a trend that did not reach statistical significance.",
+      "Neither reported P value for a fall in plasma reached statistical significance.",
       "The abstract gives 24 patients for the cerebrospinal fluid arm and no count for the plasma group.",
     ],
     links: [doi("10.1093/neuonc/noac030", "Neuro-Oncology 2022"), pubmed("35137228"), epmc("35137228")],
@@ -699,24 +699,30 @@ export const dipgFoundationPapers: PaperInput[] = [
   p({ id: "paper-broniscer-tissue-collection-autopsy-dipg-cancer-2010",
     name: "Prospective collection of tissue samples at autopsy in children with diffuse intrinsic pontine glioma",
     aka: ["Broniscer 2010"],
-    tldr: "A study across 29 US centres showed that tumour tissue donated at autopsy by children with diffuse intrinsic pontine glioma was good enough for genetic research: usable DNA came from every sample. At the coordinating hospital about 40 per cent of parents consented.",
-    summary: "A prospective, multicentre study of whether tissue can be collected at autopsy from children with diffuse intrinsic pontine glioma and whether it is suitable for molecular analysis. Tumour tissue was collected at diagnosis where a biopsy was clinically indicated, or at autopsy, together with normal brain tissue at autopsy. The integrity of DNA and RNA was evaluated in all samples. Feasibility was assessed for patients treated at a single coordinating institution over 43 months.\n\nTumour samples were collected at diagnosis in 3 cases and at autopsy in 38, at 29 centres across the United States; in 2 cases samples came from both. The median interval from death to autopsy was 7.7 hours. DNA and RNA with minimal or partial degradation, suitable for genome-wide analysis, were obtained from 100 per cent and 63 per cent of tumour samples respectively. At the coordinating institution approximately 40 per cent of parents consented to autopsy and 40 per cent declined. Twelve autopsies were performed on patients who had not been treated at the coordinating centre.",
+    tldr: "Across 29 US centres, tumour tissue donated at autopsy by families of children with diffuse intrinsic pontine glioma yielded DNA suitable for genetic research in every case. At the coordinating hospital, 21 of 53 families agreed to an autopsy, 21 declined and 11 were never asked.",
+    summary: "The researchers asked whether families and hospitals could arrange tissue donation after a child died and whether the tissue could be used for research. They collected tumour tissue from 38 children at autopsy. Three children had tissue collected at diagnosis, two of whom also had tissue collected at autopsy. The researchers assessed tissue quality using only the autopsy samples.\n\nThe median time from death to autopsy was 7.7 hours. All tumour samples yielded DNA suitable for the genetic analysis. RNA, which helps researchers study which genes are active, was suitable in 63 per cent of tumour samples and 79 per cent of the available normal brain samples.\n\nThe researchers also reviewed all 53 deaths after disease progression at the coordinating hospital over 43 months. They counted families who were never asked separately from those who declined. During that period, 12 other children whose families donated tissue had received treatment elsewhere.",
     journal: "Cancer", year: 2010, doi: "10.1002/cncr.25405", pmid: "20589749",
-    authors: "Broniscer A, Baker JN, Baker SJ, Chi SN, Geyer JR, Morris EB, Gajjar A", paperType: "observational",
+    authors: "Broniscer A, Baker JN, Baker SJ, Chi SN, Geyer JR, Morris EB, Gajjar A", paperType: "observational", studyRole: "primary-report",
+    cohorts: [
+      { name: "Tissue at diagnosis", role: "study-cohort", n: 3, unit: "patients", description: "Two children also contributed tissue at autopsy." },
+      { name: "Tumour tissue at autopsy", role: "study-cohort", n: 38, unit: "specimens", subgroups: [{ label: "Before study activation", n: 5 }, { label: "During the study", n: 33 }] },
+      { name: "Normal brain tissue available at autopsy", role: "study-cohort", n: 33, unit: "specimens", description: "Normal tissue available from a subset of the autopsies." },
+      { name: "Autopsies during the study", role: "study-cohort", n: 33, unit: "patients", period: "June 2006 to January 2010", subgroups: [{ label: "Treated at the coordinating hospital", n: 21 }, { label: "Treated elsewhere", n: 12 }] },
+      { name: "Deaths after progression at the coordinating hospital", role: "study-cohort", n: 53, unit: "patients", subgroups: [{ label: "Brain-only autopsy performed", n: 21 }, { label: "Parents declined", n: 21 }, { label: "Permission not sought", n: 11 }] },
+    ],
     findings: [
-      "Tumour samples were collected at diagnosis (3) or at autopsy (38) at 29 centres across the United States; in 2 cases samples were obtained at both.",
-      "The median interval from death to autopsy was 7.7 hours.",
-      "DNA and RNA with minimal or partial degradation, suitable for genome-wide analysis, were obtained from 100 per cent and 63 per cent of tumour samples respectively.",
-      "At the coordinating institution approximately 40 per cent of parents consented to autopsy and 40 per cent declined.",
-      "12 autopsies were performed on patients who did not receive therapy at the coordinating centre.",
+      "Of the 38 autopsies, 5 took place before the study opened and 33 during the study. Normal brain tissue was available from 33 autopsies.",
+      "DNA showed minimal degradation in 33 of 38 tumour samples. All yielded usable DNA, including those with partial degradation.",
+      "Of the 38 tumour samples, 13 had RNA with minimal degradation and 11 had partly degraded RNA that the researchers judged usable for studying gene activity.",
+      "RNA showed minimal degradation in 70 per cent of autopsies within five hours of death and 21 per cent of those later. The researchers also recovered high-quality RNA more than 17 hours after death.",
+      "At the coordinating hospital, 21 of 53 families agreed to autopsy and 21 declined. In the other 11 cases, the doctor chose not to ask in 6, the team had lost contact during follow-up in 2 and could not reach the parents in 3.",
     ],
-    whatItMeans: "Much of what is known about this tumour's biology comes from tissue that families chose to donate after their child's death. This study showed that such donation can be organised across many hospitals and yields material that research can use.",
+    whatItMeans: "The study showed that families who wished to donate tissue could do so across many hospitals. The range of times at which useful samples were collected means the study cannot give families a fixed deadline.",
     caveats: [
-      "The consent figures are approximate and come from one institution.",
-      "The abstract does not account for the remaining parents beyond those who consented or declined.",
-      "Read from the indexed abstract only.",
+      "The consent figures come from one hospital. The denominator includes families who were never asked. The researchers did not ask why families declined.",
+      "The paper gives no group sizes for the comparison at five hours. The statistical test assessed the association with time to autopsy.",
     ],
-    links: [doi("10.1002/cncr.25405", "Cancer 2010"), pubmed("20589749"), epmc("20589749")],
+    links: [doi("10.1002/cncr.25405", "Cancer 2010"), pubmed("20589749"), epmc("20589749"), { label: "Full text at PubMed Central", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989604/" }],
     cancers: [CX.dipg], journals: ["cancer-wiley"] }),
 
   p({ id: "paper-angelini-post-mortem-examinations-dipg-j-neurooncol-2011",
@@ -780,7 +786,6 @@ export const dipgFoundationPapers: PaperInput[] = [
     caveats: [
       "Most samples came from autopsy, so the pattern of spread describes the end of the illness and not the time of diagnosis.",
       "The suggestion about radiotherapy fields is an inference from pathology, not a test of wider radiotherapy.",
-      "Read from the indexed abstract only.",
     ],
     links: [doi("10.1007/s00401-014-1319-6", "Acta Neuropathologica 2014"), pubmed("25047029"), epmc("25047029")],
     cancers: [CX.dipg], targets: ["h3-3a", "acvr1", "pik3ca", "pdgfra"], terms: ["h3k27m", "radiotherapy"] }),

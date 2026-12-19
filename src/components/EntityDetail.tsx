@@ -15,7 +15,7 @@ import { interventionQuery } from "@/lib/ctgov";
 import { CitationChip, CitationChipDefs } from "./CitationChip";
 import { OrganSchematic } from "./OrganSchematic";
 import { cancerTabs } from "./CancerRecord";
-import { NEIGHBOUR_CAP, forwardedAnchors } from "@/lib/record-sections";
+import { NEIGHBOUR_CAP, forwardedAnchors, planFor } from "@/lib/record-sections";
 import { Neighbours, productGroups } from "./Neighbours";
 import { PathwayDiagram } from "./PathwayDiagram";
 import { rankInstitutions } from "@/lib/ranking";
@@ -120,6 +120,7 @@ import { portfolioOf, STAGE_LABEL, stageOf, ycBatchLabel } from "@/lib/startups"
 import { BiomarkerDetail, ReadoutStrip, ReadoutsForDrug, ReadoutsForTerm } from "./BiomarkerDetail";
 import { companyProducts, connectedGroups, protocolsFor, technologyProducts, type MemberItem } from "@/lib/members";
 import { ProtocolBestInClass, ProtocolEvidence, ProtocolList, ProtocolOverview } from "./ProtocolDetail";
+import { hasReasoningStanding, ReasoningStandingSection } from "./ReasoningStandingSection";
 
 const STRUCTURES = structureIndex as Record<string, StructureEntry[]>;
 
@@ -179,7 +180,12 @@ export function EntityDetail({ e }: { e: Entity }) {
   const openMedical = (e.kind === "section" || e.kind === "technology") ? <OpenMedicalPanel id={e.id} kind={e.kind} limit={e.kind === "section" ? 12 : undefined} /> : null;
   const openSource = (e.kind === "technology" || e.kind === "collection" || e.kind === "institution" || e.kind === "company") ? <OpenSourcePanel id={e.id} name={e.name} kind={e.kind} /> : null;
   const software = (e.kind === "technology" || e.kind === "company" || e.kind === "institution" || e.kind === "cancer") ? <SoftwarePanel id={e.id} name={e.name} kind={e.kind} /> : null;
-  const afterTabs = (openSource || openMedical || software) ? <>{openSource}{software}{openMedical}</> : null;
+  // What the argument graph holds about a trial, medicine or cancer it models: a server-rendered section under the
+  // record's own sections, and nothing at all on the records it does not model (src/lib/reasoning/entity-views.ts).
+  // A cancer whose Trials and papers section has its own page gets the summary here and the whole section on that page
+  // (CancerRecord.tsx, case "evidence"); every other record keeps the whole section on its own page.
+  const standing = hasReasoningStanding(e) ? <ReasoningStandingSection e={e} mode={e.kind === "cancer" && planFor(e, "evidence").placement === "page" ? "summary" : "full"} /> : null;
+  const afterTabs = (standing || openSource || openMedical || software) ? <>{standing}{openSource}{software}{openMedical}</> : null;
 
   return (
     <>
@@ -555,7 +561,7 @@ function kindTabs(e: Entity): Tab[] {
         </div>),
       ];
     case "paper": {
-      const typeLabel: Record<string, string> = { rct: "Randomised controlled trial", "meta-analysis": "Meta-analysis", observational: "Observational study", "real-world": "Real-world evidence", basic: "Basic science", translational: "Translational study", review: "Review", guideline: "Guideline", methods: "Methods" };
+      const typeLabel: Record<string, string> = { rct: "Randomised controlled trial", "nonrandomized-trial": "Non-randomised clinical trial", "meta-analysis": "Meta-analysis", observational: "Observational study", "real-world": "Real-world evidence", basic: "Basic science", translational: "Translational study", review: "Review", guideline: "Guideline", methods: "Methods" };
       return [
         overview(<div className="grid *:min-w-0 gap-6 mt-8">
           <div className="flex flex-wrap gap-2 items-center text-sm">

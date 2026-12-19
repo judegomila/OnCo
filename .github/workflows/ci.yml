@@ -24,13 +24,20 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate
+      # Node 22 defaults to a 4 GiB heap here. TypeScript loading the full corpus
+      # has peaked above 8 GiB on the project runner.
       - run: npm run typecheck
+        env:
+          NODE_OPTIONS: --max-old-space-size=10240
       - run: npm run lint
       # Match the release gates: the first page render initializes the whole graph on the runner.
       # Bound graph-heavy workers to the runner's memory; preserve every page-size assertion.
       # Use the existing ship-chain wall-clock allowance.
       - run: npx vitest run --maxWorkers=2 --testTimeout=600000 --hookTimeout=600000
         env:
+          # CI workers have aborted at 4 GiB while loading the graph, before the
+          # scorers can run. Split 12 GiB across the two forks on the same runner.
+          NODE_OPTIONS: --max-old-space-size=6144
           SLOW_TEST_MS: 600000
       # Freshness gate: fails when critical stale records (approved products over 90 days, open trials
       # over 120, cancer pages over 180, past calendar events over 30) exceed FRESHNESS_LIMIT. See /freshness/.
@@ -38,6 +45,12 @@ jobs:
         run: npx tsx scripts/freshness.ts --check
         env:
           FRESHNESS_LIMIT: 25
+      - uses: ./.github/actions/eval-receipts
+        if: always()
+        continue-on-error: true
+        with:
+          site: ${{ vars.ONCO_EVAL_SITE }}
+          token: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.ONCO_EVAL_TOKEN || '' }}
 
   # A full export took 17m43s and tests took over 11 minutes: running both serially
   # exceeded the 30-minute job window. Keep the limits and run independent work in parallel.
@@ -52,6 +65,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        # Next runs the same TypeScript project again during the static export.
+        env:
+          NODE_OPTIONS: --max-old-space-size=10240
+      - uses: ./.github/actions/eval-receipts
+        if: always()
+        continue-on-error: true
+        with:
+          site: ${{ vars.ONCO_EVAL_SITE }}
+          token: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.ONCO_EVAL_TOKEN || '' }}
 
   # Preserve the existing required status, including when either dependency fails or is cancelled.
   check:

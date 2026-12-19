@@ -5,7 +5,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
  * read raw on 16 November 2026: MACPAC's fact sheet "Medicaid and CHIP in Guam" (February 2021, PDF text), the Guam
  * Cancer Registry's fiscal year 2023 annual report (PDF text), and the Guam Comprehensive Cancer Control Plan 2018-2022
  * (PDF text, June 2017). DOIs were resolved through Europe PMC and the figures in `findings` are taken from the indexed
- * abstracts.
+ * abstracts. The tobacco tax report was subsequently checked against its full text.
  *
  * The Department's own programme pages redirected to its home page when the record was written, so it is written
  * from what those three documents say about it. On the second check on 16 November 2026 its pages for the
@@ -19,7 +19,7 @@ import type { EntityInput, InstitutionInput, PaperInput } from "@/lib/schema";
 const asOf = "2026-11-16";
 type I = Omit<InstitutionInput, "kind" | "asOf">;
 const i = (x: I): InstitutionInput => ({ kind: "institution", asOf, ...x });
-type P = Omit<PaperInput, "kind" | "asOf">;
+type P = Omit<PaperInput, "kind" | "asOf"> & Partial<Pick<PaperInput, "asOf">>;
 const p = (x: P): PaperInput => ({ kind: "paper", asOf, ...x });
 const doi = (id: string, label: string) => ({ label, url: `https://doi.org/${id}` });
 const pubmed = (pmid: string) => ({ label: "PubMed", url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
@@ -64,28 +64,34 @@ const papers: PaperInput[] = [
 
   p({ id: "paper-david-tobacco-tax-guam-cancer-registry-jcpo-2017", name: "Tobacco tax revenues to fund the Guam Cancer Registry",
     journal: "Journal of Cancer Policy", year: 2017, doi: "10.1016/j.jcpo.2017.03.006", pmid: "29130031", authors: "David AM, Haddock RL, Bordallo R, Dirige JT, Mery L.", paperType: "observational",
-    tldr: "Guam raised its tobacco taxes and earmarked a percentage of the revenue for its cancer registry, giving the registry a reliable funding stream while youth tobacco consumption fell.",
-    summary: "Published as \"The use of tobacco tax revenues to fund the Guam Cancer Registry: A double win for cancer control\". The authors describe Guam, which they call an unincorporated Territory of the United States of America in the Western Pacific, enacting a bill that raised tobacco taxes and earmarked a percentage of the revenue for its cancer registry.",
+    asOf: "2026-12-13",
+    tldr: "Guam set aside 1% of tobacco tax revenue for its cancer registry. The money helped pay for staff and training when grant support was ending.",
+    summary: "Guam passed a law in 2010 raising the tax on cigarettes by $2 per pack. The law took effect in 2011. The authors report that the cancer registry received about $139,000 a year on average from then to the time of their report. The amount set aside for the 2016 fiscal year was $203,097.\n\nThe registry collected reports from hospitals and also actively sought out cancer cases. It provided data on cancer diagnoses and deaths, and its staff helped train registry teams on other Pacific islands.",
     findings: [
-      "The earmark provided a reliable funding stream for the registry, allowing continued staffing and capacity building.",
-      "Youth tobacco consumption decreased following the tax increase.",
+      "The law allocated 1% of tobacco tax revenue to the registry, 15% to a cancer care fund and 72% to the Healthy Futures Fund.",
+      "Annual surveys showed that smoking declined after the increase, particularly among young people.",
     ],
-    whatItMeans: "Linking tobacco tax to registry funding lowers a cause of cancer and pays for counting cancer at the same time; the authors call it a feasible strategy with a double benefit.",
-    caveats: ["A description of one territory's policy, not a controlled study.", "The abstract gives no figures for the size of the change in youth tobacco use."],
+    whatItMeans: "Guam used a dedicated share of tax revenue to keep counting cancer cases as a research grant was ending.",
+    caveats: ["The report describes one territory without a comparison group. It gives no survey sample sizes or figures for the decline in smoking and cannot isolate the effect of the tax increase.", "The amount set aside for the 2016 fiscal year came from a personal communication. The report does not say how much of it was spent."],
     institutions: ["guam-cancer-registry", "guam-dphss"], cancers: ["lung-cancer"], related: ["cancer-registries-surveillance"],
-    links: [doi("10.1016/j.jcpo.2017.03.006", "J Cancer Policy 2017"), pubmed("29130031")] }),
+    links: [doi("10.1016/j.jcpo.2017.03.006", "J Cancer Policy 2017"), pubmed("29130031"),
+      { label: "Full report", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5679000/" }] }),
 
   p({ id: "paper-badowski-early-onset-colorectal-guam-pmedr-2024", name: "Early-onset colorectal cancer incidence, screening and risk factors across Guam's ethnic groups",
     journal: "Preventive Medicine Reports", year: 2024, doi: "10.1016/j.pmedr.2024.102774", pmid: "38883927", authors: "Badowski G, Teria R, Nagata M, Legaspi J, Dulana LJB, Bordallo R, Hernandez BY.", paperType: "observational",
-    tldr: "Using Guam Cancer Registry data for 1998 to 2020, the authors found colorectal cancer incidence roughly doubling between the 35 to 39 and 40 to 44 age groups and again by 45 to 49, with CHamorus affected at younger ages than Filipinos.",
+    tldr: "Using Guam Cancer Registry data for 1998 to 2020, the authors found colorectal cancer incidence roughly doubling between the 35 to 39 and 40 to 44 age groups and again by 45 to 49.",
     summary: "Published as \"Ethnic disparities in early-onset colorectal cancer incidence, screening rates and risk factors prevalence in Guam\". The study used the Guam Cancer Registry (1998 to 2020) and the Guam Behavioral Risk Factor Surveillance System (2018 to 2019), and describes colorectal cancer as one of the four most common cancers and the third leading cause of cancer death in Guam.",
     findings: [
       "The steepest increases in incidence were between ages 35 to 39 and 40 to 44 (incidence rate ratio 2.01, 95% CI 1.14 to 3.53) and between 40 to 44 and 45 to 49 (1.99, 1.34 to 2.97).",
-      "CHamorus showed rate increases at younger ages than Filipinos.",
       "Screening prevalence and risk factors varied considerably among ethnic groups.",
     ],
     whatItMeans: "The authors say the findings support starting colorectal screening at 45 and efforts to raise screening in Guam.",
-    caveats: ["One territory's registry; the abstract gives no case counts for the age and ethnic groups compared.", "Screening and risk factor data are self-reported survey answers."],
+    caveats: [
+      "One territory's registry with small numbers: 453 cases at ages 35 to 64 over 1998 to 2020, of which 40.8% had no recorded stage (the discussion prints 42.4%).",
+      "The paper does not test whether the rise with age differs between CHamorus and Filipinos.",
+      "The abstract speaks of elevated rates under 50 in the Guam population. In the three age bands under 50, Guam's rates were lower than the US comparison registries' and no difference was statistically significant.",
+      "Screening and risk factor data are self-reported survey answers. The stool test percentages by health insurance in Table 3 cannot be reconciled with the overall figure, and the text's lowest groups by education and income do not match the table.",
+    ],
     institutions: ["guam-cancer-registry"], cancers: ["colorectal"],
     links: [doi("10.1016/j.pmedr.2024.102774", "Prev Med Rep 2024"), pubmed("38883927")] }),
 
@@ -94,13 +100,16 @@ const papers: PaperInput[] = [
     tldr: "In a telephone survey of 152 adults in Guam, about half had heard the term clinical trial, and 73.7% said they would take part in one if they had cancer.",
     summary: "Published as \"Knowledge and Attitudes of Guam Residents towards Cancer Clinical Trial Participation\". A telephone survey of Guam residents aged 18 and over was carried out before cancer clinical trials were implemented on the island; 47.0% of the 152 participants were CHamoru.",
     findings: [
-      "53% had heard the term clinical trial; 73.7% would take part in a trial if they had cancer.",
-      "59.9% believed they would receive good quality treatment from a trial offered in Guam.",
+      "58.6% (89 of 152) had heard the term clinical trial in Table 2 and the results text (the abstract prints 53%); 73.7% (112 of 152) would take part in a trial if they had cancer.",
+      "59.9% (91 of 152) believed they would receive good quality treatment from a trial offered in Guam.",
       "CHamoru respondents were more likely than White respondents to associate out-of-pocket expenses with trial participation (adjusted odds ratio 5.34, 95% CI 1.68 to 17.00).",
-      "65.0% did not believe trial participants were 'guinea pigs'.",
+      "65.1% (99 of 152) in Table 2 did not believe trial participants were 'guinea pigs' (the abstract prints 65.0%).",
     ],
     whatItMeans: "Knowledge of trials was limited but attitudes were mostly positive. The authors say future trials in Guam will benefit from identifying potential barriers to recruitment; in the survey, CHamoru respondents were more likely than White respondents to expect out-of-pocket costs.",
-    caveats: ["152 respondents reached by telephone.", "Stated intentions, not actual enrolment."],
+    caveats: [
+      "152 respondents reached by telephone (11.4% response rate) using an unvalidated survey; stated intentions, not actual enrolment.",
+      "The paper disagrees with itself in places: the abstract prints 53% for having heard the term clinical trial against 58.6% in the results and Table 2; Knowledge 4 cost-coverage regression direction contradicts itself between the results sentences and discussion; Table 3 misprints the higher income row as at or below $50,000, reports an adjusted odds ratio of 3.20 for college graduates on Attitude 22 where the text cites 3.42 (the some-college row), and leaves non-significant estimates blank; and Table 2 Attitude 28 counts (129 and 12) sum to 141 rather than 152.",
+    ],
     institutions: ["fhp-health-center-guam", "hawaii-cancer-center"], cancers: [],
     links: [doi("10.3390/ijerph192315917", "Int J Environ Res Public Health 2022"), pubmed("36497991")] }),
 ];

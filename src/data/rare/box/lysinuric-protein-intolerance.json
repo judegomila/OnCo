@@ -262,6 +262,17 @@
    ],
    "part": "Immune system",
    "name": "Immune dysregulation"
+  },
+  {
+   "text": "The lungs can be affected by alveolar proteinosis, which is a frequent and severe complication.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "As expected, early pulmonary involvement with alveolar proteinosis is frequent and severe, being associated with an increased risk of death."
+    }
+   ],
+   "part": "Lungs",
+   "name": "Pulmonary alveolar proteinosis"
   }
  ],
  "checks": [

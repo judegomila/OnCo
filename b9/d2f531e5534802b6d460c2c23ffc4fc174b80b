@@ -1,0 +1,9 @@
+scripts/rare/pipeline.ts
+  ai_agent 111,220-222,225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "b9d2f531e5534802b6d460c2c23ffc4fc174b80b",
+  "prompts": {}
+}

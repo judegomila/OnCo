@@ -1,0 +1,798 @@
+{
+ "orpha": "15",
+ "slug": "achondroplasia",
+ "name": "Achondroplasia",
+ "synonyms": [],
+ "generated": "2026-12-19",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S2": {
+   "label": "Savarirayan 2022: International Consensus Statement on the diagnosis, multidisciplinary management and lifelong care of individuals with achondroplasia",
+   "url": "https://doi.org/10.1038/s41574-021-00595-x",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Ireland 2014: Optimal management of complications associated with achondroplasia",
+   "url": "https://doi.org/10.2147/tacg.s51485",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Tenconi 2017: Sleep-disordered breathing and its management in children with achondroplasia",
+   "url": "https://doi.org/10.1002/ajmg.a.38130",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Cormier-Daire 2021: The first European consensus on principles of management for achondroplasia",
+   "url": "https://doi.org/10.1186/s13023-021-01971-6",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Kubota 2020: Clinical Practice Guidelines for Achondroplasia",
+   "url": "https://doi.org/10.1297/cpe.29.25",
+   "kind": "guideline"
+  },
+  "S14": {
+   "label": "Hoover-Fong 2020: Health Supervision for People With Achondroplasia",
+   "url": "https://doi.org/10.1542/peds.2020-1010",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Unger 2017: Current Care and Investigational Therapies in Achondroplasia",
+   "url": "https://doi.org/10.1007/s11914-017-0347-2",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Miccoli 2016: Height Outcome of Recombinant Human Growth Hormone Treatment in Achondroplasia Children: A Meta-Analysis",
+   "url": "https://doi.org/10.1159/000446958",
+   "kind": "review"
+  },
+  "S20": {
+   "label": "Savarirayan 2020: Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial",
+   "url": "https://doi.org/10.1016/s0140-6736(20)31541-5",
+   "kind": "study"
+  },
+  "S29": {
+   "label": "Ireland 2012: Development in children with achondroplasia: a prospective clinical cohort study",
+   "url": "https://doi.org/10.1111/j.1469-8749.2012.04234.x",
+   "kind": "study"
+  },
+  "S49": {
+   "label": "FDA label: VOXZOGO",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27",
+   "kind": "label"
+  },
+  "S50": {
+   "label": "FDA label: Yuviwel",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Achondroplasia is the most common form of short-limbed dwarfism, caused by a change in the FGFR3 gene. It leads to short arms and legs, a large head, and a flattened midface. Most people have normal intelligence, but they need lifelong care for complications such as sleep apnoea, ear infections, and spinal problems.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Achondroplasia, the most common skeletal dysplasia, is characterized by a variety of medical, functional and psychosocial challenges across the lifespan. The condition is caused by a common, recurring, gain-of-function mutation in FGFR3, the gene that encodes fibroblast growth factor receptor 3."
+   },
+   {
+    "src": "S14",
+    "quote": "Achondroplasia is the most common short-stature skeletal dysplasia, additionally marked by rhizomelia, macrocephaly, midface hypoplasia, and normal cognition."
+   },
+   {
+    "src": "S6",
+    "quote": "Overall, people with achondroplasia have a normal, or near normal life expectancy"
+   },
+   {
+    "src": "S6",
+    "quote": "Achondroplasia is a lifelong condition requiring lifelong management by an experienced MDT, led by physicians/clinicians experienced in achondroplasia management."
+   },
+   {
+    "src": "S14",
+    "quote": "Potential medical complications associated with achondroplasia include lower extremity long bone bowing, middle-ear dysfunction, obstructive sleep apnea, and, more rarely, cervicomedullary compression, hydrocephalus, thoracolumbar kyphosis, and central sleep apnea."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Achondroplasia is the most common form of nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide. It is caused by a recurrent gain-of-function mutation in the FGFR3 gene, which impairs endochondral ossification, the process by which cartilage turns into bone. This results in disproportionate short stature, with the arms and legs being shorter than the trunk, a large head, and a flattened midface. The condition is inherited in an autosomal dominant pattern, although approximately 80% of cases arise from a new mutation in a child born to parents without the condition.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Achondroplasia is the most common form of nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide., It is caused by a mutation in the gene that codes for fibroblast growth factor receptor 3 ( FGFR3 ) and is transmitted as an autosomal dominant trait."
+    },
+    {
+     "src": "S2",
+     "quote": "The condition is caused by a common, recurring, gain-of-function mutation in FGFR3, the gene that encodes fibroblast growth factor receptor 3. This mutation leads to impaired endochondral ossification of the human skeleton."
+    },
+    {
+     "src": "S15",
+     "quote": "it follows an autosomal dominant inheritance; though in 80% of the cases, it is a de novo mutation"
+    },
+    {
+     "src": "S3",
+     "quote": "The defining characteristics of achondroplasia are short stature with disproportionately shorter proximal limb bones, narrow trunk, and macrocephaly."
+    },
+    {
+     "src": "S3",
+     "quote": "There is contraction at the base of the skull with a prominent forehead and flattened midface region and short, broad hands with a trident appearance of the fingers."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Most common nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Achondroplasia is the most common form of nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide."
+    }
+   ],
+   "value": "250,000"
+  },
+  {
+   "text": "Estimated number of people affected worldwide",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Achondroplasia is the most common form of nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide."
+    }
+   ],
+   "value": "250,000"
+  },
+  {
+   "text": "Approximate proportion of cases caused by a new mutation",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "It follows an autosomal dominant inheritance; though in 80% of the cases, it is a de novo mutation"
+    }
+   ],
+   "value": "80%"
+  },
+  {
+   "text": "Proportion of affected individuals not identified at birth",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "While the clinical and radiological features of achondroplasia are recognisable, approximately 20% of affected individuals are not identified at birth"
+    }
+   ],
+   "value": "20%"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Breathing difficulties, especially during sleep, can be a sign of spinal cord compression at the base of the skull (foramen magnum stenosis), which can be life-threatening in infants.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Significant compression at the foramen magnum can lead to severe neurological complications, including sleep apnea, disordered respiration, myelopathy, hydrocephalus, and sudden infant death."
+    }
+   ],
+   "sign": "Breathing difficulties, especially during sleep"
+  },
+  {
+   "text": "Symptoms such as weakness in the limbs, or difficulty with bladder control can indicate spinal cord compression and require evaluation.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The symptoms of spinal canal stenosis include pain in the extremities, numbness, muscle weakness, motor impairment, intermittent claudication, bladder, and rectal disorders."
+    },
+    {
+     "src": "S7",
+     "quote": "Spinal decompression is recommended for managing the spinal canal stenosis associated with neurological symptoms."
+    }
+   ],
+   "sign": "Weakness in the limbs, or difficulty with bladder control"
+  }
+ ],
+ "how": [
+  {
+   "text": "A change (mutation) in the FGFR3 gene causes the protein it makes to be constantly active.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "ACH is caused by mutations of the FGFR3 gene, leading to constantly activated FGFR3 and activation of its downstream intracellular signaling pathway."
+    }
+   ]
+  },
+  {
+   "text": "This constant activity interferes with the normal process of cartilage turning into bone (endochondral ossification).",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "This results in the suppression of chondrocyte differentiation and proliferation, which in turn impairs endochondral ossification and causes short-limb short stature."
+    }
+   ]
+  },
+  {
+   "text": "As a result, the long bones of the arms and legs do not grow as much as they should, leading to disproportionate short stature.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "This results in the suppression of chondrocyte differentiation and proliferation, which in turn impairs endochondral ossification and causes short-limb short stature."
+    }
+   ]
+  },
+  {
+   "text": "The bones of the skull and spine are also affected, which can lead to a large head, a flattened midface, and a narrowing of the spaces where the spinal cord passes.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The majority of the bones that make up the vertebral bodies and the base of the skull are formed by means of endochondral ossification; thus, the ossification of the aforementioned bones is impaired, resulting in foramen magnum stenosis, ventricular enlargement, and hydrocephalus due to poor circulation of cerebrospinal fluid, and spinal canal stenosis."
+    },
+    {
+     "src": "S3",
+     "quote": "There is contraction at the base of the skull with a prominent forehead and flattened midface region and short, broad hands with a trident appearance of the fingers."
+    },
+    {
+     "src": "S3",
+     "quote": "The head of the infant with achondroplasia is larger than in other infants"
+    }
+   ]
+  },
+  {
+   "text": "These anatomical changes can cause a range of complications, including breathing problems, ear infections, and spinal issues, which vary in severity and can appear at different ages.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Potential medical complications associated with achondroplasia include lower extremity long bone bowing, middle-ear dysfunction, obstructive sleep apnea, and, more rarely, cervicomedullary compression, hydrocephalus, thoracolumbar kyphosis, and central sleep apnea."
+    },
+    {
+     "src": "S3",
+     "quote": "Disproportionate growth between endochondral bone and the underlying organs leads to a number of orthopedic, neurological, respiratory, ear, nose, and throat (ENT), and dental issues for individuals with achondroplasia."
+    },
+    {
+     "src": "S6",
+     "quote": "The complications of achondroplasia range throughout the life stages, with different considerations for management during infancy, childhood, adolescence and adulthood"
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Early childhood (2-5 years): Children may develop recurrent ear infections, which can lead to hearing loss and speech delays. Obstructive sleep apnoea is common. Thoracolumbar kyphosis (curvature of the spine) may be present but often improves as the child starts to walk. Leg bowing (genu varum) may become more noticeable.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "It is reported that almost 90% of children with ACH have experienced otitis media by age 2, and chronic and recurrent otitis media is observed in at least 25% of the children"
+    },
+    {
+     "src": "S3",
+     "quote": "Flexible kyphotic curves have been reported in over 90% of infants with achondroplasia, although the majority of these curves spontaneously improve once ambulation commences."
+    },
+    {
+     "src": "S3",
+     "quote": "Kopits noted that tibial bowing was observed by parents in 40% of children with achondroplasia as they began to stand, with a more rapid progression of the deformity occurring at 3–4 years and 6–7 years."
+    },
+    {
+     "src": "S3",
+     "quote": "Hearing loss related to otitis media is thought to be a major contributor to the speech delays and articulation problems noted in approximately one in five children with achondroplasia."
+    },
+    {
+     "src": "S3",
+     "quote": "Upper airway obstruction is common in children with achondroplasia; with 10%–85% of patients requiring treatment for issues related to obstructive sleep apnea and chronic respiratory insufficiency."
+    }
+   ],
+   "age": "2-5 years",
+   "title": "Early childhood"
+  },
+  {
+   "text": "School age and adolescence: Spinal stenosis (narrowing of the spinal canal) can begin to cause symptoms, such as pain or numbness in the legs. Obesity is a common concern and can worsen other complications. Limb lengthening surgery, if chosen, is typically considered after the age of 12. Genetic counselling becomes important as young people think about their future.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Hunter et al noted that while issues related to spinal stenosis increased with age (with approximately 80% of individuals having clinical signs and symptoms by 60 years), nearly 10% of children had neurological signs, including claudication and hyperreflexia, by 10 years of age."
+    },
+    {
+     "src": "S7",
+     "quote": "We suggest that leg lengthening should be possible after the age of 12 years, under informed assent."
+    },
+    {
+     "src": "S6",
+     "quote": "Genetic counselling during adolescence is important to encourage understanding of the genetic nature of the condition and the chances of passing the condition on to any future family"
+    },
+    {
+     "src": "S3",
+     "quote": "Obesity is common in individuals with achondroplasia and is recognized as contributing to common medical problems for this group, including obstructive sleep apnea, genu varus, spinal stenosis, and hyperlordosis."
+    },
+    {
+     "src": "S7",
+     "quote": "The symptoms of spinal canal stenosis include pain in the extremities, numbness, muscle weakness, motor impairment, intermittent claudication, bladder, and rectal disorders."
+    }
+   ],
+   "age": "School age and adolescence",
+   "title": "School age and adolescence"
+  }
+ ],
+ "body": [
+  {
+   "text": "The head is typically larger than average (macrocephaly), with a prominent forehead (frontal bossing) and a flattened midface. The base of the skull can be narrow, which can lead to a narrowing of the foramen magnum, the opening through which the spinal cord passes. This can cause compression of the spinal cord and brainstem.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The head of the infant with achondroplasia is larger than in other infants, potentially due to either a communicating hydrocephalus and/or dilated ventricles, which may be related to intracranial venous hypertension."
+    },
+    {
+     "src": "S3",
+     "quote": "There is contraction at the base of the skull with a prominent forehead and flattened midface region and short, broad hands with a trident appearance of the fingers."
+    },
+    {
+     "src": "S3",
+     "quote": "Cervical cord compression at the cervicomedullary junction is frequently observed radiographically in children with achondroplasia, but symptomatic cord compression is less common."
+    },
+    {
+     "src": "S7",
+     "quote": "Narrowing of the foramen magnum is observed in ACH because the occipital bone that forms the foramen magnum grows through endochondral ossification."
+    },
+    {
+     "src": "S7",
+     "quote": "narrowing of the foramen magnum sometimes causes spinal cord compression at the cervicomedullary junction, which can cause central sleep apnea (CSA) or sudden death"
+    }
+   ],
+   "part": "Head and skull",
+   "name": "Head and skull"
+  },
+  {
+   "text": "The airways are smaller than average, which can lead to obstructive sleep apnoea (pauses in breathing during sleep). The Eustachian tubes (which connect the middle ear to the back of the nose) are also shorter, and the tonsils and adenoids can be relatively large, making children more prone to ear infections and hearing loss.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Upper airway obstruction is common in children with achondroplasia; with 10%–85% of patients requiring treatment for issues related to obstructive sleep apnea and chronic respiratory insufficiency."
+    },
+    {
+     "src": "S3",
+     "quote": "Hunter et al linked chronic recurrent otitis media to midface hypoplasia, shortened Eustachian tubes, small pharynx, and relative enlargement of the tonsils and adenoids."
+    },
+    {
+     "src": "S3",
+     "quote": "Persistent or recurrent otitis media is common in children with achondroplasia and may cause hearing impairment."
+    }
+   ],
+   "part": "Airways and ears",
+   "name": "Airways and ears"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Head circumference should be measured regularly using achondroplasia-specific growth charts, particularly in the first year of life, to monitor for signs of hydrocephalus.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Frequent monitoring of the occipital-frontal circumference (OFC) is recommended during the first 12 months using specialized head circumference growth charts for children with achondroplasia."
+    },
+    {
+     "src": "S3",
+     "quote": "Referral to a neurosurgeon or neurologist is recommended if the OFC is above the 95th percentile and/or there has been a rapid change in head size on the achondroplasia-specific head circumference charts associated with symptoms of increased pressure, and/or there have been other clinical signs or symptoms of symptomatic hydrocephalus."
+    }
+   ],
+   "organ": "Head",
+   "test": "Head circumference measurement",
+   "who": "Infants and young children",
+   "start": "First year of life",
+   "repeat": "Frequently during the first 12 months"
+  },
+  {
+   "text": "Sleep studies (polysomnography) are recommended to check for sleep apnoea, which is common in children with achondroplasia.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "the HSCA guidelines recommend regular examination of sleep apnea via polysomnography to identify potential central nervous system causes that may need immediate surgical management."
+    },
+    {
+     "src": "S3",
+     "quote": "Upper airway obstruction is common in children with achondroplasia; with 10%–85% of patients requiring treatment for issues related to obstructive sleep apnea and chronic respiratory insufficiency."
+    }
+   ],
+   "organ": "Sleep",
+   "test": "Polysomnography (sleep study)",
+   "who": "Children with symptoms or as part of routine monitoring",
+   "start": "Childhood",
+   "repeat": "Regularly"
+  },
+  {
+   "text": "Hearing tests are recommended for infants and young children to detect hearing loss early, which can affect speech and language development.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The high prevalence of otitis media and hearing loss in this population has led to the formal recommendation for routine early hearing tests and referral for speech and language review for infants and young children with achondroplasia as part of general surveillance."
+    }
+   ],
+   "organ": "Ears",
+   "test": "Audiological evaluation (hearing test)",
+   "who": "Infants and young children",
+   "start": "Infancy",
+   "repeat": "Routine early and as part of general surveillance"
+  },
+  {
+   "text": "Neurological assessments, including checking for weakness in the limbs, are important in the first two years of life to detect signs of spinal cord compression.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Neurologic and respiratory assessments including sleep studies and assessment for weakness in the limbs can enable timely referral and management by an experienced neurosurgical specialist"
+    },
+    {
+     "src": "S6",
+     "quote": "Close monitoring during the first 2 years of life is critical"
+    }
+   ],
+   "organ": "Nervous system",
+   "test": "Neurological assessment",
+   "who": "Infants",
+   "start": "First 2 years of life",
+   "repeat": "Close monitoring during the first 2 years"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The diagnosis can be suspected during pregnancy on an ultrasound scan. It can also be suspected at birth based on the child's appearance and X-ray results. The diagnosis should be confirmed with a genetic test that looks for a change in the FGFR3 gene.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Diagnosis can be suspected in utero by ultrasound and/or clinical and radiological features at birth but should be confirmed by molecular testing"
+    }
+   ]
+  },
+  {
+   "text": "In 97% or more of cases, the same change (Gly380Arg mutation) is found in the FGFR3 gene.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "A Gly380Arg mutation of the FGFR3 gene, located on chromosome 4p26.3, is observed in ≥ 97% of patients with ACH (nearly always c.1138G>A, but sometimes c.1138G>C), and the genotype homogeneity is high"
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Vosoritide (Voxzogo) is a C-type natriuretic peptide (CNP) analogue given as a daily injection under the skin. It is approved to increase linear growth in children with achondroplasia who have open growth plates. In a major trial, it increased the speed of growth by 1.57 cm per year compared to a placebo. Common side effects include redness and swelling at the injection site, vomiting, and a drop in blood pressure.",
+   "evidence": [
+    {
+     "src": "S49",
+     "quote": "VOXZOGO is indicated to increase linear growth in pediatric patients with achondroplasia with open epiphyses."
+    },
+    {
+     "src": "S20",
+     "quote": "The adjusted mean difference in annualised growth velocity between patients in the vosoritide group and placebo group was 1·57 cm/year in favour of vosoritide"
+    },
+    {
+     "src": "S49",
+     "quote": "Most common adverse reactions (>10%) are injection site erythema, injection site swelling, rash, vomiting, injection site urticaria, arthralgia, decreased blood pressure, and gastroenteritis."
+    },
+    {
+     "src": "S49",
+     "quote": "VOXZOGO is a C type natriuretic peptide (CNP) analog indicated to increase linear growth in pediatric patients with achondroplasia with open epiphyses."
+    },
+    {
+     "src": "S20",
+     "quote": "Participants received either vosoritide 15·0 μg/kg or placebo, as allocated, for the duration of the 52-week treatment period administered by daily subcutaneous injections in their homes by trained caregivers."
+    }
+   ],
+   "name": "Vosoritide (Voxzogo)",
+   "use": "To increase linear growth in children with achondroplasia",
+   "watch": "Injection site reactions, vomiting, and low blood pressure",
+   "standing": "Approved"
+  },
+  {
+   "text": "Navepegritide (Yuviwel) is another CNP analogue, given as a once weekly injection. It is approved to increase linear growth in children aged 2 years and older with achondroplasia and open growth plates. Side effects include vomiting, injection site reactions, and pain in the limbs.",
+   "evidence": [
+    {
+     "src": "S50",
+     "quote": "YUVIWEL ® is indicated to increase linear growth in pediatric patients 2 years of age and older with achondroplasia with open epiphyses."
+    },
+    {
+     "src": "S50",
+     "quote": "Most common adverse reactions (≥ 5%): vomiting, injection-site reaction, pain in extremity, and nausea."
+    },
+    {
+     "src": "S50",
+     "quote": "YUVIWEL is a C-type natriuretic peptide (CNP) analog indicated to increase linear growth in pediatric patients 2 years of age and older with achondroplasia with open epiphyses."
+    },
+    {
+     "src": "S50",
+     "quote": "randomized to subcutaneous navepegritide 0.1 mg/kg/week (n = 57) or placebo (n = 27)"
+    }
+   ],
+   "name": "Navepegritide (Yuviwel)",
+   "use": "To increase linear growth in children aged 2 and older with achondroplasia",
+   "watch": "Vomiting, injection site reactions, and pain in the limbs",
+   "standing": "Approved"
+  },
+  {
+   "text": "Foramen magnum decompression is a surgery to widen the opening at the base of the skull where the spinal cord passes. It is recommended for people who have symptoms of spinal cord compression, such as breathing problems or weakness in the limbs. The surgery can improve symptoms, but it carries risks such as leakage of fluid around the brain and the need for further surgery.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Foramen magnum decompression is recommended for managing spinal cord compression due to foramen magnum stenosis associated with neurological symptoms, abnormal neurological findings, and central respiratory disorders."
+    },
+    {
+     "src": "S7",
+     "quote": "The complications observed were leakage of cerebrospinal fluid (7 patients); reoperation (5 patients); infection (2 patients); and pseudomeningocele (1 patient)."
+    },
+    {
+     "src": "S7",
+     "quote": "From the above, symptoms can improve in many cases when foramen magnum decompression is conducted in patients with ACH with foramen magnum stenosis accompanied by neurological symptoms, neurological abnormalities, or central respiratory disorder."
+    },
+    {
+     "src": "S7",
+     "quote": "narrowing of the foramen magnum sometimes causes spinal cord compression at the cervicomedullary junction, which can cause central sleep apnea (CSA) or sudden death"
+    },
+    {
+     "src": "S7",
+     "quote": "In addition, neck pain, symptoms of bulbar paralysis, bladder dysfunction, paralysis, increased tendon reflexes, and clonus are observed."
+    }
+   ],
+   "name": "Foramen magnum decompression",
+   "use": "To treat spinal cord compression at the base of the skull",
+   "watch": "Risk of fluid leakage, infection, and need for reoperation",
+   "standing": "In use"
+  },
+  {
+   "text": "Shunt surgery is used to treat hydrocephalus, a build-up of fluid in the brain. A small tube (shunt) is placed to drain the fluid. It is recommended for people who have symptoms of increased pressure in the head.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Shunt surgery is recommended for managing ventricular enlargement associated with neurological symptoms (hydrocephalus)."
+    },
+    {
+     "src": "S7",
+     "quote": "Symptoms of hydrocephalus include irritability, a bulging anterior fontanelle, enlarged head circumference, headache, vomiting, papilledema, abducens nerve paralysis, hemiplegia, loss of consciousness, hypertension, and bradycardia."
+    },
+    {
+     "src": "S7",
+     "quote": "In cases of hydrocephalus that lack symptoms other than head enlargement and ventriculomegaly, a ventriculoperitoneal (VP) shunt is generally not employed."
+    }
+   ],
+   "name": "Shunt surgery",
+   "use": "To treat hydrocephalus (fluid build-up in the brain)",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Adenotonsillectomy is the removal of the tonsils and adenoids. It is suggested for children with obstructive sleep apnoea who have enlarged tonsils or adenoids. The surgery can improve breathing during sleep, but it does not always cure the sleep apnoea.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "We suggest surgical treatment when obstructive sleep apnea is present with tonsillar/adenoid hypertrophy."
+    },
+    {
+     "src": "S5",
+     "quote": "The observation of a reduced prevalence of OSA after (adeno-)tonsillectomy is in favor of this type of surgery when possible."
+    }
+   ],
+   "name": "Adenotonsillectomy",
+   "use": "To treat obstructive sleep apnoea caused by enlarged tonsils and adenoids",
+   "watch": "May not fully resolve sleep apnoea",
+   "standing": "In use"
+  },
+  {
+   "text": "Grommets (ventilation tubes) are small tubes placed in the eardrum to help drain fluid and prevent ear infections. They are used in children with achondroplasia who have recurrent ear infections, to help prevent hearing loss.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Consensus among clinicians is that recurrent otitis media in children with achondroplasia should be treated aggressively with adenotonsillectomy and insertion of ventilation tubes (grommets) to prevent conductive hearing loss."
+    }
+   ],
+   "name": "Grommets (ventilation tubes)",
+   "use": "To treat recurrent ear infections and prevent hearing loss",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Spinal decompression (laminectomy) is a surgery to widen the spinal canal. It is recommended for people with spinal stenosis who have neurological symptoms. The surgery should be performed by an experienced surgeon before irreversible damage occurs.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Spinal decompression is recommended for managing spinal canal stenosis associated with neurological symptoms."
+    },
+    {
+     "src": "S7",
+     "quote": "It is desirable that spinal laminectomy be performed by an experienced surgeon before irreversible damage to the spine occurs"
+    }
+   ],
+   "name": "Spinal decompression (laminectomy)",
+   "use": "To treat spinal stenosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Non-invasive positive pressure ventilation (NPPV), such as CPAP or BiPAP, uses a mask to help keep the airways open during sleep. It is suggested for managing obstructive sleep apnoea.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Noninvasive positive pressure ventilation is suggested for managing obstructive sleep apnea."
+    },
+    {
+     "src": "S7",
+     "quote": "The main noninvasive positive pressure ventilation (NPPV) methods used are continuous positive airway pressure (CPAP) and bilevel positive airway pressure (BiPAP)"
+    }
+   ],
+   "name": "Non-invasive positive pressure ventilation (NPPV)",
+   "use": "To manage obstructive sleep apnoea",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Growth hormone therapy has been tried to increase height in children with achondroplasia. While it can lead to a short-term increase in the speed of growth, it does not significantly change the final adult height. It is not approved for this purpose, although it is approved in Japan under specific criteria.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Treatments aimed at correcting growth have been tried; growth hormone therapy has no significant effect on adult stature"
+    },
+    {
+     "src": "S17",
+     "quote": "Although recombinant human growth hormone (rhGH) is not approved to treat short stature of achondroplasia (ACH), some studies suggested growth improvement during short-term rhGH treatment."
+    },
+    {
+     "src": "S7",
+     "quote": "GH treatment is approved for patients with ACH satisfying the following criteria in Japan."
+    }
+   ],
+   "name": "Growth hormone therapy",
+   "use": "To increase height",
+   "watch": "No significant effect on final adult height",
+   "standing": "In use"
+  },
+  {
+   "text": "Physiotherapy and occupational therapy are important parts of care. Physiotherapy can help with movement. Occupational therapy can help children find ways to do everyday tasks more easily, such as dressing and using equipment at home or school.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "These authors recommended that review by a physiotherapist or occupational therapist prior to school commencement could allow for targeted environmental modifications and equipment prescription to increase independence across self-care and mobility for the school-aged child with achondroplasia."
+    },
+    {
+     "src": "S15",
+     "quote": "Occupational therapy, particularly from school age on, is helpful in finding strategies to overcome these limitations."
+    },
+    {
+     "src": "S15",
+     "quote": "Physiotherapy may be helpful in gaining correct postures and motoric strategies before free walking is achieved."
+    }
+   ],
+   "name": "Physiotherapy and occupational therapy",
+   "use": "To support movement and independence in daily activities",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "In about 80% of cases, the condition is caused by a new (de novo) mutation. This means it was not present in either parent and happened by chance.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "it follows an autosomal dominant inheritance; though in 80% of the cases, it is a de novo mutation"
+    }
+   ],
+   "q": "New mutations"
+  }
+ ],
+ "living": [
+  {
+   "text": "Children with achondroplasia may have delays in reaching some motor milestones, such as sitting, standing, and walking. However, most children reach all normal developmental milestones and have no intellectual impairment. Access to physiotherapy, occupational therapy, and speech and language therapy can help support their development and independence.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Overall, most children reach all normal developmental milestones and have no neurological or intellectual impairment; access to physiotherapy, occupational therapy, and language therapists with experience in achondroplasia may significantly improve timing of autonomy"
+    },
+    {
+     "src": "S29",
+     "quote": "Consistent with results from previous research, children with achondroplasia are delayed in development of gross motor and ambulatory skills."
+    }
+   ],
+   "title": "Development and learning"
+  },
+  {
+   "text": "Short stature and short arms can make everyday tasks like dressing, reaching, and using equipment challenging. Occupational therapy can help find solutions, such as adaptive equipment and modifications to the home, school, or workplace. This can help children and adults to be as independent as possible.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "In addition, short arms and limited elbow extension significantly limit autonomy in personal care (dressing, personal hygiene, etc.). Occupational therapy, particularly from school age on, is helpful in finding strategies to overcome these limitations."
+    },
+    {
+     "src": "S6",
+     "quote": "Measures that may help a person with achondroplasia to access their environment may include adaptations to the home, toys, clothing, as well as to school or work environments, and to enable driving"
+    }
+   ],
+   "title": "Daily living and independence"
+  },
+  {
+   "text": "Pregnancy for women with achondroplasia requires careful planning and management. The narrow pelvis means that a caesarean section is usually necessary for delivery. A thorough evaluation and careful management during pregnancy and delivery are important to ensure the safety of both the mother and the baby.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "‘Management of pregnancy’ in this principle refers to pregnancy, potential pregnancy and obstetric delivery for women with achondroplasia; thorough evaluation and careful management during pregnancy and delivery is necessary"
+    },
+    {
+     "src": "S15",
+     "quote": "If this translates into humans, this would be a significant advantage, as during delivery achondroplasia patients must undergo C-section due to small pelvis size."
+    }
+   ],
+   "title": "Pregnancy"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Screening for foramen magnum stenosis",
+   "a": {
+    "text": "Some experts recommend routine screening with MRI scans for all infants with achondroplasia to detect spinal cord compression early, even if there are no symptoms.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "Some groups advocate for routine investigation of cervicomedullary compression by magnetic resonance imaging (MRI) or computer tomography (CT) studies in the infant with achondroplasia."
+     },
+     {
+      "src": "S3",
+      "quote": "These groups believe that the decision to intervene should not be based on traditional signs of neurological compression such as hypotonia, poor head control, and feeding issues, since these are common in children with achondroplasia."
+     }
+    ]
+   },
+   "b": {
+    "text": "Other experts recommend only investigating and treating children who have clear signs or symptoms of spinal cord compression. They believe that many cases of narrowing improve on their own as the child grows.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "in contrast, other clinical groups postulate that problems related to cervicomedullary compression will resolve spontaneously during childhood without specific intervention as the foramen magnum grows relative to the size of the spinal cord., they recommend undertaking investigation and intervention only if clear clinical evidence is present."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What does the diagnosis mean for my child's day-to-day life and development?",
+    "Which specialists will be involved in my child's care, and how often will we need to see them?",
+    "What are the most important things to watch for in the first two years, and when should we seek urgent help?"
+   ]
+  },
+  {
+   "when": "During routine care",
+   "qs": [
+    "How is my child's growth and weight being monitored, and what are the targets for a healthy weight for height?",
+    "What are the signs of sleep apnoea or ear infections that we should look for at home?",
+    "How can we support my child's independence with tasks like dressing and using the toilet?"
+   ]
+  },
+  {
+   "when": "Thinking about the future",
+   "qs": [
+    "What are the options for treatment, such as vosoritide, and what are the benefits and risks?",
+    "How can we prepare for the transition from paediatric to adult care?",
+    "What support is available for my child's emotional well-being and social life?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not yet known whether treatments like vosoritide will lead to an increase in final adult height, or what the long-term effects of the drug might be.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "It is not known whether final adult height will be increased, or what the harms of long-term therapy might be."
+    }
+   ]
+  },
+  {
+   "text": "The exact cause of low muscle tone (hypotonia) in infants with achondroplasia is not fully understood.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Hypotonia is frequently observed in the infant and young child with achondroplasia. The precise cause remains unclear."
+    }
+   ]
+  },
+  {
+   "text": "There are significant gaps in knowledge about the medical and social experiences of adults with achondroplasia. More research is needed to understand the long-term complications and how best to support adults as they age.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "While it is likely that appropriate and coordinated management in childhood could reduce or minimize medical complications for adults with achondroplasia, there remain considerable gaps in knowledge regarding medical and social experiences of adults with forms of skeletal dysplasia, including achondroplasia."
+    }
+   ]
+  }
+ ]
+}

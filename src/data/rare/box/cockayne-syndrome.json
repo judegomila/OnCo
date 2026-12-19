@@ -413,21 +413,7 @@
    "name": "Other progeroid syndromes"
   }
  ],
- "treatments": [
-  {
-   "text": "Metronidazole is an antibiotic that should be strictly avoided in people with CS due to the risk of severe liver damage (hepatotoxicity).",
-   "evidence": [
-    {
-     "src": "S15",
-     "quote": "Analysis of this case highlights the probable responsibility of MTZ and adds support to the recommendation to strictly avoid the prescription of this drug in CS patients."
-    }
-   ],
-   "name": "Metronidazole",
-   "use": "To be avoided",
-   "watch": "Severe hepatotoxicity",
-   "standing": "Approved"
-  }
- ],
+ "treatments": [],
  "family": [],
  "living": [
   {

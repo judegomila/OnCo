@@ -1,0 +1,798 @@
+{
+ "orpha": "3386",
+ "slug": "american-trypanosomiasis",
+ "name": "American trypanosomiasis",
+ "synonyms": [
+  "Chagas disease"
+ ],
+ "generated": "2026-12-19",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:3386",
+   "url": "https://www.orpha.net/en/disease/detail/3386",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Ribeiro 2012: Diagnosis and management of Chagas disease and cardiomyopathy",
+   "url": "https://doi.org/10.1038/nrcardio.2012.109",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Dias 2016: 2 nd Brazilian Consensus on Chagas Disease, 2015",
+   "url": "https://doi.org/10.1590/0037-8682-0505-2016",
+   "kind": "guideline"
+  },
+  "S11": {
+   "label": "Lidani 2019: Chagas Disease: From Discovery to a Worldwide Health Problem",
+   "url": "https://doi.org/10.3389/fpubh.2019.00166",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Sales 2017: Experimental and Clinical Treatment of Chagas Disease: A Review",
+   "url": "https://doi.org/10.4269/ajtmh.16-0761",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Bermudez 2016: Current drug therapy and pharmaceutical challenges for Chagas disease",
+   "url": "https://doi.org/10.1016/j.actatropica.2015.12.017",
+   "kind": "review"
+  },
+  "S21": {
+   "label": "Viotti 2006: Long-term cardiac outcomes of treating chronic Chagas disease with benznidazole versus no treatment: a nonrandomized trial",
+   "url": "https://doi.org/10.7326/0003-4819-144-10-200605160-00006",
+   "kind": "study"
+  },
+  "S23": {
+   "label": "Torrico 2018: Treatment of adult chronic indeterminate Chagas disease with benznidazole and three E1224 dosing regimens: a proof-of-concept, randomised, placebo-controlled trial",
+   "url": "https://doi.org/10.1016/s1473-3099(17)30538-8",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Cancado 2002: Long term evaluation of etiological treatment of chagas disease with benznidazole",
+   "url": "https://doi.org/10.1590/s0036-46652002000100006",
+   "kind": "study"
+  },
+  "S34": {
+   "label": "NCT05477953: An Observational Pregnancy Safety Study in Women Who Were Exposed to the Drug Nifurtimox During Pregnancy to Learn About the Risk of Pregnancy Complications and About the Mother's and Baby's Health",
+   "url": "https://clinicaltrials.gov/study/NCT05477953",
+   "kind": "trial"
+  },
+  "S35": {
+   "label": "NCT06632600: A Study of Efficacy, Safety, Tolerability of LXE408 in Participants With Chronic Chagas Disease.",
+   "url": "https://clinicaltrials.gov/study/NCT06632600",
+   "kind": "trial"
+  },
+  "S38": {
+   "label": "FDA label: Benznidazole",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8983d6a0-f63f-4f8e-bba4-38223f39e29b",
+   "kind": "label"
+  },
+  "S39": {
+   "label": "FDA label: LAMPIT",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90d09714-a8b1-4696-8ada-f99dc54d0721",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "American trypanosomiasis, also called Chagas disease, is a chronic infection caused by the parasite Trypanosoma cruzi. It is usually spread by triatomine bugs, but can also pass from mother to child, through blood or organs, or by contaminated food. Most people feel well for years, but some later develop heart or gut problems.",
+  "evidence": [
+   {
+    "src": "S11",
+    "quote": "Chagas disease (CD) is an anthropozoonosis caused by the protozoan parasite Trypanosoma cruzi , that affects about 6–8 million people worldwide () and causes approximately 50,000 deaths per year."
+   },
+   {
+    "src": "S11",
+    "quote": "CD is a vector-borne disease, being the parasite transmitted by blood-sucking bugs (also known as “kissing-bug”) from subfamily Triatominiae (, )."
+   },
+   {
+    "src": "S11",
+    "quote": "In this situation, the transmission occurs mainly through blood transfusion, organ transplantation or vertical transmission from mother to child."
+   },
+   {
+    "src": "S11",
+    "quote": "In humans, oral transmission of T. cruzi has been described as point source outbreaks in which groups of people have shared contaminated food or beverages during an event ()."
+   },
+   {
+    "src": "S11",
+    "quote": "The infection has two successive phases. The acute phase is characterized by a high parasitemia, usually asymptomatic or oligosymptomatic with fever, anorexia, and tachycardia (). These manifestations disappear spontaneously in 90% of the cases, and possibly 60–70% of infected individuals will never develop signs or symptoms related to CD, characterizing the indeterminate form."
+   },
+   {
+    "src": "S11",
+    "quote": "Nevertheless, after 10–30 years, 30–40% of the asymptomatic patients will develop clinical manifestations, among them neurological (rare), digestive (megacolon and megaesophagus syndromes), cardiac or cardio digestive ()."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "American trypanosomiasis is a chronic parasitic infection caused by Trypanosoma cruzi. It is endemic in Latin America but is now seen worldwide through migration, blood transfusion, organ transplantation, and mother-to-child transmission. The disease has an acute phase, which is often mild, and a chronic phase that can remain silent for decades.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Chagas disease (CD) is an anthropozoonosis caused by the protozoan parasite Trypanosoma cruzi , that affects about 6–8 million people worldwide () and causes approximately 50,000 deaths per year."
+    },
+    {
+     "src": "S11",
+     "quote": "Initially, CD occurred only in Latin America and was considered a silent and poorly visible disease."
+    },
+    {
+     "src": "S11",
+     "quote": "In recent decades, CD has also been a concern for non-endemic places such as Canada, USA, Europe, Australia and Japan due to the constant migration of individuals from endemic areas ()."
+    },
+    {
+     "src": "S11",
+     "quote": "In this situation, the transmission occurs mainly through blood transfusion, organ transplantation or vertical transmission from mother to child."
+    },
+    {
+     "src": "S11",
+     "quote": "The infection has two successive phases. The acute phase is characterized by a high parasitemia, usually asymptomatic or oligosymptomatic with fever, anorexia, and tachycardia (). These manifestations disappear spontaneously in 90% of the cases, and possibly 60–70% of infected individuals will never develop signs or symptoms related to CD, characterizing the indeterminate form."
+    },
+    {
+     "src": "S11",
+     "quote": "During the chronic phase, the infection remains clinically silent for life in 60 to 70% of cases, characterizing the asymptomatic (also known as indeterminate) form of CD ()."
+    }
+   ]
+  },
+  {
+   "text": "About 30 to 40 percent of infected people develop chronic symptoms, most often heart disease. Chronic chagasic cardiomyopathy is the most serious manifestation and can lead to heart failure, arrhythmias, and thromboembolism. Digestive involvement, such as megacolon or megaesophagus, is also possible.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The remaining patients (30–40%) may progress to the chronic phase with neurological, cardiac, digestive (megacolon or megaesophagus), or cardiodigestive clinical complaints ()."
+    },
+    {
+     "src": "S11",
+     "quote": "Chronic chagasic cardiomyopathy (CCC) is the most serious manifestation of the disease, affecting one-third of individuals with positive serology (), and in severe cases, the only treatment option is heart transplantation."
+    },
+    {
+     "src": "S2",
+     "quote": "Clinical presentation varies widely according to the extent of myocardial damage, and manifests mainly as three basic syndromes that can coexist in an individual patient: heart failure, cardiac arrhythmia, and thromboembolism."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis depends on the phase of infection. In the acute phase, parasites can be found in the blood by microscopy, culture, or PCR. In the chronic phase, at least two serological tests are needed to confirm infection. Routine tests, an electrocardiogram, and chest imaging are also used to assess the heart and other organs.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "In the acute phase, it is possible to determine the presence of circulating parasites in the peripheral blood by parasitological tests, that can be direct as blood smear or thick blood smear, or by multiplication as hemoculture, xenodiagnoses, and polymerase chain reaction (PCR) ()."
+    },
+    {
+     "src": "S11",
+     "quote": "In the chronic phase, at least two serological tests based on different principles must be performed to detect anti- T. cruzi IgG antibodies, such as indirect immunofluorescence, hemagglutination, and enzyme-linked immunosorbent assay (ELISA)."
+    },
+    {
+     "src": "S11",
+     "quote": "In addition to parasitological and serological tests, routine laboratory tests, electrocardiogram (ECG), chest radiography, and hepatogram are requested both in the acute and chronic phases for clinical evaluation (–)."
+    }
+   ]
+  },
+  {
+   "text": "Benznidazole and nifurtimox are the only antiparasitic drugs available. They are most effective in acute, congenital, and reactivated infections. In chronic disease, their benefit is less certain, and side effects are common. Benznidazole has an FDA label for children aged 2 to 12 years, and nifurtimox (LAMPIT) has an FDA label for pediatric patients from birth to under 18 years weighing at least 2.5 kg.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The drugs currently in use as antiparasitic therapy in CD, benznidazole and nifurtimox, are effective in the acute cases, in congenital cases, and in reactivation due to immunosuppression; however, treatment is often discontinued due to a required prolonged course and various adverse effects (, , )."
+    },
+    {
+     "src": "S14",
+     "quote": "Since the 1960s, the only drugs available for the clinical treatment of this infection have been benznidazole (BZ) and nifurtimox (NFX)."
+    },
+    {
+     "src": "S14",
+     "quote": "Because of the side effects, which can interrupt the therapeutic protocol, and limited cure efficacy (acute phase, 50–80%; chronic phase, 8–20%), they are considered far from ideal."
+    },
+    {
+     "src": "S38",
+     "quote": "Benznidazole Tablets are indicated in pediatric patients 2 to 12 years of age for the treatment of Chagas disease (American trypanosomiasis) caused by Trypanosoma cruzi ."
+    },
+    {
+     "src": "S39",
+     "quote": "LAMPIT is indicated in pediatric patients (birth to less than 18 years of age and weighing at least 2.5 kg) for the treatment of Chagas disease (American Trypanosomiasis) caused by Trypanosoma cruzi"
+    }
+   ]
+  },
+  {
+   "text": "Management of chronic chagasic cardiomyopathy focuses on treating heart failure, arrhythmias, and thromboembolism. Beta-blockers are considered safe and should be encouraged in patients with heart failure. Heart transplantation is the only option in advanced heart failure. Digestive disease may need conservative or surgical treatment depending on severity.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Management of Chagas cardiomyopathy focuses on the treatment of the three main syndromes. The use of β-blockers in patients with Chagas disease and heart failure is safe, well tolerated, and should be encouraged."
+    },
+    {
+     "src": "S11",
+     "quote": "in severe cases, the only treatment option is heart transplantation."
+    },
+    {
+     "src": "S11",
+     "quote": "Whereas, to patients with digestive involvement, conservative or even surgical treatment is indicated depending on the stage of the disease ()."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is in Europe",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+    }
+   ],
+   "value": "1-9 per 1 000 000"
+  },
+  {
+   "text": "How many people worldwide are affected",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Chagas disease (CD) is an anthropozoonosis caused by the protozoan parasite Trypanosoma cruzi , that affects about 6–8 million people worldwide () and causes approximately 50,000 deaths per year."
+    }
+   ],
+   "value": "6-8 million"
+  },
+  {
+   "text": "How many infected people develop chronic symptoms",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The remaining patients (30–40%) may progress to the chronic phase with neurological, cardiac, digestive (megacolon or megaesophagus), or cardiodigestive clinical complaints ()."
+    }
+   ],
+   "value": "30-40%"
+  },
+  {
+   "text": "How many infected people develop heart disease",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Chronic chagasic cardiomyopathy (CCC) is the most serious manifestation of the disease, affecting one-third of individuals with positive serology (), and in severe cases, the only treatment option is heart transplantation."
+    }
+   ],
+   "value": "one-third"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "The parasite Trypanosoma cruzi enters the body, usually through the skin where a triatomine bug has bitten, or through the mouth, blood, or from mother to child.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "CD is a vector-borne disease, being the parasite transmitted by blood-sucking bugs (also known as “kissing-bug”) from subfamily Triatominiae (, )."
+    },
+    {
+     "src": "S11",
+     "quote": "In the case of vector transmission, the infected individual can present clinical signs resulting from T. cruzi inoculation at the portal of entry: chagoma when the entry occurred through the skin or Romaña's sign when it occurred through the periorbital mucosa ()."
+    },
+    {
+     "src": "S11",
+     "quote": "In humans, oral transmission of T. cruzi has been described as point source outbreaks in which groups of people have shared contaminated food or beverages during an event ()."
+    },
+    {
+     "src": "S11",
+     "quote": "In this situation, the transmission occurs mainly through blood transfusion, organ transplantation or vertical transmission from mother to child."
+    }
+   ]
+  },
+  {
+   "text": "The parasite multiplies inside cells and spreads through the blood to different parts of the body, including the heart and gut.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "It is the causative agent of CD, possessing the capacity to infect any cell, mainly macrophages, fibroblasts and epithelial cells ()."
+    },
+    {
+     "src": "S14",
+     "quote": "Infection begins when metacyclic trypomastigotes in the excreta of reduviid insects penetrate the bite wound; after entering the host cell, they transform into amastigotes that after several cycles of binary division in the cytoplasm differentiate into bloodstream trypomastigotes."
+    },
+    {
+     "src": "S14",
+     "quote": "When released from the host cell on rupture of the cell membrane, the bloodstream trypomastigotes infect neighboring cells and, owing to their dissemination throughout the blood, cells at other locations in the body."
+    },
+    {
+     "src": "S16",
+     "quote": "The parasite has a complex life cycle, infecting different species, and invading a variety of cells - including muscle and nerve cells of the heart and gastrointestinal tract - in the mammalian host."
+    }
+   ]
+  },
+  {
+   "text": "The acute phase is usually asymptomatic or has few symptoms. When symptoms occur, such as fever, headache, and muscle pain, they usually cease within 60 days even without treatment.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The acute phase is characterized by a high parasitemia, usually asymptomatic or oligosymptomatic with fever, anorexia, and tachycardia ()."
+    },
+    {
+     "src": "S11",
+     "quote": "However, symptomatic manifestations of the acute phase—such as prolonged fever, headache, myalgia, lymphadenitis, hepatomegaly, and splenomegaly—usually cease within 60 days even without the use of etiological drugs ()."
+    }
+   ]
+  },
+  {
+   "text": "In many people the infection stays silent for years. In others, the parasite and the body's immune response slowly damage the heart or the nerves that control the gut.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "During the chronic phase, the infection remains clinically silent for life in 60 to 70% of cases, characterizing the asymptomatic (also known as indeterminate) form of CD ()."
+    },
+    {
+     "src": "S2",
+     "quote": "Chagas cardiomyopathy results from the combined effects of persistent parasitism, parasite-driven tissue inflammation, microvascular and neurogenic dysfunction, and autoimmune responses triggered by the infection."
+    },
+    {
+     "src": "S11",
+     "quote": "The digestive form of CD is due to denervation of the enteric nervous system that regulates the motor functions of the digestive tract, which results in dysphagia ()."
+    }
+   ]
+  },
+  {
+   "text": "After 10 to 30 years, some people develop heart failure or gut problems like severe constipation or trouble swallowing.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Nevertheless, after 10–30 years, 30–40% of the asymptomatic patients will develop clinical manifestations, among them neurological (rare), digestive (megacolon and megaesophagus syndromes), cardiac or cardio digestive ()."
+    },
+    {
+     "src": "S11",
+     "quote": "Chronic chagasic cardiomyopathy (CCC) is characterized by diffuse myocarditis, with tissue substitution by fibrosis and segmental wall motion abnormality (), with the dilated cardiomyopathy with heart failure being considered the late stage of clinical progression ()."
+    },
+    {
+     "src": "S11",
+     "quote": "The digestive form of CD is due to denervation of the enteric nervous system that regulates the motor functions of the digestive tract, which results in dysphagia ()."
+    },
+    {
+     "src": "S11",
+     "quote": "The hypomotility of the digestive system also leads to a dilatation of the colon with consequent massive constipation (, )."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Newborns can be infected from their mother during pregnancy. At birth, most infected newborns are asymptomatic or present non-specific symptoms such as low birth weight, respiratory distress, and myocarditis.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Given that at birth most of the infected newborns are asymptomatic or present non-specific CD symptoms such as low birth weight, respiratory distress, and myocarditis, it is believed that the congenital CD is under-diagnosed (, )."
+    }
+   ],
+   "age": "Newborn",
+   "title": "Newborn"
+  },
+  {
+   "text": "Children can get infected through bugs, blood, or from their mother. Benznidazole is approved for children aged 2 to 12, and nifurtimox (LAMPIT) for children from birth to under 18 weighing at least 2.5 kg.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "CD is a vector-borne disease, being the parasite transmitted by blood-sucking bugs (also known as “kissing-bug”) from subfamily Triatominiae (, )."
+    },
+    {
+     "src": "S11",
+     "quote": "In this situation, the transmission occurs mainly through blood transfusion, organ transplantation or vertical transmission from mother to child."
+    },
+    {
+     "src": "S38",
+     "quote": "Benznidazole Tablets are indicated in pediatric patients 2 to 12 years of age for the treatment of Chagas disease (American trypanosomiasis) caused by Trypanosoma cruzi ."
+    },
+    {
+     "src": "S39",
+     "quote": "LAMPIT is indicated in pediatric patients (birth to less than 18 years of age and weighing at least 2.5 kg) for the treatment of Chagas disease (American Trypanosomiasis) caused by Trypanosoma cruzi"
+    }
+   ],
+   "age": "Child",
+   "title": "Child"
+  }
+ ],
+ "body": [
+  {
+   "text": "Cardiac involvement is the most serious manifestation of Chagas disease, affecting one-third of infected individuals at some point in their lives. The parasite and immune response can cause inflammation and scarring of the heart muscle, leading to heart failure, irregular heartbeats, and blood clots.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Cardiac involvement is the most serious manifestation of CD, affecting 1/3 of infected individuals at some point in their lives ()."
+    },
+    {
+     "src": "S2",
+     "quote": "Chagas cardiomyopathy results from the combined effects of persistent parasitism, parasite-driven tissue inflammation, microvascular and neurogenic dysfunction, and autoimmune responses triggered by the infection."
+    },
+    {
+     "src": "S11",
+     "quote": "Chronic chagasic cardiomyopathy (CCC) is characterized by diffuse myocarditis, with tissue substitution by fibrosis and segmental wall motion abnormality (), with the dilated cardiomyopathy with heart failure being considered the late stage of clinical progression ()."
+    },
+    {
+     "src": "S2",
+     "quote": "Clinical presentation varies widely according to the extent of myocardial damage, and manifests mainly as three basic syndromes that can coexist in an individual patient: heart failure, cardiac arrhythmia, and thromboembolism."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  },
+  {
+   "text": "The gut can be affected when the nerves that control digestion are damaged. This can cause a widened oesophagus (megaesophagus) with trouble swallowing, or a widened colon (megacolon) with severe constipation.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The digestive form of CD is due to denervation of the enteric nervous system that regulates the motor functions of the digestive tract, which results in dysphagia ()."
+    },
+    {
+     "src": "S11",
+     "quote": "The hypomotility of the digestive system also leads to a dilatation of the colon with consequent massive constipation (, )."
+    },
+    {
+     "src": "S11",
+     "quote": "Nevertheless, after 10–30 years, 30–40% of the asymptomatic patients will develop clinical manifestations, among them neurological (rare), digestive (megacolon and megaesophagus syndromes), cardiac or cardio digestive ()."
+    }
+   ],
+   "part": "Gut",
+   "name": "Gut"
+  },
+  {
+   "text": "The nervous system is rarely affected. Some people may develop peripheral neuropathy or, very rarely, encephalitis.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormality of the nervous system: Very rare (<4-1%). Infectious encephalitis: Very rare (<4-1%). Peripheral neuropathy: Very rare (<4-1%)."
+    }
+   ],
+   "part": "Nervous system",
+   "name": "Nervous system"
+  },
+  {
+   "text": "The skin can show a local lesion at the site of the bug bite, or a rash. Swelling around the eyes (Romaña's sign) can occur if the parasite enters through the eye.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Localized skin lesion: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Skin rash: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Periorbital edema: Frequent (79-30%)."
+    },
+    {
+     "src": "S11",
+     "quote": "In the case of vector transmission, the infected individual can present clinical signs resulting from T. cruzi inoculation at the portal of entry: chagoma when the entry occurred through the skin or Romaña's sign when it occurred through the periorbital mucosa ()."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin"
+  }
+ ],
+ "checks": [
+  {
+   "text": "People with chronic asymptomatic Chagas disease should have careful follow-up. Routine evaluation includes an electrocardiogram and other tests.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Regarding the chronic asymptomatic patients, careful follow-up is indicated, with the use of antiparasitic drug therapy recommended in particular cases, such as childbearing-aged women, where treatment can prevent congenital infection and in some cases the development of heart disease (, )."
+    },
+    {
+     "src": "S11",
+     "quote": "In addition to parasitological and serological tests, routine laboratory tests, electrocardiogram (ECG), chest radiography, and hepatogram are requested both in the acute and chronic phases for clinical evaluation (–)."
+    }
+   ],
+   "organ": "Heart",
+   "test": "Electrocardiogram and other tests",
+   "who": "People with chronic asymptomatic Chagas disease",
+   "start": "After diagnosis",
+   "repeat": "As advised by their doctor"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "In the acute phase, the parasite can be found in the blood using a blood smear, blood culture, or PCR. In the chronic phase, at least two different blood tests for antibodies are needed to confirm the diagnosis.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "In the acute phase, it is possible to determine the presence of circulating parasites in the peripheral blood by parasitological tests, that can be direct as blood smear or thick blood smear, or by multiplication as hemoculture, xenodiagnoses, and polymerase chain reaction (PCR) ()."
+    },
+    {
+     "src": "S11",
+     "quote": "In the chronic phase, at least two serological tests based on different principles must be performed to detect anti- T. cruzi IgG antibodies, such as indirect immunofluorescence, hemagglutination, and enzyme-linked immunosorbent assay (ELISA)."
+    }
+   ]
+  },
+  {
+   "text": "An electrocardiogram, chest X-ray, and blood tests are also done to check the heart and other organs. In newborns, microscopy of cord or peripheral blood can confirm congenital infection.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "In addition to parasitological and serological tests, routine laboratory tests, electrocardiogram (ECG), chest radiography, and hepatogram are requested both in the acute and chronic phases for clinical evaluation (–)."
+    },
+    {
+     "src": "S11",
+     "quote": "Since newborns usually present high rates of parasitemia, congenital infection can be confirmed by direct observation of T. cruzi trypomastigotes under microscopy in samples from the cord or peripheral blood ()."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Benznidazole is an antiparasitic drug. It is effective in acute, congenital, and reactivated infections. In a nonrandomized study of 566 adults with chronic infection but no heart failure, fewer treated patients had disease progression or new electrocardiogram abnormalities compared with untreated patients. In a long-term study, cure was found in 76% of acute patients but only 8% of those with chronic forms. It has an FDA label for children aged 2 to 12.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The drugs currently in use as antiparasitic therapy in CD, benznidazole and nifurtimox, are effective in the acute cases, in congenital cases, and in reactivation due to immunosuppression; however, treatment is often discontinued due to a required prolonged course and various adverse effects (, , )."
+    },
+    {
+     "src": "S38",
+     "quote": "Benznidazole Tablets are indicated in pediatric patients 2 to 12 years of age for the treatment of Chagas disease (American trypanosomiasis) caused by Trypanosoma cruzi ."
+    },
+    {
+     "src": "S21",
+     "quote": "Patients 566 patients 30 to 50 years of age with 3 positive results on serologic tests and without heart failure."
+    },
+    {
+     "src": "S21",
+     "quote": "Fewer treated patients had progression of disease (12 of 283 [4%] vs. 40 of 283 [14%]; adjusted hazard ratio, 0.24 [95% CI, 0.10 to 0.59]; P = 0.002) or developed abnormalities on electrocardiography (15 of 283 [5%] vs. 45 of 283 [16%]; adjusted hazard ratio, 0.27 [CI, 0.13 to 0.57]; P = 0.001) compared with untreated patients."
+    },
+    {
+     "src": "S24",
+     "quote": "Cure was found in 76 per cent of the acute patients but only in 8 per cent of those with chronic forms of the disease."
+    }
+   ],
+   "name": "Benznidazole",
+   "use": "Acute, congenital, and reactivated Chagas disease; may slow heart disease in chronic disease",
+   "watch": "Treatment is often discontinued due to a required prolonged course and various adverse effects.",
+   "standing": "Approved"
+  },
+  {
+   "text": "Nifurtimox (LAMPIT) is another antiparasitic drug. It is used in acute, congenital, and reactivated infections. It has an FDA label for pediatric patients from birth to under 18 years weighing at least 2.5 kg. It is not recommended to be used during pregnancy as data from animal studies indicate that it may harm the baby.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The drugs currently in use as antiparasitic therapy in CD, benznidazole and nifurtimox, are effective in the acute cases, in congenital cases, and in reactivation due to immunosuppression; however, treatment is often discontinued due to a required prolonged course and various adverse effects (, , )."
+    },
+    {
+     "src": "S39",
+     "quote": "LAMPIT is indicated in pediatric patients (birth to less than 18 years of age and weighing at least 2.5 kg) for the treatment of Chagas disease (American Trypanosomiasis) caused by Trypanosoma cruzi"
+    },
+    {
+     "src": "S34",
+     "quote": "It is not recommended to be used during pregnancy as data from animal studies indicate that it may harm the baby."
+    }
+   ],
+   "name": "Nifurtimox (LAMPIT)",
+   "use": "Acute, congenital, and reactivated Chagas disease",
+   "watch": "Treatment is often discontinued due to a required prolonged course and various adverse effects. It is not recommended to be used during pregnancy as data from animal studies indicate that it may harm the baby.",
+   "standing": "Approved"
+  },
+  {
+   "text": "Beta-blockers are used to treat heart failure in people with Chagas heart disease. They are considered safe and should be encouraged.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The use of β-blockers in patients with Chagas disease and heart failure is safe, well tolerated, and should be encouraged."
+    }
+   ],
+   "name": "Beta-blockers",
+   "use": "Heart failure in Chagas heart disease",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Heart transplantation is the only treatment option in severe cases of Chagas heart disease.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "in severe cases, the only treatment option is heart transplantation."
+    }
+   ],
+   "name": "Heart transplantation",
+   "use": "Severe Chagas heart disease",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Surgical or conservative treatment may be needed for gut problems like megacolon or megaesophagus, depending on how severe they are.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Whereas, to patients with digestive involvement, conservative or even surgical treatment is indicated depending on the stage of the disease ()."
+    }
+   ],
+   "name": "Surgical or conservative treatment for gut disease",
+   "use": "Megacolon or megaesophagus",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Fexinidazole is a new drug being tested in clinical trials for Chagas disease.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "some clinical trials such as fexinidazole (a new drug candidate), dosing regimens for the treatment of adult patients with CD, optimization of PCR technique to assess parasitological response for patients with chronic CD, population pharmacokinetics study of benznidazole in children with CD and a proof-of-concept study of E1224 (a new drug candidate) to treat adult patients with CD are being evaluated ()."
+    }
+   ],
+   "name": "Fexinidazole",
+   "use": "Chagas disease",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "E1224 is a new drug. In one proof-of-concept trial, it displayed a transient, suppressive effect on parasite clearance, whereas benznidazole showed early and sustained efficacy until 12 months of follow-up.",
+   "evidence": [
+    {
+     "src": "S23",
+     "quote": "E1224 is the first new chemical entity developed for Chagas disease in decades."
+    },
+    {
+     "src": "S23",
+     "quote": "E1224 displayed a transient, suppressive effect on parasite clearance, whereas benznidazole showed early and sustained efficacy until 12 months of follow-up."
+    }
+   ],
+   "name": "E1224",
+   "use": "Chronic Chagas disease",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "LXE408 is a new drug being tested in a phase 2 trial for chronic Chagas disease.",
+   "evidence": [
+    {
+     "src": "S35",
+     "quote": "A Study of Efficacy, Safety, Tolerability of LXE408 in Participants With Chronic Chagas Disease.. Status: RECRUITING. Phase: PHASE2. Tests: LXE408, Placebo, Benznidazole. Ages: 18 Years to 60 Years."
+    },
+    {
+     "src": "S35",
+     "quote": "This study is to investigate the ability of LXE408 to clear or reduce the level of parasites in the blood of people with chronic Chagas disease."
+    }
+   ],
+   "name": "LXE408",
+   "use": "Chronic Chagas disease",
+   "watch": "",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "Chagas disease is not inherited. It is an infection that can be passed from mother to child during pregnancy or birth.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "In this situation, the transmission occurs mainly through blood transfusion, organ transplantation or vertical transmission from mother to child."
+    }
+   ],
+   "q": "Is Chagas disease inherited?"
+  },
+  {
+   "text": "The risk of a baby being infected when the mother has Chagas disease is around 5 percent. Testing and treatment of the mother before pregnancy can reduce this risk.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "According to the World Health Organization (), there are 1,124,930 women between 15 and 44 years old infected with T. cruzi in Latin America, and the overall risk of congenital T. cruzi infection in children born from infected mothers is around 5% ()."
+    },
+    {
+     "src": "S11",
+     "quote": "Regarding the chronic asymptomatic patients, careful follow-up is indicated, with the use of antiparasitic drug therapy recommended in particular cases, such as childbearing-aged women, where treatment can prevent congenital infection and in some cases the development of heart disease (, )."
+    }
+   ],
+   "q": "What is the risk of passing it to a baby?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Pregnancy: Treatment of chronic Chagas disease during pregnancy is not recommended due to risk of embryo-fetal toxicity from benznidazole or nifurtimox. If a pregnant woman presents with acute symptomatic Chagas disease, the risks versus benefits of treatment to the mother and the fetus should be evaluated on a case-by-case basis.",
+   "evidence": [
+    {
+     "src": "S38",
+     "quote": "Since pregnancy findings are inconsistent, treatment of chronic Chagas disease during pregnancy is not recommended due to risk of embryo-fetal toxicity from Benznidazole Tablets."
+    },
+    {
+     "src": "S39",
+     "quote": "Since pregnancy findings are inconsistent, treatment of chronic Chagas disease during pregnancy is not recommended due to risk of embryo-fetal toxicity from LAMPIT."
+    },
+    {
+     "src": "S38",
+     "quote": "If a pregnant woman presents with acute symptomatic Chagas disease, the risks versus benefits of treatment with Benznidazole Tablets to the mother and the fetus should be evaluated on a case-by-case basis."
+    },
+    {
+     "src": "S39",
+     "quote": "If a pregnant woman presents with acute symptomatic Chagas disease, the risks versus benefits of treatment with LAMPIT to the mother and the fetus should be evaluated on a case-by-case basis."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Mental health: Chagas disease is a chronic condition that can be stressful.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Chagas disease is a neglected chronic condition with a high burden of morbidity and mortality. It has considerable psychological, social, and economic impacts."
+    }
+   ],
+   "title": "Mental health"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Does benznidazole help in chronic Chagas heart disease?",
+   "a": {
+    "text": "In a nonrandomized study of 566 adults with chronic infection but no heart failure, fewer treated patients had disease progression or new electrocardiogram abnormalities compared with untreated patients.",
+    "evidence": [
+     {
+      "src": "S21",
+      "quote": "Design Clinical trial with unblinded, nonrandom assignment of patients to intervention or control groups."
+     },
+     {
+      "src": "S21",
+      "quote": "Patients 566 patients 30 to 50 years of age with 3 positive results on serologic tests and without heart failure."
+     },
+     {
+      "src": "S21",
+      "quote": "Fewer treated patients had progression of disease (12 of 283 [4%] vs. 40 of 283 [14%]; adjusted hazard ratio, 0.24 [95% CI, 0.10 to 0.59]; P = 0.002) or developed abnormalities on electrocardiography (15 of 283 [5%] vs. 45 of 283 [16%]; adjusted hazard ratio, 0.27 [CI, 0.13 to 0.57]; P = 0.001) compared with untreated patients."
+     }
+    ]
+   },
+   "b": {
+    "text": "In the BENEFIT trial, benznidazole did not delay the clinical progression of the most severe forms of cardiomyopathy in patients with chronic Chagas heart disease.",
+    "evidence": [
+     {
+      "src": "S11",
+      "quote": "in a multi-center study, named BENEFIT (Benznidazole Evaluation for Interrupting Trypanosomiasis), patients with CCC were treated with benznidazole and no delay in the clinical progression was observed for the most severe forms of cardiomyopathy ()."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What type of Chagas disease do I have (acute, chronic, or indeterminate)?",
+    "What tests do I need to check my heart and gut?",
+    "How often should I have check-ups?"
+   ]
+  },
+  {
+   "when": "About treatment",
+   "qs": [
+    "Do I need antiparasitic treatment, and if so, which one?",
+    "What side effects should I watch for?",
+    "Can I take this treatment if I am pregnant or planning a pregnancy?"
+   ]
+  },
+  {
+   "when": "About daily life",
+   "qs": [
+    "Can I work or go to school normally?",
+    "What should I do if I have new symptoms like chest pain or severe constipation?",
+    "How can I protect my family from getting infected?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not yet known why some people develop heart or gut disease while others do not. The factors that cause the disease to progress from the silent phase to the symptomatic phase are still unknown.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Despite efforts to understand the parasitic tropism for certain tissues, such as the heart, the factors involved in the clinical progression from indeterminate to symptomatic forms are still unknown."
+    }
+   ]
+  },
+  {
+   "text": "It is not known whether benznidazole is associated with cancer in humans.",
+   "evidence": [
+    {
+     "src": "S38",
+     "quote": "It is not known whether benznidazole is associated with carcinogenicity in humans."
+    }
+   ]
+  },
+  {
+   "text": "It is not known whether nifurtimox can harm a baby in pregnancy in humans.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "Currently, there are not enough data to know if this is also the case in humans."
+    }
+   ]
+  }
+ ]
+}

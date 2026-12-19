@@ -1,0 +1,414 @@
+{
+ "orpha": "470",
+ "slug": "lysinuric-protein-intolerance",
+ "name": "Lysinuric protein intolerance",
+ "synonyms": [
+  "Hyperdibasic aminoaciduria",
+  "LPI"
+ ],
+ "generated": "2026-12-18",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:470",
+   "url": "https://www.orpha.net/en/disease/detail/470",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Noguchi 2019: Overview of symptoms and treatment for lysinuric protein intolerance",
+   "url": "https://doi.org/10.1038/s10038-019-0620-6",
+   "kind": "review"
+  },
+  "S3": {
+   "label": "Pané 2023: Lysinuric Protein Intolerance and Its Nutritional and Multisystemic Challenges in Pregnancy: A Case Report and Literature Review",
+   "url": "https://doi.org/10.3390/jcm12196405",
+   "kind": "review"
+  },
+  "S4": {
+   "label": "Quan 2023: [Enteral nutrition support for lysinuric protein intolerance: a case report and literature review]",
+   "url": "https://doi.org/10.7499/j.issn.1008-8830.2306148",
+   "kind": "review"
+  },
+  "S5": {
+   "label": "Tan 2026: From metabolic disorder to autoimmunity: lupus-like immune dysregulation in children with SLC7A7-associated lysinuric protein intolerance",
+   "url": "https://doi.org/10.1186/s12887-026-07467-1",
+   "kind": "review"
+  },
+  "S6": {
+   "label": "Mauhin 2017: Update on Lysinuric Protein Intolerance, a Multi-faceted Disease Retrospective cohort analysis from birth to adulthood",
+   "url": "https://doi.org/10.1186/s13023-016-0550-8",
+   "kind": "study"
+  },
+  "S8": {
+   "label": "Nicolas 2016: Renal Involvement in a French Paediatric Cohort of Patients with Lysinuric Protein Intolerance",
+   "url": "https://doi.org/10.1007/8904_2015_509",
+   "kind": "study"
+  },
+  "S10": {
+   "label": "Mikołajek-Bedner 2013: Pregnancy delivery and puerperium in a patient with lysinuric protein intolerance--a case report",
+   "url": "https://doi.org/10.17772/gp/1621",
+   "kind": "study"
+  },
+  "S12": {
+   "label": "Wahrmann 2027: Increased Mortality in Lysinuric Protein Intolerance: A Nationwide Matched Cohort Register Study",
+   "url": "https://doi.org/10.1002/jimd.70283",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Lysinuric protein intolerance (LPI) is a rare inherited condition where the body cannot properly transport certain amino acids. It is caused by changes in the SLC7A7 gene and is passed down in an autosomal recessive pattern.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Lysinuric protein intolerance (LPI) is caused by dysfunction of the dibasic amino acid membrane transport owing to the functional abnormality of y + L amino acid transporter-1 (y + LAT-1). LPI is associated with autosomal recessive inheritance and pathological variants in the responsible gene SLC7A7 are also observed."
+   },
+   {
+    "src": "S3",
+    "quote": "Lysinuric protein intolerance (LPI) is a rare inborn error of metabolism (IEM), classified as an inherited aminoaciduria, caused by mutations in the SLC7A7 gene, leading to a defective cationic amino acid transport."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Lysinuric protein intolerance (LPI) is a rare metabolic disorder caused by mutations in the SLC7A7 gene, which encodes the y+LAT1 transporter. This defect impairs the transport of cationic amino acids, such as lysine, arginine, and ornithine, in the intestines and kidneys. The condition is inherited in an autosomal recessive pattern.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Lysinuric protein intolerance (LPI) is caused by dysfunction of the dibasic amino acid membrane transport owing to the functional abnormality of y + L amino acid transporter-1 (y + LAT-1). LPI is associated with autosomal recessive inheritance and pathological variants in the responsible gene SLC7A7 are also observed."
+    },
+    {
+     "src": "S8",
+     "quote": "Lysinuric protein intolerance (LPI) is a rare autosomal recessive metabolic disorder, caused by defective transport of cationic amino acids at the basolateral membrane of epithelial cells, typically in intestines and kidneys. The SLC7A7 gene, mutated in LPI patients, encodes the light subunit (y+LAT1) of a member of the heterodimeric amino acid transporter family."
+    }
+   ]
+  },
+  {
+   "text": "The clinical presentation of LPI is highly variable. Early signs often include failure to thrive and vomiting after weaning. As the disease progresses, it can lead to serious complications involving multiple organ systems, including the lungs (alveolar proteinosis), kidneys (kidney failure), and the immune system (auto-immune complications).",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The disease is characterised by protein-rich food intolerance with secondary urea cycle disorder, but symptoms are heterogeneous ranging from infiltrative lung disease, kidney failure to auto-immune complications."
+    },
+    {
+     "src": "S8",
+     "quote": "The diagnosis of LPI is difficult due to unspecific clinical features: protein intolerance, failure to thrive and vomiting after weaning. Later on, patients may present delayed growth osteoporosis, hepatosplenomegaly, muscle hypotonia and life-threatening complications such as alveolar proteinosis, haemophagocytic lymphohistiocytosis and macrophage activation syndrome."
+    }
+   ]
+  },
+  {
+   "text": "Nutritional therapy plays a crucial role in the comprehensive treatment of LPI. However, while therapeutic interventions can prevent hyperammonemic episodes to some extent, progression of pulmonary and renal complications cannot be prevented, thereby influencing prognosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Furthermore, although therapeutic interventions can prevent hyperammonemic episodes to some extent, progression of pulmonary and renal complications cannot be prevented, thereby influencing prognosis."
+    },
+    {
+     "src": "S4",
+     "quote": "Nutritional therapy plays a crucial role in the comprehensive treatment of LPI."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "LPI is a rare condition with a prevalence at birth of 1-9 per 100 000 in Europe, Italy, Finland, and Japan.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-9 / 100 000. Prevalence at birth, Italy: 1-9 / 100 000. Prevalence at birth, Finland: 1-9 / 100 000. Prevalence at birth, Japan: 1-9 / 100 000."
+    }
+   ],
+   "value": "1-9 / 100 000"
+  },
+  {
+   "text": "The condition is caused by mutations in the SLC7A7 gene and is inherited in an autosomal recessive pattern.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Genes: SLC7A7. Age of onset: Infancy, Neonatal. Inheritance: Autosomal recessive."
+    }
+   ],
+   "value": "SLC7A7"
+  },
+  {
+   "text": "Failure to thrive is a very frequent sign, occurring in 99-80% of cases.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Failure to thrive: Very frequent (99-80%)."
+    }
+   ],
+   "value": "99-80%"
+  },
+  {
+   "text": "Patients with LPI had an almost eightfold risk of death compared to matched controls.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Patients with lysinuric protein intolerance had an annual mortality rate of 1.51% and an almost eightfold risk of death compared with controls."
+    }
+   ],
+   "value": "almost eightfold"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A mutation in the SLC7A7 gene leads to a defective y+LAT1 transporter.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Lysinuric protein intolerance (LPI) is caused by dysfunction of the dibasic amino acid membrane transport owing to the functional abnormality of y + L amino acid transporter-1 (y + LAT-1)."
+    },
+    {
+     "src": "S3",
+     "quote": "Lysinuric protein intolerance (LPI) is a rare inborn error of metabolism (IEM), classified as an inherited aminoaciduria, caused by mutations in the SLC7A7 gene, leading to a defective cationic amino acid transport."
+    }
+   ]
+  },
+  {
+   "text": "This defect impairs the absorption of cationic amino acids in the intestines and their reabsorption in the kidneys.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Lysinuric protein intolerance (LPI) is a rare autosomal recessive metabolic disorder, caused by defective transport of cationic amino acids at the basolateral membrane of epithelial cells, typically in intestines and kidneys."
+    }
+   ]
+  },
+  {
+   "text": "The transport defect can cause urea cycle dysfunction, leading to hyperammonemia.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Although the former can cause death, malnutrition, and urea cycle dysfunction (hyperammonemia), the latter can induce renal, pulmonary, and immune disorders."
+    }
+   ]
+  },
+  {
+   "text": "The transport defect in non-polarized cells, such as lymphocytes and macrophages, can induce renal, pulmonary, and immune disorders.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "in recent years, transport defects in non-polarized cells such as lymphocytes and macrophages have also been recognized as important. Although the former can cause death, malnutrition, and urea cycle dysfunction (hyperammonemia), the latter can induce renal, pulmonary, and immune disorders."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "In infancy and early childhood, LPI often presents with severe digestive system symptoms, malnutrition, and growth retardation after the introduction of solid foods.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Most children with LPI experienced disease onset after weaning or introduction of complementary foods, presenting with severe digestive system symptoms, malnutrition, and growth retardation."
+    }
+   ],
+   "age": "Infancy and early childhood",
+   "title": "Early onset"
+  },
+  {
+   "text": "In older children and adults, the disease can progress to involve the kidneys, leading to chronic kidney disease and kidney failure.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Kidney disease was observed in all patients: tubulopathy (11/11), proteinuria (4/16) and kidney failure (7/16), which was more common in older patients (mean age of onset 17.7 years, standard deviation 5.33 years), with heterogeneous patterns including a lupus nephritis."
+    }
+   ],
+   "age": "Older children and adults",
+   "title": "Progressive kidney disease"
+  },
+  {
+   "text": "Pulmonary alveolar proteinosis is a frequent and severe complication that can develop early and is associated with an increased risk of death.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "As expected, early pulmonary involvement with alveolar proteinosis is frequent and severe, being associated with an increased risk of death."
+    }
+   ],
+   "age": "Early",
+   "title": "Lung complications"
+  }
+ ],
+ "body": [
+  {
+   "text": "The digestive system is often affected early, with severe digestive system symptoms, malnutrition, and growth retardation.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Most children with LPI experienced disease onset after weaning or introduction of complementary foods, presenting with severe digestive system symptoms, malnutrition, and growth retardation."
+    }
+   ],
+   "part": "Digestive system",
+   "name": "Gastrointestinal issues"
+  },
+  {
+   "text": "Renal involvement is a serious complication with tubular and more rarely, glomerular lesions that may lead to end-stage kidney disease.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Renal involvement is also a serious complication with tubular and more rarely, glomerular lesions that may lead to end-stage kidney disease (ESKD)."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Kidney disease"
+  },
+  {
+   "text": "The immune system can be dysregulated, leading to lupus-like immune dysregulation, which is rare and clinically heterogeneous.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "LPI-associated lupus-like immune dysregulation is rare and clinically heterogeneous."
+    }
+   ],
+   "part": "Immune system",
+   "name": "Immune dysregulation"
+  }
+ ],
+ "checks": [
+  {
+   "text": "All LPI patients should be monitored for renal disease regularly.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Our results suggest all LPI patients should be monitored for renal disease regularly."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Renal monitoring",
+   "who": "All LPI patients",
+   "start": "",
+   "repeat": "Regularly"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Diagnosis of LPI can be difficult due to unspecific clinical features such as protein intolerance, failure to thrive, and vomiting after weaning.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The diagnosis of LPI is difficult due to unspecific clinical features: protein intolerance, failure to thrive and vomiting after weaning."
+    }
+   ]
+  },
+  {
+   "text": "Accurate diagnosis requires an integrated assessment of genetic, metabolic, and immunologic data.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Accurate diagnosis requires an integrated assessment of genetic, metabolic, and immunologic data."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "LPI can be mistaken for other conditions due to its unspecific clinical features, such as protein intolerance, failure to thrive, and vomiting after weaning.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The diagnosis of LPI is difficult due to unspecific clinical features: protein intolerance, failure to thrive and vomiting after weaning."
+    }
+   ],
+   "name": "Other causes of failure to thrive"
+  }
+ ],
+ "treatments": [],
+ "family": [
+  {
+   "text": "LPI is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated SLC7A7 gene, one from each parent, to have the condition.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "LPI is associated with autosomal recessive inheritance and pathological variants in the responsible gene SLC7A7 are also observed."
+    }
+   ],
+   "q": "How is LPI inherited?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Pregnancy in women with LPI is associated with a significantly increased risk of serious complications, including acute hyperammonemia, preeclampsia, and postpartum bleeding.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Nevertheless, the course of pregnancy in women with LPI is associated with a significantly increased risk of serious complications, including acute hyperammonemia, preeclampsia and postpartum bleeding, as well as fetus intrauterine growth retardation."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "In many cases, intensive metabolic monitoring and a proper diet with protein limitation and appropriate amino acids supplementation may significantly reduce the risk for both the mother and the newborn during pregnancy.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "In many cases, intensive metabolic monitoring and a proper diet with protein limitation and appropriate amino acids supplementation may significantly reduce the risk for both the mother and the newborn."
+    }
+   ],
+   "title": "Pregnancy management"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is LPI primarily a metabolic or an immune disorder?",
+   "a": {
+    "text": "LPI is primarily a metabolic disorder caused by a defect in amino acid transport, which can cause urea cycle dysfunction (hyperammonemia).",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "Lysinuric protein intolerance (LPI) is caused by dysfunction of the dibasic amino acid membrane transport owing to the functional abnormality of y + L amino acid transporter-1 (y + LAT-1)."
+     },
+     {
+      "src": "S2",
+      "quote": "Although the former can cause death, malnutrition, and urea cycle dysfunction (hyperammonemia), the latter can induce renal, pulmonary, and immune disorders."
+     }
+    ]
+   },
+   "b": {
+    "text": "Transport defects in non-polarized cells like lymphocytes and macrophages can induce immune disorders.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "in recent years, transport defects in non-polarized cells such as lymphocytes and macrophages have also been recognized as important. Although the former can cause death, malnutrition, and urea cycle dysfunction (hyperammonemia), the latter can induce renal, pulmonary, and immune disorders."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the specific genetic mutation in my child's SLC7A7 gene?",
+    "What are the early signs of LPI that we should watch for?",
+    "How will we monitor my child's kidney and lung function?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "What are the goals of the nutritional therapy for my child?",
+    "How will we manage hyperammonemia if it occurs?",
+    "What are the signs of an immune flare-up that we should be aware of?"
+   ]
+  },
+  {
+   "when": "For the future",
+   "qs": [
+    "What are the long-term complications of LPI that we should be prepared for?",
+    "How will LPI affect my child's growth and development?",
+    "What are the options for genetic counseling for our family?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "Such pathological conditions are currently being explored and further investigation would prove beneficial.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Such pathological conditions are currently being explored and further investigation would prove beneficial."
+    }
+   ]
+  }
+ ]
+}

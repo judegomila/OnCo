@@ -1,0 +1,291 @@
+{
+ "orpha": "66661",
+ "slug": "mast-cell-sarcoma",
+ "name": "Mast cell sarcoma",
+ "synonyms": [],
+ "generated": "2026-12-19",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:66661",
+   "url": "https://www.orpha.net/en/disease/detail/66661",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Weiler 2014: Mast cell sarcoma: clinical management",
+   "url": "https://doi.org/10.1016/j.iac.2014.01.004",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Monnier 2016: Mast cell sarcoma: new cases and literature review",
+   "url": "https://doi.org/10.18632/oncotarget.11812",
+   "kind": "review"
+  },
+  "S4": {
+   "label": "Matsumoto 2022: Mast cell sarcoma: clinicopathologic and molecular analysis of 10 new cases and review of literature",
+   "url": "https://doi.org/10.1038/s41379-022-01014-w",
+   "kind": "review"
+  }
+ },
+ "tldr": {
+  "text": "Mast cell sarcoma is a very rare cancer of mast cells that forms solid, aggressive tumours. It can appear at any age and often starts in the bone. Treatment is difficult, and the outlook is poor.",
+  "evidence": [
+   {
+    "src": "S3",
+    "quote": "Mast cell sarcoma (MCS) is a rare form of mastocytosis characterized by the presence of solid tumor(s) comprising malignant mast cells that harbor destructive infiltration capability and metastatic potential."
+   },
+   {
+    "src": "S4",
+    "quote": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis characterized by invasive malignant mast cell growth and metastatic potential."
+   },
+   {
+    "src": "S3",
+    "quote": "From our analysis, it appears that MCS can occur at any age."
+   },
+   {
+    "src": "S4",
+    "quote": "The bone was the most common site of involvement, as noted in 9/10 of cases."
+   },
+   {
+    "src": "S3",
+    "quote": "The prognosis of patients with MCS is poor, with a median survival time of less than 18 months, and progression to mast cell leukemia is not unusual."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis, a group of conditions where abnormal mast cells build up in the body. Unlike other mast cell disorders, MCS forms solid tumours made of malignant mast cells. These tumours are aggressive, meaning they can invade nearby tissues and spread to other parts of the body.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis characterized by invasive malignant mast cell growth and metastatic potential."
+    },
+    {
+     "src": "S3",
+     "quote": "Mast cell sarcoma (MCS) is a rare form of mastocytosis characterized by the presence of solid tumor(s) comprising malignant mast cells that harbor destructive infiltration capability and metastatic potential."
+    }
+   ]
+  },
+  {
+   "text": "There is no standard treatment plan. In a review of 10 new cases, the bone was the most common site, involved in 9 out of 10 patients. The median age at diagnosis in that group was 54.5 years, but the condition can occur at any age. In that group of 10 cases, it affected men and women equally.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "From the analyses of our 10 cases, MCS equally involved males and females with a median age of 54.5 years (range 1-63). The bone was the most common site of involvement, as noted in 9/10 of cases."
+    },
+    {
+     "src": "S3",
+     "quote": "From our analysis, it appears that MCS can occur at any age."
+    },
+    {
+     "src": "S2",
+     "quote": "There is no standard therapy for the disorder."
+    }
+   ]
+  },
+  {
+   "text": "Because there are no standard treatments, the role of targeted therapies and bone marrow transplantation warrants further investigation. These are not yet proven to work for MCS.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Because conventional chemotherapies usually fail, the role of targeted therapies and bone marrow transplantation warrants further investigation in such aggressive neoplasms."
+    },
+    {
+     "src": "S4",
+     "quote": "Taken together, there are no standardized therapeutic regimens available for MCS at this time, and the prognosis is dismal. Therefore, it is critical to further investigate and characterize this rare entity, with the hope of improving diagnostic accuracy and providing more effective, targeted therapies."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Where it usually starts",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "The bone was the most common site of involvement, as noted in 9/10 of cases."
+    }
+   ],
+   "value": "Bone"
+  },
+  {
+   "text": "Median age at diagnosis in one study of 10 cases",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "From the analyses of our 10 cases, MCS equally involved males and females with a median age of 54.5 years (range 1-63)."
+    }
+   ],
+   "value": "54.5 years"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Abnormal mast cells form a solid tumour.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Mast cell sarcoma (MCS) is a rare form of mastocytosis characterized by the presence of solid tumor(s) comprising malignant mast cells that harbor destructive infiltration capability and metastatic potential."
+    }
+   ]
+  },
+  {
+   "text": "The tumour can invade nearby tissues.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis characterized by invasive malignant mast cell growth and metastatic potential."
+    }
+   ]
+  },
+  {
+   "text": "The tumour can spread to other parts of the body.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Mast cell sarcoma (MCS) is a rare form of mastocytosis characterized by the presence of solid tumor(s) comprising malignant mast cells that harbor destructive infiltration capability and metastatic potential."
+    }
+   ]
+  },
+  {
+   "text": "The disease can progress to mast cell leukemia.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The prognosis of patients with MCS is poor, with a median survival time of less than 18 months, and progression to mast cell leukemia is not unusual."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "MCS can occur at any age, from infancy to older adulthood.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "From the analyses of our 10 cases, MCS equally involved males and females with a median age of 54.5 years (range 1-63)."
+    },
+    {
+     "src": "S3",
+     "quote": "From our analysis, it appears that MCS can occur at any age."
+    }
+   ],
+   "age": "Any age",
+   "title": "Any age"
+  }
+ ],
+ "body": [
+  {
+   "text": "Bone: The most common site of involvement, seen in 9 out of 10 cases in one study.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "The bone was the most common site of involvement, as noted in 9/10 of cases."
+    }
+   ],
+   "part": "Bone",
+   "name": "Bone"
+  },
+  {
+   "text": "Spleen: Enlargement of the spleen (splenomegaly) is a frequent sign.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Signs and how often they occur: Splenomegaly: Frequent (79-30%)."
+    }
+   ],
+   "part": "Spleen",
+   "name": "Spleen"
+  },
+  {
+   "text": "Ears: Hypoplasia (underdevelopment) of the ear cartilage is a frequent sign.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypoplasia of the ear cartilage: Frequent (79-30%)."
+    }
+   ],
+   "part": "Ears",
+   "name": "Ears"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "Diagnosis is very challenging because of marked morphologic variations and significant immunophenotypic overlap with other neoplasms.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Diagnosis of MCS is very challenging due to its marked morphologic variations and significant immunophenotypic overlap with other neoplasms."
+    }
+   ]
+  },
+  {
+   "text": "Special stains and markers help identify mast cells. In one study, the tumour cells consistently expressed CD43, CD117, mast cell tryptase, and CD33.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "By immunohistochemical staining, MCS consistently expressed CD43 (8/8), CD117 (10/10), and mast cell tryptase (10/10), as well as CD13 (3/3) and CD33 (10/10), with variable positivity of CD2 (1/9), CD25 (4/9), CD30 (5/8), and CD68 (5/9)."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "MCS can mimic other tumors because the cells look very different from normal cells.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Histological diagnosis can be difficult because MCS is frequently composed of highly atypical neoplastic mast cells and can thus mimic other tumors."
+    }
+   ],
+   "name": "Other tumors"
+  }
+ ],
+ "treatments": [],
+ "family": [],
+ "living": [],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What tests are needed to confirm the diagnosis?",
+    "Which specialists should be involved in my care?",
+    "What are the goals of treatment in my case?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "What side effects should I watch for?",
+    "How will we know if the treatment is working?",
+    "Are there any clinical trials I could join?"
+   ]
+  },
+  {
+   "when": "After treatment",
+   "qs": [
+    "How often will I need follow-up scans or blood tests?",
+    "What signs should I look out for that might mean the cancer has come back?",
+    "How can I manage the emotional impact of this diagnosis?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "There are no standard treatments for MCS, and the role of targeted therapies and bone marrow transplantation is not yet clear.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Because conventional chemotherapies usually fail, the role of targeted therapies and bone marrow transplantation warrants further investigation in such aggressive neoplasms."
+    },
+    {
+     "src": "S4",
+     "quote": "Taken together, there are no standardized therapeutic regimens available for MCS at this time, and the prognosis is dismal. Therefore, it is critical to further investigate and characterize this rare entity, with the hope of improving diagnostic accuracy and providing more effective, targeted therapies."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "orpha": "70578",
+ "slug": "adult-acute-respiratory-distress-syndrome",
+ "name": "Adult acute respiratory distress syndrome",
+ "synonyms": [
+  "Adult ARDS"
+ ],
+ "generated": "2026-12-19",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:70578",
+   "url": "https://www.orpha.net/en/disease/detail/70578",
+   "kind": "orphanet"
+  },
+  "S3": {
+   "label": "Rozencwajg 2016: Outcomes and survival prediction models for severe adult acute respiratory distress syndrome treated with extracorporeal membrane oxygenation",
+   "url": "https://doi.org/10.1186/s13054-016-1568-y",
+   "kind": "review"
+  },
+  "S4": {
+   "label": "Dushianthan 2023: Pulmonary Surfactant in Adult ARDS: Current Perspectives and Future Directions",
+   "url": "https://doi.org/10.3390/diagnostics13182964",
+   "kind": "review"
+  },
+  "S5": {
+   "label": "Sanivarapu 2023: A Systematic Review of Mortality Rates Among Adult Acute Respiratory Distress Syndrome Patients Undergoing Extracorporeal Membrane Oxygenation Therapy",
+   "url": "https://doi.org/10.7759/cureus.43590",
+   "kind": "review"
+  }
+ },
+ "tldr": {
+  "text": "Adult acute respiratory distress syndrome (ARDS) is a sudden, serious lung condition where fluid builds up in the air sacs, making it hard to breathe. Sepsis is the primary risk factor for its development.",
+  "evidence": [
+   {
+    "src": "S4",
+    "quote": "ARDS is a heterogenous disease process characterized by pathological changes of diffuse alveolar damage with alveolar epithelial and endothelial injury, leading to alveolar capillary leak and pulmonary oedema"
+   },
+   {
+    "src": "S4",
+    "quote": "Sepsis from both direct and indirect lung injury is the primary risk factor for development of ARDS"
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Adult ARDS is a severe, acute lung injury causing fluid-filled air sacs and low blood oxygen. Doctors must rule out heart failure as the cause of the fluid build-up.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "According to the current Berlin definition, ARDS is diagnosed when there is an acute onset (<7 days) of symptoms, the presence of bilateral radiological opacities, varying severity of arterial hypoxemia (PaO 2 /FiO 2 ratio < 100 mmHg: Severe, PaO 2 /FiO 2 ratio: 100–200 mmHg as moderate, PaO 2 /FiO 2 : 200–300 mmHg as mild) and the absence of cardiogenic cause for pulmonary oedema"
+    }
+   ]
+  },
+  {
+   "text": "The condition is highly variable. Some analyses suggest people may have a 'hyper-inflammatory' type or a 'hypo-inflammatory' type, which can change how they respond to treatment.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Recently, post hoc analyses of published ARDS randomized controlled trials suggest the existence of phenotypes according to the degree of lung and systemic inflammation as hyper-inflammatory and hypo-inflammatory with variations in responses to treatment"
+    },
+    {
+     "src": "S4",
+     "quote": "The mortality outcome is also variable between patients depending on the cause of ARDS. For instance, direct ARDS from pulmonary etiology associated with sepsis has a much higher mortality than-non-pulmonary ARDS without sepsis"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is in the United States each year",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Annual incidence, United States: 6-9 / 10 000."
+    }
+   ],
+   "value": "6-9 per 10 000"
+  },
+  {
+   "text": "Main cause",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Sepsis from both direct and indirect lung injury is the primary risk factor for development of ARDS"
+    }
+   ],
+   "value": "Sepsis"
+  },
+  {
+   "text": "Severity of oxygen levels",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "varying severity of arterial hypoxemia (PaO 2 /FiO 2 ratio < 100 mmHg: Severe, PaO 2 /FiO 2 ratio: 100–200 mmHg as moderate, PaO 2 /FiO 2 : 200–300 mmHg as mild)"
+    }
+   ],
+   "value": "PaO2/FiO2 ratio"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "An initial injury, such as a lung infection (pneumonia) or a body-wide infection (sepsis), is a risk factor for ARDS.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Sepsis from both direct and indirect lung injury is the primary risk factor for development of ARDS"
+    }
+   ]
+  },
+  {
+   "text": "The lungs show damage to the air sacs and blood vessels, causing them to leak fluid into the air spaces.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "ARDS is a heterogenous disease process characterized by pathological changes of diffuse alveolar damage with alveolar epithelial and endothelial injury, leading to alveolar capillary leak and pulmonary oedema"
+    }
+   ]
+  },
+  {
+   "text": "The fluid-filled air sacs cannot move enough oxygen into the blood, leading to low oxygen levels (hypoxemia).",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Clinically, patients present with poor alveolar compliance, non-hydrostatic pulmonary oedema, and hypoxemic respiratory failure"
+    }
+   ]
+  },
+  {
+   "text": "The lungs become stiff and hard to inflate, which makes breathing very difficult and can lead to respiratory failure.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Clinically, patients present with poor alveolar compliance, non-hydrostatic pulmonary oedema, and hypoxemic respiratory failure"
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "This condition is defined as an adult disease.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Adult."
+    }
+   ],
+   "age": "Adult",
+   "title": "Adult"
+  }
+ ],
+ "body": [
+  {
+   "text": "Lungs: The main part of the body affected. The air sacs fill with fluid.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "ARDS is a heterogenous disease process characterized by pathological changes of diffuse alveolar damage with alveolar epithelial and endothelial injury, leading to alveolar capillary leak and pulmonary oedema"
+    }
+   ],
+   "part": "Lungs",
+   "name": "Lungs"
+  },
+  {
+   "text": "Blood vessels: The lining of the blood vessels in the lungs can be damaged, causing them to leak.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "ARDS is a heterogenous disease process characterized by pathological changes of diffuse alveolar damage with alveolar epithelial and endothelial injury, leading to alveolar capillary leak and pulmonary oedema"
+    }
+   ],
+   "part": "Blood vessels",
+   "name": "Blood vessels"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "ARDS is diagnosed using a set of criteria called the Berlin definition. This includes a sudden onset of symptoms (within 7 days), a chest X-ray or CT scan showing fluid in both lungs, low blood oxygen levels, and the absence of heart failure as the cause.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "According to the current Berlin definition, ARDS is diagnosed when there is an acute onset (<7 days) of symptoms, the presence of bilateral radiological opacities, varying severity of arterial hypoxemia (PaO 2 /FiO 2 ratio < 100 mmHg: Severe, PaO 2 /FiO 2 ratio: 100–200 mmHg as moderate, PaO 2 /FiO 2 : 200–300 mmHg as mild) and the absence of cardiogenic cause for pulmonary oedema"
+    }
+   ]
+  },
+  {
+   "text": "It can be hard to diagnose because it is an 'under-recognized syndrome' due to the complexity of its diagnostic criteria.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "It is an under-recognized syndrome even in an intensive care unit setting due to the complexity around the multi-component nature of its diagnostic definition, which has been evolving over the past 50 years"
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Heart failure: The key difference is that in ARDS, the fluid is not caused by a cardiogenic cause.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "According to the current Berlin definition, ARDS is diagnosed when there is an acute onset (<7 days) of symptoms, the presence of bilateral radiological opacities, varying severity of arterial hypoxemia (PaO 2 /FiO 2 ratio < 100 mmHg: Severe, PaO 2 /FiO 2 ratio: 100–200 mmHg as moderate, PaO 2 /FiO 2 : 200–300 mmHg as mild) and the absence of cardiogenic cause for pulmonary oedema"
+    }
+   ],
+   "name": "Heart failure"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "A machine that breathes for the person. It is used to support breathing and oxygen levels.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "In addition, protective-lung mechanical ventilation [] and adjuvant therapies such as prone positioning [] and neuromuscular blockers [] have contributed to improvements in overall ARDS mortality."
+    }
+   ],
+   "name": "Mechanical ventilation",
+   "use": "To support breathing and oxygen levels",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Lying the patient on their stomach. This has contributed to improvements in overall ARDS mortality.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "In addition, protective-lung mechanical ventilation [] and adjuvant therapies such as prone positioning [] and neuromuscular blockers [] have contributed to improvements in overall ARDS mortality."
+    }
+   ],
+   "name": "Prone positioning",
+   "use": "To improve overall ARDS mortality",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Medicines to stop the muscles that help with breathing from moving. This has contributed to improvements in overall ARDS mortality.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "In addition, protective-lung mechanical ventilation [] and adjuvant therapies such as prone positioning [] and neuromuscular blockers [] have contributed to improvements in overall ARDS mortality."
+    }
+   ],
+   "name": "Neuromuscular blockers",
+   "use": "To improve overall ARDS mortality",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "After surviving ARDS, people can have long-term effects. This can include weakness from the time in intensive care, trouble with exercise, and changes in lung function.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Reported long-term sequelae include ICU-acquired weakness, exercise limitation, frozen shoulders, vocal-cord dysfunction or recurrent reactive airways disease which may contribute to social isolation, psychological morbidity and sexual dysfunction"
+    }
+   ],
+   "title": "Physical health"
+  },
+  {
+   "text": "Mental health can be significantly affected. Studies have found that a large number of survivors experience anxiety, depression, or symptoms of post-traumatic stress disorder (PTSD) in the years after their illness.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "In a large cohort of 109 patients with ARDS, 51% of patients reported at least one episode of depression and/or severe anxiety within 5 years of follow-up"
+    },
+    {
+     "src": "S3",
+     "quote": "Finally, 25–34% of ECMO patients reported long-term anxiety and depression symptoms, with 15% considered at risk of post-traumatic stress disorder"
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Many people are able to return to work after recovering from ARDS. In one study, 77% of patients had returned to work five years after leaving intensive care, almost all to their original job.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Nevertheless, 77% of patients returned to work; almost all to their original work 5 years after ICU discharge."
+    }
+   ],
+   "title": "Work"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Does surfactant replacement help in ARDS?",
+   "a": {
+    "text": "A post-hoc analysis of a specific type of surfactant suggested it might improve oxygen levels in people with a direct lung injury, like pneumonia.",
+    "evidence": [
+     {
+      "src": "S4",
+      "quote": "Subsequent post hoc, subgroup pooled analysis of rSP-C trials showed improved oxygenation and reduced mortality in those with direct lung injury with either pneumonia or aspiration compared to those with other causes of ARDS"
+     }
+    ]
+   },
+   "b": {
+    "text": "However, a large trial of surfactant replacement in ARDS was stopped early because it showed no benefit in survival or oxygen levels. A meta-analysis of all the trials confirmed there is no survival benefit.",
+    "evidence": [
+     {
+      "src": "S4",
+      "quote": "This trial of 843 direct ARDS patients was stopped early due to futility and failed to show any improvement in oxygenation or survival outcomes."
+     },
+     {
+      "src": "S4",
+      "quote": "A meta-analysis combining all these trials confirmed the findings of no survival benefits and lack of oxygenation improvement"
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the most likely cause of my ARDS?",
+    "How severe is my case according to the Berlin definition?",
+    "What is the plan for my treatment in the next 24 hours?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "How is the breathing machine helping my lungs?",
+    "Are there any signs that my condition is getting better or worse?",
+    "What are the risks of the treatments I am receiving?"
+   ]
+  },
+  {
+   "when": "After discharge",
+   "qs": [
+    "What long-term effects should I expect?",
+    "What kind of follow-up care do I need?",
+    "How can I get support for my mental health?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not fully understood why the surfactant in the lungs becomes abnormal in ARDS. It is unclear if this is the main cause of the lung injury or a result of it.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Although surfactant abnormalities are consistently seen in ARDS patients, whether they are the primary cause of lung injury, or a consequence of the initial insult is not fully understood."
+    }
+   ]
+  },
+  {
+   "text": "The best way to use ECMO is still debated. It is not yet known exactly which patients will benefit the most, when to start it, and how to manage it to get the best outcome.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Nevertheless, the optimal management of ARDS patients undergoing ECMO and their mortality rates remain subjects of controversy."
+    },
+    {
+     "src": "S3",
+     "quote": "await with interest future prospective interventional studies to inform clinicians about when, how and on whom to perform ECMO."
+    }
+   ]
+  },
+  {
+   "text": "The long-term effects of ECMO on survivors are not fully known.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The few studies of long-term outcome after ECMO are described in Table ."
+    }
+   ]
+  }
+ ]
+}

@@ -129,6 +129,15 @@ const saysNothing = (t: Row & { name: string }) => {
   const name = new Set(norm(t.name).split(/[^a-z0-9]+/));
   return norm(t.text).split(/[^a-z0-9]+/).filter((w) => w && !name.has(w)).length < 4;
 };
+/** "Surgical repair: The resection..." under the heading "Surgical repair": the heading is enough. */
+const unheaded = (c: Row) => {
+  const { name, part, title } = c as unknown as Record<string, string | undefined>;
+  for (const h of [name, part, title]) {
+    if (!h || !c.text.toLowerCase().startsWith(`${h.toLowerCase()}: `)) continue;
+    const rest = c.text.slice(h.length + 2).trim();
+    if (rest.split(/\s+/).length >= 4) c.text = rest[0].toUpperCase() + rest.slice(1);
+  }
+};
 const AVOID = /\buse: [^|]*\b(avoid|not to be used|must not)|strictly avoid|absolutely contraindicated|must (never|not) be (used|given)/i;
 const LIFESPAN = /life expectancy|life ?span|median (overall )?survival|-year (overall )?survival|survival rate|\bmortality\b|death rate|case fatality/i;
 /** Everything a claim says, as the reader of the page would see it. */
@@ -190,6 +199,7 @@ async function main() {
     for (const c of rows) {
       // A quotation too short to count is left out when the claim has others; what
       // remains must still support all of it.
+      unheaded(c);
       const long = c.evidence.filter((e) => !tooShort(e, pack));
       if (long.length) c.evidence = long;
       const v = check({ text: said(c), evidence: c.evidence }, pack);
@@ -199,6 +209,9 @@ async function main() {
       else if ((draft.treatments as Row[]).includes(c) && AVOID.test(said(c))) out.set(c, "check: this is something to avoid, not a treatment. Drop it here");
       // "Cleft lip and alveolus is usually treated by a team of specialists" opened a page without saying what it is.
       else if (c === (draft.tldr as Row) && /^[^.]*\b(is|are) (usually |often |typically |generally )?(treated|managed|diagnosed|cared for)\b/i.test(c.text)) out.set(c, "check: the first sentence must say what the condition is, not how it is treated or found");
+      // "Baby is struggling to feed: Feeding difficulties" was called urgent on the strength of how common it is.
+      else if ((draft.urgent as Row[]).includes(c) && (c.text.split(/\s+/).length < 5 || c.evidence.every((e) => pack.sources.find((x) => x.id === e.src)?.kind === "orphanet")))
+        out.set(c, 'check: "text" must say in a sentence why this is dangerous, from a passage that says so. How common a sign is does not make it urgent. If no passage does, drop it');
       // The writer is told to leave these out; a program makes sure.
       else if (!(draft.treatments as Row[]).includes(c) && LIFESPAN.test(said(c))) out.set(c, "check: leave out how long people live and how many die. Say the rest without it, or drop it");
       // Four treatments for alpha-1-antitrypsin deficiency had only their own name as what they were shown to do.
@@ -259,6 +272,18 @@ async function main() {
     mend([c], "\n\nThe page cannot go out without this claim, so do not drop it. Cut it to the one or two plain sentences its passages state outright, in every field: take out each detail the reason objects to, and any other detail no passage gives. Leave \"watch\" empty rather than add to it.");
     const why = failing([c]).get(c);
     if (why) bad.set(c, why); else bad.delete(c);
+  }
+  // One misquoted passage beside three true ones cost coarctation of the aorta its main treatment, stents. What is left
+  // of such a claim is checked again from the start, on its true passages alone.
+  const partly = [...bad.keys()].filter((c) => {
+    const real = c.evidence.filter((e) => norm(pack.sources.find((x) => x.id === e.src)?.text ?? "").includes(norm(e.quote)));
+    if (!real.length || real.length === c.evidence.length) return false;
+    c.evidence = real;
+    return true;
+  });
+  if (partly.length) {
+    const still = failing(partly);
+    for (const c of partly) if (still.has(c)) bad.set(c, still.get(c)!); else bad.delete(c);
   }
   writeFileSync(join(dir, "dropped.json"), JSON.stringify([...bad].map(([claim, why]) => ({ why, claim })), null, 1));
   console.log(`${sentBack - bad.size} mended, ${bad.size} dropped, ${claims.length - bad.size} kept; $${spent.toFixed(2)}`);

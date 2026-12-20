@@ -17,7 +17,8 @@ export type Verdict = { ok: true } | { ok: false; why: string };
 export const norm = (s: string) => s.normalize("NFKC").replace(/(\d)[·∙⋅](?=\d)/g, "$1.").toLowerCase().replace(/[‐-―−]/g, "-").replace(/[‘’“”"'`]/g, "").replace(/\[[\s,;-]*\]|\([\s,;]*\)/g, " ").replace(/\s+/g, " ").replace(/ ?- ?/g, "-").replace(/ ([,.;:)%])/g, "$1").trim();
 
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-const numbers = (s: string) => new Set([...norm(s).replace(/(\d),(?=\d{3}\b)/g, "$1").matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0]))));
+/** "10,000" and Orphanet's "10 000" are one figure: read as 10 and 0, the second cost pages how common a disease is. */
+const numbers = (s: string) => new Set([...norm(s).replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d.,]*\d)/g, (n) => n.replaceAll(" ", "")).matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0]))));
 
 /**
  * Fewer than four words support nothing, except a whole line of Orphanet's record ("Inheritance: Autosomal recessive."),

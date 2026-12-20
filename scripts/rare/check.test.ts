@@ -47,6 +47,13 @@ describe("the claim check", () => {
     expect(c("Ages 0-3 years.", "All were diagnosed by 2 years of age").ok).toBe(false);
     expect(c("10-2 of them.", "All were diagnosed by 2 years of age").ok).toBe(false);
   });
+  it("reads 10 000 as 10,000, and not as 1,000", () => {
+    const at = (text: string) => check({ text, evidence: [{ src: "S1", quote: "Point prevalence, Europe: 6-9 / 10 000." }] }, { ...pack, sources: [{ ...pack.sources[0], text: "Point prevalence, Europe: 6-9 / 10 000." }] } as Pack).ok;
+    expect(at("6 to 9 in 10,000 people.")).toBe(true);
+    expect(at("6 to 9 in 10 000 people.")).toBe(true);
+    expect(at("6 to 9 in 1,000 people.")).toBe(false);
+    expect(at("6 to 9 in 100,000 people.")).toBe(false);
+  });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);
     expect(c("5 of 122 people.", "Of 122 patients, four developed Wilms tumour").ok).toBe(false);

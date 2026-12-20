@@ -42,13 +42,22 @@ async function drafterUp() {
     await sleep(60000);
   }
 }
+/** Europe PMC answered 503 for an hour and the diseases next in line were marked failed (19 December 2026): wait for it. */
+let sourceDown = false;
+async function sourceUp() {
+  for (let i = 0; sourceDown; i++) {
+    try { if ((await fetch("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=anemia&format=json&pageSize=1", { signal: AbortSignal.timeout(30000) })).ok) { sourceDown = false; return; } } catch { /* down */ }
+    if (i % 6 === 0) console.log("waiting for Europe PMC");
+    await sleep(300000);
+  }
+}
 const tries: Record<string, number> = {};
 if (!(budget > 0)) throw new Error("give a budget in dollars, for example --budget 250");
 
-/** "again": tried, paid for, and to be tried once more; what it cost is carried into the next attempt. */
-type Done = { status: "written" | "failed" | "again"; name: string; slug?: string; spent: number; error?: string; at: string };
+/** "again": tried, paid for, and to be tried once more; "revise": written, and to go through the checks again as it stands (pipeline.ts --revise). What it cost is carried on. */
+type Done = { status: "written" | "failed" | "again" | "revise"; name: string; slug?: string; spent: number; error?: string; at: string };
 const state: Record<string, Done> = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : {};
-const queue = (JSON.parse(readFileSync(join(ROOT, "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; name: string; route?: string }>).filter((d) => (!state[d.orpha] || state[d.orpha].status === "again") && d.route !== "cancer-page");
+const queue = (JSON.parse(readFileSync(join(ROOT, "scripts/rare/queue.json"), "utf8")).diseases as Array<{ orpha: string; name: string; route?: string }>).filter((d) => (!state[d.orpha] || state[d.orpha].status === "again" || state[d.orpha].status === "revise") && d.route !== "cancer-page");
 let retried = 0;
 const retry: Array<{ orpha: string; name: string }> = [];
 const total = () => Object.values(state).reduce((n, d) => n + d.spent, 0) + retried;
@@ -76,9 +85,11 @@ function writeIndex() {
   ].join("\n"));
 }
 
+const revising = (d: { orpha: string }) => state[d.orpha]?.status === "revise";
+
 function run(d: { orpha: string; name: string }): Promise<void> {
   return new Promise<void>((done) => {
-    const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha], { cwd: ROOT });
+    const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha, ...(revising(d) ? ["--revise"] : [])], { cwd: ROOT });
     let out = "";
     child.stdout.on("data", (b) => { out += b; });
     child.stderr.on("data", (b) => { out += b; });
@@ -86,8 +97,9 @@ function run(d: { orpha: string; name: string }): Promise<void> {
       const slug = /wrote \S*\/([^/.]+)\.json/.exec(out)?.[1];
       const cost = Number([...out.matchAll(/\$(\d+\.\d\d)/g)].pop()?.[1] ?? 0);
       // The draft never reached the box, or a public source timed out (Achondroplasia, 19 December 2026): what was spent
-      // still counts, and the disease is tried again (three times at most).
-      if (code !== 0 && /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 3) {
+      // still counts, and the disease is tried again (six times at most).
+      if (code !== 0 && /source unreachable: www\.ebi\.ac\.uk/.test(out)) sourceDown = true;
+      if (code !== 0 && /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 6) {
         retried += cost;
         console.log(`again later ${d.name} (ORPHA:${d.orpha}) $${cost.toFixed(2)}: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
         retry.push(d);
@@ -96,7 +108,7 @@ function run(d: { orpha: string; name: string }): Promise<void> {
       const spent = cost + (state[d.orpha]?.spent ?? 0);
       state[d.orpha] = code === 0 && slug
         ? { status: "written", name: d.name, slug, spent, at: new Date().toISOString() }
-        : { status: "failed", name: d.name, spent, error: out.trim().split("\n").slice(-2).join(" ").slice(0, 400), at: new Date().toISOString() };
+        : { status: "failed", name: d.name, slug: state[d.orpha]?.slug, spent, error: out.trim().split("\n").slice(-2).join(" ").slice(0, 400), at: new Date().toISOString() };
       writeFileSync(STATE, JSON.stringify(state, null, 1));
       if (slug) writeIndex();
       console.log(`${state[d.orpha].status} ${d.name} (ORPHA:${d.orpha}) $${spent.toFixed(2)}; total $${total().toFixed(2)}${state[d.orpha].error ? `: ${state[d.orpha].error}` : ""}`);
@@ -122,6 +134,8 @@ async function main() {
     if (again) i--;
     if (!d) { if (running.size) await Promise.race(running); continue; }
     await drafterUp();
+    // A revision needs no source fetched, so it need not wait.
+    if (!revising(d)) await sourceUp();
     // Every page in flight could cost as much as the dearest so far.
     if (total() + margin() * (running.size + 1) > budget) { console.log(`stopping: $${total().toFixed(2)} spent of $${budget}`); break; }
     const p = run(d).finally(() => running.delete(p));

@@ -16,7 +16,25 @@ export type Verdict = { ok: true } | { ok: false; why: string };
  */
 export const norm = (s: string) => s.normalize("NFKC").replace(/(\d)[·∙⋅](?=\d)/g, "$1.").toLowerCase().replace(/[‐-―−]/g, "-").replace(/[‘’“”"'`]/g, "").replace(/\[[\s,;-]*\]|\([\s,;]*\)/g, " ").replace(/\s+/g, " ").replace(/ ?- ?/g, "-").replace(/ ([,.;:)%])/g, "$1").trim();
 
-const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+const TENS = ["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+/**
+ * The figures a passage spells out. Abstracts open "Forty-four patients", and read only as far as twelve that lost a
+ * trial of 44 people from its own page (20 December 2026). "One hundred and five" is left alone, not read as 1 and 5.
+ */
+export const spelled = (quote: string) => {
+  const out: string[] = [], words = norm(quote).split(/[^a-z]+/), big = /^(hundred|thousand|million|billion)s?$/;
+  for (let i = 0; i < words.length; i++) {
+    const ten = TENS.indexOf(words[i]), unit = WORDS.indexOf(words[i]);
+    if (ten < 0 && unit < 0) continue;
+    const after = ten < 0 ? -1 : WORDS.indexOf(words[i + 1]), joined = after > 0 && after < 10;
+    const start = i;
+    if (joined) i++;
+    if (big.test(words[i + 1] ?? "") || big.test(words[start - 1] ?? "") || words[start - 1] === "and" && big.test(words[start - 2] ?? "")) continue;
+    out.push(String(ten < 0 ? unit : (ten + 2) * 10 + (joined ? after : 0)));
+  }
+  return out;
+};
 /** "10,000" and Orphanet's "10 000" are one figure: read as 10 and 0, the second cost pages how common a disease is. */
 const numbers = (s: string) => new Set([...norm(s).replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d.,]*\d)/g, (n) => n.replaceAll(" ", "")).matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0]))));
 
@@ -32,6 +50,25 @@ export const tooShort = ({ src, quote }: Evidence, pack: Pack) =>
 export const unnamed = (text: string, pack: Pack) => [pack.name, ...pack.synonyms].filter((n) => /\d/.test(n) && n.length > 4)
   .reduce((t, n) => t.replace(new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), "it"), text);
 
+/**
+ * True when twelve words or more in a row are the source's own. The quotation is kept beside the claim; the claim itself
+ * has to be ours, in words a family can follow. An open model copied in 474 of 1,562 claims where Claude had in 154 of
+ * 28,697 (19 December 2026).
+ */
+export const copied = (c: Claim, run = 12) => {
+  const words = (s: string) => norm(s).split(/[^\p{L}\p{N}.%]+/u).map((w) => w.replace(/\.$/, "")).filter(Boolean);
+  const mine = words(c.text);
+  return c.evidence.some(({ quote }) => {
+    const theirs = ` ${words(quote).join(" ")} `;
+    for (let i = 0; i + run <= mine.length; i++) if (theirs.includes(` ${mine.slice(i, i + run).join(" ")} `)) return true;
+    return false;
+  });
+};
+
+/** Abbreviations a family would have to look up: "SSc-ILD", "PVR", but not "MRI", nor one spelled out beside it, "(PVR)". */
+export const shorthand = (text: string) => [...new Set(text.match(/\b[A-Z][A-Za-z]*[A-Z][A-Za-z]*\b/g) ?? [])]
+  .filter((w) => w.length <= 6 && (w.match(/[A-Z]/g) ?? []).length >= 2 && !/^(DNA|RNA|FDA|MRI|CT|ECG|EKG|HIV|AIDS|UK|US|USA|EU|NHS|IQ|ICU|AB|II|III|IV|VI{0,3}|IX|XI{0,3}|XX|XY|Mc[A-Z]\w*)$/.test(w) && !text.includes(`(${w})`));
+
 export function check(c: Claim, pack: Pack): Verdict {
   if (!c.evidence.length) return { ok: false, why: "no quotation" };
   const have = new Set<string>();
@@ -41,8 +78,7 @@ export function check(c: Claim, pack: Pack): Verdict {
     if (tooShort({ src, quote }, pack)) return { ok: false, why: "a quotation is too short to support anything" };
     if (!norm(s.text).includes(norm(quote))) return { ok: false, why: `this quotation is not in ${src}, word for word: ${quote.slice(0, 120)}` };
     for (const n of numbers(quote)) have.add(n);
-    const words = norm(quote).split(/[^a-z]+/);
-    WORDS.forEach((w, i) => { if (words.includes(w)) have.add(String(i)); });
+    for (const n of spelled(quote)) have.add(n);
   }
   // A name carries its own numbers ("FOXP3", "NCT0123"); only free-standing figures in the claim have to be quoted.
   // "0-6 months" is how a writer puts "the first 6 months": the nought that opens a range is not a figure of its own.

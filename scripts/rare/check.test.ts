@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { check, unnamed } from "./check";
+import { copied, spelled, shorthand, check, unnamed } from "./check";
 import type { Pack } from "./gather";
 
 const pack = { orpha: "1", slug: "x", name: "X", synonyms: [], gathered: "2026-12-09", sources: [{ id: "S1", kind: "study", label: "", url: "", text: "Of 122 patients, four developed Wilms tumour (3.3%).  All were diagnosed by 2 years of age." }] } as Pack;
@@ -58,6 +58,22 @@ describe("the claim check", () => {
     const down = { ...pack, name: "Down syndrome", synonyms: ["Trisomy 21"] } as Pack;
     expect(unnamed("Trisomy 21 affects 21 people.", down)).toBe("it affects 21 people.");
     expect(unnamed("4 of 122 people.", pack)).toBe("4 of 122 people.");
+  });
+  it("finds a text that copies twelve words of its source, and lets a shorter phrase pass", () => {
+    const quote = "Primary repair in the first year of life is the most prevalent strategy in most centres, and lifelong care is required.";
+    const at = (text: string) => copied({ text, evidence: [{ src: "S1", quote }] });
+    expect(at("Primary repair in the first year of life is the most prevalent strategy.")).toBe(true);
+    expect(at("Doctors say primary repair, in the first year of life, is the most prevalent strategy.")).toBe(true);
+    expect(at("Most babies have the repair in the first year of life, and need check-ups for life.")).toBe(false);
+  });
+  it("finds abbreviations nobody has explained", () => {
+    expect(shorthand("Mycophenolate is recommended for SSc-ILD.")).toEqual(["SSc", "ILD"]);
+    expect(shorthand("Scarring of the lungs (ILD) is treated early in ILD. An MRI helps.")).toEqual([]);
+    expect(shorthand("Tocilizumab is approved by the FDA for type II disease.")).toEqual([]);
+  });
+  it("reads figures that are spelled out, and does not take a hundred apart", () => {
+    expect(spelled("Forty-four patients were randomised; twenty two had surgery, ninety did not, four died")).toEqual(["44", "22", "90", "4"]);
+    expect(spelled("One hundred and five children, two thousand adults and nineteen others")).toEqual(["19"]);
   });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);

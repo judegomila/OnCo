@@ -33,7 +33,7 @@ export function isFor(indications: string, form: string, fullNames: string[]): b
   }
   const flat = (x: string) => x.toLowerCase().replace(/[\s-]+/g, " ");
   const mentions = indications.split(/(?<=[.:•])\s+/).filter((x) => flat(x).includes(flat(form)));
-  return !mentions.length || mentions.some((x) => !/not (indicated|approved|recommended) (for|in)\b|associated with an? (\w+ )?risk of|dyscrasias/i.test(x));
+  return !mentions.length || mentions.some((x) => !/not (indicated|approved|recommended) (for|in)\b|associated with an? (\w+ )?risk of|dyscrasias|has also been employed/i.test(x));
 }
 
 export const slugOf = (name: string) => name.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

@@ -170,19 +170,9 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0727da38-afe7-4e45-821b-2ab5ac5a8e5f",
    "kind": "label"
   },
-  "S51": {
-   "label": "FDA label: Desmopressin",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=078c3f03-84eb-4350-9525-93f783c2b947",
-   "kind": "label"
-  },
   "S52": {
    "label": "FDA label: REBINYN",
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ea37235-35fd-410d-b8c4-40ba15fe1294",
-   "kind": "label"
-  },
-  "S53": {
-   "label": "FDA label: DESMOPRESSIN ACETATE",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15179e0c-f677-307f-d1e1-5910de4c212f",
    "kind": "label"
   },
   "S54": {
@@ -1157,39 +1147,6 @@
    "use": "Preventing bleeds in people aged 6 and over, with or without inhibitors",
    "watch": "Blood clots were reported in 2 of 259 patients (0.8%), in people with several risk factors. It may harm an unborn baby.",
    "standing": "Approved"
-  },
-  {
-   "text": "Desmopressin can help some people with haemophilia A, but all its labels say it is not indicated for haemophilia B.",
-   "evidence": [
-    {
-     "src": "S50",
-     "quote": "DDAVP is not indicated for the treatment of hemophilia A with factor VIII coagulant activity levels equal to or less than 5%, or for the treatment of hemophilia B, or in patients who have factor VIII antibodies."
-    },
-    {
-     "src": "S51",
-     "quote": "Desmopressin acetate is not indicated for the treatment of hemophilia A with factor VIII coagulant activity levels equal to or less than 5%, or for the treatment of hemophilia B, or in patients who have factor VIII antibodies."
-    },
-    {
-     "src": "S53",
-     "quote": "Desmopressin Acetate Injection is not indicated for the treatment of hemophilia A with factor VIII coagulant activity levels equal to or less than 5%, or for the treatment of hemophilia B, or in patients who have factor VIII antibodies."
-    },
-    {
-     "src": "S50",
-     "quote": "DDAVP Injection 4 mcg/mL is indicated for patients with hemophilia A with factor VIII coagulant activity levels greater than 5%."
-    },
-    {
-     "src": "S50",
-     "quote": "von Willebrand's Disease (Type I) DDAVP Injection 4 mcg/mL is indicated for patients with mild to moderate classic von Willebrand's Disease (Type I) with factor VIII levels greater than 5%."
-    },
-    {
-     "src": "S50",
-     "quote": "Diabetes Insipidus DDAVP Injection 4 mcg/mL is indicated as antidiuretic replacement therapy in the management of central (cranial) diabetes insipidus"
-    }
-   ],
-   "name": "Desmopressin (DDAVP)",
-   "use": "Not for haemophilia B. It is licensed for some haemophilia A, some von Willebrand disease and diabetes insipidus.",
-   "watch": "Not indicated for haemophilia B.",
-   "standing": "In use"
   },
   {
    "text": "Regular high doses of factor IX, sometimes given with medicines that calm the immune system, to train the body to accept factor IX. One report describes a 7-year-old child whose inhibitor cleared, but this often does not work.",

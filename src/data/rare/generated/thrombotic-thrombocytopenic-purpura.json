@@ -1135,27 +1135,6 @@
    "standing": "Approved"
   },
   {
-   "text": "Its labels warn of a risk of life-threatening blood problems including TTP. Of 97 cases of the clotting disorder linked to ticlopidine, 80% had severe ADAMTS13 deficiency, confirming TTP.",
-   "evidence": [
-    {
-     "src": "S48",
-     "quote": "Because ticlopidine is associated with a risk of life-threatening blood dyscrasias including thrombotic thrombocytopenic purpura (TTP), neutropenia/agranulocytosis and aplastic anemia (see BOX WARNING and WARNINGS ), ticlopidine should be reserved for patients who are intolerant or allergic to aspirin therapy or who have failed aspirin therapy."
-    },
-    {
-     "src": "S52",
-     "quote": "TICLID is indicated: to reduce the risk of thrombotic stroke (fatal or nonfatal) in patients who have experienced stroke precursors, and in patients who have had a completed thrombotic stroke."
-    },
-    {
-     "src": "S6",
-     "quote": "Of 97 cases of TMA associated with ticlopidine, 80% had severely deficient ADAMT13 activity confirming the diagnosis of TTP."
-    }
-   ],
-   "name": "Ticlopidine (Ticlid)",
-   "use": "Not a TTP treatment: a medicine to lower the risk of stroke. It is listed here because it can trigger TTP.",
-   "watch": "Can cause TTP. The labels reserve it for people who cannot take aspirin or for whom aspirin has not worked.",
-   "standing": "In use"
-  },
-  {
    "text": "These can be considered when TTP is refractory (not responding) or relapses.",
    "evidence": [
     {
@@ -1418,6 +1397,24 @@
     }
    ],
    "title": "If you cannot accept blood products"
+  },
+  {
+   "text": "Ticlopidine (Ticlid), a medicine given to lower the risk of stroke, can cause TTP. Its labels warn of a risk of life-threatening blood problems including TTP. Of 97 cases of the clotting disorder linked to ticlopidine, 80% had severe ADAMTS13 deficiency, confirming TTP.",
+   "evidence": [
+    {
+     "src": "S48",
+     "quote": "Because ticlopidine is associated with a risk of life-threatening blood dyscrasias including thrombotic thrombocytopenic purpura (TTP), neutropenia/agranulocytosis and aplastic anemia (see BOX WARNING and WARNINGS ), ticlopidine should be reserved for patients who are intolerant or allergic to aspirin therapy or who have failed aspirin therapy."
+    },
+    {
+     "src": "S52",
+     "quote": "TICLID is indicated: to reduce the risk of thrombotic stroke (fatal or nonfatal) in patients who have experienced stroke precursors, and in patients who have had a completed thrombotic stroke."
+    },
+    {
+     "src": "S6",
+     "quote": "Of 97 cases of TMA associated with ticlopidine, 80% had severely deficient ADAMT13 activity confirming the diagnosis of TTP."
+    }
+   ],
+   "title": "A medicine that can trigger TTP"
   }
  ],
  "differ": [

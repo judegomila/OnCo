@@ -1,0 +1,589 @@
+{
+ "orpha": "79432",
+ "slug": "oculocutaneous-albinism-type-2",
+ "name": "Oculocutaneous albinism type 2",
+ "synonyms": [
+  "OCA2"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:79432",
+   "url": "https://www.orpha.net/en/disease/detail/79432",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Marshood 2022: Management of complicated proliferative diabetic retinopathy in a patient with oculocutaneous albinism",
+   "url": "https://doi.org/10.1016/j.ajoc.2022.101681",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Kromberg 2023: Determining a Worldwide Prevalence of Oculocutaneous Albinism: A Systematic Review",
+   "url": "https://doi.org/10.1167/iovs.64.10.14",
+   "kind": "review"
+  },
+  "S9": {
+   "label": "Neveu 2022: Ophthalmological Manifestations of Oculocutaneous and Ocular Albinism: Current Perspectives",
+   "url": "https://doi.org/10.2147/opth.s329282",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Ma 2023: Oculocutaneous albinism: epidemiology, genetics, skin manifestation, and psychosocial issues",
+   "url": "https://doi.org/10.1007/s00403-022-02335-1",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Teramae 2019: The Molecular Basis of Chemical Chaperone Therapy for Oculocutaneous Albinism Type 1A",
+   "url": "https://doi.org/10.1016/j.jid.2018.10.033",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Kubasch 2017: [Oculocutaneous and ocular albinism]",
+   "url": "https://doi.org/10.1007/s00105-017-4061-x",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Ruiz-Sanchez 2020: Amelanotic melanoma in a patient with oculocutaneous albinism",
+   "url": "https://doi.org/10.5070/d3265048785",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Maia 2015: Quality of life in patients with oculocutaneous albinism",
+   "url": "https://doi.org/10.1590/abd1806-4841.20153498",
+   "kind": "study"
+  },
+  "S19": {
+   "label": "Rosenmann 2009: Prenatal molecular diagnosis of oculocutaneous albinism (OCA) in a large cohort of Israeli families",
+   "url": "https://doi.org/10.1002/pd.2317",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "Schidlowski 2020: Non-syndromic Oculocutaneous Albinism: Novel Genetic Variants and Clinical Follow Up of a Brazilian Pediatric Cohort",
+   "url": "https://doi.org/10.3389/fgene.2020.00397",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Oculocutaneous albinism type 2 is an inherited condition that reduces pigment in the skin, hair, and eyes. It causes light sensitivity, reduced vision, and a higher risk of skin cancer.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Oculocutaneous albinism type 2. ORPHA:79432. Also called: OCA2."
+   },
+   {
+    "src": "S2",
+    "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+   },
+   {
+    "src": "S1",
+    "quote": "Photophobia: Frequent (79-30%)."
+   },
+   {
+    "src": "S1",
+    "quote": "Reduced visual acuity: Frequent (79-30%)."
+   },
+   {
+    "src": "S10",
+    "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "OCA2 is caused by mutations in the OCA2 gene, which encodes the P protein. This protein helps stabilize tyrosinase and transport tyrosine in melanosomes, so its loss disrupts melanin production.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "OCA2 (OMIM #203200) is caused by mutations in OCA which spans 345kb of genomic DNA and encodes P protein. The P protein stabilizes tyrosinase and enables transport of melanosomal tyrosine. Mutations involving OCA2 thereby disturb pigmentation by affecting normal functioning of melanosomal tyrosine/tyrosinase."
+    }
+   ]
+  },
+  {
+   "text": "The condition is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the altered gene, one from each parent, to be affected.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal recessive."
+    },
+    {
+     "src": "S9",
+     "quote": "The hallmark clinical features of OCA include congenital hypopigmentation of the skin, hair and eyes, with an autosomal recessive inheritance mode."
+    }
+   ]
+  },
+  {
+   "text": "OCA2 is the most common form of albinism globally, with a prevalence of almost 1 in 3,900 in southern Africa, 1 in 10,000 in African Americans, and 1 in 30,000 in Caucasians. In three European countries, the mean prevalence of OCA was 1 in 12,000 (range 1 in 10,000 to 1 in 15,000), which may be underestimated because the phenotype in fair-skinned populations may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "OCA2 is the commonest globally with a prevalence of almost 1 in 3900 in southern parts of Africa, 1 in 10,000 in African Americans and 1 in 30,000 in Caucasians."
+    },
+    {
+     "src": "S7",
+     "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+    }
+   ]
+  },
+  {
+   "text": "The main ocular features shared by oculocutaneous albinism and ocular albinism include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation, and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies. Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies."
+    },
+    {
+     "src": "S9",
+     "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
+    }
+   ]
+  },
+  {
+   "text": "People with oculocutaneous albinism have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas. These patients should be examined in the dermatology department at least once a year.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
+    },
+    {
+     "src": "S15",
+     "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+    }
+   ]
+  },
+  {
+   "text": "There is no effective treatment for OCA at present. Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "No effective treatment for OCA is available at present."
+    },
+    {
+     "src": "S14",
+     "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "OCA2 is the most common type of albinism worldwide.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "OCA2 is the commonest globally with a prevalence of almost 1 in 3900 in southern parts of Africa, 1 in 10,000 in African Americans and 1 in 30,000 in Caucasians."
+    }
+   ],
+   "value": "Most common"
+  },
+  {
+   "text": "Inheritance is autosomal recessive, requiring two copies of the altered gene.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal recessive."
+    }
+   ],
+   "value": "Autosomal recessive"
+  },
+  {
+   "text": "Visual acuity is typically reduced, ranging from 20/60 to 20/400.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
+    }
+   ],
+   "value": "20/60 to 20/400"
+  },
+  {
+   "text": "People with OCA2 are at increased risk of skin cancers, especially squamous cell carcinoma.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
+    }
+   ],
+   "value": "Increased risk"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Melanoma in oculocutaneous albinism patients are often amelanotic, which makes their clinical diagnosis very difficult. These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Melanoma in oculocutaneous albinism patients are often amelanotic, which makes their clinical diagnosis very difficult."
+    },
+    {
+     "src": "S15",
+     "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+    }
+   ],
+   "sign": "New or changing skin lesion"
+  }
+ ],
+ "how": [
+  {
+   "text": "Mutations in the OCA2 gene lead to a defective P protein.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "OCA2 (OMIM #203200) is caused by mutations in OCA which spans 345kb of genomic DNA and encodes P protein."
+    }
+   ]
+  },
+  {
+   "text": "The defective P protein cannot properly stabilize tyrosinase or transport tyrosine in melanosomes.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The P protein stabilizes tyrosinase and enables transport of melanosomal tyrosine. Mutations involving OCA2 thereby disturb pigmentation by affecting normal functioning of melanosomal tyrosine/tyrosinase."
+    }
+   ]
+  },
+  {
+   "text": "This disrupts melanin production in the skin, hair, and eyes.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+    }
+   ]
+  },
+  {
+   "text": "Reduced melanin in the skin removes UV protection, increasing the risk of sun damage and skin cancer.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Age of onset is infancy or neonatal. Nystagmus (involuntary eye movements) in albinism is conjugate pendular or jerk type and develops within the first few weeks of life.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Infancy, Neonatal."
+    },
+    {
+     "src": "S9",
+     "quote": "Nystagmus in albinism is conjugate pendular or jerk type and develops within the first few weeks of life."
+    }
+   ],
+   "age": "Infancy",
+   "title": "Infancy"
+  },
+  {
+   "text": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment. High hyperopia and astigmatism are commonly reported in albinism.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
+    },
+    {
+     "src": "S9",
+     "quote": "High hyperopia and astigmatism are commonly reported in albinism."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies."
+    }
+   ],
+   "part": "Eyes",
+   "name": "Eyes"
+  },
+  {
+   "text": "Hypopigmentation of the skin and freckling are frequent. Basal cell carcinoma, squamous cell carcinoma of the skin, and cutaneous melanoma are occasional.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypopigmentation of the skin: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Freckling: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Basal cell carcinoma: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Squamous cell carcinoma of the skin: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Cutaneous melanoma: Occasional (29-5%)."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin"
+  },
+  {
+   "text": "Hypopigmentation, often blonde to red in OCA2.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "OCA2 is milder in presentation with creamy skin color and blonde to red hair."
+    }
+   ],
+   "part": "Hair",
+   "name": "Hair"
+  }
+ ],
+ "checks": [
+  {
+   "text": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+    }
+   ],
+   "organ": "Skin",
+   "test": "Dermatological examination",
+   "who": "People with OCA2",
+   "start": "",
+   "repeat": "At least once a year"
+  },
+  {
+   "text": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Ophthalmological examination",
+   "who": "People with OCA2",
+   "start": "",
+   "repeat": ""
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The hallmark clinical features of OCA include congenital hypopigmentation of the skin, hair and eyes, with an autosomal recessive inheritance mode.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The hallmark clinical features of OCA include congenital hypopigmentation of the skin, hair and eyes, with an autosomal recessive inheritance mode."
+    }
+   ]
+  },
+  {
+   "text": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies.",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+    }
+   ]
+  },
+  {
+   "text": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm, typically revealed using visual electrophysiology and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm,,, typically revealed using visual electrophysiology (see below) and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children."
+    }
+   ]
+  },
+  {
+   "text": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Ocular albinism is distinguished by predominant involvement of the ocular tissues and X-linked inheritance, with the ocular hypopigmentation occurring to a lesser degree than in OCA.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Ocular albinism is distinguished by predominant involvement of the ocular tissues and X-linked inheritance, with the ocular hypopigmentation occurring to a lesser degree than in OCA."
+    }
+   ],
+   "name": "Ocular albinism"
+  },
+  {
+   "text": "Mild albinism phenotypes may be mistaken as infantile nystagmus syndrome or retinal dystrophy.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Mild albinism phenotypes may be mistaken as infantile nystagmus syndrome or retinal dystrophy (see later)."
+    }
+   ],
+   "name": "Infantile nystagmus syndrome"
+  },
+  {
+   "text": "In the differential diagnostics these can be distinguished from rarer syndromes with partial albinism, which are frequently associated with susceptibility to infections and neurological symptoms.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "In the differential diagnostics these can be distinguished from rarer syndromes with partial albinism, which are frequently associated with susceptibility to infections and neurological symptoms."
+    }
+   ],
+   "name": "Syndromic OCA"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+    }
+   ],
+   "name": "Sun protection",
+   "use": "Prevention of skin cancer",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+    }
+   ],
+   "name": "Ophthalmological care",
+   "use": "Management of visual impairment",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "A total of 55 prenatal tests were performed in 37 families; in 26 families the propositus was the child, and in 11, a parent or a close relative.",
+   "evidence": [
+    {
+     "src": "S19",
+     "quote": "A total of 55 prenatal tests were performed in 37 families; in 26 families the propositus was the child, and in 11, a parent or a close relative."
+    }
+   ],
+   "q": "Is prenatal testing possible?"
+  }
+ ],
+ "living": [
+  {
+   "text": "The presence of nystagmus does not limit the reading speed in albinism if words are presented with sufficient magnification. Rather, it is primarily the sensory visual impairments, such as reduced visual acuity, that limits reading ability.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The presence of nystagmus does not limit the reading speed in albinism if words are presented with sufficient magnification. Rather, it is primarily the sensory visual impairments, such as reduced visual acuity, that limits reading ability."
+    }
+   ],
+   "title": "School"
+  },
+  {
+   "text": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of people with oculocutaneous albinism.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of oculocutaneous albinos."
+    }
+   ],
+   "title": "Mental health"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is OCA2 more common in Africa or Europe?",
+   "a": {
+    "text": "OCA2 is more common in Africa, with a prevalence of almost 1 in 3,900 in southern Africa.",
+    "evidence": [
+     {
+      "src": "S9",
+      "quote": "OCA2 is the commonest globally with a prevalence of almost 1 in 3900 in southern parts of Africa, 1 in 10,000 in African Americans and 1 in 30,000 in Caucasians."
+     }
+    ]
+   },
+   "b": {
+    "text": "In three European countries, the mean prevalence of OCA was 1 in 12,000 (range 1 in 10,000 to 1 in 15,000). This may be underestimated because the phenotype in fair-skinned populations may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+    "evidence": [
+     {
+      "src": "S7",
+      "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the specific genetic mutation causing OCA2 in my child?",
+    "What are the expected visual outcomes and how can we support my child's vision?",
+    "What sun protection measures should we start now?"
+   ]
+  },
+  {
+   "when": "During follow-up",
+   "qs": [
+    "How often should my child have eye and skin checks?",
+    "What signs of skin cancer should we watch for?",
+    "Are there any new treatments or therapies we should know about?"
+   ]
+  },
+  {
+   "when": "For family planning",
+   "qs": [
+    "What is the risk of having another child with OCA2?",
+    "Can family members be tested for the gene?",
+    "What are the options for prenatal testing?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact mechanism by which melanin deficiency leads to optic nerve misrouting is not fully understood.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The developmental process linking melanin synthesis with formation of the naso-temporal division is not fully understood and misrouting of the visual pathways can occur in the presence of normal pigmentation."
+    }
+   ]
+  },
+  {
+   "text": "Visual acuity has been correlated with the degree of melanin pigmentation at the macula, worse in those with the least or no pigment.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Visual acuity has been correlated with the degree of melanin pigmentation at the macula, worse in those with the least or no pigment."
+    }
+   ]
+  }
+ ]
+}

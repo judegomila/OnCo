@@ -88,21 +88,6 @@
    "label": "Mar 2014: Recurrent thrombosis prevention with intravenous immunoglobulin and hydroxychloroquine during pregnancy in a patient with history of catastrophic antiphospholipid syndrome and pregnancy loss",
    "url": "https://doi.org/10.1007/s11239-014-1061-x",
    "kind": "study"
-  },
-  "S27": {
-   "label": "FDA label: Arcalyst",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=282f4099-e848-432a-bac1-e041c192a5ba",
-   "kind": "label"
-  },
-  "S28": {
-   "label": "FDA label: MB CAPS",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2efeb281-b84b-4750-e063-6394a90a27ee",
-   "kind": "label"
-  },
-  "S29": {
-   "label": "FDA label: Ilaris",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e",
-   "kind": "label"
   }
  },
  "tldr": {
@@ -969,57 +954,6 @@
    "name": "Hydroxychloroquine and IVIG in a later pregnancy",
    "use": "To help prevent clots in a later pregnancy after CAPS",
    "watch": "This is based on one patient only.",
-   "standing": "In use"
-  },
-  {
-   "text": "This medicine is listed because it has an FDA label among the sources. That label is for cryopyrin-associated periodic syndromes, not for catastrophic antiphospholipid syndrome.",
-   "evidence": [
-    {
-     "src": "S27",
-     "quote": "ARCALYST (rilonacept) is an interleukin-1 blocker indicated for: Treatment of Cryopyrin-Associated Periodic Syndromes (CAPS), including Familial Cold Autoinflammatory Syndrome (FCAS), and Muckle-Wells Syndrome (MWS) in adults and children 12 years and older"
-    },
-    {
-     "src": "S27",
-     "quote": "Serious, life-threatening infections have been reported in patients taking ARCALYST."
-    }
-   ],
-   "name": "Arcalyst (rilonacept)",
-   "use": "Its US label is for cryopyrin-associated periodic syndromes, a different condition also shortened to 'CAPS'",
-   "watch": "Serious, life-threatening infections have been reported.",
-   "standing": "In use"
-  },
-  {
-   "text": "This medicine is listed because it has an FDA label among the sources. That label covers cryopyrin-associated periodic syndromes, a different condition that shares the short name 'CAPS'.",
-   "evidence": [
-    {
-     "src": "S29",
-     "quote": "ILARIS is indicated for the treatment of Cryopyrin-Associated Periodic Syndromes (CAPS), in adults and pediatric patients 4 years of age and older"
-    },
-    {
-     "src": "S29",
-     "quote": "ILARIS has been associated with an increased risk of serious infections."
-    }
-   ],
-   "name": "Ilaris (canakinumab)",
-   "use": "Its US label is for cryopyrin-associated periodic syndromes, not catastrophic antiphospholipid syndrome",
-   "watch": "It has been linked with a higher rate of serious infections.",
-   "standing": "In use"
-  },
-  {
-   "text": "This product is listed because it has an FDA label among the sources. Its label is for irritating urinary symptoms, and it is not a treatment for this condition.",
-   "evidence": [
-    {
-     "src": "S28",
-     "quote": "MB CAPS is indicated for the treatment of symptoms of irritative voiding."
-    },
-    {
-     "src": "S28",
-     "quote": "This medication can cause urine and sometimes stools to turn blue to blue-green."
-    }
-   ],
-   "name": "MB CAPS",
-   "use": "Its US label is for urinary symptoms, not catastrophic antiphospholipid syndrome",
-   "watch": "It can turn urine blue or blue-green.",
    "standing": "In use"
   }
  ],

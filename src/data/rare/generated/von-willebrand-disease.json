@@ -1094,92 +1094,37 @@
    "standing": "In use"
   },
   {
-   "text": "This is a factor VIII medicine licensed for haemophilia A, not for von Willebrand disease. A review says recombinant factor VIII can be used in people with type 3 who have antibodies against von Willebrand factor concentrates.",
+   "text": "A review says recombinant factor VIII can be used in people with type 3 who have antibodies against von Willebrand factor concentrates. These medicines are licensed for haemophilia A, and the labels we read say they are not for treating von Willebrand disease.",
+   "name": "Recombinant factor VIII",
+   "use": "People with type 3 who have antibodies against von Willebrand factor concentrates",
+   "watch": "Allergic reactions, including anaphylaxis, have occurred.",
+   "standing": "In use",
    "evidence": [
+    {
+     "src": "S14",
+     "quote": "In type 3 patients with alloantibodies all plasma concentrates containing VWF must be avoided because of the risk of anaphylactic reactions. r-FVII (Recombinant FVIII) administered at very high doses by continuous intravenous infusion, or r-FVIIa can be used instead"
+    },
     {
      "src": "S52",
      "quote": "Limitation of Use: ALTUVIIIO is not indicated for the treatment of von Willebrand disease."
     },
     {
-     "src": "S14",
-     "quote": "In type 3 patients with alloantibodies all plasma concentrates containing VWF must be avoided because of the risk of anaphylactic reactions. r-FVII (Recombinant FVIII) administered at very high doses by continuous intravenous infusion, or r-FVIIa can be used instead"
-    },
-    {
-     "src": "S52",
-     "quote": "Hypersensitivity reactions, including anaphylaxis, have occurred with ALTUVIIIO."
-    }
-   ],
-   "name": "ALTUVIIIO (recombinant factor VIII)",
-   "use": "Haemophilia A. Its label says it is not for treating von Willebrand disease",
-   "watch": "Allergic reactions, including anaphylaxis, have occurred.",
-   "standing": "In use"
-  },
-  {
-   "text": "This is a factor VIII medicine licensed for haemophilia A, not for von Willebrand disease. Recombinant factor VIII has been given alongside recombinant von Willebrand factor at first in a trial, and a review describes its use in type 3 with antibodies.",
-   "evidence": [
-    {
      "src": "S53",
      "quote": "Kogenate FS is not indicated for the treatment of von Willebrand disease."
     },
-    {
-     "src": "S23",
-     "quote": "rVWF was initially administered together with recombinant factor VIII (rFVIII) and subsequently alone, as long as hemostatic factor VIII activity (FVIII : C) levels were maintained."
-    },
-    {
-     "src": "S14",
-     "quote": "In type 3 patients with alloantibodies all plasma concentrates containing VWF must be avoided because of the risk of anaphylactic reactions. r-FVII (Recombinant FVIII) administered at very high doses by continuous intravenous infusion, or r-FVIIa can be used instead"
-    },
-    {
-     "src": "S53",
-     "quote": "Hypersensitivity reactions, including anaphylaxis, are possible."
-    }
-   ],
-   "name": "Kogenate FS (recombinant factor VIII)",
-   "use": "Haemophilia A. Its label says it is not for treating von Willebrand disease",
-   "watch": "Allergic reactions, including anaphylaxis, are possible.",
-   "standing": "In use"
-  },
-  {
-   "text": "This is a factor VIII medicine licensed for haemophilia A, not for von Willebrand disease. A review describes recombinant factor VIII being used in type 3 with antibodies.",
-   "evidence": [
     {
      "src": "S54",
      "quote": "Novoeight is not indicated for the treatment of von Willebrand disease."
     },
     {
-     "src": "S14",
-     "quote": "In type 3 patients with alloantibodies all plasma concentrates containing VWF must be avoided because of the risk of anaphylactic reactions. r-FVII (Recombinant FVIII) administered at very high doses by continuous intravenous infusion, or r-FVIIa can be used instead"
-    },
-    {
-     "src": "S54",
-     "quote": "Hypersensitivity reactions, including anaphylaxis, are possible with Novoeight."
-    }
-   ],
-   "name": "Novoeight (recombinant factor VIII)",
-   "use": "Haemophilia A. Its label says it is not for treating von Willebrand disease",
-   "watch": "Allergic reactions, including anaphylaxis, are possible.",
-   "standing": "In use"
-  },
-  {
-   "text": "This is a factor VIII medicine licensed for haemophilia A, not for von Willebrand disease. A review describes recombinant factor VIII being used in type 3 with antibodies.",
-   "evidence": [
-    {
      "src": "S55",
      "quote": "Limitation of Use AFSTYLA is not indicated for the treatment of von Willebrand disease."
     },
     {
-     "src": "S14",
-     "quote": "In type 3 patients with alloantibodies all plasma concentrates containing VWF must be avoided because of the risk of anaphylactic reactions. r-FVII (Recombinant FVIII) administered at very high doses by continuous intravenous infusion, or r-FVIIa can be used instead"
-    },
-    {
-     "src": "S55",
-     "quote": "Allergic-type hypersensitivity reactions, including anaphylaxis, are possible with AFSTYLA."
+     "src": "S52",
+     "quote": "Hypersensitivity reactions, including anaphylaxis, have occurred with ALTUVIIIO."
     }
-   ],
-   "name": "AFSTYLA (recombinant factor VIII)",
-   "use": "Haemophilia A. Its label says it is not for treating von Willebrand disease",
-   "watch": "Allergic reactions, including anaphylaxis, are possible.",
-   "standing": "In use"
+   ]
   },
   {
    "text": "Emicizumab is an antibody that does the job of factor VIII and is injected under the skin rather than into a vein. It is being tested in a phase 1 study in severe disease and a phase 3 study in type 3, from age 1 month.",

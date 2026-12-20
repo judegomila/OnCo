@@ -1,0 +1,641 @@
+{
+ "orpha": "2185",
+ "slug": "congenital-hydrocephalus",
+ "name": "Congenital hydrocephalus",
+ "synonyms": [],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:2185",
+   "url": "https://www.orpha.net/en/disease/detail/2185",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Schrander-Stumpel 1998: Congenital hydrocephalus: nosology and guidelines for clinical approach and genetic counselling",
+   "url": "https://doi.org/10.1007/s004310050830",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Burns 1988: Anaesthetic management of caesarean section for a mother with pre-eclampsia, the Klippel-Feil syndrome and congenital hydrocephalus",
+   "url": "https://doi.org/10.1093/bja/61.3.350",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Allington 2022: Genomic approaches to improve the clinical diagnosis and management of patients with congenital hydrocephalus",
+   "url": "https://doi.org/10.3171/2021.8.peds21368",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Oi 2011: Guideline for management and treatment of fetal and congenital hydrocephalus: Center Of Excellence-Fetal and Congenital Hydrocephalus Top 10 Japan Guideline 2011",
+   "url": "https://doi.org/10.1007/s00381-011-1541-7",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Robertson 1981: Congenital hydrocephalus in two pregnancies following the birth of a child with a neural tube defect: aetiology and management",
+   "url": "https://doi.org/10.1136/jmg.18.2.105",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Borni 2026: Congenital Hydrocephalus in Central and Southern Tunisia: A 15-Year Retrospective Study of 102 Patients on the Clinical Spectrum, Management, and High Burden of Neural Tube Defects",
+   "url": "https://doi.org/10.1016/j.wneu.2026.124930",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Estey 2016: Congenital Hydrocephalus",
+   "url": "https://doi.org/10.1016/j.cvsm.2015.10.003",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Varela 2020: Fetal brain damage in congenital hydrocephalus",
+   "url": "https://doi.org/10.1007/s00381-020-04657-9",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Liu 2024: Congenital hydrocephalus: a review of recent advances in genetic etiology and molecular mechanisms",
+   "url": "https://doi.org/10.1186/s40779-024-00560-5",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Greenberg 2023: Molecular Diagnostic Yield of Exome Sequencing in Patients With Congenital Hydrocephalus: A Systematic Review and Meta-Analysis",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2023.43384",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Zhang 2024: A Review of Cerebrospinal Fluid Circulation and the Pathogenesis of Congenital Hydrocephalus",
+   "url": "https://doi.org/10.1007/s11064-024-04113-z",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Herzeg 2024: The Conundrum of Mechanics Versus Genetics in Congenital Hydrocephalus and Its Implications for Fetal Therapy Approaches: A Scoping Review",
+   "url": "https://doi.org/10.1002/pd.6654",
+   "kind": "review"
+  },
+  "S19": {
+   "label": "Garne 2010: Congenital hydrocephalus--prevalence, prenatal diagnosis and outcome of pregnancy in four European regions",
+   "url": "https://doi.org/10.1016/j.ejpn.2009.03.005",
+   "kind": "study"
+  },
+  "S20": {
+   "label": "Munch 2012: Familial aggregation of congenital hydrocephalus in a nationwide cohort",
+   "url": "https://doi.org/10.1093/brain/aws158",
+   "kind": "study"
+  },
+  "S22": {
+   "label": "Munch 2014: Risk factors for congenital hydrocephalus: a nationwide, register-based, cohort study",
+   "url": "https://doi.org/10.1136/jnnp-2013-306941",
+   "kind": "study"
+  },
+  "S26": {
+   "label": "Peters 2014: Factors affecting quality of life in early childhood in patients with congenital hydrocephalus",
+   "url": "https://doi.org/10.1007/s00381-013-2335-x",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Congenital hydrocephalus is a birth condition where fluid builds up in the brain's ventricles. It can be caused by congenital malformations, infections, haemorrhage, trauma, teratogens, or tumours.",
+  "evidence": [
+   {
+    "src": "S5",
+    "quote": "Congenital hydrocephalus (CH), characterized by incomplete clearance of CSF and subsequent enlargement of brain ventricles, is the most common congenital brain disorder."
+   },
+   {
+    "src": "S2",
+    "quote": "Congenital malformations of the central nervous system, infections, haemorrhage, trauma, teratogens and, occasionally, tumours can all give rise to hydrocephalus."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Congenital hydrocephalus is a diverse group of conditions where the circulation or absorption of cerebrospinal fluid (CSF) is impaired, leading to fluid accumulation in the brain's ventricles. It is the most common congenital brain disorder, with a prevalence at birth of 1-5 per 10,000 in Europe and 6-9 per 10,000 in the United States.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Unlabelled Congenital hydrocephalus is a serious condition that can arise from multiple causes. It comprises a diverse group of conditions which result in impaired circulation and absorption of cerebrospinal fluid."
+    },
+    {
+     "src": "S5",
+     "quote": "Congenital hydrocephalus (CH), characterized by incomplete clearance of CSF and subsequent enlargement of brain ventricles, is the most common congenital brain disorder."
+    },
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, United States: 6-9 / 10 000. Point prevalence, Worldwide: Unknown. Prevalence at birth, Europe: 1-5 / 10 000."
+    }
+   ]
+  },
+  {
+   "text": "The condition can be caused by genetic mutations, congenital malformations, infections, haemorrhage, trauma, or teratogens. Genetic factors are estimated to account for up to 40% of cases globally, although a precise genetic cause has only been identified in fewer than 5% of human instances. X-linked hydrocephalus, caused by mutations in the L1 gene, comprises approximately 5% of all cases.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Congenital malformations of the central nervous system, infections, haemorrhage, trauma, teratogens and, occasionally, tumours can all give rise to hydrocephalus."
+    },
+    {
+     "src": "S15",
+     "quote": "Genetic influences stand as a major contributor to CH pathogenesis, and epidemiological evidence suggests their involvement in up to 40% of all cases observed globally."
+    },
+    {
+     "src": "S15",
+     "quote": "However, the precise genetic etiology has only been pinpointed in fewer than 5% of human instances."
+    },
+    {
+     "src": "S2",
+     "quote": "X-linked hydrocephalus comprises approximately 5% of all cases. This condition is caused by mutations in the gene at Xq28 encoding for L1, a neural cell adhesion molecule."
+    }
+   ]
+  },
+  {
+   "text": "In a Japanese study of 333 cases, 43% were diagnosed prenatally. A meta-analysis found an overall diagnostic yield of 37.9% for exome sequencing in 538 probands. The yield was higher in cases with parental consanguinity (76.3%) than in those without (16.2%).",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The retrospective analysis of 333 cases of congenital hydrocephalus indicated a fact that 43% of these cases were diagnosed prenatally"
+    },
+    {
+     "src": "S16",
+     "quote": "9 studies with a total of 538 CH probands were selected for final inclusion. The overall diagnostic yield was 37.9% (95% CI, 20.0%-57.4%; I2 = 90.1)."
+    },
+    {
+     "src": "S16",
+     "quote": "The yield was higher for probands with reported consanguinity (76.3%; 95% CI, 65.1%-86.1%; I2 = 0) than those without (16.2%; 95% CI, 12.2%-20.5%; I2 = 0)."
+    }
+   ]
+  },
+  {
+   "text": "Prognosis depends primarily on the underlying cause and associated malformations. In a Tunisian study, 58% of 55 patients with long-term follow-up attended mainstream school, while 22% of the total cohort developed a seizure disorder. In a European study, 34% of liveborn infants died within the first year of life. The condition can be associated with intellectual disability, motor delay, and seizures, which occur in 79-30% of cases according to Orphanet.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Prognosis depends primarily on the underlying cause and/or associated malformations, which have to be delineated on the basis of clinical, cytogenetic and molecular analysis."
+    },
+    {
+     "src": "S8",
+     "quote": "Long-term follow-up (1 month to 16 years; median: 4 years) of 55 patients demonstrated that 32 (58%) attended mainstream school."
+    },
+    {
+     "src": "S8",
+     "quote": "Normal speech development occurred in 39%, while 15 patients (15%) exhibited paraplegia and 22 (22%) developed seizure disorder."
+    },
+    {
+     "src": "S19",
+     "quote": "Fourteen liveborn infants (34%) died within the first year of life with the majority of deaths during the first week after birth."
+    },
+    {
+     "src": "S1",
+     "quote": "intellectual disability: frequent (79-30%). seizure: frequent (79-30%). motor delay: frequent (79-30%)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth in Europe",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+    }
+   ],
+   "value": "1-5 per 10,000"
+  },
+  {
+   "text": "Genetic contribution to cases",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Genetic influences stand as a major contributor to CH pathogenesis, and epidemiological evidence suggests their involvement in up to 40% of all cases observed globally."
+    }
+   ],
+   "value": "Up to 40%"
+  },
+  {
+   "text": "Prenatal diagnosis rate in a Japanese study of 333 cases",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The retrospective analysis of 333 cases of congenital hydrocephalus indicated a fact that 43% of these cases were diagnosed prenatally"
+    }
+   ],
+   "value": "43%"
+  },
+  {
+   "text": "Postoperative complication rate in a Tunisian study of 102 patients",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Retrospective analysis of 102 children with CH who underwent neurosurgical intervention at the Department of Neurosurgery, Habib Bourguiba Hospital, Sfax, Tunisia, over 15 years."
+    },
+    {
+     "src": "S8",
+     "quote": "Postoperative complications occurred in 43% of cases."
+    }
+   ],
+   "value": "43%"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Congenital malformations, infections, haemorrhage, trauma, teratogens, or tumours can disrupt the normal circulation or absorption of cerebrospinal fluid (CSF).",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It comprises a diverse group of conditions which result in impaired circulation and absorption of cerebrospinal fluid."
+    },
+    {
+     "src": "S2",
+     "quote": "Congenital malformations of the central nervous system, infections, haemorrhage, trauma, teratogens and, occasionally, tumours can all give rise to hydrocephalus."
+    }
+   ]
+  },
+  {
+   "text": "CSF accumulates in the brain's ventricles, causing them to enlarge.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Congenital hydrocephalus (CH), characterized by incomplete clearance of CSF and subsequent enlargement of brain ventricles, is the most common congenital brain disorder."
+    }
+   ]
+  },
+  {
+   "text": "The enlarged ventricles increase pressure inside the skull, which can compress and damage surrounding brain tissue.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "When there is an excessive accumulation of CSF in the ventricles, it can result in high intracranial pressure, ventricular enlargement, and compression of the surrounding brain tissue, leading to potential damage."
+    }
+   ]
+  },
+  {
+   "text": "In infants, common signs include an enlarged head (macrocephaly) and a bulging fontanelle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Presenting features included increased head circumference (89%) and bulging fontanelle (70%)."
+    }
+   ]
+  },
+  {
+   "text": "The condition can be associated with developmental delays, intellectual disability, and seizures.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "intellectual disability: frequent (79-30%). seizure: frequent (79-30%). motor delay: frequent (79-30%)."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Antenatal: The condition can be detected before birth. In a Japanese study, 43% of cases were diagnosed prenatally.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal."
+    },
+    {
+     "src": "S6",
+     "quote": "The retrospective analysis of 333 cases of congenital hydrocephalus indicated a fact that 43% of these cases were diagnosed prenatally"
+    }
+   ],
+   "age": "Antenatal",
+   "title": "Before birth"
+  },
+  {
+   "text": "Newborn/Infancy: In a Tunisian study, the median age at presentation was 7 months. Common signs include an enlarged head and a bulging fontanelle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Estimated incidence was 0.1 per 1000 live births, with median age at presentation of 7 months (male predominance, sex ratio 1.4:1)."
+    },
+    {
+     "src": "S8",
+     "quote": "Presenting features included increased head circumference (89%) and bulging fontanelle (70%)."
+    }
+   ],
+   "age": "Newborn/Infancy",
+   "title": "Birth to 1 year"
+  }
+ ],
+ "body": [
+  {
+   "text": "The primary site of the condition. Intellectual disability, seizures, and motor delay are frequent findings. The cerebral cortex may be small, and there can be abnormal cortical gyration.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "intellectual disability: frequent (79-30%). seizure: frequent (79-30%). motor delay: frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "small cerebral cortex: frequent (79-30%). abnormal cortical gyration: frequent (79-30%)."
+    }
+   ],
+   "part": "Brain",
+   "name": "Brain"
+  },
+  {
+   "text": "Macrocephaly (an enlarged head) is a frequent finding. The fontanelle (soft spot) may bulge. Facial features can include facial asymmetry, posteriorly rotated ears, a bulbous nose, and frontal bossing.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "macrocephaly: frequent (79-30%). facial asymmetry: frequent (79-30%). posteriorly rotated ears: frequent (79-30%). bulbous nose: frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "frontal bossing: frequent (79-30%)."
+    },
+    {
+     "src": "S8",
+     "quote": "Presenting features included increased head circumference (89%) and bulging fontanelle (70%)."
+    }
+   ],
+   "part": "Head",
+   "name": "Head"
+  },
+  {
+   "text": "Sensorineural hearing impairment is a very rare finding.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Sensorineural hearing impairment: Very rare (<4-1%)."
+    }
+   ],
+   "part": "Ears",
+   "name": "Ears"
+  },
+  {
+   "text": "Abnormal heart morphology is a very rare finding.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormal heart morphology: Very rare (<4-1%)."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "In a Japanese study, 43% of cases were diagnosed prenatally. In a European study, 61% of liveborn infants were diagnosed prenatally at a median gestational age of 31 weeks.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The retrospective analysis of 333 cases of congenital hydrocephalus indicated a fact that 43% of these cases were diagnosed prenatally"
+    },
+    {
+     "src": "S19",
+     "quote": "Among livebirths 61% were diagnosed prenatally at a median GA of 31 weeks (range 17-40 weeks)"
+    }
+   ]
+  },
+  {
+   "text": "Postnatal diagnosis is based on clinical features such as an enlarged head and bulging fontanelle, confirmed by imaging such as CT or MRI. In a Tunisian study, 89% of patients presented with increased head circumference and 70% with a bulging fontanelle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Presenting features included increased head circumference (89%) and bulging fontanelle (70%)."
+    },
+    {
+     "src": "S17",
+     "quote": "In the present day, thanks to the advancement of imaging technology, hydrocephalus can be evaluated using CT and MRI scans, which offer detailed structural images."
+    }
+   ]
+  },
+  {
+   "text": "A meta-analysis found an overall diagnostic yield of 37.9% for exome sequencing in 538 probands. The yield was higher in cases with parental consanguinity (76.3%) than in those without (16.2%).",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "9 studies with a total of 538 CH probands were selected for final inclusion. The overall diagnostic yield was 37.9% (95% CI, 20.0%-57.4%; I2 = 90.1)."
+    },
+    {
+     "src": "S16",
+     "quote": "The yield was higher for probands with reported consanguinity (76.3%; 95% CI, 65.1%-86.1%; I2 = 0) than those without (16.2%; 95% CI, 12.2%-20.5%; I2 = 0)."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Congenital hydrocephalus can be associated with neural tube defects such as spina bifida. In a Tunisian study, spina bifida was the most common etiology, accounting for 40% of cases. The increased frequency of hydrocephalus among siblings of children with neural tube defects suggests a link.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Hydrocephalus was associated with myelomeningocele in 38 cases (20% prenatally detected), with spina bifida representing the most common etiology (40%)."
+    },
+    {
+     "src": "S7",
+     "quote": "The increased frequency of hydrocephalus among sibs of probands with a NTD and vice versa suggests that, following the birth of a child with either malformations, subsequent pregnancies should be monitored at mid-gestation by amniotic fluid AFP and serial ultrasound examination."
+    }
+   ],
+   "name": "Neural tube defects"
+  },
+  {
+   "text": "This is hydrocephalus that develops after birth. It can be distinguished from congenital hydrocephalus by the time of onset.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Hydrocephalus can be classified clinically into two main categories: congenital hydrocephalus (CH) and acquired hydrocephalus, based on the time of onset. CH, a condition characterized by the presence of hydrocephalus symptoms in infants during prenatal development. In contrast, acquired hydrocephalus can occur at any given time following birth."
+    }
+   ],
+   "name": "Acquired hydrocephalus"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "A ventriculoperitoneal shunt is the most common surgical treatment for congenital hydrocephalus.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "The most common surgical treatment is placement of a ventriculoperitoneal shunt."
+    }
+   ],
+   "name": "Ventriculoperitoneal shunt",
+   "use": "To drain excess cerebrospinal fluid from the brain",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Endoscopic third ventriculostomy (ETV) is a procedure that creates a new passage for cerebrospinal fluid to drain, bypassing an obstruction. It is primarily recommended for cases of obstructive hydrocephalus where the anatomy is suitable.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Endoscopic third ventriculostomy is a technique that effectively establishes a new passage within the ventricular system. This novel pathway allows cerebrospinal fluid to bypass any obstructed routes and directly drain from the ventricles. Endoscopic third ventriculostomy is primarily recommended for cases of obstructive hydrocephalus, where the underlying cause of the condition is clearly identified, and the anatomy of the cerebrospinal fluid circulatory system is suitable for the procedure."
+    }
+   ],
+   "name": "Endoscopic third ventriculostomy (ETV)",
+   "use": "To create a new drainage pathway for cerebrospinal fluid in obstructive hydrocephalus",
+   "watch": "It is primarily recommended for cases of obstructive hydrocephalus where the anatomy is suitable.",
+   "standing": "In use"
+  },
+  {
+   "text": "External ventricular drainage involves inserting a catheter into the ventricular system to drain cerebrospinal fluid outside the body. It is commonly used for acute hydrocephalus as a temporary measure before definitive treatment.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "On the other hand, external ventricular drainage involves the insertion of a catheter into the ventricular system to facilitate the drainage of cerebrospinal fluid outside the body. This procedure is commonly employed for acute traffic hydrocephalus and serves as a temporary measure to alleviate pressure within the ventricles before definitive treatment is undertaken."
+    }
+   ],
+   "name": "External ventricular drainage",
+   "use": "To temporarily drain cerebrospinal fluid in acute hydrocephalus",
+   "watch": "It is a temporary measure before definitive treatment.",
+   "standing": "In use"
+  },
+  {
+   "text": "Medical therapy involves using drugs to decrease the production of cerebrospinal fluid.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Medical therapy involves decreasing the production of CSF."
+    }
+   ],
+   "name": "Medical therapy",
+   "use": "To decrease the production of cerebrospinal fluid",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Congenital hydrocephalus can be inherited. X-linked hydrocephalus, caused by mutations in the L1 gene, comprises approximately 5% of all cases. Carrier detection and prenatal diagnosis can be offered to affected families.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "X-linked hydrocephalus comprises approximately 5% of all cases. This condition is caused by mutations in the gene at Xq28 encoding for L1, a neural cell adhesion molecule. Carrier detection and prenatal diagnosis can be offered to affected families by means of chorionic villus biopsy and linkage analysis or L1 mutation analysis."
+    }
+   ],
+   "q": "Is the condition inherited in our family?"
+  },
+  {
+   "text": "A nationwide study found strong evidence of familial aggregation of primary congenital hydrocephalus. The recurrence risk ratio for first-degree relatives was 6.2, and for second-degree relatives, it was 2.2. A maternal component was also suggested.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Significantly increased recurrence risk ratios of primary congenital hydrocephalus were observed for same-sex twins, first- and second-degree relatives as follows: 34.8 (95% confidence interval: 16.4-74.0), 6.2 (95% confidence interval 4.3-8.9) and 2.2 (95% confidence interval 1.6-3.1), respectively."
+    },
+    {
+     "src": "S20",
+     "quote": "In addition, the pattern of association suggests that a strong maternal component contributes to the familial aggregation."
+    }
+   ],
+   "q": "What is the risk of this condition in future pregnancies?"
+  },
+  {
+   "text": "In general, the recurrence risk for congenital hydrocephalus, excluding X-linked hydrocephalus, is low.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In general, recurrence risk for congenital hydrocephalus excluding X-linked hydrocephalus, is low; empiric risk figures found in various studies range from"
+    }
+   ],
+   "q": "What is the general recurrence risk for non-X-linked cases?"
+  }
+ ],
+ "living": [
+  {
+   "text": "In a Tunisian study, 58% of 55 patients with long-term follow-up attended mainstream school. In another study, 56.6% of children had started schooling, with only one child attending a special school.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Long-term follow-up (1 month to 16 years; median: 4 years) of 55 patients demonstrated that 32 (58%) attended mainstream school."
+    },
+    {
+     "src": "S26",
+     "quote": "The schooling had started in 56.6%, out of which only one child went to a special school."
+    }
+   ],
+   "title": "School"
+  },
+  {
+   "text": "In one case report, a mother with the Klippel-Feil syndrome, congenital hydrocephalus, and pre-eclampsia was delivered by Caesarean section at 33 weeks.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "A mother with the Klippel-Feil syndrome, congenital hydrocephalus and increased intracranial pressure presented for delivery by Caesarean section at 33 weeks because of pre-eclampsia."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "The condition can be associated with intellectual disability, which occurs in 79-30% of cases.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "intellectual disability: frequent (79-30%)."
+    }
+   ],
+   "title": "Development"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the likely cause of my child's hydrocephalus?",
+    "What tests are needed to confirm the diagnosis and rule out other conditions?",
+    "What are the options for genetic testing, and what would the results mean for our family?"
+   ]
+  },
+  {
+   "when": "Before treatment",
+   "qs": [
+    "What are the benefits and risks of the proposed surgery?",
+    "How often will my child need to have the shunt checked or revised?",
+    "What are the signs of a shunt problem that we should watch for at home?"
+   ]
+  },
+  {
+   "when": "For long-term care",
+   "qs": [
+    "What kind of developmental support or therapy will my child need?",
+    "How will this condition affect my child's ability to go to school and live independently?",
+    "What is the risk of this condition occurring in future pregnancies?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The precise genetic etiology has only been pinpointed in fewer than 5% of human instances. More occurrences of CH cases are required for comprehensive gene sequencing aimed at uncovering additional potential genetic loci.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "However, the precise genetic etiology has only been pinpointed in fewer than 5% of human instances. More occurrences of CH cases are required for comprehensive gene sequencing aimed at uncovering additional potential genetic loci."
+    }
+   ]
+  },
+  {
+   "text": "There is a lack of information concerning the biological basis of the brain abnormalities that are associated with congenital hydrocephalus.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Despite decades of research, there is a lack of information concerning the biological basis of the brain abnormalities that are associated with HCP."
+    }
+   ]
+  },
+  {
+   "text": "A cohort study found an association between first trimester exposure to maternal use of antidepressants and an increased risk of isolated congenital hydrocephalus. The potential biological pathways by which antidepressants may cause hydrocephalus remain to be elucidated.",
+   "evidence": [
+    {
+     "src": "S22",
+     "quote": "First trimester exposure to maternal use of antidepressants was associated with a significantly increased risk of isolated CHC compared to unexposed children (RR 2.52, 95% CI 1.47 to 4.29) (1.5/1000 born children)."
+    },
+    {
+     "src": "S22",
+     "quote": "Potential biological pathways by which antidepressants may cause hydrocephalus remain to be elucidated."
+    }
+   ]
+  },
+  {
+   "text": "Further research is needed to establish robust genotype-phenotype correlations and develop safe and effective prenatal somatic cell gene therapy strategies for congenital hydrocephalus.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "However, further research is needed to establish robust genotype-phenotype correlations and develop safe and effective PSCGT strategies for CH."
+    }
+   ]
+  }
+ ]
+}

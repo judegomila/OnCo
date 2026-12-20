@@ -1,0 +1,759 @@
+{
+ "orpha": "563",
+ "slug": "peripartum-cardiomyopathy",
+ "name": "Peripartum cardiomyopathy",
+ "synonyms": [
+  "Postpartum cardiomyopathy"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:563",
+   "url": "https://www.orpha.net/en/disease/detail/563",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Sliwa 2010: Current state of knowledge on aetiology, diagnosis, management, and therapy of peripartum cardiomyopathy: a position statement from the Heart Failure Association of the European Society of Cardiology Working Group on peripartum cardiomyopathy",
+   "url": "https://doi.org/10.1093/eurjhf/hfq120",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Pearson 2000: Peripartum cardiomyopathy: National Heart, Lung, and Blood Institute and Office of Rare Diseases (National Institutes of Health) workshop recommendations and review",
+   "url": "https://doi.org/10.1001/jama.283.9.1183",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Bauersachs 2019: Pathophysiology, diagnosis and management of peripartum cardiomyopathy: a position statement from the Heart Failure Association of the European Society of Cardiology Study Group on peripartum cardiomyopathy",
+   "url": "https://doi.org/10.1002/ejhf.1493",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Haghikia 2013: Phenotyping and outcome on contemporary management in a German cohort of patients with peripartum cardiomyopathy",
+   "url": "https://doi.org/10.1007/s00395-013-0366-9",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Sliwa 2020: Clinical presentation, management, and 6-month outcomes in women with peripartum cardiomyopathy: an ESC EORP registry",
+   "url": "https://doi.org/10.1093/eurheartj/ehaa455",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Hilfiker-Kleiner 2015: Peripartum cardiomyopathy: current management and future perspectives",
+   "url": "https://doi.org/10.1093/eurheartj/ehv009",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Davis 2020: Peripartum Cardiomyopathy: JACC State-of-the-Art Review",
+   "url": "https://doi.org/10.1016/j.jacc.2019.11.014",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Isogai 2019: Worldwide Incidence of Peripartum Cardiomyopathy and Overall Maternal Mortality",
+   "url": "https://doi.org/10.1536/ihj.18-729",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Sliwa 2021: Peripartum cardiomyopathy: from genetics to management",
+   "url": "https://doi.org/10.1093/eurheartj/ehab458",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Hoes 2022: Pathophysiology and risk factors of peripartum cardiomyopathy",
+   "url": "https://doi.org/10.1038/s41569-021-00664-8",
+   "kind": "review"
+  },
+  "S19": {
+   "label": "Sliwa 2010: Evaluation of bromocriptine in the treatment of acute severe peripartum cardiomyopathy: a proof-of-concept pilot study",
+   "url": "https://doi.org/10.1161/circulationaha.109.901496",
+   "kind": "study"
+  },
+  "S20": {
+   "label": "Hilfiker-Kleiner 2017: Bromocriptine for the treatment of peripartum cardiomyopathy: a multicentre randomized study",
+   "url": "https://doi.org/10.1093/eurheartj/ehx355",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Peripartum cardiomyopathy is a rare heart muscle disease that weakens the heart's pumping ability. It usually appears in the last month of pregnancy or within six months after birth in women who had no known heart disease before.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Peripartum cardiomyopathy (PPCM) is a cause of pregnancy-associated heart failure. It typically develops during the last month of, and up to 6 months after, pregnancy in women without known cardiovascular disease."
+   },
+   {
+    "src": "S3",
+    "quote": "Peripartum cardiomyopathy (PPCM) is a rare life-threatening cardiomyopathy of unknown cause that occurs in the peripartum period in previously healthy women."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Peripartum cardiomyopathy is a rare, potentially life-threatening form of heart failure that develops in the last month of pregnancy or in the months following delivery in women without previously known cardiovascular disease. It is characterised by left ventricular systolic dysfunction, often with a reduced ejection fraction, and can present with symptoms that overlap with normal pregnancy discomforts such as shortness of breath, fatigue, and leg swelling.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Peripartum cardiomyopathy (PPCM) is a cause of pregnancy-associated heart failure. It typically develops during the last month of, and up to 6 months after, pregnancy in women without known cardiovascular disease."
+    },
+    {
+     "src": "S4",
+     "quote": "Peripartum cardiomyopathy (PPCM) is a potentially life-threatening condition typically presenting as heart failure with reduced ejection fraction (HFrEF) in the last month of pregnancy or in the months following delivery in women without another known cause of heart failure."
+    },
+    {
+     "src": "S4",
+     "quote": "As shortness of breath, fatigue and leg oedema are common in the peripartum period, a high index of suspicion is required to not miss the diagnosis."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis requires a high index of suspicion because symptoms mimic normal pregnancy changes. Echocardiography is the key test to confirm left ventricular dysfunction. Measurement of natriuretic peptides and electrocardiography are recommended to promptly diagnose or exclude the condition.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "A high index of suspicion is required for the diagnosis, as shortness of breath and ankle swelling are common in the peripartum period."
+    },
+    {
+     "src": "S4",
+     "quote": "Measurement of natriuretic peptides, electrocardiography and echocardiography are recommended to promptly diagnose or exclude heart failure/PPCM."
+    },
+    {
+     "src": "S8",
+     "quote": "Transthoracic echocardiography is the most important tool for diagnostic confirmation or exclusion of PPCM and should be performed in every suspected case."
+    }
+   ]
+  },
+  {
+   "text": "The exact cause is not fully understood, but oxidative stress and the generation of a cardiotoxic fragment of the hormone prolactin are thought to play key roles. A genetic contribution is present in up to 20% of cases, particularly involving titin truncating variants. Risk factors include older maternal age, hypertensive disorders of pregnancy, multiple gestation, and being African-American.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Oxidative stress and the generation of a cardiotoxic subfragment of prolactin may play key roles in the pathophysiology of PPCM."
+    },
+    {
+     "src": "S4",
+     "quote": "A genetic contribution is present in up to 20% of PPCM, in particular titin truncating variant."
+    },
+    {
+     "src": "S9",
+     "quote": "Incidence is higher in African-American women and in women with older maternal age, hypertensive disorders of pregnancy, and multiple gestation pregnancies."
+    }
+   ]
+  },
+  {
+   "text": "Treatment follows standard heart failure therapy with reduced ejection fraction, adjusted for safety during pregnancy and breastfeeding. Guideline-directed pharmacological therapy is recommended in all patients, respecting contraindications. Bromocriptine, which blocks prolactin release, has shown promising results as a disease-specific therapy in addition to standard treatment.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Use of guideline-directed pharmacological therapy for HFrEF is recommended in all patients respecting contraindications during pregnancy/lactation."
+    },
+    {
+     "src": "S4",
+     "quote": "Pharmacological blockade of prolactin release using bromocriptine as a disease-specific therapy in addition to standard therapy for heart failure treatment has shown promising results in two clinical trials."
+    },
+    {
+     "src": "S9",
+     "quote": "Medical management is similar to heart failure with reduced ejection fraction of other etiologies, but adjustments during pregnancy are necessary to ensure fetal safety."
+    }
+   ]
+  },
+  {
+   "text": "Outcomes vary widely. Just under half of women experience myocardial recovery, while others may have persistent heart failure, arrhythmias, thromboembolic events, or death. In one German cohort, a baseline ejection fraction of 25% or less was associated with a worse outcome. Subsequent pregnancy confers substantial risk of relapse and even death if there is incomplete myocardial recovery.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Just under half of women experience myocardial recovery."
+    },
+    {
+     "src": "S9",
+     "quote": "Variable outcomes include complete recovery, persistent heart failure, arrhythmias, thromboembolic events, and death."
+    },
+    {
+     "src": "S5",
+     "quote": "a baseline LVEF ≤ 25 % was associated with a worse outcome"
+    },
+    {
+     "src": "S9",
+     "quote": "Subsequent pregnancy confers substantial risk of relapse and even death if there is incomplete myocardial recovery."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+    }
+   ],
+   "value": "1-5 per 10,000 births worldwide"
+  },
+  {
+   "text": "When it appears",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It typically develops during the last month of, and up to 6 months after, pregnancy in women without known cardiovascular disease."
+    }
+   ],
+   "value": "Last month of pregnancy to 6 months after birth"
+  },
+  {
+   "text": "Recovery rate",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Just under half of women experience myocardial recovery."
+    }
+   ],
+   "value": "Just under half recover"
+  },
+  {
+   "text": "Genetic link",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "A genetic contribution is present in up to 20% of PPCM, in particular titin truncating variant."
+    }
+   ],
+   "value": "Up to 20% have a genetic contribution"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Shortness of breath, fatigue, or leg swelling in the last month of pregnancy or after birth can be normal pregnancy changes, but they can also be signs of heart failure. A high index of suspicion is required to not miss the diagnosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "A high index of suspicion is required for the diagnosis, as shortness of breath and ankle swelling are common in the peripartum period."
+    },
+    {
+     "src": "S4",
+     "quote": "As shortness of breath, fatigue and leg oedema are common in the peripartum period, a high index of suspicion is required to not miss the diagnosis."
+    }
+   ],
+   "sign": "Shortness of breath, fatigue, or leg swelling after birth"
+  },
+  {
+   "text": "PPCM can present dramatically with acute heart failure that needs intensive care.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Establishing the diagnosis of PPCM relies on a high index of suspicion as it can present dramatically with acute heart failure necessitating intensive care or it may develop subtly over several weeks."
+    }
+   ],
+   "sign": "Sudden severe breathlessness"
+  }
+ ],
+ "how": [
+  {
+   "text": "Oxidative stress and the generation of a cardiotoxic fragment of the hormone prolactin may play key roles in the pathophysiology of PPCM.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Oxidative stress and the generation of a cardiotoxic subfragment of prolactin may play key roles in the pathophysiology of PPCM."
+    },
+    {
+     "src": "S4",
+     "quote": "The oxidative stress-mediated cleavage of the hormone prolactin into a cardiotoxic fragment has been identified as a driver of PPCM pathophysiology."
+    }
+   ]
+  },
+  {
+   "text": "This harmful prolactin fragment up-regulates miR-146a, which mediates most of the adverse effects in endothelial cells and is released in microparticles into the circulation from where it also affects cardiomyocytes.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "This 16-kDa prolactin up-regulates miR-146a, which mediates most of the adverse effects of 16-kDa prolactin in endothelial cells and is released in microparticles (exosomes) into the circulation from where it also affects cardiomyocytes."
+    }
+   ]
+  },
+  {
+   "text": "The left ventricle, the heart's main pumping chamber, becomes less able to squeeze blood out. This is called reduced ejection fraction.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Peripartum cardiomyopathy (PPCM) is a potentially life-threatening condition typically presenting as heart failure with reduced ejection fraction (HFrEF) in the last month of pregnancy or in the months following delivery in women without another known cause of heart failure."
+    }
+   ]
+  },
+  {
+   "text": "The slow developing form with unspecific symptoms of cardiac congestion is sometimes difficult to be distinguished from peripartum discomfort in healthy women.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Especially, the slow developing form with unspecific symptoms of cardiac congestion (abdominal discomfort, pleuritic chest pain, and palpitations) is sometimes difficult to be distinguished from peripartum discomfort in healthy women."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "PPCM typically appears in the last month of pregnancy or in the months following delivery. In one German cohort, most patients were diagnosed at delivery or in the first month after birth.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "It typically develops during the last month of, and up to 6 months after, pregnancy in women without known cardiovascular disease."
+    },
+    {
+     "src": "S5",
+     "quote": "Most patients were diagnosed at delivery or in the first postpartal month"
+    }
+   ],
+   "age": "Last month of pregnancy to 6 months postpartum",
+   "title": "Onset and diagnosis"
+  }
+ ],
+ "body": [
+  {
+   "text": "The heart's main pumping chamber, the left ventricle, becomes weaker and less able to squeeze. This is the core problem in PPCM.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Peripartum cardiomyopathy (PPCM) is a potentially life-threatening condition typically presenting as heart failure with reduced ejection fraction (HFrEF) in the last month of pregnancy or in the months following delivery in women without another known cause of heart failure."
+    }
+   ],
+   "part": "Heart (left ventricle)",
+   "name": "Left ventricular dysfunction"
+  },
+  {
+   "text": "Chest X-ray at the acute presentation may depict signs of decompensated heart failure with pulmonary congestion or oedema.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Chest X-ray at the acute presentation may depict signs of decompensated heart failure with pulmonary congestion or oedema that may by complicated by pneumonia and pleural effusion."
+    }
+   ],
+   "part": "Lungs",
+   "name": "Pulmonary congestion"
+  },
+  {
+   "text": "Fluid can also build up in the legs and feet, causing swelling (oedema). This is a common symptom that can be mistaken for normal pregnancy swelling.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "As shortness of breath, fatigue and leg oedema are common in the peripartum period, a high index of suspicion is required to not miss the diagnosis."
+    }
+   ],
+   "part": "Legs and feet",
+   "name": "Leg swelling"
+  },
+  {
+   "text": "Variable outcomes include complete recovery, persistent heart failure, arrhythmias, thromboembolic events, and death.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Variable outcomes include complete recovery, persistent heart failure, arrhythmias, thromboembolic events, and death."
+    }
+   ],
+   "part": "Heart and blood vessels",
+   "name": "Arrhythmias and blood clots"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Blood tests for natriuretic peptides (such as NT-proBNP) can help diagnose or exclude heart failure and PPCM.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Measurement of natriuretic peptides, electrocardiography and echocardiography are recommended to promptly diagnose or exclude heart failure/PPCM."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Natriuretic peptides (NT-proBNP)",
+   "who": "Women with PPCM",
+   "start": "At diagnosis",
+   "repeat": "As advised by the care team"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "PPCM is a diagnosis of exclusion, meaning other causes of heart failure must be ruled out. It is defined as an idiopathic cardiomyopathy presenting with heart failure due to left ventricular systolic dysfunction towards the end of pregnancy or in the months following delivery, where no other cause is found.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "PPCM is an idiopathic cardiomyopathy presenting with heart failure secondary to left ventricular (LV) systolic dysfunction towards the end of pregnancy or in the months following delivery, where no other cause of heart failure is found; (2) it is a diagnosis of exclusion with a left ventricular ejection fraction (LVEF) nearly always reduced below 45 % but not always associated with LV dilatation."
+    }
+   ]
+  },
+  {
+   "text": "Echocardiography is the most important test to confirm the diagnosis. It shows how well the left ventricle is pumping and whether it is enlarged. The ejection fraction is nearly always reduced below 45%.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Transthoracic echocardiography is the most important tool for diagnostic confirmation or exclusion of PPCM and should be performed in every suspected case."
+    },
+    {
+     "src": "S5",
+     "quote": "it is a diagnosis of exclusion with a left ventricular ejection fraction (LVEF) nearly always reduced below 45 % but not always associated with LV dilatation."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis is difficult because symptoms like shortness of breath and ankle swelling are common in the peripartum period, and PPCM is still underestimated. A high index of suspicion is required.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "A high index of suspicion is required for the diagnosis, as shortness of breath and ankle swelling are common in the peripartum period."
+    },
+    {
+     "src": "S8",
+     "quote": "Difficulties in diagnosis and the discrimination from other pathological conditions in pregnancy may explain why PPCM is still underestimated."
+    }
+   ]
+  },
+  {
+   "text": "Other tests that may be used include electrocardiography (ECG), blood tests for natriuretic peptides, chest X-ray, and sometimes cardiac MRI.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Measurement of natriuretic peptides, electrocardiography and echocardiography are recommended to promptly diagnose or exclude heart failure/PPCM."
+    },
+    {
+     "src": "S8",
+     "quote": "Chest X-ray at the acute presentation may depict signs of decompensated heart failure with pulmonary congestion or oedema that may by complicated by pneumonia and pleural effusion."
+    },
+    {
+     "src": "S8",
+     "quote": "CMR provides valuable information about myocardial structure and right-ventricular function and should be considered in more severe forms of PPCM."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Normal pregnancy changes: Shortness of breath and ankle swelling are common in the peripartum period. The slow developing form with unspecific symptoms of cardiac congestion is sometimes difficult to be distinguished from peripartum discomfort in healthy women.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "A high index of suspicion is required for the diagnosis, as shortness of breath and ankle swelling are common in the peripartum period."
+    },
+    {
+     "src": "S8",
+     "quote": "Especially, the slow developing form with unspecific symptoms of cardiac congestion (abdominal discomfort, pleuritic chest pain, and palpitations) is sometimes difficult to be distinguished from peripartum discomfort in healthy women."
+    }
+   ],
+   "name": "Normal pregnancy discomforts"
+  },
+  {
+   "text": "This pregnancy complication with high blood pressure can cause heart problems and shares some features with PPCM, including endothelial damage. Preeclampsia usually causes diastolic dysfunction (stiff heart) rather than systolic dysfunction (weak pumping).",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Cardiac involvement in preeclampsia is frequently present mostly as diastolic dysfunction with raised filling pressures but normal systolic function and cardiac output."
+    },
+    {
+     "src": "S8",
+     "quote": "Preeclampsia and PPCM share several pathomechanisms including endothelial damage and increased serum levels of soluble fms-like tyrosine kinase-1 (sFlt1)."
+    }
+   ],
+   "name": "Preeclampsia"
+  },
+  {
+   "text": "The highly variable prevalence of myocarditis in PPCM patients suggests that in some cases viral infection may be among the trigger for PPCM.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "the highly variable prevalence of myocarditis in PPCM patients ranging from 8.8 to 78% suggest that in some cases viral infection may be among the trigger for PPCM."
+    }
+   ],
+   "name": "Myocarditis"
+  },
+  {
+   "text": "Some women with PPCM actually have an underlying genetic form of heart muscle disease that was unmasked by the stress of pregnancy. Referral for genetic work-up should be considered if there is a family history of cardiomyopathy or sudden death.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "previously unrecognized genetic forms of cardiomyopathies can be demasked by pregnancy stress"
+    },
+    {
+     "src": "S14",
+     "quote": "Referral for genetic work-up should be considered if there is a family history of cardiomyopathy or sudden death."
+    }
+   ],
+   "name": "Genetic cardiomyopathies"
+  },
+  {
+   "text": "Important differential diagnoses include pulmonary embolism, myocardial infarction, hypertensive heart disease during pregnancy, and pre-existing heart disease.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Important differential diagnoses include pulmonary embolism, myocardial infarction, hypertensive heart disease during pregnancy, and pre-existing heart disease."
+    }
+   ],
+   "name": "Pulmonary embolism and heart attack"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Standard heart failure medicines such as beta-blockers, ACE inhibitors or ARBs, and diuretics are the foundation of treatment. After delivery, standard therapy for heart failure is recommended in PPCM including beta-blockers, ACE-inhibitors/AT1-blockers, mineralocorticoid receptor antagonists (MRA), and diuretics.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Use of guideline-directed pharmacological therapy for HFrEF is recommended in all patients respecting contraindications during pregnancy/lactation."
+    },
+    {
+     "src": "S8",
+     "quote": "After delivery, standard therapy for heart failure is recommended in PPCM including beta-blockers, ACE-inhibitors/AT1-blockers, mineralocorticoid receptor antagonists (MRA), and diuretics."
+    }
+   ],
+   "name": "Standard heart failure therapy (beta-blockers, ACE inhibitors/ARBs, diuretics)",
+   "use": "To treat heart failure",
+   "watch": "Some medicines are not safe during pregnancy or breastfeeding and need adjustment.",
+   "standing": "In use"
+  },
+  {
+   "text": "Bromocriptine is a medicine that blocks the release of prolactin. In clinical trials, adding bromocriptine to standard therapy showed promising results for heart recovery.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Pharmacological blockade of prolactin release using bromocriptine as a disease-specific therapy in addition to standard therapy for heart failure treatment has shown promising results in two clinical trials."
+    },
+    {
+     "src": "S19",
+     "quote": "In this trial, the addition of bromocriptine to standard heart failure therapy appeared to improve left ventricular ejection fraction and a composite clinical outcome in women with acute severe PPCM, although the number of patients studied was small and the results cannot be considered definitive."
+    },
+    {
+     "src": "S20",
+     "quote": "Bromocriptine treatment was associated with high rate of full LV-recovery and low morbidity and mortality in PPCM patients compared with other PPCM cohorts not treated with bromocriptine."
+    }
+   ],
+   "name": "Bromocriptine",
+   "use": "To block prolactin release as a disease-specific therapy in addition to standard heart failure treatment",
+   "watch": "Results from smaller studies are promising but not yet definitive.",
+   "standing": "In trials"
+  },
+  {
+   "text": "A wearable cardioverter-defibrillator (WCD) may be used as a bridge-to-decision for 3 to 6 months with serial echocardiographic assessments of LV function.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "We recommend the use of a wearable cardioverter/defibrillator as a bridge-to-decision for 3–6 months with serial echocardiographic assessments of LV function."
+    }
+   ],
+   "name": "Wearable cardioverter-defibrillator (WCD)",
+   "use": "As a bridge-to-decision for 3-6 months",
+   "watch": "It is a bridge-to-decision, not a permanent solution.",
+   "standing": "In use"
+  },
+  {
+   "text": "For women with severe, treatment-resistant heart failure, more advanced support such as a left ventricular assist device (LVAD) or heart transplantation may be considered. These are reserved for the most serious cases because many women with PPCM recover.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The implantation of an LV assist device may be a therapeutic option in critically ill patients with no signs of recovery over several weeks."
+    },
+    {
+     "src": "S8",
+     "quote": "Heart transplantation is only an 'ultimo ratio' given the rather good prognosis for recovery within the first 6–12 months of many PPCM patients and invasive therapeutic modalities should not be installed over actively."
+    }
+   ],
+   "name": "Left ventricular assist device (LVAD) or heart transplantation",
+   "use": "For severe, treatment-resistant heart failure when there is no sign of recovery",
+   "watch": "These are major interventions reserved for the most serious cases, as many women with PPCM recover.",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "The inheritance pattern of PPCM is not fully understood. It is often described as a non-familial condition, but a genetic contribution is present in up to 20% of cases, in particular titin truncating variant.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Unknown."
+    },
+    {
+     "src": "S4",
+     "quote": "A genetic contribution is present in up to 20% of PPCM, in particular titin truncating variant."
+    },
+    {
+     "src": "S8",
+     "quote": "While PPCM has been defined as a non-familial and non-genetic form of heart failure, the reality shows that it is not easy to distinguish non-genetic PPCM from genetic forms of peripartum heart failure and therefore careful familial history should be taken in all PPCM patients."
+    }
+   ],
+   "q": "Is PPCM inherited?"
+  },
+  {
+   "text": "A positive family history of cardiomyopathy was present in 16.5% of women in one German cohort. Genetic testing should be considered if there is a family history of cardiomyopathy or sudden death.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A positive family history of cardiomyopathy was present in 16.5 %."
+    },
+    {
+     "src": "S14",
+     "quote": "Referral for genetic work-up should be considered if there is a family history of cardiomyopathy or sudden death."
+    }
+   ],
+   "q": "What does a family history of heart disease mean for my risk?"
+  },
+  {
+   "text": "If a woman has had PPCM, she should be advised about contraception because cardiac dysfunction can return in a subsequent pregnancy, often with a worse outcome, especially if the heart has not fully recovered. An intrauterine device is often recommended because hormonal contraceptives may interact with heart failure medicines.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Peripartum cardiomyopathy patients should be informed about contraceptive options since cardiac dysfunction re-emerges frequently in the peri- and postpartum phase often with worse outcome especially when LV structure and function did not completely recover."
+    },
+    {
+     "src": "S8",
+     "quote": "The use of an intrauterine device is recommended for PPCM patients since hormonal contraceptives may interact with heart failure medication."
+    }
+   ],
+   "q": "Can I have another baby safely?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Pregnancy: Women who have had PPCM face a substantial risk of relapse and even death in a subsequent pregnancy if there is incomplete myocardial recovery. If they do become pregnant, it should be managed by an interdisciplinary team of cardiologists, obstetricians, anaesthetists, and neonatologists.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Subsequent pregnancy confers substantial risk of relapse and even death if there is incomplete myocardial recovery."
+    },
+    {
+     "src": "S8",
+     "quote": "In case of a subsequent pregnancy in a PPCM patient, appropriate therapy during pregnancy and postpartum as well as management by an interdisciplinary team of cardiologists, obstetricians, anaesthetists, and neonatologists are recommended."
+    }
+   ],
+   "title": "Future pregnancy"
+  },
+  {
+   "text": "Women with PPCM should be counselled about contraception. An intrauterine device is often recommended because hormonal contraceptives may interact with heart failure medicines.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The use of an intrauterine device is recommended for PPCM patients since hormonal contraceptives may interact with heart failure medication."
+    }
+   ],
+   "title": "Contraception"
+  },
+  {
+   "text": "Some heart failure medicines are not well studied during breastfeeding. Bromocriptine, if used, prevents breastfeeding. The care team can advise on which medicines are compatible with breastfeeding.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "since many drugs including heart failure medication are not tested sufficiently during pregnancy and breastfeeding, these drugs are frequently not recommended during pregnancy and breastfeeding."
+    },
+    {
+     "src": "S19",
+     "quote": "Because mothers receiving bromocriptine could not breast-feed, the 6-month outcome of their children (n=21) was studied as a secondary end point."
+    }
+   ],
+   "title": "Breastfeeding"
+  },
+  {
+   "text": "Daily life: For PPCM, heart failure therapy for several months and years with close monitoring by a cardiologist is strongly recommended.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "For PPCM heart failure therapy for several months and years with close monitoring by a cardiologist is strongly recommended."
+    }
+   ],
+   "title": "Daily life and follow-up"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Does bromocriptine improve outcomes in PPCM?",
+   "a": {
+    "text": "Some studies suggest it does. In a German cohort, 96% of patients who received the combination of beta-blockers, ACE inhibitors/ARBs, and bromocriptine improved. A multicentre randomized trial found high rates of full recovery with bromocriptine.",
+    "evidence": [
+     {
+      "src": "S5",
+      "quote": "the majority of patients, 96 % (55/57) who had obtained all three drugs, beta-blockers, ACE inhibitors/ARBs and bromocriptine were IMPs."
+     },
+     {
+      "src": "S20",
+      "quote": "Bromocriptine treatment was associated with high rate of full LV-recovery and low morbidity and mortality in PPCM patients compared with other PPCM cohorts not treated with bromocriptine."
+     }
+    ]
+   },
+   "b": {
+    "text": "The authors of the pilot study that tested bromocriptine noted the number of patients was small and results cannot be considered definitive.",
+    "evidence": [
+     {
+      "src": "S19",
+      "quote": "In this trial, the addition of bromocriptine to standard heart failure therapy appeared to improve left ventricular ejection fraction and a composite clinical outcome in women with acute severe PPCM, although the number of patients studied was small and the results cannot be considered definitive."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is my ejection fraction, and what does that mean for my heart's pumping ability?",
+    "Could any of my symptoms be from normal pregnancy changes rather than heart failure?",
+    "What tests do I need to rule out other causes of heart failure?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "Which of my medicines are safe during breastfeeding?",
+    "Should I be considered for bromocriptine, and what are the risks and benefits?",
+    "How often will I need echocardiograms to check my heart's recovery?"
+   ]
+  },
+  {
+   "when": "Planning the future",
+   "qs": [
+    "What is my risk of heart problems returning if I have another pregnancy?",
+    "What contraception options are best for me given my heart condition?",
+    "When would it be safe to try for another baby, and what monitoring would I need?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact cause of PPCM is not fully understood. The cause of PPCM is unclear, but environmental and genetic factors and pregnancy-associated conditions such as pre-eclampsia can contribute to the development of PPCM.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "No data exists on the frequency of the disease in Europe whose pathophysiology remains still unclear with multiple factors likely to contribute and to drive progression."
+    },
+    {
+     "src": "S16",
+     "quote": "The cause of PPCM is unclear, but environmental and genetic factors and pregnancy-associated conditions such as pre-eclampsia can contribute to the development of PPCM."
+    }
+   ]
+  },
+  {
+   "text": "The true incidence of PPCM is unknown, as clinical presentation varies. The study design and definition of PPCM differ among studies, and these differences may influence the incidence.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The true incidence of PPCM is unknown, as clinical presentation varies."
+    },
+    {
+     "src": "S13",
+     "quote": "However, the study design and definition of PPCM differ among studies, and these differences may influence the incidence."
+    }
+   ]
+  },
+  {
+   "text": "The long-term prognosis and optimal duration of treatment after recovery are not fully established. Some women continue to improve for years, and it is not clear how long heart failure medicines need to be continued.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Additional research about the etiology, optimal therapy including the use of bromocriptine, long-term outcomes, and duration of treatment after recovery are needed."
+    },
+    {
+     "src": "S8",
+     "quote": "As some PPCM patients showed continued improvement in cardiac function up to 5 years after diagnosis, standard heart failure therapy may be continued in patients with persistently reduced LV ejection fraction for several years or even lifelong."
+    }
+   ]
+  },
+  {
+   "text": "The impact of infectious diseases and their role on the development and the prognosis of patients with PPCM is not well understood and should be investigated in larger prospective study collectives and registries.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "However, to date, the impact of infectious diseases and their role on the development and the prognosis of patients with PPCM is not well understood and should be investigated in larger prospective study collectives and registries."
+    }
+   ]
+  }
+ ]
+}

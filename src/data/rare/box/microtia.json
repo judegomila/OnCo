@@ -1,0 +1,660 @@
+{
+ "orpha": "83463",
+ "slug": "microtia",
+ "name": "Microtia",
+ "synonyms": [],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:83463",
+   "url": "https://www.orpha.net/en/disease/detail/83463",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Zhang 2019: International Consensus Recommendations on Microtia, Aural Atresia and Functional Ear Reconstruction",
+   "url": "https://doi.org/10.5152/iao.2019.7383",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Im 2013: Current management of microtia: a national survey",
+   "url": "https://doi.org/10.1007/s00266-012-0008-x",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Truong 2022: Integrated microtia and aural atresia management",
+   "url": "https://doi.org/10.3389/fsurg.2022.944223",
+   "kind": "guideline"
+  }
+ },
+ "tldr": {
+  "text": "Microtia is a birth condition where the outer ear is smaller than usual, has underdeveloped landmarks, or is misshapen. It is often associated with the absence or narrowing of the ear canal. It is usually found at birth.",
+  "evidence": [
+   {
+    "src": "S6",
+    "quote": "Microtia is a congenital malformation of the outer ear or pinna whereby the ear is reduced in size, has underdeveloped landmarks, or is misshapen. Microtia is often associated with the absence of the external auditory canal (canal atresia or aural atresia) or an extremely narrow ear canal (canal stenosis)."
+   },
+   {
+    "src": "S1",
+    "quote": "Age of onset: Infancy, Neonatal."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Microtia is a congenital malformation of the outer ear, where the ear is reduced in size, has underdeveloped landmarks, or is misshapen. It is often associated with the absence or narrowing of the ear canal. The condition is more common in males and is usually unilateral, with the right side affected more often than the left.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Microtia is a congenital malformation of the outer ear or pinna whereby the ear is reduced in size, has underdeveloped landmarks, or is misshapen. Microtia is often associated with the absence of the external auditory canal (canal atresia or aural atresia) or an extremely narrow ear canal (canal stenosis)."
+    },
+    {
+     "src": "S6",
+     "quote": "Ninety percent of cases are unilateral, with the right side being affected more frequently than the left, and it is more prevalent in males than females."
+    }
+   ]
+  },
+  {
+   "text": "The exact cause of microtia is unknown, but it is associated with both genetic and environmental factors. In 35% to 55% of cases, it is part of a syndrome. Maternal diabetes and exposure to certain medications like retinoids or thalidomide during pregnancy have been linked to the condition.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The exact cause of microtia and atresia is unknown, and there may be a variety of different etiologies. There is evidence for both environmental and genetic causes of microtia. This malformation is associated with a syndrome in 35%–55% of patients, many of which have an identified genetic mutation."
+    },
+    {
+     "src": "S6",
+     "quote": "Maternal exposure to medications during pregnancy, such as retinoids and thalidomide, have been identified. Microtia also has an increased incidence in countries at a higher elevation. An association between maternal diabetes and microtia has also been suggested."
+    }
+   ]
+  },
+  {
+   "text": "Management should involve a multidisciplinary team. Infants should be referred directly to an audiologist for a diagnostic Auditory Brainstem Response (ABR) test, with program goals recommending it by 3 months of age.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "All patients with microtia and external auditory atresia should be seen in the setting of a multidisciplinary team and agreed treatment outcomes should be measured, so that techniques, approaches, and results can be compared."
+    },
+    {
+     "src": "S6",
+     "quote": "Regardless of the NHS results, these infants should be referred directly to an audiologist to undergo an outpatient diagnostic Auditory Brainstem Response (ABR) test."
+    },
+    {
+     "src": "S6",
+     "quote": "The Early Hearing Detection and Intervention (EDHI) program goals recommend a diagnostic ABR by 3 months of age."
+    }
+   ]
+  },
+  {
+   "text": "Reconstructive options include autologous cartilage reconstruction or alloplastic implants. Autologous cartilage reconstruction, which uses the patient's own rib cartilage, is often considered the gold standard and is typically performed in 2 to 4 stages starting at least around age six. Alloplastic reconstruction can be done in a single stage as early as age three.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Use of a patient's own, or “autologous,” rib for auricular reconstruction is regarded by many as the gold standard for surgical microtia reconstruction."
+    },
+    {
+     "src": "S6",
+     "quote": "This surgery is completed in 2–4 stages, depending on the surgeon's technique. Typically, this is started when the patient is at least six years of age."
+    },
+    {
+     "src": "S6",
+     "quote": "Alloplastic reconstruction is typically done as a single-stage surgery. Alloplastic reconstruction can be done as early as three years of age."
+    }
+   ]
+  },
+  {
+   "text": "Aural atresia repair, which creates a new ear canal, may improve hearing but often does not restore it to normal levels. Hearing outcomes from atresia repair are generally less reliable than those from bone conduction devices. The timing of atresia repair must be carefully coordinated with any planned microtia reconstruction to avoid complications.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Although parents frequently hope that hearing can “be restored” with this surgery, it is more realistic to prepare for hearing improvement without complete closure of the air-bone gap over the long term (>5 years)."
+    },
+    {
+     "src": "S6",
+     "quote": "Overall, hearing outcomes of bone conduction devices are reliable, come with less surgical risk, and are typically better than outcomes of ear canal reconstruction."
+    },
+    {
+     "src": "S6",
+     "quote": "It is absolutely critical that surgeons considering atresia repair closely communicate with the surgeon who plans to manage the microtia reconstruction for a coordinated surgical timeline that optimizes outcomes while minimizing complications."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-5 / 10 000. Point prevalence, Europe: 1-5 / 10 000. Prevalence at birth, Worldwide: 1-5 / 10 000. Point prevalence, Worldwide: 1-5 / 10 000."
+    }
+   ],
+   "value": "1-5 per 10,000"
+  },
+  {
+   "text": "Unilateral cases",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Ninety percent of cases are unilateral, with the right side being affected more frequently than the left, and it is more prevalent in males than females."
+    }
+   ],
+   "value": "Ninety percent"
+  },
+  {
+   "text": "Syndromic association",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "This malformation is associated with a syndrome in 35%–55% of patients, many of which have an identified genetic mutation."
+    }
+   ],
+   "value": "35-55%"
+  },
+  {
+   "text": "Conductive hearing impairment",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Unilateral conductive hearing impairment: Very frequent (99-80%)."
+    }
+   ],
+   "value": "80-99%"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Maternal exposure to medications during pregnancy, such as retinoids and thalidomide, have been identified. An association between maternal diabetes and microtia has also been suggested.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Maternal exposure to medications during pregnancy, such as retinoids and thalidomide, have been identified. Microtia also has an increased incidence in countries at a higher elevation. An association between maternal diabetes and microtia has also been suggested."
+    }
+   ]
+  },
+  {
+   "text": "The outer ear (pinna) forms incompletely, resulting in a small, underdeveloped, or misshapen ear.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Microtia is a congenital malformation of the outer ear or pinna whereby the ear is reduced in size, has underdeveloped landmarks, or is misshapen."
+    }
+   ]
+  },
+  {
+   "text": "The external auditory canal may be narrow or completely absent (aural atresia).",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Microtia is often associated with the absence of the external auditory canal (canal atresia or aural atresia) or an extremely narrow ear canal (canal stenosis)."
+    }
+   ]
+  },
+  {
+   "text": "Conductive hearing impairment is very frequent, and delayed speech and language development is frequent.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Unilateral conductive hearing impairment: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Delayed speech and language development: Frequent (79-30%)."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "The condition is present at birth. A diagnostic Auditory Brainstem Response (ABR) test is recommended by 3 months of age to assess hearing.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Infancy, Neonatal."
+    },
+    {
+     "src": "S6",
+     "quote": "The Early Hearing Detection and Intervention (EDHI) program goals recommend a diagnostic ABR by 3 months of age."
+    }
+   ],
+   "age": "Newborn",
+   "title": "Newborn"
+  },
+  {
+   "text": "In bilateral cases, hearing amplification should be provided by 4 months of age.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In cases of bilateral microtia and atresia, patients should be referred to audiology as early as possible. Diagnostic audiological assessment should be completed by 2–3 months of age and the infant provided with hearing amplification by 4 months of age and enrolled in early intervention (EI) by 3–6 months of age to optimize speech and language development."
+    }
+   ],
+   "age": "Infancy",
+   "title": "Infancy"
+  },
+  {
+   "text": "Early childhood (3-5 years): This is the earliest age for considering alloplastic porous polyethylene reconstruction. Ear prostheses can be worn with adhesive prior to age 5.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "3–5 years: Earliest age for consideration for alloplastic porous polyethylene reconstruction. Any ear canal surgery should be done before or concurrently with alloplastic reconstruction"
+    },
+    {
+     "src": "S6",
+     "quote": "5 years: Earliest age for an osseointegrated anchor for prosthetic use. Prosthetics may be worn with adhesive prior to age 5."
+    }
+   ],
+   "age": "Early childhood",
+   "title": "Early childhood"
+  },
+  {
+   "text": "School age (5-9 years): This is the earliest age for autologous cartilage reconstruction. A CT scan may be considered for hearing implants and canal reconstruction candidacy.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "5–9 years: Earliest age for autologous cartilage reconstruction. Any ear canal surgery is ideally done after microtia reconstruction."
+    },
+    {
+     "src": "S6",
+     "quote": "5 years: Consider CT scan for hearing implants and canal reconstruction candidacy."
+    }
+   ],
+   "age": "School age",
+   "title": "School age"
+  }
+ ],
+ "body": [
+  {
+   "text": "The outer ear (pinna) is small, misshapen, or has underdeveloped landmarks. The ear canal may be narrow or blocked.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Microtia is a congenital malformation of the outer ear or pinna whereby the ear is reduced in size, has underdeveloped landmarks, or is misshapen. Microtia is often associated with the absence of the external auditory canal (canal atresia or aural atresia) or an extremely narrow ear canal (canal stenosis)."
+    },
+    {
+     "src": "S1",
+     "quote": "Unilateral conductive hearing impairment: Very frequent (99-80%)."
+    }
+   ],
+   "part": "Ear",
+   "name": "Ear"
+  },
+  {
+   "text": "Delayed speech and language development is frequent.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Delayed speech and language development: Frequent (79-30%)."
+    }
+   ],
+   "part": "Speech and language",
+   "name": "Speech and language"
+  },
+  {
+   "text": "In some cases, microtia is associated with brain abnormalities such as holoprosencephaly, though this is occasional.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Holoprosencephaly: Occasional (29-5%)."
+    }
+   ],
+   "part": "Brain",
+   "name": "Brain"
+  },
+  {
+   "text": "Attention deficit hyperactivity disorder (ADHD) is occasionally associated with microtia.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Attention deficit hyperactivity disorder: Occasional (29-5%)."
+    }
+   ],
+   "part": "Behavior",
+   "name": "Behavior"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Hearing sensitivity should be monitored annually or bi-annually until age 5.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Hearing sensitivity in this population should be monitored annually or bi-annually until age 5."
+    }
+   ],
+   "organ": "Ear",
+   "test": "Hearing sensitivity monitoring",
+   "who": "Children with microtia/atresia",
+   "start": "",
+   "repeat": "Annually or bi-annually until age 5"
+  },
+  {
+   "text": "Audiological testing and surveillance every 6 to 12 months from 12 months to 5 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "12months-5 years: audiological testing and surveillance every 6–12 months"
+    }
+   ],
+   "organ": "Ear",
+   "test": "Audiological testing and surveillance",
+   "who": "Children with microtia/atresia",
+   "start": "12 months",
+   "repeat": "Every 6 to 12 months"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "A complete physical exam should look for associated syndromic findings.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Physical exam: A complete physical exam of the infant should be performed looking for associated syndromic findings."
+    }
+   ]
+  },
+  {
+   "text": "A diagnostic Auditory Brainstem Response (ABR) test is recommended by 3 months of age to assess hearing, regardless of newborn hearing screen results.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Regardless of the NHS results, these infants should be referred directly to an audiologist to undergo an outpatient diagnostic Auditory Brainstem Response (ABR) test."
+    },
+    {
+     "src": "S6",
+     "quote": "The Early Hearing Detection and Intervention (EDHI) program goals recommend a diagnostic ABR by 3 months of age."
+    }
+   ]
+  },
+  {
+   "text": "A CT scan of the temporal bone is not recommended in the newborn period. It is typically reserved for just before hearing reconstructive surgical options are discussed, around age five, or if there is a concern for cholesteatoma.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "A CT scan of the temporal bone is not recommended in the newborn period. CT should be reserved for just before hearing reconstructive surgical options are discussed (approximately age five years, depending on the surgical plan) or if there is a concern for cholesteatoma."
+    }
+   ]
+  },
+  {
+   "text": "A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In addition, a genetics referral is recommended if the child appears to be syndromic at birth."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Microtia is associated with syndromes such as Oculo-Auriculo-Vertebral Spectrum, Treacher Collins syndrome, and CHARGE syndrome. A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Syndromes associated with Microtia Oculo-Auriculo-Vertebral Spectrum -Including Goldenhar syndrome and Hemifacial Microsomia Town Brocks Syndrome Branchial-oto-renal Syndrome Treacher Collins Syndrome DiGeorge Syndrome (22 q deletion) Distal 18 q Deletion Syndrome Nager Syndrome Fibroblast growth factor 3 deficiency Lacrimal-auriculo-dento-digital (LADD) Syndrome CHARGE syndrome Walker Warburg Syndrome Klippel-Feil Syndrome Meier-Gorlin Syndrome"
+    },
+    {
+     "src": "S6",
+     "quote": "In addition, a genetics referral is recommended if the child appears to be syndromic at birth."
+    }
+   ],
+   "name": "Craniofacial syndromes"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Bone conduction sound processors (BCSP) such as Cochlear BAHA or Ponto can be worn on a softband. They are recommended for children under five to manage conductive hearing loss.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Bone conduction sound processors (BCSP) such as Cochlear BAHA® or Ponto can be worn on an accessory known as a softband."
+    },
+    {
+     "src": "S6",
+     "quote": "Before the age of five years, the non-surgical amplification option is recommended as some surgically implanted device options are approved by the FDA for children of age five years and over."
+    }
+   ],
+   "name": "Bone conduction sound processors (BCSP)",
+   "use": "Conductive hearing loss in children under 5",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Active implants with direct bone conduction without skin penetration (Osia, BoneBridge) are currently FDA approved for patients 12 years of age and older.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Active implants with direct bone conduction without skin penetration (Osia ® , BoneBridge TM ) are currently FDA approved for patients 12 years of age and older."
+    }
+   ],
+   "name": "Active implants (Osia, BoneBridge)",
+   "use": "Patients 12 years of age and older",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Aural atresia repair creates a new ear canal and eardrum. It may improve hearing but often does not restore it to normal levels. Hearing outcomes are generally less reliable than those from bone conduction devices.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Aural atresia repair requires creating an external auditory canal (EAC), a tympanic membrane, lining the neo-tympanum and EAC with squamous epithelium, and liberation or reconstruction of the ossicles of the middle ear."
+    },
+    {
+     "src": "S6",
+     "quote": "Although parents frequently hope that hearing can “be restored” with this surgery, it is more realistic to prepare for hearing improvement without complete closure of the air-bone gap over the long term (>5 years)."
+    },
+    {
+     "src": "S6",
+     "quote": "Overall, hearing outcomes of bone conduction devices are reliable, come with less surgical risk, and are typically better than outcomes of ear canal reconstruction."
+    }
+   ],
+   "name": "Aural atresia repair",
+   "use": "To create a new ear canal and improve hearing",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Autologous cartilage reconstruction uses the patient's own rib cartilage to build a new ear. It is typically performed in 2 to 4 stages starting at least around age six.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Use of a patient's own, or “autologous,” rib for auricular reconstruction is regarded by many as the gold standard for surgical microtia reconstruction."
+    },
+    {
+     "src": "S6",
+     "quote": "This surgery is completed in 2–4 stages, depending on the surgeon's technique. Typically, this is started when the patient is at least six years of age."
+    }
+   ],
+   "name": "Autologous cartilage reconstruction",
+   "use": "To reconstruct the outer ear",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Alloplastic porous polyethylene (PPE) ear reconstruction uses a high-density porous polyethylene implant covered with a fascial flap. It is typically done as a single-stage surgery and can be done as early as three years of age.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Alloplastic reconstruction, such as Medpor® and SuPor®, utilizes a high-density porous polyethylene implant covered with a well-vascularized fascial flap, typically the temporoparietal fascia flap (TPFF), which is then covered in remnant temporoparietal skin and skin graft."
+    },
+    {
+     "src": "S6",
+     "quote": "Alloplastic reconstruction is typically done as a single-stage surgery. Alloplastic reconstruction can be done as early as three years of age."
+    }
+   ],
+   "name": "Alloplastic porous polyethylene (PPE) ear reconstruction",
+   "use": "To reconstruct the outer ear",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "External auricular prostheses are realistic silicone ear prostheses that can be made for individuals of any age. They can be attached to a surgically placed osseointegrated implant after the age of 5 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "A realistic silicone ear prosthesis can be made for individuals of any age."
+    },
+    {
+     "src": "S6",
+     "quote": "Surgically placed osseointegrated implants can allow for a more secure attachment of the prosthetic by using a bar/clip, snap, or magnetic attachment, and can be implanted after the age of 5 years."
+    }
+   ],
+   "name": "External auricular prostheses",
+   "use": "To provide the appearance of a normal outer ear",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Observation is an option for patients who are satisfied and confident with the microtic ear and prefer not to undertake the potential surgical and anesthetic risks.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In discussing the spectrum of reconstructive options, observation should be presented with associated benefits and drawbacks. A select group of patients are satisfied and confident with the microtic ear, elect to wear their hair long and cover the ear, and/or prefer not to undertake the potential surgical and anesthetic risks."
+    }
+   ],
+   "name": "Observation",
+   "use": "For patients who prefer not to undergo surgery",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Microtia can be inherited in an autosomal dominant or autosomal recessive pattern. In non-syndromic or sporadic cases, no single genetic mutation has been identified.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+    },
+    {
+     "src": "S6",
+     "quote": "In non-syndromic or sporadic cases, no single genetic mutation has been identified."
+    }
+   ],
+   "q": "Is microtia inherited in our family?"
+  },
+  {
+   "text": "A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In addition, a genetics referral is recommended if the child appears to be syndromic at birth."
+    }
+   ],
+   "q": "Should we see a genetic counselor?"
+  }
+ ],
+ "living": [
+  {
+   "text": "After age 3, it is important to pursue an Individualized Education Plan (IEP) or 504 (c) plan through the school system to set the child up for success in the classroom.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "After age 3, it is important to pursue an Individualized Education Plan (IEP) or 504 (c) plan through the school system to set the child up for success in the classroom."
+    }
+   ],
+   "title": "School"
+  },
+  {
+   "text": "Parents of a newborn with microtia may experience intense emotions, especially guilt and frustration. Families should be encouraged to explore support groups or online communities to minimize feelings of isolation.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Parents of a newborn with microtia may experience intense emotions, especially guilt and frustration. It is important to counsel parents on theoretical causes of microtia, the hearing impact and then guide them on hearing and reconstructive options and timelines."
+    },
+    {
+     "src": "S6",
+     "quote": "Families should be encouraged to explore support groups or online communities and forums (e.g., www.earcommunity.org ) to minimize feelings of isolation and provide positive examples of how children with microtia and atresia can grow to be productive, healthy adults."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Patients do not have chest wall deformities or limitations in future activities or sports after rib cartilage harvest for autologous cartilage reconstruction.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Patients do not have chest wall deformities or limitations in future activities or sports after rib cartilage harvest."
+    }
+   ],
+   "title": "Movement"
+  }
+ ],
+ "differ": [
+  {
+   "q": "What is the best age for microtia reconstruction?",
+   "a": {
+    "text": "Some surgeons prefer performing the surgery when the patient is between 7 and 10 years of age, while others prefer the patient to be 4-6 years of age.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "In the pediatric patient population, 49 % of microtia surgeons prefer performing the surgery when the patient is between 7 and 10 years of age, while 40 % of microtia surgeons prefer the patient to be 4-6 years of age."
+     }
+    ]
+   },
+   "b": {
+    "text": "Proponents of early reconstruction emphasize the avoidance of psychosocial bullying when the microtic ear is reconstructed prior to integration into school. Critics of early reconstruction emphasize the importance of the child's informed assent in a significant, life-altering, elective procedure.",
+    "evidence": [
+     {
+      "src": "S6",
+      "quote": "Proponents of early reconstruction emphasize the avoidance of psychosocial bullying when the microtic ear is reconstructed prior to integration into school. Critics of early reconstruction emphasize the importance of the child's informed assent in a significant, life-altering, elective procedure."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "Is my child's microtia part of a syndrome?",
+    "What are the options for managing my child's hearing loss?",
+    "When should we start hearing amplification?"
+   ]
+  },
+  {
+   "when": "Before surgery",
+   "qs": [
+    "What are the risks and benefits of the different reconstructive options?",
+    "How will the timing of the surgery affect my child's hearing and speech development?",
+    "What should we expect during and after the surgery?"
+   ]
+  },
+  {
+   "when": "After surgery",
+   "qs": [
+    "How should we care for the reconstructed ear?",
+    "When can my child return to normal activities and sports?",
+    "What are the signs of complications that we should watch for?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact cause of microtia and atresia is unknown, and there may be a variety of different etiologies.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The exact cause of microtia and atresia is unknown, and there may be a variety of different etiologies."
+    }
+   ]
+  },
+  {
+   "text": "In non-syndromic or sporadic cases, no single genetic mutation has been identified.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In non-syndromic or sporadic cases, no single genetic mutation has been identified."
+    }
+   ]
+  },
+  {
+   "text": "Whether or not children with unilateral hearing loss from aural atresia actually gain benefit from amplification is still an emerging area of research.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "whether or not children with unilateral hearing loss from aural atresia actually gain benefit from amplification is still an emerging area of research with at least one group finding that bone conduction devices improved both sound localization and speech recognition in children with unilateral aural atresia."
+    }
+   ]
+  }
+ ]
+}

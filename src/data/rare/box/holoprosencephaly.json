@@ -1,0 +1,594 @@
+{
+ "orpha": "2162",
+ "slug": "holoprosencephaly",
+ "name": "Holoprosencephaly",
+ "synonyms": [
+  "HPE"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:2162",
+   "url": "https://www.orpha.net/en/disease/detail/2162",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Levey 2010: Management of children with holoprosencephaly",
+   "url": "https://doi.org/10.1002/ajmg.c.30254",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Pineda-Alvarez 2010: Current recommendations for the molecular evaluation of newly diagnosed holoprosencephaly patients",
+   "url": "https://doi.org/10.1002/ajmg.c.30253",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Raam 2011: Holoprosencephaly: a guide to diagnosis and clinical management",
+   "url": "https://doi.org/10.1007/s13312-011-0078-x",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Kauvar 2010: Holoprosencephaly: recommendations for diagnosis and management",
+   "url": "https://doi.org/10.1097/mop.0b013e32833f56d5",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Elias 1992: Holoprosencephaly and midline facial anomalies: redefining classification and management",
+   "url": "https://doi.org/10.1097/00006534-199212000-00002",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Malta 2023: Holoprosencephaly: Review of Embryology, Clinical Phenotypes, Etiology and Management",
+   "url": "https://doi.org/10.3390/children10040647",
+   "kind": "guideline"
+  },
+  "S11": {
+   "label": "Roessler 2018: Holoprosencephaly in the genomics era",
+   "url": "https://doi.org/10.1002/ajmg.c.31615",
+   "kind": "review"
+  }
+ },
+ "tldr": {
+  "text": "Holoprosencephaly is a birth defect where the brain's two halves fail to separate fully. It ranges from mild to severe, and virtually all children have some developmental disability.",
+  "evidence": [
+   {
+    "src": "S6",
+    "quote": "HPE is the most common developmental disorder of the human forebrain and involves incomplete or failed separation of the cerebral hemispheres."
+   },
+   {
+    "src": "S2",
+    "quote": "Virtually all children with HPE have some developmental disability and the severity correlates with the severity of the brain malformation on neuroimaging."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Holoprosencephaly (HPE) is the most common structural malformation of the developing forebrain, caused by the failure of the embryonic brain to divide into two hemispheres. It is classified into four main types based on brain imaging: alobar (most severe), semilobar, lobar, and the middle interhemispheric (MIH) variant. The severity of the brain defect usually matches the facial features and the child's developmental outcome.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Holoprosencephaly (HPE) is the most common structural malformation of the developing forebrain in humans and is typically characterized by different degrees of hemispheric separation that are often accompanied by similarly variable degrees of craniofacial and midline anomalies."
+    },
+    {
+     "src": "S2",
+     "quote": "Although HPE occurs along a continuous spectrum, it has been categorized into four types from most severe to least severe: alobar, semilobar, lobar, and middle interhemispheric (MIH) variant."
+    },
+    {
+     "src": "S9",
+     "quote": "The severity of the clinical phenotype is broad and usually mirrors the radiologic and associated facial features."
+    }
+   ]
+  },
+  {
+   "text": "The condition is caused by a mix of genetic and environmental factors. Disruption of the Sonic Hedgehog (SHH) signaling pathway is the main mechanism. Chromosomal abnormalities account for 25-50% of cases, while single gene mutations are found in 18-25% of people. Maternal diabetes is a known environmental risk factor.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Disruption of sonic hedgehog (SHH) signaling is the main pathophysiologic mechanism underlying HPE."
+    },
+    {
+     "src": "S9",
+     "quote": "Approximately 25–50% of individuals with HPE have a chromosomal abnormality (aneuploidy or structural anomaly)."
+    },
+    {
+     "src": "S9",
+     "quote": "A monogenic etiology is identified in approximately 18–25% of individuals with HPE."
+    },
+    {
+     "src": "S9",
+     "quote": "Maternal diabetes (both gestational and pre-gestational) is the most well-established risk factor for HPE."
+    }
+   ]
+  },
+  {
+   "text": "It is highly recommended that the care of patients with HPE be based on a multidisciplinary approach. Common problems include hydrocephalus, seizures, and endocrine dysfunction. Diabetes insipidus is found in about 70% of children with classic HPE.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "It is highly recommended that the care of patients with HPE be based on a multidisciplinary approach, with the involvement of gastroenterologists, neurologists, neurosurgeons, and plastic surgeons, among other health care professionals."
+    },
+    {
+     "src": "S2",
+     "quote": "Common medical problems include hydrocephalus, seizures, motor impairment, oromotor dysfunction with risk of poor nutrition and aspiration, chronic lung disease, gastroesophageal reflux, constipation, hypothalamic dysfunction with disturbed sleep-wake cycles and temperature dysregulation, as well as endocrine dysfunction."
+    },
+    {
+     "src": "S2",
+     "quote": "Diabetes insipidus in particular is found in about 70% of children with classic HPE."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth in Europe",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+    }
+   ],
+   "value": "1-5 per 10,000"
+  },
+  {
+   "text": "Most common chromosomal cause",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Trisomy 13 (Patau syndrome) is by far the most common cause of HPE, being responsible for 75% of HPE-related chromosomal abnormalities."
+    }
+   ],
+   "value": "Trisomy 13"
+  },
+  {
+   "text": "Diabetes insipidus is a common endocrine issue, found in about 70% of children with classic HPE.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Diabetes insipidus in particular is found in about 70% of children with classic HPE."
+    }
+   ],
+   "value": "70%"
+  },
+  {
+   "text": "Main genetic pathway",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Disruption of sonic hedgehog (SHH) signaling is the main pathophysiologic mechanism underlying HPE."
+    }
+   ],
+   "value": "Sonic Hedgehog (SHH)"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "During the third to fourth weeks of pregnancy, the embryonic forebrain fails to divide into two separate halves.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Holoprosencephaly (HPE) is characterized by a continuum of structural anomalies of the brain resulting from the failure of differentiation and midline cleavage of the prosencephalon (i.e., forebrain) during the third to fourth weeks of gestation."
+    }
+   ]
+  },
+  {
+   "text": "This failure is usually caused by a problem in the Sonic Hedgehog (SHH) signaling pathway.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Disruption of sonic hedgehog (SHH) signaling is the main pathophysiologic mechanism underlying HPE."
+    }
+   ]
+  },
+  {
+   "text": "The development of the face occurs simultaneously with the formation of the forebrain and relies on signaling from the ventral midline mediated by SHH.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The development of the face occurs simultaneously with the formation of the forebrain and relies on signaling from the ventral midline mediated by SHH."
+    }
+   ]
+  },
+  {
+   "text": "Virtually all children with HPE have some developmental disability and the severity correlates with the severity of the brain malformation on neuroimaging.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Virtually all children with HPE have some developmental disability and the severity correlates with the severity of the brain malformation on neuroimaging."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Antenatal: Severe forms can be detected on ultrasound during pregnancy in the first trimester.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The more severe types of holoprosencephaly (alobar, semilobar) can already be detected using prenatal ultrasound in the first trimester."
+    }
+   ],
+   "age": "Prenatal",
+   "title": "Prenatal"
+  },
+  {
+   "text": "Neonatal: HPE is most frequently diagnosed in the newborn period when abnormal facial features or neurological signs lead to brain imaging.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "HPE is most frequently diagnosed during the newborn period when abnormal facial findings and/or a neurologic presentation lead to further imaging and evaluation."
+    }
+   ],
+   "age": "Newborn",
+   "title": "Newborn"
+  },
+  {
+   "text": "Common medical problems include hydrocephalus, seizures, and oromotor dysfunction with risk of poor nutrition and aspiration.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Common medical problems include hydrocephalus, seizures, motor impairment, oromotor dysfunction with risk of poor nutrition and aspiration, chronic lung disease, gastroesophageal reflux, constipation, hypothalamic dysfunction with disturbed sleep-wake cycles and temperature dysregulation, as well as endocrine dysfunction."
+    }
+   ],
+   "age": "",
+   "title": ""
+  },
+  {
+   "text": "Higher-functioning individuals may experience neuropsychological problems such as executive dysfunction, attention deficit hyperactivity disorder, and learning disabilities.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Individuals with HPE who are higher functioning may experience neuropsychologic problems, including executive dysfunction, attention deficit hyperactivity disorder, and learning disabilities."
+    }
+   ],
+   "age": "Childhood and Adulthood",
+   "title": "Childhood and Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "HPE involves incomplete or failed separation of the cerebral hemispheres.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "HPE is the most common developmental disorder of the human forebrain and involves incomplete or failed separation of the cerebral hemispheres."
+    }
+   ],
+   "part": "Brain",
+   "name": "Brain"
+  },
+  {
+   "text": "In cases of severe holoprosencephaly, midline facial defects can include arrhinia, midline facial clefts, hypotelorism, and cyclopia.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In cases of severe holoprosencephalies, the premaxillary segments of the face remain unformed, causing midline facial defects, such as arrhinia, midline facial clefts, hypotelorism, and cyclopia."
+    }
+   ],
+   "part": "Face",
+   "name": "Face"
+  },
+  {
+   "text": "Eye defects can include cyclopia (single central eye), synophthalmia (two fused eyes in the midline), and hypotelorism.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The ophthalmologic features include cyclopia (single central eye), synophthalmia (two fused eyes in the midline), and hypotelorism."
+    }
+   ],
+   "part": "Eyes",
+   "name": "Eyes"
+  },
+  {
+   "text": "Pituitary dysfunction with central diabetes insipidus is the most common finding in patients with non-chromosomal, non-syndromic HPE.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Pituitary dysfunction with central diabetes insipidus is the most common finding in patients with non-chromosomal, non-syndromic HPE."
+    }
+   ],
+   "part": "Endocrine system",
+   "name": "Endocrine system"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Endocrine evaluation",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Evaluation by a pediatric endocrinologist should be performed on a regular basis, given the common occurrence of endocrinologic dysfunction."
+    }
+   ],
+   "organ": "Endocrine system",
+   "test": "Endocrine evaluation",
+   "who": "Pediatric endocrinologist",
+   "start": "",
+   "repeat": "Regular basis"
+  },
+  {
+   "text": "Ophthalmologic evaluation",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "A detailed ophthalmologic evaluation and hearing assessment should be performed in all patients."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Ophthalmologic evaluation",
+   "who": "Ophthalmologist",
+   "start": "",
+   "repeat": "In all patients"
+  },
+  {
+   "text": "Hearing assessment",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "A detailed ophthalmologic evaluation and hearing assessment should be performed in all patients."
+    }
+   ],
+   "organ": "Ears",
+   "test": "Hearing assessment",
+   "who": "Audiologist",
+   "start": "",
+   "repeat": "In all patients"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Brain imaging, particularly MRI, is the main way to confirm the diagnosis and determine the type of HPE.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "the imaging modality of choice is the mri, which allows a definition of the type of hpe and the identification of any associated brain anomalies (d–f)."
+    }
+   ]
+  },
+  {
+   "text": "Genetic testing is recommended for all individuals, starting with a chromosomal analysis.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Genetic testing should be performed in all individuals with HPE and should start with a chromosomal analysis."
+    }
+   ]
+  },
+  {
+   "text": "In mild cases of HPE, the subtle facial anomalies can be easily overlooked.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In mild cases of HPE, the subtle facial anomalies can be easily overlooked."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "This condition can be mistaken for mild lobar HPE, as both involve midline brain defects.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In some cases of lobar HPE, the fusion between the frontal lobes may be minimal, making it particularly difficult to differentiate between a mild lobar HPE and other midline malformations (such as septo-optic dysplasia or isolated fusion of the fornices)."
+    }
+   ],
+   "name": "Septo-optic dysplasia"
+  },
+  {
+   "text": "This can look like a very mild form of HPE on brain scans.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In some cases of lobar HPE, the fusion between the frontal lobes may be minimal, making it particularly difficult to differentiate between a mild lobar HPE and other midline malformations (such as septo-optic dysplasia or isolated fusion of the fornices)."
+    }
+   ],
+   "name": "Isolated fusion of the fornices"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Shunt placement is used to treat hydrocephalus, a frequent complication in children with HPE.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Hydrocephalus is a frequent complication in children with HPE (seen in 16 to 40% of the cohort) and it is most common in individuals with alobar HPE, requiring shunt placement."
+    }
+   ],
+   "name": "Shunt placement",
+   "use": "To treat hydrocephalus (fluid in the brain)",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Anticonvulsant treatment is used to manage seizures, which are usually responsive to it.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Seizures are usually responsive to anticonvulsant treatment but some cases can be medically refractory, especially when they are associated with cortical dysplasia."
+    }
+   ],
+   "name": "Anticonvulsant treatment",
+   "use": "To manage seizures",
+   "watch": "Some cases can be medically refractory, especially when associated with cortical dysplasia.",
+   "standing": "In use"
+  },
+  {
+   "text": "When indicated, gastrostomy tube placement might help prevent respiratory complications and reduce hospitalization rates.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "When indicated, gastrostomy tube placement might help prevent respiratory complications and reduce hospitalization rates."
+    }
+   ],
+   "name": "Gastrostomy tube",
+   "use": "To prevent respiratory complications and reduce hospitalization rates when indicated",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "The inclusion of physical and occupational therapy represent good preventive measures.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The management of these conditions might resemble that of patients with cerebral palsy, and the inclusion of physical and occupational therapy represent good preventive measures."
+    }
+   ],
+   "name": "Physical and occupational therapy",
+   "use": "As good preventive measures",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Patients exhibiting normal or near-normal mentality with hypotelorbitism and nasomaxillary hypoplasia can be treated with a simultaneous midface advancement, facial bipartition expansion, and nasal reconstruction.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients exhibiting normal or near-normal mentality with hypotelorbitism and nasomaxillary hypoplasia can be treated with a simultaneous midface advancement, facial bipartition expansion, and nasal reconstruction."
+    }
+   ],
+   "name": "Facial surgery",
+   "use": "To treat patients with normal or near-normal mentality with hypotelorbitism and nasomaxillary hypoplasia",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "HPE can be inherited in several ways, including autosomal recessive, oligogenic, and X-linked dominant patterns. It can also be caused by chromosomal abnormalities.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal recessive, Multigenic/multifactorial, Not applicable, Oligogenic, X-linked dominant."
+    },
+    {
+     "src": "S9",
+     "quote": "Approximately 25–50% of individuals with HPE have a chromosomal abnormality (aneuploidy or structural anomaly)."
+    }
+   ],
+   "q": "What is the inheritance pattern?"
+  },
+  {
+   "text": "Recurrence risk depends on the genetic cause. If a parent carries a mutation with incomplete penetrance, the risk can be up to 50%. For chromosomal causes like Trisomy 13, the risk is usually around 1%.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Overall, it is estimated that the recurrence risk can be up to 50% in the case of a parent carrying a mutation with incomplete penetrance and 1% in the case of an aneuploidy such as trisomy 13."
+    }
+   ],
+   "q": "What is the recurrence risk?"
+  },
+  {
+   "text": "Pathogenic variants can be inherited from a parent who is asymptomatic or has a very subtle phenotype that may not have been previously recognized.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Pathogenic variants can be inherited from a parent who is asymptomatic or has a very subtle phenotype that may not have been previously recognized."
+    }
+   ],
+   "q": "Can a parent carry the gene without having HPE?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Higher-functioning individuals may experience neuropsychologic problems, including executive dysfunction, attention deficit hyperactivity disorder, and learning disabilities.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Individuals with HPE who are higher functioning may experience neuropsychologic problems, including executive dysfunction, attention deficit hyperactivity disorder, and learning disabilities."
+    }
+   ],
+   "title": "School and work"
+  },
+  {
+   "text": "Upon the eventual emergence of complications such as anxiety and depression, pharmacologic treatment may be necessary.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "upon the eventual emergence of complications (i.e., anxiety and depression), pharmacologic treatment may be necessary."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Movement disorders and prominent spasticity with possible progression to orthopedic deformities are often present and may become more prominent during the follow-up period.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Movement disorders and prominent spasticity with possible progression to orthopedic deformities are often present and may become more prominent during the follow-up period."
+    }
+   ],
+   "title": "Movement"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is HPE primarily a genetic or environmental condition?",
+   "a": {
+    "text": "HPE is a complex genetic trait with pseudo-autosomal dominant transmission showing incomplete penetrance and variable expressivity.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "HPE is a classic example of a complex genetic trait with \"pseudo\"-autosomal dominant transmission showing incomplete penetrance and variable expressivity."
+     }
+    ]
+   },
+   "b": {
+    "text": "Maternal diabetes is the most well-established environmental risk factor for HPE.",
+    "evidence": [
+     {
+      "src": "S9",
+      "quote": "Maternal diabetes (both gestational and pre-gestational) is the most well-established risk factor for HPE."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What type of holoprosencephaly does my child have?",
+    "What genetic tests are recommended for my child?",
+    "What is the recurrence risk for future pregnancies?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "How will we manage my child's feeding difficulties?",
+    "What are the signs of a seizure we should watch for?",
+    "How often should we see an endocrinologist?"
+   ]
+  },
+  {
+   "when": "For long-term care",
+   "qs": [
+    "What therapies can help with my child's movement?",
+    "How will we support my child's learning and development?",
+    "What should we expect as my child gets older?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The precise molecular pathogenesis of HPE in early human embryos remains largely unknown.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The precise molecular pathogenesis of HPE in these early human embryos remains largely unknown."
+    }
+   ]
+  },
+  {
+   "text": "Satisfactory explanations for phenomena such as incomplete penetrance and variable expressivity are lacking.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Moreover, satisfactory explanations for phenomena such as incomplete penetrance and variable expressivity are lacking."
+    }
+   ]
+  }
+ ]
+}

@@ -691,35 +691,6 @@
  ],
  "treatments": [
   {
-   "text": "Its US label says it is not indicated for congenital factor VII deficiency and has not been studied in this group. It is listed here only because it is a related factor VIIa medicine.",
-   "evidence": [
-    {
-     "src": "S23",
-     "quote": "SEVENFACT is indicated for the treatment and control of bleeding episodes occurring in adults and adolescents 12 years of age and older with hemophilia A or B with inhibitors."
-    },
-    {
-     "src": "S23",
-     "quote": "Limitation s of Use: SEVENFACT is not indicated for the treatment of patients with congenital Factor VII deficiency."
-    },
-    {
-     "src": "S23",
-     "quote": "SEVENFACT has not been studied in this patient population."
-    },
-    {
-     "src": "S23",
-     "quote": "Serious arterial and venous thrombosis can occur with coagulation factor VIIa containing products including SEVENFACT."
-    },
-    {
-     "src": "S23",
-     "quote": "Hypersensitivity reactions, including anaphylaxis, are possible with SEVENFACT."
-    }
-   ],
-   "name": "Sevenfact (coagulation factor VIIa)",
-   "use": "Approved in the US for bleeding in people aged 12 and over with haemophilia A or B with inhibitors, not for factor VII deficiency",
-   "watch": "Serious blood clots in arteries and veins, and allergic reactions including anaphylaxis",
-   "standing": "In use"
-  },
-  {
    "text": "A US expert council recommends it as the first-line treatment. In a registry analysis of 95 people having operations, 95.5% had good bleeding control with a low dose (20 μg/kg). Most people tolerate it well.",
    "evidence": [
     {

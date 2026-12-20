@@ -13,6 +13,29 @@ const FILES = ["en_product1", "en_product4", "en_product6", "en_product9_prev", 
 const decode = (s: string) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
 export const plain = (x: string) => decode(x.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 const all = (x: string, re: RegExp) => [...x.matchAll(re)].map((m) => decode(m[1].trim()));
+const SALT = /\b(hyclate|monohydrate|hydrochloride|hcl|sulfate|sodium|potassium|acetate|phosphate|citrate|tartrate|maleate|mesylate)\b/g;
+/** One key per medicine, whatever its salt: "Hydroxychloroquine Sulfate" and "Quinidine Sulfate" once shared the key "sulfate". */
+export const medicineKey = (generic: string | undefined, product: string[]) => {
+  const salt = (w?: string) => !w || new RegExp(SALT.source, "i").test(w);
+  return (generic ?? (salt(product[1]) ? product[0] : product[1]) ?? "").toLowerCase().replace(SALT, "").replace(/\s+/g, " ").trim();
+};
+/**
+ * Whether a label is for this disease rather than only naming it. Ticlid names thrombotic thrombocytopenic purpura because
+ * it can cause it, and Sevenfact says it is "not indicated for" factor VII deficiency; "CAPS" found Arcalyst, for another
+ * disease of that abbreviation, and the bladder product MB CAPS. All five were on published pages (19 December 2026). An
+ * abbreviation therefore also needs a telling word of the disease's full name in the indications.
+ */
+export function isFor(indications: string, form: string, fullNames: string[]): boolean {
+  if (/^[A-Z0-9-]+$/.test(form)) {
+    const telling = fullNames.filter((n) => !/^[A-Z0-9-]+$/.test(n)).flatMap((n) => n.toLowerCase().split(/[^a-z]+/))
+      .filter((w) => w.length >= 6 && !/^(syndromes?|diseases?|disorders?|deficiency|congenital|familial|hereditary|inherited|chronic|primary|severe|periodic|autosomal|recessive|dominant|associated|related|catastrophic)$/.test(w));
+    if (!new RegExp(`\\b${form}\\b`).test(indications) || telling.length && !telling.some((w) => indications.toLowerCase().includes(w))) return false;
+  }
+  const flat = (x: string) => x.toLowerCase().replace(/[\s-]+/g, " ");
+  const mentions = indications.split(/(?<=[.:•])\s+/).filter((x) => flat(x).includes(flat(form)));
+  return !mentions.length || mentions.some((x) => !/not (indicated|approved|recommended) (for|in)\b|associated with an? (\w+ )?risk of|dyscrasias/i.test(x));
+}
+
 export const slugOf = (name: string) => name.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /**
@@ -121,7 +144,7 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
   const eponym = /^[A-Z][a-z]+$/.test(first) && /^[a-z]/.test(rest[0] ?? "");
   const forms = [...new Set([name, ...(eponym ? [`${first}'s ${rest.join(" ")}`] : []), ...searched.slice(1).filter((x) => x.length >= 4)])].slice(0, 8);
   const seen = new Set<string>();
-  type Label = { set_id: string; openfda?: { generic_name?: string[]; brand_name?: string[] }; spl_product_data_elements?: string[] } & Record<string, unknown>;
+  type Label = { set_id: string; openfda?: { generic_name?: string[]; brand_name?: string[]; application_number?: string[] }; spl_product_data_elements?: string[] } & Record<string, unknown>;
   const label = (l: Label) => {
     // Newer labels can arrive with no openfda block: Gomekli's did, and was listed as "medicine", which the pipeline's
     // missing-medicine check skips. The product line still starts with the name ("Gomekli mirdametinib MIRDAMETINIB ...").
@@ -130,11 +153,14 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     const product = (l.spl_product_data_elements?.[0]?.split(" ") ?? []).filter((w, i, a) => !(/^(WARNINGS?|CAUTION|RX|ONLY|BOXED)$/i.test(w) && a.slice(0, i).every((x) => /^(WARNINGS?|CAUTION|RX|ONLY|BOXED)$/i.test(x))));
     const brand = l.openfda?.brand_name?.[0] ?? product[0];
     // One label per medicine: imatinib alone has dozens of generic labels with the same wording.
-    const key = (l.openfda?.generic_name?.[0] ?? product[1] ?? brand ?? l.set_id).toLowerCase();
+    const key = medicineKey(l.openfda?.generic_name?.[0], product) || l.set_id;
     if (seen.has(key)) return;
     seen.add(key);
     add("label", `FDA label: ${brand ?? "medicine"}`, `https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${l.set_id}`, plain(["indications_and_usage", "warnings_and_cautions", "adverse_reactions", "use_in_specific_populations"].map((k) => ((l[k] as string[] | undefined) ?? []).join(" ").slice(0, 3500)).join("\n")));
   };
+  // Not everything with a label is approved. The FDA's record of an approved product has an application number; a
+  // shop-counter "Drug Facts" label (the ginseng spray "Saint", found for sarcoidosis) states its purpose instead.
+  const unapproved = (l: Label) => l.openfda?.brand_name?.length ? !l.openfda.application_number?.some((a) => /^(NDA|ANDA|BLA)/.test(a)) : !!(l.purpose || l.active_ingredient);
   for (const id of labels) {
     const r = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `set_id:"${id}"`, limit: "1" })}`);
     const l = r ? (await r.json()).results?.[0] : undefined;
@@ -145,9 +171,8 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     const fda = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `indications_and_usage:"${f}"`, limit: "10" })}`);
     // The search ignores case, so the abbreviation "ALPS" found a face cream made with water "from the Alps", and the
     // pipeline refused the page for leaving it out (11 December 2026). An abbreviation must appear in capitals.
-    const acronym = /^[A-Z0-9-]+$/.test(f);
     const names = (l: Label) => ((l.indications_and_usage as string[] | undefined) ?? []).join(" ");
-    for (const l of fda ? (await fda.json()).results as Label[] : []) if (!acronym || new RegExp(`\\b${f}\\b`).test(names(l))) label(l);
+    for (const l of fda ? (await fda.json()).results as Label[] : []) if (!unapproved(l) && isFor(names(l), f, [name, ...synonyms])) label(l);
   }
 
   const pack: Pack = { orpha: code, slug: slugOf(name), name, synonyms, gathered: new Date().toISOString().slice(0, 10), sources };

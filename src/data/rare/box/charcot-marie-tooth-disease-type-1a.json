@@ -1,0 +1,507 @@
+{
+ "orpha": "101081",
+ "slug": "charcot-marie-tooth-disease-type-1a",
+ "name": "Charcot-Marie-Tooth disease type 1A",
+ "synonyms": [
+  "CMT1A",
+  "Microduplication 17p12"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:101081",
+   "url": "https://www.orpha.net/en/disease/detail/101081",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Cao 2020: [Research advance of underlying pathogenesis and target therapies in Charcot-Marie-Tooth disease type 1A]",
+   "url": "https://doi.org/10.3760/cma.j.issn.1003-9406.2020.05.021",
+   "kind": "review"
+  },
+  "S3": {
+   "label": "Burns 2026: PXT3003: Lessons for therapeutic development in Charcot-Marie-Tooth disease type 1A and related neuropathies",
+   "url": "https://doi.org/10.1016/j.isci.2026.117568",
+   "kind": "review"
+  },
+  "S4": {
+   "label": "Krajewski 2000: Neurological dysfunction and axonal degeneration in Charcot-Marie-Tooth disease type 1A",
+   "url": "https://doi.org/10.1093/brain/123.7.1516",
+   "kind": "study"
+  },
+  "S8": {
+   "label": "Micallef 2009: Effect of ascorbic acid in patients with Charcot-Marie-Tooth disease type 1A: a multicentre, randomised, double-blind, placebo-controlled trial",
+   "url": "https://doi.org/10.1016/s1474-4422(09)70260-1",
+   "kind": "study"
+  },
+  "S9": {
+   "label": "Gabreëls-Festen 1995: Charcot-Marie-Tooth disease type 1A: morphological phenotype of the 17p duplication versus PMP22 point mutations",
+   "url": "https://doi.org/10.1007/bf00318579",
+   "kind": "study"
+  },
+  "S12": {
+   "label": "De 1998: Pregnancy after preimplantation genetic diagnosis for Charcot-Marie-Tooth disease type 1A",
+   "url": "https://doi.org/10.1093/molehr/4.10.978",
+   "kind": "study"
+  },
+  "S13": {
+   "label": "Laurà 2014: Pain and small fiber function in Charcot-Marie-Tooth disease type 1A",
+   "url": "https://doi.org/10.1002/mus.24169",
+   "kind": "study"
+  },
+  "S15": {
+   "label": "Dudziec 2024: Home-based multi-sensory and proximal strengthening program to improve balance in Charcot-Marie-Tooth disease Type 1A: A proof of concept study",
+   "url": "https://doi.org/10.1002/mus.28032",
+   "kind": "study"
+  },
+  "S16": {
+   "label": "Ivanovic 2022: Physical and Mental Aspects of Quality of Life in Patients With Charcot-Marie-Tooth Disease Type 1A",
+   "url": "https://doi.org/10.3389/fneur.2022.852150",
+   "kind": "study"
+  },
+  "S18": {
+   "label": "NCT07570446: AUTONOMOUS DISORDERS IN CMT",
+   "url": "https://clinicaltrials.gov/study/NCT07570446",
+   "kind": "trial"
+  },
+  "S20": {
+   "label": "NCT07049588: Identification of Novel Biomarkers in Early Charcot-Marie-Tooth 1A Disease",
+   "url": "https://clinicaltrials.gov/study/NCT07049588",
+   "kind": "trial"
+  },
+  "S22": {
+   "label": "NCT07894536: Muscle MRI Fat Fraction Before Surgery to Predict Strength Recovery After Foot-Drop Surgery in Charcot-Marie-Tooth Disease",
+   "url": "https://clinicaltrials.gov/study/NCT07894536",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Charcot-Marie-Tooth disease type 1A is an inherited nerve condition. It is caused by an extra copy of the PMP22 gene and usually starts in childhood.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Charcot-Marie-Tooth disease type 1A. ORPHA:101081. Also called: CMT1A; Microduplication 17p12.\nGenes: PMP22.\nAge of onset: Childhood.\nInheritance: Autosomal dominant."
+   },
+   {
+    "src": "S3",
+    "quote": "CMT type 1A (CMT1A) is the most common subtype, accounting for approximately one-half to two-thirds of genetically confirmed cases in large, well-characterized CMT cohorts. CMT1A is caused by a 1.4 Mb duplication on chromosome 17p11.2 that includes PMP22, resulting in overexpression of peripheral myelin protein 22 within Schwann cells."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "CMT1A is the most common form of Charcot-Marie-Tooth disease, a group of inherited nerve disorders. It is caused by a duplication of the PMP22 gene on chromosome 17, which leads to too much of a protein called peripheral myelin protein 22. This extra protein may harm the Schwann cells that wrap around nerves, causing the protective coating on the nerves to break down and the nerve fibres themselves to slowly die.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "CMT type 1A (CMT1A) is the most common subtype, accounting for approximately one-half to two-thirds of genetically confirmed cases in large, well-characterized CMT cohorts. CMT1A is caused by a 1.4 Mb duplication on chromosome 17p11.2 that includes PMP22, resulting in overexpression of peripheral myelin protein 22 within Schwann cells."
+    },
+    {
+     "src": "S2",
+     "quote": "Duplication of PMP22 may influence the production of PMP22 mRNA and protein, and interfere with the proliferation, differentiation and apoptosis of Schwann cells. In addition, deregulation of NRG1/ErbB pathway and lipid metabolism can also lead to dysfunction of Schwann cells. Such factors may disturb the myelination process, leading to axon degeneration, muscle weakness, and atrophy subsequently."
+    }
+   ]
+  },
+  {
+   "text": "The disease is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause it. It usually starts in childhood, though the speed of progression varies from person to person.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant."
+    },
+    {
+     "src": "S20",
+     "quote": "CMT1A patients develop symptoms in early childhood with variable progression and there is no established therapy until now."
+    }
+   ]
+  },
+  {
+   "text": "There is currently no approved medicine that changes the course of the disease. Multidisciplinary rehabilitation and supportive care can improve function and participation. Research is ongoing into several potential treatments, including drugs that aim to reduce the extra PMP22 protein and therapies that protect the nerve fibres.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Although multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals, no disease-modifying therapy has yet been approved for any form of CMT."
+    },
+    {
+     "src": "S3",
+     "quote": "This understanding has shifted therapeutic development toward strategies that either downregulate PMP22 expression or preserve axonal integrity before irreversible degeneration occurs."
+    }
+   ]
+  },
+  {
+   "text": "People with CMT1A often develop foot deformities, such as high arches (pes cavus). A common operation transfers a tendon to the top of the foot to help with foot lifting. Quality of life is affected by the presence of depression and fatigue.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Pes cavus: Frequent (79-30%)."
+    },
+    {
+     "src": "S22",
+     "quote": "A common operation transfers the tibialis posterior tendon to the top of the foot to restore foot lifting; however, the transplanted muscle itself may be weakened by fatty degeneration, and surgeons currently have no objective way to know in advance how well the transferred muscle will work."
+    },
+    {
+     "src": "S16",
+     "quote": "Besides impairment made directly by CMT1A itself, QoL in these patients was also strongly affected by the presence of depression and fatigue."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Most common form",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "CMT1A is the commonest subtype of CMT, which is caused by duplication of peripheral myelin protein 22 (PMP22) gene and accounts for approximately 50% of CMT diagnosed by genetic testing."
+    }
+   ],
+   "value": "50%"
+  },
+  {
+   "text": "Cause",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "CMT1A is caused by a 1.4 Mb duplication on chromosome 17p11.2 that includes PMP22, resulting in overexpression of peripheral myelin protein 22 within Schwann cells."
+    }
+   ],
+   "value": "PMP22 duplication"
+  },
+  {
+   "text": "Inheritance",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant."
+    }
+   ],
+   "value": "Autosomal dominant"
+  },
+  {
+   "text": "Approved disease-modifying treatment",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "no disease-modifying therapy has yet been approved for any form of CMT"
+    }
+   ],
+   "value": "None"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A person inherits a copy of the PMP22 gene that has been duplicated. This means there is an extra copy of the gene on chromosome 17.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "CMT1A is caused by a 1.4 Mb duplication on chromosome 17p11.2 that includes PMP22, resulting in overexpression of peripheral myelin protein 22 within Schwann cells."
+    }
+   ]
+  },
+  {
+   "text": "The extra copy of the gene may influence the production of a protein called peripheral myelin protein 22 (PMP22). This may interfere with the function of Schwann cells.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Duplication of PMP22 may influence the production of PMP22 mRNA and protein, and interfere with the proliferation, differentiation and apoptosis of Schwann cells."
+    }
+   ]
+  },
+  {
+   "text": "These factors may disturb the myelination process, leading to axon degeneration, muscle weakness, and atrophy.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Such factors may disturb the myelination process, leading to axon degeneration, muscle weakness, and atrophy subsequently."
+    }
+   ]
+  },
+  {
+   "text": "Over time, the nerve fibres themselves (the axons) begin to degenerate and die. This is the main cause of the long-term disability in CMT1A.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Although CMT1A is primarily a disorder of Schwann cell dysfunction and abnormal myelination, progressive axonal degeneration is the principal determinant of long-term disability and correlates more closely with clinical severity than demyelination itself."
+    }
+   ]
+  },
+  {
+   "text": "People with CMT1A typically have distal weakness and sensory loss.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Patients with CMT1A typically have slowed nerve conduction velocities (NCVs), reduced compound motor and sensory nerve action potentials (CMAPs and SNAPs), distal weakness, sensory loss and decreased reflexes."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Childhood: Symptoms usually start in childhood. The speed of progression varies from person to person.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Childhood."
+    },
+    {
+     "src": "S20",
+     "quote": "CMT1A patients develop symptoms in early childhood with variable progression and there is no established therapy until now."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Early signs"
+  }
+ ],
+ "body": [
+  {
+   "text": "Weakness and wasting (atrophy) of the muscles are frequent. Weakness can affect both the far ends of the limbs (distal) and the parts closer to the body (proximal). In some people, the calf muscles may appear enlarged (hypertrophy).",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Distal muscle weakness: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Skeletal muscle atrophy: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Proximal muscle weakness: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Calf muscle hypertrophy: Occasional (29-5%)."
+    }
+   ],
+   "part": "Muscles",
+   "name": "Muscles"
+  },
+  {
+   "text": "High arches (pes cavus) are frequent. The feet may also be painful.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Pes cavus: Frequent (79-30%)."
+    },
+    {
+     "src": "S13",
+     "quote": "Forty-three of 49 patients (88%) complained of pain. The pain was localized to the feet in 61% of patients."
+    }
+   ],
+   "part": "Feet",
+   "name": "Feet"
+  },
+  {
+   "text": "Some people develop a curvature of the spine (kyphoscoliosis). This is not common but can occur.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Kyphoscoliosis: Occasional (29-5%)."
+    }
+   ],
+   "part": "Spine",
+   "name": "Spine"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "The diagnosis is made based on clinical examination and confirmation by genotyping. Patients typically have slowed nerve conduction velocities (NCVs).",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Patients with CMT1A typically have slowed nerve conduction velocities (NCVs), reduced compound motor and sensory nerve action potentials (CMAPs and SNAPs), distal weakness, sensory loss and decreased reflexes."
+    },
+    {
+     "src": "S8",
+     "quote": "Patients diagnosed with CMT1A according to clinical examination and confirmation by genotyping were randomly assigned in a 1:1:1 ratio to receive 1 g ascorbic acid per day, 3 g ascorbic acid per day, or placebo."
+    }
+   ]
+  },
+  {
+   "text": "It can be difficult to distinguish CMT1A caused by the PMP22 duplication from CMT1A caused by point mutations in the PMP22 gene based on clinical and nerve conduction findings alone. Genetic testing is needed to tell them apart. The point mutation form tends to be more severe.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In general, it is not possible to distinguish, by clinical and neurophysiological criteria, the cases associated with the duplication mutation from those associated with point mutations of the PMP22 gene, although the latter tend to be more severe."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "PXT3003 is a combination of three low-dose medicines: baclofen, naltrexone, and D-sorbitol. It is being studied as a treatment for CMT1A. A large confirmatory trial did not meet its main goal. A trial in China showed a small benefit. The overall evidence is mixed, and it is not yet clear how much benefit, if any, the drug provides.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "PXT3003, an oral low-dose combination of (RS)-baclofen, naltrexone hydrochloride, and D-sorbitol, has followed one of the most prolonged and closely scrutinized development pathways."
+    },
+    {
+     "src": "S3",
+     "quote": "The confirmatory phase 3 PREMIER trial ( NCT04762758 ) to evaluate high-dose PXT3003 in 387 participants with mild-to-moderate CMT1A in the United States, Europe, Canada, and Israel over 15 months did not meet its primary efficacy endpoint (ONLS) according to topline results released by the sponsor in 2023."
+    },
+    {
+     "src": "S3",
+     "quote": "In this randomized, double-blind, placebo-controlled study, 176 participants aged 16 to 65 years with genetically confirmed mild-to-moderate CMT1A (based on foot dorsiflexion weakness, 2–18 points on the CMTNSv2 and motor nerve conduction velocity of ≥15 m/s in the ulnar nerve) were enrolled across 25 centers in China and treated for 15 months. Using a design broadly aligned with earlier studies, the trial reportedly met its primary endpoint, demonstrating a modest but statistically significant advantage of PXT3003 (6 mg baclofen, 0.70 mg naltrexone, 210 mg D-sorbitol, taken orally twice daily) vs. placebo on the ONLS (between-group difference −0.249 points; 95% CI −0.467 to −0.030; p = 0.0257)."
+    }
+   ],
+   "name": "PXT3003",
+   "use": "To slow the progression of CMT1A",
+   "watch": "The evidence is mixed. A large confirmatory trial did not meet its main goal, and the benefit seen in the China trial was small.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals. A home-based balance training program has been shown to be feasible and may improve balance in people with CMT1A.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Although multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals, no disease-modifying therapy has yet been approved for any form of CMT."
+    },
+    {
+     "src": "S15",
+     "quote": "The intervention was feasible to implement and safe, with some evidence of improvement in balance performance."
+    }
+   ],
+   "name": "Physiotherapy and occupational therapy",
+   "use": "To improve function and participation",
+   "watch": "It is supportive care, not a cure.",
+   "standing": "In use"
+  },
+  {
+   "text": "A common operation transfers a tendon to the top of the foot to help with foot lifting. The transferred muscle may be weakened by fatty degeneration.",
+   "evidence": [
+    {
+     "src": "S22",
+     "quote": "A common operation transfers the tibialis posterior tendon to the top of the foot to restore foot lifting; however, the transplanted muscle itself may be weakened by fatty degeneration, and surgeons currently have no objective way to know in advance how well the transferred muscle will work."
+    }
+   ],
+   "name": "Foot surgery",
+   "use": "To help with foot lifting",
+   "watch": "The transferred muscle may be weakened by fatty degeneration.",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "Multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Although multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals, no disease-modifying therapy has yet been approved for any form of CMT."
+    }
+   ],
+   "title": "School and work"
+  },
+  {
+   "text": "A couple with a previous history of CMT was referred for preimplantation genetic diagnosis (PGD).",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "A couple with a previous history of CMT followed by termination of pregnancy was referred to our centre for preimplantation genetic diagnosis (PGD)."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Quality of life in patients with CMT1A is strongly affected by the presence of depression and fatigue.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Besides impairment made directly by CMT1A itself, QoL in these patients was also strongly affected by the presence of depression and fatigue."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "A home-based balance training program has been shown to be feasible and may improve balance in people with CMT1A.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "The intervention was feasible to implement and safe, with some evidence of improvement in balance performance."
+    }
+   ],
+   "title": "Movement and exercise"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Does PXT3003 work for CMT1A?",
+   "a": {
+    "text": "A large confirmatory trial (PREMIER) did not meet its main goal, suggesting that the drug may not work as well as hoped. The sponsor reported that the placebo group improved rather than declined, which made it hard to tell if the drug was having an effect.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "The confirmatory phase 3 PREMIER trial ( NCT04762758 ) to evaluate high-dose PXT3003 in 387 participants with mild-to-moderate CMT1A in the United States, Europe, Canada, and Israel over 15 months did not meet its primary efficacy endpoint (ONLS) according to topline results released by the sponsor in 2023. The sponsor reported that interpretation of the findings was complicated due to an unexpectedly high placebo response, with control group participants showing improvement rather than the anticipated gradual decline, while the safety profile remained consistent with previous studies."
+     }
+    ]
+   },
+   "b": {
+    "text": "A later trial in China showed a small but statistically significant benefit of PXT3003 compared with placebo. This suggests that the drug may have some effect, but the benefit was modest and it is not yet clear how generalizable the findings are.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "In this randomized, double-blind, placebo-controlled study, 176 participants aged 16 to 65 years with genetically confirmed mild-to-moderate CMT1A (based on foot dorsiflexion weakness, 2–18 points on the CMTNSv2 and motor nerve conduction velocity of ≥15 m/s in the ulnar nerve) were enrolled across 25 centers in China and treated for 15 months. Using a design broadly aligned with earlier studies, the trial reportedly met its primary endpoint, demonstrating a modest but statistically significant advantage of PXT3003 (6 mg baclofen, 0.70 mg naltrexone, 210 mg D-sorbitol, taken orally twice daily) vs. placebo on the ONLS (between-group difference −0.249 points; 95% CI −0.467 to −0.030; p = 0.0257)."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At the first appointment",
+   "qs": [
+    "What is the specific gene change that causes CMT1A in my family?",
+    "How fast is the disease likely to progress in my child?",
+    "What kind of supportive care should we start now?"
+   ]
+  },
+  {
+   "when": "When planning a family",
+   "qs": [
+    "What are the chances of my children inheriting CMT1A?",
+    "Can we have a baby without passing on CMT1A?",
+    "What are the options for genetic testing and counselling?"
+   ]
+  },
+  {
+   "when": "When symptoms change",
+   "qs": [
+    "Is this a normal part of the disease or something else?",
+    "What can we do to manage the new symptoms?",
+    "Should we see a specialist for this problem?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not yet known how to easily obtain biomarkers in early disease stages. CMT1A patients develop symptoms in early childhood with variable progression.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "CMT1A patients develop symptoms in early childhood with variable progression and there is no established therapy until now. Therapy must start in childhood, before peripheral nerves degenerate. However, we lack easily obtainable biomarkers in early disease stages."
+    }
+   ]
+  },
+  {
+   "text": "It is not yet known how much benefit, if any, PXT3003 provides. The evidence from clinical trials is mixed, and it is not clear how generalizable the findings are. More research is needed to determine the therapeutic role of PXT3003.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Taken together, the available evidence suggests that PXT3003 may have biological and clinical benefit in CMT1A, but the magnitude, durability, and generalizability of that benefit remain uncertain."
+    }
+   ]
+  },
+  {
+   "text": "Little is known about the prevalence and extent of autonomic dysfunction in CMT patients.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "In addition to the clinically predominant motor and sensory deficits, symptoms of the autonomic nervous system have also been described in patients with CMT, often leading to significant limitations in daily functioning and quality of life. However, little is known about the prevalence and extent of autonomic dysfunction in CMT patients."
+    }
+   ]
+  }
+ ]
+}

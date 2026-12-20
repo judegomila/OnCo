@@ -313,7 +313,7 @@
  ],
  "body": [
   {
-   "text": "Skin: Purpura fulminans causes small bruises that rapidly turn into large, purple-black, blistering lesions. These lesions become necrotic (tissue death) if not treated. Healing of these lesions is a key outcome of treatment.",
+   "text": "Purpura fulminans causes small bruises that rapidly turn into large, purple-black, blistering lesions. These lesions become necrotic (tissue death) if not treated. Healing of these lesions is a key outcome of treatment.",
    "evidence": [
     {
      "src": "S17",
@@ -328,7 +328,7 @@
    "name": "Purpura fulminans"
   },
   {
-   "text": "Blood vessels: Severe congenital protein C deficiency is associated with disseminated intravascular coagulation (DIC), purpura fulminans, and vascular thromboembolic events. Venous thrombosis and pulmonary embolism are also reported.",
+   "text": "Severe congenital protein C deficiency is associated with disseminated intravascular coagulation (DIC), purpura fulminans, and vascular thromboembolic events. Venous thrombosis and pulmonary embolism are also reported.",
    "evidence": [
     {
      "src": "S20",
@@ -347,7 +347,7 @@
    "name": "Thrombosis and DIC"
   },
   {
-   "text": "Brain: Cerebral vessel thrombosis can cause cerebral infarction (stroke), often with secondary hemorrhage and hydrocephalus. This can lead to long-term neurologic sequelae, including neurodevelopmental handicap.",
+   "text": "Cerebral vessel thrombosis can cause cerebral infarction (stroke), often with secondary hemorrhage and hydrocephalus. This can lead to long-term neurologic sequelae, including neurodevelopmental handicap.",
    "evidence": [
     {
      "src": "S17",
@@ -362,7 +362,7 @@
    "name": "Cerebral infarction"
   },
   {
-   "text": "Eyes: Patients with SCPCD are at risk of blindness as a result of retinal vessel thrombosis. The eyes are often the first organ affected, and prenatal-onset ocular lesions have been reported.",
+   "text": "Patients with SCPCD are at risk of blindness as a result of retinal vessel thrombosis. The eyes are often the first organ affected, and prenatal-onset ocular lesions have been reported.",
    "evidence": [
     {
      "src": "S17",
@@ -381,7 +381,7 @@
    "name": "Retinal vessel thrombosis"
   },
   {
-   "text": "Kidneys: Kidney infarction before birth has been reported in one case of severe congenital protein C deficiency.",
+   "text": "Kidney infarction before birth has been reported in one case of severe congenital protein C deficiency.",
    "evidence": [
     {
      "src": "S13",
@@ -474,7 +474,7 @@
  ],
  "alike": [
   {
-   "text": "Acquired protein C deficiency: This can be caused by liver disease or vitamin K antagonist treatment.",
+   "text": "This can be caused by liver disease or vitamin K antagonist treatment.",
    "evidence": [
     {
      "src": "S2",
@@ -484,7 +484,7 @@
    "name": "Acquired protein C deficiency"
   },
   {
-   "text": "Heterozygous protein C deficiency: This is more common than SCPCD. Inherited protein C deficiency increases risk of venous thromboembolism by 5 to 10-fold in thrombosis-prone families; however, heterozygous PC deficiency alone does not determine that a subject has thrombophilia.",
+   "text": "This is more common than SCPCD. Inherited protein C deficiency increases risk of venous thromboembolism by 5 to 10-fold in thrombosis-prone families; however, heterozygous PC deficiency alone does not determine that a subject has thrombophilia.",
    "evidence": [
     {
      "src": "S2",
@@ -554,7 +554,7 @@
  ],
  "living": [
   {
-   "text": "School and work: Some individuals with SCPCD can reach adulthood. However, they may have neurodevelopmental handicap or visual impairment.",
+   "text": "Some individuals with SCPCD can reach adulthood. However, they may have neurodevelopmental handicap or visual impairment.",
    "evidence": [
     {
      "src": "S7",

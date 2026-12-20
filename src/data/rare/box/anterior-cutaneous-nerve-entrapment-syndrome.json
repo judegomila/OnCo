@@ -1,0 +1,427 @@
+{
+ "orpha": "51890",
+ "slug": "anterior-cutaneous-nerve-entrapment-syndrome",
+ "name": "Anterior cutaneous nerve entrapment syndrome",
+ "synonyms": [
+  "ACNES",
+  "Intercostal nerve syndrome",
+  "Rectus abdominis syndrome"
+ ],
+ "generated": "2026-12-19",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:51890",
+   "url": "https://www.orpha.net/en/disease/detail/51890",
+   "kind": "orphanet"
+  },
+  "S3": {
+   "label": "Chrona 2017: Anterior cutaneous nerve entrapment syndrome: management challenges",
+   "url": "https://doi.org/10.2147/jpr.s99337",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "De 2026: Management strategies for anterior cutaneous nerve entrapment syndrome: a scoping review",
+   "url": "https://doi.org/10.1007/s10029-025-03576-5",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Chatha 2025: Spectrum of abdominal anterior cutaneous nerve entrapment syndrome (ACNES) with successful management: a case report",
+   "url": "https://doi.org/10.1007/s40477-024-00881-0",
+   "kind": "guideline"
+  },
+  "S13": {
+   "label": "Top 2024: How Do We Treat Children with Anterior Cutaneous Nerve Entrapment Syndrome and Is the Biopsychosocial Model Also Being Applied? A Scoping Review",
+   "url": "https://doi.org/10.1155/2024/6813025",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Pedersen 2019: [Anterior cutaneous nerve entrapment syndrome]",
+   "url": "https://doi.org/10.32388/rvxk8w",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Boelens 2013: Randomized clinical trial of trigger point infiltration with lidocaine to diagnose anterior cutaneous nerve entrapment syndrome",
+   "url": "https://doi.org/10.1002/bjs.8958",
+   "kind": "study"
+  },
+  "S17": {
+   "label": "Mol 2018: Adding steroids to lidocaine in a therapeutic injection regimen for patients with abdominal pain due to anterior cutaneous nerve entrapment syndrome (ACNES): a single blinded randomized clinical trial",
+   "url": "https://doi.org/10.1515/sjpain-2018-0011",
+   "kind": "study"
+  },
+  "S18": {
+   "label": "Maatman 2019: A Randomized Controlled Trial to Evaluate the Effect of Pulsed Radiofrequency as a Treatment for Anterior Cutaneous Nerve Entrapment Syndrome in Comparison to Anterior Neurectomy",
+   "url": "https://doi.org/10.1111/papr.12806",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "van 2017: Treatment response and central pain processing in Anterior Cutaneous Nerve Entrapment Syndrome: An explorative study",
+   "url": "https://doi.org/10.1016/j.sjpain.2016.09.014",
+   "kind": "study"
+  },
+  "S23": {
+   "label": "Ishii 2026: Continuous thoracic epidural analgesia as a bridge to delivery for refractory pregnancy-associated anterior cutaneous nerve entrapment syndrome",
+   "url": "https://doi.org/10.1177/1753495x261499817",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Anterior cutaneous nerve entrapment syndrome (ACNES) is a cause of chronic abdominal wall pain where a nerve is trapped in the abdominal muscle. It is often missed. The diagnosis is based on patient history, pain characteristics, clinical bedside examinations and a diagnostic injection of local anaesthetics. More than 80% of patients can be treated with good effect when employing a step-up strategy.",
+  "evidence": [
+   {
+    "src": "S3",
+    "quote": "This syndrome is characterized by the entrapment of the cutaneous branches of the lower thoracoabdominal intercostal nerves at the lateral border of the rectus abdominis muscle, which causes severe, often refractory, chronic pain."
+   },
+   {
+    "src": "S3",
+    "quote": "Anterior cutaneous nerve entrapment syndrome (ACNES) is a commonly underdiagnosed and undertreated chronic state of pain."
+   },
+   {
+    "src": "S14",
+    "quote": "The diagnosis is based on patient history, pain characteristics, clinical bedside examinations and a diagnostic injection of local anaesthetics. More than 80% of patients can be treated with good effect when employing a step-up strategy."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "ACNES is a chronic pain condition caused by the entrapment of the cutaneous branches of the lower thoracoabdominal intercostal nerves at the lateral border of the rectus abdominis muscle. It is a common cause of chronic abdominal wall pain, with prevalence estimates ranging from 10% to 30% of chronic abdominal wall pain cases.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "This syndrome is characterized by the entrapment of the cutaneous branches of the lower thoracoabdominal intercostal nerves at the lateral border of the rectus abdominis muscle, which causes severe, often refractory, chronic pain."
+    },
+    {
+     "src": "S6",
+     "quote": "Among the patients of chronic abdominal wall pain, the incidence of ACNES is 10-30% and the most common cause is nerve entrapment at the lateral border of the rectus muscle."
+    }
+   ]
+  },
+  {
+   "text": "The diagnosis is clinical and relies on specific criteria, including unilateral abdominal wall pain lasting at least one month, a tender trigger point at the lateral border of the rectus abdominis, a positive Carnett's sign, and at least 50% pain relief after a diagnostic injection of local anesthetic. Imaging and laboratory tests are typically normal and are used to exclude other causes of abdominal pain.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Studies suggest,,,,,,– some specific diagnostic steps to diagnose ACNES, and these include: Unilateral locoregional pain at the abdominal wall lasting for at least 1 month The presence of a unilateral tender spot at the abdominal wall (a trigger point of <2 cm 2 fingertip area of maximal tenderness, localized at the lateral border of the rectus abdominis) A positive Carnett’s test A positive skin pinch test and/or altered skin perception to light touch and/or cold at the area of the most intense pain Normal laboratory findings with no indication of inflammation or infection, and in the absence of any surgical cause of pain Negative imaging of the abdominal wall Temporary positive relief in pain response of at least by 50% after injecting a local anesthetic (usually lidocaine) at the diagnostic trigger point."
+    }
+   ]
+  },
+  {
+   "text": "Treatment follows a step-up approach. The first line is trigger point injections with a local anesthetic, which are both diagnostic and therapeutic. A randomized controlled trial showed that pain reduction following local infiltration was based on an anaesthetic mechanism and not on a placebo or a mechanical (volume) effect. Adding corticosteroids to lidocaine has not been shown to improve successful response rates in a randomized trial.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Pain reduction following local infiltration in these patients was based on an anaesthetic mechanism and not on a placebo or a mechanical (volume) effect."
+    },
+    {
+     "src": "S17",
+     "quote": "Adding corticosteroids to a lidocaine does not increase the proportion of ACNES patients with a successful response to injection therapy. Lidocaine alone can provide long term pain relief after one or multiple injections, in approximately 1 of 5 patients."
+    },
+    {
+     "src": "S5",
+     "quote": "TPI has been considered as first step in the management of ACNES, offering both a diagnostic tool and a long-term success rate of 30%."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Among the patients of chronic abdominal wall pain, the incidence of ACNES is 10-30% and the most common cause is nerve entrapment at the lateral border of the rectus muscle."
+    }
+   ],
+   "value": "10-30% of chronic abdominal wall pain"
+  },
+  {
+   "text": "Success of first-line treatment",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "TPI has been considered as first step in the management of ACNES, offering both a diagnostic tool and a long-term success rate of 30%."
+    }
+   ],
+   "value": "30% long-term success with injections"
+  },
+  {
+   "text": "Success of surgery",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Surgical neurectomy provides long-term pain relief in 61%."
+    }
+   ],
+   "value": "61% long-term pain relief with surgery"
+  },
+  {
+   "text": "Age of onset",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: All ages."
+    }
+   ],
+   "value": "All ages"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "The lower intercostal nerves (T8-T12) run through the abdominal wall muscles and make a turn to enter the rectus abdominis muscle.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Anatomically, the lower intercostal nerves (T8–T12) run between the internal oblique and transversus abdominis muscles, up to the point where they reach the rectus abdominis; here, they make a turn in their course to enter the rectus channels (commonly five at each abdominal side)."
+    }
+   ]
+  },
+  {
+   "text": "At this turn, the nerve can become trapped or compressed, especially when the muscle contracts, causing mechanical or ischemic irritation.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Some authors have suggested that the entrapment is usually caused by this sudden turn in their course into the rectus abdominis channel, leading to ACNES., The muscle contraction at this location may cause additional nerve compression, and therefore mechanical or ischemic irritation, which results in severe pain."
+    }
+   ]
+  },
+  {
+   "text": "This irritation leads to localized abdominal wall pain that can be dull or sharp and may radiate to one side of the abdomen.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The pain is usually localized with a dull and sharp component or may radiate to the ipsilateral half abdomen, following the course of the nerves."
+    },
+    {
+     "src": "S3",
+     "quote": "The muscle contraction at this location may cause additional nerve compression, and therefore mechanical or ischemic irritation, which results in severe pain."
+    }
+   ]
+  },
+  {
+   "text": "The pain can be reproduced by pressing on a specific tender spot on the abdominal wall.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The pain, most of the times, can easily be identified by palpation at the painful site, while a positive Carnett’s sign may facilitate the diagnosis."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "ACNES can occur at all ages, including in children and adolescents. In adolescents, it is reported to be diagnosed in one out of eight cases of chronic abdominal pain.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: All ages."
+    },
+    {
+     "src": "S3",
+     "quote": "In adolescents, it is reported to be diagnosed in one out of eight cases of chronic abdominal pain."
+    }
+   ],
+   "age": "All ages",
+   "title": "All ages"
+  }
+ ],
+ "body": [
+  {
+   "text": "The primary symptom is localized pain in the abdominal wall. This pain can be dull or sharp and may radiate to one side of the abdomen.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The pain is usually localized with a dull and sharp component or may radiate to the ipsilateral half abdomen, following the course of the nerves."
+    }
+   ],
+   "part": "Abdominal wall",
+   "name": "Abdominal wall"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "The diagnosis is based on a combination of patient history, physical examination, and a diagnostic injection. Key features include unilateral abdominal wall pain lasting at least one month, a tender trigger point, a positive Carnett's sign, and at least 50% pain relief after a local anesthetic injection.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Studies suggest,,,,,,– some specific diagnostic steps to diagnose ACNES, and these include: Unilateral locoregional pain at the abdominal wall lasting for at least 1 month The presence of a unilateral tender spot at the abdominal wall (a trigger point of <2 cm 2 fingertip area of maximal tenderness, localized at the lateral border of the rectus abdominis) A positive Carnett’s test A positive skin pinch test and/or altered skin perception to light touch and/or cold at the area of the most intense pain Normal laboratory findings with no indication of inflammation or infection, and in the absence of any surgical cause of pain Negative imaging of the abdominal wall Temporary positive relief in pain response of at least by 50% after injecting a local anesthetic (usually lidocaine) at the diagnostic trigger point."
+    }
+   ]
+  },
+  {
+   "text": "ACNES can be mistaken for other causes of chronic abdominal pain. In most cases, a thorough clinical and laboratory evaluation is required to exclude visceral abdominal pathology, as the differential diagnosis is very broad.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Differential diagnosis is very broad and should include all other causes of chronic abdominal pain.,,– The entrapment or irritation of abdominal cutaneous nerves by scars, postoperative adhesions, or hernias, as well as all other types of neuropathies should be excluded. In most cases, a thorough clinical and laboratory evaluation is required in order to exclude visceral abdominal pathology."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "ACNES can be mistaken for other causes of chronic abdominal pain, including visceral (organ) problems, scars, postoperative adhesions, hernias, and other types of nerve pain. A negative Carnett's sign suggests a possible visceral cause of the pain.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Differential diagnosis is very broad and should include all other causes of chronic abdominal pain.,,– The entrapment or irritation of abdominal cutaneous nerves by scars, postoperative adhesions, or hernias, as well as all other types of neuropathies should be excluded."
+    },
+    {
+     "src": "S3",
+     "quote": "On the contrary, a negative Carnett’s sign indicates a possible visceral cause of the pain."
+    }
+   ],
+   "name": "Other causes of chronic abdominal pain"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Trigger point injections with a local anesthetic (e.g., lidocaine) are the first-line treatment. They are used both to confirm the diagnosis and to provide pain relief. Long-term success is around 30%.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Pain reduction following local infiltration in these patients was based on an anaesthetic mechanism and not on a placebo or a mechanical (volume) effect."
+    },
+    {
+     "src": "S5",
+     "quote": "TPI has been considered as first step in the management of ACNES, offering both a diagnostic tool and a long-term success rate of 30%."
+    }
+   ],
+   "name": "Trigger point injections (local anesthetic)",
+   "use": "First-line treatment for pain relief and diagnosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A randomized trial found that adding a corticosteroid to the local anesthetic injection does not increase the proportion of patients with a successful response compared to lidocaine alone.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Adding corticosteroids to a lidocaine does not increase the proportion of ACNES patients with a successful response to injection therapy."
+    }
+   ],
+   "name": "Corticosteroid added to injection",
+   "use": "",
+   "watch": "Not shown to be more effective than lidocaine alone in a trial.",
+   "standing": "In use"
+  },
+  {
+   "text": "Pulsed radiofrequency (PRF) is a minimally invasive procedure. A randomized trial found it to be an effective option, though neurectomy may provide greater pain relief.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "PRF appears to be an effective and minimally invasive treatment option and may therefore be considered in patients who failed conservative treatment options before proceeding to a neurectomy procedure."
+    },
+    {
+     "src": "S18",
+     "quote": "Anterior neurectomy may possibly lead to a greater pain relief compared with PRF in patients with ACNES, but potential complications associated with surgery should be discussed."
+    }
+   ],
+   "name": "Pulsed radiofrequency (PRF)",
+   "use": "A minimally invasive alternative to surgery for pain that has not responded to injections",
+   "watch": "A trial found neurectomy may lead to greater pain relief.",
+   "standing": "In use"
+  },
+  {
+   "text": "Systemic medications are generally not very effective on their own for ACNES because the cause of the pain is mechanical.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "However, in patients with ACNES, the systemic drug therapy is not so effective, mostly as the etiology of nerve irritation is mechanical."
+    }
+   ],
+   "name": "Systemic medications",
+   "use": "",
+   "watch": "Not very effective on their own for ACNES.",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "Pregnancy can be associated with ACNES. In one case, a woman with severe pain during pregnancy was managed with a continuous thoracic epidural to control pain until delivery.",
+   "evidence": [
+    {
+     "src": "S23",
+     "quote": "This case suggests that continuous thoracic epidural analgesia may be considered for refractory pregnancy-associated ACNES when less invasive treatments are ineffective."
+    }
+   ],
+   "title": "Pregnancy"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is adding a steroid to the injection helpful?",
+   "a": {
+    "text": "Adding a corticosteroid may lead to more persistent pain relief.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "The addition of corticosteroids may lead to a more persistent pain relief, possibly owing to its anti-inflammatory action, and the provoked attenuation of ectopic firing."
+     }
+    ]
+   },
+   "b": {
+    "text": "However, a randomized controlled trial found that adding a corticosteroid to lidocaine does not increase the proportion of patients who get a successful response to injection therapy.",
+    "evidence": [
+     {
+      "src": "S17",
+      "quote": "Adding corticosteroids to a lidocaine does not increase the proportion of ACNES patients with a successful response to injection therapy."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "About diagnosis",
+   "qs": [
+    "Could my pain be from the abdominal wall rather than an organ inside?",
+    "What does a positive Carnett's sign mean for my case?",
+    "How will the diagnostic injection help confirm the diagnosis?"
+   ]
+  },
+  {
+   "when": "About treatment",
+   "qs": [
+    "What are the chances that injections will provide long-term relief for me?",
+    "If injections don't work, what are the next steps, and what are the risks of surgery?",
+    "Should we consider a biopsychosocial approach, and what would that involve?"
+   ]
+  },
+  {
+   "when": "About daily life",
+   "qs": [
+    "How can I manage the pain at home or at work/school?",
+    "What activities should I avoid or be careful with?",
+    "Who else on the team can help me, such as a physiotherapist or psychologist?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not yet known why some patients do not respond to treatment.",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "Treatment consists of local anaesthetics and neurectomy, and is ineffective in 25% of cases for yet unknown reasons."
+    }
+   ]
+  },
+  {
+   "text": "The best treatment strategy, especially the ideal type of injection (e.g., trigger point, TAP block) and the ideal type and volume of the drug used, has not been definitively established. More high-quality research is needed.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The ideal ultrasound-guided block for ACNES (trigger point injections around the site of entrapment, rectus sheath block, or TAP block) as well as the ideal type and volume of the drug used (local anesthetic alone or combined with a corticosteroid) have not yet defined."
+    },
+    {
+     "src": "S13",
+     "quote": "More research is needed to establish an evidence-based treatment algorithm for patients with this challenging pain problem."
+    }
+   ]
+  }
+ ]
+}

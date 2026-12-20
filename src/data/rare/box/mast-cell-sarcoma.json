@@ -177,7 +177,7 @@
  ],
  "body": [
   {
-   "text": "Bone: The most common site of involvement, seen in 9 out of 10 cases in one study.",
+   "text": "The most common site of involvement, seen in 9 out of 10 cases in one study.",
    "evidence": [
     {
      "src": "S4",
@@ -188,7 +188,7 @@
    "name": "Bone"
   },
   {
-   "text": "Spleen: Enlargement of the spleen (splenomegaly) is a frequent sign.",
+   "text": "Enlargement of the spleen (splenomegaly) is a frequent sign.",
    "evidence": [
     {
      "src": "S1",
@@ -199,7 +199,7 @@
    "name": "Spleen"
   },
   {
-   "text": "Ears: Hypoplasia (underdevelopment) of the ear cartilage is a frequent sign.",
+   "text": "Hypoplasia (underdevelopment) of the ear cartilage is a frequent sign.",
    "evidence": [
     {
      "src": "S1",

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { check } from "./check";
+import { check, unnamed } from "./check";
 import type { Pack } from "./gather";
 
 const pack = { orpha: "1", slug: "x", name: "X", synonyms: [], gathered: "2026-12-09", sources: [{ id: "S1", kind: "study", label: "", url: "", text: "Of 122 patients, four developed Wilms tumour (3.3%).  All were diagnosed by 2 years of age." }] } as Pack;
@@ -53,6 +53,11 @@ describe("the claim check", () => {
     expect(at("6 to 9 in 10 000 people.")).toBe(true);
     expect(at("6 to 9 in 1,000 people.")).toBe(false);
     expect(at("6 to 9 in 100,000 people.")).toBe(false);
+  });
+  it("does not ask for a quotation of the number in the disease's own name", () => {
+    const down = { ...pack, name: "Down syndrome", synonyms: ["Trisomy 21"] } as Pack;
+    expect(unnamed("Trisomy 21 affects 21 people.", down)).toBe("it affects 21 people.");
+    expect(unnamed("4 of 122 people.", pack)).toBe("4 of 122 people.");
   });
   it("drops an invented quotation, a changed figure, a missing source and a scrap", () => {
     expect(c("All recovered.", "All patients recovered fully after surgery.").ok).toBe(false);

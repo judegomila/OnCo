@@ -1,0 +1,346 @@
+{
+ "orpha": "3189",
+ "slug": "congenital-pulmonary-valvar-stenosis",
+ "name": "Congenital pulmonary valvar stenosis",
+ "synonyms": [
+  "Congenital stenosis of pulmonary valve"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:3189",
+   "url": "https://www.orpha.net/en/disease/detail/3189",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Drenthen 2006: Non-cardiac complications during pregnancy in women with isolated congenital pulmonary valvar stenosis",
+   "url": "https://doi.org/10.1136/hrt.2006.093849",
+   "kind": "study"
+  },
+  "S3": {
+   "label": "Gielen 1999: Natural history of congenital pulmonary valvar stenosis: an echo and Doppler cardiographic study",
+   "url": "https://doi.org/10.1017/s1047951100008337",
+   "kind": "study"
+  },
+  "S4": {
+   "label": "Hayes 1993: Second natural history study of congenital heart defects. Results of treatment of patients with pulmonary valvar stenosis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8425320/",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Congenital pulmonary valvar stenosis is a heart condition present at birth where the valve between the heart and lungs is narrowed.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Congenital pulmonary valvar stenosis. ORPHA:3189. Also called: Congenital stenosis of pulmonary valve."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Congenital pulmonary valvar stenosis is a narrowing of the pulmonary valve present at birth. Doppler echocardiography allows accurate serial assessment of the condition.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Congenital pulmonary valvar stenosis. ORPHA:3189. Also called: Congenital stenosis of pulmonary valve."
+    },
+    {
+     "src": "S3",
+     "quote": "Doppler echocardiography allows accurate serial assessment of pulmonary valvar stenosis by measuring the velocity of the jet stream through the pulmonary valve."
+    }
+   ]
+  },
+  {
+   "text": "In a study of 174 patients, rapid increases and decreases in stenosis severity occurred in almost every age group. For patients with trivial, mild, or moderate stenosis, severe stenosis developed in 3%, 10%, and 9% respectively. In 58% of patients, the severity of the stenosis decreased.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Between 1979 and 1997, we saw 174 patients with isolated pulmonary valvar stenosis. At admission their ages ranged from 9 days to 22.5 years. We measured the velocity over the pulmonary valve, and the thickness of the anterior wall of the right ventricle, and made a study of their electrocardiograms. We found that rapid increases and decreases occurred in almost every age-group. For patients with a trivial, mild or moderate level of stenosis, severe stenosis developed in 3, 10 and 9%, respectively."
+    },
+    {
+     "src": "S3",
+     "quote": "Indeed, in 58% the severity of the stenosis decreased."
+    }
+   ]
+  },
+  {
+   "text": "Treatment decisions depend on the severity of the pressure gradient. Patients with gradients of 50 mm Hg or higher generally require valvotomy or valvuloplasty. For patients with gradients of 40-49 mm Hg, the choice of management remains debatable. Less than 20% of patients managed medically during the initial study subsequently required a valvotomy, and only 4% of operated patients required a second operation.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Patients with gradients or = 50 mm Hg should have valvotomy or valvuloplasty."
+    },
+    {
+     "src": "S4",
+     "quote": "Choice of management of patients with gradients of 40-49 mm Hg remains debatable."
+    },
+    {
+     "src": "S4",
+     "quote": "Less than 20% of patients managed medically during NHS-1 subsequently required a valvotomy."
+    },
+    {
+     "src": "S4",
+     "quote": "Only 4% of operated patients required a second operation."
+    }
+   ]
+  },
+  {
+   "text": "In a study of 106 women with isolated pulmonary valvar stenosis, 81 completed pregnancies showed a high number of hypertension-related disorders (15%), premature deliveries (17%), and thromboembolic events (3.7%). Recurrence of congenital heart defects was detected in 3.7% of offspring.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Using the nationwide registry (CONgenital CORvitia), 106 women with (un-)corrected pulmonary valvar stenosis receiving care in six tertiary medical centres in The Netherlands were included. A total of 51 women had 108 pregnancies, including 21 (19%) miscarriages and 6 elective abortions. Results In the 81 completed (>20 weeks of gestation) pregnancies, we observed a high number of hypertension-related disorders (n = 12, 15%, including pre-eclampsia (n = 4) and eclampsia (n = 2)), premature deliveries (n = 14, 17%, including one twin) and thromboembolic events (n = 3, 3.7%). Furthermore, recurrence of congenital heart defects in the offspring was detected in three children (3.7%, pulmonary valvar stenosis (n = 2) and complete transposition of the great arteries in combination with anencephaly)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth in Europe is estimated at 1-5 per 10,000 live births, though Germany reports a higher rate of 6-9 per 10,000.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+    },
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Germany: 6-9 / 10 000."
+    }
+   ],
+   "value": "1-5 / 10 000"
+  },
+  {
+   "text": "In a study, the severity of the stenosis decreased in 58% of patients, showing that the condition does not always worsen.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Indeed, in 58% the severity of the stenosis decreased."
+    }
+   ],
+   "value": "58%"
+  },
+  {
+   "text": "Final clinical status was excellent or good in 83% of patients in a long-term follow-up study.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Final clinical status was excellent or good in 83%."
+    }
+   ],
+   "value": "83%"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "The pulmonary valve is narrowed from birth.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Congenital pulmonary valvar stenosis. ORPHA:3189. Also called: Congenital stenosis of pulmonary valve."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "The condition can be present at birth, with age of onset in the neonatal, infancy, or childhood period.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Childhood, Infancy, Neonatal."
+    }
+   ],
+   "age": "Neonatal/Infancy/Childhood",
+   "title": "Neonatal, Infancy, and Childhood"
+  },
+  {
+   "text": "The condition can present in childhood, and in a study, ages at admission ranged from 9 days to 22.5 years.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Childhood, Infancy, Neonatal."
+    },
+    {
+     "src": "S3",
+     "quote": "Between 1979 and 1997, we saw 174 patients with isolated pulmonary valvar stenosis. At admission their ages ranged from 9 days to 22.5 years."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "In a long-term follow-up study, most of the cohort were adults, and the vast majority of patients were asymptomatic.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "More than 15 years had elapsed since NHS-1, and most of the cohort are adults."
+    },
+    {
+     "src": "S4",
+     "quote": "the vast majority of patients are asymptomatic."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "In a study, a significant relation was found between an increasing pressure gradient and thickened valvar leaflets.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "A significant relation was found however, between an increasing pressure gradient and thickened valvar leaflets (p=0.017)."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "Doppler echocardiography is used to accurately assess the severity of pulmonary valvar stenosis by measuring the velocity of the jet stream through the pulmonary valve.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Doppler echocardiography allows accurate serial assessment of pulmonary valvar stenosis by measuring the velocity of the jet stream through the pulmonary valve."
+    }
+   ]
+  },
+  {
+   "text": "In an earlier study, 592 patients with pulmonary stenosis were admitted to the study after cardiac catheterization.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "592 patients (mostly children) with pulmonary stenosis were admitted to the First Natural History Study of Congenital Heart Defects (NHS-1) after cardiac catheterization."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Valvotomy or valvuloplasty is recommended for patients with pressure gradients of 50 mm Hg or higher. Only 4% of operated patients required a second operation.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Patients with gradients or = 50 mm Hg should have valvotomy or valvuloplasty."
+    },
+    {
+     "src": "S4",
+     "quote": "Only 4% of operated patients required a second operation."
+    }
+   ],
+   "name": "Valvotomy or valvuloplasty",
+   "use": "To relieve severe narrowing of the pulmonary valve",
+   "watch": "Only 4% of operated patients required a second operation",
+   "standing": "In use"
+  },
+  {
+   "text": "In an earlier study, less than 20% of patients managed medically during the study subsequently required a valvotomy.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Less than 20% of patients managed medically during NHS-1 subsequently required a valvotomy."
+    }
+   ],
+   "name": "Medical management",
+   "use": "",
+   "watch": "Less than 20% subsequently required a valvotomy",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "The inheritance pattern is listed as multigenic/multifactorial or not applicable. In a pregnancy study of women with isolated pulmonary valvar stenosis, recurrence of congenital heart defects was detected in 3.7% of offspring, including two cases of pulmonary valvar stenosis.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+    },
+    {
+     "src": "S2",
+     "quote": "recurrence of congenital heart defects in the offspring was detected in three children (3.7%, pulmonary valvar stenosis (n = 2) and complete transposition of the great arteries in combination with anencephaly)."
+    }
+   ],
+   "q": "What is the chance of my child having this condition?"
+  }
+ ],
+ "living": [
+  {
+   "text": "In a study of 81 completed pregnancies in women with isolated pulmonary valvar stenosis, a high number of non-cardiac complications were observed, including hypertension-related disorders (15%), premature deliveries (17%), and thromboembolic events (3.7%).",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In the 81 completed (>20 weeks of gestation) pregnancies, we observed a high number of hypertension-related disorders (n = 12, 15%, including pre-eclampsia (n = 4) and eclampsia (n = 2)), premature deliveries (n = 14, 17%, including one twin) and thromboembolic events (n = 3, 3.7%)."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "The vast majority of patients are asymptomatic, and final clinical status was excellent or good in 83% of patients in a long-term study.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "the vast majority of patients are asymptomatic."
+    },
+    {
+     "src": "S4",
+     "quote": "Final clinical status was excellent or good in 83%."
+    }
+   ],
+   "title": "Daily life"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "How severe is the narrowing of the pulmonary valve, and what is the pressure gradient?",
+    "What are the chances that the condition will improve or worsen over time?",
+    "What symptoms should we watch for at home?"
+   ]
+  },
+  {
+   "when": "During follow-up",
+   "qs": [
+    "How often should we have an echocardiogram to monitor the condition?",
+    "What level of pressure gradient would require treatment?",
+    "Are there any activities or sports we should avoid?"
+   ]
+  },
+  {
+   "when": "Planning for the future",
+   "qs": [
+    "What are the risks of pregnancy for a woman with this condition?",
+    "What is the chance of my child inheriting this condition?",
+    "What should we expect in terms of long-term health and quality of life?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The point prevalence in Europe is unknown.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Point prevalence, Europe: Unknown."
+    }
+   ]
+  },
+  {
+   "text": "Information on the outcome of pregnancy in patients with pulmonary valvar stenosis is scarce, mostly limited to cardiac complications observed during pregnancy.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Information on the outcome of pregnancy in patients with pulmonary valvar stenosis is scarce, mostly limited to cardiac complications observed during pregnancy."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "orpha": "141291",
+ "slug": "cleft-lip-and-alveolus",
+ "name": "Cleft lip and alveolus",
+ "synonyms": [],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:141291",
+   "url": "https://www.orpha.net/en/disease/detail/141291",
+   "kind": "orphanet"
+  },
+  "S5": {
+   "label": "Mink 2021: Clinical Practice Guidelines on the Treatment of Patients with Cleft Lip, Alveolus, and Palate: An Executive Summary",
+   "url": "https://doi.org/10.3390/jcm10214813",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Mitsukawa 2010: Le Fort I distraction using internal devices for maxillary hypoplasia in patients with cleft lip, palate, and alveolus: complications and their prevention and management",
+   "url": "https://doi.org/10.1097/scs.0b013e3181ec6adc",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Akintububo 2014: CLEFT LIP, ALVEOLUS AND PALATE IN AFRICAN NATIVES: AN UPDATE ON DEMOGRAPHICS AND MANAGEMENT OUTCOME",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26709327/",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Watanabe 2019: Surgical Management of Median Cleft Lip Extending as Far as Alveolus Using Bone Grafting",
+   "url": "https://doi.org/10.2209/tdcpublication.2018-0070",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Thiruvenkatachari 2025: Effectiveness of nasoalveolar molding treatment for babies with nonsyndromic complete unilateral cleft lip, alveolus, and palate: A systematic review and meta-analysis",
+   "url": "https://doi.org/10.1016/j.ajodo.2025.01.012",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Tent 2026: Dental Implant Outcomes in Patients with Cleft Lip, Alveolus and/or Palate: A Systematic Analysis of Clinical Studies",
+   "url": "https://doi.org/10.3390/medicina62030569",
+   "kind": "review"
+  },
+  "S19": {
+   "label": "Elrayah 2026: Secondary Alveolar Bone Graft Surgery status Among Children With Cleft Alveolus From the Norwegian Registry of Cleft Lip and Palate",
+   "url": "https://doi.org/10.1177/10556656261470549",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Cleft lip and alveolus is a birth defect present from infancy or the neonatal period. It can affect feeding, speech, and the appearance of the face. Treatment is usually carried out by a multidisciplinary team of specialists in consultation with the patient and their parents.",
+  "evidence": [
+   {
+    "src": "S1",
+    "quote": "Age of onset: Infancy, Neonatal."
+   },
+   {
+    "src": "S1",
+    "quote": "Impaired mastication: Frequent (79-30%)."
+   },
+   {
+    "src": "S1",
+    "quote": "Hypernasal speech: Frequent (79-30%)."
+   },
+   {
+    "src": "S1",
+    "quote": "Abnormality of the face: Frequent (79-30%)."
+   },
+   {
+    "src": "S5",
+    "quote": "The treatment of orofacial clefts in children is usually carried out by a multidisciplinary team of specialists in consultation with the patient and their parents."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Clefts of the lip, alveolus, and palate are among the most common congenital abnormalities. In Western Europe, the prevalence is approximately 1.7 per 1000 live births. Orofacial clefts, including cleft lip, cleft alveolus, and cleft palate, represent some of the most common congenital craniofacial anomalies worldwide, with an incidence ranging from 1:500 to 1:1000 live births depending on ethnicity and geographic region.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Among the most common congenital abnormalities are clefts of the lip, alveolus, and palate. In Western Europe, the prevalence is approximately 1.7 per 1000 live births."
+    },
+    {
+     "src": "S12",
+     "quote": "Orofacial clefts, including cleft lip, cleft alveolus, and cleft palate, represent some of the most common congenital craniofacial anomalies worldwide, with an incidence ranging from 1:500 to 1:1000 live births depending on ethnicity and geographic region."
+    }
+   ]
+  },
+  {
+   "text": "The treatment of orofacial clefts in children is usually carried out by a multidisciplinary team of specialists in consultation with the patient and their parents. Teams offer individualized care from the antenatal period or from birth until treatment, including possible orthognathic surgery and secondary corrections has been finished at approximately 22 years of age. In the Netherlands, significant practice variation exists between cleft teams, and parents, patients, and healthcare professionals consider this to be confusing and undesirable.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The treatment of orofacial clefts in children is usually carried out by a multidisciplinary team of specialists in consultation with the patient and their parents."
+    },
+    {
+     "src": "S5",
+     "quote": "Teams offer individualized care from the antenatal period or from birth until treatment, including possible orthognathic surgery and secondary corrections has been finished at approximately 22 years of age."
+    },
+    {
+     "src": "S5",
+     "quote": "In the Netherlands, significant practice variation exists between cleft teams, and parents, patients, and healthcare professionals consider this to be confusing and undesirable."
+    }
+   ]
+  },
+  {
+   "text": "Surgical lip repair should be performed in the first 6 months after birth.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Surgical lip repair should be performed in the first 6 months after birth."
+    }
+   ]
+  },
+  {
+   "text": "Alveolar bone grafting is a central component of interdisciplinary cleft management, typically performed during the mixed dentition stage when the maxillary canine root has reached approximately two-thirds of its development. Autogenous iliac crest bone remains the gold standard donor material. The goal is to restore maxillary continuity, facilitate canine eruption, and establish a stable foundation for future prosthetic rehabilitation, such as dental implants.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Secondary alveolar bone grafting is typically performed during the mixed dentition stage, when the maxillary canine root has reached approximately two-thirds of its development."
+    },
+    {
+     "src": "S12",
+     "quote": "Autogenous iliac crest bone remains the gold standard donor material due to its favorable osteogenic, osteoinductive, and osteoconductive properties."
+    },
+    {
+     "src": "S12",
+     "quote": "For this reason, alveolar bone grafting (ABG) constitutes a central component of interdisciplinary cleft management, aiming to restore maxillary continuity, facilitate canine eruption, permit orthodontic tooth movement, and establish a stable osseous foundation for future prosthetic rehabilitation."
+    }
+   ]
+  },
+  {
+   "text": "Psychosocial support is an integral part of cleft care, with screening recommended at birth, 2-3 years, 5 years, 10-11 years, and 17 years. The cleft team should include a behavioral expert and a social worker to assist in diagnosing and treating complex psychosocial problems. The guidelines also emphasize the importance of dental care, with a dentist seeing the child as soon as the first deciduous teeth have erupted and checking the dentition at 5 years old.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Screen both the patient and their parents for psychosocial problems after birth and when the child is 2–3 years old, 5 years old, 10–11 years old, and 17 years old."
+    },
+    {
+     "src": "S5",
+     "quote": "The cleft team should include a behavioral expert with post-academic training, such as a clinical psychologist or special education generalist, as well as a social worker to assist in the diagnosis and treatment of complex psychosocial problems."
+    },
+    {
+     "src": "S5",
+     "quote": "They should see the child as soon as their first deciduous teeth have erupted (at the age of 6 to 12 months). Then, they should check the child’s dentition at 5 years old during a team consultation."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence of clefts of the lip, alveolus, and palate in Western Europe",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Among the most common congenital abnormalities are clefts of the lip, alveolus, and palate. In Western Europe, the prevalence is approximately 1.7 per 1000 live births."
+    }
+   ],
+   "value": "1.7 per 1000 live births"
+  },
+  {
+   "text": "Age of onset",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Infancy, Neonatal."
+    }
+   ],
+   "value": "Infancy, Neonatal"
+  },
+  {
+   "text": "Inheritance pattern",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial."
+    }
+   ],
+   "value": "Multigenic/multifactorial"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Development of craniofacial structures is a complex process and disruption of any of the numerous steps can lead to development of oro-facial clefts.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Development of craniofacial structures is a complex process and disruption of any of the numerous steps can lead to development of oro-facial clefts."
+    }
+   ]
+  },
+  {
+   "text": "These conditions frequently involve the alveolar process of the maxilla, leading to discontinuity of the dental arch, altered tooth eruption patterns, and disturbances in maxillofacial growth.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "These conditions frequently involve the alveolar process of the maxilla, leading to discontinuity of the dental arch, altered tooth eruption patterns, and disturbances in maxillofacial growth."
+    }
+   ]
+  },
+  {
+   "text": "The goal is to have a comfortable feeding process for both the parent and the child. Start oral feeding as soon as possible postnatally and postoperatively. Tube feeding is not advised for use as the only feeding method.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The goal is to have a comfortable feeding process for both the parent and the child."
+    },
+    {
+     "src": "S5",
+     "quote": "Start oral feeding as soon as possible postnatally and postoperatively. Tube feeding is not advised for use as the only feeding method."
+    }
+   ]
+  },
+  {
+   "text": "Hypernasal speech and speech articulation difficulties are frequent in cleft lip and alveolus.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypernasal speech: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Speech articulation difficulties: Frequent (79-30%)."
+    }
+   ]
+  },
+  {
+   "text": "Hypodontia, particularly of the maxillary lateral incisors adjacent to the cleft, is common and further complicates restorative planning.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Hypodontia, particularly of the maxillary lateral incisors adjacent to the cleft, is common and further complicates restorative planning."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "The condition is present at birth. Surgical lip repair should be performed in the first 6 months after birth.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Infancy, Neonatal."
+    },
+    {
+     "src": "S5",
+     "quote": "Surgical lip repair should be performed in the first 6 months after birth."
+    }
+   ],
+   "age": "Neonatal/Infancy",
+   "title": "Neonatal/Infancy"
+  },
+  {
+   "text": "Psychosocial screening is recommended at 2-3 years and 5 years. Dental checks begin when the first deciduous teeth erupt (6-12 months) and are repeated at 5 years. Hearing checks are performed periodically up to 3-4 years of age.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Screen both the patient and their parents for psychosocial problems after birth and when the child is 2–3 years old, 5 years old, 10–11 years old, and 17 years old."
+    },
+    {
+     "src": "S5",
+     "quote": "They should see the child as soon as their first deciduous teeth have erupted (at the age of 6 to 12 months). Then, they should check the child’s dentition at 5 years old during a team consultation."
+    },
+    {
+     "src": "S5",
+     "quote": "Check the neonatal hearing screen results for each child with these deformities and perform periodic audiology check-ups up to 3 to 4 years of age, followed by check-ups by the ear, nose, and throat (ENT) specialist if indicated."
+    }
+   ],
+   "age": "Early Childhood (2-5 years)",
+   "title": "Early Childhood (2-5 years)"
+  },
+  {
+   "text": "Secondary alveolar bone grafting is typically performed during the mixed dentition stage, when the maxillary canine root has reached approximately two-thirds of its development. The mean age at first bone grafting in a Norwegian registry was 9.8 years.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Secondary alveolar bone grafting is typically performed during the mixed dentition stage, when the maxillary canine root has reached approximately two-thirds of its development."
+    },
+    {
+     "src": "S19",
+     "quote": "The mean age at first SABG was 9.8 ± 1.1 years."
+    }
+   ],
+   "age": "Mixed dentition stage",
+   "title": "Mixed dentition stage"
+  },
+  {
+   "text": "Treatment, including possible orthognathic surgery and secondary corrections, may continue until approximately 22 years of age. The tertiary bone grafting procedure can be approached during adulthood.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Teams offer individualized care from the antenatal period or from birth until treatment, including possible orthognathic surgery and secondary corrections has been finished at approximately 22 years of age."
+    },
+    {
+     "src": "S5",
+     "quote": "The tertiary bone grafting procedure can be approached during adulthood."
+    }
+   ],
+   "age": "Young Adulthood (up to 22 years)",
+   "title": "Young Adulthood (up to 22 years)"
+  }
+ ],
+ "body": [
+  {
+   "text": "The bony ridge that holds the front teeth may have a gap, leading to discontinuity of the dental arch and altered tooth eruption patterns. Alveolar bone grafting is used to restore maxillary continuity and facilitate canine eruption.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "These conditions frequently involve the alveolar process of the maxilla, leading to discontinuity of the dental arch, altered tooth eruption patterns, and disturbances in maxillofacial growth."
+    },
+    {
+     "src": "S12",
+     "quote": "For this reason, alveolar bone grafting (ABG) constitutes a central component of interdisciplinary cleft management, aiming to restore maxillary continuity, facilitate canine eruption, permit orthodontic tooth movement, and establish a stable osseous foundation for future prosthetic rehabilitation."
+    }
+   ],
+   "part": "Alveolus",
+   "name": "Alveolus"
+  },
+  {
+   "text": "Abnormal nasal morphology and abnormal pattern of respiration are frequent in cleft lip and alveolus. Primary correction of the nostril, as well as the position of the caudal septum and columella of the nose, should be considered during primary lip repair.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormal nasal morphology: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Abnormal pattern of respiration: Frequent (79-30%)."
+    },
+    {
+     "src": "S5",
+     "quote": "Primary correction of the nostril, as well as the position of the caudal septum and columella of the nose, should be considered during primary lip repair."
+    }
+   ],
+   "part": "Nose",
+   "name": "Nose"
+  },
+  {
+   "text": "Hypernasal speech and speech articulation difficulties are frequent in cleft lip and alveolus. The diagnosis of velopharyngeal dysfunction (VPD) should be multi-disciplinary, with input from at least a cleft surgeon, speech therapist, and ENT specialist.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypernasal speech: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Speech articulation difficulties: Frequent (79-30%)."
+    },
+    {
+     "src": "S5",
+     "quote": "The diagnosis of VPD should be multi-disciplinary, with input from at least a cleft surgeon, speech therapist, and ENT specialist."
+    }
+   ],
+   "part": "Speech",
+   "name": "Speech"
+  },
+  {
+   "text": "Hypodontia, particularly of the maxillary lateral incisors adjacent to the cleft, is common and further complicates restorative planning. Dental-implant-supported rehabilitation has become an integral option for replacing missing teeth in patients with cleft lip and/or palate.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Hypodontia, particularly of the maxillary lateral incisors adjacent to the cleft, is common and further complicates restorative planning."
+    },
+    {
+     "src": "S12",
+     "quote": "Dental-implant-supported rehabilitation has become an integral option for replacing missing teeth in patients with cleft lip and/or palate."
+    }
+   ],
+   "part": "Teeth",
+   "name": "Teeth"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Psychosocial screening",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Screen both the patient and their parents for psychosocial problems after birth and when the child is 2–3 years old, 5 years old, 10–11 years old, and 17 years old."
+    }
+   ],
+   "organ": "Psychosocial",
+   "test": "Screening for psychosocial problems",
+   "who": "Patient and parents",
+   "start": "After birth",
+   "repeat": "2-3 years, 5 years, 10-11 years, and 17 years"
+  },
+  {
+   "text": "Hearing checks",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Check the neonatal hearing screen results for each child with these deformities and perform periodic audiology check-ups up to 3 to 4 years of age, followed by check-ups by the ear, nose, and throat (ENT) specialist if indicated."
+    }
+   ],
+   "organ": "Hearing",
+   "test": "Audiology check-ups",
+   "who": "Child",
+   "start": "Neonatal",
+   "repeat": "Periodic up to 3-4 years of age, then if indicated"
+  },
+  {
+   "text": "Dental checks",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "They should see the child as soon as their first deciduous teeth have erupted (at the age of 6 to 12 months). Then, they should check the child’s dentition at 5 years old during a team consultation."
+    },
+    {
+     "src": "S5",
+     "quote": "The general dentist should check the dentition of a child with clefts at least every 6 months and should contact the cleft team and arrange for consultation if necessary."
+    }
+   ],
+   "organ": "Dental",
+   "test": "Dentition check",
+   "who": "Child",
+   "start": "6-12 months (when first deciduous teeth erupt)",
+   "repeat": "At 5 years old, and at least every 6 months by a general dentist"
+  },
+  {
+   "text": "Orthodontic retention check",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Such a retainer should be worn at night for life and be checked at least once every two years."
+    }
+   ],
+   "organ": "Orthodontic",
+   "test": "Orthodontic retainer check",
+   "who": "Patient",
+   "start": "After orthodontic treatment",
+   "repeat": "At least once every two years"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "All patients with an orofacial cleft should be referred to a specialized (tertiary) center for clinical genetics, preferably before their first operation. A clinical geneticist should be involved in performing case genetic testing.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "All patients with an orofacial cleft should be referred to a specialized (tertiary) center for clinical genetics, preferably before their first operation."
+    },
+    {
+     "src": "S5",
+     "quote": "A clinical geneticist should be involved in performing case genetic testing."
+    }
+   ]
+  },
+  {
+   "text": "When growth and feeding problems are present or developmental delay with associated abnormalities, and a syndrome diagnosis or chromosomal abnormality is suspected, immediate referral is recommended. For cleft lip, alveolus, and palate, or a child with cleft lip with or without cleft alveolus, additional genetic testing must be considered and the (dis)advantages discussed thoroughly with the parents.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "When growth and feeding problems are present or developmental delay with associated abnormalities, and a syndrome diagnosis or chromosomal abnormality is suspected, immediate referral is recommended."
+    },
+    {
+     "src": "S5",
+     "quote": "For cleft lip, alveolus, and palate, or a child with cleft lip with or without cleft alveolus, additional genetic testing must be considered and the (dis)advantages discussed thoroughly with the parents."
+    }
+   ]
+  },
+  {
+   "text": "The diagnosis of velopharyngeal dysfunction (VPD) should be multi-disciplinary, with input from at least a cleft surgeon, speech therapist, and ENT specialist. Diagnostic imaging should be as complete as possible and include oral inspection, mirror tests, acoustic nasometry, and nasal endoscopy to confirm VPD.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The diagnosis of VPD should be multi-disciplinary, with input from at least a cleft surgeon, speech therapist, and ENT specialist."
+    },
+    {
+     "src": "S5",
+     "quote": "Diagnostic imaging should be as complete as possible and include oral inspection, mirror tests, acoustic nasometry, and nasal endoscopy to confirm VPD."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "These guidelines were written for the treatment of patients with so-called “isolated” or non-syndromic clefts of the lip, alveolus, and palate. However, many of the recommendations may also apply to patients with an orofacial cleft in combination with other anomalies, though the approaches may need to be adjusted for the underlying disease or situation, such as the use of certain drugs.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "These guidelines were written for the treatment of patients with so-called “isolated” or non-syndromic clefts of the lip, alveolus, and palate. However, many of the recommendations may also apply to patients with an orofacial cleft in combination with other anomalies, though the approaches may need to be adjusted for the underlying disease or situation, such as the use of certain drugs."
+    }
+   ],
+   "name": "Orofacial clefts with other anomalies"
+  },
+  {
+   "text": "Median clefts, which run through the midline of the upper lip and alveolus, are considered a type of craniofacial cleft. A Tessier number 0 median cleft lip is the rarest, and there are few reports concerning its surgical management.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Median clefts, which run through the midline of the upper lip, and alveolus are considered a type of craniofacial cleft. A Tessier number 0 median cleft lip is the rarest, and there are few reports concerning its surgical management."
+    }
+   ],
+   "name": "Median cleft lip"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Surgical lip repair is recommended in the first 6 months after birth. Surgeons should use the technique they are most experienced in to ensure an optimal functional and aesthetic result while minimizing the risk of complications.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Surgical lip repair should be performed in the first 6 months after birth."
+    },
+    {
+     "src": "S5",
+     "quote": "For lip repair, the surgeons should also use the (combination of) technique(s) that they are most experienced in to ensure an optimal functional and aesthetic result while minimizing the risk of complications."
+    }
+   ],
+   "name": "Surgical lip repair",
+   "use": "To close the cleft in the upper lip",
+   "watch": "The choice of technique should be based on the surgeon's experience to minimize complications.",
+   "standing": "In use"
+  },
+  {
+   "text": "Alveolar bone grafting aims to restore maxillary continuity, facilitate canine eruption, permit orthodontic tooth movement, and establish a stable osseous foundation for future prosthetic rehabilitation. It is typically performed during the mixed dentition stage, when the maxillary canine root has reached approximately two-thirds of its development. Autogenous iliac crest bone remains the gold standard donor material.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "For this reason, alveolar bone grafting (ABG) constitutes a central component of interdisciplinary cleft management, aiming to restore maxillary continuity, facilitate canine eruption, permit orthodontic tooth movement, and establish a stable osseous foundation for future prosthetic rehabilitation."
+    },
+    {
+     "src": "S12",
+     "quote": "Secondary alveolar bone grafting is typically performed during the mixed dentition stage, when the maxillary canine root has reached approximately two-thirds of its development."
+    },
+    {
+     "src": "S12",
+     "quote": "Autogenous iliac crest bone remains the gold standard donor material due to its favorable osteogenic, osteoinductive, and osteoconductive properties."
+    }
+   ],
+   "name": "Alveolar bone grafting",
+   "use": "To restore maxillary continuity, facilitate canine eruption, and establish a stable foundation for future prosthetic rehabilitation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A Le Fort 1 osteotomy, alone or in combination with a setback osteotomy of the mandible, should be considered in patients with a sagittal jaw discrepancy that cannot be resolved by orthodontic treatment alone due to its size.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A Le Fort 1 osteotomy, alone or in combination with a setback osteotomy of the mandible, should be considered in patients with a sagittal jaw discrepancy that cannot be resolved by orthodontic treatment alone due to its size."
+    }
+   ],
+   "name": "Le Fort I osteotomy",
+   "use": "To correct a sagittal jaw discrepancy that cannot be resolved by orthodontic treatment alone",
+   "watch": "It should be considered in patients with a significant jaw discrepancy.",
+   "standing": "In use"
+  },
+  {
+   "text": "Distraction osteogenesis should be considered only for large sagittal discrepancies. Le Fort I distraction using internal devices does not lead to disability in daily living, including during the retention period, and has low surgical invasiveness, facile management, and superior aesthetics.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Consider distraction osteogenesis only for large sagittal discrepancies."
+    },
+    {
+     "src": "S6",
+     "quote": "Le Fort I distraction using internal devices does not lead to disability in daily living, including during the retention period, and has low surgical invasiveness, facile management, and superior aesthetics."
+    }
+   ],
+   "name": "Distraction osteogenesis",
+   "use": "To correct large sagittal discrepancies in the maxilla",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Both the patient and their parents should be screened for psychosocial problems after birth and when the child is 2 to 3 years old, 5 years old, 10 to 11 years old, and 17 years old. The cleft team should include a behavioral expert with post-academic training, such as a clinical psychologist or special education generalist, as well as a social worker to assist in the diagnosis and treatment of complex psychosocial problems.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Screen both the patient and their parents for psychosocial problems after birth and when the child is 2–3 years old, 5 years old, 10–11 years old, and 17 years old."
+    },
+    {
+     "src": "S5",
+     "quote": "The cleft team should include a behavioral expert with post-academic training, such as a clinical psychologist or special education generalist, as well as a social worker to assist in the diagnosis and treatment of complex psychosocial problems."
+    }
+   ],
+   "name": "Psychosocial support",
+   "use": "To screen for and treat psychosocial problems in the patient and parents",
+   "watch": "The cleft team should include a behavioral expert and a social worker.",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Cleft lip and alveolus has a multigenic/multifactorial inheritance pattern. This means that it is caused by a combination of genetic and environmental factors, rather than a single gene mutation.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial."
+    }
+   ],
+   "q": "What is the inheritance pattern?"
+  },
+  {
+   "text": "All patients with an orofacial cleft should be referred to a specialized (tertiary) center for clinical genetics, preferably before their first operation. A clinical geneticist should be involved in performing case genetic testing.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "All patients with an orofacial cleft should be referred to a specialized (tertiary) center for clinical genetics, preferably before their first operation."
+    },
+    {
+     "src": "S5",
+     "quote": "A clinical geneticist should be involved in performing case genetic testing."
+    }
+   ],
+   "q": "Should we have genetic testing?"
+  },
+  {
+   "text": "When growth and feeding problems are present or developmental delay with associated abnormalities, and a syndrome diagnosis or chromosomal abnormality is suspected, immediate referral is recommended. For cleft lip, alveolus, and palate, or a child with cleft lip with or without cleft alveolus, additional genetic testing must be considered and the (dis)advantages discussed thoroughly with the parents.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "When growth and feeding problems are present or developmental delay with associated abnormalities, and a syndrome diagnosis or chromosomal abnormality is suspected, immediate referral is recommended."
+    },
+    {
+     "src": "S5",
+     "quote": "For cleft lip, alveolus, and palate, or a child with cleft lip with or without cleft alveolus, additional genetic testing must be considered and the (dis)advantages discussed thoroughly with the parents."
+    }
+   ],
+   "q": "When should genetic testing be considered?"
+  }
+ ],
+ "living": [
+  {
+   "text": "The goal is to have a comfortable feeding process for both the parent and the child. Start oral feeding as soon as possible postnatally and postoperatively. Tube feeding is not advised for use as the only feeding method. A knowledgeable and experienced speech therapist should be a member of each cleft team to ensure development of a normal drinking and eating pattern.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The goal is to have a comfortable feeding process for both the parent and the child."
+    },
+    {
+     "src": "S5",
+     "quote": "Start oral feeding as soon as possible postnatally and postoperatively."
+    },
+    {
+     "src": "S5",
+     "quote": "Tube feeding is not advised for use as the only feeding method."
+    },
+    {
+     "src": "S5",
+     "quote": "A knowledgeable and experienced speech therapist should be a member of each cleft team to ensure development of a normal drinking and eating pattern taking into account the effect of the deformity on these processes."
+    }
+   ],
+   "title": "Feeding"
+  },
+  {
+   "text": "Hypernasal speech and speech articulation difficulties are frequent in cleft lip and alveolus.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypernasal speech: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Speech articulation difficulties: Frequent (79-30%)."
+    }
+   ],
+   "title": "Speech"
+  },
+  {
+   "text": "It is important to guarantee access to dental care for all children with clefts. A dentist with an interest in pediatric dentistry should be a member of the cleft team. The general dentist should check the dentition of a child with clefts at least every 6 months and should contact the cleft team and arrange for consultation if necessary.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Therefore, it is important to guarantee access to dental care for all children with clefts."
+    },
+    {
+     "src": "S5",
+     "quote": "A dentist with an interest in pediatric dentistry should be a member of the cleft team."
+    },
+    {
+     "src": "S5",
+     "quote": "The general dentist should check the dentition of a child with clefts at least every 6 months and should contact the cleft team and arrange for consultation if necessary."
+    }
+   ],
+   "title": "Dental care"
+  },
+  {
+   "text": "Both the patient and their parents should be screened for psychosocial problems after birth and when the child is 2 to 3 years old, 5 years old, 10 to 11 years old, and 17 years old. The screening at these contacts should include patient-related factors, such as possible learning problems, well-being, fear of medical procedures, and acceptance problems, as well as family and parent-related factors (i.e., grief, parenting style, and acceptance problems).",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Screen both the patient and their parents for psychosocial problems after birth and when the child is 2–3 years old, 5 years old, 10–11 years old, and 17 years old."
+    },
+    {
+     "src": "S5",
+     "quote": "The screening at these contacts should include patient-related factors, such as possible learning problems, well-being, fear of medical procedures, and acceptance problems, as well as family and parent-related factors (i.e., grief, parenting style, and acceptance problems)."
+    }
+   ],
+   "title": "Psychosocial well-being"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is nasoalveolar molding (NAM) effective?",
+   "a": {
+    "text": "Studies showed a statistically significant reduction in cleft width favoring the nasoalveolar molding (NAM) group. There is low certainty of evidence supporting the short-term effectiveness of NAM for cleft width reduction in patients with complete unilateral cleft lip, alveolus, and palate.",
+    "evidence": [
+     {
+      "src": "S10",
+      "quote": "The studies showed a statistically significant reduction in cleft width favoring the NAM group, and 1 study with a high risk of bias reported significantly better long-term intercanine width for NAM."
+     },
+     {
+      "src": "S10",
+      "quote": "There is low certainty of evidence supporting the short-term effectiveness of NAM for cleft width reduction in patients with complete unilateral cleft lip, alveolus, and palate."
+     }
+    ]
+   },
+   "b": {
+    "text": "The Dutch clinical practice guidelines recommend being careful with the application of nasoalveolar molding (NAM) and using it only when preparing for or performing a clinical trial.",
+    "evidence": [
+     {
+      "src": "S5",
+      "quote": "Be careful with the application of NAM in this context and use NAM only when preparing for or performing a clinical trial."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At the first appointment",
+   "qs": [
+    "What is the specific type of cleft my child has, and how will it affect their development?",
+    "What is the recommended treatment plan, and what are the goals of each step?",
+    "Who will be on the multidisciplinary team, and how will they communicate with us?"
+   ]
+  },
+  {
+   "when": "Before surgery",
+   "qs": [
+    "What are the risks and benefits of the proposed surgical technique?",
+    "How will we prepare my child for surgery, and what should we expect afterwards?",
+    "What are the signs of complications that we should watch for at home?"
+   ]
+  },
+  {
+   "when": "During follow-up",
+   "qs": [
+    "How is my child's speech and feeding developing, and what support is available?",
+    "What are the next steps in the treatment plan, and when will they be needed?",
+    "How can we support my child's emotional and social well-being?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The lack of scientific evidence in the field of cleft lip, alveolus, and palate was striking. High-quality studies, such as relevant randomized controlled trials, good cohort studies, and systematic reviews, remain scarce.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Overall, the lack of scientific evidence in the field of cleft lip, alveolus, and palate was striking. High-quality studies, such as relevant randomized controlled trials, good cohort studies, and systematic reviews, remain scarce."
+    }
+   ]
+  },
+  {
+   "text": "There is no high-quality evidence on which to base a recommendation for the organization of care. A recently published systematic review of CPGs for oral health care in children with clefts identified seven, but none of them were rated as high quality for “Rigor of Development”.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "This shows that there is no high-quality evidence on which to base a recommendation for organization of care."
+    },
+    {
+     "src": "S5",
+     "quote": "A recently published systematic review of CPGs for oral health care in children with clefts identified seven, but none of them were rated as high quality for “Rigor of Development”."
+    }
+   ]
+  },
+  {
+   "text": "The surgeon’s skills, including education, personal training, experience, workload, and working environment, are likely an important factor in the outcome, but unfortunately remain a hard to measure variable in surgery-related studies, and the place of robotic cleft surgery needs to be defined.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The surgeon’s skills, including education, personal training, experience, workload, and working environment, are likely an important factor in the outcome, but unfortunately remain a hard to measure variable in surgery-related studies, and the place of robotic cleft surgery needs to be defined."
+    }
+   ]
+  },
+  {
+   "text": "A uniform and validated method to assess, quantify, and document velopharyngeal dysfunction (VPD) is not available. Moreover, reliable, reproducible assessment of speech remains a challenging field.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Furthermore, a uniform and validated method to assess, quantify, and document VPD is not available."
+    },
+    {
+     "src": "S5",
+     "quote": "Moreover, reliable, reproducible assessment of speech remains a challenging field."
+    }
+   ]
+  },
+  {
+   "text": "What defines good outcomes for cleft care? Should it be defined from the doctor’s perspective or the patient’s? Should outcome measures focus on aesthetics, function, or quality of life as a whole? At what expense and burden of care?",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "What defines good outcomes for cleft care? Should it be defined from the doctor’s perspective or the patient’s? Should outcome measures focus on aesthetics, function, or quality of life as a whole? At what expense and burden of care?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,873 @@
+{
+ "orpha": "294422",
+ "slug": "chronic-intestinal-failure",
+ "name": "Chronic intestinal failure",
+ "synonyms": [
+  "CIF"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:294422",
+   "url": "https://www.orpha.net/en/disease/detail/294422",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Pironi 2016: ESPEN guidelines on chronic intestinal failure in adults",
+   "url": "https://doi.org/10.1016/j.clnu.2016.01.020",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Messing 2006: Guidelines for management of home parenteral support in adult chronic intestinal failure patients",
+   "url": "https://doi.org/10.1053/j.gastro.2005.09.064",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Aksan 2021: Chronic intestinal failure and short bowel syndrome in Crohn's disease",
+   "url": "https://doi.org/10.3748/wjg.v27.i24.3440",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Solar 2024: Current Status of Chronic Intestinal Failure Management in Adults",
+   "url": "https://doi.org/10.3390/nu16162648",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Vara-Luiz 2024: Chronic Intestinal Failure and Short Bowel Syndrome in Adults: The State of the Art",
+   "url": "https://doi.org/10.1159/000538938",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Demirok 2024: Pediatric Chronic Intestinal Failure: Something Moving?",
+   "url": "https://doi.org/10.3390/nu16172966",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Baker 2024: A scoping review of parenteral requirements (macronutrients, fluid, electrolytes and micronutrients) in adults with chronic intestinal failure receiving home parenteral nutrition",
+   "url": "https://doi.org/10.1111/jhn.13292",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Van 2019: Hepatobiliary Complications of Chronic Intestinal Failure",
+   "url": "https://doi.org/10.1016/j.gtc.2019.08.008",
+   "kind": "review"
+  },
+  "S23": {
+   "label": "Baxter 2005: A review of the instruments used to assess the quality of life of adult patients with chronic intestinal failure receiving parenteral nutrition at home",
+   "url": "https://doi.org/10.1079/bjn20051533",
+   "kind": "study"
+  },
+  "S27": {
+   "label": "Jones 2023: Investigating the Relationship between Home Parenteral Support and Needs-Based Quality of Life in Patients with Chronic Intestinal Failure: A National Multi-Centre Longitudinal Cohort Study",
+   "url": "https://doi.org/10.3390/nu15030622",
+   "kind": "study"
+  },
+  "S28": {
+   "label": "Buchholz 2015: Conception, Pregnancy, and Lactation Despite Chronic Intestinal Failure Requiring Home Parenteral Nutrition",
+   "url": "https://doi.org/10.1177/0884533615574003",
+   "kind": "study"
+  },
+  "S29": {
+   "label": "Gillis 2022: Anticoagulants decrease the risk for catheter-related venous thrombosis in patients with chronic intestinal failure: A long-term cohort study",
+   "url": "https://doi.org/10.1002/jpen.2323",
+   "kind": "study"
+  },
+  "S30": {
+   "label": "Billiauws 2017: Pregnancy is possible on long-term home parenteral nutrition in patients with chronic intestinal failure: Results of a long term retrospective observational study",
+   "url": "https://doi.org/10.1016/j.clnu.2016.08.007",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Chronic intestinal failure is a long-term condition where the gut cannot absorb enough food, water or salts, so people need intravenous fluids or nutrition to stay healthy. It can start at any age.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Chronic Intestinal Failure (CIF) is the long-lasting reduction of gut function, below the minimum necessary for the absorption of macronutrients and/or water and electrolytes, such that intravenous supplementation is required to maintain health and/or growth."
+   },
+   {
+    "src": "S1",
+    "quote": "Age of onset: All ages."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Chronic intestinal failure (CIF) is the rarest organ failure. It is defined as a long-lasting reduction of gut function below the minimum needed to absorb macronutrients and/or water and electrolytes, requiring intravenous supplementation to maintain health and growth. It is a heterogeneous condition with five major pathophysiological causes: short bowel, intestinal fistula, intestinal dysmotility, mechanical obstruction, and extensive mucosal disease.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Chronic Intestinal Failure (CIF) is the long-lasting reduction of gut function, below the minimum necessary for the absorption of macronutrients and/or water and electrolytes, such that intravenous supplementation is required to maintain health and/or growth. CIF is the rarest organ failure."
+    },
+    {
+     "src": "S10",
+     "quote": "ESPEN suggests classifying CIF on the basis of anatomical, functional, pathophysiological, or clinical characteristics (Figure ) and has defined five major pathophysiological conditions causing CIF: Short bowel, intestinal fistula, intestinal dysmotility, mechanical obstruction, and extensive mucosal disease."
+    }
+   ]
+  },
+  {
+   "text": "Management requires a complex, multidisciplinary team with expertise in the underlying disease, catheter care, psychological well-being, and parenteral nutrition monitoring. The ideal team includes physicians, surgeons, nurses, dietitians, pharmacists, and psychologists. Most recommendations in the guidelines are based on low or very low grade evidence due to the rarity of the condition, which impairs the development of randomised controlled trials.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "For optimal management, ESPEN recommends that patients with CIF are supported by an expert multidisciplinary team (MDT) addressing all relevant domains of care, such as underlying disease therapy, catheter care, psychological well-being, and PN monitoring. Thus, the ideal MDT should include physicians, surgeons, nurses specializing in stoma and catheter care, dieticians, pharmacists, and psychologists."
+    },
+    {
+     "src": "S2",
+     "quote": "The rarity of the condition impairs the development of RCTs. As a consequence, most of the recommendations have a low or very low grade of evidence."
+    }
+   ]
+  },
+  {
+   "text": "Home parenteral nutrition (HPN) is the primary treatment. It is a life-saving therapy that allows patients to survive, improve nutritional status, and live at home. However, it carries risks of serious complications including catheter-related bloodstream infections, catheter-related venous thrombosis, and intestinal failure-associated liver disease (IFALD).",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Home parenteral nutrition (HPN) is the primary treatment for CIF."
+    },
+    {
+     "src": "S12",
+     "quote": "This is a complex, life-saving therapy that has proven to provide effective and safe support for CIF patients; however, it may result in serious harm if not properly prescribed, prepared, and administered."
+    },
+    {
+     "src": "S12",
+     "quote": "HIVS programs have allowed CIF patients to survive, to improve and maintain their nutritional status, and to live at home, reducing healthcare costs, hospital stay length, and especially decreasing the rate of major complications related to this support, such as intestinal failure-associated liver disease (IFALD), catheter-related bloodstream infections (CRBSIs), and catheter-related venous thrombosis (CRVT), which are indications of ITx or MVTx."
+    }
+   ]
+  },
+  {
+   "text": "Intestinal rehabilitation aims to reduce or eliminate the need for parenteral support. This involves medical management with nutritional support and pharmacological standard medication, or by introducing sGLP-2 analogues in selected cases of SBS-CIF. Surgical procedures to improve anatomy can also help achieve intestinal autonomy. Intestinal transplantation is considered for patients who cannot achieve intestinal sufficiency and who develop major home intravenous supplementation complications.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Second step: Surgery. All patients should be evaluated by a surgical team to determine whether they are candidates for surgery, with the aim of improving their anatomy and increasing the likelihood of achieving intestinal autonomy and/or improving QoL. Third step: Medical. Medical management should be carried out before and after surgery, aiming to achieve intestinal rehabilitation either with nutritional support and pharmacological standard medication or by introducing sGLP-2 analogues in selected cases of SBS-CIF. If rehabilitation is not possible, the aim is to improve QoL and reduce complications. Fourth step: Transplant. Patients who cannot achieve intestinal sufficiency and who develop major HIVS complications should be evaluated for ITx or MVtx."
+    },
+    {
+     "src": "S10",
+     "quote": "Since the pilot trial of Jeppesen et al in 2003, a number of trials of teduglutide, a long-acting GLP-2 analogue, have shown an overall 20%-40% reduction in PN dependence, with some patients able to discontinue PN entirely."
+    }
+   ]
+  },
+  {
+   "text": "There is a significant gap between ideal management as described in guidelines and real-life practice worldwide. Many countries cannot offer all the steps needed to treat CIF. Development of cooperative networks between countries is necessary to ensure access to comprehensive treatment.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "There is a difference between what is recommended in the guidelines and consensus and what is applied in real life. Most of the world's countries are not able to offer all of the steps needed to treat this pathology. The development of cooperative networks between countries is necessary to ensure access to comprehensive treatment for most patients on all continents, but especially in low-income countries."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Rarest organ failure",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "CIF is the rarest organ failure."
+    }
+   ],
+   "value": "Rarest organ failure"
+  },
+  {
+   "text": "Prevalence in Italy at birth is 6-9 per 10 000, and point prevalence is 1-5 per 10 000.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Italy: 6-9 / 10 000. Point prevalence, Italy: 1-5 / 10 000."
+    }
+   ],
+   "value": "6-9 / 10 000 at birth (Italy)"
+  },
+  {
+   "text": "In adults, short bowel syndrome is the most common cause, accounting for 75% of chronic intestinal failure patients.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In short gut patients--who represent 75% of chronic intestinal failure patients--encouraging enteral feeding decrease PN delivery and the risk of metabolic liver disease associated with HPN."
+    }
+   ],
+   "value": "75% have short bowel syndrome (adults)"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "A temperature above 38.5°C or other symptoms suggestive of infection in a child with a central venous catheter needs prompt contact with the hospital, as catheter-related bloodstream infections can be life-threatening.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Parents are instructed to contact the hospital if their child develops a temperature >38.5 °C or has other symptoms suggestive of infection."
+    },
+    {
+     "src": "S15",
+     "quote": "Catheter-related bloodstream infections (CRBSIs) are an important and potentially lethal complication of central venous catheter usage."
+    }
+   ],
+   "sign": "Fever above 38.5°C or signs of infection with a central line"
+  },
+  {
+   "text": "Rapid dehydration can lead to prerenal kidney failure, especially in patients with an end-jejunostomy who are extremely susceptible to thirst and increased fluid loss.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Cave: Ileo-/jejunostomy patients (type I) are extremely susceptible to thirst and increased fluid loss due to sweating, diarrhea, etc. The resulting rise in oral fluid intake can lead to increased stool volume. Thus, these patients are at increased risk of rapid dehydration, to the point of prerenal kidney failure."
+    }
+   ],
+   "sign": "Rapid dehydration, very low urine output"
+  }
+ ],
+ "how": [
+  {
+   "text": "An underlying condition such as bowel resection, fistula, motility disorder, obstruction, or mucosal disease reduces the gut's ability to absorb nutrients, water, and electrolytes.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "ESPEN suggests classifying CIF on the basis of anatomical, functional, pathophysiological, or clinical characteristics (Figure ) and has defined five major pathophysiological conditions causing CIF: Short bowel, intestinal fistula, intestinal dysmotility, mechanical obstruction, and extensive mucosal disease."
+    }
+   ]
+  },
+  {
+   "text": "The reduced absorption leads to a need for intravenous supplementation to maintain health and/or growth.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Chronic Intestinal Failure (CIF) is the long-lasting reduction of gut function, below the minimum necessary for the absorption of macronutrients and/or water and electrolytes, such that intravenous supplementation is required to maintain health and/or growth."
+    }
+   ]
+  },
+  {
+   "text": "Intravenous supplementation (parenteral nutrition or fluids and electrolytes) is required to maintain health and growth.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "such that intravenous supplementation is required to maintain health and/or growth."
+    }
+   ]
+  },
+  {
+   "text": "Long-term parenteral nutrition can itself cause complications such as liver disease, catheter infections, and venous thrombosis, which may require further treatment or transplantation.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "HIVS programs have allowed CIF patients to survive, to improve and maintain their nutritional status, and to live at home, reducing healthcare costs, hospital stay length, and especially decreasing the rate of major complications related to this support, such as intestinal failure-associated liver disease (IFALD), catheter-related bloodstream infections (CRBSIs), and catheter-related venous thrombosis (CRVT), which are indications of ITx or MVTx."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "CIF can occur at all ages. In developed countries, the most common causes in children are short bowel syndrome, intestinal neuromuscular motility disorders, and congenital enteropathies. Weaning from parenteral nutrition is achieved in approximately 50% to 80% of pediatric patients.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: All ages."
+    },
+    {
+     "src": "S15",
+     "quote": "In developed countries, the most prevalent underlying conditions leading to PIF in children are (1) short bowel syndrome, (2) intestinal neuromuscular motility disorders and (3) congenital enteropathies."
+    },
+    {
+     "src": "S15",
+     "quote": "Weaning from parenteral nutrition is achieved in approximately 50% to 80% of all pediatric patients with PIF, with the majority of patients having short bowel syndrome as opposed to other causes of intestinal failure."
+    }
+   ],
+   "age": "Children",
+   "title": "Childhood"
+  },
+  {
+   "text": "In adults, the most common causes vary by region. In Europe and North America, inflammatory bowel disease, surgical complications, and mesenteric ischemia are the most frequent causes. The probability of weaning off home parenteral nutrition has been reported to be about 50% in adults.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "In Europe and North America (US and Canada), inflammatory bowel disease, surgical complications, and mesenteric ischemia are the most frequent causes."
+    },
+    {
+     "src": "S10",
+     "quote": "Overall, the probability of weaning off HPN has been reported to be about 50% in adults and up to 73% in children."
+    }
+   ],
+   "age": "Adults",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "The gut: Reduced absorption of macronutrients, water, and electrolytes leads to diarrhea, dehydration, and weight loss. The remnant bowel may undergo structural and functional adaptation processes over time.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Due to the major loss of digestive and absorptive surface area, general consequences of CIF include diarrhea, dehydration, electrolyte abnormalities, and weight loss."
+    },
+    {
+     "src": "S10",
+     "quote": "Phase II: Adaptation of the residual intestine Following intestinal resection, structural and functional adaptation processes in the remnant bowel begin even during the early post-operative hypersecretion phase."
+    }
+   ],
+   "part": "Gut",
+   "name": "Gut"
+  },
+  {
+   "text": "Intestinal failure-associated liver disease (IFALD) is a serious complication of long-term parenteral nutrition, occurring in around 20% to 33% of patients. It can progress to fibrosis or cirrhosis. Risk factors include a very short gut, lack of enteral feeding, recurrent sepsis, and parenteral overfeeding.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "IFALD is a serious complication occurring in around 20% to 33% of patients receiving HPN."
+    },
+    {
+     "src": "S18",
+     "quote": "Intestinal failure-associated liver disease is a multifactorial process that may occur in patients with chronic intestinal failure on long-term home parenteral nutrition. A very short gut, the lack of enteral feeding, recurrent sepsis, and parenteral overfeeding are major risk factors. Histologic changes include steatosis, steatohepatitis, cholestasis, fibrosis, and cirrhosis."
+    }
+   ],
+   "part": "Liver",
+   "name": "Liver"
+  },
+  {
+   "text": "Dehydration, catheter-related bloodstream infections, nephrocalcinosis, and kidney stones are listed as risk factors for renal failure. Nephrocalcinosis has been observed in up to 38% of pediatric patients, but has not been shown to be associated with a decrease in estimated glomerular filtration rate over a two-year period.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Renal failure Dehydration; CRBSI; Nephrocalcinosis; Kidney stones Optimize fluid and sodium balance; Optimize CVC care; Prevent urinary calcium oxalate formation"
+    },
+    {
+     "src": "S15",
+     "quote": "Nephrocalcinosis has been observed in up to 38% of patients suffering from PIF but has not been shown to be associated with a decrease in estimated glomerular filtration rate over a two-year period."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Kidneys"
+  },
+  {
+   "text": "Metabolic bone disease, including osteoporosis and osteomalacia, may occur as a long-term complication, reported in 40%-100% of patients.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Diseases of the bone metabolism, such as osteoporosis and osteomalacia, may occur as long-term complications of TPN and have been reported to occur in 40%-100% of patients with CIF."
+    }
+   ],
+   "part": "Bones",
+   "name": "Bones"
+  },
+  {
+   "text": "Gallstones are reported in 31%-45% of patients with short bowel syndrome. Risk factors include prolonged oral fasting, large fluctuations in body weight, and medications such as opiates.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Gallstones have been reported in 31%-45% of patients with SBS (with or without a colon). Reported risk factors are prolonged periods of starvation, large fluctuations in BW, medications such as opiates, and lipid emulsions (in TPN)."
+    }
+   ],
+   "part": "Gallbladder",
+   "name": "Gallbladder"
+  },
+  {
+   "text": "Catheter-related venous thrombosis is a severe complication of home parenteral nutrition. Anticoagulant use has been associated with a decreased risk of thrombosis.",
+   "evidence": [
+    {
+     "src": "S29",
+     "quote": "Catheter-related venous thrombosis (CRVT) is a severe complication of home parental nutrition."
+    },
+    {
+     "src": "S29",
+     "quote": "Anticoagulant use was associated with a decreased CRVT risk (odds ratio [OR] = 0.53; 95% CI, 0.31-0.89; P = 0.02)."
+    }
+   ],
+   "part": "Blood vessels",
+   "name": "Blood vessels"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Bone density testing is recommended every 2 years for patients on long-term home parenteral nutrition, with frequent assessment of calcium and phosphorus balance, as well as vitamin D levels.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Patients on long-term HPN are recommended to undergo bone density testing every 2 years, with frequent assessment of calcium and phosphorus balance, as well as vitamin D levels."
+    }
+   ],
+   "organ": "Bones",
+   "test": "Bone density testing",
+   "who": "Patients on long-term HPN",
+   "start": "Long-term HPN",
+   "repeat": "every 2 years"
+  },
+  {
+   "text": "Serum electrolytes, including sodium, potassium, chloride, bicarbonate, and renal function tests, should be measured frequently until stable and then at regular intervals, monthly to every 3 to 6 months, on a case-by-case basis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Serum electrolytes, including sodium, potassium, chloride, bicarbonate, and renal function tests, should be measured frequently until stable and then at regular intervals, monthly to every 3 to 6 months, on a case-by-case basis."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Serum electrolytes and renal function",
+   "who": "HPN patients",
+   "start": "HPN",
+   "repeat": "monthly to every 3 to 6 months"
+  },
+  {
+   "text": "Vitamins and trace elements should be measured every 6 to 12 months.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Vitamins and trace elements should be measured every 6–12 months."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Vitamins and trace elements",
+   "who": "HPN patients",
+   "start": "HPN",
+   "repeat": "every 6 to 12 months"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Diagnosis includes determining the post-operative bowel anatomy (intraoperative bowel length, radiological assessment) and the resorptive capacity of the remnant bowel, as well as determining specific nutrient deficiencies and complications of enteral or parenteral nutrition.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Diagnostics include on the one hand the correct diagnosis of SBS/CIF, i.e., determination of the post-operative bowel anatomy (intraoperative bowel length, radiological assessment of bowel length) and the resorptive capacity of the remnant bowel, and on the other hand, the determination of specific nutrient deficiencies and their symptoms and, if applicable, any complications of enteral nutrition (EN)/PN."
+    }
+   ]
+  },
+  {
+   "text": "Diarrhea is quantified and characterized by stool frequency, stool weight, and 24-hour steatorrhea/creatorrhea. The resorptive surface area can be calculated using the D-xylose absorption test and/or serum citrulline, though data on the validity of serum citrulline as a biomarker is controversial.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "As a first step, diarrhea is quantified and further characterized by stool frequency, stool weight, and 24-h steatorrhea/creatorrhea. The resorptive surface area can be calculated using the D-xylose absorption test and/or serum citrulline. However, data published on the validity of serum citrulline determination as a biomarker for bowel length and a prognostic parameter for successful intestinal adaptation are the subject of controversy."
+    }
+   ]
+  },
+  {
+   "text": "The diagnosis of intestinal dysmotility or extensive mucosal disease is difficult. Some patients with chronic intestinal pseudo-obstruction undergo surgery with the diagnosis of mechanical obstruction or are given long-term treatment with diet, prokinetics, or other drugs by poorly trained clinicians, delaying the IF diagnosis.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "On the other hand, the diagnosis of intestinal dysmotility or extensive mucosal disease is difficult. Some patients with CIPO undergo surgery with the diagnosis of mechanical obstruction or are given long-term treatment with diet, prokinetics, or other drugs by poorly trained clinicians and gastroenterologists, delaying the IF diagnosis, worsening the symptoms, and putting patients at risk of malnutrition and impaired outcomes."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Chronic intestinal pseudo-obstruction (CIPO) mimics mechanical obstruction despite the absence of an obstructive pathology. It can be mistaken for mechanical obstruction, leading to unnecessary surgery.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "In patients with intestinal dysmotility (CIPO) or chronic enteric dysmotility (CED), the primary mechanism is an impairment in gastrointestinal (GI) motility that mimics an intestinal obstruction despite the absence of an obstructive pathology."
+    },
+    {
+     "src": "S12",
+     "quote": "Some patients with CIPO undergo surgery with the diagnosis of mechanical obstruction or are given long-term treatment with diet, prokinetics, or other drugs by poorly trained clinicians and gastroenterologists, delaying the IF diagnosis, worsening the symptoms, and putting patients at risk of malnutrition and impaired outcomes."
+    }
+   ],
+   "name": "Mechanical obstruction"
+  },
+  {
+   "text": "D-lactic acidosis can present with neurological symptoms such as vision disturbances, confusion, and gait insecurity, which are often mistakenly assumed to be signs of alcohol abuse. It is similar in symptoms to Wernicke encephalopathy.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "This results in insufficient metabolism of human D-lactate, and D-lactic acidosis occurs, with associated neurological symptoms such as vision disturbances, confusion, and gait insecurity. Such symptoms are often mistakenly assumed to be signs of alcohol abuse."
+    },
+    {
+     "src": "S10",
+     "quote": "Due to the similarity of symptoms of D-lactic acidosis to those of Wernicke encephalopathy, prophylactic administration of thiamine has been recommended."
+    }
+   ],
+   "name": "Alcohol abuse / Wernicke encephalopathy"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Home parenteral nutrition (HPN) is the primary treatment for CIF. It provides nutrition, hydration, and electrolyte balance intravenously. It is a life-saving therapy that allows patients to survive and live at home, but may result in serious harm if not properly prescribed, prepared, and administered.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Home parenteral nutrition (HPN) is the primary treatment for CIF."
+    },
+    {
+     "src": "S12",
+     "quote": "This is a complex, life-saving therapy that has proven to provide effective and safe support for CIF patients; however, it may result in serious harm if not properly prescribed, prepared, and administered."
+    },
+    {
+     "src": "S14",
+     "quote": "HPN is indicated in patients who cannot meet their nutritional requirements despite maximal medical therapy, including oral/EN and who can be safely managed outside the hospital. It aims to support nutrition, provide hydration, and avoid electrolyte disturbance."
+    }
+   ],
+   "name": "Home parenteral nutrition (HPN)",
+   "use": "Primary treatment for CIF",
+   "watch": "Serious harm if not properly prescribed, prepared, and administered",
+   "standing": "In use"
+  },
+  {
+   "text": "Teduglutide is a GLP-2 analogue that acts as a growth factor. It has been shown to reduce parenteral nutrition requirements by 20%-40%, with some patients able to discontinue PN entirely. It is recommended as first choice for carefully selected patients with SBS-CIF dependent on home parenteral support, and should be prescribed by an expert team capable of following these patients. It is contraindicated in patients with active or recent malignancies, and colonoscopy is recommended before starting and during treatment.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Since the pilot trial of Jeppesen et al in 2003, a number of trials of teduglutide, a long-acting GLP-2 analogue, have shown an overall 20%-40% reduction in PN dependence, with some patients able to discontinue PN entirely."
+    },
+    {
+     "src": "S12",
+     "quote": "With all of this evidence, the ESPEN recommended that TED should be the first choice for a carefully selected group of SBS-CIF patients dependent on HIVS, but it should be prescribed by an expert team capable of following these patients."
+    },
+    {
+     "src": "S14",
+     "quote": "As this drug acts as a growth factor, it is contraindicated in patients with active or recent malignancies. Screening with colonoscopy before initiating and during treatment is recommended, although the optimal timing and frequency are unknown."
+    },
+    {
+     "src": "S14",
+     "quote": "Teduglutide was the first approved GLP-2 analog for the treatment of patients with SBS."
+    }
+   ],
+   "name": "Teduglutide",
+   "use": "To reduce parenteral nutrition dependence in SBS-CIF",
+   "watch": "Contraindicated in active/recent malignancy; colonoscopy recommended before and during treatment",
+   "standing": "Approved"
+  },
+  {
+   "text": "Proton pump inhibitors (PPIs) and histamine-2 receptor antagonists are used to reduce gastric secretions. Longer-term use of PPIs is associated with increased risks for osteoporosis and vitamin B12 deficiency. Antisecretory drugs, including PPIs and histamine-2 receptor antagonists, increase the risk of small-intestinal bacterial overgrowth.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Longer-term or permanent intake of proton pump inhibitors is, however, associated with increased risks for osteoporosis and vitamin B 12 deficiency."
+    },
+    {
+     "src": "S14",
+     "quote": "Antisecretory drugs, including proton pump inhibitors (PPI) and histamine-2 receptor antagonists, can be used to counteract these effects. However, these medications increase the risk of small-intestinal bacterial overgrowth."
+    }
+   ],
+   "name": "Proton pump inhibitors / H2 antagonists",
+   "use": "Antisecretory treatment",
+   "watch": "Osteoporosis, vitamin B12 deficiency (PPIs); small-intestinal bacterial overgrowth",
+   "standing": "In use"
+  },
+  {
+   "text": "Octreotide can be considered for patients with severe fluid loss not managed by conventional treatment. Longer-term application is associated with an increased risk of gallstones and impairment of intestinal adaptation.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Octreotide should be considered for patients experiencing severe fluid loss that cannot be effectively managed using conventional treatment. Typical candidates for this therapy include patients with SBS and high output end jejunostomy."
+    },
+    {
+     "src": "S10",
+     "quote": "Longer-term application of octreotide is associated with an increased risk of gallstones, a recognized complication of SBS, and impairment of intestinal adaptation."
+    }
+   ],
+   "name": "Octreotide",
+   "use": "For severe fluid loss not managed by conventional treatment",
+   "watch": "Gallstones, impairment of intestinal adaptation",
+   "standing": "In use"
+  },
+  {
+   "text": "Autologous gut reconstruction surgery (AGIRS) is an innovative procedure to reconstruct or remodel the intestines. In one major experience, it recovered nutritional autonomy in 71% of patients.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Six months after the procedure to determine the appearance of an ECF, autologous gastrointestinal reconstruction surgery (AGIRS) appears as an innovative and elective procedure to reconstruct or to remodel the intestines."
+    },
+    {
+     "src": "S12",
+     "quote": "The most frequent reconstructive procedure was autologous gut reconstruction, which recovered nutritional autonomy in 71% of patients."
+    }
+   ],
+   "name": "Autologous gut reconstruction surgery (AGIRS)",
+   "use": "To reconstruct or remodel the intestines",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Serial transverse enteroplasty (STEP) and longitudinal intestinal lengthening and tailoring (LILT) are bowel lengthening procedures that increase gut adaptation and reduce the risk of small intestinal bacterial overgrowth. They are considered in highly selected stable adult patients if medical treatment of SIBO is not effective.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "If medical treatment of SIBO is not effective, longitudinal intestinal lengthening and tailoring (LILT; described in 1980) or serial transverse enteroplasty (STEP; described in 2003) should be considered in highly selected stable adult patients. Both procedures increase gut adaptation and reduce the risk of SIBO."
+    }
+   ],
+   "name": "Bowel lengthening procedures (STEP, LILT)",
+   "use": "To increase gut length and adaptation in selected patients",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Intestinal transplantation is considered for patients who cannot achieve intestinal sufficiency and develop major complications of home parenteral support. In Europe, it is seen as a last resort for children with indications of loss of venous access, recurrent episodes of life threatening sepsis, and IFALD. Five-year survival for children receiving an isolated intestinal or multivisceral transplant in experienced centers is around 70%, which is inferior to survival rates in children receiving long-term HPN with survival rates exceeding 90%.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Fourth step: Transplant. Patients who cannot achieve intestinal sufficiency and who develop major HIVS complications should be evaluated for ITx or MVtx."
+    },
+    {
+     "src": "S15",
+     "quote": "In Europe, intestinal transplantation is seen as a last resort of treatment of children suffering from PIF with indications of loss of venous access, recurrent episodes of life threatening sepsis (for example fungal) and IFALD."
+    },
+    {
+     "src": "S15",
+     "quote": "Five year survival for children receiving an isolated intestinal or multivisceral transplant in experienced high-volume centers is around 70%, which is inferior to survival rates in children receiving long-term HPN with survival rates exceeding 90%"
+    }
+   ],
+   "name": "Intestinal transplantation",
+   "use": "For patients who cannot achieve intestinal sufficiency and develop major HPN complications",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Apraglutide and glepaglutide are longer-acting GLP-2 analogues currently being studied in clinical trials. Apraglutide is suitable for once-weekly dosing, while glepaglutide is administered once or twice weekly.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Apraglutide results from the substitution of four amino acids in nGLP-2, with a longer half-life of 72 h due to low clearance resulting from DPP-IV resistance and high protein binding, making it suitable for once-weekly dosing. In a phase II trial, two doses (5 and 10 mg) were tested, both of which were well tolerated and significantly decreased the volume output. Currently, a phase III study (STAR) is ongoing."
+    },
+    {
+     "src": "S12",
+     "quote": "Glepaglutide differs from nGLP-2 in the substitution of nine amino acids and a C-terminal tail with six lysin residues; its half-life is 50 h, and it is administered once or twice weekly. Phase II studies have been published; however, the results of the Efficacy and Safety Evaluation (EASE) phase III clinical trials are not yet available."
+    }
+   ],
+   "name": "Apraglutide / Glepaglutide",
+   "use": "GLP-2 analogues to reduce volume output",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "Growth hormone has been studied for intestinal adaptation, with conflicting findings. It is approved only in the USA and its role is being replaced by GLP-2 agonists.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Over the past two decades, several clinical studies evaluating the effects of growth hormone , alone or in combination with a high-carbohydrate, low-fat diet and/or glutamine, on intestinal adaptation and absorption in pediatric and adult populations, have demonstrated conflicting findings."
+    },
+    {
+     "src": "S14",
+     "quote": "GH is approved only in the USA and its role is being replaced by GLP-2 agonists."
+    }
+   ],
+   "name": "Growth hormone",
+   "use": "To stimulate intestinal adaptation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Taurolidine locks have been shown to reduce the incidence of catheter-related bloodstream infections. In children, a retrospective study reported 8.6 CRBSI per 1000 catheter days with heparin lock compared to 1.1 with taurolidine. However, there is no agreement as to whether it should be used as primary prophylaxis in all patients or only for repeated infections.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "A retrospective study reported 8.6 CRBSI per 1000 catheter days in children receiving a heparin lock compared to 1.1 CRBSI per 1000 catheter days in the taurolidine group."
+    },
+    {
+     "src": "S12",
+     "quote": "Taurolidine has proven to decrease the occurrence of CRBSIs, and the ESPEN has previously recommended its use for their prevention; however, there is no agreement as to whether it should be used as a primary prophylaxis in all patients or only as treatment for repeated CRBSIs."
+    }
+   ],
+   "name": "Taurolidine catheter locks",
+   "use": "To prevent catheter-related bloodstream infections",
+   "watch": "No agreement on use as primary prophylaxis in all patients",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [
+  {
+   "text": "Pregnancy is possible in patients on long-term home parenteral nutrition, but the complication rate is high. In the largest reported series, maternal complications occurred in 67% of cases, and 55% of newborns were preterm. Preconception counseling and early referral to a tertiary center offering both a high-risk pregnancy unit and a nutrition service are recommended. Maternal micronutrient levels should be monitored.",
+   "evidence": [
+    {
+     "src": "S30",
+     "quote": "Our series, the largest reported to date, shows that pregnancy is possible in HPN patients but the complication rate is high."
+    },
+    {
+     "src": "S30",
+     "quote": "In 55% of cases, the newborn was preterm. Maternal complications occurred in 67% of cases (mainly due to underlying disease or HPN complications)."
+    },
+    {
+     "src": "S28",
+     "quote": "To minimize the risks, we recommend preconception counseling and early referral to a tertiary center offering both a high-risk pregnancy unit and a nutrition service. In particular, maternal micronutrient levels should be monitored."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Home parenteral nutrition can be burdensome and impose severe restrictions on daily life. However, reductions in home parenteral support infusions per week have been associated with improved quality of life scores. Patients and families are part of the multidisciplinary team, and their commitment and compliance contribute to successful management.",
+   "evidence": [
+    {
+     "src": "S23",
+     "quote": "Home parenteral nutrition is an established method of supporting patients with intestinal failure, but this treatment may be life long and imposes severe restrictions on daily life."
+    },
+    {
+     "src": "S27",
+     "quote": "Any reduction in HPS infusions per week was associated with an improved PNIQ score of -1.10 (95% CI -2.17, -0.02) unadjusted and -1.34 (95% CI -2.45, -0.24) adjusted."
+    },
+    {
+     "src": "S12",
+     "quote": "Patients, families, caregivers, and healthcare providers are also part of the MIDT, bringing the required commitment and compliance to contribute to the success of the management proposed for each step of the disease."
+    }
+   ],
+   "title": "Quality of life and daily living"
+  },
+  {
+   "text": "Children with PIF are known to be shorter than their healthy peers, with up to 50% growing below target height. One study reported that children aged 5 to 12 years report lower health-related quality of life and greater fatigue than the general population. Development of healthy eating behaviors, if possible, should be promoted by intestinal failure teams.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "With regards to growth, children suffering from PIF are known to be shorter than their healthy peers with up to 50% of patients growing below target height."
+    },
+    {
+     "src": "S15",
+     "quote": "this study reported that children aged 5 to 12 years report lower health-related quality of life and greater fatigue than the general population."
+    },
+    {
+     "src": "S15",
+     "quote": "Therefore, development of healthy eating behaviors, if possible, should be promoted by intestinal failure teams."
+    }
+   ],
+   "title": "Growth and development in children"
+  },
+  {
+   "text": "A recently published transition protocol provides practical guidance for a structured transition process.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "A recently published transition protocol created by experts from the Intestinal Failure working group of European Reference Network for Rare Inherited Congenital (gastrointestinal and digestive) Anomalies and the Network of Intestinal Failure and Intestinal Transplant in Europe group—ESPGHAN—provides practical guidance for transition which will provide a more structured, optimal transition process."
+    }
+   ],
+   "title": "Transition to adult care"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Should anticoagulants be used routinely to prevent catheter-related venous thrombosis?",
+   "a": {
+    "text": "Anticoagulant use was associated with a decreased CRVT risk in a long-term cohort study, suggesting a benefit.",
+    "evidence": [
+     {
+      "src": "S29",
+      "quote": "Anticoagulant use was associated with a decreased CRVT risk (odds ratio [OR] = 0.53; 95% CI, 0.31-0.89; P = 0.02)."
+     }
+    ]
+   },
+   "b": {
+    "text": "Routine thromboprophylaxis with drugs such as heparin or warfarin is not recommended, and the current ESPGHAN guideline states there is insufficient evidence to advocate prophylactic use of anticoagulants in children.",
+    "evidence": [
+     {
+      "src": "S12",
+      "quote": "Routine thromboprophylaxis with drugs such as heparin or warfarin is not recommended."
+     },
+     {
+      "src": "S15",
+      "quote": "The current ESPGHAN guideline on pediatric parenteral nutrition states that there is insufficient evidence to advocate the prophylactic use of anticoagulants in children receiving HPN to reduce catheter-related thrombosis, occlusion and infection."
+     }
+    ]
+   }
+  },
+  {
+   "q": "Is there a role for growth hormone in intestinal adaptation?",
+   "a": {
+    "text": "High-dose growth hormone has shown positive effects on intestinal water absorption in patients with SBS with a colon in continuity. It is approved only in the USA, and its role is being replaced by GLP-2 agonists.",
+    "evidence": [
+     {
+      "src": "S10",
+      "quote": "The positive effects of high-dose growth hormone treatment, mainly on intestinal water absorption, have been described in patients with SBS with a colon in continuity."
+     },
+     {
+      "src": "S14",
+      "quote": "GH is approved only in the USA and its role is being replaced by GLP-2 agonists."
+     }
+    ]
+   },
+   "b": {
+    "text": "Findings on growth hormone are conflicting, and no recommendation for routine application is given in the latest guidelines of either the German Nutrition Society or ESPEN.",
+    "evidence": [
+     {
+      "src": "S10",
+      "quote": "Over the past two decades, several clinical studies evaluating the effects of growth hormone , alone or in combination with a high-carbohydrate, low-fat diet and/or glutamine, on intestinal adaptation and absorption in pediatric and adult populations, have demonstrated conflicting findings."
+     },
+     {
+      "src": "S10",
+      "quote": "Although high-dose growth hormone therapy is already in use, no recommendation for routine application of growth hormone is given in the latest guidelines of either the German Nutrition Society or ESPEN."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the specific cause of my/our child's intestinal failure, and how does it affect the long-term outlook?",
+    "What is the goal of treatment - to wean off parenteral nutrition or to manage it long-term?",
+    "What tests will be done to monitor my/our child's condition, and how often?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "What are the signs of a catheter infection or other complication that should make us contact the team urgently?",
+    "How can we encourage oral and enteral feeding to support intestinal adaptation?",
+    "What dietary changes can help manage symptoms like diarrhea or dehydration?"
+   ]
+  },
+  {
+   "when": "Planning ahead",
+   "qs": [
+    "What are the options for surgical procedures to improve bowel function or anatomy?",
+    "Under what circumstances would intestinal transplantation be considered?",
+    "How can we support my/our child's quality of life, mental health, and social activities?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The mechanisms of CIF in Crohn's disease are poorly understood. Whether recent administration of antitumor necrosis factor medication is associated with post-operative morbidity in Crohn's disease is currently under investigation.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Mechanisms of CIF in CD are poorly understood. Among recognized pre-operative risk factors are systemic steroid treatment, recent weight loss, intraabdominal abscess, and smoking. Whether recent administration of antitumor necrosis factor medication is associated with post-operative morbidity in CD is currently under investigation."
+    }
+   ]
+  },
+  {
+   "text": "It is currently unclear how to best diagnose and stage intestinal failure-associated liver disease (IFALD) in clinical practice, as its reference standard is histology which is not practical to use in routine care. Studies investigating biochemical and non-invasive measurement techniques have not been able to identify a usable technique and cut-off value.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Currently, it is unclear how to best diagnose and stage IFALD in clinical practice as its reference standard is histology which is not practical to use in routine care. Studies investigating biochemical and non-invasive measurement techniques such as transient elastography to diagnose and stage IFALD have been undertaken but so far have not been able to identify a usable technique and cut-off value"
+    }
+   ]
+  },
+  {
+   "text": "Additional studies are needed to determine whether intestinal adaptation due to teduglutide is sustained after discontinuation. The optimal timing and frequency of colonoscopy during teduglutide treatment are unknown.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Additional studies are needed to determine whether intestinal adaptation due to teduglutide is sustained after discontinuation."
+    },
+    {
+     "src": "S14",
+     "quote": "Screening with colonoscopy before initiating and during treatment is recommended, although the optimal timing and frequency are unknown."
+    }
+   ]
+  },
+  {
+   "text": "There is a lack of evidence assessing parenteral macronutrient amounts and ratios to meet energy needs, and fluid and electrolyte requirements in adults with CIF. Optimal HPN nutrient dose still needs to be determined to aid clinical decision-making.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "A lack of evidence was found assessing parenteral macronutrient (amounts and ratios to meet energy needs), fluid and electrolyte requirements."
+    },
+    {
+     "src": "S17",
+     "quote": "Optimal HPN nutrient dose still need to be determined to aid clinical decision-making and further research should explore characteristics influencing HPN prescribing to refine dosing recommendations."
+    }
+   ]
+  },
+  {
+   "text": "The mechanisms through which renal dysfunction develops in pediatric patients with PIF are not yet elucidated. The effect of physical activity on bone mineral density in these patients should be investigated.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "The mechanisms through which renal dysfunction develops in patients suffering from PIF are not yet elucidated."
+    },
+    {
+     "src": "S15",
+     "quote": "Also, the effect of physical activity on bone mineral density should be investigated in these patients as it is known to improve bone mineral density."
+    }
+   ]
+  }
+ ]
+}

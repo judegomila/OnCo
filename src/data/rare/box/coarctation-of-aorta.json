@@ -1,0 +1,794 @@
+{
+ "orpha": "1457",
+ "slug": "coarctation-of-aorta",
+ "name": "Coarctation of aorta",
+ "synonyms": [
+  "Aorta coarctation"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:1457",
+   "url": "https://www.orpha.net/en/disease/detail/1457",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Agasthi 2020: Management of adults with coarctation of aorta",
+   "url": "https://doi.org/10.4330/wjc.v12.i5.167",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Doshi 2018: Coarctation of Aorta in Children",
+   "url": "https://doi.org/10.7759/cureus.3690",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Villalaín 2024: Diagnostic accuracy of prenatal ultrasound in coarctation of aorta: systematic review and individual participant data meta-analysis",
+   "url": "https://doi.org/10.1002/uog.27576",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Cangussú 2019: The importance of the early diagnosis of aorta coarctation",
+   "url": "https://doi.org/10.1590/1806-9282.65.2.240",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Brili 2012: Effects of atorvastatin on endothelial function and the expression of proinflammatory cytokines and adhesion molecules in young subjects with successfully repaired coarctation of aorta",
+   "url": "https://doi.org/10.1136/heartjnl-2011-300287",
+   "kind": "study"
+  },
+  "S26": {
+   "label": "NCT07086989: Cardiovascular Risk in Children With Chronic Conditions Study",
+   "url": "https://clinicaltrials.gov/study/NCT07086989",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Coarctation of the aorta is a congenital narrowing of the main artery from the heart, usually just beyond the left subclavian artery, the branch that supplies the left arm. It raises blood pressure in the arms and head while reducing flow to the legs, and it can strain the heart over time.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "Coarctation of the aorta (CoA) is one of the most common congenital cardiac anomalies causing a narrowing of the proximal descending varying within a range of arch abnormalities from a discrete narrowing to a long segment of arch hypoplasia."
+   },
+   {
+    "src": "S2",
+    "quote": "Narrowing of the aorta causes an increase in left ventricular afterload and reduced lower body perfusion, resulting in activation of the renin-angiotensin-aldosterone system and subsequent upper body hypertension."
+   },
+   {
+    "src": "S2",
+    "quote": "The narrowing of CoA is classically situated between the left subclavian artery and the ligamentum arteriosum at the aortic isthmus."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Coarctation of the aorta is a congenital narrowing of the proximal descending aorta, most often at the aortic isthmus between the left subclavian artery and the ligamentum arteriosum. It accounts for 4 to 6% of congenital heart defects, with an incidence of 3 to 4 per 10,000 live births, and is more common in males. The severity ranges from a mild posterior shelf to complete luminal atresia, and it must be distinguished from interrupted aortic arch.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Coarctation of the aorta (CoA) is one of the most common congenital cardiac anomalies causing a narrowing of the proximal descending varying within a range of arch abnormalities from a discrete narrowing to a long segment of arch hypoplasia."
+    },
+    {
+     "src": "S2",
+     "quote": "The narrowing of CoA is classically situated between the left subclavian artery and the ligamentum arteriosum at the aortic isthmus."
+    },
+    {
+     "src": "S2",
+     "quote": "It was first described by Thiene in 1760 and accounts for 4%-6% of all congenital heart defects, with an incidence is of 3-4 cases per 10000 live births."
+    },
+    {
+     "src": "S2",
+     "quote": "Males are commonly affected than females with a ratio between 1.27:1 and 1.74:1, respectively."
+    },
+    {
+     "src": "S2",
+     "quote": "CoA ranges in severity from complete aortic luminal atresia to a mild, precisely defined posterior shelf like lesion, and it needs to be differentiated from an interrupted aortic arch, in which there is a true discontinuity of the aortic walls"
+    }
+   ]
+  },
+  {
+   "text": "The narrowing increases left ventricular afterload and reduces lower-body perfusion, activating the renin-angiotensin-aldosterone system and causing upper-body hypertension. Compensatory mechanisms include left ventricular hypertrophy, dilation of vessels before and after the narrowing, and development of collateral flow through intercostal, internal mammary, and scapular vessels. The clinical presentation varies from a critically ill neonate with heart failure to an asymptomatic hypertensive adult, depending on the severity of the narrowing and collateral development.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Narrowing of the aorta causes an increase in left ventricular afterload and reduced lower body perfusion, resulting in activation of the renin-angiotensin-aldosterone system and subsequent upper body hypertension."
+    },
+    {
+     "src": "S2",
+     "quote": "Compensatory mechanisms ensue, including left ventricular hypertrophy, pre- and post- stenotic vessel dilation and development of collateral flow in the intercostal, internal mammary and scapular vessels"
+    },
+    {
+     "src": "S2",
+     "quote": "The clinical presentation may vary from a critically ill neonate with heart failure to an asymptomatic hypertensive adult based on the balance between the extent of aortic narrowing and the above compensatory mechanisms."
+    }
+   ]
+  },
+  {
+   "text": "Coarctation is frequently associated with other cardiac anomalies, most commonly a bicuspid aortic valve, which is present in up to 75% of patients. Other associations include ventricular septal defect, patent ductus arteriosus, and left heart obstructive lesions such as Shone syndrome. It is also associated with genetic syndromes including Turner syndrome, Williams-Beuren syndrome, and Noonan syndrome, as well as cerebral artery aneurysms.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Although 75% of patients with CoA have a co-existent bicuspid aortic valve (BAV), in patients with BAV and previous repaired CoA, the probability of requiring surgery for the aortic valve or ascending aorta is lower than in isolated BAV with a slower progression of ascending aorta dilation on serial echocardiography."
+    },
+    {
+     "src": "S2",
+     "quote": "Other associated cardiac anomalies include left heart obstructive lesions like cor triatriatum, parachute mitral valve and discrete subaortic stenosis, referred as Shone syndrome as well as ventricular septal defect, patent ductus arteriosus, double outlet right ventricle, transposition of great arteries, atrio-ventricular canal defects and rarely, aberrant arch vessels"
+    },
+    {
+     "src": "S2",
+     "quote": "Chromosomal abnormalities like Turner’s syndrome (23 X0) can be associated with multiple congenital extra-cardiac anomalies (short stature, wide set nipples, webbed neck and infertility), aortic aneurysm, an 18% incidence of coarctation and increased risk of aortic dissection."
+    },
+    {
+     "src": "S2",
+     "quote": "CoA is also associated with a number of syndromes like PHACES (posterior fossa malformations, hemangiomas, arterial anomalies, cardiac defects, eye abnormalities, sternal cleft, and supra-umbilical raphe) syndrome, Williams-Beuren syndrome, Alagille syndrome, and Noonan syndrome."
+    },
+    {
+     "src": "S2",
+     "quote": "Cerebral artery aneurysms and various anomalies of the pulmonary and aortic arch vessels have been associated with CoA."
+    }
+   ]
+  },
+  {
+   "text": "Treatment options include surgical repair and transcatheter interventions such as balloon angioplasty and stent implantation. Surgical repair has traditionally been the mainstay, with techniques including resection with end-to-end anastomosis, extended end-to-end anastomosis, subclavian flap aortoplasty, and interposition graft. Stent implantation has become the mainstay of interventional treatment. In the Coarctation of the Aorta Stent Trial (COAST) I trial, stent placement was successful in 99% of 105 children and adults. Balloon angioplasty is less likely to achieve treatment success compared to stenting.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Surgical repair has traditionally been the mainstay of therapy for correction, although advances in endovascular technology with covered stents or stent grafts permit nonsurgical approaches for the management of older children and adults with native CoA and complications."
+    },
+    {
+     "src": "S2",
+     "quote": "Stent implantation has become the mainstay of interventional treatment for CoA, with a reduction in clinically significant residual gradient and aortic wall abnormalities when compared with balloon angioplasty alone."
+    },
+    {
+     "src": "S2",
+     "quote": "Stent placement was successful in 99% in the Coarctation of the Aorta Stent Trial (COAST) I trial in which 105 children and adults underwent stent implantation for the treatment of native CoA and re-coarctation."
+    },
+    {
+     "src": "S2",
+     "quote": "A recent meta-analysis showed that balloon dilation is less likely to achieve treatment success as measured by the proportion of patients achieving a blood pressure gradient ≤ 20 mmHg when compared to stenting."
+    },
+    {
+     "src": "S2",
+     "quote": "Resection with end-to-end anastomosis: Crafoord and Gross described the first successful surgical intervention via a left lateral thoracotomy in 1945. The intervention involves resection of the coarcted segment followed by direct suture anastomosis of the transected ends (Figure )."
+    },
+    {
+     "src": "S2",
+     "quote": "Extended end-to-end anastomosis: Amato et al first described the technique in 1977 and is currently frequently applied. The aortic arch is clamped proximally, including the subclavian artery and distally below the coarcted segment (Figure )."
+    },
+    {
+     "src": "S2",
+     "quote": "Subclavian flap aortoplasty: Waldhausen et al first described the technique in 1966. A flap is generated from the subclavian artery, which is ligated close to the left vertebral artery origin by an incision extending down onto aortic isthmus and across the coarcted segment."
+    },
+    {
+     "src": "S2",
+     "quote": "Interposition graft: The resection and graft interposition were first described by Gross in 1951 and is the preferred approach in adults. A tube graft of either aortic homograft or Dacron is sewn into the aorta, after the cross-clamping of the aorta and resection of the coarcted segment."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is at birth",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+    },
+    {
+     "src": "S2",
+     "quote": "It was first described by Thiene in 1760 and accounts for 4%-6% of all congenital heart defects, with an incidence is of 3-4 cases per 10000 live births."
+    }
+   ],
+   "value": "1 to 5 per 10,000 births in Europe; 3 to 4 per 10,000 live births"
+  },
+  {
+   "text": "Most common associated heart condition",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Although 75% of patients with CoA have a co-existent bicuspid aortic valve (BAV), in patients with BAV and previous repaired CoA, the probability of requiring surgery for the aortic valve or ascending aorta is lower than in isolated BAV with a slower progression of ascending aorta dilation on serial echocardiography."
+    }
+   ],
+   "value": "Bicuspid aortic valve in up to 75%"
+  },
+  {
+   "text": "Key physical examination finding",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The hallmark finding on physical examination is upper extremity hypertension, and for this reason, CoA should be considered in any young hypertensive patient, justifying measurement of lower extremity blood pressure at least once in these individuals."
+    }
+   ],
+   "value": "Upper extremity hypertension"
+  },
+  {
+   "text": "Most common long-term complication after repair",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Perhaps the most important and prevalent long-term complication is chronic hypertension, occurring in 35%-68% of patients."
+    }
+   ],
+   "value": "Chronic hypertension in 35 to 68%"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "A baby with severe coarctation may develop heart failure and shock after the ductus arteriosus closes, which is a medical emergency requiring immediate treatment.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "However, after ductal closure, severe CoA results in heart failure and/or shock from acute left ventricular pressure overload."
+    },
+    {
+     "src": "S9",
+     "quote": "Neonates with severe/critical CoA develop signs and symptoms of cardiogenic shock as the ductus arteriosus closes after birth."
+    },
+    {
+     "src": "S9",
+     "quote": "Clinically, babies may show absent/feeble femoral pulse, delayed capillary refill, feeding problems, decreased responsiveness, metabolic acidosis, mesenteric ischemia, myocardial depression, etc."
+    }
+   ],
+   "sign": "A newborn who becomes pale, floppy, feeds poorly, or has weak or absent pulses in the legs"
+  }
+ ],
+ "how": [
+  {
+   "text": "The isthmus, the segment between the left subclavian artery and the ductus arteriosus, is normally narrow because it carries little blood in utero. After birth, this segment should grow as blood flow increases. If it fails to grow, or if ductal tissue is incorporated into the aortic wall and constricts, a narrowing develops.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Second, during fetal life the isthmus area between left subclavian artery and the ductus arteriosus is narrow as this portion carries little blood. This area normally grows in size after birth as the flow through this region increases. Failure of this phenomenon can cause development of CoA."
+    },
+    {
+     "src": "S9",
+     "quote": "First, during development of aortic arch the tissue from ductus arteriosus may get incorporated in the aortic wall where it connects to the descending aorta. As the ductus arteriosus constricts after birth, this tissue in isthmus area constricts causing development of CoA."
+    }
+   ]
+  },
+  {
+   "text": "The narrowing obstructs blood flow from the heart to the lower body. This increases the pressure the heart must pump against (afterload) and reduces blood flow to the legs and abdomen. The kidneys sense the reduced flow and activate the renin-angiotensin-aldosterone system, which raises blood pressure in the upper body.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Narrowing of the aorta causes an increase in left ventricular afterload and reduced lower body perfusion, resulting in activation of the renin-angiotensin-aldosterone system and subsequent upper body hypertension."
+    }
+   ]
+  },
+  {
+   "text": "The heart responds by thickening the muscle of the left ventricle (hypertrophy) to pump against the increased pressure. This can lead to left ventricular dysfunction and heart failure.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Compensatory mechanisms ensue, including left ventricular hypertrophy, pre- and post- stenotic vessel dilation and development of collateral flow in the intercostal, internal mammary and scapular vessels"
+    },
+    {
+     "src": "S2",
+     "quote": "Symptoms and complications secondary to hypertension include headaches, epistaxis, exercise intolerance, angina, shortness of breath due to left ventricular dysfunction, heart failure and ruptured cerebral artery aneurysms."
+    }
+   ]
+  },
+  {
+   "text": "To bypass the narrowing, the body develops collateral blood vessels through the intercostal, internal mammary, and scapular arteries. These collaterals can maintain some blood flow to the lower body but may also cause a continuous murmur and can diminish the pressure gradient measured across the coarctation.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The development of arterial collaterals is suggested by continuous murmur, especially in patients with long-standing unrepaired coarctation and may diminish the pressure gradient."
+    },
+    {
+     "src": "S2",
+     "quote": "Compensatory mechanisms ensue, including left ventricular hypertrophy, pre- and post- stenotic vessel dilation and development of collateral flow in the intercostal, internal mammary and scapular vessels"
+    }
+   ]
+  },
+  {
+   "text": "The abnormal tissue at the site of the coarctation can weaken the aortic wall, increasing the risk of aneurysm formation or dissection. Persistent hypertension and vascular dysfunction can lead to an increased risk of coronary disease.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Abnormal histology of the arterial wall adjacent and distal to CoA site often observed with medial degeneration noted in pre- and post-stenotic specimens leading to increased incidence of aortic dissection and aneurysm."
+    },
+    {
+     "src": "S2",
+     "quote": "Persistent hypertension and vascular dysfunction can lead to an increased risk of coronary disease, which, remains the greatest cause of long-term mortality."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "In the fetus, coarctation may be suspected on prenatal ultrasound if there is right ventricular enlargement. However, prenatal detection of isolated coarctation remains challenging and has only moderate diagnostic accuracy.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "In the fetus and neonate coarctation may be suspected because of right ventricular enlargement associated with decreased left ventricular flow and greater flow through the ductus arteriosus."
+    },
+    {
+     "src": "S10",
+     "quote": "However, diagnostic accuracy is only moderate, even when combinations of parameters are considered."
+    },
+    {
+     "src": "S9",
+     "quote": "But majority of times this is not the case and prenatal detection rate of isolated CoA remains low."
+    }
+   ],
+   "age": "Fetal",
+   "title": "Fetal"
+  },
+  {
+   "text": "Newborns with severe or critical coarctation may remain asymptomatic at birth because the patent ductus arteriosus (PDA) allows blood to flow to the lower body. After the ductus closes, the baby can develop heart failure, shock, poor feeding, weak or absent femoral pulses, and metabolic acidosis. This is a medical emergency.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Infants may remain asymptomatic when there is associated patent ductus arteriosus. However, after ductal closure, severe CoA results in heart failure and/or shock from acute left ventricular pressure overload."
+    },
+    {
+     "src": "S9",
+     "quote": "Neonates with severe/critical CoA develop signs and symptoms of cardiogenic shock as the ductus arteriosus closes after birth. Clinically, babies may show absent/feeble femoral pulse, delayed capillary refill, feeding problems, decreased responsiveness, metabolic acidosis, mesenteric ischemia, myocardial depression, etc."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "Neonatal"
+  },
+  {
+   "text": "Children and adolescents may present with lower extremity fatigue, exertional breathlessness, weak femoral pulses, and upper extremity hypertension. A systolic murmur may be heard over the upper sternal border with radiation to the back.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Clinical presentation in children and adolescents is typically through lower extremity fatigue and exertional dyspnea."
+    },
+    {
+     "src": "S9",
+     "quote": "Older pediatric patients are usually diagnosed due to weak femoral pulse, upper extremity hypertension, a systolic murmur over upper sternal border with radiation to the back, and upper-lower extremity systolic blood pressure gradient."
+    }
+   ],
+   "age": "Childhood and adolescence",
+   "title": "Childhood and adolescence"
+  }
+ ],
+ "body": [
+  {
+   "text": "The aorta is narrowed, usually at the isthmus just past the left subclavian artery. The narrowing can range from a mild posterior shelf to complete atresia. The aortic wall at and near the coarctation often has abnormal tissue with medial degeneration, which increases the risk of aneurysm and dissection.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The narrowing of CoA is classically situated between the left subclavian artery and the ligamentum arteriosum at the aortic isthmus."
+    },
+    {
+     "src": "S2",
+     "quote": "CoA ranges in severity from complete aortic luminal atresia to a mild, precisely defined posterior shelf like lesion"
+    },
+    {
+     "src": "S2",
+     "quote": "Abnormal histology of the arterial wall adjacent and distal to CoA site often observed with medial degeneration noted in pre- and post-stenotic specimens leading to increased incidence of aortic dissection and aneurysm."
+    }
+   ],
+   "part": "Aorta",
+   "name": "Aorta"
+  },
+  {
+   "text": "Blood pressure is higher in the arms and head than in the legs. This can cause headaches, nosebleeds, and exercise intolerance. The lower limbs may feel cold and fatigued, and some people develop claudication (pain in the legs with walking).",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Symptoms and complications secondary to hypertension include headaches, epistaxis, exercise intolerance, angina, shortness of breath due to left ventricular dysfunction, heart failure and ruptured cerebral artery aneurysms."
+    },
+    {
+     "src": "S2",
+     "quote": "Patients can also present with colder and fatigued lower extremities, claudication, and abdominal angina."
+    }
+   ],
+   "part": "Blood vessels and limbs",
+   "name": "Blood vessels and limbs"
+  },
+  {
+   "text": "Cerebral artery aneurysms have been associated with coarctation. Rupture of a cerebral aneurysm is a serious complication.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Cerebral artery aneurysms and various anomalies of the pulmonary and aortic arch vessels have been associated with CoA."
+    },
+    {
+     "src": "S2",
+     "quote": "Symptoms and complications secondary to hypertension include headaches, epistaxis, exercise intolerance, angina, shortness of breath due to left ventricular dysfunction, heart failure and ruptured cerebral artery aneurysms."
+    }
+   ],
+   "part": "Brain",
+   "name": "Brain"
+  }
+ ],
+ "checks": [
+  {
+   "text": "After intervention, follow-up protocols vary by institution but most commonly include routine visits at 3, 6, and 12 months in the first year, followed by annual visits. At each visit, blood pressure is measured in all limbs and an electrocardiogram is performed. Echocardiograms are considered if there are concerns about restenosis or ventricular function.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Follow-up protocols after intervention vary by institution but most commonly, routine visits at 3, 6, and 12 mo in the first year are followed by annual visits, obtaining blood pressure in all limbs and EKG at each visit with consideration for echocardiograms for concerns about restenosis or ventricular function."
+    }
+   ],
+   "organ": "Heart and blood pressure",
+   "test": "Blood pressure in all limbs and EKG",
+   "who": "After intervention",
+   "start": "3, 6, and 12 months after intervention, then annually",
+   "repeat": "Annually after the first year"
+  },
+  {
+   "text": "CT angiography or cardiac magnetic resonance imaging can be done 6 to 12 months after intervention to detect late complications such as aneurysm, and repeated at five years or less depending on the findings. CMR is generally preferred over CT for serial imaging because it lacks ionizing radiation.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "CTA or CMR can be done at 6-12 mo after the intervention to detect late complications such as aneurysm and repeated at five years or less depending on the findings."
+    },
+    {
+     "src": "S2",
+     "quote": "CMR is generally preferred over cardiovascular CT for serial imaging because it lacks ionizing radiation."
+    }
+   ],
+   "organ": "Aorta",
+   "test": "CT angiography or cardiac MRI",
+   "who": "After intervention",
+   "start": "6 to 12 months after intervention",
+   "repeat": "Repeated at five years or less depending on findings"
+  },
+  {
+   "text": "Ambulatory 24-hour blood pressure measurement and exercise testing should be included in follow-up, as exercise-induced hypertension can predict future systemic hypertension.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Follow-up should include ambulatory 24 h blood pressure measurement and exercise testing, as exercise-induced hypertension can predict future systemic hypertension."
+    }
+   ],
+   "organ": "Blood pressure",
+   "test": "Ambulatory 24-hour blood pressure and exercise testing",
+   "who": "After intervention",
+   "start": "As part of follow-up",
+   "repeat": "As part of follow-up"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The initial workup includes blood pressure measurements in all four extremities. Physical examination may reveal delayed or diminished femoral pulses, systolic hypertension in the upper extremities, and low or undetectable blood pressure in the lower extremities. An upper-to-lower extremity pressure gradient of 10 mmHg should raise suspicion, and a gradient of 35 mmHg or greater is highly specific for coarctation.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Initial workup includes blood pressure measurements in all four extremities."
+    },
+    {
+     "src": "S2",
+     "quote": "Clinical diagnosis is usually based upon the characteristic findings on physical examination such as delayed or diminished femoral pulses, systolic hypertension in the upper extremities, and low or undetectable blood pressure in lower extremities."
+    },
+    {
+     "src": "S2",
+     "quote": "An upper to lower extremity pressure gradient of 10 mmHg should raise suspicion of coarctation, and a gradient of 35 mmHg or greater is considered highly specific for CoA."
+    }
+   ]
+  },
+  {
+   "text": "Transthoracic echocardiography is the most widely used initial imaging modality. It can confirm the diagnosis, assess the pressure gradient, and identify associated cardiac abnormalities such as a bicuspid aortic valve. However, it has limitations in evaluating extra-cardiac structures and collateral circulation.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Transthoracic echocardiography (TTE) is the imaging modality most often used in the assessment of cardiac disease but has limitations in evaluating extra cardiac structures and collateral circulation."
+    },
+    {
+     "src": "S2",
+     "quote": "TTE can help confirm suspected CoA, assessing pressure gradient severity and providing diagnosis of other associated cardiac and valvular abnormalities, most commonly, left-sided obstructive lesions (subvalvular and supravalvular aortic stenosis parachute mitral valve and cor-triatriatum) but especially ruling out the presence of a bicuspid aortic valve."
+    }
+   ]
+  },
+  {
+   "text": "Cardiac catheterization and angiography is the gold standard for assessing pressure gradients across the coarctation. Coarctation is classically defined as a catheterization-measured peak systolic gradient greater than 20 mmHg. However, in the current era, catheterization is primarily used for interventional purposes rather than diagnosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Cardiac catheterization and angiography (CA) is the gold standard in assessing the pressure gradients across the CoA and provides high-resolution images of the aorta."
+    },
+    {
+     "src": "S2",
+     "quote": "Coarctation is classically defined as a catheterization-measured peak systolic gradient > 20 mmHg."
+    },
+    {
+     "src": "S9",
+     "quote": "Prior to advances in echocardiography, cardiac catheterization was the mainstay for making the diagnosis of CoA. In current era, it is primarily used for interventional purpose."
+    }
+   ]
+  },
+  {
+   "text": "Prenatal diagnosis of coarctation is challenging and has only moderate diagnostic accuracy. When coarctation is suspected in a fetus, serial follow-up during pregnancy and planned delivery at a tertiary cardiac center are recommended.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Prenatal detection of CoA is a challenging diagnosis to make on FE. When there is severe coarctation of aorta and fetus is in the appropriate position for arch imaging it is very straightforward. But majority of times this is not the case and prenatal detection rate of isolated CoA remains low."
+    },
+    {
+     "src": "S10",
+     "quote": "However, diagnostic accuracy is only moderate, even when combinations of parameters are considered."
+    },
+    {
+     "src": "S9",
+     "quote": "When fetus is suspected to have a CoA, serial follow-ups during pregnancy and planned delivery at a tertiary level cardiac center are recommended."
+    }
+   ]
+  },
+  {
+   "text": "Coarctation can be missed in childhood because of the lack of habit to palpate pulses and check blood pressure in both upper and lower limbs during physical examination. A substantial number of asymptomatic individuals are not detected until adult life.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "However, due to the lack of habit to palpate pulses and to check the blood pressure in both upper and lower limbs during the physical examination, it is still a pathology little diagnosed in childhood."
+    },
+    {
+     "src": "S2",
+     "quote": "A substantial number of asymptomatic subjects with aortic coarctation are not detected until adult life, underestimating the incidence at birth."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Coarctation must be differentiated from interrupted aortic arch, in which there is a true discontinuity of the aortic walls rather than a narrowing.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "CoA ranges in severity from complete aortic luminal atresia to a mild, precisely defined posterior shelf like lesion, and it needs to be differentiated from an interrupted aortic arch, in which there is a true discontinuity of the aortic walls"
+    }
+   ],
+   "name": "Interrupted aortic arch"
+  },
+  {
+   "text": "Other conditions that can cause aortic narrowing include Takayasu arteritis, an inflammatory disease of the aorta, and severe atherosclerosis. These are acquired causes of aortic narrowing.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Coarctation can also be acquired in inflammatory diseases of aorta, such as Takayasu arteritis, and also in severe atherosclerosis."
+    }
+   ],
+   "name": "Takayasu arteritis and atherosclerosis"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Surgical repair is the traditional mainstay of therapy for coarctation. Surgery is widely accepted as the initial intervention of choice for significant coarctation in neonates and young infants. It may also be preferred in the setting of significant arch hypoplasia or long coarctation segments.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Surgical repair has traditionally been the mainstay of therapy for correction, although advances in endovascular technology with covered stents or stent grafts permit nonsurgical approaches for the management of older children and adults with native CoA and complications."
+    },
+    {
+     "src": "S9",
+     "quote": "In neonates and young infants surgery is widely accepted as initial intervention of choice for significant CoA."
+    },
+    {
+     "src": "S2",
+     "quote": "However, surgery might still be the preferred option in the setting of significant arch hypoplasia or long coarctation segments."
+    }
+   ],
+   "name": "Surgical repair",
+   "use": "To correct the narrowing of the aorta",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Stent implantation has become the mainstay of interventional treatment for coarctation, particularly in older children, adolescents, and adults. In the Coarctation of the Aorta Stent Trial (COAST) I trial, stent placement was successful in 99% of 105 children and adults. Stent placement is considered reasonable in patients weighing more than 30 kg.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Stent implantation has become the mainstay of interventional treatment for CoA, with a reduction in clinically significant residual gradient and aortic wall abnormalities when compared with balloon angioplasty alone."
+    },
+    {
+     "src": "S2",
+     "quote": "Stent placement was successful in 99% in the Coarctation of the Aorta Stent Trial (COAST) I trial in which 105 children and adults underwent stent implantation for the treatment of native CoA and re-coarctation."
+    },
+    {
+     "src": "S2",
+     "quote": "Stent placement is considered a reasonable treatment option in patients weighing more than 30 kg, as children weighing less than 30 kg may need repeated interventions for stent expansion in the face of growth with the potential injury risk to the femoral arteries during vascular access for stent delivery."
+    }
+   ],
+   "name": "Stent implantation",
+   "use": "To open the narrowed aorta in older children, adolescents, and adults",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Balloon angioplasty involves inflating a balloon catheter across the narrowed segment to tear the intima and a limited portion of the media. It is preferred in older children and in younger patients with re-coarctation. However, it is less likely to achieve treatment success compared to stenting.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Balloon angioplasty: Transcatheter balloon angioplasty was first described by Singer et al in 1982, and became widely used over the following two decades. A balloon catheter is advanced up to the obstructed segment and inflated to induce intimal tear and limited medial tear in the arterial wall."
+    },
+    {
+     "src": "S9",
+     "quote": "Balloon angioplasty is preferred option in older children. It is also preferred choice in younger patients with recoarctation."
+    },
+    {
+     "src": "S2",
+     "quote": "A recent meta-analysis showed that balloon dilation is less likely to achieve treatment success as measured by the proportion of patients achieving a blood pressure gradient ≤ 20 mmHg when compared to stenting."
+    }
+   ],
+   "name": "Balloon angioplasty",
+   "use": "To open the narrowed aorta, especially in older children and for re-coarctation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Covered stents, which have a polytetrafluoroethylene sleeve, can exclude aneurysms from the circulation and may prevent endoleaks within the sleeved section of the stent. Some studies have suggested routine use of covered stents in face of more severe degree of coarctation and in older patients. The COAST II trial showed a 92% success rate with covered stents in 158 patients.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Covered stents usually have a polytetrafluoroethylene sleeve that can exclude aneurysms from the circulation and may prevent endoleaks within the sleeved section of the stent."
+    },
+    {
+     "src": "S2",
+     "quote": "Some studies have suggested routine use of covered stents in face of more severe degree of coarctation and in older patients."
+    },
+    {
+     "src": "S2",
+     "quote": "The COAST II trial studied 158 patients with native and re-coarctation, showing a success rate of 92% with covered CP stent."
+    }
+   ],
+   "name": "Covered stent implantation",
+   "use": "To open the narrowed aorta and exclude aneurysms",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Prostaglandin E1 infusion is used to keep the ductus arteriosus open in severe or critical coarctation, as soon as the diagnosis is made, while definitive intervention is planned.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "It is empirical to keep ductus arteriosus open with prostaglandin E1 infusion as soon as the diagnosis of severe/critical CoA is made and further definitive intervention can be performed."
+    }
+   ],
+   "name": "Prostaglandin E1",
+   "use": "To keep the ductus arteriosus open in severe or critical coarctation",
+   "watch": "Temporary measure; definitive intervention is required",
+   "standing": "In use"
+  },
+  {
+   "text": "A study of atorvastatin in young subjects with successfully repaired coarctation showed improved endothelial function and suppressed systemic inflammatory status after 4 weeks, suggesting potential benefits for vascular health.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Atorvastatin treatment for 4 weeks in subjects with SCR significantly improved endothelial function and suppressed systemic inflammatory status by decreasing circulating levels of IL-1b and sVCAM-1."
+    }
+   ],
+   "name": "Atorvastatin",
+   "use": "To improve endothelial function and reduce inflammation in repaired coarctation",
+   "watch": "Short-term study; long-term benefits are not yet established",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "There is a genetic contribution to coarctation of the aorta, with siblings having a 0.5% risk of coarctation at birth and a 1% risk of congenital heart disease. The NOTCH1 gene and several other genes have been implicated in the etiology of coarctation.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Increasing evidence of genetic contribution to CoA has been documented with siblings having a 0.5% risk of CoA at birth and a 1% risk of congenital heart disease."
+    },
+    {
+     "src": "S2",
+     "quote": "The NOTCH1 gene, which plays an important role in cardiovascular development, and several other genes have been implicated in the etiology of CoA."
+    }
+   ],
+   "q": "Is this inherited?"
+  },
+  {
+   "text": "Coarctation is associated with genetic syndromes such as Turner syndrome, Williams-Beuren syndrome, Noonan syndrome, and PHACES syndrome.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Chromosomal abnormalities like Turner’s syndrome (23 X0) can be associated with multiple congenital extra-cardiac anomalies (short stature, wide set nipples, webbed neck and infertility), aortic aneurysm, an 18% incidence of coarctation and increased risk of aortic dissection."
+    },
+    {
+     "src": "S2",
+     "quote": "CoA is also associated with a number of syndromes like PHACES (posterior fossa malformations, hemangiomas, arterial anomalies, cardiac defects, eye abnormalities, sternal cleft, and supra-umbilical raphe) syndrome, Williams-Beuren syndrome, Alagille syndrome, and Noonan syndrome."
+    }
+   ],
+   "q": "Could this be part of a syndrome?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Usually, normotensive patients at rest and with exercise lead normal lives without restriction, excluding extensive static sports. Patients with chronic hypertension, residual obstruction, or other complications should avoid strenuous sports and heavy exercises.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Usually, normotensive patients at rest and with exercise lead normal lives without restriction, excluding extensive static sports."
+    },
+    {
+     "src": "S2",
+     "quote": "Patients with chronic hypertension, residual obstruction, or other complications should avoid strenuous sports and heavy exercises."
+    }
+   ],
+   "title": "Exercise and sports"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is balloon angioplasty or stenting preferred for native coarctation in older children and adults?",
+   "a": {
+    "text": "A meta-analysis showed that balloon dilation is less likely to achieve treatment success compared to stenting, with an odds ratio for re-coarctation of 7.01 and for aortic wall injuries of 3.340.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "A recent meta-analysis showed that balloon dilation is less likely to achieve treatment success as measured by the proportion of patients achieving a blood pressure gradient ≤ 20 mmHg when compared to stenting. Odds ratio for re-coarctation in patients undergoing balloon dilation versus stenting was 7.01 and 3.340 for aortic wall injuries."
+     }
+    ]
+   },
+   "b": {
+    "text": "Balloon angioplasty is still a preferred option in older children and is the preferred choice for re-coarctation after previous surgical repair, as the scar tissue has a lower tendency for vascular remodeling and aortic wall injury occurs in only 1 to 2% of cases. However, it has a high rate of re-coarctation after native coarctation repair.",
+    "evidence": [
+     {
+      "src": "S9",
+      "quote": "Balloon angioplasty is preferred option in older children. It is also preferred choice in younger patients with recoarctation."
+     },
+     {
+      "src": "S2",
+      "quote": "Balloon angioplasty is the preferred treatment option for recurrent coarctation after previous surgical repair, although it has a high rate of re-coarctation after native CoA repair. The scar tissue has a lower tendency for vascular remodeling and aortic wall injury occurring in only 1%-2% of cases."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the exact location and severity of the narrowing, and are there any associated heart conditions such as a bicuspid aortic valve?",
+    "What imaging tests are needed to fully assess the aorta and heart, and how often will they be repeated?",
+    "What are the signs of a medical emergency that we should watch for at home?"
+   ]
+  },
+  {
+   "when": "Before treatment",
+   "qs": [
+    "What are the options for treatment (surgery, stent, balloon angioplasty), and which is recommended for my child's age and anatomy?",
+    "What are the risks and benefits of each option, and what are the chances of needing another procedure in the future?",
+    "How will blood pressure be managed before and after the procedure?"
+   ]
+  },
+  {
+   "when": "After treatment",
+   "qs": [
+    "How often will we need follow-up visits, and what tests will be done at each visit?",
+    "What are the signs of late complications such as aneurysm or re-coarctation, and how will they be monitored?",
+    "Are there any restrictions on exercise, sports, or daily activities, and when can my child return to normal activities?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The underlying pathogenesis of coarctation is not completely understood. The most commonly accepted theories include the hemodynamic theory, the ductal hypothesis, and abnormal genetic mutations, but no single mechanism has been definitively proven.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The underlying pathogenesis is not completely understood. However, the most commonly accepted theories include hemodynamic, ductal hypothesis, and abnormal genetic mutations."
+    }
+   ]
+  },
+  {
+   "text": "Among postsurgical era patients, the long-term survival has not significantly changed between older and contemporary cohorts, despite advances in management techniques and medical management.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "But, among the postsurgical era patients, the long-term survival has not significantly changed between older and contemporary cohort."
+    },
+    {
+     "src": "S9",
+     "quote": "Despite advances in management techniques and medical management the long-term survival has not significantly changed."
+    }
+   ]
+  },
+  {
+   "text": "The underlying mechanisms driving the elevated cardiovascular risk in children with chronic conditions remain poorly understood. At present, no effective interventions specifically target its root causes.",
+   "evidence": [
+    {
+     "src": "S26",
+     "quote": "Although experts recognize this elevated risk and recommend close monitoring and early intervention, the underlying mechanisms driving this phenomenon remain poorly understood. At present, no effective interventions specifically target its root causes."
+    }
+   ]
+  }
+ ]
+}

@@ -229,7 +229,7 @@
  ],
  "ages": [
   {
-   "text": "Infancy: Feeding difficulties are frequent.",
+   "text": "Feeding difficulties are frequent.",
    "evidence": [
     {
      "src": "S1",
@@ -272,7 +272,7 @@
  ],
  "body": [
   {
-   "text": "Brain and nerves: Progressive microcephaly, cerebral calcification, and progressive gait ataxia are common.",
+   "text": "Progressive microcephaly, cerebral calcification, and progressive gait ataxia are common.",
    "evidence": [
     {
      "src": "S1",
@@ -291,7 +291,7 @@
    "name": "Brain and nerves"
   },
   {
-   "text": "Ears: Progressive sensorineural hearing impairment is very frequent. High-frequency sensorineural hearing impairment is frequent.",
+   "text": "Progressive sensorineural hearing impairment is very frequent. High-frequency sensorineural hearing impairment is frequent.",
    "evidence": [
     {
      "src": "S1",
@@ -306,7 +306,7 @@
    "name": "Ears"
   },
   {
-   "text": "Skin: Cutaneous photosensitivity is a frequent feature, meaning the skin is very sensitive to sunlight.",
+   "text": "Cutaneous photosensitivity is a frequent feature, meaning the skin is very sensitive to sunlight.",
    "evidence": [
     {
      "src": "S1",
@@ -317,7 +317,7 @@
    "name": "Skin"
   },
   {
-   "text": "Bones and muscles: Severe short stature, cachexia, and contractures of the large joints are common.",
+   "text": "Severe short stature, cachexia, and contractures of the large joints are common.",
    "evidence": [
     {
      "src": "S1",
@@ -336,7 +336,7 @@
    "name": "Bones and muscles"
   },
   {
-   "text": "Mouth and teeth: Dental caries (tooth decay) and enamel hypoplasia (underdeveloped tooth enamel) are frequent findings.",
+   "text": "Dental caries (tooth decay) and enamel hypoplasia (underdeveloped tooth enamel) are frequent findings.",
    "evidence": [
     {
      "src": "S3",
@@ -389,7 +389,7 @@
  ],
  "alike": [
   {
-   "text": "Xeroderma pigmentosum (XP): The clinical features of XP-CS are very similar to those of CS without XP, with the exception of skin cancers in XP-CS. Patients with XP/CS manifest, in addition to CS features, the classical XP characteristics (skin pigmentation and extremely high skin cancer predisposition).",
+   "text": "The clinical features of XP-CS are very similar to those of CS without XP, with the exception of skin cancers in XP-CS. Patients with XP/CS manifest, in addition to CS features, the classical XP characteristics (skin pigmentation and extremely high skin cancer predisposition).",
    "evidence": [
     {
      "src": "S7",
@@ -403,7 +403,7 @@
    "name": "Xeroderma pigmentosum (XP)"
   },
   {
-   "text": "Other progeroid syndromes: Cockayne syndrome has been considered a progeria, and many of the clinical features resemble accelerated aging.",
+   "text": "Cockayne syndrome has been considered a progeria, and many of the clinical features resemble accelerated aging.",
    "evidence": [
     {
      "src": "S6",
@@ -417,7 +417,7 @@
  "family": [],
  "living": [
   {
-   "text": "School and work: Global developmental delay and cognitive impairment are frequent in Cockayne syndrome.",
+   "text": "Global developmental delay and cognitive impairment are frequent in Cockayne syndrome.",
    "evidence": [
     {
      "src": "S1",
@@ -431,7 +431,7 @@
    "title": "School and work"
   },
   {
-   "text": "Movement: In one case, at the six-month follow-up after surgery, the patient was able to stand with support and remained engaged in structured physiotherapy.",
+   "text": "In one case, at the six-month follow-up after surgery, the patient was able to stand with support and remained engaged in structured physiotherapy.",
    "evidence": [
     {
      "src": "S4",

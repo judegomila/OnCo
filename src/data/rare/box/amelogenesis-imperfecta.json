@@ -294,7 +294,7 @@
  ],
  "body": [
   {
-   "text": "Teeth: The primary manifestation of AI is in the teeth, where the enamel is defective, affecting both primary and permanent teeth.",
+   "text": "The primary manifestation of AI is in the teeth, where the enamel is defective, affecting both primary and permanent teeth.",
    "evidence": [
     {
      "src": "S10",
@@ -305,7 +305,7 @@
    "name": "Enamel Defects"
   },
   {
-   "text": "Jaws and Bite: AI can be associated with anterior open-bite malocclusion, which is more common in people with AI than in the general population.",
+   "text": "AI can be associated with anterior open-bite malocclusion, which is more common in people with AI than in the general population.",
    "evidence": [
     {
      "src": "S8",
@@ -316,7 +316,7 @@
    "name": "Malocclusion"
   },
   {
-   "text": "Gums: The condition can lead to plaque accumulation.",
+   "text": "The condition can lead to plaque accumulation.",
    "evidence": [
     {
      "src": "S6",
@@ -379,7 +379,7 @@
  ],
  "alike": [
   {
-   "text": "Fluorosis: Dental fluorosis is a more common enamel defect that must be distinguished from AI.",
+   "text": "Dental fluorosis is a more common enamel defect that must be distinguished from AI.",
    "evidence": [
     {
      "src": "S10",
@@ -401,7 +401,7 @@
  ],
  "treatments": [
   {
-   "text": "Direct composite restorations: These are often recommended for children and adolescents with AI, as they can be easily adjusted according to the dento-alveolar development and are minimally invasive.",
+   "text": "These are often recommended for children and adolescents with AI, as they can be easily adjusted according to the dento-alveolar development and are minimally invasive.",
    "evidence": [
     {
      "src": "S8",
@@ -414,7 +414,7 @@
    "standing": "In use"
   },
   {
-   "text": "Indirect restorations (crowns): Indirect restorations are a more preferable solution for adults. Recent evidence shows high success rates and long-term survival of ceramic crowns in young patients.",
+   "text": "Indirect restorations are a more preferable solution for adults. Recent evidence shows high success rates and long-term survival of ceramic crowns in young patients.",
    "evidence": [
     {
      "src": "S8",
@@ -431,7 +431,7 @@
    "standing": "In use"
   },
   {
-   "text": "Stainless steel crowns: These are commonly used in primary dentition.",
+   "text": "These are commonly used in primary dentition.",
    "evidence": [
     {
      "src": "S6",
@@ -478,7 +478,7 @@
  ],
  "living": [
   {
-   "text": "School and social life: AI can affect a child's social interactions due to the appearance of the teeth.",
+   "text": "AI can affect a child's social interactions due to the appearance of the teeth.",
    "evidence": [
     {
      "src": "S6",
@@ -488,7 +488,7 @@
    "title": "School and Social Life"
   },
   {
-   "text": "Diet and eating: The defective enamel can make eating difficult.",
+   "text": "The defective enamel can make eating difficult.",
    "evidence": [
     {
      "src": "S10",
@@ -498,7 +498,7 @@
    "title": "Diet and Eating"
   },
   {
-   "text": "Oral hygiene: Electric toothbrushes may be recommended for better plaque removal.",
+   "text": "Electric toothbrushes may be recommended for better plaque removal.",
    "evidence": [
     {
      "src": "S6",

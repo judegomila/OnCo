@@ -152,7 +152,7 @@
  ],
  "body": [
   {
-   "text": "Lungs: The main part of the body affected. The air sacs fill with fluid.",
+   "text": "The main part of the body affected. The air sacs fill with fluid.",
    "evidence": [
     {
      "src": "S4",
@@ -163,7 +163,7 @@
    "name": "Lungs"
   },
   {
-   "text": "Blood vessels: The lining of the blood vessels in the lungs can be damaged, causing them to leak.",
+   "text": "The lining of the blood vessels in the lungs can be damaged, causing them to leak.",
    "evidence": [
     {
      "src": "S4",
@@ -197,7 +197,7 @@
  ],
  "alike": [
   {
-   "text": "Heart failure: The key difference is that in ARDS, the fluid is not caused by a cardiogenic cause.",
+   "text": "The key difference is that in ARDS, the fluid is not caused by a cardiogenic cause.",
    "evidence": [
     {
      "src": "S4",

@@ -20,7 +20,7 @@ import { house } from "./house";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { z } from "zod";
-import { check, tooShort, norm } from "./check";
+import { check, tooShort, norm, unnamed } from "./check";
 import { gather } from "./gather";
 
 const E = z.array(z.object({ src: z.string(), quote: z.string() }));
@@ -108,7 +108,7 @@ The parts, each as long as the sources support and no longer:
 - checks: recommended check-ups. "repeat" is how often, exactly as recommended. Only from a guideline or consensus.
 - diagnosis: how it is found, including what can be missed.
 - alike: conditions it can be mistaken for, and how to tell.
-- treatments: every medicine with an FDA label among the sources must be here, then other medicines, procedures, therapies and trials. "use" is what for, "text" what it has been shown to do, "watch" the main risk or limit, or an empty string if no source gives one. "standing" is "Approved" only where a quoted passage says a regulator approved it, or is an FDA label for it, for this disease; a procedure, machine or supportive care in ordinary practice is "In use", something only studied is "In trials", something given up or shown not to work is "Stopped".
+- treatments: every medicine with an FDA label among the sources must be here, then other medicines, procedures, therapies and trials. "use" is what for, "text" what it has been shown to do, "watch" the main risk or limit, or an empty string if no source gives one. Give no doses. Call a result from one small or pilot study just that, never an established effect. "standing" is "Approved" only where a quoted passage says a regulator approved it, or is an FDA label for it, for this disease; a procedure, machine or supportive care in ordinary practice is "In use", something only studied is "In trials", something given up or shown not to work is "Stopped".
 - family: inheritance and family questions.
 - living: school, work, pregnancy, mental health, movement, getting older.
 - differ: real disagreements between sources, one claim for each side.
@@ -202,7 +202,7 @@ async function main() {
       unheaded(c);
       const long = c.evidence.filter((e) => !tooShort(e, pack));
       if (long.length) c.evidence = long;
-      const v = check({ text: said(c), evidence: c.evidence }, pack);
+      const v = check({ text: unnamed(said(c), pack), evidence: c.evidence }, pack);
       if (!v.ok) out.set(c, `check: ${v.why}`);
       // Metronidazole, which people with Cockayne syndrome must never be given, was listed among its treatments as
       // "Approved", with the warning beside it (19 December 2026). A medicine to avoid is a warning, not a treatment.
@@ -212,6 +212,8 @@ async function main() {
       // "Baby is struggling to feed: Feeding difficulties" was called urgent on the strength of how common it is.
       else if ((draft.urgent as Row[]).includes(c) && (c.text.split(/\s+/).length < 5 || c.evidence.every((e) => pack.sources.find((x) => x.id === e.src)?.kind === "orphanet")))
         out.set(c, 'check: "text" must say in a sentence why this is dangerous, from a passage that says so. How common a sign is does not make it urgent. If no passage does, drop it');
+      // Five steroids for dermatitis herpetiformis each carried their label's whole list of skin diseases.
+      else if ((draft.treatments as Row[]).includes(c) && /indicated (in|for) the following/i.test(c.text)) out.set(c, 'check: do not copy the label\'s list. Say in one sentence that it is approved for this disease, naming no other disease');
       // The writer is told to leave these out; a program makes sure.
       else if (!(draft.treatments as Row[]).includes(c) && LIFESPAN.test(said(c))) out.set(c, "check: leave out how long people live and how many die. Say the rest without it, or drop it");
       // Four treatments for alpha-1-antitrypsin deficiency had only their own name as what they were shown to do.
@@ -298,6 +300,10 @@ async function main() {
     return !cited.has(s.id) && !named.includes(full) && !(word.length >= 5 && new RegExp(`\\b${word.replace(/[^a-z0-9]/g, "")}\\b`).test(named));
   });
   if (lost.length) throw new Error(`an approved medicine is missing from the treatments (${lost.map((s) => s.label).join(", ")}). Nothing was written; see ${join(dir, "dropped.json")}`);
+
+  // Congenital hydrocephalus came out with no summary and no treatment, a page of open questions (19 December 2026).
+  const lived = claims.length - bad.size;
+  if (draft.summary.every((c) => bad.has(c)) || lived * 3 < claims.length) throw new Error(`too little survived the checks to make a page: ${lived} of ${claims.length} claims`);
 
   const kept = Object.fromEntries(Object.entries(draft).map(([k, v]) => [k, isRows(k, v) ? v.filter((x) => !bad.has(x)) : v])) as Draft;
   kept.differ = draft.differ.filter((d) => !bad.has(d.a) && !bad.has(d.b));

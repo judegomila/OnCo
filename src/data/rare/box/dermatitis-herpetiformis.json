@@ -1,0 +1,722 @@
+{
+ "orpha": "1656",
+ "slug": "dermatitis-herpetiformis",
+ "name": "Dermatitis herpetiformis",
+ "synonyms": [
+  "Duhring-Brocq disease"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:1656",
+   "url": "https://www.orpha.net/en/disease/detail/1656",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Caproni 2009: Guidelines for the diagnosis and treatment of dermatitis herpetiformis",
+   "url": "https://doi.org/10.1111/j.1468-3083.2009.03188.x",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Reunala 2021: Dermatitis Herpetiformis: An Update on Diagnosis and Management",
+   "url": "https://doi.org/10.1007/s40257-020-00584-2",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Zingone 2022: Guidelines of the Italian societies of gastroenterology on the diagnosis and management of coeliac disease and dermatitis herpetiformis",
+   "url": "https://doi.org/10.1016/j.dld.2022.06.023",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Görög 2021: S2k guidelines (consensus statement) for diagnosis and therapy of dermatitis herpetiformis initiated by the European Academy of Dermatology and Venereology (EADV)",
+   "url": "https://doi.org/10.1111/jdv.17183",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Nguyen 2021: Dermatitis Herpetiformis: An Update on Diagnosis, Disease Monitoring, and Management",
+   "url": "https://doi.org/10.3390/medicina57080843",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Collin 2017: Dermatitis herpetiformis: a cutaneous manifestation of coeliac disease",
+   "url": "https://doi.org/10.1080/07853890.2016.1222450",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Antiga 2019: Dermatitis Herpetiformis: Novel Perspectives",
+   "url": "https://doi.org/10.3389/fimmu.2019.01290",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Rybak-d'Obyrn 2022: Etiopathogenesis of dermatitis herpetiformis",
+   "url": "https://doi.org/10.5114/ada.2020.101637",
+   "kind": "review"
+  },
+  "S23": {
+   "label": "Paek 2011: Remission in dermatitis herpetiformis: a cohort study",
+   "url": "https://doi.org/10.1001/archdermatol.2010.336",
+   "kind": "study"
+  },
+  "S30": {
+   "label": "FDA label: Prednisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0016c77a-64fa-45a1-8721-4fd3a826a885",
+   "kind": "label"
+  },
+  "S31": {
+   "label": "FDA label: Medrol",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+   "kind": "label"
+  },
+  "S32": {
+   "label": "FDA label: Hydrocortisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+   "kind": "label"
+  },
+  "S33": {
+   "label": "FDA label: Calcium",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00df7969-0b24-4e90-9e0a-7623ca32aaa1",
+   "kind": "label"
+  },
+  "S34": {
+   "label": "FDA label: ZEMA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+   "kind": "label"
+  },
+  "S35": {
+   "label": "FDA label: Betaloan SUIK",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=016a47f2-8524-4178-e063-6294a90ab36e",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Dermatitis herpetiformis is a rare, chronic autoimmune skin condition that causes an intensely itchy, blistering rash, usually on the elbows, knees, and buttocks. It is the skin form of coeliac disease, meaning it is triggered by gluten in people with a genetic predisposition.",
+  "evidence": [
+   {
+    "src": "S3",
+    "quote": "Dermatitis herpetiformis (DH), presenting with an intense itch and blistering symmetrical rash, typically on the elbows, knees, and buttocks, is a cutaneous manifestation of celiac disease."
+   },
+   {
+    "src": "S5",
+    "quote": "Coeliac disease and dermatitis herpetiformis are immune-mediated diseases triggered by the consumption of gluten in genetically predisposed individuals."
+   },
+   {
+    "src": "S6",
+    "quote": "Dermatitis herpetiformis (DH) is a chronic, pruritic, gluten-induced skin disorder characterized by subepidermal granular IgA deposition and a variable degree of enteropathy identical to that seen in coeliac disease."
+   },
+   {
+    "src": "S7",
+    "quote": "Dermatitis herpetiformis (DH), Duhring disease, is caused by gluten sensitivity and affects 11.2 to 75.3 per 100,000 people in the United States and Europe with an incidence of 0.4 to 3.5 per 100,000 people per year."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Dermatitis herpetiformis (DH) is a chronic, pruritic, gluten-induced skin disorder characterized by subepidermal granular immunoglobulin A (IgA) deposition and a variable degree of enteropathy identical to that seen in coeliac disease. It is considered a common extraintestinal manifestation of coeliac disease, though it is rare, with a prevalence of 11.2 to 75.3 per 100,000 in the United States and Europe.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Dermatitis herpetiformis (DH) is a chronic, pruritic, gluten-induced skin disorder characterized by subepidermal granular IgA deposition and a variable degree of enteropathy identical to that seen in coeliac disease."
+    },
+    {
+     "src": "S7",
+     "quote": "Dermatitis herpetiformis (DH), Duhring disease, is caused by gluten sensitivity and affects 11.2 to 75.3 per 100,000 people in the United States and Europe with an incidence of 0.4 to 3.5 per 100,000 people per year."
+    },
+    {
+     "src": "S3",
+     "quote": "DH is now known to be a common extraintestinal manifestation of celiac disease occurring in up to 10% of the celiac disease patient series in Europe and North America."
+    }
+   ]
+  },
+  {
+   "text": "The clinical picture consists of an itchy, polymorphic rash consisting of small blisters, papules, and erythema, typically on the elbows, extensor surfaces of the forearms, knees, and buttocks. Intense itching is a constant finding in half of the patients and correlates with sleep disturbances. The diagnosis is confirmed by showing granular IgA deposits in the papillary dermis on direct immunofluorescence examination of perilesional skin.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The clinical picture of DH consists of an itchy rash occurring in the favored sites of the elbows, the extensor surfaces of the forearms, the knees, and the buttocks, including the sacral area (Fig. ). The rash is polymorphic, consisting of small blisters, papules, and erythema; however, because of the intense itch and associated scratching, erosions, crusts, and postinflammatory hyperpigmentation often dominate the clinical picture."
+    },
+    {
+     "src": "S3",
+     "quote": "The itch in DH is very prominent; in half of the patients, it is a constant finding and correlates with common sleep disturbances."
+    },
+    {
+     "src": "S3",
+     "quote": "The diagnosis of DH relies on the detection of granular IgA deposits in the dermal papillae in skin biopsy taken from perilesional skin."
+    },
+    {
+     "src": "S3",
+     "quote": "DH diagnosis is confirmed by showing granular immunoglobulin A deposits in the papillary dermis."
+    },
+    {
+     "src": "S3",
+     "quote": "Diagnosis is confirmed by showing granular immunoglobulin A deposits in papillary dermis on immunofluorescence examination."
+    }
+   ]
+  },
+  {
+   "text": "A strict lifelong gluten-free diet (GFD) is the basic treatment for all patients with dermatitis herpetiformis (DH). It slowly heals the rash and itching. Most patients need additional dapsone at onset to rapidly control the rash and itching, which can be stopped after a mean of 2 years. Adherence to a GFD offers an excellent long-term prognosis, with a normal quality of life.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "A strict lifelong GFD is the basic treatment for DH, and it should be initiated by all patients after the diagnosis is confirmed."
+    },
+    {
+     "src": "S3",
+     "quote": "Adherence to a strict GFD in DH slowly heals the rash and itching."
+    },
+    {
+     "src": "S3",
+     "quote": "At onset, most patients need additional dapsone to rapidly control the rash and itching. Dapsone can be stopped after a mean of 2 years, and a strict lifelong GFD alone is required."
+    },
+    {
+     "src": "S3",
+     "quote": "Dietary adherence offers an excellent long-term prognosis for patients with DH, with a normal quality of life and all-cause mortality."
+    }
+   ]
+  },
+  {
+   "text": "Dermatitis herpetiformis (DH) is associated with other autoimmune diseases, including type 1 diabetes mellitus and autoimmune thyroid diseases. Lymphoma is the most severe complication, with an increased risk of six to tenfold, but this risk is evident only during the first 5 years after DH diagnosis and GFD adherence.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Type 1 diabetes mellitus was found in 2.3% of the 1104 Finnish patients with DH, mostly appearing in childhood or adolescence before the onset of DH; treatment with a combined diabetic diet and GFD was largely successful."
+    },
+    {
+     "src": "S3",
+     "quote": "Autoimmune thyroid diseases usually appear in older age groups, are more frequent in females, and have been reported in 4.3% of patients with DH."
+    },
+    {
+     "src": "S3",
+     "quote": "Lymphoma is the most severe and well-documented complication in celiac disease and DH. The risk in DH is increased six to tenfold. Fortunately, the lymphoma risk is evident only during the first 5 years after DH diagnosis and GFD adherence."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence in Europe and the US",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Dermatitis herpetiformis (DH), Duhring disease, is caused by gluten sensitivity and affects 11.2 to 75.3 per 100,000 people in the United States and Europe with an incidence of 0.4 to 3.5 per 100,000 people per year."
+    }
+   ],
+   "value": "11.2-75.3 per 100,000"
+  },
+  {
+   "text": "Mean age at diagnosis",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The mean age at diagnosis of DH has been 40–50 years in larger patient series, with males being somewhat older than females (Table )."
+    }
+   ],
+   "value": "40-50 years"
+  },
+  {
+   "text": "Proportion of patients with small bowel villous atrophy",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Though overt gastrointestinal symptoms are rare, three-fourths of patients with DH have villous atrophy in the small bowel, and the rest have celiac-type inflammatory changes."
+    }
+   ],
+   "value": "three-fourths"
+  },
+  {
+   "text": "Risk of lymphoma",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Lymphoma is the most severe and well-documented complication in celiac disease and DH. The risk in DH is increased six to tenfold."
+    }
+   ],
+   "value": "six to tenfold"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Genetic predisposition: Almost every patient with DH has the alleles contributing to the HLA-DQ2 or HLA-DQ8 haplotype.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "In the 1990s, genetic studies confirmed that virtually every patient with DH and celiac disease had the alleles contributing to the HLA-DQ2 or HLA-DQ8 haplotype, and even monozygotic twin pairs affected by both phenotypes were found."
+    }
+   ]
+  },
+  {
+   "text": "Gluten exposure: Consumption of gluten in genetically predisposed individuals triggers an immune-mediated disease.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Coeliac disease and dermatitis herpetiformis are immune-mediated diseases triggered by the consumption of gluten in genetically predisposed individuals."
+    }
+   ]
+  },
+  {
+   "text": "Exposure to gluten is the starting point of an inflammatory cascade leading to the formation of circulating IgA antibodies against tissue transglutaminase and skin immune IgA deposition followed by skin lesions.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Exposure to gluten is the starting point of an inflammatory cascade leading to the formation of circulating IgA antibodies against tissue transglutaminase and skin immune IgA deposition followed by skin lesions."
+    }
+   ]
+  },
+  {
+   "text": "Immune complex deposition: IgA-TG3 immune complexes deposit in the dermal deposits of the skin.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Importantly, the TG3 enzyme coexists with IgA autoantibodies in the dermal deposits, forming tightly bound immune complexes."
+    }
+   ]
+  },
+  {
+   "text": "Skin lesions: Neutrophils, which probably bind to IgA aggregates through the Fc IgA receptor, release proteases, which finally induce the cleavage of the dermal-epidermal junction.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Herein neutrophils, which probably bind to IgA aggregates through the Fc IgA receptor, release proteases, which finally induce the cleavage of the dermal-epidermal junction (6)."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "DH seems to be rare in childhood, occurring in only 4% in the Finnish series but at a higher percentage in an Italian series.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "DH seems to be rare in childhood, occurring in only 4% in the Finnish series but at a higher percentage in an Italian series."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "DH affects mostly adults, with a mean age at onset of about 50 years. A significant increase in the mean age at diagnosis was reported in a large cohort of patients with DH collected from 1970 onwards in Finland.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "DH affects mostly adults and slightly more males than females. The mean age at onset is about 50 years."
+    },
+    {
+     "src": "S3",
+     "quote": "Interestingly, a significant increase in the mean age at diagnosis was reported in a large cohort of patients with DH collected from 1970 onwards in Finland. The increase was from 35 to 51 years in men and from 36 to 46 years in women."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "Presents with an intense itch and blistering symmetrical rash, typically on the elbows, knees, and buttocks. The rash is polymorphic, consisting of small blisters, papules, and erythema.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Dermatitis herpetiformis (DH), presenting with an intense itch and blistering symmetrical rash, typically on the elbows, knees, and buttocks, is a cutaneous manifestation of celiac disease."
+    },
+    {
+     "src": "S3",
+     "quote": "The rash is polymorphic, consisting of small blisters, papules, and erythema; however, because of the intense itch and associated scratching, erosions, crusts, and postinflammatory hyperpigmentation often dominate the clinical picture."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin"
+  },
+  {
+   "text": "Three-fourths of patients have villous atrophy in the small bowel, and the rest have celiac-type inflammatory changes. Overt gastrointestinal symptoms are rare.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Though overt gastrointestinal symptoms are rare, three-fourths of patients with DH have villous atrophy in the small bowel, and the rest have celiac-type inflammatory changes."
+    }
+   ],
+   "part": "Small bowel",
+   "name": "Small bowel"
+  },
+  {
+   "text": "Microcytic anemia is very frequent (99-80%).",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Microcytic anemia: Very frequent (99-80%)."
+    }
+   ],
+   "part": "Blood",
+   "name": "Blood"
+  },
+  {
+   "text": "Abnormality of the thyroid gland is occasional (29-5%). Autoimmune thyroid diseases are more frequent in females and have been reported in 4.3% of patients with DH.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormality of the thyroid gland: Occasional (29-5%)."
+    },
+    {
+     "src": "S3",
+     "quote": "Autoimmune thyroid diseases usually appear in older age groups, are more frequent in females, and have been reported in 4.3% of patients with DH."
+    }
+   ],
+   "part": "Thyroid",
+   "name": "Thyroid"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Clinical and laboratory monitoring, including complete blood cell count and liver and renal function tests, are necessary both at baseline and during follow-up of dapsone treatment.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Clinical and laboratory monitoring, including complete blood cell count and liver and renal function tests, are necessary both at baseline and during follow-up of dapsone treatment; these are best performed by a dermatologist."
+    }
+   ],
+   "organ": "Blood, liver, kidneys",
+   "test": "Complete blood cell count, liver and renal function tests",
+   "who": "Patients on dapsone",
+   "start": "Baseline",
+   "repeat": "During follow-up"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The diagnosis of DH is established clinically, histologically, immunopathologically and serologically. The diagnosis is confirmed by showing granular immunoglobulin A deposits in the papillary dermis on direct immunofluorescence examination of perilesional skin.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The diagnosis of dermatitis herpetiformis is established clinically, histologically, immunopathologically and serologically."
+    },
+    {
+     "src": "S3",
+     "quote": "The diagnosis of DH relies on the detection of granular IgA deposits in the dermal papillae in skin biopsy taken from perilesional skin."
+    },
+    {
+     "src": "S3",
+     "quote": "DH diagnosis is confirmed by showing granular immunoglobulin A deposits in the papillary dermis."
+    },
+    {
+     "src": "S3",
+     "quote": "Diagnosis is confirmed by showing granular immunoglobulin A deposits in papillary dermis on immunofluorescence examination."
+    }
+   ]
+  },
+  {
+   "text": "Skin biopsy should be taken from normal-appearing skin adjacent to the rash, i.e., perilesional skin, because IgA deposits occur in greater amounts near the active lesions. False-negative immunofluorescence results occur in about 5% of patients and are particularly possible if the biopsy is taken from blisters or inflamed skin.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Skin biopsy should be taken from normal-appearing skin adjacent to the rash, i.e., perilesional skin, because IgA deposits occur in greater amounts near the active lesions. False-negative immunofluorescence results occur in about 5% of patients and are particularly possible if the biopsy is taken from blisters or inflamed skin."
+    }
+   ]
+  },
+  {
+   "text": "Circulating IgA-class antibodies against TG2, the autoantigen of celiac disease, are also frequent in untreated patients with DH. These tests mainly detect patients with villous atrophy. IgA-class antibodies against TG3, the autoantigen of DH, exist in the serum of the majority of patients with DH.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Circulating IgA-class antibodies against TG2, the autoantigen of celiac disease, are also frequent in untreated patients with DH (Table ). At present, commercial enzyme-linked immunosorbent assay (ELISA)-based TG2-antibody tests are widely used in the screening of celiac disease. In DH, these tests mainly detect patients with villous atrophy."
+    },
+    {
+     "src": "S3",
+     "quote": "IgA-class antibodies against TG3, the autoantigen of DH, exist in the serum of the majority of patients with DH and in a smaller percentage of those with celiac disease (Table )."
+    }
+   ]
+  },
+  {
+   "text": "The mean delay in diagnosis of DH has been reported to be as long as 3.2 years. In recent studies from Finland, one-third of patients with DH had delays of at least 2 years, and the female sex was significantly associated with a delayed diagnosis.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The mean delay in diagnosis of DH has been reported to be as long as 3.2 years. In recent studies from Finland, one-third of patients with DH or celiac disease had delays of at least 2 and 10 years, respectively, and the female sex was significantly associated with a delayed diagnosis in both studies (Table )."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Linear IgA disease and sometimes bullous pemphigoid may clinically resemble DH, but immunofluorescence examination easily differentiates these disorders.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Linear IgA disease and sometimes bullous pemphigoid may clinically resemble DH, but immunofluorescence examination easily differentiates these disorders."
+    }
+   ],
+   "name": "Linear IgA disease, bullous pemphigoid"
+  },
+  {
+   "text": "Other itchy skin diseases, such as scabies, atopic and nummular dermatitis, lichen planus, and urticaria may also resemble DH, but the most obvious difference is the symmetrical distribution of the rash on the favored sites in DH.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Other itchy skin diseases, such as scabies, atopic and nummular dermatitis, lichen planus, and urticaria may also resemble DH, but the most obvious difference is the symmetrical distribution of the rash on the favored sites in DH."
+    }
+   ],
+   "name": "Scabies, atopic and nummular dermatitis, lichen planus, urticaria"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "A strict lifelong gluten-free diet (GFD) is the basic treatment for DH, and it should be initiated by all patients after the diagnosis is confirmed. Adherence to a strict GFD in DH slowly heals the rash and itching. It may be several weeks to a few months before the symptoms start to alleviate, and total clearance is achieved after a mean of 2 years.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "A strict lifelong GFD is the basic treatment for DH, and it should be initiated by all patients after the diagnosis is confirmed."
+    },
+    {
+     "src": "S3",
+     "quote": "Adherence to a strict GFD in DH slowly heals the rash and itching. It may be several weeks to a few months before the symptoms start to alleviate, and total clearance is achieved after a mean of 2 years (Table )."
+    }
+   ],
+   "name": "Gluten-free diet (GFD)",
+   "use": "Basic treatment for all patients with DH",
+   "watch": "Requires strict lifelong adherence; may take several weeks to a few months for symptoms to alleviate.",
+   "standing": "In use"
+  },
+  {
+   "text": "The majority of patients with DH, especially those with the widespread rash and intense itch, need additional dapsone treatment when starting the GFD. Dapsone is a sulfone drug with potent anti-inflammatory properties. It relieves the itch and the rash in DH within a few days but has no effect on the enteropathy or IgA deposits in the skin.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The majority of patients with DH, especially those with the widespread rash and intense itch, need additional dapsone treatment when starting the GFD. Dapsone is a sulfone drug with potent anti-inflammatory properties. It relieves the itch and the rash in DH within a few days but has no effect on the enteropathy or IgA deposits in the skin. The starting dose in adults is 25–50 mg/day, which is usually enough to control the itch and development of new lesions; if necessary, the dose can gradually be increased up to 100 mg/day. In children, the recommended starting dose of dapsone is 0.5 mg/kg/day."
+    },
+    {
+     "src": "S3",
+     "quote": "Dapsone is usually well-tolerated at recommended doses. However, hematological side effects may sometimes occur, the most common being dose-dependent hemolysis and methemoglobinemia. Patients with glucose-6-phosphate dehydrogenase deficiency are more prone to these side effects. Other possible side effects that usually appear within the first 3 months of treatment include headache, dizziness, nausea, elevated transaminases, and even agranulocytosis. Rarely, peripheral neuropathy with primarily motor function loss may develop in patients with DH continuously receiving a daily dose of dapsone ≥100 mg."
+    }
+   ],
+   "name": "Dapsone",
+   "use": "To rapidly control the rash and itching at onset",
+   "watch": "Hematological side effects may sometimes occur, the most common being dose-dependent hemolysis and methemoglobinemia. Patients with glucose-6-phosphate dehydrogenase deficiency are more prone to these side effects. Other possible side effects include headache, dizziness, nausea, elevated transaminases, and even agranulocytosis. Rarely, peripheral neuropathy with primarily motor function loss may develop in patients with DH who keep taking higher doses.",
+   "standing": "In use"
+  },
+  {
+   "text": "When dapsone is causing major side effects or is otherwise contraindicated, sulfasalazine or rituximab can help. Topical dapsone 5% gel, available in the USA and Canada, is free from systemic side effects and seems moderately efficient in the treatment of localized DH lesions on the face and chest.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "When dapsone is causing major side effects or is otherwise contraindicated, sulfasalazine or rituximab can help. Topical dapsone 5% gel, available in the USA and Canada, is free from systemic side effects and seems moderately efficient in the treatment of localized DH lesions on the face and chest."
+    }
+   ],
+   "name": "Sulfasalazine, rituximab, topical dapsone 5% gel",
+   "use": "Alternatives when dapsone is not tolerated or for localized lesions",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A steroid whose FDA label lists bullous dermatitis herpetiformis among the skin diseases it is for.",
+   "evidence": [
+    {
+     "src": "S30",
+     "quote": "Dermatologic Diseases Pemphigus; bullous dermatitis herpetiformis; severe erythema multiforme (Stevens-Johnson syndrome); exfoliative dermatitis; mycosis fungoides; severe psoriasis; severe seborrheic dermatitis."
+    }
+   ],
+   "name": "Prednisone",
+   "use": "Dermatitis herpetiformis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "A steroid whose FDA label lists bullous dermatitis herpetiformis among the skin diseases it is for.",
+   "evidence": [
+    {
+     "src": "S31",
+     "quote": "Dermatologic Diseases Bullous dermatitis herpetiformis Severe erythema multiforme (Stevens-Johnson syndrome) Severe seborrheic dermatitis Exfoliative dermatitis Mycosis fungoides Pemphigus Severe psoriasis"
+    }
+   ],
+   "name": "Medrol (methylprednisolone)",
+   "use": "Dermatitis herpetiformis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "A steroid whose FDA label lists bullous dermatitis herpetiformis among the skin diseases it is for.",
+   "evidence": [
+    {
+     "src": "S32",
+     "quote": "Dermatologic Diseases Pemphigus Bullous dermatitis herpetiformis Severe erythema multiforme (Stevens-Johnson syndrome) Exfoliative dermatitis Mycosis fungoides Severe psoriasis Severe seborrheic dermatitis"
+    }
+   ],
+   "name": "Hydrocortisone",
+   "use": "Dermatitis herpetiformis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "The FDA label says calcium gluconate has also been employed to decrease capillary permeability in exudative dermatoses such as dermatitis herpetiformis and for pruritus of eruptions caused by certain drugs.",
+   "evidence": [
+    {
+     "src": "S33",
+     "quote": "Calcium gluconate has also been employed to decrease capillary permeability in allergic conditions, nonthrombocytopenic purpura and exudative dermatoses such as dermatitis herpetiformis and for pruritus of eruptions caused by certain drugs."
+    }
+   ],
+   "name": "Calcium gluconate",
+   "use": "Skin eruptions such as dermatitis herpetiformis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A steroid whose FDA label lists bullous dermatitis herpetiformis among the skin diseases it is for.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "Dermatologic diseases Bullous dermatitis herpetiformis, exfoliative erythroderma, mycosis fungoides, pemphigus, and severe erythema multiforme (Stevens-Johnson syndrome)."
+    }
+   ],
+   "name": "ZEMA (dexamethasone)",
+   "use": "Dermatitis herpetiformis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "A steroid whose FDA label lists bullous dermatitis herpetiformis among the skin diseases it is for.",
+   "evidence": [
+    {
+     "src": "S35",
+     "quote": "Dermatologic Diseases Bullous dermatitis herpetiformis, exfoliative erythroderma, mycosis fungoides, pemphigus, severe erythema multiforme (Stevens-Johnson syndrome)."
+    }
+   ],
+   "name": "Betamethasone",
+   "use": "Dermatitis herpetiformis",
+   "watch": "",
+   "standing": "Approved"
+  }
+ ],
+ "family": [
+  {
+   "text": "Celiac disease has a well-known tendency to run in families, and 7.5% of first-degree relatives are affected. A DH study performed in Finland showed that as many as 18% of the 281 patients had first-degree relatives who were affected, and the prevalence among relatives was 3.9% for celiac disease and 1.5% for DH. Familial DH cases have also been reported in the USA but rarely elsewhere. Dermatologists should be aware of this possibility and inquire and inform patients about this when DH is newly diagnosed.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Celiac disease has a well-known tendency to run in families, and 7.5% of first-degree relatives are affected. A DH study performed in Finland showed that as many as 18% of the 281 patients had first-degree relatives who were affected, and the prevalence among relatives was 3.9% for celiac disease and 1.5% for DH. Familial DH cases have also been reported in the USA but rarely elsewhere. Dermatologists should be aware of this possibility and inquire and inform patients about this when DH is newly diagnosed."
+    }
+   ],
+   "q": "Is there a family history of celiac disease or dermatitis herpetiformis?"
+  },
+  {
+   "text": "Of the first-degree relatives, 5% may be affected by either condition.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Of the first-degree relatives, 5% may be affected by either condition."
+    }
+   ],
+   "q": "Should first-degree relatives be screened for celiac disease or dermatitis herpetiformis?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Most patients with untreated DH experience intense itch and sleep disturbances and may also have gastrointestinal symptoms. As expected, an examination of 52 patients with untreated DH found a significantly reduced quality of life compared with the 64 healthy controls; however, quality of life returned to normal after 1 year when over 90% of the patients had undertaken a GFD.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Most patients with untreated DH experience intense itch and sleep disturbances and may also have gastrointestinal symptoms. As expected, an examination of 52 patients with untreated DH found a significantly reduced quality of life compared with the 64 healthy controls; however, quality of life returned to normal after 1 year when over 90% of the patients had undertaken a GFD."
+    }
+   ],
+   "title": "Quality of life"
+  },
+  {
+   "text": "We also studied quality of life in patients with DH undertaking a long-term GFD. Persistent gastrointestinal symptoms known to occur in treated celiac disease appeared to not affect these patients, and the quality of life paralleled that of controls. In addition, the consumption of oats within the GFD had no effect on quality of life.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "We also studied quality of life in patients with DH undertaking a long-term GFD. Persistent gastrointestinal symptoms known to occur in treated celiac disease appeared to not affect these patients, and the quality of life paralleled that of controls. In addition, the consumption of oats within the GFD had no effect on quality of life."
+    }
+   ],
+   "title": "Long-term quality of life"
+  },
+  {
+   "text": "Maintaining a strict GFD requires broad knowledge of all tolerable foods in the diet, so dietary guidance, preferably from a dietitian, should be offered to all patients newly diagnosed with DH. Moreover, education and support from celiac disease patient organizations are important factors in helping patients adhere to and manage the costs of a GFD.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Maintaining a strict GFD requires broad knowledge of all tolerable foods in the diet, so dietary guidance, preferably from a dietitian, should be offered to all patients newly diagnosed with DH. Moreover, education and support from celiac disease patient organizations are important factors in helping patients adhere to and manage the costs of a GFD."
+    }
+   ],
+   "title": "Dietary guidance and support"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is the gluten-free diet necessary for all patients with DH, or can it be stopped in remission?",
+   "a": {
+    "text": "A strict lifelong gluten-free diet (GFD) is the basic treatment for dermatitis herpetiformis (DH), and it should be initiated by all patients after the diagnosis is confirmed. Adherence to a strict GFD in DH slowly heals the rash and itching. It may be several weeks to a few months before the symptoms start to alleviate, and total clearance is achieved after a mean of 2 years.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "A strict lifelong GFD is the basic treatment for DH, and it should be initiated by all patients after the diagnosis is confirmed."
+     },
+     {
+      "src": "S3",
+      "quote": "Adherence to a strict GFD in DH slowly heals the rash and itching. It may be several weeks to a few months before the symptoms start to alleviate, and total clearance is achieved after a mean of 2 years (Table )."
+     }
+    ]
+   },
+   "b": {
+    "text": "In a study of 86 patients, dermatitis herpetiformis went into remission in 10 (12%).",
+    "evidence": [
+     {
+      "src": "S23",
+      "quote": "Among 86 patients, in 10 (12%) the disease underwent remission (95% confidence interval, 6%-20%)."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the likelihood that my child or I have celiac disease, and should we be tested for it?",
+    "How often will I need to have blood tests or skin biopsies to monitor my condition?",
+    "What are the signs of a flare-up, and what should I do if I experience one?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "How long will I need to take dapsone, and what are the signs of side effects I should watch for?",
+    "Can I eat oats as part of my gluten-free diet, and are there any specific brands I should look for?",
+    "What kind of support or resources are available to help me manage the costs and social aspects of a gluten-free diet?"
+   ]
+  },
+  {
+   "when": "Long-term management",
+   "qs": [
+    "What is the long-term risk of lymphoma or other complications, and how can I reduce my risk?",
+    "Should my first-degree relatives be screened for celiac disease or dermatitis herpetiformis?",
+    "How will this condition affect my quality of life, and what can I do to manage the itching and sleep disturbances?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "Why only some undiagnosed celiac individuals develop an itchy blistering rash with dermal IgA deposits, i.e., DH, remains unknown.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "However, why only some undiagnosed celiac individuals develop an itchy blistering rash with dermal IgA deposits, i.e., DH, remains unknown."
+    }
+   ]
+  },
+  {
+   "text": "Why IgA-TG3 aggregates are also deposited in sites never involved in blister formation, and why they disappear from the skin first after several years of a GFD but reappear rapidly after gluten challenge, remains unclear.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Why IgA-TG3 aggregates are also deposited in sites never involved in blister formation, and why they disappear from the skin first after several years of a GFD but reappear rapidly after gluten challenge, remains unclear."
+    }
+   ]
+  },
+  {
+   "text": "The exact specificity of TG3 antibody measurements for DH and celiac disease, as well as the most applicable reference values and test kits, are yet to be clarified. Consequently, TG3 antibody testing is not currently routinely applied.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "At present, the exact specificity of TG3 antibody measurements for DH and celiac disease, as well as the most applicable reference values and test kits, are yet to be clarified. Consequently, TG3 antibody testing is not currently routinely applied."
+    }
+   ]
+  }
+ ]
+}

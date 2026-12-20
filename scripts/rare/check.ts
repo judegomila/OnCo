@@ -28,6 +28,10 @@ export const tooShort = ({ src, quote }: Evidence, pack: Pack) =>
   quote.replace(/\p{Script=Han}/gu, " x ").trim().split(/\s+/).length < 4
   && !(pack.sources.find((x) => x.id === src)?.kind === "orphanet" && /^[A-Z][A-Za-z ]+: [^:]+\.$/.test(quote.trim()));
 
+/** The disease's own names taken out, so the 21 in "trisomy 21" is not read as a figure somebody has to quote. */
+export const unnamed = (text: string, pack: Pack) => [pack.name, ...pack.synonyms].filter((n) => /\d/.test(n) && n.length > 4)
+  .reduce((t, n) => t.replace(new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), "it"), text);
+
 export function check(c: Claim, pack: Pack): Verdict {
   if (!c.evidence.length) return { ok: false, why: "no quotation" };
   const have = new Set<string>();

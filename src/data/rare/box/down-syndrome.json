@@ -1,0 +1,539 @@
+{
+ "orpha": "870",
+ "slug": "down-syndrome",
+ "name": "Down syndrome",
+ "synonyms": [
+  "Trisomy 21"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:870",
+   "url": "https://www.orpha.net/en/disease/detail/870",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Tsou 2020: Medical Care of Adults With Down Syndrome: A Clinical Guideline",
+   "url": "https://doi.org/10.1001/jama.2020.17024",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Capone 2018: Co-occurring medical conditions in adults with Down syndrome: A systematic review toward the development of health care guidelines",
+   "url": "https://doi.org/10.1002/ajmg.a.38512",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Dimopoulos 2023: Cardiovascular Complications of Down Syndrome: Scoping Review and Expert Consensus",
+   "url": "https://doi.org/10.1161/circulationaha.122.059706",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Hendrix 2021: Opportunities, barriers, and recommendations in down syndrome research",
+   "url": "https://doi.org/10.3233/trd-200090",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Smith 2001: Health care management of adults with Down syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11578024/",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Mendonca 2010: Reduced exercise capacity in persons with Down syndrome: cause, effect, and management",
+   "url": "https://doi.org/10.2147/tcrm.s10235",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Antonarakis 2020: Down syndrome",
+   "url": "https://doi.org/10.1038/s41572-019-0143-7",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Fortea 2021: Alzheimer's disease associated with Down syndrome: a genetic form of dementia",
+   "url": "https://doi.org/10.1016/s1474-4422(21)00245-3",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Lott 2019: Dementia in Down syndrome: unique insights for Alzheimer disease research",
+   "url": "https://doi.org/10.1038/s41582-018-0132-6",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Herault 2017: Rodent models in Down syndrome research: impact and future opportunities",
+   "url": "https://doi.org/10.1242/dmm.029728",
+   "kind": "review"
+  },
+  "S24": {
+   "label": "De 2014: Epigallocatechin-3-gallate, a DYRK1A inhibitor, rescues cognitive deficits in Down syndrome mouse models and in humans",
+   "url": "https://doi.org/10.1002/mnfr.201300325",
+   "kind": "study"
+  },
+  "S31": {
+   "label": "Bloemers 2007: Down syndrome: a novel risk factor for respiratory syncytial virus bronchiolitis--a prospective birth-cohort study",
+   "url": "https://doi.org/10.1542/peds.2007-0788",
+   "kind": "study"
+  },
+  "S52": {
+   "label": "NCT06911944: Amyloid Lowering for Alzheimer's in Down's With Donanemab Investigation",
+   "url": "https://clinicaltrials.gov/study/NCT06911944",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Down syndrome is a chromosomal condition caused by an extra copy of chromosome 21. It affects the body in many ways, including learning difficulties, heart problems, and changes in appearance.",
+  "evidence": [
+   {
+    "src": "S10",
+    "quote": "Trisomy 21, the presence of a supernumerary chromosome 21, results in a collection of clinical features commonly known as Down syndrome (DS)."
+   },
+   {
+    "src": "S5",
+    "quote": "It is associated with intellectual disability, facial dysmorphism, short stature, and poor muscle tone or loose joints. There is also an increased risk of Alzheimer’s disease (AD), childhood leukemia, congenital heart disease, sleep dysfunction, metabolic disorders, autoimmune disorders such as thyroid disease, Type 1 diabetes, celiac disease, rheumatoid arthritis, and developmental disorders such as autism spectrum disorder (ASD)."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Down syndrome is caused by an extra copy of chromosome 21. It is associated with intellectual disability, facial features, and a range of medical conditions including congenital heart disease, thyroid disease, and Alzheimer's disease.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Trisomy 21, the presence of a supernumerary chromosome 21, results in a collection of clinical features commonly known as Down syndrome (DS)."
+    },
+    {
+     "src": "S5",
+     "quote": "It is associated with intellectual disability, facial dysmorphism, short stature, and poor muscle tone or loose joints. There is also an increased risk of Alzheimer’s disease (AD), childhood leukemia, congenital heart disease, sleep dysfunction, metabolic disorders, autoimmune disorders such as thyroid disease, Type 1 diabetes, celiac disease, rheumatoid arthritis, and developmental disorders such as autism spectrum disorder (ASD)."
+    }
+   ]
+  },
+  {
+   "text": "Congenital heart disease is present in up to 50% of people with Down syndrome. Atrioventricular septal defects and ventricular septal defects are the most common forms.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Congenital heart disease is the most common cardiovascular condition in this group, present in up to 50% of people with Down syndrome and contributing to poor outcomes."
+    },
+    {
+     "src": "S4",
+     "quote": "These initial Baltimore–Washington and New South Wales studies documented that atrioventricular septal defects (AVSDs) and ventricular septal defects (VSDs) formed 76% of the CHD seen in DS."
+    }
+   ]
+  },
+  {
+   "text": "Adults with Down syndrome are at very high risk of developing Alzheimer's disease. By age 40, virtually all adults with Down syndrome show the neuropathological hallmarks of Alzheimer's disease.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Adults with Down syndrome develop the neuropathological hallmarks of Alzheimer's disease and are at very high risk of developing early-onset dementia, which is now the leading cause of death in this population."
+    },
+    {
+     "src": "S12",
+     "quote": "Virtually all adults with Down syndrome (DS) show the neuropathological changes of Alzheimer disease (AD) by the age of 40 years."
+    }
+   ]
+  },
+  {
+   "text": "People with Down syndrome have a reduced exercise capacity, which results from an interaction between low peak oxygen uptake and poor exercise economy. Chronotropic incompetence (the heart not reaching its expected maximum rate during exercise) is the primary cause of low peak oxygen uptake. Structured exercise training can improve physical fitness.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Available data suggest that reduced exercise capacity in persons with DS results from an interaction between low peak oxygen uptake (VO(2peak)) and poor exercise economy. Of several possible explanations, chronotropic incompetence has been shown to be the primary cause of low VO(2peak) in DS."
+    },
+    {
+     "src": "S8",
+     "quote": "Existent data suggest that exercise training is beneficial for improving exercise capacity and physiological function in persons with DS."
+    }
+   ]
+  },
+  {
+   "text": "There are significant gaps in the evidence base for managing adults with Down syndrome. Clinical guidelines recommend screening for specific conditions, but the lack of high-quality evidence limits the strength of many recommendations.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The lack of high-quality evidence limits the strength of the recommendations and highlights the need for additional research."
+    },
+    {
+     "src": "S3",
+     "quote": "Minimal evidence demonstrates massive gaps in our clinical knowledge that compromises clinical decision-making and management of these medically complex individuals."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Prevalence at birth",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Worldwide: 6-9 / 10 000."
+    }
+   ],
+   "value": "6-9 per 10,000"
+  },
+  {
+   "text": "Congenital heart disease",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Congenital heart disease is the most common cardiovascular condition in this group, present in up to 50% of people with Down syndrome and contributing to poor outcomes."
+    }
+   ],
+   "value": "Up to 50%"
+  },
+  {
+   "text": "Alzheimer's disease risk",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "It is estimated that the lifetime risk of AD is > 90% and that AD is the leading cause of death for adults with DS."
+    }
+   ],
+   "value": "> 90% lifetime risk"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "An extra copy of chromosome 21 is present in the cells.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Trisomy 21, the presence of a supernumerary chromosome 21, results in a collection of clinical features commonly known as Down syndrome (DS)."
+    }
+   ]
+  },
+  {
+   "text": "This extra copy leads to overexpression of many genes on chromosome 21.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Underlying the diverse spectrum of phenotypes seen in people with DS is an extra copy of chromosome 21 (Chr21), or trisomy 21 (T21), which results in overexpression of many genes and changes in the proteome."
+    }
+   ]
+  },
+  {
+   "text": "Down syndrome is associated with intellectual disability, facial features, short stature, and poor muscle tone or loose joints.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "It is associated with intellectual disability, facial dysmorphism, short stature, and poor muscle tone or loose joints."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Antenatal: The condition can be detected during pregnancy through ultrasound or genetic testing.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    },
+    {
+     "src": "S4",
+     "quote": "Nowadays, noninvasive prenatal testing has largely replaced those techniques, using a combination of fetal ultrasound for nuchal translucency (to detect increased thickness of the fluid-filled subcutaneous space located at the back of the fetal neck in the late first and early second trimesters, related to numerous fetal abnormalities), maternal blood testing, and cell-free DNA, which has a detection rate of 99.5% for trisomy 21."
+    }
+   ],
+   "age": "Antenatal",
+   "title": "Prenatal detection"
+  },
+  {
+   "text": "Neonatal: Babies are born with characteristic features and may have congenital heart disease that requires examination.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    },
+    {
+     "src": "S4",
+     "quote": "Infants with a new or prenatal diagnosis of DS should be examined for signs of CHD and ideally undergo echocardiography."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "Birth and early infancy"
+  },
+  {
+   "text": "Children may experience an increased risk of certain conditions like leukemia (ages 1-4) and severe respiratory syncytial virus lower respiratory tract infections.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The risk for DS-leukemia (ML-DS and DS-ALL) is greatest during early childhood (ages 1–4), a critical neurodevelopmental period."
+    },
+    {
+     "src": "S31",
+     "quote": "This is the first study, to our knowledge, to demonstrate that Down syndrome is a novel independent risk factor for severe respiratory syncytial virus lower respiratory tract infections."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "Adults are at high risk of developing conditions such as thyroid disease, diabetes, depression, obsessive-compulsive disorder, hearing loss, atlantoaxial subluxation, and Alzheimer's disease.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Patients with Down syndrome are likely to have a variety of illnesses, including thyroid disease, diabetes, depression, obsessive-compulsive disorder, hearing loss, atlantoaxial subluxation and Alzheimer's disease."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "Intellectual disability, learning difficulties, and a very high risk of early-onset Alzheimer's disease.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "It is associated with intellectual disability, facial dysmorphism, short stature, and poor muscle tone or loose joints. There is also an increased risk of Alzheimer’s disease (AD), childhood leukemia, congenital heart disease, sleep dysfunction, metabolic disorders, autoimmune disorders such as thyroid disease, Type 1 diabetes, celiac disease, rheumatoid arthritis, and developmental disorders such as autism spectrum disorder (ASD)."
+    },
+    {
+     "src": "S11",
+     "quote": "Adults with Down syndrome develop the neuropathological hallmarks of Alzheimer's disease and are at very high risk of developing early-onset dementia, which is now the leading cause of death in this population."
+    }
+   ],
+   "part": "Brain and nervous system",
+   "name": "Brain and nervous system"
+  },
+  {
+   "text": "Congenital heart disease is common, with atrioventricular septal defects and ventricular septal defects being the most frequent types.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Congenital heart disease is the most common cardiovascular condition in this group, present in up to 50% of people with Down syndrome and contributing to poor outcomes."
+    },
+    {
+     "src": "S4",
+     "quote": "These initial Baltimore–Washington and New South Wales studies documented that atrioventricular septal defects (AVSDs) and ventricular septal defects (VSDs) formed 76% of the CHD seen in DS."
+    }
+   ],
+   "part": "Heart and blood vessels",
+   "name": "Heart and blood vessels"
+  },
+  {
+   "text": "People with Down syndrome have an altered immune system, which is consistent with a highly increased risk of developing autoimmune diseases.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The architecture of the immune system is significantly altered in people with DS, with common findings of leukopenia, lower B cell frequencies, and pro-inflammatory shifts including increased proportion of memory T cells, pro-inflammatory T cell subsets, and pro-inflammatory cytokine-producing cells. Consistent with this pro-inflammatory milieu, people with DS exhibit a highly increased risk of developing autoimmune diseases including thyroid disease, Type 1 diabetes, celiac disease, rheumatoid arthritis, systemic lupus erythematosus, and atopy."
+    }
+   ],
+   "part": "Immune system",
+   "name": "Immune system"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Screening for Alzheimer-type dementia",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Only 1 strong recommendation was formulated: screening for Alzheimer-type dementia starting at age 40 years."
+    }
+   ],
+   "organ": "Brain",
+   "test": "Screening for Alzheimer-type dementia",
+   "who": "Adults with Down syndrome",
+   "start": "Age 40",
+   "repeat": "Not specified in source"
+  },
+  {
+   "text": "Screening for diabetes",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Two recommendations for diabetes screening recommend earlier initiation of screening and at shorter intervals given the high prevalence and earlier onset in adults with Down syndrome."
+    }
+   ],
+   "organ": "Pancreas",
+   "test": "Screening for diabetes",
+   "who": "Adults with Down syndrome",
+   "start": "Earlier than general population",
+   "repeat": "Shorter intervals than general population"
+  },
+  {
+   "text": "Screening for obesity",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Four recommendations (managing risk factors for cardiovascular disease and stroke prevention, screening for obesity, and evaluation for secondary causes of osteoporosis) agreed with existing guidance for individuals without Down syndrome."
+    }
+   ],
+   "organ": "Whole body",
+   "test": "Screening for obesity",
+   "who": "Adults with Down syndrome",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  },
+  {
+   "text": "Evaluation for secondary causes of osteoporosis",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Four recommendations (managing risk factors for cardiovascular disease and stroke prevention, screening for obesity, and evaluation for secondary causes of osteoporosis) agreed with existing guidance for individuals without Down syndrome."
+    }
+   ],
+   "organ": "Bones",
+   "test": "Evaluation for secondary causes of osteoporosis",
+   "who": "Adults with Down syndrome",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Prenatal screening can identify high risk using ultrasound (e.g., nuchal translucency) and maternal blood tests (e.g., cell-free DNA). Invasive tests like amniocentesis or chorionic villus sampling can confirm the diagnosis.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Nowadays, noninvasive prenatal testing has largely replaced those techniques, using a combination of fetal ultrasound for nuchal translucency (to detect increased thickness of the fluid-filled subcutaneous space located at the back of the fetal neck in the late first and early second trimesters, related to numerous fetal abnormalities), maternal blood testing, and cell-free DNA, which has a detection rate of 99.5% for trisomy 21."
+    },
+    {
+     "src": "S4",
+     "quote": "Invasive testing with amniocentesis or chorionic villus sampling is reserved for confirmatory testing in a minority of patients considered at high risk after undergoing noninvasive testing."
+    }
+   ]
+  },
+  {
+   "text": "Postnatal diagnosis is based on clinical features and confirmed by genetic testing, such as fluorescence in situ hybridization (FISH) or full karyotyping.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "In neonates, identifying clinical features allows the selection of individuals for confirmatory genetic testing. A rapid blood test, using fluorescence in situ hybridization, provides evidence of the diagnosis within a few days, followed by full karyotyping within 1 to 2 weeks."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Structured exercise training can improve exercise capacity and physiological function in people with Down syndrome.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Existent data suggest that exercise training is beneficial for improving exercise capacity and physiological function in persons with DS."
+    },
+    {
+     "src": "S8",
+     "quote": "However, although there is enough evidence to suggest that programs designed to improve exercise capacity can be beneficial for people with DS, it is not known whether gains in physical fitness can be retained by this population over time because no study included a follow-up phase."
+    }
+   ],
+   "name": "Exercise training",
+   "use": "To improve exercise capacity and physiological function",
+   "watch": "It is not known whether gains in physical fitness can be retained over time.",
+   "standing": "In use"
+  },
+  {
+   "text": "A clinical trial is underway to learn if donanemab can reduce levels of amyloid in the brain and if it is safe and well-tolerated in participants with Down syndrome.",
+   "evidence": [
+    {
+     "src": "S52",
+     "quote": "The goal of this clinical trial is to learn if donanemab can reduce levels of amyloid in the brain, and if donanemab is safe and well-tolerated in participants with Down syndrome."
+    }
+   ],
+   "name": "Donanemab",
+   "use": "To reduce levels of amyloid in the brain in people with Down syndrome and Alzheimer's disease",
+   "watch": "Safety and tolerability are being evaluated in the trial.",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "The risk of having a child with Down syndrome increases with maternal age.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Despite the wide availability of prenatal diagnosis since the mid-1960s and the introduction of maternal serum screening in 1984, the incidence of DS has not necessarily decreased; in fact, prevalence is going up, largely because of increased lifespan and maternal age (which is the single biggest risk factor)."
+    }
+   ],
+   "q": "What are the risk factors?"
+  }
+ ],
+ "living": [
+  {
+   "text": "With improvements in health care and education, most adults with Down syndrome can live in a group home and hold a meaningful job.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Because of improvements in health care and better education, and because more people with this condition are being raised at home, most adults with Down syndrome can expect to function well enough to live in a group home and hold a meaningful job."
+    }
+   ],
+   "title": "School and work"
+  },
+  {
+   "text": "People with Down syndrome are at increased risk of mental health conditions such as depression and obsessive-compulsive disorder.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Patients with Down syndrome are likely to have a variety of illnesses, including thyroid disease, diabetes, depression, obsessive-compulsive disorder, hearing loss, atlantoaxial subluxation and Alzheimer's disease."
+    },
+    {
+     "src": "S5",
+     "quote": "The prevalence of coexisting psychiatric or serious maladaptive behaviors in children and adolescents with DS is high and the consequences on education, family functioning, and socialization substantial."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Adults with Down syndrome have reduced exercise capacity, which can limit their ability to perform daily tasks. Regular physical activity is encouraged to support weight management and improve cardiovascular fitness.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Importantly, there is enough evidence to suggest that such low levels of physical fitness (reduced exercise capacity and muscle strength) limit the ability of adults with DS to perform functional tasks of daily living."
+    },
+    {
+     "src": "S4",
+     "quote": "Regular physical activity should be encouraged in all those with DS to support weight management and to improve cardiovascular fitness and quality of life."
+    }
+   ],
+   "title": "Movement"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What are the specific features of my child's Down syndrome?",
+    "What medical tests will we need to do, and how often?",
+    "What support services are available for our family?"
+   ]
+  },
+  {
+   "when": "During childhood",
+   "qs": [
+    "How can we support my child's learning and development?",
+    "What are the signs of common health problems we should watch for?",
+    "How can we help my child stay active and healthy?"
+   ]
+  },
+  {
+   "when": "In adulthood",
+   "qs": [
+    "What are the long-term health risks, and how can we manage them?",
+    "What are the options for independent living and employment?",
+    "How can we plan for my adult child's future care?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not known whether gains in physical fitness from exercise training can be retained over time in people with Down syndrome.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "However, although there is enough evidence to suggest that programs designed to improve exercise capacity can be beneficial for people with DS, it is not known whether gains in physical fitness can be retained by this population over time because no study included a follow-up phase."
+    }
+   ]
+  },
+  {
+   "text": "The causes of regression and Down syndrome disintegrative disorder (DSDD) remain unclear.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The causes of regression and DSDD remain unclear, but may be associated with depression, hypothyroidism, autoimmune disorders, OSA, and/or subclinical epilepsy."
+    }
+   ]
+  }
+ ]
+}

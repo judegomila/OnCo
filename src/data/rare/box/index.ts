@@ -10,12 +10,23 @@ import adultAcuteRespiratoryDistressSyndrome from "./adult-acute-respiratory-dis
 import amelogenesisImperfecta from "./amelogenesis-imperfecta.json";
 import americanTrypanosomiasis from "./american-trypanosomiasis.json";
 import anaplasticGanglioglioma from "./anaplastic-ganglioglioma.json";
+import anteriorCutaneousNerveEntrapmentSyndrome from "./anterior-cutaneous-nerve-entrapment-syndrome.json";
+import autosomalRecessiveSpasticAtaxiaOfCharlevoixSaguenay from "./autosomal-recessive-spastic-ataxia-of-charlevoix-saguenay.json";
+import brugadaSyndrome from "./brugada-syndrome.json";
+import charcotMarieToothDiseaseType1a from "./charcot-marie-tooth-disease-type-1a.json";
+import chronicIntestinalFailure from "./chronic-intestinal-failure.json";
+import cleftLipAndAlveolus from "./cleft-lip-and-alveolus.json";
+import cleftLipPalate from "./cleft-lip-palate.json";
+import coarctationOfAorta from "./coarctation-of-aorta.json";
 import cockayneSyndrome from "./cockayne-syndrome.json";
 import congenitalFactorXiDeficiency from "./congenital-factor-xi-deficiency.json";
+import congenitalPulmonaryValvarStenosis from "./congenital-pulmonary-valvar-stenosis.json";
+import dermatitisHerpetiformis from "./dermatitis-herpetiformis.json";
+import downSyndrome from "./down-syndrome.json";
 import lysinuricProteinIntolerance from "./lysinuric-protein-intolerance.json";
 import mastCellSarcoma from "./mast-cell-sarcoma.json";
 import peritonealInclusionCyst from "./peritoneal-inclusion-cyst.json";
 import severeHereditaryThrombophiliaDueToCongenitalProteinCDeficiency from "./severe-hereditary-thrombophilia-due-to-congenital-protein-c-deficiency.json";
 import solitaryBoneCyst from "./solitary-bone-cyst.json";
 
-export const BOX: Generated[] = [achondroplasia, adultAcuteRespiratoryDistressSyndrome, amelogenesisImperfecta, americanTrypanosomiasis, anaplasticGanglioglioma, cockayneSyndrome, congenitalFactorXiDeficiency, lysinuricProteinIntolerance, mastCellSarcoma, peritonealInclusionCyst, severeHereditaryThrombophiliaDueToCongenitalProteinCDeficiency, solitaryBoneCyst];
+export const BOX: Generated[] = [achondroplasia, adultAcuteRespiratoryDistressSyndrome, amelogenesisImperfecta, americanTrypanosomiasis, anaplasticGanglioglioma, anteriorCutaneousNerveEntrapmentSyndrome, autosomalRecessiveSpasticAtaxiaOfCharlevoixSaguenay, brugadaSyndrome, charcotMarieToothDiseaseType1a, chronicIntestinalFailure, cleftLipAndAlveolus, cleftLipPalate, coarctationOfAorta, cockayneSyndrome, congenitalFactorXiDeficiency, congenitalPulmonaryValvarStenosis, dermatitisHerpetiformis, downSyndrome, lysinuricProteinIntolerance, mastCellSarcoma, peritonealInclusionCyst, severeHereditaryThrombophiliaDueToCongenitalProteinCDeficiency, solitaryBoneCyst];

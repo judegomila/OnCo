@@ -1,0 +1,833 @@
+{
+ "orpha": "199306",
+ "slug": "cleft-lip-palate",
+ "name": "Cleft lip/palate",
+ "synonyms": [
+  "Alveolar cleft lip and palate",
+  "Cleft lip and palate",
+  "Cleft lip-alveolus-palate syndrome",
+  "FLP"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:199306",
+   "url": "https://www.orpha.net/en/disease/detail/199306",
+   "kind": "orphanet"
+  },
+  "S3": {
+   "label": "Scolozzi 2008: Distraction osteogenesis in the management of severe maxillary hypoplasia in cleft lip and palate patients",
+   "url": "https://doi.org/10.1097/scs.0b013e318184365d",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Schnitt 2004: From birth to maturity: a group of patients who have completed their protocol management. Part I. Unilateral cleft lip and palate",
+   "url": "https://doi.org/10.1097/01.prs.0000105332.57124.89",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Robin 2006: The multidisciplinary evaluation and management of cleft lip and palate",
+   "url": "https://doi.org/10.1097/01.smj.0000209093.78617.3a",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Winters 1995: Presurgical orthopedics in the surgical management of unilateral cleft lip and palate",
+   "url": "https://doi.org/10.1097/00006534-199504000-00024",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Habel 1996: Management of cleft lip and palate",
+   "url": "https://doi.org/10.1136/adc.74.4.360",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Worley 2018: Cleft Lip and Palate",
+   "url": "https://doi.org/10.1016/j.clp.2018.07.006",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Babai 2023: Orofacial Clefts: Genetics of Cleft Lip and Palate",
+   "url": "https://doi.org/10.3390/genes14081603",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Weissler 2016: Alveolar Bone Grafting and Cleft Lip and Palate: A Review",
+   "url": "https://doi.org/10.1097/prs.0000000000002778",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Paradowska-Stolarz 2022: Current Concepts and Challenges in the Treatment of Cleft Lip and Palate Patients-A Comprehensive Review",
+   "url": "https://doi.org/10.3390/jpm12122089",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Smarius 2017: Accurate diagnosis of prenatal cleft lip/palate by understanding the embryology",
+   "url": "https://doi.org/10.5662/wjm.v7.i3.93",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Al-Namankany 2018: Effects of cleft lip and palate on children's psychological health: A systematic review",
+   "url": "https://doi.org/10.1016/j.jtumed.2018.04.007",
+   "kind": "review"
+  },
+  "S19": {
+   "label": "Sinko 2005: Evaluation of esthetic, functional, and quality-of-life outcome in adult cleft lip and palate patients",
+   "url": "https://doi.org/10.1597/03-142.1",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "Alonso 2010: Evaluation of maxillary alveolar reconstruction using a resorbable collagen sponge with recombinant human bone morphogenetic protein-2 in cleft lip and palate patients",
+   "url": "https://doi.org/10.1089/ten.tec.2009.0824",
+   "kind": "study"
+  },
+  "S22": {
+   "label": "Marcusson 2001: Quality of life in adults with repaired complete cleft lip and palate",
+   "url": "https://doi.org/10.1597/1545-1569_2001_038_0379_qoliaw_2.0.co_2",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Eckstein 2011: Measuring quality of life in cleft lip and palate patients: currently available patient-reported outcomes measures",
+   "url": "https://doi.org/10.1097/prs.0b013e31822b6a67",
+   "kind": "study"
+  },
+  "S27": {
+   "label": "Meyer-Marcotty 2009: Dentofacial self-perception and social perception of adults with unilateral cleft lip and palate",
+   "url": "https://doi.org/10.1007/s00056-009-8813-9",
+   "kind": "study"
+  },
+  "S29": {
+   "label": "Chua 2010: Maxillary distraction versus orthognathic surgery in cleft lip and palate patients: effects on speech and velopharyngeal function",
+   "url": "https://doi.org/10.1016/j.ijom.2010.03.011",
+   "kind": "study"
+  },
+  "S36": {
+   "label": "NCT06381713: Effect and Cost-utility of of High Intensity vs. Low Intensity Speech Intervention in Children With Cleft Palate",
+   "url": "https://clinicaltrials.gov/study/NCT06381713",
+   "kind": "trial"
+  },
+  "S38": {
+   "label": "NCT06408337: Phase I-IIa, to Evaluate the Safety, Feasibility, and Efficacy of the Use of BIOCLEFT in the Treatment of Cleft Palate.",
+   "url": "https://clinicaltrials.gov/study/NCT06408337",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Cleft lip and palate is a common birth defect that presents as cleft lip only, isolated cleft palate, or cleft lip and palate. It leads to difficulties with feeding and speech and language development. Treatment is long-term and involves many specialists.",
+  "evidence": [
+   {
+    "src": "S12",
+    "quote": "Orofacial clefting is considered one of the commonest birth defects worldwide. It presents as cleft lip only, isolated cleft palate or cleft lip and palate."
+   },
+   {
+    "src": "S12",
+    "quote": "Orofacial clefts lead to significant physiological difficulties that affect feeding, speech and language development and other developmental aspects, which results in an increased social and financial burden on the affected individuals and their families."
+   },
+   {
+    "src": "S15",
+    "quote": "The first surgeries take place in the neonatal period and the whole treatment is long-term, requires many specialists and lasts until adulthood."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Management requires a multidisciplinary team including audiologists, pediatric otolaryngologists, speech pathologists, and geneticists. Care is best delivered in a centralized cleft clinic, and outcomes correlate with the availability of high-volume centralized care.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "the best environment in which to deliver this care is a multidisciplinary cleft clinic (MCC) that features a team of healthcare providers, including audiology, pediatric otolaryngology, speech pathology, occupational/feeding therapy, and genetics."
+    },
+    {
+     "src": "S9",
+     "quote": "A growing body of evidence has shown a close correlation between quality of outcome and the availability of high volume centralised care by dedicated teams"
+    }
+   ]
+  },
+  {
+   "text": "After primary repair, children remain at increased risk for middle ear disease, velopharyngeal dysfunction, and malocclusion. Ongoing follow-up includes alveolar bone grafting in the mixed dentition stage, and potentially orthognathic surgery in adulthood to correct maxillary hypoplasia.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "After definitive repair, children remain at increased risk for middle ear disease, velopharyngeal dysfunction, and malocclusion and require ongoing follow-up with a multidisciplinary team."
+    },
+    {
+     "src": "S13",
+     "quote": "Alveolar bone grafting in the mixed dentition stage is an accepted step in the management of cleft alveoli, providing maxillary arch support for dentition and mastication."
+    },
+    {
+     "src": "S15",
+     "quote": "Plastic and orthognathic surgery pertains to adulthood of the individual. It should include lip revision to correct labial shape and outcome, secondary palatoplasty (correction of velopharyngeal dysfunction), correction of maxillary hypoplasia, rhinoplasty and velopharyngeal incompetence surgery."
+    }
+   ]
+  },
+  {
+   "text": "Psychosocial support is a component of care, as cleft lip and palate can affect self-esteem and psychological functioning in both children and their parents. Early evaluation with genetic testing and management is recommended to help with managing the emotional and psychological stress associated with this condition.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "CLP is not only connected to psychological effects which distress children's self-esteem and psychological functions, it also extends to their parents, particularly their mothers."
+    },
+    {
+     "src": "S12",
+     "quote": "Early evaluation with genetic testing and management is recommended for individuals and families affected with OFC to help with managing the emotional and psychological stress associated with this condition."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Prevalence at birth, Worldwide: 6-9 / 10 000."
+    }
+   ],
+   "value": "6-9 per 10,000 births worldwide"
+  },
+  {
+   "text": "Most common type",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Around 70% of the cases of cleft lip and/or cleft palate are of the nonsyndromic type."
+    }
+   ],
+   "value": "70% nonsyndromic"
+  },
+  {
+   "text": "Genetic inheritance",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial."
+    }
+   ],
+   "value": "Multigenic/multifactorial"
+  },
+  {
+   "text": "Age of onset",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Infancy, Neonatal."
+    }
+   ],
+   "value": "Infancy, Neonatal"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Disruption early during embryogenesis, between 4 to 12 weeks, could result in the failure of the proper fusion of the facial prominences, resulting in congenital anomalies such as oral clefts.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Disruption early on during embryogenesis, between 4 to 12 weeks, could result in the failure of the proper fusion of the facial prominences, resulting in congenital anomalies such as oral clefts."
+    }
+   ]
+  },
+  {
+   "text": "This results in facial clefts, which can occur either unilaterally or bilaterally and typically happens at the junction of the lateral incisor and the first premolar teeth.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Failure of fusion between any of the facial swellings results in facial clefts and can occur either unilaterally or bilaterally and typically happens at the junction of the lateral incisor and the first premolar teeth."
+    }
+   ]
+  },
+  {
+   "text": "The gap prevents the baby from creating suction to feed normally, leading to feeding difficulties in infancy.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "A newborn has difficulties sucking through a regular nipple, due to the lip seal that does not exist. The gap in the lip and in the palate does not let the patient eat normally."
+    }
+   ]
+  },
+  {
+   "text": "People with cleft lip and palate may have hypernasal speech, recurrent middle ear infections, and conductive hearing impairment.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Hypernasal speech: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Recurrent otitis media: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Conductive hearing impairment: Occasional (29-5%)."
+    }
+   ]
+  },
+  {
+   "text": "The problem of malocclusions lies in the underdevelopment of hypoplastic maxilla.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "The problem of malocclusions lies in the underdevelopment of hypoplastic maxilla."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Neonatal period: Feeding difficulties are common, and specialized feeders or nipples may be needed. Presurgical nasoalveolar molding or lip taping may be used to prepare for surgery.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "In the perinatal period, feeding and nutrition can be a challenge and the need for specialized feeders is common. Lip taping and nasoalveolar molding are early interventions that can be used to preoperatively modify cleft defects to enhance surgical outcomes."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "Feeding and preparation"
+  },
+  {
+   "text": "3-6 months: Lip closure surgery is typically performed. Palate closure follows at 6-18 months, though timing varies by protocol.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "In most countries, lip and palatal procedures are separated, with different timings 3–6 months for lip and 6–18 months for palatal closure."
+    }
+   ],
+   "age": "3-6 months",
+   "title": "Primary surgical repair"
+  },
+  {
+   "text": "Mixed dentition stage: Alveolar bone grafting is performed to provide support for the eruption of permanent teeth, particularly the canine.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Alveolar bone grafting in the mixed dentition stage is an accepted step in the management of cleft alveoli, providing maxillary arch support for dentition and mastication."
+    },
+    {
+     "src": "S13",
+     "quote": "available evidence suggests grafting before canine eruption with targeted preoperative orthopedic interventions"
+    }
+   ],
+   "age": "Mixed dentition",
+   "title": "Bone grafting"
+  },
+  {
+   "text": "Adulthood: Orthognathic surgery may be needed to correct maxillary hypoplasia and improve facial appearance and function. Rhinoplasty and lip revision may also be performed.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Plastic and orthognathic surgery pertains to adulthood of the individual. It should include lip revision to correct labial shape and outcome, secondary palatoplasty (correction of velopharyngeal dysfunction), correction of maxillary hypoplasia, rhinoplasty and velopharyngeal incompetence surgery."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Orthognathic and cosmetic surgery"
+  }
+ ],
+ "body": [
+  {
+   "text": "A gap in the upper lip, which may extend into the nostril.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "In more severe defects, the cleft runs through all the lip structures and completely separates the lateral lip from the philtrum and nasal cavity."
+    }
+   ],
+   "part": "Lip",
+   "name": "Lip"
+  },
+  {
+   "text": "Cleft palate and velopharyngeal insufficiency are frequent findings.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Cleft palate: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Velopharyngeal insufficiency: Frequent (79-30%)."
+    }
+   ],
+   "part": "Palate",
+   "name": "Palate"
+  },
+  {
+   "text": "The cleft palate affects the function of the Eustachian tube, which may result in infections of the middle ear and hearing loss.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Laryngological problems usually refer to infections of the middle ear and may result in hearing loss. The biomechanism of otitis media in this situation bases on dysfunction of muscle levator veli palatini, which opens the Eustachian tube."
+    }
+   ],
+   "part": "Ears and hearing",
+   "name": "Ears and hearing"
+  },
+  {
+   "text": "Abnormality of dental eruption is very frequent. Peg-shaped maxillary lateral incisors and abnormal number of permanent teeth are occasional.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormality of dental eruption: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Peg-shaped maxillary lateral incisors: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Abnormal number of permanent teeth: Occasional (29-5%)."
+    }
+   ],
+   "part": "Teeth and jaw",
+   "name": "Teeth and jaw"
+  },
+  {
+   "text": "Rhinoplasty may be needed to restore the nasal shape, length and width.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "A large number of rhinoplasties are performed on juveniles, the rib grafts are the most common donor sites to restore the nasal shape, length and width."
+    }
+   ],
+   "part": "Nose",
+   "name": "Nose"
+  }
+ ],
+ "checks": [
+  {
+   "text": "A team leader, such as a pediatrician, dentist, or orthodontist, may see the patient at least twice a year to coordinate care and refer to other specialists.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Due to the most frequent and systematic checkups (at least twice a year), the leader of the team, which refers patient to the other specialist, in the authors mind, could be a pediatrician, dentist or orthodontist."
+    }
+   ],
+   "organ": "Multidisciplinary cleft team",
+   "test": "Checkups with a team leader",
+   "who": "Pediatrician, dentist, or orthodontist",
+   "start": "",
+   "repeat": "At least twice a year"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Cleft palate, especially isolated cleft palate, may not be diagnosed prenatally. Prenatal ultrasound has a sensitivity of 88% for detecting cleft lip/palate, but the detection rate for isolated cleft palate is only 0-1.4%.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Evaluation of the upper lip for possible CL/P is an optional element and has a sensitivity of 88% for detecting CL/P. However the overall sensitivity for OFCs is lower because the prenatal detection rate of CP is only 0%-1.4%."
+    }
+   ]
+  },
+  {
+   "text": "The LAHSHAL code is often used to classify the cleft, indicating whether the lip, alveolus, hard palate, and soft palate are involved and whether the cleft is complete or incomplete.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "The LAHSHAL code is often used as the preferred classification system by cleft surgeons (\"L\" = lip, \"A\" alveolus, \"H\" hard palate, \"Soft palate\")"
+    },
+    {
+     "src": "S16",
+     "quote": "The LAHSAL code indicates for each patient whether there is a complete cleft (upper case letter, e.g., \"L\") or an incomplete cleft (lower case, e.g., \"l\") or no cleft."
+    }
+   ]
+  },
+  {
+   "text": "Around 500 syndromes associated with cleft lip or palate have been identified.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "With the recent advances in genetic testing capability, around 500 syndromes associated with cleft lip or palate have now been identified."
+    }
+   ]
+  },
+  {
+   "text": "An unremarkable uvula implies the presence of an intact palate. If the uvula is deformed or absent this might indicate a defect in the palate.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "An unremarkable uvula implies the presence of an intact palate. If the uvula is deformed or absent this might indicate a defect in the palate."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "This is the most common syndrome associated with orofacial clefts, accounting for 2% of all cleft lip and palate cases.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Van der Woude syndrome (VWS; OMIM #119300) is the most common syndrome associated with orofacial clefts, accounting for 2% of all CLP cases."
+    }
+   ],
+   "name": "Van der Woude syndrome"
+  },
+  {
+   "text": "This is a collagen-associated connective tissue disorder that can include cleft palate, along with eye problems (such as retinal detachment), hearing loss, and joint issues.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Stickler syndrome, a collagen-associated connective tissue disorder with autosomal dominant transmission, which has been clinically and genetically described in the literature. It is a multisystemic disease predominantly associated with ocular features such as cataract, myopia of high grade and retinal detachment, auditory symptoms of hearing loss, orofacial clefts as cleft palate (could be part of Robin sequence) and articular manifestations such as joint hypermobility and epiphyseal dysplasia."
+    }
+   ],
+   "name": "Stickler syndrome"
+  },
+  {
+   "text": "This is caused by a deletion on chromosome 22q11.2 and is characterized by cleft palate, cardiac anomalies, and learning disabilities. It can be detected by chromosomal microarray testing or FISH.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "VCFS is caused by a recurrent microdeletion on the long arm of chromosome 22 (del22q11.2), the same chromosome that was initially linked to DiGeorge syndrome (DGS; OMIM 188400), which is also due to deletions at 22q11.2, hence the clinical picture overlap, and is detected by either chromosomal microarray testing or fluorescence in situ hybridization (FISH)."
+    },
+    {
+     "src": "S12",
+     "quote": "VCFS is characterized by cleft palate or submucosal CP, cardiac anomalies, dysmorphic facies, velopharyngeal insufficiency and learning and developmental disabilities."
+    }
+   ],
+   "name": "Velocardiofacial (Shprintzen) syndrome"
+  },
+  {
+   "text": "This is a triad of micrognathia (small jaw), glossoptosis (tongue falling back), and breathing problems, often with an associated cleft palate. It can be associated with life-threatening breathing problems postnatally.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "This sequence or phenomenon consisting of a triad of micrognathia, glossoptosis and breathing problems often involves an associated CP. This condition could be associated with life threatening breathing problems postnatal and is often associated with other anomalies such as heart defects."
+    }
+   ],
+   "name": "Pierre Robin sequence"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Lip closure surgery (cheiloplasty) is performed to close the gap in the lip, typically at 3-6 months of age. The choice of technique depends on the surgeon's experience and the type of cleft.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "In most countries, lip and palatal procedures are separated, with different timings 3–6 months for lip and 6–18 months for palatal closure."
+    },
+    {
+     "src": "S15",
+     "quote": "The choice of the method of surgical reparation depends on the surgeon's experience and the type of the cleft."
+    }
+   ],
+   "name": "Lip closure surgery (cheiloplasty)",
+   "use": "To close the gap in the lip",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Palate closure surgery (palatoplasty) is performed to close the gap in the roof of the mouth, typically at 6-18 months of age.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "In most countries, lip and palatal procedures are separated, with different timings 3–6 months for lip and 6–18 months for palatal closure."
+    }
+   ],
+   "name": "Palate closure surgery (palatoplasty)",
+   "use": "To close the gap in the roof of the mouth",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Orthognathic surgery (such as Le Fort I osteotomy) is performed to improve the patient's life quality and facial appearance. It should be combined with bone grafting to avoid velopharyngeal function disturbances.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Osteotomy (most frequently Le Fort I) is performed to improve the patient's life quality and facial appearance. It should be combined with bone grafting to avoid velopharyngeal function (VPF) disturbances, but still, the patients should be informed before the Le Fort I osteotomy that they may require more surgeries to improve their speech."
+    }
+   ],
+   "name": "Orthognathic surgery (Le Fort I osteotomy)",
+   "use": "To improve life quality and facial appearance",
+   "watch": "Patients may require more surgeries to improve speech. Velopharyngeal function may be affected.",
+   "standing": "In use"
+  },
+  {
+   "text": "In patients with clefts, the usual revision rhinoplasty requires cartilage grafts.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "In patients with clefts, the usual revision rhinoplasty requires cartilage grafts."
+    }
+   ],
+   "name": "Revision rhinoplasty",
+   "use": "",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Speech therapy is provided to help with speech development and articulation difficulties. More than 70% of patients with clefts need speech therapy.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Although more than 60% of the patients with clefts present understandable speech, more than 70% need speech therapy."
+    }
+   ],
+   "name": "Speech therapy",
+   "use": "To help with speech development and articulation difficulties",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Conductive hearing impairment is occasional. In one group of patients with unilateral cleft lip and palate, five patients required tympanoplasty.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Conductive hearing impairment: Occasional (29-5%)."
+    },
+    {
+     "src": "S4",
+     "quote": "Five patients required tympanoplasty."
+    }
+   ],
+   "name": "Tympanoplasty",
+   "use": "",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Presurgical nasoalveolar molding (NAM) or lip taping may be used to preoperatively modify cleft defects to enhance surgical outcomes.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Lip taping and nasoalveolar molding are early interventions that can be used to preoperatively modify cleft defects to enhance surgical outcomes."
+    }
+   ],
+   "name": "Presurgical nasoalveolar molding (NAM) / lip taping",
+   "use": "To preoperatively modify cleft defects to enhance surgical outcomes",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Recombinant human bone morphogenetic protein-2 (rhBMP-2) has been studied as an alternative to traditional iliac crest bone grafting for alveolar reconstruction. In one small study of patients with an immature skeleton, it resulted in satisfactory bone healing and reduced morbidity compared with traditional iliac crest bone grafting.",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "For this select group of patients with immature skeleton, rhBMP-2 therapy resulted in satisfactory bone healing and reduced morbidity compared with traditional iliac crest bone grafting."
+    },
+    {
+     "src": "S21",
+     "quote": "Clinical complications included significant swelling in three group 1 patients (37.5%) and significant donor-site pain in seven group 2 patients (87.5%)."
+    }
+   ],
+   "name": "Recombinant human bone morphogenetic protein-2 (rhBMP-2)",
+   "use": "As an alternative to traditional bone grafting for alveolar reconstruction",
+   "watch": "Significant swelling was reported in 37.5% of patients in one small study.",
+   "standing": "In trials"
+  },
+  {
+   "text": "High-intensity speech intervention is being studied as an alternative to the traditional low-intensity approach.",
+   "evidence": [
+    {
+     "src": "S36",
+     "quote": "Because of these issues, the use of high intensity speech intervention is proposed. Even though solid proof-of-concepts exist for this model, it has not yet found its way into clinical practice."
+    }
+   ],
+   "name": "High-intensity speech intervention",
+   "use": "As an alternative to traditional low-intensity speech therapy",
+   "watch": "It has not yet been implemented in clinical practice. The effect and cost-utility are being studied.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Bioengineered palate mucosa substitute (BIOCLEFT) is being studied for tissue replacement and repair of the donor area after palate cleft reconstruction.",
+   "evidence": [
+    {
+     "src": "S38",
+     "quote": "Phase I/II, controlled, open-label, randomized, single site clinical trial to assess the safety and feasibility, as well as hint efficacy evidence of a bioengineered palate mucosa substitute on nanostructured fibrin-agarose scaffolds with autologous mucosa tissue-specific cells (culture-expanded fibroblasts and keratinocytes), for tissue replacement and repair of donor area after the reconstruction of palate cleft defects (staphylorraphy), in comparison with standard care for donor mucosa."
+    }
+   ],
+   "name": "Bioengineered palate mucosa substitute (BIOCLEFT)",
+   "use": "For tissue replacement and repair of the donor area after palate cleft reconstruction",
+   "watch": "Safety and feasibility are being assessed in a Phase I/II trial. Long-term efficacy is unknown.",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "Cleft lip and palate is usually multigenic/multifactorial, meaning it is caused by a combination of genetic and environmental factors. Nonsyndromic CLP is a multifactorial trait caused by gene-environment interaction.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial."
+    },
+    {
+     "src": "S12",
+     "quote": "Nonsyndromic CLP is a multifactorial trait caused by gene–environment interaction; hence the recurrence risk is influenced by different factors such as the clefting severity, the family history and number of affected individuals within the family, and the affected individual's sex and whether or not this is the most affected sex."
+    }
+   ],
+   "q": "How is it inherited?"
+  },
+  {
+   "text": "The recurrence risk for isolated bilateral cleft lip and palate has been estimated at around 4.6%, compared to 2.5% in individuals with unilateral cleft only.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "For example, the recurrence risk for isolated bilateral CLP has been estimated at around 4.6% compared to 2.5% in individuals with unilateral cleft only."
+    }
+   ],
+   "q": "What is the risk of having another child with a cleft?"
+  },
+  {
+   "text": "Prenatal diagnosis is now possible with antenatal imaging and genetic testing, and prenatal diagnosis combined with counselling was found to play a crucial rule in preparing the family antenatally and improving the quality of care postnatally and the overall quality of life.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The prenatal diagnosis of CL and CP is now possible with the advance in antenatal imaging modalities and genetic testing, and prenatal diagnosis combined with counselling was found to play a crucial rule in preparing the family antenatally and improving the quality of care postnatally and the overall quality of life."
+    }
+   ],
+   "q": "What genetic testing is available?"
+  }
+ ],
+ "living": [
+  {
+   "text": "The facial deformation, congenital pain and need for of repair procedures may influence a patient's life. The will to look better and nicer is the psychosocial problem of individuals with cleft.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "The facial deformation, congenital pain and need for of repair procedures may influence a patient's life. The will to look better and nicer is the psychosocial problem of individuals with cleft."
+    }
+   ],
+   "title": "School and social life"
+  },
+  {
+   "text": "Adults with repaired complete cleft lip and palate may have lower quality of life scores in areas of life meaning, well-being, and social life, but practical and tangible aspects of daily living are not affected, indicating fairly good life adjustment.",
+   "evidence": [
+    {
+     "src": "S22",
+     "quote": "The CLP group perceived a marked impact of the handicap on their lives concerning global aspects, well-being, and social life. More practical and tangible aspects of their daily living, however, were not affected, and only some minor aspects of their quality of life in general were poor in comparison with the control group, which indicates a fairly good life adjustment in spite of the handicap."
+    }
+   ],
+   "title": "Work and daily life"
+  },
+  {
+   "text": "Pregnancy: The genetic sequence could be important for the patient in terms of future reproductive plans. With that knowledge one could plan pregnancy more consciously and the prenatal diagnosis might be crucial in those kids.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "The genetic sequence could be important for the patient in terms of future reproductive plans. With that knowledge one could plan pregnancy more consciously and the prenatal diagnosis might be crucial in those kids."
+    }
+   ],
+   "title": "Pregnancy and family planning"
+  },
+  {
+   "text": "Cleft lip and palate can affect self-esteem and psychological functioning in both children and their parents. Parental and social support can help reduce these psychological effects. A psychologist may be needed, especially for adults with unrealistic expectations about further treatment.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "CLP is not only connected to psychological effects which distress children's self-esteem and psychological functions, it also extends to their parents, particularly their mothers. However, parental and social support seem to have positive influences by reducing these psychological effects."
+    },
+    {
+     "src": "S19",
+     "quote": "Patients with realistic expectations in regard to further treatment should be treated by specialists, whereas those with unrealistic expectations should be referred to a clinical psychologist."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Adults may desire further treatment, particularly for upper-lip and nose corrections. Nearly 63% of adult patients in one study asked for further treatment. Clinicians should be open to adult patients' requests for correction, but the patient's self-perception should also be critically explored.",
+   "evidence": [
+    {
+     "src": "S19",
+     "quote": "In a personal interview, nearly 63% of them asked for further treatment, particularly for upper-lip and nose corrections."
+    },
+    {
+     "src": "S27",
+     "quote": "Clinicians should be open to adult patients' requests for correction, but the patient's self-perception should also be critically explored."
+    }
+   ],
+   "title": "Getting older"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Is distraction osteogenesis better than conventional orthognathic surgery for maxillary advancement?",
+   "a": {
+    "text": "A review found that external and internal distraction osteogenesis is a reproducible and valuable alternative to standard orthognathic surgery procedures in the treatment of severe maxillary hypoplasia in cleft and palate patients, allowing maxillary correction during mixed dentition and unchanged or better velopharyngeal function.",
+    "evidence": [
+     {
+      "src": "S3",
+      "quote": "The current review demonstrated that external and internal DO in the treatment of severe maxillary hypoplasia in cleft and palate patients (1) is a reproducible and valuable alternative to standard orthognathic surgery procedures, (2) allows for a global improvement in facial aesthetic, (3) allows a maxillary correction in patients during the period of mixed dentition, and (4) allows either for an unchanged or better velopharyngeal function."
+     }
+    ]
+   },
+   "b": {
+    "text": "A clinical randomized controlled trial found no significant differences in speech and velopharyngeal function changes between distraction osteogenesis and conventional orthognathic surgery, concluding that DO has no advantage over CO for preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement.",
+    "evidence": [
+     {
+      "src": "S29",
+      "quote": "This clinical randomized controlled trial was performed to compare the effects of distraction osteogenesis (DO) and conventional orthognathic surgery (CO) on velopharyngeal function and speech outcomes in cleft lip and palate (CLP) patients."
+     },
+     {
+      "src": "S29",
+      "quote": "Results showed no significant differences in speech and velopharyngeal function changes between the two groups. No correlation was found between the amount of advancement and the outcome measures. It was concluded that DO has no advantage over CO for the purpose of preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What type of cleft does my child have, and how will it be classified?",
+    "What genetic testing is recommended, and what does it mean for our family?",
+    "What is the plan for feeding in the first few weeks?"
+   ]
+  },
+  {
+   "when": "Before surgery",
+   "qs": [
+    "What are the risks and benefits of the proposed surgical technique?",
+    "How will my child's speech and hearing be monitored after surgery?",
+    "What should we expect in terms of recovery and follow-up?"
+   ]
+  },
+  {
+   "when": "Long-term care",
+   "qs": [
+    "What is the long-term plan for orthodontic and orthognathic treatment?",
+    "How will my child's psychological well-being be supported?",
+    "What are the signs that my child may need further surgery, such as for velopharyngeal insufficiency?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact molecular pathways that result in cleft lip and palate remain a target for multiple molecular studies, and the progress in understanding the genetic etiology of nonsyndromic clefting remains relatively slow in comparison to the syndromic type.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The exact molecular pathway that results in cleft lip and palate remains a target for multiple molecular studies."
+    },
+    {
+     "src": "S12",
+     "quote": "the progress in our understanding of the genetic etiology of nonsyndromic orofacial clefting remains relatively slow in comparison to the syndromic type."
+    }
+   ]
+  },
+  {
+   "text": "It is not known how the association between alcohol exposure and orofacial clefts is influenced by genetic variations in alcohol metabolism, and the exact mechanism remains to be demonstrated.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "It is not known how this association is influenced by genetic variations in alcohol metabolism. One study proposed that variants in alcohol dehydrogenase 1C ( ADH1C ) involved in alcohol metabolism might be associated with and have an effect on the risk of clefts in fetuses through its role in alcohol metabolism. Yet, the exact mechanism remains to be demonstrated."
+    }
+   ]
+  },
+  {
+   "text": "Further research is needed to look specifically at the role of gene-environment interaction in causing cleft lip and palate, in order to identify possible preventive measures.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Further research is needed to look specifically at the role of the gene–environment interaction in causing CLP, in order to identify possible preventive measures."
+    }
+   ]
+  },
+  {
+   "text": "There is a lack of comprehensive, valid, and reliable questionnaires for cleft lip and palate surgery, and further research is needed to develop and validate cleft-specific instruments for assessing satisfaction and outcomes.",
+   "evidence": [
+    {
+     "src": "S24",
+     "quote": "There is a lack of comprehensive, valid, and reliable questionnaires for cleft lip and palate surgery. For thorough assessment of satisfaction, further research to develop and validate cleft lip and palate surgery-specific instruments is needed."
+    }
+   ]
+  }
+ ]
+}

@@ -9,6 +9,8 @@ Regenerated from the commit log each time the site ships (`scripts/changelog-syn
 ### 20 December 2026
 - Rare disease pages: medicines for other conditions are no longer listed as treatments, and six more drafts at the hidden address
 - Rare disease drafts at the hidden address: eleven more, and a page too little survives to fill is held back
+- Rare disease drafts at the hidden address: rewritten in plain words, with main treatments that were missing, and nine more
+- Rare disease pipeline: text copied from a source is reworded, missing main treatments are asked for, and a source outage is waited out
 - chore: draft change proposals that need review (#593)
 
 ### 19 December 2026

@@ -28,7 +28,7 @@
   }
  },
  "tldr": {
-  "text": "Mast cell sarcoma is a very rare cancer of mast cells that forms solid, aggressive tumours. It can appear at any age and often starts in the bone. Treatment is difficult, and the outlook is poor.",
+  "text": "Mast cell sarcoma is a very rare cancer of mast cells that forms solid, aggressive tumours. It can appear at any age. The outlook is poor.",
   "evidence": [
    {
     "src": "S3",
@@ -43,10 +43,6 @@
     "quote": "From our analysis, it appears that MCS can occur at any age."
    },
    {
-    "src": "S4",
-    "quote": "The bone was the most common site of involvement, as noted in 9/10 of cases."
-   },
-   {
     "src": "S3",
     "quote": "The prognosis of patients with MCS is poor, with a median survival time of less than 18 months, and progression to mast cell leukemia is not unusual."
    }
@@ -54,7 +50,7 @@
  },
  "summary": [
   {
-   "text": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis, a group of conditions where abnormal mast cells build up in the body. Unlike other mast cell disorders, MCS forms solid tumours made of malignant mast cells. These tumours are aggressive, meaning they can invade nearby tissues and spread to other parts of the body.",
+   "text": "Mast cell sarcoma (MCS) is an exceedingly rare form of mastocytosis. It forms solid tumours made of malignant mast cells. These tumours are aggressive, meaning they can invade nearby tissues and spread to other parts of the body.",
    "evidence": [
     {
      "src": "S4",
@@ -84,7 +80,7 @@
    ]
   },
   {
-   "text": "Because there are no standard treatments, the role of targeted therapies and bone marrow transplantation warrants further investigation. These are not yet proven to work for MCS.",
+   "text": "There is no usual treatment for MCS. Doctors need to study targeted treatments and bone marrow transplants more.",
    "evidence": [
     {
      "src": "S3",
@@ -99,7 +95,7 @@
  ],
  "facts": [
   {
-   "text": "Where it usually starts",
+   "text": "Where it is most often found",
    "evidence": [
     {
      "src": "S4",
@@ -160,7 +156,7 @@
  ],
  "ages": [
   {
-   "text": "MCS can occur at any age, from infancy to older adulthood.",
+   "text": "MCS can happen at any age. In one study of 10 people, the average age was 54.5 years, and ages ranged from 1 to 63.",
    "evidence": [
     {
      "src": "S4",
@@ -233,7 +229,7 @@
  ],
  "alike": [
   {
-   "text": "MCS can mimic other tumors because the cells look very different from normal cells.",
+   "text": "MCS can look like other tumours. This is because the abnormal mast cells can look very different from normal cells.",
    "evidence": [
     {
      "src": "S3",
@@ -243,7 +239,38 @@
    "name": "Other tumors"
   }
  ],
- "treatments": [],
+ "treatments": [
+  {
+   "text": "In one study of ten cases, seven of eight patients received chemotherapy, with or without radiotherapy, and the response was poor. A review adds that conventional chemotherapies usually fail.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Seven out of eight patients received chemotherapy with or without radiotherapy. However, the response was poor, and four out of eight patients died within a median follow-up interval of five months."
+    },
+    {
+     "src": "S3",
+     "quote": "Because conventional chemotherapies usually fail, the role of targeted therapies and bone marrow transplantation warrants further investigation in such aggressive neoplasms."
+    }
+   ],
+   "name": "Chemotherapy",
+   "use": "To treat the cancer",
+   "watch": "The response was poor in the study, and conventional chemotherapies usually fail.",
+   "standing": "In use"
+  },
+  {
+   "text": "Radiotherapy was given to some patients along with chemotherapy, but the overall response was poor.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Seven out of eight patients received chemotherapy with or without radiotherapy. However, the response was poor, and four out of eight patients died within a median follow-up interval of five months."
+    }
+   ],
+   "name": "Radiotherapy",
+   "use": "To treat the cancer",
+   "watch": "The response was poor in the study.",
+   "standing": "In use"
+  }
+ ],
  "family": [],
  "living": [],
  "differ": [],
@@ -275,7 +302,7 @@
  ],
  "unknowns": [
   {
-   "text": "There are no standard treatments for MCS, and the role of targeted therapies and bone marrow transplantation is not yet clear.",
+   "text": "There is no standard treatment for MCS. It is not yet clear whether targeted treatments or bone marrow transplants help.",
    "evidence": [
     {
      "src": "S3",

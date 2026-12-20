@@ -1,0 +1,535 @@
+{
+ "orpha": "3303",
+ "slug": "tetralogy-of-fallot",
+ "name": "Tetralogy of Fallot",
+ "synonyms": [],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:3303",
+   "url": "https://www.orpha.net/en/disease/detail/3303",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Al 2010: Contemporary patterns of management of tetralogy of Fallot: data from the Society of Thoracic Surgeons Database",
+   "url": "https://doi.org/10.1016/j.athoracsur.2010.03.110",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Therrien 2002: Late problems in tetralogy of Fallot--recognition, management, and prevention",
+   "url": "https://doi.org/10.1016/s0733-8651(02)00010-3",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "van 2019: Current outcomes and treatment of tetralogy of Fallot",
+   "url": "https://doi.org/10.12688/f1000research.17174.1",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Morgenthau 2018: Genetic Origins of Tetralogy of Fallot",
+   "url": "https://doi.org/10.1097/crd.0000000000000170",
+   "kind": "review"
+  },
+  "S28": {
+   "label": "Veldtman 2004: Outcomes of pregnancy in women with tetralogy of Fallot",
+   "url": "https://doi.org/10.1016/j.jacc.2003.11.067",
+   "kind": "study"
+  },
+  "S48": {
+   "label": "FDA label: Alprostadil",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35d229e1-6947-435c-bf54-bfa09cca7e53",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Tetralogy of Fallot is the most common type of cyanotic congenital heart disease. The degree of blue color depends on how narrow the right ventricular outflow tract is and the shape of the pulmonary arteries. In a large surgical database, repairing the heart in the first year was the most common approach, and adults who have had repair need ongoing specialist care.",
+  "evidence": [
+   {
+    "src": "S8",
+    "quote": "Tetralogy of Fallot (ToF) is the most common type of cyanotic congenital heart disease."
+   },
+   {
+    "src": "S8",
+    "quote": "Patients with ToF have varying degrees of cyanosis depending on the severity of right ventricular outflow tract (RVOT) stenosis and pulmonary artery (PA) anatomy."
+   },
+   {
+    "src": "S2",
+    "quote": "Primary repair in the first year of life is the most prevalent strategy."
+   },
+   {
+    "src": "S8",
+    "quote": "Survival into adulthood is currently expected following ToF repair, leading to a growing population of adults with corrected ToF who require lifelong specialized medical care"
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Tetralogy of Fallot (TOF) is the most common cyanotic congenital heart disease, with an incidence of 0.34 per 1000 live births. The severity of cyanosis depends on the degree of right ventricular outflow tract stenosis and pulmonary artery anatomy.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Tetralogy of Fallot (ToF), the most common type of cyanotic congenital heart disease (CHD), has an incidence of 0.34 per 1000 live births"
+    },
+    {
+     "src": "S8",
+     "quote": "Patients with ToF have varying degrees of cyanosis depending on the severity of right ventricular outflow tract (RVOT) stenosis and pulmonary artery (PA) anatomy."
+    }
+   ]
+  },
+  {
+   "text": "In a large surgical database, repairing the heart in the first year was the most common approach. Many centres now use a route through the atrium or atrium and pulmonary artery. A patch across the pulmonary valve ring is still needed when that ring is small, and it is linked to a higher chance of needing another procedure.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Primary repair in the first year of life is the most prevalent strategy."
+    },
+    {
+     "src": "S8",
+     "quote": "The transatrial or transatrial-transpulmonary approach is currently employed in most centers, and the long-term results are excellent"
+    },
+    {
+     "src": "S8",
+     "quote": "In patients with a small pulmonary valve annulus, a TAP is still necessary for adequate RVOTO relief."
+    },
+    {
+     "src": "S8",
+     "quote": "The use of a TAP is associated with a higher re-intervention rate"
+    }
+   ]
+  },
+  {
+   "text": "After repair, problems such as a narrow right ventricular outflow tract, a leaking pulmonary valve, and abnormal heart rhythms are common and may need further procedures. A leaking pulmonary valve can cause the right ventricle to enlarge and weaken over time.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "However, residual problems such as right ventricular outflow tract obstruction, pulmonary regurgitation, and (ventricular) arrhythmia are common and often require re-interventions."
+    },
+    {
+     "src": "S8",
+     "quote": "PR induces RV volume overload of the RV with often progressive RV dilation, which may include the development of tricuspid regurgitation (TR) and RV dysfunction."
+    }
+   ]
+  },
+  {
+   "text": "Pulmonary valve replacement (PVR) is effective in decreasing right ventricular volumes, reducing tricuspid regurgitation, and improving functional status. The optimal timing for PVR remains challenging, as it should be performed early enough to prevent irreversible right ventricular remodeling but late enough to limit the number of re-interventions.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "PVR is effective in decreasing RV volumes, reducing TR, decreasing QRS duration, increasing left ventricle (LV) ejection fraction (EF), and improving functional status"
+    },
+    {
+     "src": "S8",
+     "quote": "The timing of PVR always is a compromise: It should be timed early enough to prevent irreversible adverse remodeling but late enough to limit the number of re-interventions."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Most common cyanotic heart defect",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Tetralogy of Fallot (ToF) is the most common type of cyanotic congenital heart disease."
+    }
+   ],
+   "value": "Most common"
+  },
+  {
+   "text": "Incidence at birth",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Tetralogy of Fallot (ToF), the most common type of cyanotic congenital heart disease (CHD), has an incidence of 0.34 per 1000 live births"
+    }
+   ],
+   "value": "0.34 per 1000"
+  },
+  {
+   "text": "In one study, 44% of patients had at least one surgical or catheter re-intervention over 35 years of follow-up.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Cuypers et al . found that 44% of patients underwent at least one surgical or catheter re-intervention after 35 years of follow-up"
+    }
+   ],
+   "value": "44%"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Genes including TBX1, GATA4, and NKX2-5 are listed in association with TOF.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Genes: TBX1, ZFPM2, FLT4, GATA4, JAG1, NKX2-5, GJA5, NKX2-6, GDF1, KDR, CITED2, GATA6, GATA5."
+    }
+   ]
+  },
+  {
+   "text": "The heart defects in this condition range from milder to more severe forms, including a blocked pulmonary artery and a type of double outlet right ventricle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The anatomic abnormalities seen in ToF vary from milder to more severe phenotypes, such as ToF with pulmonary atresia and Fallot-type double outlet right ventricle (RV)."
+    }
+   ]
+  },
+  {
+   "text": "The degree of blue color depends on how narrow the right ventricular outflow tract is and the shape of the pulmonary arteries.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients with ToF have varying degrees of cyanosis depending on the severity of right ventricular outflow tract (RVOT) stenosis and pulmonary artery (PA) anatomy."
+    }
+   ]
+  },
+  {
+   "text": "The degree of cyanosis depends on the severity of the right ventricular outflow tract stenosis and pulmonary artery anatomy.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients with ToF have varying degrees of cyanosis depending on the severity of right ventricular outflow tract (RVOT) stenosis and pulmonary artery (PA) anatomy."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Age of onset can be antenatal.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    }
+   ],
+   "age": "Antenatal",
+   "title": "Age of onset"
+  },
+  {
+   "text": "Age of onset can be neonatal.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "Age of onset"
+  },
+  {
+   "text": "For most children, the first operation can be delayed until 3 to 6 months of age with good results.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "In the majority of patients, primary repair can be postponed to 3 to 6 months of age with excellent outcomes"
+    }
+   ],
+   "age": "3-6 months",
+   "title": "Primary repair"
+  },
+  {
+   "text": "Adults who have had repair are expected to survive into adulthood and need ongoing specialist care.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Survival into adulthood is currently expected following ToF repair, leading to a growing population of adults with corrected ToF who require lifelong specialized medical care"
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Lifelong follow-up"
+  }
+ ],
+ "body": [
+  {
+   "text": "The heart defects in this condition range from milder to more severe forms, including a blocked pulmonary artery and a type of double outlet right ventricle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The anatomic abnormalities seen in ToF vary from milder to more severe phenotypes, such as ToF with pulmonary atresia and Fallot-type double outlet right ventricle (RV)."
+    }
+   ],
+   "part": "Heart",
+   "name": "Cardiac"
+  },
+  {
+   "text": "The degree of blue color depends on how narrow the right ventricular outflow tract is and the shape of the pulmonary arteries.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients with ToF have varying degrees of cyanosis depending on the severity of right ventricular outflow tract (RVOT) stenosis and pulmonary artery (PA) anatomy."
+    }
+   ],
+   "part": "Lungs",
+   "name": "Pulmonary"
+  },
+  {
+   "text": "It is thought that having the first operation earlier can limit the time the heart and brain are exposed to low oxygen levels, helping to protect them.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "In general, it is thought that earlier primary repair of ToF can limit prolonged exposure to RV pressure loading and reduced oxygen saturations, preserving cardiovascular and brain function."
+    }
+   ],
+   "part": "Brain",
+   "name": "Neurological"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Adults who have had repair are expected to survive into adulthood and need ongoing specialist care.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Survival into adulthood is currently expected following ToF repair, leading to a growing population of adults with corrected ToF who require lifelong specialized medical care"
+    }
+   ],
+   "organ": "Heart",
+   "test": "Cardiac follow-up",
+   "who": "Adults with repaired TOF",
+   "start": "After repair",
+   "repeat": "Lifelong"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Age of onset can be antenatal or neonatal.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    }
+   ]
+  },
+  {
+   "text": "Cardiovascular magnetic resonance (CMR) imaging is routinely used to reliably quantify right ventricular volumes and function, wall mass, and pulmonary regurgitation.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Cardiovascular magnetic resonance (CMR) imaging is routinely used to reliably quantify RV volumes and function, wall mass, and PR"
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "The heart defects in this condition range from milder to more severe forms, including a blocked pulmonary artery and a type of double outlet right ventricle.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The anatomic abnormalities seen in ToF vary from milder to more severe phenotypes, such as ToF with pulmonary atresia and Fallot-type double outlet right ventricle (RV)."
+    }
+   ],
+   "name": "Pulmonary atresia"
+  },
+  {
+   "text": "Tetralogy of Fallot can appear in more severe forms. These forms may need different care and treatment than the classic form.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The anatomic abnormalities seen in ToF vary from milder to more severe phenotypes, such as ToF with pulmonary atresia and Fallot-type double outlet right ventricle (RV)."
+    },
+    {
+     "src": "S8",
+     "quote": "These more severe forms may require different management and treatment strategies."
+    }
+   ],
+   "name": "Severe forms of tetralogy of Fallot"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Most often, the main repair is done in the first year of life.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Primary repair in the first year of life is the most prevalent strategy."
+    }
+   ],
+   "name": "Surgical repair",
+   "use": "Primary repair in the first year of life is the most prevalent strategy",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Pulmonary valve replacement (PVR) can work. It can reduce the size of the right ventricle, lessen tricuspid regurgitation, shorten the QRS duration, improve the left ventricle's ejection fraction, and help people feel better. The timing of PVR is a balance. It should be early enough to stop lasting damage but late enough to avoid too many operations.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "PVR is effective in decreasing RV volumes, reducing TR, decreasing QRS duration, increasing left ventricle (LV) ejection fraction (EF), and improving functional status"
+    },
+    {
+     "src": "S8",
+     "quote": "The timing of PVR always is a compromise: It should be timed early enough to prevent irreversible adverse remodeling but late enough to limit the number of re-interventions."
+    }
+   ],
+   "name": "Pulmonary valve replacement",
+   "use": "Pulmonary valve replacement",
+   "watch": "The timing of PVR always is a compromise: It should be timed early enough to prevent irreversible adverse remodeling but late enough to limit the number of re-interventions.",
+   "standing": "In use"
+  },
+  {
+   "text": "Most guidelines suggest that people who have had a sustained fast rhythm from the lower heart chambers, or whose heart has stopped, should have an implantable cardioverter defibrillator.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Most guidelines recommend implantable cardioverter defibrillators (ICDs) for patients who have had sustained VT or cardiac arrest"
+    }
+   ],
+   "name": "Implantable cardioverter defibrillator",
+   "use": "Prevention of sudden cardiac death",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Alprostadil injection is used for palliative, not definitive, therapy. It temporarily keeps the ductus arteriosus open until corrective or palliative surgery can be done. This is for newborns with congenital heart defects who depend on the patent ductus for survival.",
+   "evidence": [
+    {
+     "src": "S48",
+     "quote": "Alprostadil injection, USP is indicated for palliative, not definitive, therapy to temporarily maintain the patency of the ductus arteriosus until corrective or palliative surgery can be performed in neonates who have congenital heart defects and who depend upon the patent ductus for survival."
+    },
+    {
+     "src": "S48",
+     "quote": "Apnea has been reported in about 12% of the neonates treated (see WARNING box). Other common adverse reactions reported have been fever in about 14% of the patients treated and seizures in about 4%."
+    }
+   ],
+   "name": "Alprostadil",
+   "use": "Palliative therapy to maintain ductus arteriosus patency",
+   "watch": "Apnea has been reported in about 12% of the neonates treated. Other common adverse reactions include fever in about 14% of the patients treated and seizures in about 4%.",
+   "standing": "Approved"
+  },
+  {
+   "text": "A tiny balloon is passed through a blood vessel to the narrowed pulmonary valve and inflated to open it wider. It is used as a temporary step to raise oxygen levels and help the lung blood vessels grow before full repair in selected babies. In one review, whether this step reduces the need for a patch at full repair or improves long-term results is still debated. It can also be used later to open a narrowed pulmonary valve or a narrowed branch of the lung artery in people who have already had full repair. In several large studies, 1% to 7% of people needed dilation or stenting for a narrowed branch of the lung artery at long-term follow-up (median 5.8 to 36 years).",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Alternatively, palliative balloon dilation of the pulmonary annulus can be used to increase oxygen saturation and promote growth of the pulmonary vasculature and as bridge to later complete repair in selected patients , . Whether this strategy ultimately reduces TAP use or improves long-term outcomes remains controversial , ."
+    },
+    {
+     "src": "S8",
+     "quote": "Balloon valvuloplasty or PVR can be performed for valvular pulmonary stenosis (PS). PA branch stenosis can be safely relieved by balloon dilation, stenting, or PA reconstruction . In several large studies, 1% to 7% of patients have undergone PA dilation or stenting at long-term follow-up (median of 5.8 to 36 years) , , , , ."
+    }
+   ],
+   "name": "Balloon pulmonary valvuloplasty",
+   "use": "Temporary step to raise oxygen levels and help lung blood vessels grow before full repair in selected babies; also used later to open a narrowed pulmonary valve or branch of the lung artery after full repair",
+   "watch": "Whether it reduces the need for a patch at full repair or improves long-term results is still debated.",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "TOF can be inherited in an autosomal dominant or multigenic/multifactorial pattern. Multiple genes, including TBX1, GATA4, and NKX2-5, are listed in association with TOF.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant, Multigenic/multifactorial."
+    },
+    {
+     "src": "S1",
+     "quote": "Genes: TBX1, ZFPM2, FLT4, GATA4, JAG1, NKX2-5, GJA5, NKX2-6, GDF1, KDR, CITED2, GATA6, GATA5."
+    }
+   ],
+   "q": "How is TOF inherited?"
+  },
+  {
+   "text": "As people with TOF reach adulthood and have children, there is a growing appreciation for the increased risk of congenital heart disease among their offspring. This strongly implies a genetic element.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "As these patients reach adulthood and have children, there has been a growing appreciation for the increased risk of CHD among their offspring, strongly implying a genetic element."
+    }
+   ],
+   "q": "What is the risk for my children?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Most adults who had tetralogy of Fallot repaired lead unrestricted lives and are asymptomatic.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Most adults with previous repair of tetralogy of Fallot lead unrestricted lives and are asymptomatic."
+    }
+   ],
+   "title": "Daily life"
+  },
+  {
+   "text": "People with TOF have an increased risk of fetal loss. Their children are more likely to have congenital anomalies than children in the general population.",
+   "evidence": [
+    {
+     "src": "S28",
+     "quote": "Patients with TOF have an increased risk of fetal loss, and their offspring are more likely to have congenital anomalies than offspring in the general population."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Survival into adulthood is currently expected after TOF repair. This leads to a growing population of adults with corrected TOF who need lifelong specialized medical care.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Survival into adulthood is currently expected following ToF repair, leading to a growing population of adults with corrected ToF who require lifelong specialized medical care"
+    }
+   ],
+   "title": "Lifelong follow-up"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "Before surgery",
+   "qs": [
+    "What is the best surgical approach for my child's specific anatomy?",
+    "What are the risks and benefits of primary repair versus palliative surgery?",
+    "How will the surgery affect my child's long-term heart function?"
+   ]
+  },
+  {
+   "when": "After surgery",
+   "qs": [
+    "What signs should I watch for that might indicate a problem with my child's heart?",
+    "How often will my child need follow-up appointments and tests?",
+    "What activities are safe for my child to participate in?"
+   ]
+  },
+  {
+   "when": "In adulthood",
+   "qs": [
+    "What is the risk of arrhythmias or other complications as I get older?",
+    "When might I need a pulmonary valve replacement?",
+    "How will my condition affect my ability to have children?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The biological mechanisms behind right ventricle dysfunction from long-standing pulmonary regurgitation are poorly understood.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The biological mechanisms underlying dysfunction of the right ventricle as seen in longstanding pulmonary regurgitation are poorly understood."
+    }
+   ]
+  },
+  {
+   "text": "The optimal timing for pulmonary valve replacement remains challenging, as it should be performed early enough to prevent irreversible right ventricular remodeling but late enough to limit the number of re-interventions.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The timing of PVR always is a compromise: It should be timed early enough to prevent irreversible adverse remodeling but late enough to limit the number of re-interventions."
+    }
+   ]
+  },
+  {
+   "text": "The importance of aortopathy in circulatory function remains incompletely understood.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The importance of aortopathy in circulatory function and mortality remains incompletely understood."
+    }
+   ]
+  }
+ ]
+}

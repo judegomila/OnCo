@@ -44,6 +44,11 @@
    "url": "https://doi.org/10.1007/8904_2015_509",
    "kind": "study"
   },
+  "S9": {
+   "label": "Unal 2014: Pregnancy and lactation outcomes in a Turkish patient with lysinuric protein intolerance",
+   "url": "https://doi.org/10.1007/8904_2013_259",
+   "kind": "study"
+  },
   "S10": {
    "label": "Mikołajek-Bedner 2013: Pregnancy delivery and puerperium in a patient with lysinuric protein intolerance--a case report",
    "url": "https://doi.org/10.17772/gp/1621",
@@ -70,7 +75,7 @@
  },
  "summary": [
   {
-   "text": "Lysinuric protein intolerance (LPI) is a rare metabolic disorder caused by mutations in the SLC7A7 gene, which encodes the y+LAT1 transporter. This defect impairs the transport of cationic amino acids, such as lysine, arginine, and ornithine, in the intestines and kidneys. The condition is inherited in an autosomal recessive pattern.",
+   "text": "Lysinuric protein intolerance (LPI) is a rare metabolic disorder caused by mutations in the SLC7A7 gene, which encodes the y+LAT1 transporter. This defect impairs the transport of cationic amino acids in the intestines and kidneys. The condition is inherited in an autosomal recessive pattern.",
    "evidence": [
     {
      "src": "S2",
@@ -96,7 +101,7 @@
    ]
   },
   {
-   "text": "Nutritional therapy plays a crucial role in the comprehensive treatment of LPI. However, while therapeutic interventions can prevent hyperammonemic episodes to some extent, progression of pulmonary and renal complications cannot be prevented, thereby influencing prognosis.",
+   "text": "Diet is a key part of treating LPI. Treatment can help stop some high ammonia episodes. But it cannot stop lung and kidney problems from getting worse. This affects the outlook.",
    "evidence": [
     {
      "src": "S2",
@@ -111,7 +116,7 @@
  ],
  "facts": [
   {
-   "text": "LPI is a rare condition with a prevalence at birth of 1-9 per 100 000 in Europe, Italy, Finland, and Japan.",
+   "text": "LPI is rare. In Europe, Italy, Finland, and Japan, 1 to 9 babies in every 100,000 are born with it.",
    "evidence": [
     {
      "src": "S1",
@@ -141,7 +146,7 @@
    "value": "99-80%"
   },
   {
-   "text": "Patients with LPI had an almost eightfold risk of death compared to matched controls.",
+   "text": "People with lysinuric protein intolerance (LPI) died at a rate of 1.51% each year. Their chance of dying was almost eight times higher than in a matched group without the condition.",
    "evidence": [
     {
      "src": "S12",
@@ -196,7 +201,7 @@
  ],
  "ages": [
   {
-   "text": "In infancy and early childhood, LPI often presents with severe digestive system symptoms, malnutrition, and growth retardation after the introduction of solid foods.",
+   "text": "In babies and young children, LPI often starts after solid foods are introduced. It can cause severe tummy problems, poor nutrition, and slow growth.",
    "evidence": [
     {
      "src": "S4",
@@ -207,7 +212,7 @@
    "title": "Early onset"
   },
   {
-   "text": "In older children and adults, the disease can progress to involve the kidneys, leading to chronic kidney disease and kidney failure.",
+   "text": "In one group of 16 people followed from childhood to adulthood, kidney disease was seen in all of them, and kidney failure was more common in the older patients.",
    "evidence": [
     {
      "src": "S6",
@@ -215,7 +220,7 @@
     }
    ],
    "age": "Older children and adults",
-   "title": "Progressive kidney disease"
+   "title": "Kidney disease in a followed group"
   },
   {
    "text": "Pulmonary alveolar proteinosis is a frequent and severe complication that can develop early and is associated with an increased risk of death.",
@@ -242,7 +247,7 @@
    "name": "Gastrointestinal issues"
   },
   {
-   "text": "Renal involvement is a serious complication with tubular and more rarely, glomerular lesions that may lead to end-stage kidney disease.",
+   "text": "Kidney problems are a serious complication. They often affect the tubules and, less often, the glomeruli. This can lead to end-stage kidney disease.",
    "evidence": [
     {
      "src": "S8",
@@ -277,7 +282,7 @@
  ],
  "checks": [
   {
-   "text": "All LPI patients should be monitored for renal disease regularly.",
+   "text": "The results suggest that all people with LPI should have regular checks for kidney disease.",
    "evidence": [
     {
      "src": "S8",
@@ -293,7 +298,7 @@
  ],
  "diagnosis": [
   {
-   "text": "Diagnosis of LPI can be difficult due to unspecific clinical features such as protein intolerance, failure to thrive, and vomiting after weaning.",
+   "text": "LPI can be hard to diagnose. Its signs are not specific. These include not tolerating protein, poor growth, and vomiting after weaning.",
    "evidence": [
     {
      "src": "S8",
@@ -302,7 +307,7 @@
    ]
   },
   {
-   "text": "Accurate diagnosis requires an integrated assessment of genetic, metabolic, and immunologic data.",
+   "text": "In children with LPI who have lupus-like immune problems, doctors need to look at genetic, metabolic, and immune test results together to make an accurate diagnosis.",
    "evidence": [
     {
      "src": "S5",
@@ -313,20 +318,47 @@
  ],
  "alike": [
   {
-   "text": "LPI can be mistaken for other conditions due to its unspecific clinical features, such as protein intolerance, failure to thrive, and vomiting after weaning.",
+   "text": "Diagnosing LPI can be difficult because its signs are not specific. These include not tolerating protein, poor growth, and vomiting after weaning.",
    "evidence": [
     {
      "src": "S8",
      "quote": "The diagnosis of LPI is difficult due to unspecific clinical features: protein intolerance, failure to thrive and vomiting after weaning."
     }
    ],
-   "name": "Other causes of failure to thrive"
+   "name": "Diagnosis is difficult"
   }
  ],
- "treatments": [],
+ "treatments": [
+  {
+   "text": "In one woman with lysinuric protein intolerance (LPI), her body's chemical balance (metabolism) stayed steady through pregnancy and birth. She was on a diet that limited protein, and she also took citrulline (an amino acid, one of the building blocks of protein).",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In the pregnancy and delivery period, her metabolic status was stable with protein-restricted diet and citrulline."
+    }
+   ],
+   "name": "Protein-restricted diet",
+   "use": "to manage the condition",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "In one woman with lysinuric protein intolerance (LPI), her body's chemical balance (metabolism) stayed steady through pregnancy and birth. She was on a diet that limited protein, and she also took citrulline (an amino acid, one of the building blocks of protein).",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "In the pregnancy and delivery period, her metabolic status was stable with protein-restricted diet and citrulline."
+    }
+   ],
+   "name": "Citrulline",
+   "use": "to manage the condition",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
  "family": [
   {
-   "text": "LPI is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated SLC7A7 gene, one from each parent, to have the condition.",
+   "text": "LPI is passed down in an autosomal recessive way. A child needs two copies of the changed SLC7A7 gene, one from each parent, to have the condition.",
    "evidence": [
     {
      "src": "S2",
@@ -338,7 +370,7 @@
  ],
  "living": [
   {
-   "text": "Pregnancy in women with LPI is associated with a significantly increased risk of serious complications, including acute hyperammonemia, preeclampsia, and postpartum bleeding.",
+   "text": "Pregnancy in women with LPI carries a much higher risk of serious problems. These include sudden high ammonia levels, pre-eclampsia, and bleeding after birth.",
    "evidence": [
     {
      "src": "S10",
@@ -348,7 +380,7 @@
    "title": "Pregnancy"
   },
   {
-   "text": "In many cases, intensive metabolic monitoring and a proper diet with protein limitation and appropriate amino acids supplementation may significantly reduce the risk for both the mother and the newborn during pregnancy.",
+   "text": "In many cases, careful metabolic monitoring and a diet with less protein and the right amino acids may greatly lower the risk for both the mother and the baby.",
    "evidence": [
     {
      "src": "S10",
@@ -362,7 +394,7 @@
   {
    "q": "Is LPI primarily a metabolic or an immune disorder?",
    "a": {
-    "text": "LPI is primarily a metabolic disorder caused by a defect in amino acid transport, which can cause urea cycle dysfunction (hyperammonemia).",
+    "text": "LPI is a metabolic condition. It happens because the body cannot move certain amino acids across cell membranes. This can lead to a problem with the urea cycle, which raises ammonia levels in the blood.",
     "evidence": [
      {
       "src": "S2",
@@ -413,7 +445,7 @@
  ],
  "unknowns": [
   {
-   "text": "Such pathological conditions are currently being explored and further investigation would prove beneficial.",
+   "text": "These health problems are being studied. More research would be helpful.",
    "evidence": [
     {
      "src": "S2",

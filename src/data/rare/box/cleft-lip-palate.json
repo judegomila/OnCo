@@ -31,11 +31,6 @@
    "url": "https://doi.org/10.1097/01.smj.0000209093.78617.3a",
    "kind": "guideline"
   },
-  "S8": {
-   "label": "Winters 1995: Presurgical orthopedics in the surgical management of unilateral cleft lip and palate",
-   "url": "https://doi.org/10.1097/00006534-199504000-00024",
-   "kind": "guideline"
-  },
   "S9": {
    "label": "Habel 1996: Management of cleft lip and palate",
    "url": "https://doi.org/10.1136/adc.74.4.360",
@@ -81,11 +76,6 @@
    "url": "https://doi.org/10.1089/ten.tec.2009.0824",
    "kind": "study"
   },
-  "S22": {
-   "label": "Marcusson 2001: Quality of life in adults with repaired complete cleft lip and palate",
-   "url": "https://doi.org/10.1597/1545-1569_2001_038_0379_qoliaw_2.0.co_2",
-   "kind": "study"
-  },
   "S24": {
    "label": "Eckstein 2011: Measuring quality of life in cleft lip and palate patients: currently available patient-reported outcomes measures",
    "url": "https://doi.org/10.1097/prs.0b013e31822b6a67",
@@ -113,7 +103,7 @@
   }
  },
  "tldr": {
-  "text": "Cleft lip and palate is a common birth defect that presents as cleft lip only, isolated cleft palate, or cleft lip and palate. It leads to difficulties with feeding and speech and language development. Treatment is long-term and involves many specialists.",
+  "text": "Cleft lip and palate is a common birth defect. It can appear as a cleft lip alone, a cleft palate alone, or both together. It can make feeding, speech, and language development difficult. Treatment takes a long time and involves many specialists.",
   "evidence": [
    {
     "src": "S12",
@@ -144,7 +134,7 @@
    ]
   },
   {
-   "text": "After primary repair, children remain at increased risk for middle ear disease, velopharyngeal dysfunction, and malocclusion. Ongoing follow-up includes alveolar bone grafting in the mixed dentition stage, and potentially orthognathic surgery in adulthood to correct maxillary hypoplasia.",
+   "text": "Once the primary repair is complete, children still have a raised risk of middle ear disease, velopharyngeal dysfunction and malocclusion. Continued follow-up includes alveolar bone grafting during the mixed dentition stage. In adulthood, orthognathic surgery may also be needed to correct maxillary hypoplasia.",
    "evidence": [
     {
      "src": "S10",
@@ -161,7 +151,7 @@
    ]
   },
   {
-   "text": "Psychosocial support is a component of care, as cleft lip and palate can affect self-esteem and psychological functioning in both children and their parents. Early evaluation with genetic testing and management is recommended to help with managing the emotional and psychological stress associated with this condition.",
+   "text": "Cleft lip and palate can affect self-esteem and psychological functioning in both children and their parents. Early evaluation with genetic testing and management is recommended to help manage the emotional and psychological stress associated with this condition.",
    "evidence": [
     {
      "src": "S18",
@@ -219,7 +209,7 @@
  "urgent": [],
  "how": [
   {
-   "text": "Disruption early during embryogenesis, between 4 to 12 weeks, could result in the failure of the proper fusion of the facial prominences, resulting in congenital anomalies such as oral clefts.",
+   "text": "A problem early in embryonic development, between 4 and 12 weeks, could stop the facial parts from fusing properly. This can lead to birth defects such as oral clefts.",
    "evidence": [
     {
      "src": "S12",
@@ -228,7 +218,7 @@
    ]
   },
   {
-   "text": "This results in facial clefts, which can occur either unilaterally or bilaterally and typically happens at the junction of the lateral incisor and the first premolar teeth.",
+   "text": "This can lead to gaps in the face, called facial clefts. A cleft can affect one side of the face or both. It usually forms where two teeth meet: the lateral incisor (the tooth next to the front tooth) and the first premolar (the first of the teeth behind the pointed canine tooth).",
    "evidence": [
     {
      "src": "S16",
@@ -296,7 +286,7 @@
    "title": "Primary surgical repair"
   },
   {
-   "text": "Mixed dentition stage: Alveolar bone grafting is performed to provide support for the eruption of permanent teeth, particularly the canine.",
+   "text": "Mixed dentition stage: Alveolar bone grafting is an accepted step in managing cleft alveoli, providing maxillary arch support for dentition and mastication. Available evidence suggests grafting before canine eruption.",
    "evidence": [
     {
      "src": "S13",
@@ -311,7 +301,7 @@
    "title": "Bone grafting"
   },
   {
-   "text": "Adulthood: Orthognathic surgery may be needed to correct maxillary hypoplasia and improve facial appearance and function. Rhinoplasty and lip revision may also be performed.",
+   "text": "Adulthood: Plastic and orthognathic surgery may be needed. This can include lip revision to correct lip shape, secondary palatoplasty to correct velopharyngeal dysfunction, correction of maxillary hypoplasia, rhinoplasty, and velopharyngeal incompetence surgery.",
    "evidence": [
     {
      "src": "S15",
@@ -440,7 +430,7 @@
    ]
   },
   {
-   "text": "An unremarkable uvula implies the presence of an intact palate. If the uvula is deformed or absent this might indicate a defect in the palate.",
+   "text": "During a pregnancy scan, a normal-looking uvula suggests the roof of the mouth is whole. If the uvula is shaped oddly or missing, this may point to a gap in the roof of the mouth.",
    "evidence": [
     {
      "src": "S16",
@@ -451,7 +441,7 @@
  ],
  "alike": [
   {
-   "text": "This is the most common syndrome associated with orofacial clefts, accounting for 2% of all cleft lip and palate cases.",
+   "text": "This is the most common syndrome linked to orofacial clefts. It accounts for 2% of all cleft lip and palate cases.",
    "evidence": [
     {
      "src": "S12",
@@ -471,7 +461,7 @@
    "name": "Stickler syndrome"
   },
   {
-   "text": "This is caused by a deletion on chromosome 22q11.2 and is characterized by cleft palate, cardiac anomalies, and learning disabilities. It can be detected by chromosomal microarray testing or FISH.",
+   "text": "This is caused by a deletion on chromosome 22q11.2. It is characterized by cleft palate, heart problems, and learning disabilities. It can be detected by chromosomal microarray testing or fluorescence in situ hybridization.",
    "evidence": [
     {
      "src": "S12",
@@ -527,7 +517,7 @@
    "standing": "In use"
   },
   {
-   "text": "Orthognathic surgery (such as Le Fort I osteotomy) is performed to improve the patient's life quality and facial appearance. It should be combined with bone grafting to avoid velopharyngeal function disturbances.",
+   "text": "Some patients have surgery to move the jaw bones, called orthognathic surgery. One example is a Le Fort I osteotomy, where the surgeon cuts the upper jaw bone and moves it. The aim is to improve the patient's quality of life and how their face looks. It should be done together with a bone graft, which means adding bone to the area. This is to avoid problems with the way the soft palate and throat close off the nose during speech.",
    "evidence": [
     {
      "src": "S15",
@@ -553,7 +543,7 @@
    "standing": "In use"
   },
   {
-   "text": "Speech therapy is provided to help with speech development and articulation difficulties. More than 70% of patients with clefts need speech therapy.",
+   "text": "More than 70% of patients with clefts need speech therapy.",
    "evidence": [
     {
      "src": "S15",
@@ -561,7 +551,7 @@
     }
    ],
    "name": "Speech therapy",
-   "use": "To help with speech development and articulation difficulties",
+   "use": "More than 70% of patients with clefts need speech therapy.",
    "watch": "",
    "standing": "In use"
   },
@@ -596,7 +586,7 @@
    "standing": "In use"
   },
   {
-   "text": "Recombinant human bone morphogenetic protein-2 (rhBMP-2) has been studied as an alternative to traditional iliac crest bone grafting for alveolar reconstruction. In one small study of patients with an immature skeleton, it resulted in satisfactory bone healing and reduced morbidity compared with traditional iliac crest bone grafting.",
+   "text": "Surgeons can rebuild the part of the jaw that holds the teeth using bone taken from the hip. This is the traditional method. Researchers have also studied an alternative: a laboratory-made version of a human protein that helps bone to grow, called bone morphogenetic protein-2. One small study looked at patients whose bones were still growing. In that study, the bone healed satisfactorily with the protein, and there were fewer health problems from treatment than with the traditional hip bone graft.",
    "evidence": [
     {
      "src": "S21",
@@ -637,11 +627,79 @@
    "use": "For tissue replacement and repair of the donor area after palate cleft reconstruction",
    "watch": "Safety and feasibility are being assessed in a Phase I/II trial. Long-term efficacy is unknown.",
    "standing": "In trials"
+  },
+  {
+   "text": "In the mixed dentition stage, it is an accepted step that provides maxillary arch support for dentition and mastication, and it restores the shape of the bone for future teeth movement and prosthetic restoration.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Alveolar bone grafting in the mixed dentition stage is an accepted step in the management of cleft alveoli, providing maxillary arch support for dentition and mastication."
+    },
+    {
+     "src": "S15",
+     "quote": "Most of the patients with cleft of the alveolar bone need bone grafting to restore the shape of the bone for the future teeth movement and prosthetic restoration."
+    }
+   ],
+   "name": "Alveolar bone grafting",
+   "use": "To restore the shape of the bone for future teeth movement and prosthetic restoration",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "It uses removable and fixed appliances to address malocclusions.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Orthodontic procedures require removable and fixed appliances."
+    },
+    {
+     "src": "S15",
+     "quote": "The most common orthodontic problems refer to malocclusions, which often needs orthognathic surgery in the future."
+    }
+   ],
+   "name": "Orthodontic treatment",
+   "use": "To address malocclusions",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "It is a secondary palatoplasty that corrects velopharyngeal dysfunction, and it was required by seven patients in one long-term protocol group.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Seven patients required surgery for velopharyngeal insufficiency."
+    },
+    {
+     "src": "S15",
+     "quote": "Secondary palatoplasty (correction of velopharyngeal dysfunction)"
+    }
+   ],
+   "name": "Surgery for velopharyngeal insufficiency",
+   "use": "To correct velopharyngeal dysfunction",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "It is a reproducible and valuable alternative to standard orthognathic surgery procedures for severe maxillary hypoplasia, allowing a maxillary correction during the period of mixed dentition and either unchanged or better velopharyngeal function, but it has no advantage over conventional orthognathic surgery for preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "The current review demonstrated that external and internal DO in the treatment of severe maxillary hypoplasia in cleft and palate patients (1) is a reproducible and valuable alternative to standard orthognathic surgery procedures, (2) allows for a global improvement in facial aesthetic, (3) allows a maxillary correction in patients during the period of mixed dentition, and (4) allows either for an unchanged or better velopharyngeal function."
+    },
+    {
+     "src": "S29",
+     "quote": "It was concluded that DO has no advantage over CO for the purpose of preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement."
+    }
+   ],
+   "name": "Maxillary distraction osteogenesis",
+   "use": "To treat severe maxillary hypoplasia",
+   "watch": "It has no advantage over conventional orthognathic surgery for preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement.",
+   "standing": "In use"
   }
  ],
  "family": [
   {
-   "text": "Cleft lip and palate is usually multigenic/multifactorial, meaning it is caused by a combination of genetic and environmental factors. Nonsyndromic CLP is a multifactorial trait caused by gene-environment interaction.",
+   "text": "Cleft lip and palate is usually multigenic or multifactorial, meaning it is caused by a mix of genetic and environmental factors. Nonsyndromic cleft lip and palate is a multifactorial trait caused by gene-environment interaction.",
    "evidence": [
     {
      "src": "S1",
@@ -655,7 +713,7 @@
    "q": "How is it inherited?"
   },
   {
-   "text": "The recurrence risk for isolated bilateral cleft lip and palate has been estimated at around 4.6%, compared to 2.5% in individuals with unilateral cleft only.",
+   "text": "Recurrence risk means the chance of a condition happening again in a family. For a cleft lip and palate that affects both sides and occurs without other conditions, this chance is estimated at around 4.6%. For people with a cleft on one side only, it is 2.5%.",
    "evidence": [
     {
      "src": "S12",
@@ -665,7 +723,7 @@
    "q": "What is the risk of having another child with a cleft?"
   },
   {
-   "text": "Prenatal diagnosis is now possible with antenatal imaging and genetic testing, and prenatal diagnosis combined with counselling was found to play a crucial rule in preparing the family antenatally and improving the quality of care postnatally and the overall quality of life.",
+   "text": "Prenatal diagnosis is now possible with antenatal imaging and genetic testing. Prenatal diagnosis combined with counselling was found to play a crucial role in preparing the family before birth and improving the quality of care after birth and the overall quality of life.",
    "evidence": [
     {
      "src": "S12",
@@ -677,7 +735,7 @@
  ],
  "living": [
   {
-   "text": "The facial deformation, congenital pain and need for of repair procedures may influence a patient's life. The will to look better and nicer is the psychosocial problem of individuals with cleft.",
+   "text": "Several things may affect the life of a person with a cleft. These are the difference in the shape of their face, pain that has been present from birth, and the need for repair operations. Wanting to look better is the emotional and social difficulty that people with a cleft face.",
    "evidence": [
     {
      "src": "S15",
@@ -687,17 +745,7 @@
    "title": "School and social life"
   },
   {
-   "text": "Adults with repaired complete cleft lip and palate may have lower quality of life scores in areas of life meaning, well-being, and social life, but practical and tangible aspects of daily living are not affected, indicating fairly good life adjustment.",
-   "evidence": [
-    {
-     "src": "S22",
-     "quote": "The CLP group perceived a marked impact of the handicap on their lives concerning global aspects, well-being, and social life. More practical and tangible aspects of their daily living, however, were not affected, and only some minor aspects of their quality of life in general were poor in comparison with the control group, which indicates a fairly good life adjustment in spite of the handicap."
-    }
-   ],
-   "title": "Work and daily life"
-  },
-  {
-   "text": "Pregnancy: The genetic sequence could be important for the patient in terms of future reproductive plans. With that knowledge one could plan pregnancy more consciously and the prenatal diagnosis might be crucial in those kids.",
+   "text": "Pregnancy: Knowing the patient's genetic sequence (the order of the letters in their DNA) could be important if they want to have children in the future. It could help them plan a pregnancy with more awareness. Tests during pregnancy to diagnose the condition before birth might also be crucial for these children.",
    "evidence": [
     {
      "src": "S15",
@@ -707,7 +755,7 @@
    "title": "Pregnancy and family planning"
   },
   {
-   "text": "Cleft lip and palate can affect self-esteem and psychological functioning in both children and their parents. Parental and social support can help reduce these psychological effects. A psychologist may be needed, especially for adults with unrealistic expectations about further treatment.",
+   "text": "Cleft lip and palate is linked to psychological effects that upset children's self-esteem and psychological functions. This also affects their parents, especially their mothers. Parental and social support seem to help by reducing these psychological effects. In one study, adults with unrealistic expectations about further treatment should be referred to a clinical psychologist.",
    "evidence": [
     {
      "src": "S18",
@@ -721,7 +769,7 @@
    "title": "Mental health"
   },
   {
-   "text": "Adults may desire further treatment, particularly for upper-lip and nose corrections. Nearly 63% of adult patients in one study asked for further treatment. Clinicians should be open to adult patients' requests for correction, but the patient's self-perception should also be critically explored.",
+   "text": "Some adults may want more treatment, especially to correct the upper lip and nose. In one study, nearly 63% of adult patients asked for further treatment. Doctors should be open to these requests. They should also look carefully, and with a critical eye, at how the patient sees themselves.",
    "evidence": [
     {
      "src": "S19",
@@ -739,7 +787,7 @@
   {
    "q": "Is distraction osteogenesis better than conventional orthognathic surgery for maxillary advancement?",
    "a": {
-    "text": "A review found that external and internal distraction osteogenesis is a reproducible and valuable alternative to standard orthognathic surgery procedures in the treatment of severe maxillary hypoplasia in cleft and palate patients, allowing maxillary correction during mixed dentition and unchanged or better velopharyngeal function.",
+    "text": "A review found that external and internal distraction osteogenesis is a reliable and useful alternative to standard jaw surgery for severe underdevelopment of the upper jaw in people with cleft lip and palate. It allows correction of the upper jaw during the mixed dentition stage and can keep or improve velopharyngeal function.",
     "evidence": [
      {
       "src": "S3",
@@ -748,7 +796,7 @@
     ]
    },
    "b": {
-    "text": "A clinical randomized controlled trial found no significant differences in speech and velopharyngeal function changes between distraction osteogenesis and conventional orthognathic surgery, concluding that DO has no advantage over CO for preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement.",
+    "text": "A clinical randomized controlled trial found no significant differences in speech and velopharyngeal function changes between distraction osteogenesis and conventional orthognathic surgery. It concluded that distraction osteogenesis has no advantage over conventional orthognathic surgery for preventing velopharyngeal incompetence and speech disturbance in moderate cleft maxillary advancement.",
     "evidence": [
      {
       "src": "S29",
@@ -821,7 +869,7 @@
    ]
   },
   {
-   "text": "There is a lack of comprehensive, valid, and reliable questionnaires for cleft lip and palate surgery, and further research is needed to develop and validate cleft-specific instruments for assessing satisfaction and outcomes.",
+   "text": "Questionnaires can be used to ask people how satisfied they are after cleft lip and palate surgery, and how well it worked. At the moment, there is a lack of questionnaires that cover everything needed, measure what they are meant to measure, and give consistent results. More research is needed to create questionnaires specifically for clefts and to check that they work well.",
    "evidence": [
     {
      "src": "S24",

@@ -33,10 +33,25 @@
    "url": "https://doi.org/10.1590/1806-9282.65.2.240",
    "kind": "review"
   },
+  "S15": {
+   "label": "Brili 2008: Effects of ramipril on endothelial function and the expression of proinflammatory cytokines and adhesion molecules in young normotensive subjects with successfully repaired coarctation of aorta: a randomized cross-over study",
+   "url": "https://doi.org/10.1016/j.jacc.2007.10.036",
+   "kind": "study"
+  },
   "S16": {
    "label": "Brili 2012: Effects of atorvastatin on endothelial function and the expression of proinflammatory cytokines and adhesion molecules in young subjects with successfully repaired coarctation of aorta",
    "url": "https://doi.org/10.1136/heartjnl-2011-300287",
    "kind": "study"
+  },
+  "S20": {
+   "label": "Leenen 1987: Postoperative hypertension after repair of coarctation of aorta in children: protective effect of propranolol?",
+   "url": "https://doi.org/10.1016/0002-8703(87)90930-6",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "NCT06150560: A Study of Angiotensin-II Receptor Blocker on Cardiovascular Remodeling (VALUE Trial)",
+   "url": "https://clinicaltrials.gov/study/NCT06150560",
+   "kind": "trial"
   },
   "S26": {
    "label": "NCT07086989: Cardiovascular Risk in Children With Chronic Conditions Study",
@@ -88,7 +103,7 @@
    ]
   },
   {
-   "text": "The narrowing increases left ventricular afterload and reduces lower-body perfusion, activating the renin-angiotensin-aldosterone system and causing upper-body hypertension. Compensatory mechanisms include left ventricular hypertrophy, dilation of vessels before and after the narrowing, and development of collateral flow through intercostal, internal mammary, and scapular vessels. The clinical presentation varies from a critically ill neonate with heart failure to an asymptomatic hypertensive adult, depending on the severity of the narrowing and collateral development.",
+   "text": "The narrowing makes the left side of the heart work harder and reduces blood flow to the lower body. This activates the body's renin-angiotensin-aldosterone system, which raises blood pressure in the upper body. The body tries to compensate by thickening the left ventricle, widening the vessels before and after the narrowing, and growing new blood flow through the intercostal, internal mammary, and scapular vessels. Symptoms can range from a very sick newborn with heart failure to an adult with high blood pressure who has no symptoms, depending on how severe the narrowing is and how well these compensatory mechanisms work.",
    "evidence": [
     {
      "src": "S2",
@@ -201,16 +216,6 @@
     }
    ],
    "value": "Upper extremity hypertension"
-  },
-  {
-   "text": "Most common long-term complication after repair",
-   "evidence": [
-    {
-     "src": "S2",
-     "quote": "Perhaps the most important and prevalent long-term complication is chronic hypertension, occurring in 35%-68% of patients."
-    }
-   ],
-   "value": "Chronic hypertension in 35 to 68%"
   }
  ],
  "urgent": [
@@ -230,7 +235,7 @@
      "quote": "Clinically, babies may show absent/feeble femoral pulse, delayed capillary refill, feeding problems, decreased responsiveness, metabolic acidosis, mesenteric ischemia, myocardial depression, etc."
     }
    ],
-   "sign": "A newborn who becomes pale, floppy, feeds poorly, or has weak or absent pulses in the legs"
+   "sign": "A newborn who feeds poorly, has weak or absent pulses in the legs, or shows decreased responsiveness"
   }
  ],
  "how": [
@@ -248,7 +253,7 @@
    ]
   },
   {
-   "text": "The narrowing obstructs blood flow from the heart to the lower body. This increases the pressure the heart must pump against (afterload) and reduces blood flow to the legs and abdomen. The kidneys sense the reduced flow and activate the renin-angiotensin-aldosterone system, which raises blood pressure in the upper body.",
+   "text": "The narrowing obstructs blood flow from the heart to the lower body. This increases the pressure the heart must pump against (afterload) and reduces blood flow to the legs and abdomen. This results in activation of the renin-angiotensin-aldosterone system, which raises blood pressure in the upper body.",
    "evidence": [
     {
      "src": "S2",
@@ -257,7 +262,7 @@
    ]
   },
   {
-   "text": "The heart responds by thickening the muscle of the left ventricle (hypertrophy) to pump against the increased pressure. This can lead to left ventricular dysfunction and heart failure.",
+   "text": "The heart responds by thickening the muscle of the left ventricle (hypertrophy) to pump against the increased pressure. Symptoms and complications secondary to hypertension include shortness of breath due to left ventricular dysfunction and heart failure.",
    "evidence": [
     {
      "src": "S2",
@@ -283,7 +288,7 @@
    ]
   },
   {
-   "text": "The abnormal tissue at the site of the coarctation can weaken the aortic wall, increasing the risk of aneurysm formation or dissection. Persistent hypertension and vascular dysfunction can lead to an increased risk of coronary disease.",
+   "text": "The tissue at the narrowed area and just beyond it is often abnormal, with weakening of the middle layer of the artery wall. This can lead to a higher chance of the aorta tearing or forming an aneurysm. Ongoing high blood pressure and problems with the blood vessels can also raise the risk of coronary disease, which remains the biggest cause of long-term death.",
    "evidence": [
     {
      "src": "S2",
@@ -414,7 +419,7 @@
    "repeat": "Annually after the first year"
   },
   {
-   "text": "CT angiography or cardiac magnetic resonance imaging can be done 6 to 12 months after intervention to detect late complications such as aneurysm, and repeated at five years or less depending on the findings. CMR is generally preferred over CT for serial imaging because it lacks ionizing radiation.",
+   "text": "A CT angiogram or a cardiac MRI can be done 6 to 12 months after the procedure to look for late problems such as an aneurysm. The scan is repeated at five years or less, depending on what is found. Cardiac MRI is usually preferred over CT for follow-up scans because it does not use ionising radiation.",
    "evidence": [
     {
      "src": "S2",
@@ -448,7 +453,7 @@
  ],
  "diagnosis": [
   {
-   "text": "The initial workup includes blood pressure measurements in all four extremities. Physical examination may reveal delayed or diminished femoral pulses, systolic hypertension in the upper extremities, and low or undetectable blood pressure in the lower extremities. An upper-to-lower extremity pressure gradient of 10 mmHg should raise suspicion, and a gradient of 35 mmHg or greater is highly specific for coarctation.",
+   "text": "The first tests include measuring blood pressure in all four limbs. On examination, the pulses in the legs may be late or weak, blood pressure in the arms may be high during systole, and blood pressure in the legs may be low or cannot be felt. A difference of 10 mmHg between arm and leg blood pressure should make doctors suspect coarctation. A difference of 35 mmHg or more is very specific for coarctation.",
    "evidence": [
     {
      "src": "S2",
@@ -465,7 +470,7 @@
    ]
   },
   {
-   "text": "Transthoracic echocardiography is the most widely used initial imaging modality. It can confirm the diagnosis, assess the pressure gradient, and identify associated cardiac abnormalities such as a bicuspid aortic valve. However, it has limitations in evaluating extra-cardiac structures and collateral circulation.",
+   "text": "A heart scan called transthoracic echocardiography is the test most often used to check for heart problems. It can confirm the diagnosis, measure the pressure difference, and find other heart issues, such as a bicuspid aortic valve. But it has limits in seeing structures outside the heart or the extra blood vessels that may form.",
    "evidence": [
     {
      "src": "S2",
@@ -527,7 +532,7 @@
  ],
  "alike": [
   {
-   "text": "Coarctation must be differentiated from interrupted aortic arch, in which there is a true discontinuity of the aortic walls rather than a narrowing.",
+   "text": "Coarctation must be told apart from an interrupted aortic arch. In an interrupted aortic arch, the wall of the aorta is actually broken, rather than just narrowed.",
    "evidence": [
     {
      "src": "S2",
@@ -570,7 +575,7 @@
    "standing": "In use"
   },
   {
-   "text": "Stent implantation has become the mainstay of interventional treatment for coarctation, particularly in older children, adolescents, and adults. In the Coarctation of the Aorta Stent Trial (COAST) I trial, stent placement was successful in 99% of 105 children and adults. Stent placement is considered reasonable in patients weighing more than 30 kg.",
+   "text": "Stent implantation has become the mainstay of interventional treatment for coarctation. In the Coarctation of the Aorta Stent Trial (COAST) I trial, stent placement was successful in 99% of 105 children and adults. Stent placement is considered reasonable in patients weighing more than 30 kg.",
    "evidence": [
     {
      "src": "S2",
@@ -586,7 +591,7 @@
     }
    ],
    "name": "Stent implantation",
-   "use": "To open the narrowed aorta in older children, adolescents, and adults",
+   "use": "To open the narrowed aorta",
    "watch": "",
    "standing": "In use"
   },
@@ -612,7 +617,7 @@
    "standing": "In use"
   },
   {
-   "text": "Covered stents, which have a polytetrafluoroethylene sleeve, can exclude aneurysms from the circulation and may prevent endoleaks within the sleeved section of the stent. Some studies have suggested routine use of covered stents in face of more severe degree of coarctation and in older patients. The COAST II trial showed a 92% success rate with covered stents in 158 patients.",
+   "text": "Covered stents usually have a polytetrafluoroethylene sleeve. This sleeve can keep an aneurysm out of the blood flow and may stop leaks inside the sleeved part of the stent. Some studies have suggested using covered stents routinely when the coarctation is more severe or in older patients. The COAST II trial looked at 158 patients with native or recurrent coarctation and found a 92% success rate with covered stents.",
    "evidence": [
     {
      "src": "S2",
@@ -657,6 +662,69 @@
    "use": "To improve endothelial function and reduce inflammation in repaired coarctation",
    "watch": "Short-term study; long-term benefits are not yet established",
    "standing": "In trials"
+  },
+  {
+   "text": "In a small study of children, propranolol started before surgery reduced the rise in systolic blood pressure and heart rate after coarctation repair, but diastolic blood pressure rose faster than with placebo, though to the same extent.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "A randomized, placebo-controlled, double-blind, age-stratified design was employed."
+    },
+    {
+     "src": "S20",
+     "quote": "Propranolol (n = 11, mean age 9.4 years) or placebo (n = 12, mean age 10.2 years) was started 2 days before surgery and continued until 6 days after surgery."
+    },
+    {
+     "src": "S20",
+     "quote": "In patients on propranolol, systolic blood pressure, heart rate, cardiac index and PRA showed only negligible increases."
+    },
+    {
+     "src": "S20",
+     "quote": "However, diastolic blood pressure, increased even faster with propranolol than with placebo but to the same extent."
+    },
+    {
+     "src": "S20",
+     "quote": "We conclude that nonselective beta blockade ameliorates the hyperdynamic circulation and increase in systolic blood pressure following coarctectomy."
+    }
+   ],
+   "name": "Beta blockers",
+   "use": "To limit the rise in blood pressure around coarctation repair in children",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "In a small study of young people with normal blood pressure and successfully repaired coarctation, ramipril improved the lining of blood vessels and lowered inflammatory markers. Losartan is being studied to see how well it works in this condition.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Twenty young individuals age 27.3 +/- 2.4 years old with SCR 13.9 +/- 2.2 years previously, received ramipril 5 mg/day for 4 weeks in a randomized, cross-over, controlled trial."
+    },
+    {
+     "src": "S15",
+     "quote": "Ramipril reversed the impaired endothelial function and decreased the expression of proinflammatory cytokine IL-6, sCD40L, and adhesion molecules in normotensive subjects with SCR."
+    },
+    {
+     "src": "S24",
+     "quote": "The purpose of this study is to evaluate the effectiveness and mechanism of action of Losartan in the treatment of coarctation of aorta."
+    }
+   ],
+   "name": "ACE inhibitors or angiotensin receptor blockers",
+   "use": "Blood vessel health after repair and a study of losartan for the condition",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "In one small study, it was used to treat high blood pressure after repair, but it did not control the blood pressure in some patients.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Only in the placebo group was the code broken in the intensive care unit because of hypertension uncontrolled by sodium nitroprusside; this occurred in 6 of 12 patients."
+    }
+   ],
+   "name": "Sodium nitroprusside",
+   "use": "High blood pressure after coarctation repair",
+   "watch": "It did not control the blood pressure in some patients",
+   "standing": "In use"
   }
  ],
  "family": [
@@ -675,7 +743,7 @@
    "q": "Is this inherited?"
   },
   {
-   "text": "Coarctation is associated with genetic syndromes such as Turner syndrome, Williams-Beuren syndrome, Noonan syndrome, and PHACES syndrome.",
+   "text": "Coarctation is linked to several conditions, including Turner syndrome, Williams-Beuren syndrome, Noonan syndrome, and PHACES syndrome.",
    "evidence": [
     {
      "src": "S2",
@@ -691,7 +759,7 @@
  ],
  "living": [
   {
-   "text": "Usually, normotensive patients at rest and with exercise lead normal lives without restriction, excluding extensive static sports. Patients with chronic hypertension, residual obstruction, or other complications should avoid strenuous sports and heavy exercises.",
+   "text": "Usually, patients whose blood pressure is normal at rest and during exercise can live normal lives without limits, except for very static sports. Patients with long-standing high blood pressure, a remaining blockage, or other complications should avoid hard sports and heavy exercise.",
    "evidence": [
     {
      "src": "S2",
@@ -709,7 +777,7 @@
   {
    "q": "Is balloon angioplasty or stenting preferred for native coarctation in older children and adults?",
    "a": {
-    "text": "A meta-analysis showed that balloon dilation is less likely to achieve treatment success compared to stenting, with an odds ratio for re-coarctation of 7.01 and for aortic wall injuries of 3.340.",
+    "text": "A recent meta-analysis found that balloon dilation is less likely to achieve treatment success than stenting. Treatment success was measured by the proportion of patients achieving a blood pressure gradient of 20 mmHg or less. The odds ratio for re-coarctation was 7.01 for balloon dilation versus stenting, and 3.340 for aortic wall injuries.",
     "evidence": [
      {
       "src": "S2",
@@ -718,7 +786,7 @@
     ]
    },
    "b": {
-    "text": "Balloon angioplasty is still a preferred option in older children and is the preferred choice for re-coarctation after previous surgical repair, as the scar tissue has a lower tendency for vascular remodeling and aortic wall injury occurs in only 1 to 2% of cases. However, it has a high rate of re-coarctation after native coarctation repair.",
+    "text": "Balloon angioplasty is still the preferred treatment for older children. It is also the preferred choice for younger patients whose narrowing has come back after earlier surgery. The scar tissue is less likely to change shape, and injury to the aortic wall happens in only 1 to 2% of cases. However, the narrowing often comes back after treatment of the original, unoperated narrowing.",
     "evidence": [
      {
       "src": "S9",
@@ -769,7 +837,7 @@
    ]
   },
   {
-   "text": "Among postsurgical era patients, the long-term survival has not significantly changed between older and contemporary cohorts, despite advances in management techniques and medical management.",
+   "text": "Among patients treated in the surgical era, long-term survival has not changed significantly between older and more recent groups, even though treatment techniques and medicines have improved.",
    "evidence": [
     {
      "src": "S9",
@@ -782,7 +850,7 @@
    ]
   },
   {
-   "text": "The underlying mechanisms driving the elevated cardiovascular risk in children with chronic conditions remain poorly understood. At present, no effective interventions specifically target its root causes.",
+   "text": "The reasons why children with long-term conditions have a higher risk of heart and blood vessel problems are not well understood. At present, there are no effective treatments that specifically target the root causes.",
    "evidence": [
     {
      "src": "S26",

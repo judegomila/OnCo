@@ -1,0 +1,649 @@
+{
+ "orpha": "536",
+ "slug": "systemic-lupus-erythematosus",
+ "name": "Systemic lupus erythematosus",
+ "synonyms": [
+  "Disseminated lupus erythematosus",
+  "SLE"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:536",
+   "url": "https://www.orpha.net/en/disease/detail/536",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Fanouriakis 2019: 2019 update of the EULAR recommendations for the management of systemic lupus erythematosus",
+   "url": "https://doi.org/10.1136/annrheumdis-2019-215089",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Fanouriakis 2024: EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+   "url": "https://doi.org/10.1136/ard-2023-224762",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Andreoli 2017: EULAR recommendations for women's health and the management of family planning, assisted reproduction, pregnancy and menopause in patients with systemic lupus erythematosus and/or antiphospholipid syndrome",
+   "url": "https://doi.org/10.1136/annrheumdis-2016-209770",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Fanouriakis 2021: Update οn the diagnosis and management of systemic lupus erythematosus",
+   "url": "https://doi.org/10.1136/annrheumdis-2020-218272",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Fava 2019: Systemic lupus erythematosus: Diagnosis and clinical management",
+   "url": "https://doi.org/10.1016/j.jaut.2018.11.001",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Durcan 2019: Management strategies and future directions for systemic lupus erythematosus in adults",
+   "url": "https://doi.org/10.1016/s0140-6736(19)30237-5",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Tsokos 2016: New insights into the immunopathogenesis of systemic lupus erythematosus",
+   "url": "https://doi.org/10.1038/nrrheum.2016.186",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Kaul 2016: Systemic lupus erythematosus",
+   "url": "https://doi.org/10.1038/nrdp.2016.39",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Kiriakidou 2020: Systemic Lupus Erythematosus",
+   "url": "https://doi.org/10.7326/aitc202006020",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Barber 2021: Global epidemiology of systemic lupus erythematosus",
+   "url": "https://doi.org/10.1038/s41584-021-00668-1",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Siegel 2024: Systemic Lupus Erythematosus: A Review",
+   "url": "https://doi.org/10.1001/jama.2024.2315",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Rees 2017: The worldwide incidence and prevalence of systemic lupus erythematosus: a systematic review of epidemiological studies",
+   "url": "https://doi.org/10.1093/rheumatology/kex260",
+   "kind": "review"
+  },
+  "S19": {
+   "label": "Merrill 2010: Efficacy and safety of rituximab in moderately-to-severely active systemic lupus erythematosus: the randomized, double-blind, phase II/III systemic lupus erythematosus evaluation of rituximab trial",
+   "url": "https://doi.org/10.1002/art.27233",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Cervera 1993: Systemic lupus erythematosus: clinical and immunologic patterns of disease expression in a cohort of 1,000 patients. The European Working Party on Systemic Lupus Erythematosus",
+   "url": "https://doi.org/10.1097/00005792-199303000-00005",
+   "kind": "study"
+  },
+  "S51": {
+   "label": "FDA label: Medrol",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+   "kind": "label"
+  },
+  "S53": {
+   "label": "FDA label: Hydrocortisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+   "kind": "label"
+  },
+  "S54": {
+   "label": "FDA label: ZEMA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Systemic lupus erythematosus (SLE) is a chronic autoimmune condition where the immune system attacks the body's own tissues, causing inflammation in many organs. It most often affects women of childbearing age and can cause symptoms in the skin, joints, kidneys, and blood.",
+  "evidence": [
+   {
+    "src": "S14",
+    "quote": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by inflammation and immune-mediated injury to multiple organ systems, including the mucocutaneous, musculoskeletal, hematologic, and kidney systems."
+   },
+   {
+    "src": "S13",
+    "quote": "Systemic lupus erythematosus (SLE) is an autoimmune disease with protean manifestations that predominantly affects young women."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "SLE is a chronic autoimmune disease with a highly variable clinical course. It is characterized by the formation of nuclear autoantigens and immune complexes that cause inflammation and damage to multiple organ systems, including the skin, joints, kidneys, and nervous system. The disease may follow a chronic or relapsing-remitting course, with periods of active disease (flares) and periods of remission.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Systemic lupus erythematosus (SLE) is an autoimmune disease characterised by the loss of self-tolerance and formation of nuclear autoantigens and immune complexes resulting in inflammation of multiple organs. The clinical presentation of SLE is heterogeneous, can involve one or more organs, including the skin, kidneys, joints, and nervous system, and take a chronic or relapsing and remitting disease course."
+    },
+    {
+     "src": "S5",
+     "quote": "Clinical heterogeneity, unpredictable course and flares are characteristics of systemic lupus erythematosus (SLE)."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis is primarily clinical and can be challenging due to the wide range of symptoms. While there are no universally accepted diagnostic criteria, the EULAR/ACR classification criteria are used for research and are highly sensitive and specific. These criteria include clinical features like fever, rash, and arthritis, as well as immunologic markers such as specific autoantibodies and low complement levels.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Although there are no uniformly accepted diagnostic criteria for SLE, the 2019 European Alliance of Associations for Rheumatology (formerly the European League Against Rheumatism)/American College of Rheumatology classification criteria developed for scientific study are an estimated 96.1% sensitive and 93.4% specific for SLE."
+    },
+    {
+     "src": "S11",
+     "quote": "Diagnosis is primarily clinical and remains challenging because of the heterogeneity of SLE."
+    },
+    {
+     "src": "S14",
+     "quote": "These classification criteria include both clinical factors, such as fever, cytopenia, rash, arthritis, and proteinuria, which may be indicative of lupus nephritis; and immunologic measures, such as SLE-specific autoantibodies and low complement levels."
+    }
+   ]
+  },
+  {
+   "text": "Treatment aims to achieve remission or low disease activity and prevent flares. Hydroxychloroquine is recommended for all patients. Glucocorticoids are used as bridging therapy and should be minimised for maintenance and withdrawn when possible.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "HCQ is recommended for all patients with lupus at a target dose 5 mg/kg real body weight/day, considering the individual's risk for flares and retinal toxicity. GC are used as 'bridging therapy' during periods of disease activity; for maintenance treatment, they should be minimised to equal or less than 5 mg/day (prednisone equivalent) and, when possible, withdrawn."
+    },
+    {
+     "src": "S2",
+     "quote": "Treatment in SLE aims at remission or low disease activity and prevention of flares."
+    }
+   ]
+  },
+  {
+   "text": "Lupus nephritis is a common complication, occurring in about 40% of people with SLE. It requires individualized care to minimize toxicity.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Approximately 40% of people with SLE develop lupus nephritis, and an estimated 10% of people with lupus nephritis develop end-stage kidney disease after 10 years."
+    },
+    {
+     "src": "S12",
+     "quote": "Lupus nephritis is the most common target-organ manifestation and requires individualized care to minimize toxicity."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Mostly affects women",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Approximately 90% of people with SLE are female."
+    }
+   ],
+   "value": "90% female"
+  },
+  {
+   "text": "Common kidney involvement",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Approximately 40% of people with SLE develop lupus nephritis"
+    }
+   ],
+   "value": "40% develop lupus nephritis"
+  },
+  {
+   "text": "Global prevalence",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Approximately 3.4 million people worldwide have received a diagnosis of SLE."
+    }
+   ],
+   "value": "3.4 million worldwide"
+  },
+  {
+   "text": "Relapsing-remitting course",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Approximately 70% of patients follow a relapsing-remitting course"
+    }
+   ],
+   "value": "70% relapsing-remitting"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Genes may interact with things in the environment, such as UV light, Epstein-Barr virus infection, and hormones. This might start the disease. It can then cause the immune system to work wrongly. This affects cytokines, T cells, B cells, and macrophages.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Genetic interactions with environmental factors, particularly UV light exposure, Epstein-Barr virus infection and hormonal factors, might initiate the disease, resulting in immune dysregulation at the level of cytokines, T cells, B cells and macrophages."
+    }
+   ]
+  },
+  {
+   "text": "Systemic lupus erythematosus (SLE) is an autoimmune disease. The body stops recognising itself as “self”. It makes antibodies against parts of the cell nucleus. These form immune complexes. This causes inflammation in several organs.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Systemic lupus erythematosus (SLE) is an autoimmune disease characterised by the loss of self-tolerance and formation of nuclear autoantigens and immune complexes resulting in inflammation of multiple organs."
+    }
+   ]
+  },
+  {
+   "text": "SLE develops through several processes. Autoantibodies and immune complexes are present. The complement system is activated. Cytokines, including type I interferons, are dysregulated. The body also fails to clear nucleic acids after cell death.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "The SLE complex pathogenesis involves multiple cellular components of the innate and immune systems, presence of autoantibodies and immunocomplexes, engagement of the complement system, dysregulation of several cytokines including type I interferons, and disruption of the clearance of nucleic acids after cell death."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "SLE can begin in childhood. Children more often have a malar rash and kidney problems at diagnosis than adults. In one study, 55% of children had a malar rash compared with 39% of adults. 28% of children had nephropathy compared with 15% of adults.",
+   "evidence": [
+    {
+     "src": "S24",
+     "quote": "The childhood-onset patients more often had malar rashes (55% vs 39%) and nephropathy (28% vs 15%) as presenting manifestations."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "Systemic lupus erythematosus (SLE) is an autoimmune disease. It has many different symptoms. It mainly affects young women.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Systemic lupus erythematosus (SLE) is an autoimmune disease with protean manifestations that predominantly affects young women."
+    }
+   ],
+   "age": "Young adulthood",
+   "title": "Young adulthood"
+  },
+  {
+   "text": "Incidence peaks in middle adulthood and occurs later for men.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Incidence peaked in middle adulthood and occurred later for men."
+    }
+   ],
+   "age": "Middle adulthood",
+   "title": "Middle adulthood"
+  },
+  {
+   "text": "Older patients (age 50 or older) are less likely to have malar rash, arthritis, or kidney disease as their first symptom.",
+   "evidence": [
+    {
+     "src": "S24",
+     "quote": "The older-onset patients (age 50 or older) less often showed malar rash (21% vs 42%), arthritis (52% vs 71%), and nephropathy (3% vs 17%) as the first symptom."
+    }
+   ],
+   "age": "Older age",
+   "title": "Older age"
+  }
+ ],
+ "body": [
+  {
+   "text": "A malar (butterfly) rash across the cheeks and nose is a frequent manifestation. Photosensitivity and oral ulcers are occasional.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Malar rash: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Cutaneous photosensitivity: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Oral ulcer: Occasional (29-5%)."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin"
+  },
+  {
+   "text": "Arthritis is a frequent manifestation, often affecting multiple joints.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Arthritis: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Polyarticular arthritis: Frequent (79-30%)."
+    }
+   ],
+   "part": "Joints",
+   "name": "Joints"
+  },
+  {
+   "text": "Lupus nephritis is a frequent complication of SLE. Protein in the urine is also a very frequent feature.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Lupus nephritis: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Proteinuria: Very frequent (99-80%)."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Kidneys"
+  },
+  {
+   "text": "The disease can cause a reduction in the number of red blood cells (anemia), white blood cells (leukopenia), and platelets (thrombocytopenia).",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Leukopenia: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Thrombocytopenia: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Hemolytic anemia: Occasional (29-5%)."
+    }
+   ],
+   "part": "Blood",
+   "name": "Blood"
+  },
+  {
+   "text": "Neuropsychiatric manifestations can include seizures and mood disorders like depression.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Seizure: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Depression: Occasional (29-5%)."
+    }
+   ],
+   "part": "Nervous system",
+   "name": "Nervous system"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Doctors check disease activity, kidney function, and blood test markers. This helps diagnose disease flares. It also helps monitor for bad outcomes in pregnancy.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Assessment of disease activity, renal function and serological markers is important for diagnosing disease flares and monitoring for obstetrical adverse outcomes."
+    }
+   ],
+   "organ": "General",
+   "test": "Disease activity, renal function, serological markers",
+   "who": "Pregnant women",
+   "start": "",
+   "repeat": ""
+  },
+  {
+   "text": "Fetal echocardiography is recommended if fetal dysrhythmia or myocarditis is suspected. This is especially true if anti-Ro/SSA and/or anti-La/SSB antibodies are positive.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Fetal echocardiography is recommended in cases of suspected fetal dysrhythmia or myocarditis, especially in patients with positive anti-Ro/SSA and/or anti-La/SSB antibodies (2/C)"
+    }
+   ],
+   "organ": "Fetal heart",
+   "test": "Fetal echocardiography",
+   "who": "Pregnant women with suspected fetal dysrhythmia or myocarditis, especially with positive anti-Ro/SSA and/or anti-La/SSB antibodies",
+   "start": "",
+   "repeat": ""
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Diagnosis is mainly clinical. It remains difficult because SLE is very varied.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Diagnosis is primarily clinical and remains challenging because of the heterogeneity of SLE."
+    }
+   ]
+  },
+  {
+   "text": "So far, SLE diagnosis is still clinical. A few cases are negative on blood tests.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "To date, diagnosis of SLE remains clinical with a few cases being negative for serologic tests."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Hydroxychloroquine is recommended for all patients with lupus, considering the individual's risk for flares and retinal toxicity.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "HCQ is recommended for all patients with lupus at a target dose 5 mg/kg real body weight/day, considering the individual's risk for flares and retinal toxicity."
+    }
+   ],
+   "name": "Hydroxychloroquine",
+   "use": "For all patients with SLE",
+   "watch": "Retinal toxicity",
+   "standing": "In use"
+  },
+  {
+   "text": "Glucocorticoids are used as bridging therapy during periods of disease activity and should be minimised for maintenance treatment and withdrawn when possible.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "GC are used as 'bridging therapy' during periods of disease activity; for maintenance treatment, they should be minimised to equal or less than 5 mg/day (prednisone equivalent) and, when possible, withdrawn."
+    }
+   ],
+   "name": "Glucocorticoids (e.g., prednisone)",
+   "use": "As bridging therapy during periods of disease activity",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Mycophenolate or low-dose intravenous cyclophosphamide are recommended as anchor drugs for active lupus nephritis.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "For active lupus nephritis, GC, mycophenolate or low-dose intravenous CYC are recommended as anchor drugs"
+    }
+   ],
+   "name": "Immunosuppressants (e.g., mycophenolate, cyclophosphamide)",
+   "use": "For active lupus nephritis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Belimumab is a biologic drug. It is approved for active SLE and lupus nephritis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Three SLE medications were recently approved by the Food and Drug Administration: belimumab (for active SLE in 2011 and for lupus nephritis in 2020)"
+    }
+   ],
+   "name": "Belimumab",
+   "use": "For active SLE and lupus nephritis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Anifrolumab is approved for active SLE.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Three SLE medications were recently approved by the Food and Drug Administration: belimumab (for active SLE in 2011 and for lupus nephritis in 2020), voclosporin (for lupus nephritis), and anifrolumab (for active SLE)."
+    }
+   ],
+   "name": "Anifrolumab",
+   "use": "For active SLE",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Voclosporin is a drug approved for lupus nephritis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Three SLE medications were recently approved by the Food and Drug Administration: belimumab (for active SLE in 2011 and for lupus nephritis in 2020), voclosporin (for lupus nephritis), and anifrolumab (for active SLE)."
+    }
+   ],
+   "name": "Voclosporin",
+   "use": "For lupus nephritis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Rituximab should be considered in refractory disease but did not meet its primary endpoint in a major trial.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "CYC and rituximab should be considered in organ-threatening and refractory disease, respectively."
+    },
+    {
+     "src": "S19",
+     "quote": "No differences were observed between placebo and rituximab in the primary and secondary efficacy end points, including the BILAG-defined response, in terms of both area under the curve and landmark analyses."
+    }
+   ],
+   "name": "Rituximab",
+   "use": "For refractory disease",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Medrol and hydrocortisone labels say they can be used during a flare-up or as ongoing treatment in chosen cases of systemic lupus erythematosus. They can also help the body get rid of extra fluid or reduce protein in the urine in nephrotic syndrome, without kidney failure, caused by lupus erythematosus. The ZEMA label says it is for treating systemic lupus erythematosus. It is also to help the body get rid of extra fluid or reduce protein in the urine in nephrotic syndrome caused by lupus erythematosus.",
+   "evidence": [
+    {
+     "src": "S51",
+     "quote": "3. Collagen Diseases During an exacerbation or as maintenance therapy in selected cases of: Systemic lupus erythematosus"
+    },
+    {
+     "src": "S51",
+     "quote": "10. Edematous States To induce a diuresis or remission of proteinuria in the nephrotic syndrome, without uremia, of the idiopathic type or that due to lupus erythematosus."
+    },
+    {
+     "src": "S53",
+     "quote": "3. Collagen Diseases During an exacerbation or as maintenance therapy in selected cases of: Systemic lupus erythematosus"
+    },
+    {
+     "src": "S53",
+     "quote": "10. Edematous States To induce a diuresis or remission of proteinuria in the nephrotic syndrome, without uremia, of the idiopathic type or that due to lupus erythematosus."
+    },
+    {
+     "src": "S54",
+     "quote": "For the treatment of dermatomyositis, polymyositis, and systemic lupus erythematosus."
+    },
+    {
+     "src": "S54",
+     "quote": "Renal diseases To induce a diuresis or remission of proteinuria in idiopathic nephrotic syndrome or that due to lupus erythematosus."
+    }
+   ],
+   "name": "Medrol, hydrocortisone and ZEMA",
+   "use": "During an exacerbation or as maintenance therapy in selected cases of systemic lupus erythematosus, and to induce a diuresis or remission of proteinuria in the nephrotic syndrome due to lupus erythematosus",
+   "watch": "",
+   "standing": "Approved"
+  }
+ ],
+ "family": [
+  {
+   "text": "Rare, inherited, single-gene complement deficiencies are strongly linked to SLE. But in most patients, the disease is inherited in a polygenic manner.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Rare, inherited, single-gene complement deficiencies are strongly associated with SLE, but the disease is inherited in a polygenic manner in most patients."
+    }
+   ],
+   "q": "Is SLE inherited?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Most women with SLE can have successful pregnancies. Steps can be taken to lower the risks of bad outcomes for the mother or baby.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Most women can have successful pregnancies and measures can be taken to reduce the risks of adverse maternal or fetal outcomes."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Looking after SLE includes lifestyle changes. One is to stay out of ultraviolet light.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "This includes 1) lifestyle changes such as avoidance of ultraviolet light; 2) prevention of comorbidities including coronary artery disease, osteoporosis, infections, and drug toxicities; 3) use of immunomodulators (i.e. hydroxychloroquine and vitamin D); and 4) immunosuppressants and targeted therapy."
+    }
+   ],
+   "title": "Work and school"
+  },
+  {
+   "text": "Depression can happen in people with SLE. It is an occasional feature, reported in 5 to 29 percent of people.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Depression: Occasional (29-5%)."
+    }
+   ],
+   "title": "Mental health"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is my specific type of lupus and which organs are affected?",
+    "What are the goals of my treatment plan?",
+    "How will we monitor my disease activity?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "What are the side effects of my medications and how can we manage them?",
+    "When can I expect to reduce my steroid dose?",
+    "What should I do if I think I'm having a flare?"
+   ]
+  },
+  {
+   "when": "Planning for the future",
+   "qs": [
+    "How does my condition affect my ability to have children?",
+    "What lifestyle changes can help me manage my lupus?",
+    "How often should I have check-ups for other health problems like heart disease?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "SLE has many causes. The environment, chance events, and genes all play a part.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "The aetiology of systemic lupus erythematosus (SLE) is multifactorial, and includes contributions from the environment, stochastic factors, and genetic susceptibility."
+    }
+   ]
+  },
+  {
+   "text": "More mild cases are now found at first. But almost half get worse over time.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "There is increased recognition of milder cases at presentation, but almost half of them progress overtime to more severe disease."
+    }
+   ]
+  }
+ ]
+}

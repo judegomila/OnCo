@@ -193,7 +193,7 @@
    ]
   },
   {
-   "text": "Management of chronic chagasic cardiomyopathy focuses on treating heart failure, arrhythmias, and thromboembolism. Beta-blockers are considered safe and should be encouraged in patients with heart failure. Heart transplantation is the only option in advanced heart failure. Digestive disease may need conservative or surgical treatment depending on severity.",
+   "text": "Management of chronic chagasic cardiomyopathy focuses on treating the three main syndromes. Beta-blockers are considered safe and should be encouraged in patients with heart failure. In severe cases, heart transplantation is the only treatment option. Digestive disease may need conservative or surgical treatment depending on severity.",
    "evidence": [
     {
      "src": "S2",
@@ -255,12 +255,8 @@
  "urgent": [],
  "how": [
   {
-   "text": "The parasite Trypanosoma cruzi enters the body, usually through the skin where a triatomine bug has bitten, or through the mouth, blood, or from mother to child.",
+   "text": "The parasite Trypanosoma cruzi can enter the body through the skin or the periorbital mucosa, or through the mouth, blood, or from mother to child.",
    "evidence": [
-    {
-     "src": "S11",
-     "quote": "CD is a vector-borne disease, being the parasite transmitted by blood-sucking bugs (also known as “kissing-bug”) from subfamily Triatominiae (, )."
-    },
     {
      "src": "S11",
      "quote": "In the case of vector transmission, the infected individual can present clinical signs resulting from T. cruzi inoculation at the portal of entry: chagoma when the entry occurred through the skin or Romaña's sign when it occurred through the periorbital mucosa ()."
@@ -428,7 +424,7 @@
    "name": "Gut"
   },
   {
-   "text": "The nervous system is rarely affected. Some people may develop peripheral neuropathy or, very rarely, encephalitis.",
+   "text": "The nervous system is very rarely affected. Some people may develop peripheral neuropathy or encephalitis, both of which are very rare.",
    "evidence": [
     {
      "src": "S1",
@@ -513,7 +509,7 @@
  "alike": [],
  "treatments": [
   {
-   "text": "Benznidazole is an antiparasitic drug. It is effective in acute, congenital, and reactivated infections. In a nonrandomized study of 566 adults with chronic infection but no heart failure, fewer treated patients had disease progression or new electrocardiogram abnormalities compared with untreated patients. In a long-term study, cure was found in 76% of acute patients but only 8% of those with chronic forms. It has an FDA label for children aged 2 to 12.",
+   "text": "Benznidazole is an antiparasitic medicine. It is effective in acute, congenital, and reactivated infections. In a nonrandomized study of 566 adults with chronic infection but no heart failure, fewer treated patients had disease progression or new electrocardiogram abnormalities compared with untreated patients. In a long-term study, cure was found in 76% of acute patients but only 8% of those with chronic forms. It has an FDA label for children aged 2 to 12.",
    "evidence": [
     {
      "src": "S11",
@@ -538,11 +534,11 @@
    ],
    "name": "Benznidazole",
    "use": "Acute, congenital, and reactivated Chagas disease; may slow heart disease in chronic disease",
-   "watch": "Treatment is often discontinued due to a required prolonged course and various adverse effects.",
+   "watch": "Treatment is often stopped because it must be taken for a long time and can cause side effects.",
    "standing": "Approved"
   },
   {
-   "text": "Nifurtimox (LAMPIT) is another antiparasitic drug. It is used in acute, congenital, and reactivated infections. It has an FDA label for pediatric patients from birth to under 18 years weighing at least 2.5 kg. It is not recommended to be used during pregnancy as data from animal studies indicate that it may harm the baby.",
+   "text": "Nifurtimox is an antiparasitic medicine. It is used for acute, congenital, and reactivated infections. The FDA label covers children from birth to under 18 years who weigh at least 2.5 kg. Animal studies suggest it can harm a baby, so it is not recommended in pregnancy.",
    "evidence": [
     {
      "src": "S11",
@@ -559,7 +555,7 @@
    ],
    "name": "Nifurtimox (LAMPIT)",
    "use": "Acute, congenital, and reactivated Chagas disease",
-   "watch": "Treatment is often discontinued due to a required prolonged course and various adverse effects. It is not recommended to be used during pregnancy as data from animal studies indicate that it may harm the baby.",
+   "watch": "Treatment is often stopped because it must be taken for a long time and can cause side effects. It is not recommended in pregnancy because animal studies suggest it can harm the baby.",
    "standing": "Approved"
   },
   {
@@ -615,7 +611,7 @@
    "standing": "In trials"
   },
   {
-   "text": "E1224 is a new drug. In one proof-of-concept trial, it displayed a transient, suppressive effect on parasite clearance, whereas benznidazole showed early and sustained efficacy until 12 months of follow-up.",
+   "text": "E1224 is a new medicine. In one proof-of-concept trial in adults with chronic indeterminate Chagas disease, it temporarily reduced the parasite level in the blood, but the effect did not last. Benznidazole reduced the parasite level early and the effect lasted until 12 months of follow-up.",
    "evidence": [
     {
      "src": "S23",
@@ -624,10 +620,14 @@
     {
      "src": "S23",
      "quote": "E1224 displayed a transient, suppressive effect on parasite clearance, whereas benznidazole showed early and sustained efficacy until 12 months of follow-up."
+    },
+    {
+     "src": "S23",
+     "quote": "In this proof-of-concept, double-blind, randomised phase 2 clinical trial, we recruited adults (18-50 years) with confirmed diagnosis of Trypanosoma cruzi infection from two outpatient units in Bolivia."
     }
    ],
    "name": "E1224",
-   "use": "Chronic Chagas disease",
+   "use": "Chronic indeterminate Chagas disease in adults",
    "watch": "",
    "standing": "In trials"
   },
@@ -647,11 +647,24 @@
    "use": "Chronic Chagas disease",
    "watch": "",
    "standing": "In trials"
+  },
+  {
+   "text": "Amiodarone is a medicine that controls the heart's electrical signals. It is used in people with Chagas disease when the heart beats in a dangerous, irregular way. In one study, people with Chagas heart disease and life-threatening irregular beats who had a small device put in to shock the heart back to a normal rhythm, together with amiodarone, had a lower risk of dying than those given amiodarone alone. Amiodarone can also harm the thyroid gland, and it has been studied in Chagas disease because it may also act against the parasite itself.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Amiodarone is a class III antiarrhythmic agent frequently used for the treatment of symptomatic patients with the clinical cardiac form of CD. It has direct activity against T. cruzi , both in vitro and in vivo, and potent synergistic activity with POSA. In addition to disrupting Ca 2+ homeostasis in T. cruzi by inducing Ca 2+ release from intracellular stores, specifically the single giant mitochondrion, amiodarone also blocks ergosterol biosynthesis. Treatment with amiodarone was associated with clinical improvement in at least one clinical case of human CD. An observational study showed that cardioverter-defibrillator implantation plus amiodarone reduced the risk of all-cause mortality and sudden death compared with amiodarone alone in chagasic patients with heart disease and life-threatening ventricular arrhythmias. Currently, one clinical trial with amiodarone is ongoing ( ClinicalTrials.gov Identifier: NCT01722942 ), in which the efficacy of an implantable cardioverter defibrillator is compared with that of amiodarone in the primary prevention of all-cause mortality in high-risk patients with chagasic cardiomyopathy and nonsustained ventricular tachycardia; the estimated study completion date is 2019. The main advantage of amiodarone is its dual role; it is a commonly used antiarrhythmic drug as well as a potent and selective anti- T. cruzi agent. More recently, potent anti- T. cruzi activity was demonstrated in vitro with dronedarone, an amiodarone derivative designed to eliminate the thyroid toxicity frequently observed with amiodarone treatment; importantly, the 50% inhibitory concentrations against parasites were lower than those previously reported for amiodarone. These results suggest a possible future repurposing of dronedarone for CD treatment."
+    }
+   ],
+   "name": "Amiodarone",
+   "use": "Irregular heartbeats in Chagas heart disease",
+   "watch": "Thyroid problems are a known risk of this medicine",
+   "standing": "In use"
   }
  ],
  "family": [
   {
-   "text": "Chagas disease is not inherited. It is an infection that can be passed from mother to child during pregnancy or birth.",
+   "text": "Chagas disease is not inherited. It is an infection that can be passed from mother to child.",
    "evidence": [
     {
      "src": "S11",
@@ -661,7 +674,7 @@
    "q": "Is Chagas disease inherited?"
   },
   {
-   "text": "The risk of a baby being infected when the mother has Chagas disease is around 5 percent. Testing and treatment of the mother before pregnancy can reduce this risk.",
+   "text": "The risk of a baby being infected when the mother has Chagas disease is around 5 percent. Treating women of childbearing age can prevent congenital infection.",
    "evidence": [
     {
      "src": "S11",
@@ -677,7 +690,7 @@
  ],
  "living": [
   {
-   "text": "Treatment of chronic Chagas disease during pregnancy is not recommended due to risk of embryo-fetal toxicity from benznidazole or nifurtimox. If a pregnant woman presents with acute symptomatic Chagas disease, the risks versus benefits of treatment to the mother and the fetus should be evaluated on a case-by-case basis.",
+   "text": "Treating chronic Chagas disease in pregnancy is not recommended because benznidazole or nifurtimox can harm the developing baby. If a pregnant woman has acute symptomatic Chagas disease, the risks and benefits of treatment for the mother and the baby should be weighed case by case.",
    "evidence": [
     {
      "src": "S38",

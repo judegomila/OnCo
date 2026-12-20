@@ -1,0 +1,869 @@
+{
+ "orpha": "761",
+ "slug": "immunoglobulin-a-vasculitis",
+ "name": "Immunoglobulin A vasculitis",
+ "synonyms": [
+  "Anaphylactoid purpura",
+  "Henoch-Schönlein purpura",
+  "IgA vasculitis",
+  "Purpura rheumatica",
+  "Rheumatoid purpura"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:761",
+   "url": "https://www.orpha.net/en/disease/detail/761",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Ozen 2019: European consensus-based recommendations for diagnosis and treatment of immunoglobulin A vasculitis-the SHARE initiative",
+   "url": "https://doi.org/10.1093/rheumatology/kez041",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Audemard-Verger 2017: Characteristics and Management of IgA Vasculitis (Henoch-Schönlein) in Adults: Data From 260 Patients Included in a French Multicenter Retrospective Survey",
+   "url": "https://doi.org/10.1002/art.40178",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Vivarelli 2025: IPNA clinical practice recommendations for the diagnosis and management of children with IgA nephropathy and IgA vasculitis nephritis",
+   "url": "https://doi.org/10.1007/s00467-024-06502-6",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "McCarthy 2010: Clinical practice: Diagnosis and management of Henoch-Schönlein purpura",
+   "url": "https://doi.org/10.1007/s00431-009-1101-2",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Heineke 2017: New insights in the pathogenesis of immunoglobulin A vasculitis (Henoch-Schönlein purpura)",
+   "url": "https://doi.org/10.1016/j.autrev.2017.10.009",
+   "kind": "review"
+  },
+  "S9": {
+   "label": "Pillebout 2021: IgA vasculitis",
+   "url": "https://doi.org/10.1007/s00281-021-00874-9",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Hetland 2017: Henoch-Schönlein Purpura: A Literature Review",
+   "url": "https://doi.org/10.2340/00015555-2733",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Song 2021: Pathogenesis of IgA Vasculitis: An Up-To-Date Review",
+   "url": "https://doi.org/10.3389/fimmu.2021.771619",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Oni 2019: Childhood IgA Vasculitis (Henoch Schonlein Purpura)-Advances and Knowledge Gaps",
+   "url": "https://doi.org/10.3389/fped.2019.00257",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Xu 2022: IgA vasculitis update: Epidemiology, pathogenesis, and biomarkers",
+   "url": "https://doi.org/10.3389/fimmu.2022.921864",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Hastings 2022: IgA vasculitis with nephritis: update of pathogenesis with clinical implications",
+   "url": "https://doi.org/10.1007/s00467-021-04950-y",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Leung 2020: Henoch-Schönlein Purpura in Children: An Updated Review",
+   "url": "https://doi.org/10.2174/1573396316666200508104708",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Ronkainen 2006: Early prednisone therapy in Henoch-Schönlein purpura: a randomized, double-blind, placebo-controlled trial",
+   "url": "https://doi.org/10.1016/j.jpeds.2006.03.024",
+   "kind": "study"
+  },
+  "S18": {
+   "label": "Ronkainen 2002: The adult kidney 24 years after childhood Henoch-Schönlein purpura: a retrospective cohort study",
+   "url": "https://doi.org/10.1016/s0140-6736(02)09835-5",
+   "kind": "study"
+  },
+  "S19": {
+   "label": "Jauhola 2010: Clinical course of extrarenal symptoms in Henoch-Schonlein purpura: a 6-month prospective study",
+   "url": "https://doi.org/10.1136/adc.2009.167874",
+   "kind": "study"
+  },
+  "S20": {
+   "label": "Jauhola 2010: Renal manifestations of Henoch-Schonlein purpura in a 6-month prospective study of 223 children",
+   "url": "https://doi.org/10.1136/adc.2009.182394",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "Pillebout 2010: Addition of cyclophosphamide to steroids provides no benefit compared with steroids alone in treating adult patients with severe Henoch Schönlein Purpura",
+   "url": "https://doi.org/10.1038/ki.2010.150",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Dudley 2013: Randomised, double-blind, placebo-controlled trial to determine whether steroids reduce the incidence and severity of nephropathy in Henoch-Schonlein Purpura (HSP)",
+   "url": "https://doi.org/10.1136/archdischild-2013-303642",
+   "kind": "study"
+  },
+  "S25": {
+   "label": "Mollica 1992: Effectiveness of early prednisone treatment in preventing the development of nephropathy in anaphylactoid purpura",
+   "url": "https://doi.org/10.1007/bf01958961",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Immunoglobulin A vasculitis is a condition that inflames small blood vessels, causing a purple rash, joint pain, tummy pain, and sometimes kidney problems. It is the most common cause of systemic vasculitis in childhood. Most cases in children have an excellent outcome, but the kidneys need careful checking for months afterwards.",
+  "evidence": [
+   {
+    "src": "S9",
+    "quote": "IgA vasculitis (IgAV) is an inflammation of small vessels caused by perivascular deposition of IgA and activation of neutrophils."
+   },
+   {
+    "src": "S9",
+    "quote": "The dominant clinical features include round or oval and retiform palpable purpura predominantly on the lower legs, arthralgia or arthritis, gastrointestinal bleeding or pain and glomerulonephritis with mesangial IgA deposits (IgAVN)."
+   },
+   {
+    "src": "S2",
+    "quote": "IgA vasculitis (IgAV, formerly known as Henoch-Schönlein purpura) is the most common cause of systemic vasculitis in childhood."
+   },
+   {
+    "src": "S12",
+    "quote": "Most cases of IgAV in children have an excellent outcome."
+   },
+   {
+    "src": "S12",
+    "quote": "It therefore requires a period of renal monitoring conducted for 6-12 months."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "IgA vasculitis (IgAV) is the most common cause of systemic vasculitis in childhood. It was formerly known as Henoch-Schönlein purpura. It is a small-vessel vasculitis, meaning it affects the tiny blood vessels. It is defined by IgA-dominant immune deposits in the walls of these vessels. It typically presents with a purpuric rash, mainly on the lower limbs, and can also involve the joints, gut, and kidneys.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "IgA vasculitis (IgAV, formerly known as Henoch-Schönlein purpura) is the most common cause of systemic vasculitis in childhood."
+    },
+    {
+     "src": "S13",
+     "quote": "The 2012 Chapel Hill Conference defined it as a vasculitis with IgA1-dominant immune deposits, affecting small vessels (predominantly capillaries, venules, or arterioles), highlighting the role of IgA in the disease."
+    },
+    {
+     "src": "S12",
+     "quote": "The rash is a symmetrical erythematosus petechial or purpuric rash that almost exclusively starts on the lower limbs and buttocks."
+    },
+    {
+     "src": "S12",
+     "quote": "In addition to the skin findings, the condition manifests through a classical triad of symptoms involving the gastrointestinal, musculoskeletal, and renal systems."
+    }
+   ]
+  },
+  {
+   "text": "The pathogenesis is thought to involve the production of galactose-deficient IgA1 (Gd-IgA1), which forms immune complexes that deposit in small vessels and the kidneys. These deposits activate neutrophils and the complement system, causing tissue damage. Environmental triggers, such as upper respiratory infections, and genetic factors likely contribute to disease onset.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "These individual steps, i.e., hits, in the pathogenesis of IgAN are (1) elevated production of IgA1 glycoforms with some O-glycans deficient in galactose (galactose-deficient IgA1; Gd-IgA1), (2) generation of circulating IgG autoantibodies specific for Gd-IgA1, (3) formation of pathogenic circulating Gd-IgA1-containing immune complexes, and (4) kidney deposition of the Gd-IgA1-IgG immune complexes from the circulation and induction of glomerular injury."
+    },
+    {
+     "src": "S11",
+     "quote": "The history of infection of the upper respiratory tract or the history of exposure to antigens from certain foods, insects, drugs, or vaccines can usually be found before the onset of IgAV, suggesting that infection or exposure to mucosal antigen may trigger the pathogenesis of IgAV."
+    },
+    {
+     "src": "S9",
+     "quote": "IgA vasculitis (IgAV) is an inflammation of small vessels caused by perivascular deposition of IgA and activation of neutrophils."
+    },
+    {
+     "src": "S11",
+     "quote": "The activation of complements is also involved in tissue injuries in patients with IgAV."
+    },
+    {
+     "src": "S11",
+     "quote": "Genetic factors, disrupted mucosal immunity, and immune complexes with abnormal IgA or IgA antibodies are essential in the pathogenesis of IgAV."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis is primarily clinical, based on the presence of palpable purpura plus at least one of the following: abdominal pain, arthritis/arthralgia, renal involvement, or biopsy showing IgA deposition. Skin or kidney biopsy can confirm the diagnosis but is not always required. International consensus guidelines, such as the SHARE initiative, provide frameworks for diagnosis and management.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "The diagnosis should be based on the finding of palpable purpura in the presence of at least one of the following criteria, namely, diffuse abdominal pain, arthritis or arthralgia, renal involvement (hematuria and/or proteinuria), and a biopsy showing predominant IgA deposition."
+    },
+    {
+     "src": "S2",
+     "quote": "The SHARE initiative provides international, evidence-based recommendations for the diagnosis and treatment of IgAV that will facilitate improvement and uniformity of care."
+    },
+    {
+     "src": "S12",
+     "quote": "The diagnosis is made clinically although confirmation by histological analysis, from skin or renal biopsy, is sometimes helpful."
+    }
+   ]
+  },
+  {
+   "text": "Treatment is largely supportive for mild cases. Early corticosteroids have little or no effect on the risk of developing kidney disease. For severe nephritis, intravenous corticosteroids and intravenous cyclophosphamide are recommended. Angiotensin-converting enzyme inhibitors (ACEi) or angiotensin receptor blockers (ARBs) are recommended for persistent proteinuria to protect kidney function.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most cases of IgAV in children spontaneously improve and do not require any specific treatment except for supportive care."
+    },
+    {
+     "src": "S12",
+     "quote": "The Kidney Disease: Improving Global Outcomes (KDIGO) group systematically reviewed the available literature and reported that compared to no therapy or supportive therapy, early treatment with corticosteroids has little, or no difference on the risk of development of kidney disease"
+    },
+    {
+     "src": "S12",
+     "quote": "Due to their well-recognized role in long term renal protection, it is consensus opinion that all patients should receive adjunctive ACE inhibitor (ACEi) or angiotensin receptor blocker (ARBs) for persisting proteinuria."
+    },
+    {
+     "src": "S12",
+     "quote": "In severe nephritis (defined as >50% crescents on renal biopsy and impaired renal function or severe proteinuria >250 mg/mmol, histological class IV-V), intravenous corticosteroids and intravenous cyclophosphamide are recommended to induce remission followed by a period of maintenance treatment."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Most common childhood vasculitis",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "IgA vasculitis (IgAV, formerly known as Henoch-Schönlein purpura) is the most common cause of systemic vasculitis in childhood."
+    }
+   ],
+   "value": "Most common"
+  },
+  {
+   "text": "Kidney involvement occurs in 10-55% of patients and, along with gastrointestinal involvement, is a principal cause of morbidity.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Gastrointestinal involvement occurs in 10%–40% of patients, and renal involvement occurs in 10%–55% of patients. Altogether, they are the principal causes of morbidity and mortality"
+    }
+   ],
+   "value": "10-55%"
+  },
+  {
+   "text": "Most cases are self-limiting, with 94% of children making a complete recovery by 2 years.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The majority of children will have a self-limiting disease course with symptoms resolving within the first 1 month and 94% of children will make a complete recovery by 2 years."
+    }
+   ],
+   "value": "94%"
+  },
+  {
+   "text": "Peak incidence is around 4-6 years of age, with 90% of childhood-onset cases occurring under 10 years.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "It can present in any age, even during adulthood, but it is much more frequently seen in childhood and as such the age at peak incidence is around 4–6 years old. In childhood-onset disease, 90% of cases occur under the age of 10 years."
+    }
+   ],
+   "value": "4-6 years"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Intussusception (telescoping of the bowel) can occur due to gastrointestinal tract inflammation and is a surgical emergency.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Intussusception due to GI tract inflammation can also occur and this is a surgical emergency."
+    }
+   ],
+   "sign": "Intussusception (telescoping of the bowel)"
+  },
+  {
+   "text": "Pain and swelling in the testicle can be orchitis, but it may require assessment by an experienced pediatric surgeon to rule out testicular torsion, which is an acute surgical emergency.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Testicular inflammation is seen [orchiditis occurs in 14% of male patients], presenting with pain and swelling that may require assessment by an experienced pediatric surgeon to exclude a testicular torsion—this distinction is important because the management of the former is conservative, and the latter is an acute surgical emergency."
+    }
+   ],
+   "sign": "Testicular pain and swelling"
+  }
+ ],
+ "how": [
+  {
+   "text": "A trigger, often a respiratory infection, may stimulate the immune system to produce an abnormal form of IgA called galactose-deficient IgA1 (Gd-IgA1).",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The history of infection of the upper respiratory tract or the history of exposure to antigens from certain foods, insects, drugs, or vaccines can usually be found before the onset of IgAV, suggesting that infection or exposure to mucosal antigen may trigger the pathogenesis of IgAV."
+    },
+    {
+     "src": "S11",
+     "quote": "The mucosal immune response can induce Gd-IgA1 production by peripheral B-cells."
+    }
+   ]
+  },
+  {
+   "text": "This abnormal IgA forms clumps (immune complexes) with antibodies. These clumps travel through the blood and get stuck in the walls of small blood vessels.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "(3) formation of pathogenic circulating Gd-IgA1-containing immune complexes, and (4) kidney deposition of the Gd-IgA1-IgG immune complexes from the circulation and induction of glomerular injury."
+    },
+    {
+     "src": "S9",
+     "quote": "IgA vasculitis (IgAV) is an inflammation of small vessels caused by perivascular deposition of IgA and activation of neutrophils."
+    }
+   ]
+  },
+  {
+   "text": "The deposits cause inflammation and damage to the blood vessels, leading to leakage of blood into the skin (purpura) and affecting organs like the joints, gut, and kidneys.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "IgA vasculitis (IgAV) is an inflammation of small vessels caused by perivascular deposition of IgA and activation of neutrophils."
+    },
+    {
+     "src": "S9",
+     "quote": "The dominant clinical features include round or oval and retiform palpable purpura predominantly on the lower legs, arthralgia or arthritis, gastrointestinal bleeding or pain and glomerulonephritis with mesangial IgA deposits (IgAVN)."
+    }
+   ]
+  },
+  {
+   "text": "In the kidneys, the inflammation affects the filtering units (glomeruli), causing glomerular injury.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "(4) kidney deposition of the Gd-IgA1-IgG immune complexes from the circulation and induction of glomerular injury."
+    },
+    {
+     "src": "S9",
+     "quote": "The dominant clinical features include round or oval and retiform palpable purpura predominantly on the lower legs, arthralgia or arthritis, gastrointestinal bleeding or pain and glomerulonephritis with mesangial IgA deposits (IgAVN)."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Infants: The condition is extremely rare in infants.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "It is extremely rare in infants."
+    }
+   ],
+   "age": "Infants",
+   "title": "Rare"
+  },
+  {
+   "text": "4-6 years: This is the peak age for diagnosis. Most children with the condition are under 10 years old.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "It can present in any age, even during adulthood, but it is much more frequently seen in childhood and as such the age at peak incidence is around 4–6 years old. In childhood-onset disease, 90% of cases occur under the age of 10 years."
+    }
+   ],
+   "age": "4-6 years",
+   "title": "Peak incidence"
+  },
+  {
+   "text": "Older children and teenagers are more likely to have a disease course similar to adults. Recurrences are also more common in children over 8 years.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Older children, mainly teenagers with IgAV, are more likely to have disease that reflects that of adult-onset IgAV."
+    },
+    {
+     "src": "S19",
+     "quote": "Recurrences were more frequent in patients >8 years of age (OR 3.7, CI 2.0 to 7.0, p"
+    }
+   ],
+   "age": "Older children/Teens",
+   "title": "Adult-like course"
+  },
+  {
+   "text": "Older adults with IgA vasculitis are more likely to have severe skin bleeding and kidney inflammation. This can lead to kidney failure.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Aging negatively impacts the severity and outcome of the disease in adult patients with IgAV. Younger patients are more frequently involved with the joint and gastrointestinal tract, whereas old patients are at increased risk of severe purpura and glomerulonephritis, including end-stage kidney disease (ESKD)"
+    }
+   ],
+   "age": "Older adults",
+   "title": "Higher risk of kidney failure"
+  }
+ ],
+ "body": [
+  {
+   "text": "A purple rash (purpura) is a key sign. It usually starts on the legs and buttocks. It may be accompanied by bruising or, rarely, blisters or sores.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The rash is a symmetrical erythematosus petechial or purpuric rash that almost exclusively starts on the lower limbs and buttocks. It can include areas of bruising, usually intertwined with the purpura, and more rarely necrotic lesions or bullae"
+    }
+   ],
+   "part": "Skin",
+   "name": "Purpura"
+  },
+  {
+   "text": "Pain and swelling (arthritis or arthralgia) often affect the knees and ankles. This is usually temporary and does not cause long-term joint damage.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Arthritis tends to have an oligo-articular pattern (4 or fewer joints), with a predilection to joints of the lower limb. Joints of the feet and ankles being most commonly involved followed by knees, wrists, elbows, and hands."
+    },
+    {
+     "src": "S12",
+     "quote": "Arthritis is usually transient and does not cause any residual abnormalities such as joint erosions."
+    }
+   ],
+   "part": "Joints",
+   "name": "Arthritis"
+  },
+  {
+   "text": "Kidney involvement (nephritis) is the most serious complication. It is usually asymptomatic and requires active screening. Most children have a mild course that self-resolves, but it can lead to long-term kidney damage.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Renal involvement, termed IgAV nephritis, or previously referred to as HSP nephritis, is usually asymptomatic and thus requires active screening."
+    },
+    {
+     "src": "S12",
+     "quote": "Renal involvement is the most serious manifestation of IgAV as it is the only organ linked to long term morbidity and mortality in both childhood-onset and adult-onset disease."
+    },
+    {
+     "src": "S12",
+     "quote": "It is seen in around 40–50% of patients, most of whom have a mild renal course that self resolves."
+    },
+    {
+     "src": "S12",
+     "quote": "The long-term consequences of IgAV nephritis include chronic kidney disease (CKD) and it accounts for 1–2% of end-stage kidney disease (ESKD)."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Nephritis"
+  },
+  {
+   "text": "Inflammation of the testicle (orchitis) can occur in boys, causing pain and swelling. It is important to distinguish this from testicular torsion, which is a surgical emergency.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Testicular inflammation is seen [orchiditis occurs in 14% of male patients], presenting with pain and swelling that may require assessment by an experienced pediatric surgeon to exclude a testicular torsion—this distinction is important because the management of the former is conservative, and the latter is an acute surgical emergency."
+    }
+   ],
+   "part": "Testes",
+   "name": "Orchitis"
+  }
+ ],
+ "checks": [
+  {
+   "text": "All patients with IgA vasculitis should have regular urine tests and blood pressure checks for at least 6 months after the acute episode. This is to check for late kidney problems, even if the first urine test is normal.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Due to the risk of long-term renal complications, there is consensus agreement that all patients with IgAV should have renal monitoring for at least 6 months after the acute episode, even if the initial urine is normal."
+    },
+    {
+     "src": "S12",
+     "quote": "Renal monitoring typically relies on regular urinalysis and blood pressure checks."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Urine test and blood pressure",
+   "who": "All patients",
+   "start": "After acute episode",
+   "repeat": "At least 6 months"
+  },
+  {
+   "text": "For children with established nephritis, follow-up should continue for more than 6 months.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "Patients with nephritis should be followed up for more than 6 months as well as the patients with HSP recurrence."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Urine test and blood pressure",
+   "who": "Patients with nephritis",
+   "start": "After diagnosis",
+   "repeat": "More than 6 months"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The diagnosis is usually made based on clinical features. The hallmark is a palpable purpuric rash, plus at least one other feature: abdominal pain, joint pain, kidney involvement (blood or protein in the urine), or a biopsy showing IgA deposits.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "The diagnosis should be based on the finding of palpable purpura in the presence of at least one of the following criteria, namely, diffuse abdominal pain, arthritis or arthralgia, renal involvement (hematuria and/or proteinuria), and a biopsy showing predominant IgA deposition."
+    }
+   ]
+  },
+  {
+   "text": "Kidney involvement can be missed if urine tests are not done regularly, as it is often asymptomatic. It can begin at any stage, usually within the first few months.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Renal involvement, termed IgAV nephritis, or previously referred to as HSP nephritis, is usually asymptomatic and thus requires active screening."
+    },
+    {
+     "src": "S12",
+     "quote": "A normal urine microscopy is indicative of an excellent long-term renal outcome even at day 7 but onset of renal disease can occur at any stage, usually within the first few months."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "This is a kidney-only condition with similar IgA deposits. It is distinguished from IgAV by the absence of the skin rash and other systemic symptoms. IgAV is a systemic disease, while IgA nephropathy is limited to the kidneys.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Some scholars have even suggested that IgAVN and IgAN should be classified as the same disease, but IgAN is confined to kidney manifestations and usually begins with asymptomatic hematuria."
+    },
+    {
+     "src": "S13",
+     "quote": "IgAVN and IgA nephropathy (IgAN) have similar features, both characterized by hematuria, proteinuria, and the glomerular mesangium deposition of immune complexes, sharing a common pathogenetic basis."
+    }
+   ],
+   "name": "IgA nephropathy"
+  },
+  {
+   "text": "Other vasculitides: Conditions like hypersensitivity vasculitis can look similar. The EULAR/PReS/PRINTO criteria help distinguish IgAV from other types of vasculitis based on clinical features, symptoms, and signs.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The 1990 ACR criterion was developed from a HSP cohort of 85 patients including both children and adults and other types of vasculitides like hypersensitivity vasculitis which could be misclassified as HSP as they can satisfy the two ACR criteria (purpura and biopsy findings)."
+    },
+    {
+     "src": "S12",
+     "quote": "The EULAR/PReS/PRINTO criteria rely on clinical features and include the mandatory presence of a vasculitic purpuric rash together with additional symptoms and signs yielding an excellent sensitivity (100%) and specificity (87%) in distinguishing HSP/IgAV from other types of vasculitis."
+    }
+   ],
+   "name": "Hypersensitivity vasculitis"
+  },
+  {
+   "text": "Orchitis (testicular inflammation) in IgAV can be mistaken for testicular torsion. Both cause pain and swelling, but torsion is a surgical emergency requiring immediate intervention, while orchitis is managed conservatively.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Testicular inflammation is seen [orchiditis occurs in 14% of male patients], presenting with pain and swelling that may require assessment by an experienced pediatric surgeon to exclude a testicular torsion—this distinction is important because the management of the former is conservative, and the latter is an acute surgical emergency."
+    }
+   ],
+   "name": "Testicular torsion"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Angiotensin-converting enzyme inhibitors (ACEi) or angiotensin receptor blockers (ARBs) are used to protect the kidneys in patients with persistent proteinuria.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Due to their well-recognized role in long term renal protection, it is consensus opinion that all patients should receive adjunctive ACE inhibitor (ACEi) or angiotensin receptor blocker (ARBs) for persisting proteinuria."
+    }
+   ],
+   "name": "ACE inhibitors / ARBs",
+   "use": "Persistent proteinuria",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Mycophenolate mofetil is an immunosuppressant that consensus guidelines list for moderate kidney disease alongside corticosteroids, and that is described in the literature as a second-line option for gastrointestinal disease.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Consensus management guidelines suggest using oral corticosteroids for milder disease, oral, or intravenous corticosteroids plus azathioprine or mycophenolate mofetil or intravenous cyclophosphamide for moderate disease and intravenous corticosteroids with cyclophosphamide for severe disease."
+    },
+    {
+     "src": "S12",
+     "quote": "Second line treatments for GI disease described within the literature include the use of mycophenolate mofetil (MMF), a single dose of intravenous cyclophosphamide [improved symptoms in 6 children with steroid resistant disease]"
+    },
+    {
+     "src": "S4",
+     "quote": "Mycophenolate mofetil (MMF)/ mycophenolic sodium (MPS ): MMF: 1200 mg/m 2 per day in two divided doses every 12 h (usually start at 600 mg/m 2 in two doses for the first week to improve tolerance) MPS: 360 mg corresponds to 500 mg of MMF Therapeutic drug monitoring using a limited sampling strategy: The most effective MPA AUC is above 50 mg × h/L Quarterly: CBC LFTs Abdominal pain, diarrhea, weight loss (may be improved by the use of MPS) Leukopenia, anemia, and abnormal LFTs Verrucae Alopecia (infrequent) Fertile females must be warned of the need to avoid unplanned pregnancy (MMF/MPS can cause fetal malformations)"
+    }
+   ],
+   "name": "Mycophenolate mofetil (MMF)",
+   "use": "Moderate kidney inflammation with corticosteroids, or as a second-line option for gastrointestinal disease",
+   "watch": "Can cause stomach upset, diarrhea, and low blood cell counts. Must be avoided in pregnancy.",
+   "standing": "In use"
+  },
+  {
+   "text": "Supportive care, including pain relief (e.g., ibuprofen for joint pain), is the mainstay of treatment for mild cases. Most children recover without specific medication.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most cases of IgAV in children spontaneously improve and do not require any specific treatment except for supportive care."
+    },
+    {
+     "src": "S12",
+     "quote": "Management of musculoskeletal involvement is usually supportive by providing pain relief usually using non-steroidal anti-inflammatory medications, such as ibuprofen."
+    }
+   ],
+   "name": "Supportive care",
+   "use": "Mild cases",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Plasma exchange (plasmapheresis) is a procedure that removes immune complexes from the blood. It has been used in severe, unresponsive cases of gut involvement, and in children with severe kidney inflammation.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "A cohort of 16 children with histological class III or above IgAV nephritis and a mean estimated glomerular filtration rate of 56 ml/min/m 2 were treated with an average of 9 exchanges over 2 weeks demonstrating reported efficacy in renal parameters in 15 out of 16 patients."
+    },
+    {
+     "src": "S12",
+     "quote": "On the contrary, plasma exchange has been used during the acute phase, as a method to remove the circulating immune complexes that occur in this disease."
+    },
+    {
+     "src": "S12",
+     "quote": "A cohort of 7 children with refractory GI bleeding that failed to respond to numerous second line drugs reportedly responded to plasma exchange and therefore this could be considered in severe, refractory cases."
+    }
+   ],
+   "name": "Plasma exchange",
+   "use": "Severe, unresponsive cases",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Corticosteroids are used to treat painful joints, severe tummy pain, and kidney inflammation in IgA vasculitis. In a trial of 171 children, early prednisone reduced abdominal and joint pain and helped kidney symptoms settle, but it did not stop kidney problems from starting. A larger trial of 352 children found that early prednisolone did not reduce protein in the urine at 12 months. In adults, a survey of 260 people found that corticosteroids alone gave a response in 64 of 80 treated patients, and a trial of 54 adults with severe disease found that adding cyclophosphamide gave no extra benefit over steroids alone, though the authors say the small size does not permit definitive conclusions. The main risks are weight gain, high blood pressure, diabetes, mood changes, and slowed growth in children.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "A total of 171 patients (84 treated with prednisone and 87 receiving placebo) were included and followed up for 6 months."
+    },
+    {
+     "src": "S17",
+     "quote": "Prednisone (1 mg/kg/day for 2 weeks, with weaning over the subsequent 2 weeks) was effective in reducing the intensity of abdominal pain (pain score, 2.5 vs 4.8; P = .029) and joint pain (4.6 vs 7.3; P = .030). Prednisone did not prevent the development of renal symptoms but was effective in treating them; renal symptoms resolved in 61% of the prednisone patients after treatment, compared with 34% of the placebo patients (difference = 27%; 95% confidence interval = 3% to 47%; P = .024)."
+    },
+    {
+     "src": "S24",
+     "quote": "352 children were randomised."
+    },
+    {
+     "src": "S24",
+     "quote": "This is the largest trial of the role of steroids in children with HSP. We found no evidence to suggest that early treatment with prednisolone reduces the prevalence of proteinuria 12 months after disease onset in children with HSP."
+    },
+    {
+     "src": "S3",
+     "quote": "Data on clinical characteristics, histologic features, and treatment response from 260 patients with IgAV included in a French multicenter retrospective survey were analyzed."
+    },
+    {
+     "src": "S3",
+     "quote": "In univariate analysis, the response to therapy was 80% (64 of 80) in patients treated with corticosteroids (CS) alone, compared to 77% (23 of 30) in patients treated with CS plus cyclophosphamide (CYC) and 59% (10 of 17) in patients treated with colchicine (P = 0.17)."
+    },
+    {
+     "src": "S21",
+     "quote": "Here we compared steroid therapy without or with cyclophosphamide co-treatment in adults with severe HSP in a 12-month, multi-center, prospective, open-label trial that treated 54 adults with biopsy-proven HSP including proliferative glomerulonephritis and severe visceral manifestations."
+    },
+    {
+     "src": "S21",
+     "quote": "The small population size of our study does not permit definitive conclusions; however, we suggest that treatment of adults with severe HSP by adding cyclophosphamide provides no benefit compared with steroids alone."
+    },
+    {
+     "src": "S4",
+     "quote": "Obesity/weight gain, hypertension, diabetes mellitus, behavioral/psychiatric disorders, sleep disruption, growth failure, cushingoid features, striae rubrae/distensae, glaucoma, cataract, bone pain, and avascular necrosis"
+    }
+   ],
+   "name": "Corticosteroids (prednisolone, prednisone, methylprednisolone)",
+   "use": "Painful joints, severe tummy pain, and kidney inflammation",
+   "watch": "Weight gain, high blood pressure, diabetes, mood changes, slowed growth in children",
+   "standing": "In use"
+  },
+  {
+   "text": "Azathioprine is a medicine that can be added to corticosteroids for moderate kidney inflammation in IgA vasculitis, as suggested by international consensus guidelines. It is a purine synthesis inhibitor that slows down the immune system.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "New international consensus guidelines have proposed treatment recommendations using the best available evidence and recommend oral prednisolone as first line treatment for mild renal disease (those with a normal renal function and mild/moderate proteinuria <250 mg/mmol, this usually relates to class II, or IIIa histological changes) and oral or intravenous prednisolone for moderate nephritis (<50% crescents on biopsy and impaired renal function or severe persisting proteinuria, usually histological class IIIb) together with either azathioprine, mycophenolate mofetil or intravenous cyclophosphamide."
+    },
+    {
+     "src": "S12",
+     "quote": "Reported rare patients that have required adjunctive medications to control the lesions or minimize the exposure to corticosteroids have used Dapsone (a sulfon class of antibiotic with anti-inflammatory actions through myeloperoxidase inhibition) or azathioprine, a purine synthesis inhibitor."
+    }
+   ],
+   "name": "Azathioprine",
+   "use": "Moderate kidney inflammation, added to corticosteroids",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Calcineurin inhibitors are a group of medicines. Two examples are ciclosporin (also called cyclosporine) and tacrolimus. A review suggests that mycophenolate mofetil or cyclosporine A may be better treatment choices if the kidneys are involved. However, international consensus guidelines concluded that there does not appear to be a role for calcineurin inhibitors in this disease. Regular blood tests are needed to check the level of the medicine in the blood. The main risks include kidney damage, high blood pressure, tremors, seizures, and a condition called posterior reversible encephalopathy syndrome. They can interact with other medicines, such as certain antibiotics and grapefruit juice.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Mycophenolate mofetil or cyclosporine A may be better treatment choices in case of renal involvement."
+    },
+    {
+     "src": "S12",
+     "quote": "They concluded that there doesn't appear to be a role for calcineurin inhibitors or oral cyclophosphamide in this disease."
+    },
+    {
+     "src": "S4",
+     "quote": "Calcineurin inhibitors: Cyclosporine Start: 3–5 mg/kg per day (maximum dose 250 mg) in two divided doses Target: C 0 60–100 ng/mL or C 2 300 two 550 ng/mL (aiming for the lowest possible dose to maintain remission) Tacrolimus Start: 0.1–0.2 mg/kg per day (maximum dose 10 mg) in two divided doses Target: C 0 level between 3 and 7 ng/mL (aiming for the lowest possible dose to maintain remission) Quarterly: Blood pressure CBC, creatinine, eGFR, K + LFTs, lipids Uric acid (CsA) Mg + (TAC) Fasting glucose (TAC) Drug levels Consider discontinuation or a kidney biopsy after 2–3 years to avoid/detect toxicity Acute and chronic nephrotoxicity Hypertension Seizures, tremor, posterior reversible encephalopathy syndrome (PRES) Hirsutism (CsA), gum hyperplasia (CsA), diabetes mellitus (TAC) TAC drug levels can increase in case of intense diarrhea Consider risk of toxicity due to drug interactions (e.g., macrolide antibiotics, certain anti-epileptic agents, and grapefruit juice increase drug levels)"
+    }
+   ],
+   "name": "Calcineurin inhibitors (ciclosporin, tacrolimus)",
+   "use": "Kidney inflammation",
+   "watch": "Kidney damage, high blood pressure, tremors, seizures, posterior reversible encephalopathy syndrome, drug interactions",
+   "standing": "In use"
+  },
+  {
+   "text": "Dapsone is a medicine that has anti-inflammatory actions and can be used for severe skin problems in IgA vasculitis. It is also listed as a possible option for joint problems. A review describes it as promising but says larger studies are needed.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Reported rare patients that have required adjunctive medications to control the lesions or minimize the exposure to corticosteroids have used Dapsone (a sulfon class of antibiotic with anti-inflammatory actions through myeloperoxidase inhibition) or azathioprine, a purine synthesis inhibitor."
+    },
+    {
+     "src": "S10",
+     "quote": "Other immunosuppressive and immunomodulating drugs, such as rituximab and dapsone, are promising, but larger studies are needed to confirm these findings."
+    },
+    {
+     "src": "S12",
+     "quote": "Additional immunosuppression is rarely required for musculoskeletal disease but any of the immunosuppressant agents including methotrexate, hydroxychloroquine and dapsone may have a role."
+    }
+   ],
+   "name": "Dapsone",
+   "use": "Severe skin problems, joint problems",
+   "watch": "Larger studies needed to confirm findings",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Immunoglobulin A vasculitis is not inherited in a simple way. Genetic factors are essential in its pathogenesis, and infection or exposure to mucosal antigens may trigger it.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Not applicable."
+    },
+    {
+     "src": "S11",
+     "quote": "Genetic factors, disrupted mucosal immunity, and immune complexes with abnormal IgA or IgA antibodies are essential in the pathogenesis of IgAV."
+    },
+    {
+     "src": "S11",
+     "quote": "The history of infection of the upper respiratory tract or the history of exposure to antigens from certain foods, insects, drugs, or vaccines can usually be found before the onset of IgAV, suggesting that infection or exposure to mucosal antigen may trigger the pathogenesis of IgAV."
+    }
+   ],
+   "q": "Is it inherited?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Women who had IgAV in childhood are at increased risk of complications during pregnancy, such as high blood pressure and protein in the urine. They should be monitored closely by their healthcare team.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Women with a history of HSP during childhood are at increased risk of complications (such as proteinuria and hypertension) during pregnancy and should be monitored closely."
+    },
+    {
+     "src": "S18",
+     "quote": "All women who had even mild renal symptoms at onset of Henoch-Schönlein purpura should be carefully observed during and after pregnancy."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "Those who had severe kidney involvement need long-term follow-up during adulthood.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Long-term follow-up of all patients who had Henoch-Schönlein purpura with severe renal symptoms at onset is needed during adulthood."
+    },
+    {
+     "src": "S12",
+     "quote": "The majority of children will have a self-limiting disease course with symptoms resolving within the first 1 month and 94% of children will make a complete recovery by 2 years."
+    }
+   ],
+   "title": "Long-term health"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Do steroids prevent kidney disease?",
+   "a": {
+    "text": "One older study suggested that early steroids might prevent nephritis.",
+    "evidence": [
+     {
+      "src": "S25",
+      "quote": "None of the 84 patients treated with steroids and 10 (11.9%) of the 84 control patients developed nephropathy 2-6 weeks after the acute episode. In 2 other patients of the untreated group, signs of renal involvement appeared 2 and 6 years after the acute episode respectively. The difference in the prevalence of nephropathy between the two groups is highly significant (P less than 0.001)."
+     }
+    ]
+   },
+   "b": {
+    "text": "A large trial found no evidence that early steroids reduce the prevalence of proteinuria 12 months after disease onset in children.",
+    "evidence": [
+     {
+      "src": "S24",
+      "quote": "This is the largest trial of the role of steroids in children with HSP. We found no evidence to suggest that early treatment with prednisolone reduces the prevalence of proteinuria 12 months after disease onset in children with HSP."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What are the chances my child will develop kidney problems?",
+    "How often will we need to do urine tests and check blood pressure?",
+    "What symptoms should make us go to the hospital immediately?"
+   ]
+  },
+  {
+   "when": "During treatment",
+   "qs": [
+    "What are the side effects of the medicines we are taking?",
+    "When can my child go back to school and normal activities?",
+    "Do we need a kidney biopsy to guide treatment?"
+   ]
+  },
+  {
+   "when": "Long-term follow-up",
+   "qs": [
+    "How long do we need to keep monitoring the kidneys?",
+    "What does it mean if the urine tests are still abnormal after 6 months?",
+    "What should we know about pregnancy in the future if my daughter had this?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The pathogenesis of IgAV is still largely unknown. Genetic factors, disrupted mucosal immunity, and immune complexes with abnormal IgA are essential in its development, and infection or exposure to mucosal antigens may trigger it.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The pathogenesis of IgAV is still largely unknown."
+    },
+    {
+     "src": "S11",
+     "quote": "Genetic factors, disrupted mucosal immunity, and immune complexes with abnormal IgA or IgA antibodies are essential in the pathogenesis of IgAV."
+    },
+    {
+     "src": "S11",
+     "quote": "The history of infection of the upper respiratory tract or the history of exposure to antigens from certain foods, insects, drugs, or vaccines can usually be found before the onset of IgAV, suggesting that infection or exposure to mucosal antigen may trigger the pathogenesis of IgAV."
+    }
+   ]
+  },
+  {
+   "text": "It is not yet known which children are at high risk of developing severe kidney disease at the start of the illness. There are no reliable biomarkers to predict this early on.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "What calls for special attention is that although biomarkers can serve as warnings, there is no effective means to identify which patients are likely to suffer irreversible kidney damage at disease onset."
+    }
+   ]
+  },
+  {
+   "text": "There is little good-quality trial evidence on immunosuppressive treatment for biopsy-proven IgAV nephritis.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "There is a paucity of good quality RCT's assessing the role of immunosuppression in the treatment of histologically proven IgAV nephritis."
+    }
+   ]
+  }
+ ]
+}

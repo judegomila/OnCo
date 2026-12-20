@@ -59,6 +59,11 @@
    "url": "https://doi.org/10.1186/s12959-019-0208-6",
    "kind": "review"
   },
+  "S16": {
+   "label": "Sakamoto 2021: Liver transplantation for congenital protein C deficiency with initial poor graft function: a case report with literature review",
+   "url": "https://doi.org/10.1007/s12185-021-03103-z",
+   "kind": "review"
+  },
   "S17": {
    "label": "Siffel 2024: Comprehensive literature review of protein C concentrate use in patients with severe congenital protein C deficiency",
    "url": "https://doi.org/10.1016/j.rpth.2024.102542",
@@ -91,7 +96,7 @@
   }
  },
  "tldr": {
-  "text": "Severe congenital protein C deficiency is a rare inherited condition where the body makes little or no protein C, a protein that stops blood clots. Babies often develop purpura fulminans, a life-threatening skin condition, within hours of birth. Treatment with protein C concentrate can prevent clots and heal skin lesions.",
+  "text": "Severe congenital protein C deficiency is a rare inherited condition. Babies often develop purpura fulminans and disseminated intravascular coagulation within hours of birth. Treatment with protein C concentrate can prevent coagulopathy and thrombosis and heal skin lesions.",
   "evidence": [
    {
     "src": "S17",
@@ -105,7 +110,7 @@
  },
  "summary": [
   {
-   "text": "Severe congenital protein C deficiency (SCPCD) is a rare autosomal recessive disorder caused by homozygous or compound heterozygous mutations in the PROC gene. It is distinct from heterozygous protein C deficiency, which is more common. SCPCD typically presents in the neonatal period with purpura fulminans and disseminated intravascular coagulation (DIC).",
+   "text": "Severe congenital protein C deficiency (SCPCD) is a rare inherited condition. It happens when a baby has two faulty copies of the PROC gene, one from each parent. This is different from the more common form, where a person has one faulty copy. Babies with SCPCD usually show signs in the first days of life. These signs include purpura fulminans, a severe skin condition, and disseminated intravascular coagulation (DIC), a serious blood-clotting problem.",
    "evidence": [
     {
      "src": "S17",
@@ -118,7 +123,7 @@
    ]
   },
   {
-   "text": "In one case, a diagnosis of homozygous protein C deficiency was established based on undetectable plasma protein C activity and antigen, and was later confirmed by protein C gene analysis. Genetic testing of the PROC gene can identify specific mutations. PC deficiency may also be acquired, often due to vitamin K antagonist treatment or liver disease.",
+   "text": "In one case, doctors diagnosed a baby with homozygous protein C deficiency. They found no protein C activity or protein C antigen in the baby's blood. Later, a test of the PROC gene confirmed the diagnosis. This kind of gene test can find the exact changes in the gene. Protein C deficiency can also develop later in life, often because of certain blood-thinning medicines or liver disease.",
    "evidence": [
     {
      "src": "S6",
@@ -148,23 +153,6 @@
     {
      "src": "S17",
      "quote": "Although Ceprotin is approved only for i.v. administration [,], s.c. administration has been reported in clinical practice [, , ]."
-    }
-   ]
-  },
-  {
-   "text": "Complications of SCPCD can be severe and include cerebral infarction and retinal vessel thrombosis leading to blindness. The eyes are often the first organ affected. Neurodevelopmental handicap is common in survivors, with blindness affecting the majority of patients in some series.",
-   "evidence": [
-    {
-     "src": "S17",
-     "quote": "Cerebral vessel thrombosis can result in cerebral infarction, often with secondary hemorrhage and hydrocephalus, causing long-term neurologic sequelae []. Patients with SCPCD are also at risk of blindness as a result of retinal vessel thrombosis []."
-    },
-    {
-     "src": "S18",
-     "quote": "The eyes are the first organ affected by heritable severe PC deficiency."
-    },
-    {
-     "src": "S7",
-     "quote": "The incidence of neurodevelopmental handicap was high with blindness affecting the majority of patients."
     }
    ]
   }
@@ -213,7 +201,7 @@
  ],
  "urgent": [
   {
-   "text": "Purpura fulminans is a hematological emergency that can be caused by severe congenital protein C deficiency. It presents with small ecchymoses that rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions become necrotic and life-threatening.",
+   "text": "Purpura fulminans is a medical emergency. It can happen in severe congenital protein C deficiency. It starts as small bruises. These quickly turn into larger purple-black patches with blisters. If not treated, these patches can die and become life-threatening.",
    "evidence": [
     {
      "src": "S13",
@@ -227,7 +215,7 @@
    "sign": "Rapidly spreading purple-black skin lesions with blisters"
   },
   {
-   "text": "Disseminated intravascular coagulation (DIC) is a life-threatening condition associated with SCPCD. It can lead to organ failure and death.",
+   "text": "Disseminated intravascular coagulation (DIC) is a life-threatening condition. It is linked to severe congenital protein C deficiency (SCPCD). It can cause organs to fail and can be fatal.",
    "evidence": [
     {
      "src": "S20",
@@ -239,7 +227,7 @@
  ],
  "how": [
   {
-   "text": "A baby is born with two faulty copies of the PROC gene, one from each parent. This means the body cannot make enough protein C, a protein that normally stops blood clots from forming.",
+   "text": "A baby is born with two faulty copies of the PROC gene, one from each parent. This means the body cannot make enough protein C. Protein C is a protein that normally stops blood clots from forming.",
    "evidence": [
     {
      "src": "S17",
@@ -265,7 +253,7 @@
    ]
   },
   {
-   "text": "The lesions associated with purpura fulminans initially present as small ecchymoses, which rapidly develop into larger purple-black lesions with bullae. If left untreated, these lesions ultimately become necrotic and life-threatening.",
+   "text": "The skin problems in purpura fulminans start as small bruises. They quickly become larger purple-black patches with blisters. If not treated, these patches can die and become life-threatening.",
    "evidence": [
     {
      "src": "S17",
@@ -274,7 +262,7 @@
    ]
   },
   {
-   "text": "Disseminated intravascular coagulation (DIC) is associated with SCPCD and can lead to organ failure and death.",
+   "text": "Disseminated intravascular coagulation (DIC) is linked to severe congenital protein C deficiency (SCPCD). It can cause organs to fail and can be fatal.",
    "evidence": [
     {
      "src": "S20",
@@ -285,7 +273,7 @@
  ],
  "ages": [
   {
-   "text": "Neonatal period: Most babies with SCPCD present with purpura fulminans and DIC within hours of birth. Some may develop symptoms later in infancy.",
+   "text": "Newborn period: Most babies with SCPCD show purpura fulminans and DIC within hours of birth. Some may develop symptoms later in infancy.",
    "evidence": [
     {
      "src": "S17",
@@ -296,7 +284,7 @@
    "title": "Purpura fulminans and DIC"
   },
   {
-   "text": "Adolescence and adulthood: Some individuals with SCPCD can reach adulthood. Pregnancy in protein C-deficient women is associated with an increased risk of thromboembolism.",
+   "text": "Adolescence and adulthood: Some people with SCPCD can reach adulthood. For women with protein C deficiency, pregnancy carries a higher risk of blood clots.",
    "evidence": [
     {
      "src": "S17",
@@ -347,22 +335,7 @@
    "name": "Thrombosis and DIC"
   },
   {
-   "text": "Cerebral vessel thrombosis can cause cerebral infarction (stroke), often with secondary hemorrhage and hydrocephalus. This can lead to long-term neurologic sequelae, including neurodevelopmental handicap.",
-   "evidence": [
-    {
-     "src": "S17",
-     "quote": "Cerebral vessel thrombosis can result in cerebral infarction, often with secondary hemorrhage and hydrocephalus, causing long-term neurologic sequelae []."
-    },
-    {
-     "src": "S7",
-     "quote": "The incidence of neurodevelopmental handicap was high with blindness affecting the majority of patients."
-    }
-   ],
-   "part": "Brain",
-   "name": "Cerebral infarction"
-  },
-  {
-   "text": "Patients with SCPCD are at risk of blindness as a result of retinal vessel thrombosis. The eyes are often the first organ affected, and prenatal-onset ocular lesions have been reported.",
+   "text": "People with SCPCD are at risk of going blind because of blood clots in the blood vessels of the retina. The eyes are often the first organ affected. Eye problems that start before birth have been reported.",
    "evidence": [
     {
      "src": "S17",
@@ -408,7 +381,7 @@
    "repeat": ""
   },
   {
-   "text": "The potential for protein C deficiency should be assessed in all infants with leukocoria, anterior segment dysgenesis, retinal detachment and retinal dysplasia.",
+   "text": "Doctors should check for protein C deficiency in all babies with a white pupil, abnormal eye development, retinal detachment, or retinal dysplasia.",
    "evidence": [
     {
      "src": "S11",
@@ -424,7 +397,7 @@
  ],
  "diagnosis": [
   {
-   "text": "Initial laboratory tests measure protein C activity using either clot-based or chromogenic methods. In one newborn, a diagnosis of homozygous protein C deficiency was established based upon undetectable plasma protein C activity and antigenemia.",
+   "text": "The first blood tests measure protein C activity. They use either clot-based or chromogenic methods. In one newborn, doctors diagnosed homozygous protein C deficiency because they found no protein C activity or antigen in the blood.",
    "evidence": [
     {
      "src": "S10",
@@ -437,7 +410,7 @@
    ]
   },
   {
-   "text": "Genetic testing of the PROC gene can identify specific mutations and improve the diagnosis of inherited protein C deficiency.",
+   "text": "Testing the PROC gene can find specific changes in the gene. This can help confirm a diagnosis of inherited protein C deficiency.",
    "evidence": [
     {
      "src": "S14",
@@ -450,7 +423,7 @@
    ]
   },
   {
-   "text": "PC deficiency may be acquired, often due to vitamin K antagonist treatment or liver disease.",
+   "text": "Protein C deficiency can also develop later in life. This often happens because of certain blood-thinning medicines or liver disease.",
    "evidence": [
     {
      "src": "S2",
@@ -484,7 +457,7 @@
    "name": "Acquired protein C deficiency"
   },
   {
-   "text": "This is more common than SCPCD. Inherited protein C deficiency increases risk of venous thromboembolism by 5 to 10-fold in thrombosis-prone families; however, heterozygous PC deficiency alone does not determine that a subject has thrombophilia.",
+   "text": "This is more common than SCPCD. Inherited protein C deficiency raises the risk of blood clots in the veins by 5 to 10 times in families where clots are common. However, having one faulty copy of the gene alone does not mean a person has a clotting disorder.",
    "evidence": [
     {
      "src": "S2",
@@ -500,7 +473,7 @@
  ],
  "treatments": [
   {
-   "text": "Ceprotin (Protein C Concentrate, Human) is an anticoagulant indicated for neonates, pediatric, and adult patients with severe congenital Protein C deficiency for the prevention and treatment of venous thrombosis and purpura fulminans.",
+   "text": "Ceprotin is a blood-thinning medicine made from human Protein C. It is used in babies, children and adults with a severe inherited lack of Protein C. It helps prevent and treat blood clots in veins and a severe skin condition called purpura fulminans.",
    "evidence": [
     {
      "src": "S32",
@@ -513,7 +486,7 @@
    "standing": "Approved"
   },
   {
-   "text": "Protexel is another replacement therapy available in Europe. It is indicated in neonates with SCPCD experiencing venous thrombosis and in adults with SCPCD switching from heparin to vitamin K antagonists.",
+   "text": "Protexel is another replacement treatment available in Europe. It is used in babies with severe congenital Protein C deficiency who have blood clots in veins. It is also used in adults with this condition when they are changing from heparin to vitamin K antagonists.",
    "evidence": [
     {
      "src": "S17",
@@ -524,11 +497,96 @@
    "use": "Indicated in neonates with SCPCD experiencing venous thrombosis and in adults with SCPCD switching from heparin to vitamin K antagonists",
    "watch": "",
    "standing": "In use"
+  },
+  {
+   "text": "Low molecular weight heparin is an injectable blood-thinning medicine. It has been used in people with severe congenital protein C deficiency. Two people had skin lesions when switching from protein C concentrate to it, and one of them also had a clotting event. When the concentrate was restarted, no further clotting events were reported for the first person, and the second person did well.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Other therapeutic options for the treatment of hereditary PC deficiency include the use of low-molecular weight heparin (LMWH), steroids and liver transplantation."
+    },
+    {
+     "src": "S17",
+     "quote": "Patient 1, Ceprotin i.v.: no thrombotic complications. The patient developed purpuric skin lesions and increased irritability after 1 wk of switching from Ceprotin to LMWH; after resumption of Ceprotin prophylaxis, no further thrombotic events were reported"
+    },
+    {
+     "src": "S17",
+     "quote": "Patient 2, Ceprotin i.v.: resolution of DIC and skin lesions; no thrombotic complications. The patient experienced a thrombotic event with purpuric lesions within days of stopping Ceprotin and switching to LMWH; the patient did well after resumption of Ceprotin prophylaxis"
+    }
+   ],
+   "name": "Low molecular weight heparin",
+   "use": "Blood-thinning treatment in people with severe congenital protein C deficiency.",
+   "watch": "Two people had skin lesions when switching from protein C concentrate to it, and one of them also had a clotting event.",
+   "standing": "In use"
+  },
+  {
+   "text": "Fresh frozen plasma is a blood product given through a vein that contains protein C. It has been used to treat people with severe congenital protein C deficiency, and it is recommended together with blood-thinning medicine when protein C concentrate is not easily available.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Homozygous patients may be treated with fresh frozen plasma (FFP) and iv. PC concentrate or coumarin derivatives."
+    },
+    {
+     "src": "S13",
+     "quote": "It has been shown that treatment with both fresh frozen plasma and anticoagulants is recommended when PC concentrate is not easily available, especially in developing countries."
+    }
+   ],
+   "name": "Fresh frozen plasma",
+   "use": "Treatment for people with severe congenital protein C deficiency, especially when protein C concentrate is not easily available.",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Unfractionated heparin is an injectable blood-thinning medicine. One 3-day-old baby with severe congenital protein C deficiency received it together with protein C concentrate when first treated.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Shah et al. [], 2016 3 d old 100 IU/kg every 6 h (UFH; treatment details NR) 100 IU/kg every 12 h (enoxaparin 1 mg/kg every 12 h) <10% (age-specific reference range, 24%-44%) Dose titrated to achieve trough protein C levels of 25% (chromogenic) 100 IU/kg every 12 h, increasing to every 48 h (enoxaparin 1 mg/kg every 12 h increasing to every 48 h) 80-120 IU/kg every 48 h (enoxaparin 1 mg/kg every 48 h alternating with Ceprotin; enoxaparin eventually stopped) Protein C activity target ≥15%"
+    }
+   ],
+   "name": "Unfractionated heparin",
+   "use": "Blood-thinning treatment in one 3-day-old baby with severe congenital protein C deficiency, given together with protein C concentrate.",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Liver transplantation is an operation to replace the liver. It has been used in one person with severe congenital protein C deficiency who had repeated episodes of skin damage and bleeding. Their protein C level stayed normal for five years afterwards.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Other therapeutic options for the treatment of hereditary PC deficiency include the use of low-molecular weight heparin (LMWH), steroids and liver transplantation."
+    },
+    {
+     "src": "S16",
+     "quote": "Before LT, she had cerebral and ophthalmic hemorrhage, and seven episodes of purpura fulminans. The operation was successfully performed; however, the liver graft developed IPGF. Hyperammonemia and coagulopathy required continuous hemodiafiltration and infusion of fresh frozen plasma. It took 22 days for PC activity to reach reference levels. The changes in clotting and anticlotting activities in the patient's plasma were revealed using clot waveform analysis and the HemosIL ThromboPath ® assay. PC activity remained normal for 5 years after LT. Even when IPGF occurs, liver function including PC activity can remain normal for a long time after recovery from IPGF. LT can be a curative treatment for congenital PC deficiency."
+    }
+   ],
+   "name": "Liver transplantation",
+   "use": "Treatment for one person with severe congenital protein C deficiency who had repeated episodes of skin damage and bleeding.",
+   "watch": "The operation can have complications, and one person needed extra treatment for problems with the new liver.",
+   "standing": "In use"
+  },
+  {
+   "text": "Direct oral anticoagulants are blood-thinning tablets. One person with severe congenital protein C deficiency who had frequent episodes of skin damage and bleeding on warfarin was switched to one of these, and had only one episode of skin damage over two years afterwards. Another person was switched to one of these after many years of protein C concentrate.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "At four years of age, edoxaban was initiated (direct oral anticoagulant [DOAC]). His d-dimer and fibrin/fibrinogen degradation product levels were closely monitored. His PC activity increased from below the sensitivity range to 17%; this increase was thought to be due to a reduction in PC consumption during edoxaban therapy. After edoxaban introduction, he experienced just one episode of purpura fulminans over two years without any adverse events. Thus, DOAC may be a promising alternative for the management of congenital PC deficiency."
+    },
+    {
+     "src": "S17",
+     "quote": "One case study reported the treatment of a male patient with s.c. administration of Ceprotin over 12.5 years without complications []. Immediately after birth, the patient received 120 IU/kg of Ceprotin via i.v. administration followed by 60 IU/kg via i.v. administration every 6 hours []. The patient was discharged from hospital on day 73 and was receiving 1000 IU/d (243 IU/kg) Ceprotin maintenance therapy via s.c. administration []. At 12.5 years old, the patient switched treatment to a direct oral anticoagulant (apixaban) []"
+    }
+   ],
+   "name": "Direct oral anticoagulants",
+   "use": "Blood-thinning treatment in people with severe congenital protein C deficiency, as an alternative to warfarin.",
+   "watch": "These are based on reports of a small number of people, so more evidence is needed.",
+   "standing": "In use"
   }
  ],
  "family": [
   {
-   "text": "SCPCD is an autosomal recessive disorder. This means that a child must inherit two faulty copies of the PROC gene, one from each parent, to have the condition. The parents are typically carriers (heterozygous) and do not have the severe form of the disease.",
+   "text": "Severe congenital Protein C deficiency is an inherited condition passed down in an autosomal recessive way. This means a child needs two faulty copies of the PROC gene, one from each parent, to have the condition. The parents usually carry one faulty copy each and do not have the severe form of the disease.",
    "evidence": [
     {
      "src": "S17",
@@ -542,7 +600,7 @@
    "q": "How is it inherited?"
   },
   {
-   "text": "Affected infants are often in families with no history of PC deficiency or thrombosis.",
+   "text": "Babies with this condition are often born into families with no previous history of Protein C deficiency or blood clots.",
    "evidence": [
     {
      "src": "S2",
@@ -554,7 +612,7 @@
  ],
  "living": [
   {
-   "text": "Some individuals with SCPCD can reach adulthood. However, they may have neurodevelopmental handicap or visual impairment.",
+   "text": "Some people with severe congenital Protein C deficiency can live into adulthood. However, they may have developmental problems or visual impairment.",
    "evidence": [
     {
      "src": "S7",

@@ -1,0 +1,970 @@
+{
+ "orpha": "90291",
+ "slug": "systemic-sclerosis",
+ "name": "Systemic sclerosis",
+ "synonyms": [
+  "Systemic scleroderma"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:90291",
+   "url": "https://www.orpha.net/en/disease/detail/90291",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Kowal-Bielecka 2017: Update of EULAR recommendations for the treatment of systemic sclerosis",
+   "url": "https://doi.org/10.1136/annrheumdis-2016-209909",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Avouac 2011: Preliminary criteria for the very early diagnosis of systemic sclerosis: results of a Delphi Consensus Study from EULAR Scleroderma Trials and Research Group",
+   "url": "https://doi.org/10.1136/ard.2010.136929",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Hoffmann-Vold 2020: The identification and management of interstitial lung disease in systemic sclerosis: evidence-based European consensus statements",
+   "url": "https://doi.org/10.1016/s2665-9913(19)30144-4",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Cutolo 2010: Assessing microvascular changes in systemic sclerosis diagnosis and management",
+   "url": "https://doi.org/10.1038/nrrheum.2010.104",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Raghu 2024: Treatment of Systemic Sclerosis-associated Interstitial Lung Disease: Evidence-based Recommendations. An Official American Thoracic Society Clinical Practice Guideline",
+   "url": "https://doi.org/10.1164/rccm.202306-1113st",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Denton 2017: Systemic sclerosis",
+   "url": "https://doi.org/10.1016/s0140-6736(17)30933-9",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Perelas 2020: Systemic sclerosis-associated interstitial lung disease",
+   "url": "https://doi.org/10.1016/s2213-2600(19)30480-1",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Cutolo 2019: Pathophysiology of systemic sclerosis: current understanding and new insights",
+   "url": "https://doi.org/10.1080/1744666x.2019.1614915",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Distler 2020: Predictors of progression in systemic sclerosis patients with interstitial lung disease",
+   "url": "https://doi.org/10.1183/13993003.02026-2019",
+   "kind": "review"
+  },
+  "S17": {
+   "label": "Pope 2023: State-of-the-art evidence in the treatment of systemic sclerosis",
+   "url": "https://doi.org/10.1038/s41584-023-00909-5",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Hughes 2020: Raynaud phenomenon and digital ulcers in systemic sclerosis",
+   "url": "https://doi.org/10.1038/s41584-020-0386-4",
+   "kind": "review"
+  },
+  "S21": {
+   "label": "Khanna 2020: Tocilizumab in systemic sclerosis: a randomised, double-blind, placebo-controlled, phase 3 trial",
+   "url": "https://doi.org/10.1016/s2213-2600(20)30318-0",
+   "kind": "study"
+  },
+  "S22": {
+   "label": "van 2014: Autologous hematopoietic stem cell transplantation vs intravenous pulse cyclophosphamide in diffuse cutaneous systemic sclerosis: a randomized clinical trial",
+   "url": "https://doi.org/10.1001/jama.2014.6368",
+   "kind": "study"
+  },
+  "S26": {
+   "label": "Korn 2004: Digital ulcers in systemic sclerosis: prevention by treatment with bosentan, an oral endothelin receptor antagonist",
+   "url": "https://doi.org/10.1002/art.20676",
+   "kind": "study"
+  },
+  "S51": {
+   "label": "FDA label: ACTEMRA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Systemic sclerosis is a rare immune-mediated rheumatic disease. It is characterised by fibrosis (scarring) of the skin and internal organs, and by damage to the blood vessels. It most often begins in adulthood and affects mostly young and middle-aged women.",
+  "evidence": [
+   {
+    "src": "S10",
+    "quote": "Systemic sclerosis, also called scleroderma, is an immune-mediated rheumatic disease that is characterised by fibrosis of the skin and internal organs and vasculopathy."
+   },
+   {
+    "src": "S1",
+    "quote": "Age of onset: Adult."
+   },
+   {
+    "src": "S13",
+    "quote": "It is a rare condition that affects mostly young and middle-aged women, resulting in disproportionate morbidity and mortality."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Systemic sclerosis is an autoimmune connective tissue disease. It causes ongoing scarring of tissues and organs, and the course varies widely from one person to another. The disease involves early changes in the tiny blood vessels, a complex immune response with autoantibody production, and progressive scarring and reduced blood flow that can permanently damage the skin and internal organs.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Systemic sclerosis (SSc) is a complex autoimmune connective tissue disease characterized by chronic and progressive tissue and organ fibrosis with broad patient-to-patient variability."
+    },
+    {
+     "src": "S14",
+     "quote": "Disease pathogenesis presents early microvascular changes with endothelial cell dysfunction, followed by the activation of mechanisms promoting their transition into myofibroblasts."
+    },
+    {
+     "src": "S14",
+     "quote": "A complex autoimmune response, involving innate and adaptive immunity with specific/functional autoantibody production, characterizes the disease."
+    },
+    {
+     "src": "S14",
+     "quote": "Progressive fibrosis and ischemia involve skin and visceral organs resulting in their irreversible damage/failure."
+    }
+   ]
+  },
+  {
+   "text": "Interstitial lung disease (scarring of the lung tissue) is common in systemic sclerosis, affecting up to 30% of people. It is more frequent in people of African American background and in those with the diffuse cutaneous form or anti-topoisomerase 1 antibodies. It usually causes breathlessness and cough, and a CT scan often shows a pattern called non-specific interstitial pneumonia. Standard treatment has traditionally been combinations of immunosuppressants, especially mycophenolate mofetil or cyclophosphamide.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Currently, interstitial lung disease is the most common cause of death among patients with systemic sclerosis, with a prevalence of up to 30% and a 10-year mortality of up to 40%."
+    },
+    {
+     "src": "S13",
+     "quote": "Interstitial lung disease is more common among African Americans and in people with the diffuse cutaneous form of systemic sclerosis or anti-topoisomerase 1 antibodies."
+    },
+    {
+     "src": "S13",
+     "quote": "Systemic sclerosis-associated interstitial lung disease most commonly presents with dyspnoea, cough, and a non-specific interstitial pneumonia pattern on CT scan, with a minority of cases fulfilling the criteria for usual interstitial pneumonia."
+    },
+    {
+     "src": "S13",
+     "quote": "The standard therapy has traditionally been combinations of immunosuppressants, particularly mycophenolate mofetil or cyclophosphamide."
+    }
+   ]
+  },
+  {
+   "text": "Raynaud phenomenon (fingers and toes turning white or blue in the cold) occurs in almost everyone with systemic sclerosis and is often the first sign. Digital ulcers are painful, disabling sores on the fingers caused by damage to the small blood vessels. Gastrointestinal involvement affects nearly 90% of people with the condition, with the oesophagus most commonly affected, followed by the small bowel, colon and anorectum.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Raynaud phenomenon occurs in virtually all patients with systemic sclerosis (SSc) and is often the earliest clinical manifestation to occur."
+    },
+    {
+     "src": "S18",
+     "quote": "Digital ulcers are a painful and disabling visible manifestation of digital vascular injury in patients with SSc."
+    },
+    {
+     "src": "S17",
+     "quote": "Gastrointestinal involvement affects nearly 90% of patients with SSc, with the oesophagus being the most commonly involved area followed by the small bowel, colon and anorectum – ."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Systemic sclerosis is a rare condition",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "It is a rare condition that affects mostly young and middle-aged women, resulting in disproportionate morbidity and mortality."
+    }
+   ],
+   "value": "Rare"
+  },
+  {
+   "text": "It affects mostly young and middle-aged women",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "It is a rare condition that affects mostly young and middle-aged women, resulting in disproportionate morbidity and mortality."
+    }
+   ],
+   "value": "Young and middle-aged women"
+  },
+  {
+   "text": "Interstitial lung disease is the most common cause of death",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Currently, interstitial lung disease is the most common cause of death among patients with systemic sclerosis, with a prevalence of up to 30% and a 10-year mortality of up to 40%."
+    }
+   ],
+   "value": "Most common cause of death"
+  },
+  {
+   "text": "Raynaud phenomenon occurs in virtually all patients",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Raynaud phenomenon occurs in virtually all patients with systemic sclerosis (SSc) and is often the earliest clinical manifestation to occur."
+    }
+   ],
+   "value": "Virtually all patients"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "The disease begins with early microvascular changes and endothelial cell dysfunction",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Disease pathogenesis presents early microvascular changes with endothelial cell dysfunction, followed by the activation of mechanisms promoting their transition into myofibroblasts."
+    }
+   ]
+  },
+  {
+   "text": "Early microvascular changes with endothelial cell dysfunction are followed by activation of mechanisms that promote the transition of cells into myofibroblasts",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Disease pathogenesis presents early microvascular changes with endothelial cell dysfunction, followed by the activation of mechanisms promoting their transition into myofibroblasts."
+    }
+   ]
+  },
+  {
+   "text": "A complex autoimmune response involving innate and adaptive immunity develops, with specific autoantibody production",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "A complex autoimmune response, involving innate and adaptive immunity with specific/functional autoantibody production, characterizes the disease."
+    }
+   ]
+  },
+  {
+   "text": "Progressive fibrosis and ischemia involve skin and visceral organs",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Progressive fibrosis and ischemia involve skin and visceral organs resulting in their irreversible damage/failure."
+    }
+   ]
+  },
+  {
+   "text": "This results in irreversible damage and failure of affected organs",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Progressive fibrosis and ischemia involve skin and visceral organs resulting in their irreversible damage/failure."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Age of onset is typically in adulthood",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Adult."
+    }
+   ],
+   "age": "Adults",
+   "title": "Onset"
+  },
+  {
+   "text": "It affects mostly young and middle-aged women",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "It is a rare condition that affects mostly young and middle-aged women, resulting in disproportionate morbidity and mortality."
+    }
+   ],
+   "age": "Young and middle-aged",
+   "title": "Typical age group"
+  }
+ ],
+ "body": [
+  {
+   "text": "Thickening of the skin is a main sign of the disease. Doctors use two forms, limited skin disease and diffuse skin disease, to guess how serious the illness is and what may happen next.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Skin fibrosis is one of the dominant clinical features of SSc."
+    },
+    {
+     "src": "S17",
+     "quote": "The designations dcSSc and lcSSc are used as surrogates of disease severity and prognosis, but both subsets are associated with high functional and psychosocial impact."
+    }
+   ],
+   "part": "Skin",
+   "name": "Skin fibrosis"
+  },
+  {
+   "text": "Pulmonary hypertension occurs in approximately 15 to 18% of patients and is an important cause of death",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "PH is an important cause of death in SSc and occurs in approximately 15–18% of patients ,, ."
+    }
+   ],
+   "part": "Lungs",
+   "name": "Pulmonary hypertension"
+  },
+  {
+   "text": "Involvement affects nearly 90% of patients, with the oesophagus being the most commonly involved area",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Gastrointestinal involvement affects nearly 90% of patients with SSc, with the oesophagus being the most commonly involved area followed by the small bowel, colon and anorectum – ."
+    }
+   ],
+   "part": "Gastrointestinal tract",
+   "name": "Gastrointestinal involvement"
+  },
+  {
+   "text": "Raynaud phenomenon occurs in virtually all patients and is often the earliest clinical manifestation",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Raynaud phenomenon occurs in virtually all patients with systemic sclerosis (SSc) and is often the earliest clinical manifestation to occur."
+    }
+   ],
+   "part": "Blood vessels",
+   "name": "Raynaud phenomenon"
+  },
+  {
+   "text": "Digital ulcers are painful, disabling sores on the fingers caused by damage to the small blood vessels in systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Digital ulcers are a painful and disabling visible manifestation of digital vascular injury in patients with SSc."
+    }
+   ],
+   "part": "Fingers",
+   "name": "Digital ulcers"
+  }
+ ],
+ "checks": [
+  {
+   "text": "A high-resolution CT scan of the chest is recommended to screen for interstitial lung disease in everyone with systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "all patients with systemic sclerosis should be screened for systemic sclerosis-associated ILD using high-resolution CT"
+    }
+   ],
+   "organ": "Lungs",
+   "test": "High-resolution CT",
+   "who": "All patients with systemic sclerosis",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  },
+  {
+   "text": "Pulmonary function tests support screening and diagnosis",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "pulmonary function tests support screening and diagnosis"
+    }
+   ],
+   "organ": "Lungs",
+   "test": "Pulmonary function tests",
+   "who": "Not specified in source",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  },
+  {
+   "text": "An echocardiogram (ultrasound of the heart) is recommended as the first screening test for pulmonary hypertension associated with systemic sclerosis, though other screening methods are also available.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Echocardiography is recommended as the first-line screening test for SSc-associated PH, but several other PAH screening algorithms are available (Table )."
+    }
+   ],
+   "organ": "Lungs/Heart",
+   "test": "Echocardiography",
+   "who": "Not specified in source",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  },
+  {
+   "text": "Blood pressure should be checked regularly in people with early diffuse cutaneous systemic sclerosis, especially if they have anti-RNA polymerase III antibodies, to detect and treat scleroderma renal crisis early.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "In patients with early dcSSc, blood pressure should be monitored, especially if the patient has anti-RNA polymerase III antibodies (anti-RNAPIII), in order to detect and treat SRC early."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Blood pressure monitoring",
+   "who": "Patients with early diffuse cutaneous SSc",
+   "start": "Not specified in source",
+   "repeat": "Not specified in source"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Experts have identified three areas to look at for very early diagnosis: the skin (puffy fingers or swollen digits that may become sclerodactyly), the blood vessels (Raynaud phenomenon and abnormal capillaroscopy with a scleroderma pattern), and the laboratory (antinuclear, anticentromere and antitopoisomerase-I antibodies).",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "After three Delphi rounds, the steering committee, with input from external experts, collapsed the 121 items into three domains containing seven items, developed as follows: skin domain (puffy fingers/puffy swollen digits turning into sclerodactily); vascular domain (Raynaud's phenomenon, abnormal capillaroscopy with scleroderma pattern) and laboratory domain (antinuclear, anticentromere and antitopoisomerase-I antibodies)."
+    }
+   ]
+  },
+  {
+   "text": "Doctors use a high-resolution CT scan to find interstitial lung disease in systemic sclerosis. The scan usually shows a pattern called nonspecific interstitial pneumonia, with hazy areas, fine lines and stretched airways, most marked in the lower parts of the lungs.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "SSc-ILD is diagnosed using HRCT to detect parenchymal lung disease. Typically, a pattern suggestive of nonspecific interstitial pneumonia (NSIP) appears on HRCT as bilateral ground-glass opacities, reticulation and traction bronchiectasis most prominent in the lower lobes."
+    }
+   ]
+  },
+  {
+   "text": "Breathing tests are an important part of checking for lung scarring. But they are not sharp enough to find early lung scarring with confidence.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Therefore, while PFTs are an important part of the diagnostic work-up for SSc-ILD, they are not sensitive enough to reliably detect early ILD."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Raynaud phenomenon can occur on its own (primary or idiopathic) or as a result of another condition, including systemic sclerosis (secondary).",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "These early microvascular changes are clinically mirrored by Raynaud phenomenon, which can be primary (idiopathic) or secondary to several different conditions including SSc."
+    }
+   ],
+   "name": "Primary Raynaud phenomenon"
+  },
+  {
+   "text": "Nailfold videocapillaroscopy (a small camera image of the tiny blood vessels under the fingernail) can help tell primary Raynaud phenomenon apart from secondary Raynaud phenomenon by identifying patterns specific to different stages of systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Most importantly, imaging with nailfold videocapillaroscopy (NVC) enables the early differentiation between primary and secondary Raynaud phenomenon by identifying morphological patterns specific to various stages of SSc ('early', 'active' and 'late' patterns); the inclusion of these NVC patterns could increase the sensitivity of classification criteria for SSc."
+    }
+   ],
+   "name": "Secondary Raynaud phenomenon"
+  },
+  {
+   "text": "Systemic sclerosis can overlap with other connective tissue diseases, including systemic lupus erythematosus, dermatomyositis, polymyositis and Sjögren syndrome.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "SSc can overlap with other connective tissue diseases including SLE, dermatomyositis, polymyositis and Sjögren syndrome; investigate where appropriate by history and physical examination, performing extractable nuclear antibodies to profile for overlaps and mixed connective tissue disease (RNP, SSA/Ro, SSB/La, Smith, Jo1, PM/Scl-70, other myositis antibodies) and for SLE overlap (complements C3, C4 and anti-DNA)"
+    }
+   ],
+   "name": "Overlap syndromes"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Mycophenolate is advised for treating lung scarring linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "1 ) recommends the use of mycophenolate"
+    },
+    {
+     "src": "S8",
+     "quote": "There was a ninefold increased risk of anemia in patients treated with mycophenolate versus placebo, but there were no differences in premature discontinuation, serious adverse events, hematuria, leukopenia, neutropenia, or thrombocytopenia."
+    }
+   ],
+   "name": "Mycophenolate",
+   "use": "Treatment of SSc-ILD",
+   "watch": "Ninefold increased risk of anemia compared with placebo",
+   "standing": "In use"
+  },
+  {
+   "text": "Cyclophosphamide is put forward for treating lung scarring linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "3 ) suggests the use of ( a ) cyclophosphamide"
+    },
+    {
+     "src": "S8",
+     "quote": "When compared with placebo, there was a 15-fold increased risk of hematologic adverse events using cyclophosphamide at 12 months, including leukopenia (requiring discontinuation in seven cyclophosphamide cases) and thrombocytopenia. There was also a fourfold increased risk of infections using cyclophosphamide at 12 months."
+    }
+   ],
+   "name": "Cyclophosphamide",
+   "use": "Treatment of SSc-ILD",
+   "watch": "15-fold increased risk of hematologic adverse events and fourfold increased risk of infections compared with placebo",
+   "standing": "In use"
+  },
+  {
+   "text": "Nintedanib together with mycophenolate is put forward for treating lung scarring linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "3) suggests the use of ( a) cyclophosphamide, ( b) rituximab, ( c) tocilizumab, ( d) nintedanib, and ( e) the combination of nintedanib plus mycophenolate."
+    }
+   ],
+   "name": "Nintedanib plus mycophenolate",
+   "use": "Treatment of SSc-ILD",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Pirfenidone needs more study for treating lung scarring linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "2 ) recommends further research into the safety and efficacy of ( a ) pirfenidone"
+    }
+   ],
+   "name": "Pirfenidone",
+   "use": "Treatment of SSc-ILD",
+   "watch": "Not specified in source",
+   "standing": "In trials"
+  },
+  {
+   "text": "Pirfenidone together with mycophenolate needs more study for treating lung scarring linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "2) recommends further research into the safety and efficacy of ( a) pirfenidone and ( b) the combination of pirfenidone plus mycophenolate;"
+    }
+   ],
+   "name": "Pirfenidone plus mycophenolate",
+   "use": "Treatment of SSc-ILD",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "Bosentan can reduce the development of new digital ulcers",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Bosentan can reduce the development of new digital ulcers."
+    },
+    {
+     "src": "S26",
+     "quote": "Serum transaminase levels were elevated to >3-fold the upper limit of normal in bosentan-treated patients; this elevation is comparable with that observed in previous studies of this agent."
+    }
+   ],
+   "name": "Bosentan",
+   "use": "Prevention of new digital ulcers",
+   "watch": "Serum transaminase levels were elevated to >3-fold the upper limit of normal",
+   "standing": "In use"
+  },
+  {
+   "text": "Dihydropyridine calcium channel blockers (especially nifedipine) are used to treat Raynaud phenomenon and digital ulcers",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Raynaud phenomenon and digital ulcers are treated with dihydropyridine calcium channel blockers (especially nifedipine), then phosphodiesterase 5 inhibitors or intravenous iloprost."
+    }
+   ],
+   "name": "Dihydropyridine calcium channel blockers",
+   "use": "Treatment of Raynaud phenomenon and digital ulcers",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Phosphodiesterase 5 inhibitors are used to treat Raynaud phenomenon and digital ulcers",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Raynaud phenomenon and digital ulcers are treated with dihydropyridine calcium channel blockers (especially nifedipine), then phosphodiesterase 5 inhibitors or intravenous iloprost."
+    }
+   ],
+   "name": "Phosphodiesterase 5 inhibitors",
+   "use": "Treatment of Raynaud phenomenon and digital ulcers",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Intravenous iloprost is used to treat Raynaud phenomenon and digital ulcers",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Raynaud phenomenon and digital ulcers are treated with dihydropyridine calcium channel blockers (especially nifedipine), then phosphodiesterase 5 inhibitors or intravenous iloprost."
+    }
+   ],
+   "name": "Intravenous iloprost",
+   "use": "Treatment of Raynaud phenomenon and digital ulcers",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Endothelin receptor antagonists are used to treat pulmonary arterial hypertension linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Four groups of PH-specific therapies can be considered in the treatment of SSc-PAH: endothelin receptor (ETR) antagonists, phosphodiesterase 5 (PDE5) inhibitors, sGC stimulators and prostacyclin analogues and receptor agonists."
+    },
+    {
+     "src": "S17",
+     "quote": "ETR antagonist therapies require regular monitoring of liver enzymes and haemoglobin levels because of the risk of hepatotoxicity and anaemia."
+    }
+   ],
+   "name": "Endothelin receptor antagonists",
+   "use": "Treatment of SSc-PAH",
+   "watch": "Require regular monitoring of liver enzymes and haemoglobin levels because of the risk of hepatotoxicity and anaemia",
+   "standing": "In use"
+  },
+  {
+   "text": "Phosphodiesterase 5 inhibitors are used to treat pulmonary arterial hypertension linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Four groups of PH-specific therapies can be considered in the treatment of SSc-PAH: endothelin receptor (ETR) antagonists, phosphodiesterase 5 (PDE5) inhibitors, sGC stimulators and prostacyclin analogues and receptor agonists."
+    }
+   ],
+   "name": "Phosphodiesterase 5 inhibitors",
+   "use": "Treatment of SSc-PAH",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Soluble guanylate cyclase stimulators are used to treat pulmonary arterial hypertension linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Four groups of PH-specific therapies can be considered in the treatment of SSc-PAH: endothelin receptor (ETR) antagonists, phosphodiesterase 5 (PDE5) inhibitors, sGC stimulators and prostacyclin analogues and receptor agonists."
+    }
+   ],
+   "name": "Soluble guanylate cyclase stimulators",
+   "use": "Treatment of SSc-PAH",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Prostacyclin analogues and receptor agonists are used to treat pulmonary arterial hypertension linked to systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Four groups of PH-specific therapies can be considered in the treatment of SSc-PAH: endothelin receptor (ETR) antagonists, phosphodiesterase 5 (PDE5) inhibitors, sGC stimulators and prostacyclin analogues and receptor agonists."
+    }
+   ],
+   "name": "Prostacyclin analogues and receptor agonists",
+   "use": "Treatment of SSc-PAH",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Lung transplantation is considered for end-stage lung fibrosis",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "For end-stage lung fibrosis, transplantation is the only treatment that can improve long-term outcomes."
+    }
+   ],
+   "name": "Lung transplantation",
+   "use": "Treatment of end-stage lung fibrosis",
+   "watch": "Not specified in source",
+   "standing": "In use"
+  },
+  {
+   "text": "Tocilizumab, sold as ACTEMRA, is an antibody that blocks a protein called the interleukin-6 receptor. It is used to slow the fall in lung function in adults with systemic sclerosis-associated interstitial lung disease. In a phase 3 trial, 210 people with diffuse skin disease for 60 months or less were given the drug or a dummy treatment for 48 weeks. The main skin result was not met, but lung function fell less in the group taking tocilizumab. The drug can cause serious infections, and the label says it should not be given during an active infection.",
+   "evidence": [
+    {
+     "src": "S51",
+     "quote": "ACTEMRA ® (tocilizumab) is an interleukin-6 (IL-6) receptor antagonist indicated for treatment of: Rheumatoid Arthritis (RA) ( 1.1 ) Adult patients with moderately to severely active rheumatoid arthritis who have had an inadequate response to one or more Disease-Modifying Anti-Rheumatic Drugs (DMARDs). Giant Cell Arteritis (GCA) ( 1.2 ) Adult patients with giant cell arteritis. Systemic Sclerosis-Associated Interstitial Lung Disease (SSc-ILD) ( 1.3 ) Slowing the rate of decline in pulmonary function in adult patients with systemic sclerosis-associated interstitial lung disease (SSc-ILD)"
+    },
+    {
+     "src": "S51",
+     "quote": "Serious and sometimes fatal infections due to bacterial, mycobacterial, invasive fungal, viral, protozoal, or other opportunistic pathogens have been reported in patients receiving immunosuppressive agents including ACTEMRA. The most common serious infections included pneumonia, urinary tract infection, cellulitis, herpes zoster, gastroenteritis, diverticulitis, sepsis and bacterial arthritis [see Adverse Reactions (6.1) ] . Among opportunistic infections, tuberculosis, cryptococcus, aspergillosis, candidiasis, and pneumocystosis were reported with ACTEMRA. Other serious infections, not reported in clinical studies, may also occur (e.g., histoplasmosis, coccidioidomycosis, listeriosis). Patients have presented with disseminated rather than localized disease, and were often taking concomitant immunosuppressants such as methotrexate or corticosteroids which in addition to rheumatoid arthritis may predispose them to infections. Do not administer ACTEMRA in patients with an active infection, including localized infections."
+    },
+    {
+     "src": "S21",
+     "quote": "We assessed skin fibrosis and systemic sclerosis-associated interstitial lung disease (SSc-ILD) in a phase 3 trial to investigate the safety and efficacy of tocilizumab, an anti-interleukin-6 receptor antibody, in the treatment of systemic sclerosis."
+    },
+    {
+     "src": "S21",
+     "quote": "Adults with diffuse cutaneous systemic sclerosis for 60 months or less and a modified Rodnan skin score (mRSS) of 10-35 at screening were randomly assigned (1:1) with a voice-web-response system to receive subcutaneous tocilizumab 162 mg or placebo weekly for 48 weeks, stratified by IL-6 levels; participants and investigators were masked to treatment group."
+    },
+    {
+     "src": "S21",
+     "quote": "Between Nov 20, 2015, and Feb 14, 2017, 210 individuals were randomly assigned to receive tocilizumab (n=104) or placebo (n=106)."
+    },
+    {
+     "src": "S21",
+     "quote": "The primary endpoint was the difference in change from baseline to week 48 in mRSS."
+    },
+    {
+     "src": "S21",
+     "quote": "In the intention-to-treat population, least squares mean [LSM] change from baseline to week 48 in mRSS was -6·14 for tocilizumab and -4·41 for placebo (adjusted difference -1·73 [95% CI -3·78 to 0·32]; p=0·10). The shift in distribution of change from baseline in FVC% predicted at week 48 favoured tocilizumab (van Elteren nominal p=0·002 vs placebo), with a difference in LSM of 4·2 (95% CI 2·0-6·4; nominal p=0·0002), as did time to treatment failure (hazard ratio 0·63 [95% CI 0·37-1·06]; nominal p=0·08)."
+    },
+    {
+     "src": "S21",
+     "quote": "Interpretation The primary skin fibrosis endpoint was not met."
+    }
+   ],
+   "name": "Tocilizumab (ACTEMRA)",
+   "use": "Slowing the rate of decline in lung function in adults with systemic sclerosis-associated interstitial lung disease (SSc-ILD)",
+   "watch": "Serious and sometimes fatal infections; do not administer during an active infection",
+   "standing": "Approved"
+  },
+  {
+   "text": "Angiotensin-converting enzyme inhibitors are used to treat scleroderma renal crisis. Between 1972 and 2002, the share of systemic sclerosis-related deaths from this complication fell from 42% to 6%. This was probably due to several factors, including the use of these drugs, finding risk factors, prevention, and greater awareness of milder cases.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Between 1972 and 2002, the proportion of deaths due to scleroderma renal crisis declined from 42% to 6% of SSc-related deaths, probably due to the identification of risk factors, prevention, the use of angiotensin-converting enzyme inhibitors to treat this dimension of the disease, and a greater awareness of milder SSc cases less likely to develop renal crisis."
+    }
+   ],
+   "name": "Angiotensin-converting enzyme inhibitors",
+   "use": "Scleroderma renal crisis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Autologous haematopoietic stem cell transplantation (AHSCT) is a treatment for early diffuse cutaneous systemic sclerosis. In a randomised study of 156 people, it led to better long-term survival without major organ failure than cyclophosphamide, but more deaths in the first year, including treatment-related deaths. It is reserved for carefully selected people with aggressive disease and poor outlook, and only a few centres can do it.",
+   "evidence": [
+    {
+     "src": "S22",
+     "quote": "A total of 156 patients were randomly assigned to receive HSCT (n = 79) or cyclophosphamide (n = 77). During a median follow-up of 5.8 years, 53 events occurred: 22 in the HSCT group (19 deaths and 3 irreversible organ failures) and 31 in the control group (23 deaths and 8 irreversible organ failures). During the first year, there were more events in the HSCT group (13 events [16.5%], including 8 treatment-related deaths) than in the control group (8 events [10.4%], with no treatment-related deaths). At 2 years, 14 events (17.7%) had occurred cumulatively in the HSCT group vs 14 events (18.2%) in the control group; at 4 years, 15 events (19%) had occurred cumulatively in the HSCT group vs 20 events (26%) in the control group. Time-varying hazard ratios (modeled with treatment × time interaction) for event-free survival were 0.35 (95% CI, 0.16-0.74) at 2 years and 0.34 (95% CI, 0.16-0.74) at 4 years."
+    },
+    {
+     "src": "S22",
+     "quote": "Among patients with early diffuse cutaneous systemic sclerosis, HSCT was associated with increased treatment-related mortality in the first year after treatment. However, HCST conferred a significant long-term event-free survival benefit."
+    },
+    {
+     "src": "S17",
+     "quote": "AHSCT is generally indicated for SSc in patients with aggressive disease portending poor prognosis, most commonly in early dcSSc with internal organ involvement in which the expected survival rate would be only 50% at 5 years. Careful selection of patients who have a poor prognosis but lack advanced organ involvement is pivotal, because of concerns arising from the toxicity of the procedure (for example, infections and treatment-related mortality) and durability of effect. In addition, few centres have expertise in AHSCT for SSc, and access to this treatment is a barrier even for eligible patients."
+    }
+   ],
+   "name": "Autologous haematopoietic stem cell transplantation (AHSCT)",
+   "use": "Early diffuse cutaneous systemic sclerosis with aggressive disease and poor prognosis",
+   "watch": "Increased risk of treatment-related death in the first year, infections and other complications; only available at a few specialist centres.",
+   "standing": "In use"
+  },
+  {
+   "text": "In the American Thoracic Society guideline, rituximab is suggested as an option for lung fibrosis in systemic sclerosis. The evidence showed it slowed the fall in lung function compared with placebo at 24 to 48 weeks, with no clear difference in side effects at 24 weeks. In practice it is often used when lung disease is getting worse despite mycophenolate.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "We suggest using rituximab to treat patients with SSc-ILD (conditional recommendation, very low-quality evidence)"
+    },
+    {
+     "src": "S8",
+     "quote": "Meta-analysis revealed that at 24–48 weeks, rituximab attenuated the decline in FVC % predicted by 3.3% when compared with placebo."
+    },
+    {
+     "src": "S8",
+     "quote": "No significant differences in adverse events were noted between the rituximab and placebo arms at 24 weeks"
+    },
+    {
+     "src": "S8",
+     "quote": "The committee noted from clinical experience that the use of rituximab for SSc-ILD is often as rescue therapy in individuals with evidence of SSc-ILD progression despite treatment with mycophenolate."
+    }
+   ],
+   "name": "Rituximab",
+   "use": "Interstitial lung disease in systemic sclerosis",
+   "watch": "The guideline rates confidence in the effect as very low.",
+   "standing": "In use"
+  },
+  {
+   "text": "Proton pump inhibitors are acid-suppressing tablets used to treat reflux. They are recommended as first-line treatment for reflux, often at doses higher than the maximum approved dose, and are part of careful reflux control to avoid worsening of lung fibrosis due to aspiration.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Rigorous anti-reflux therapy and treatment of dysphagia Proton pump inhibitor as first-line treatment, often exceeding the maximum approved dose"
+    },
+    {
+     "src": "S17",
+     "quote": "GERD should be aggressively treated to avoid worsening of ILD due to aspiration."
+    }
+   ],
+   "name": "Proton pump inhibitors (PPIs)",
+   "use": "Gastro-oesophageal reflux and to reduce aspiration into the lungs",
+   "watch": "Often used at doses above the maximum approved dose; the sources do not give a specific risk for this use.",
+   "standing": "In use"
+  },
+  {
+   "text": "Methotrexate is an immunosuppressant used for skin thickening. It was studied in two small randomised trials; the larger one, with 71 people, found a better improvement in skin score than placebo, but the result did not reach the usual level of statistical certainty. It is commonly used as an alternative first-line treatment for skin disease, or second-line after mycophenolate.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Methotrexate was studied in two small RCTs , (Supplementary Table ), with the larger study ( n = 71) reporting a between-group difference of approximately 5 points in mRSS in favour of methotrexate, compared with placebo ( P < 0.17)."
+    },
+    {
+     "src": "S17",
+     "quote": "Methotrexate is also commonly used as an alternative first-line treatment, or second-line after MMF."
+    }
+   ],
+   "name": "Methotrexate",
+   "use": "Skin fibrosis in diffuse cutaneous systemic sclerosis",
+   "watch": "Evidence comes from small trials and the main result was not statistically significant.",
+   "standing": "In use"
+  },
+  {
+   "text": "Prokinetic drugs are listed among the treatments for reflux and swallowing difficulty in people with this condition, alongside acid suppression and lifestyle changes.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Rigorous anti-reflux therapy and treatment of dysphagia Proton pump inhibitor as first-line treatment, often exceeding the maximum approved dose H2 antagonist, prokinetic drugs, sucralfate, antacids"
+    },
+    {
+     "src": "S17",
+     "quote": "Treatments include not eating after dinner, sleeping with the head raised, high doses of proton pump inhibitors, promotility agents and oesophageal dilations."
+    }
+   ],
+   "name": "Prokinetic drugs",
+   "use": "Gastro-oesophageal reflux and swallowing difficulty",
+   "watch": "The sources do not give a specific risk or limit for this treatment in this disease.",
+   "standing": "In use"
+  },
+  {
+   "text": "Fluoxetine was added to the European recommendations for the treatment of Raynaud's phenomenon related to systemic sclerosis. The trial results and any specific risk for this use are not described.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "New recommendations regarding the use of fluoxetine for SSc-related RP and haematopoietic stem cell transplantation for selected patients with rapidly progressive SSc were also added."
+    }
+   ],
+   "name": "Fluoxetine",
+   "use": "Raynaud's phenomenon related to systemic sclerosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Low-dose corticosteroids (such as prednisone or prednisolone) are used in systemic sclerosis, but they must be used with care. The American Thoracic Society guideline notes that renal crisis in systemic sclerosis has been linked to systemic corticosteroid therapy in some cases, particularly in people with early diffuse skin disease, and that the chance of developing renal crisis is lower when the daily dose does not exceed the equivalent of 15 mg of prednisone. It therefore advises that whenever possible the daily dose should not exceed that amount.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The guideline committee found it important to note that renal crisis in patients with SSc has been associated with systemic corticosteroid therapy in some cases, particularly in those with early diffuse cutaneous SSc. The likelihood of developing renal crisis is less if the daily dose of corticosteroids does not exceed the equivalent of 15 mg prednisone. Therefore, the committee issued the following best clinical practice statement: ❖ Caution must be taken in using systemic corticosteroids in patients with SSc with or without SSc-ILD. Whenever possible, the daily dose should not exceed the equivalent of 15 mg prednisone."
+    }
+   ],
+   "name": "Low-dose glucocorticoids",
+   "use": "used with caution in systemic sclerosis, with a daily dose cap to lower the risk of renal crisis",
+   "watch": "can be associated with scleroderma renal crisis, particularly in early diffuse cutaneous disease; the guideline advises keeping the daily dose at or below the equivalent of 15 mg prednisone",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Inheritance is multigenic/multifactorial, not applicable",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+    }
+   ],
+   "q": "How is it inherited?"
+  },
+  {
+   "text": "The chance for a child is not specified. The condition is described as multigenic or multifactorial, meaning it is not passed on in a simple single-gene pattern.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+    }
+   ],
+   "q": "What is the chance for a child?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Check for low mood. It is more common in people with long-term illnesses, including systemic sclerosis.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Screen for depression as it is elevated in patients with chronic diseases including SSc"
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Bone thinning (osteoporosis) is more common in systemic sclerosis. A bone density scan should be done if the suspicion of osteoporosis is moderate. Vitamin D and calcium may be considered, following local guidelines.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Osteoporosis is increased in SSc; perform a bone density scan if the index of suspicion of osteoporosis is moderate, consider vitamin D and calcium supplementation as per local guidelines"
+    }
+   ],
+   "title": "Bone health"
+  },
+  {
+   "text": "Trouble getting or keeping an erection is common in men with systemic sclerosis. A doctor can ask about this. If needed, a referral to a specialist in the urinary system may be made.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Erectile dysfunction is frequent in men with SSc; screen by history and refer to urology where appropriate"
+    }
+   ],
+   "title": "Sexual health"
+  },
+  {
+   "text": "Pregnancy is risky for a mother with systemic sclerosis and pulmonary arterial hypertension. The heart has to work harder, and low oxygen levels may get worse. It should be avoided.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Overall, pregnancy is dangerous for the mother if she has SSc-PAH, owing to increased cardiac output and the possibility of worsening hypoxia, so it should be avoided."
+    }
+   ],
+   "title": "Pregnancy"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "Diagnosis",
+   "qs": [
+    "What tests do I need to confirm the diagnosis?",
+    "What is the difference between limited and diffuse cutaneous SSc?",
+    "How often will I need to be screened for organ involvement?"
+   ]
+  },
+  {
+   "when": "Treatment",
+   "qs": [
+    "What are the benefits and risks of the recommended treatment?",
+    "How will we know if the treatment is working?",
+    "What side effects should I watch for?"
+   ]
+  },
+  {
+   "when": "Monitoring",
+   "qs": [
+    "How often will I need to have lung function tests?",
+    "When should I be concerned about new symptoms?",
+    "What is the plan if my condition worsens?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "There is no reliable test marker to predict whether systemic sclerosis-associated interstitial lung disease will develop.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "There are no valid biomarkers to predict the occurrence of SSc-ILD, although auto-antibodies against anti-topoisomerase I and several inflammatory markers are candidate biomarkers that need further evaluation."
+    }
+   ]
+  },
+  {
+   "text": "People with systemic sclerosis and interstitial lung disease need checking for worsening. There is no agreement on which tests to use or how often to check.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "It is important to monitor patients with SSc-ILD for signs of disease progression, although there is no consensus about which diagnostic tools to use or how often monitoring should occur."
+    }
+   ]
+  },
+  {
+   "text": "It is not known if treating the disease early and strongly helps. It is not known if this changes how the disease progresses or stops permanent lung damage.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Targeting the self-perpetuating fibrosis may provide therapeutic options in the future, although it remains unknown whether early aggressive treatment of the disease is beneficial in terms of modifying disease progression and preventing irreversible lung damage."
+    }
+   ]
+  },
+  {
+   "text": "After autologous haematopoietic stem cell transplantation, the best immune-suppressing treatment is not known. It is also not known whether everyone should be treated or only selected individuals stratified by risk of recurrence.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "The optimal selection of immunosuppressive treatment post-transplantation and which patients to treat (if everyone or selected individuals stratified by risk of recurrence) are yet to be determined ."
+    }
+   ]
+  }
+ ]
+}

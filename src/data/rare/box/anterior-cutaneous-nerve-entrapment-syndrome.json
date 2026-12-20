@@ -30,6 +30,11 @@
    "url": "https://doi.org/10.1007/s40477-024-00881-0",
    "kind": "guideline"
   },
+  "S11": {
+   "label": "Mol 2018: DRG Spinal Cord Stimulation as Solution for Patients With Severe Pain Due to Anterior Cutaneous Nerve Entrapment Syndrome: A Case Series",
+   "url": "https://doi.org/10.1111/ner.12692",
+   "kind": "review"
+  },
   "S13": {
    "label": "Top 2024: How Do We Treat Children with Anterior Cutaneous Nerve Entrapment Syndrome and Is the Biopsychosocial Model Also Being Applied? A Scoping Review",
    "url": "https://doi.org/10.1155/2024/6813025",
@@ -50,11 +55,6 @@
    "url": "https://doi.org/10.1515/sjpain-2018-0011",
    "kind": "study"
   },
-  "S18": {
-   "label": "Maatman 2019: A Randomized Controlled Trial to Evaluate the Effect of Pulsed Radiofrequency as a Treatment for Anterior Cutaneous Nerve Entrapment Syndrome in Comparison to Anterior Neurectomy",
-   "url": "https://doi.org/10.1111/papr.12806",
-   "kind": "study"
-  },
   "S21": {
    "label": "van 2017: Treatment response and central pain processing in Anterior Cutaneous Nerve Entrapment Syndrome: An explorative study",
    "url": "https://doi.org/10.1016/j.sjpain.2016.09.014",
@@ -64,10 +64,20 @@
    "label": "Ishii 2026: Continuous thoracic epidural analgesia as a bridge to delivery for refractory pregnancy-associated anterior cutaneous nerve entrapment syndrome",
    "url": "https://doi.org/10.1177/1753495x261499817",
    "kind": "study"
+  },
+  "S15": {
+   "label": "Boelens 2013: A double-blind, randomized, controlled trial on surgery for chronic abdominal pain due to anterior cutaneous nerve entrapment syndrome",
+   "url": "https://doi.org/10.1097/sla.0b013e318285f930",
+   "kind": "study"
+  },
+  "S18": {
+   "label": "Maatman 2019: A Randomized Controlled Trial to Evaluate the Effect of Pulsed Radiofrequency as a Treatment for Anterior Cutaneous Nerve Entrapment Syndrome in Comparison to Anterior Neurectomy",
+   "url": "https://doi.org/10.1111/papr.12806",
+   "kind": "study"
   }
  },
  "tldr": {
-  "text": "Anterior cutaneous nerve entrapment syndrome (ACNES) is a cause of chronic abdominal wall pain where a nerve is trapped in the abdominal muscle. It is often missed. The diagnosis is based on patient history, pain characteristics, clinical bedside examinations and a diagnostic injection of local anaesthetics. More than 80% of patients can be treated with good effect when employing a step-up strategy.",
+  "text": "Anterior cutaneous nerve entrapment syndrome (ACNES) is one cause of long-lasting pain in the abdominal wall, the layer of muscle and skin at the front of the tummy. It happens when a nerve gets trapped in the tummy muscle. Doctors often miss it. To diagnose it, they ask about the patient's medical history and what the pain is like, and they examine the patient. They also give a test injection of local anaesthetic, a medicine that numbs the area. Treatment is built up in steps. With this approach, more than 80% of patients can be treated with good effect.",
   "evidence": [
    {
     "src": "S3",
@@ -85,7 +95,7 @@
  },
  "summary": [
   {
-   "text": "ACNES is a chronic pain condition caused by the entrapment of the cutaneous branches of the lower thoracoabdominal intercostal nerves at the lateral border of the rectus abdominis muscle. It is a common cause of chronic abdominal wall pain, with prevalence estimates ranging from 10% to 30% of chronic abdominal wall pain cases.",
+   "text": "ACNES is a chronic pain condition in which cutaneous branches of the lower thoracoabdominal intercostal nerves become entrapped at the rectus abdominis muscle's lateral border. It is a common cause of chronic abdominal wall pain: estimates of its prevalence among people with such pain range from 10% to 30%.",
    "evidence": [
     {
      "src": "S3",
@@ -107,7 +117,7 @@
    ]
   },
   {
-   "text": "Treatment follows a step-up approach. The first line is trigger point injections with a local anesthetic, which are both diagnostic and therapeutic. A randomized controlled trial showed that pain reduction following local infiltration was based on an anaesthetic mechanism and not on a placebo or a mechanical (volume) effect. Adding corticosteroids to lidocaine has not been shown to improve successful response rates in a randomized trial.",
+   "text": "ACNES is managed with a step-up approach. Trigger point injections of a local anaesthetic come first, and serve both to diagnose and to treat. In a randomised controlled trial, the pain relief after local infiltration was attributable to the anaesthetic itself, rather than to placebo or to a mechanical (volume) effect. In a randomised trial, combining corticosteroids with lidocaine was not shown to improve the rate of successful response.",
    "evidence": [
     {
      "src": "S16",
@@ -211,7 +221,7 @@
  ],
  "ages": [
   {
-   "text": "ACNES can occur at all ages, including in children and adolescents. In adolescents, it is reported to be diagnosed in one out of eight cases of chronic abdominal pain.",
+   "text": "ACNES can affect people of any age, including children and teenagers. Among teenagers with long-lasting tummy pain, it is reported to be the diagnosis in one out of every eight cases.",
    "evidence": [
     {
      "src": "S1",
@@ -308,7 +318,28 @@
    "standing": "In use"
   },
   {
-   "text": "Pulsed radiofrequency (PRF) is a minimally invasive procedure. A randomized trial found it to be an effective option, though neurectomy may provide greater pain relief.",
+   "text": "An operation to remove the trapped nerve endings in the abdominal wall, for people whose pain has not settled with simpler treatment. In a trial of 44 people, 16 of the 22 who had the operation had good pain relief, against 4 of the 22 who had a sham (pretend) operation.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Forty-four patients were randomized between August 2008 and December 2010 (39 women, median age = 42 years; both groups, n = 22)."
+    },
+    {
+     "src": "S15",
+     "quote": "In the neurectomy group, 16 patients reported a successful pain response. In contrast, significant pain reduction was obtained in 4 patients in the sham group (P = 0.001)."
+    },
+    {
+     "src": "S15",
+     "quote": "Neurectomy of the intercostal nerve endings at the level of the abdominal wall is an effective surgical procedure for pain reduction in ACNES patients who failed to respond to a conservative regimen."
+    }
+   ],
+   "name": "Anterior neurectomy",
+   "use": "Pain that has not settled with simpler treatment",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A minimally invasive treatment that one randomised trial suggests can help. The trial's authors say it may be considered when simpler treatment has not worked, before an operation to remove the nerve, though that operation may relieve pain more.",
    "evidence": [
     {
      "src": "S18",
@@ -320,12 +351,12 @@
     }
    ],
    "name": "Pulsed radiofrequency (PRF)",
-   "use": "A minimally invasive alternative to surgery for pain that has not responded to injections",
-   "watch": "A trial found neurectomy may lead to greater pain relief.",
-   "standing": "In use"
+   "use": "Pain that has not settled with simpler treatment, before an operation is considered",
+   "watch": "",
+   "standing": "In trials"
   },
   {
-   "text": "Systemic medications are generally not very effective on their own for ACNES because the cause of the pain is mechanical.",
+   "text": "Whole-body medicines do not work well for ACNES. This is mostly because the nerve irritation is caused by pressure or movement.",
    "evidence": [
     {
      "src": "S3",
@@ -334,14 +365,48 @@
    ],
    "name": "Systemic medications",
    "use": "",
-   "watch": "Not very effective on their own for ACNES.",
+   "watch": "Not very effective for ACNES.",
    "standing": "In use"
+  },
+  {
+   "text": "A second operation that removes the nerve at the back of the abdominal wall or re-explores the first site. In 41 patients, 27 were significantly improved after reoperation, with better results when pain had returned after an initially successful operation.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Forty-one patients were reoperated, and a posterior neurectomy and/or re-exploration of the operated site (secondary anterior neurectomy) was performed. Among the 41 patients (26 with failed neurectomy and 15 with a recurrence of pain), 66% (27 patients) were significantly improved after the reoperation as followed up to 25 months. Especially the patients who experienced recurrent pain after an initially successful operation had a better outcome compared to the patients in whom the operation was unsuccessful from the beginning."
+    }
+   ],
+   "name": "Reoperation after anterior neurectomy",
+   "use": "Pain that continues or returns after an anterior neurectomy",
+   "watch": "The source does not give a main risk or limit for this procedure.",
+   "standing": "In use"
+  },
+  {
+   "text": "A device that sends electrical stimulation to the dorsal root ganglion. In a small case series of five patients, three had more than 50% pain reduction at 12 months, and four had device-related complications.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "This retrospective case series describes five ACNES patients who were referred from a Dutch dedicated tertiary referral center to collaborating sites with extensive experience in DRG stimulation to be implanted with a DRG Axium System (St. Jude/Abbott, IL, USA) in the period of 2013-2016."
+    },
+    {
+     "src": "S11",
+     "quote": "Three patients experienced >50% pain reduction at 12 months follow-up. Four patients experienced device-related complications, such as lead dislocation, lead breakage, pain at the battery site, and overstimulation."
+    },
+    {
+     "src": "S11",
+     "quote": "This case series suggests DRG spinal cord stimulation can be safe and effective for some patients with persistent pain due to ACNES."
+    }
+   ],
+   "name": "Dorsal root ganglion stimulation",
+   "use": "Persistent ACNES pain",
+   "watch": "Device-related complications such as lead dislocation, lead breakage, pain at the battery site and overstimulation were reported in a small case series.",
+   "standing": "In trials"
   }
  ],
  "family": [],
  "living": [
   {
-   "text": "Pregnancy can be associated with ACNES. In one case, a woman with severe pain during pregnancy was managed with a continuous thoracic epidural to control pain until delivery.",
+   "text": "Pregnancy can be linked to ACNES. In one case, a woman with pain during pregnancy was given a continuous thoracic epidural to control pain until delivery. This was considered for stubborn pregnancy-related ACNES when less invasive treatments did not work.",
    "evidence": [
     {
      "src": "S23",

@@ -25,6 +25,11 @@
    "url": "https://doi.org/10.3390/ijms23010552",
    "kind": "review"
   },
+  "S4": {
+   "label": "Aly 2022: Insights into SACS pathological attributes in autosomal recessive spastic ataxia of Charlevoix-Saguenay (ARSACS)☆",
+   "url": "https://doi.org/10.1016/j.cbpa.2022.102211",
+   "kind": "review"
+  },
   "S5": {
    "label": "Tremblay 2022: Documenting manifestations and impacts of autosomal recessive spastic ataxia of Charlevoix-Saguenay to develop patient-reported outcome",
    "url": "https://doi.org/10.1186/s13023-022-02497-1",
@@ -39,11 +44,6 @@
    "label": "NCT06261424: Effects of a Supervised Rehabilitation Program on Disease Severity in Spastic Ataxias",
    "url": "https://clinicaltrials.gov/study/NCT06261424",
    "kind": "trial"
-  },
-  "S4": {
-   "label": "Aly 2022: Insights into SACS pathological attributes in autosomal recessive spastic ataxia of Charlevoix-Saguenay (ARSACS)☆",
-   "url": "https://doi.org/10.1016/j.cbpa.2022.102211",
-   "kind": "review"
   }
  },
  "tldr": {
@@ -78,7 +78,7 @@
    ]
   },
   {
-   "text": "In the brain, sacsin expression is the highest in the motor system, including the cerebellum, granular system and in Purkinje cells. Sacsin has been confirmed to be involved in chaperone activities, controlling microtubule balance, and cell migration. Additionally, sacsin may also play a crucial role in regulating mitochondrial functions.",
+   "text": "In the brain, sacsin is most active in the motor system. This includes the cerebellum, the granular system and Purkinje cells. Sacsin is known to help with chaperone work, control microtubule balance and cell movement. It may also be important for regulating mitochondrial function.",
    "evidence": [
     {
      "src": "S3",
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "text": "The first characteristics of the disease may be gait initiation, which can be noticed when children start to walk (around 12 to 18 months of age). In early adulthood (20s or 30s), disease progression may be accelerated, and patients may lose the ability to walk by the age of 50. Bladder and bowel dysfunctions could appear in patients in their 50s.",
+   "text": "The first signs of the disease may be problems starting to walk. Parents may notice this when children begin to walk, around 12 to 18 months old. In early adulthood, in their 20s or 30s, the disease may get worse faster. Some people may lose the ability to walk by age 50. Bladder and bowel problems could appear in people in their 50s.",
    "evidence": [
     {
      "src": "S3",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "text": "A 4-year longitudinal study of 40 participants documented significant decline in balance and walking capacity beyond normal aging. Balance reached a floor score of around 6 points on the Berg Balance Scale for participants over 40 years, while others lost about 1.5 points per year. Mean walking speed decreased by 0.044 m/s per year, and 6-minute walk distance decreased by 20.8 m per year.",
+   "text": "A study followed 40 people over 4 years. They were checked three times. The study found a drop in balance and walking ability that was more than normal aging. For people over 40, balance scores on the Berg Balance Scale reached a low of about 6 points. Other people lost about 1.5 points a year. Walking speed fell by an average of 0.044 metres per second each year. The distance walked in 6 minutes fell by an average of 20.8 metres each year.",
    "evidence": [
     {
      "src": "S6",
@@ -125,19 +125,6 @@
     {
      "src": "S6",
      "quote": "A progression rate beyond the normal aging process was observed."
-    }
-   ]
-  },
-  {
-   "text": "No pharmacological treatments exist to treat spastic ataxias. Initially, patients with ARSACS were offered conservative treatment, which consisted of physiotherapy sessions, the wearing of an ankle-foot orthosis or serial casting.",
-   "evidence": [
-    {
-     "src": "S8",
-     "quote": "No pharmacological treatments exist to treat these diseases."
-    },
-    {
-     "src": "S2",
-     "quote": "Initially, the patients were offered conservative treatment, which consisted of physiotherapy sessions, the wearing of an ankle-foot orthosis or serial casting."
     }
    ]
   }
@@ -174,7 +161,7 @@
    "value": "c.6594delT (94% of mutant alleles)"
   },
   {
-   "text": "The first characteristics of the disease may be gait initiation, which can be noticed when children start to walk (around 12 to 18 months of age).",
+   "text": "The first signs of the disease may be problems starting to walk. Parents may notice this when children begin to walk, around 12 to 18 months old.",
    "evidence": [
     {
      "src": "S3",
@@ -196,7 +183,7 @@
    ]
   },
   {
-   "text": "If sacsin is missing, nerve cells could contain abnormal bundles of neurofilaments. Since neurofilaments could impact cytoskeletal organization, the alteration of neurofilaments in patients with ARSACS may present mitochondrial impairments, resulting in elevated cellular vulnerability.",
+   "text": "If sacsin is missing, nerve cells may contain abnormal bundles of neurofilaments. Neurofilaments may affect the cell's internal structure. Changes in neurofilaments in people with ARSACS may cause mitochondrial problems, making cells more vulnerable.",
    "evidence": [
     {
      "src": "S3",
@@ -209,7 +196,7 @@
    ]
   },
   {
-   "text": "ARSACS is associated with ataxia, dysarthria, nystagmus, spasticity, distal muscle wasting and deformities in fingers or feet.",
+   "text": "ARSACS is linked with ataxia, slurred speech, nystagmus, muscle stiffness, muscle wasting in the hands and feet, and deformities in the fingers or feet.",
    "evidence": [
     {
      "src": "S3",
@@ -218,7 +205,7 @@
    ]
   },
   {
-   "text": "The first characteristics of the disease may be gait initiation, which can be noticed when children start to walk (around 12 to 18 months of age). In early adulthood (20s or 30s), disease progression may be accelerated.",
+   "text": "The first signs of the disease may be problems starting to walk. Parents may notice this when children begin to walk, around 12 to 18 months old. In early adulthood, in their 20s or 30s, the disease may get worse faster.",
    "evidence": [
     {
      "src": "S3",
@@ -259,7 +246,7 @@
    "title": "Childhood"
   },
   {
-   "text": "In early adulthood (20s or 30s), disease progression may be accelerated, and patients may lose the ability to walk by the age of 50.",
+   "text": "In early adulthood, in their 20s or 30s, the disease may get worse faster. Some people may lose the ability to walk by age 50.",
    "evidence": [
     {
      "src": "S3",
@@ -270,7 +257,7 @@
    "title": "Early adulthood"
   },
   {
-   "text": "Bladder and bowel dysfunctions could appear in patients in their 50s. Patients may lose the ability to walk by the age of 50.",
+   "text": "Bladder and bowel problems could appear in people in their 50s. Some people may lose the ability to walk by age 50.",
    "evidence": [
     {
      "src": "S3",
@@ -321,7 +308,7 @@
    "name": "Eyes"
   },
   {
-   "text": "Spasticity is frequent (79-30%). Demyelinating peripheral neuropathy is frequent (79-30%). Other symptoms, such as pes cavus, ataxia and limb deformities, are also frequently observed in affected individuals.",
+   "text": "Muscle stiffness is common, seen in 79 to 30% of people. A type of nerve damage called demyelinating peripheral neuropathy is also common, seen in 79 to 30% of people. Other symptoms, such as high arches, ataxia and limb deformities, are also often seen in affected people.",
    "evidence": [
     {
      "src": "S1",
@@ -369,7 +356,7 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "ARSACS is associated with ataxia, dysarthria, nystagmus, spasticity, distal muscle wasting and deformities in fingers or feet. In one group of patients, imaging showed cerebellar superior vermis atrophy, pontine changes and thinning corpus callosum in all patients.",
+   "text": "ARSACS is linked with ataxia, slurred speech, nystagmus, muscle stiffness, muscle wasting in the hands and feet, and deformities in the fingers or feet. In one group of patients, scans showed shrinkage of the top part of the cerebellum, changes in the pons, and a thinning of the corpus callosum in all patients.",
    "evidence": [
     {
      "src": "S3",
@@ -382,7 +369,7 @@
    ]
   },
   {
-   "text": "While some patients presented classical cases of ARSACS, some atypical symptoms were also apparent, such as pure neuropathy (which characterizes the Charcot-Marie-Tooth disease/CMT), missing neuropathy, absence of spasticity or cerebellar ataxia. Patients presented spastic ataxia and distal weakness, and some family members were initially diagnosed with CMT.",
+   "text": "Some patients had typical ARSACS, but some had unusual symptoms too. These included pure nerve damage, which is a feature of Charcot-Marie-Tooth disease, also known as CMT. Some had no nerve damage, no muscle stiffness, or no cerebellar ataxia. Patients had spastic ataxia and weakness in the hands and feet. Some family members were first diagnosed with CMT.",
    "evidence": [
     {
      "src": "S3",
@@ -397,7 +384,7 @@
  ],
  "alike": [
   {
-   "text": "Some ARSACS patients present with pure neuropathy that characterizes Charcot-Marie-Tooth disease (CMT).",
+   "text": "Some people with ARSACS have only nerve damage. This is the main feature of Charcot-Marie-Tooth disease, also called CMT.",
    "evidence": [
     {
      "src": "S3",
@@ -407,7 +394,7 @@
    "name": "Charcot-Marie-Tooth disease"
   },
   {
-   "text": "One Iranian case was initially diagnosed with spinal muscular atrophy type II before the correct diagnosis of ARSACS.",
+   "text": "In one Iranian child, the first diagnosis was spinal muscular atrophy type II. The correct diagnosis was later made as ARSACS.",
    "evidence": [
     {
      "src": "S3",
@@ -417,7 +404,7 @@
    "name": "Spinal muscular atrophy"
   },
   {
-   "text": "One case was initially suspected to have Friedreich ataxia before genetic testing confirmed ARSACS.",
+   "text": "One patient was first thought to have Friedreich ataxia. Genetic testing later confirmed ARSACS.",
    "evidence": [
     {
      "src": "S3",
@@ -429,7 +416,7 @@
  ],
  "treatments": [
   {
-   "text": "Physiotherapy sessions were offered as conservative treatment.",
+   "text": "In one orthopedic study, physiotherapy sessions were offered as conservative treatment.",
    "evidence": [
     {
      "src": "S2",
@@ -442,7 +429,7 @@
    "standing": "In use"
   },
   {
-   "text": "An ankle-foot orthosis was offered as conservative treatment.",
+   "text": "In one orthopedic study, an ankle-foot orthosis was offered as conservative treatment.",
    "evidence": [
     {
      "src": "S2",
@@ -464,19 +451,6 @@
    ],
    "name": "Serial casting",
    "use": "Conservative treatment",
-   "watch": "",
-   "standing": "In use"
-  },
-  {
-   "text": "Clinically, the most effective surgical procedures are triple arthrodesis with percutaneous lengthening of the Achilles tendon and adductor and psoas tenotomies combined with neurectomy of the obturator nerve for perineal hygiene.",
-   "evidence": [
-    {
-     "src": "S2",
-     "quote": "Clinically, the most effective surgical procedures are triple arthrodesis with percutaneous lengthening of the Achilles tendon and adductor and psoas tenotomies combined with neurectomy of the obturator nerve for perineal hygiene."
-    }
-   ],
-   "name": "Triple arthrodesis with Achilles tendon lengthening",
-   "use": "Surgical procedure",
    "watch": "",
    "standing": "In use"
   },
@@ -509,7 +483,7 @@
  ],
  "family": [
   {
-   "text": "The founder effect was present in the French Canadian population. In this population, more than 300 patients were observed who could have been the descendants of a single founder.",
+   "text": "The founder effect was present in the French Canadian population. In this group, more than 300 patients were seen who may have come from one founder.",
    "evidence": [
     {
      "src": "S3",
@@ -523,7 +497,7 @@
    "q": "Founder effect"
   },
   {
-   "text": "SACS genetics have been extensively studied in Tunisia or Japan. Inbreeding was found to be high in Tunisia, suggesting the possibility of a founder effect.",
+   "text": "SACS genetics have been studied a lot in Tunisia or Japan. In Tunisia, inbreeding was high, which suggests a possible founder effect.",
    "evidence": [
     {
      "src": "S3",
@@ -539,7 +513,7 @@
  ],
  "living": [
   {
-   "text": "Fatigue and struggles with balance and dexterity are the physical manifestations of the disease most often cited by participants.",
+   "text": "People taking part said the most common physical signs were tiredness and problems with balance and hand skill.",
    "evidence": [
     {
      "src": "S5",
@@ -549,7 +523,7 @@
    "title": "Physical health"
   },
   {
-   "text": "Negative affects such as frustration and depression are among the mental health impacts with some loss in cognitive abilities.",
+   "text": "Bad feelings such as frustration and depression are among the mental health effects, with some loss in thinking skills.",
    "evidence": [
     {
      "src": "S5",
@@ -559,7 +533,7 @@
    "title": "Mental health"
   },
   {
-   "text": "People with the disease report significant impacts in terms of social relationships, activities and work.",
+   "text": "People with the disease say it has a big effect on their social relationships, activities and work.",
    "evidence": [
     {
      "src": "S5",
@@ -569,7 +543,7 @@
    "title": "Social life and work"
   },
   {
-   "text": "Severe balance and walking capacity impairments were found, with a significant performance decrease over the 4 years. Spastic ataxias are a group of diseases causing symptoms such as walking difficulties and balance impairments that lead to a high risk of falls.",
+   "text": "Serious problems with balance and walking were found, with a clear drop in performance over 4 years. Spastic ataxias are a group of diseases that cause symptoms like walking difficulties and balance problems, which lead to a high risk of falls.",
    "evidence": [
     {
      "src": "S6",
@@ -621,7 +595,7 @@
    ]
   },
   {
-   "text": "Promising studies have been performed to analyze sacsin functions and ARSACS disease mechanisms in cell or mouse models, but further research is needed on the ideal disease model organism.",
+   "text": "Promising studies have looked at sacsin functions and ARSACS disease mechanisms in cell or mouse models. More research is needed on the best disease model organism.",
    "evidence": [
     {
      "src": "S3",

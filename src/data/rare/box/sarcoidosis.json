@@ -1,0 +1,690 @@
+{
+ "orpha": "797",
+ "slug": "sarcoidosis",
+ "name": "Sarcoidosis",
+ "synonyms": [
+  "Besnier-Boeck-Schaumann disease",
+  "Boeck sarcoid"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:797",
+   "url": "https://www.orpha.net/en/disease/detail/797",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Crouser 2020: Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline",
+   "url": "https://doi.org/10.1164/rccm.202002-0251st",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Baughman 2021: ERS clinical practice guidelines on treatment of sarcoidosis",
+   "url": "https://doi.org/10.1183/13993003.04079-2020",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Cheng 2024: Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American Heart Association",
+   "url": "https://doi.org/10.1161/cir.0000000000001240",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Birnie 2016: Cardiac Sarcoidosis",
+   "url": "https://doi.org/10.1016/j.jacc.2016.03.605",
+   "kind": "review"
+  },
+  "S8": {
+   "label": "Grunewald 2019: Sarcoidosis",
+   "url": "https://doi.org/10.1038/s41572-019-0096-x",
+   "kind": "review"
+  },
+  "S9": {
+   "label": "Sève 2021: Sarcoidosis: A Clinical Overview from Symptoms to Diagnosis",
+   "url": "https://doi.org/10.3390/cells10040766",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Ungprasert 2019: Clinical Manifestations, Diagnosis, and Treatment of Sarcoidosis",
+   "url": "https://doi.org/10.1016/j.mayocpiqo.2019.04.006",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Baughman 2006: Infliximab therapy in patients with chronic sarcoidosis and pulmonary involvement",
+   "url": "https://doi.org/10.1164/rccm.200603-402oc",
+   "kind": "study"
+  },
+  "S18": {
+   "label": "Utz 2003: Etanercept for the treatment of stage II and III progressive pulmonary sarcoidosis",
+   "url": "https://doi.org/10.1378/chest.124.1.177",
+   "kind": "study"
+  },
+  "S20": {
+   "label": "Judson 2008: Efficacy of infliximab in extrapulmonary sarcoidosis: results from a randomised trial",
+   "url": "https://doi.org/10.1183/09031936.00051907",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Lower 1995: Prolonged use of methotrexate for sarcoidosis",
+   "url": "https://doi.org/10.1001/archinte.1995.00430080088011",
+   "kind": "study"
+  },
+  "S51": {
+   "label": "FDA label: Prednisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0016c77a-64fa-45a1-8721-4fd3a826a885",
+   "kind": "label"
+  },
+  "S52": {
+   "label": "FDA label: Medrol",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+   "kind": "label"
+  },
+  "S53": {
+   "label": "FDA label: Hydrocortisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+   "kind": "label"
+  },
+  "S54": {
+   "label": "FDA label: ZEMA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Sarcoidosis is an inflammatory condition where the body forms small clusters of immune cells called granulomas, most often in the lungs. It can affect almost any organ, causing symptoms that range from none at all to organ failure.",
+  "evidence": [
+   {
+    "src": "S8",
+    "quote": "Sarcoidosis is an inflammatory disorder of unknown cause that is characterized by granuloma formation in affected organs, most often in the lungs."
+   },
+   {
+    "src": "S9",
+    "quote": "Sarcoidosis is a multi-system disease of unknown etiology characterized by the formation of granulomas in various organs."
+   },
+   {
+    "src": "S14",
+    "quote": "Clinical presentations of sarcoidosis are diverse, ranging from asymptomatic, incidental findings to organ failure."
+   },
+   {
+    "src": "S14",
+    "quote": "Although intrathoracic involvement is the hallmark of the disease, present in over 90% of patients, sarcoidosis can affect virtually any organ."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "There is no single agreed way to diagnose sarcoidosis. Doctors look at three main points. The person’s symptoms and signs must fit the disease. A sample of tissue must show a particular type of inflammation, called non-necrotizing granulomatous inflammation. Other causes of this type of inflammation must be ruled out. Because there are no agreed tests to show these points are met, the diagnosis is never certain. Some features are so strongly linked to sarcoidosis that they may be enough for a diagnosis without a tissue sample. These features are Löfgren’s syndrome, lupus pernio, and Heerfordt’s syndrome.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The diagnosis of sarcoidosis is not standardized but is based on three major criteria: a compatible clinical presentation, finding nonnecrotizing granulomatous inflammation in one or more tissue samples, and the exclusion of alternative causes of granulomatous disease."
+    },
+    {
+     "src": "S2",
+     "quote": "There are no universally accepted measures to determine if each diagnostic criterion has been satisfied; therefore, the diagnosis of sarcoidosis is never fully secure."
+    },
+    {
+     "src": "S9",
+     "quote": "Certain clinical features are considered to be highly specific of the disease (e.g., Löfgren's syndrome, lupus pernio, Heerfordt's syndrome) and do not require histological confirmation."
+    }
+   ]
+  },
+  {
+   "text": "Treatment is not always needed. This is because the disease often goes away on its own. Treatment is usually considered if the disease causes symptoms or if it is causing ongoing damage to an organ. Steroid medicines called glucocorticoids are the usual first treatment for people with symptoms. However, using them for a long time can cause serious side effects. Other medicines, including steroid-sparing agents and biologic agents, are used for people who do not respond to glucocorticoids or cannot take them.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Spontaneous remission is frequent, so treatment is not always indicated unless the disease is symptomatic or causes progressive organ damage/dysfunction."
+    },
+    {
+     "src": "S4",
+     "quote": "While glucocorticoids remain the first choice for initial treatment of symptomatic disease, prolonged use is associated with significant toxicity."
+    },
+    {
+     "src": "S14",
+     "quote": "Glucocorticoid-sparing agents and biologic agents are often used as second- and third-line therapy for patients who do not respond to glucocorticoids or experience serious adverse effects."
+    }
+   ]
+  },
+  {
+   "text": "Sarcoidosis in the heart can cause problems with the heart’s electrical signals, irregular heartbeats, and right or left ventricular dysfunction. Sarcoidosis in the nervous system most often affects the cranial nerves, the meninges, and the brain tissue. It is often not possible to confirm heart involvement with a tissue sample. This means doctors often have uncertainty about whether the diagnosis is correct.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Cardiac sarcoidosis is an infiltrative cardiomyopathy that results from granulomatous inflammation of the myocardium and may present with high-grade conduction disease, ventricular arrhythmias, and right or left ventricular dysfunction."
+    },
+    {
+     "src": "S14",
+     "quote": "The most frequently affected sites are the cranial nerves, meninges, and brain parenchyma."
+    },
+    {
+     "src": "S5",
+     "quote": "Definitive histological confirmation is often not possible, so clinicians frequently face uncertainty about the accuracy of diagnosis."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Lung and intrathoracic lymph node involvement",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "The most commonly affected organs in sarcoidosis are the lungs and intrathoracic lymph nodes (over 90% of patients)."
+    }
+   ],
+   "value": ">90%"
+  },
+  {
+   "text": "Spontaneous remission",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Spontaneous remission is frequent, so treatment is not always indicated unless the disease is symptomatic or causes progressive organ damage/dysfunction."
+    }
+   ],
+   "value": "Frequent"
+  },
+  {
+   "text": "First-line treatment",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "While glucocorticoids remain the first choice for initial treatment of symptomatic disease, prolonged use is associated with significant toxicity."
+    }
+   ],
+   "value": "Glucocorticoids"
+  },
+  {
+   "text": "Clinically manifest cardiac involvement",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Clinically manifest cardiac involvement occurs in perhaps 5% of patients with sarcoidosis."
+    }
+   ],
+   "value": "~5%"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Sudden cardiac death can occur in patients with cardiac sarcoidosis, who may present with palpitations or syncope.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Patients may be asymptomatic, especially in the early stage of disease, or may present with palpitations, syncope, or even sudden cardiac death."
+    }
+   ],
+   "sign": "Fainting, palpitations, or sudden collapse"
+  }
+ ],
+ "how": [
+  {
+   "text": "People who carry certain genes are more likely to develop sarcoidosis if they are exposed to an antigen that has not yet been identified.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The disease develops in genetically predisposed individuals with exposure to an as-yet unknown antigen."
+    }
+   ]
+  },
+  {
+   "text": "The build-up of T cells, the local immune response, and the formation of granulomas in the lungs suggest that a specific antigen, possibly one from the body itself, triggers the inflammation, which fits with an autoimmune role.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The typical T cell accumulation, local T cell immune response and granuloma formation in the lungs indicate that the inflammatory response in sarcoidosis is induced by specific antigens, possibly including self-antigens, which is consistent with an autoimmune involvement."
+    }
+   ]
+  },
+  {
+   "text": "Clusters of immune cells called granulomas form in the affected tissues.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Sarcoidosis is an inflammatory disorder of unknown cause that is characterized by granuloma formation in affected organs, most often in the lungs."
+    }
+   ]
+  },
+  {
+   "text": "Sarcoidosis can cause a cough, breathlessness, chest pain and tiredness. It can also lead to scarring of the lungs or permanent harm to other organs.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients frequently suffer from cough, shortness of breath, chest pain and pronounced fatigue and are at risk of developing lung fibrosis or irreversible damage to other organs."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Sarcoidosis can occur at any time of life, but is more frequent in adults between 30 and 50 years of age.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "It affects people of all ethnic backgrounds and occurs at any time of life but is more frequent in African Americans and Scandinavians and in adults between 30 and 50 years of age."
+    }
+   ],
+   "age": "30-50 years",
+   "title": "Most common age of onset"
+  }
+ ],
+ "body": [
+  {
+   "text": "Cough, shortness of breath, chest pain, and fatigue are common. Lung fibrosis can develop in some patients.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients frequently suffer from cough, shortness of breath, chest pain and pronounced fatigue and are at risk of developing lung fibrosis or irreversible damage to other organs."
+    }
+   ],
+   "part": "Lungs and lymph nodes",
+   "name": "Pulmonary involvement"
+  }
+ ],
+ "checks": [
+  {
+   "text": "A baseline eye examination is suggested for patients with sarcoidosis who do not have eye symptoms, to screen for ocular involvement.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "For patients with sarcoidosis who do not have ocular symptoms, we suggest a baseline eye examination to screen for ocular sarcoidosis (conditional recommendation, very low-quality evidence)."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Eye examination",
+   "who": "Patients with sarcoidosis who do not have ocular symptoms",
+   "start": "At diagnosis",
+   "repeat": "Baseline"
+  },
+  {
+   "text": "For people with sarcoidosis who do not have symptoms or signs of high blood calcium, a baseline blood test for calcium is recommended. This is to check for abnormal calcium metabolism.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "For patients with sarcoidosis who do not have symptoms or signs of hypercalcemia, we recommend baseline serum calcium testing to screen for abnormal calcium metabolism (strong recommendation, very low-quality evidence)."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Serum calcium",
+   "who": "Patients with sarcoidosis who do not have symptoms or signs of hypercalcemia",
+   "start": "At diagnosis",
+   "repeat": "Baseline"
+  },
+  {
+   "text": "For people with sarcoidosis who have no kidney symptoms and no known kidney sarcoidosis, a baseline blood test for creatinine is suggested. This is to check for kidney involvement.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "For patients with sarcoidosis who have neither renal symptoms nor established renal sarcoidosis, we suggest baseline serum creatinine testing to screen for renal sarcoidosis (conditional recommendation, very low-quality evidence)."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Serum creatinine",
+   "who": "Patients with sarcoidosis who have neither renal symptoms nor established renal sarcoidosis",
+   "start": "At diagnosis",
+   "repeat": "Baseline"
+  },
+  {
+   "text": "For people with sarcoidosis outside the heart who have no heart symptoms or signs, a baseline ECG is suggested. This is to check for possible heart involvement.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "For patients with extracardiac sarcoidosis who do not have cardiac symptoms or signs, we suggest performing baseline ECG to screen for possible cardiac involvement (conditional recommendation, very low-quality evidence)."
+    }
+   ],
+   "organ": "Heart",
+   "test": "ECG",
+   "who": "Patients with extracardiac sarcoidosis who do not have cardiac symptoms or signs",
+   "start": "At diagnosis",
+   "repeat": "Baseline"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "The diagnosis is based on a compatible clinical presentation, finding non-necrotizing granulomas in tissue samples, and excluding other causes of granulomatous disease.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The diagnosis of sarcoidosis is not standardized but is based on three major criteria: a compatible clinical presentation, finding nonnecrotizing granulomatous inflammation in one or more tissue samples, and the exclusion of alternative causes of granulomatous disease."
+    }
+   ]
+  },
+  {
+   "text": "Certain clinical features like Löfgren's syndrome, lupus pernio, and Heerfordt's syndrome are highly specific and may be diagnostic without a biopsy.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "Certain clinical features are considered to be highly specific of the disease (e.g., Löfgren's syndrome, lupus pernio, Heerfordt's syndrome) and do not require histological confirmation."
+    }
+   ]
+  },
+  {
+   "text": "Easily accessible lesions like skin, conjunctival nodules, enlarged superficial lymph nodes, or enlarged lacrimal gland are typically the preferred sites of biopsy.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Therefore, the easily accessible lesions, including rash, conjunctival nodules, enlarged superficial lymph nodes, and enlarged lacrimal gland, are typically the preferred sites of biopsy."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Tuberculosis and atypical mycobacterial infections can mimic sarcoidosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Tuberculosis (TB) and atypical mycobacterial infections can mimic sarcoidosis."
+    }
+   ],
+   "name": "Tuberculosis"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Prednisone is a corticosteroid indicated for symptomatic sarcoidosis. It belongs to the systemic glucocorticoids, which are the first-line therapy for pulmonary sarcoidosis.",
+   "evidence": [
+    {
+     "src": "S51",
+     "quote": "Respiratory Diseases Symptomatic sarcoidosis; Loeffler’s syndrome not manageable by other means; berylliosis; fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy; aspiration pneumonitis."
+    },
+    {
+     "src": "S14",
+     "quote": "Systemic glucocorticoids are the first-line therapy for pulmonary sarcoidosis."
+    }
+   ],
+   "name": "Prednisone",
+   "use": "Symptomatic sarcoidosis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Methotrexate is a steroid-sparing agent used for chronic symptomatic sarcoidosis. It can help reduce the need for steroids and improve symptoms.",
+   "evidence": [
+    {
+     "src": "S24",
+     "quote": "Methotrexate is a well-tolerated therapeutic agent with significant steroid sparing and efficacy for the treatment of chronic symptomatic sarcoidosis."
+    }
+   ],
+   "name": "Methotrexate",
+   "use": "Chronic symptomatic sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Etanercept is a biologic agent that has not been shown to be effective for sarcoidosis. A trial for progressive pulmonary sarcoidosis was stopped early due to treatment failures, and it is not recommended for ocular sarcoidosis.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "The study was terminated after the enrollment of 17 patients due to an early-stop clause of the pretrial study design related to excessive treatment failures."
+    },
+    {
+     "src": "S14",
+     "quote": "Etanercept is not recommended for sarcoid uveitis because a randomized controlled trial of patients with chronic refractory ocular sarcoidosis found no significantly better outcome among etanercept-treated patients than a placebo group."
+    }
+   ],
+   "name": "Etanercept",
+   "use": "Progressive pulmonary sarcoidosis",
+   "watch": "Frequently associated with treatment failure.",
+   "standing": "Stopped"
+  },
+  {
+   "text": "Medrol (methylprednisolone), hydrocortisone, and ZEMA (dexamethasone) are corticosteroids. Each of their FDA labels lists symptomatic sarcoidosis as a use. Corticosteroids are the first-line treatment for symptomatic sarcoidosis, but prolonged use is associated with significant toxicity.",
+   "evidence": [
+    {
+     "src": "S52",
+     "quote": "7. Respiratory Diseases Symptomatic sarcoidosis"
+    },
+    {
+     "src": "S53",
+     "quote": "7. Respiratory Disease Symptomatic sarcoidosis"
+    },
+    {
+     "src": "S54",
+     "quote": "Respiratory diseases Berylliosis, fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy, idiopathic eosinophilic pneumonias, symptomatic sarcoidosis."
+    },
+    {
+     "src": "S4",
+     "quote": "While glucocorticoids remain the first choice for initial treatment of symptomatic disease, prolonged use is associated with significant toxicity."
+    }
+   ],
+   "name": "Medrol (methylprednisolone), hydrocortisone, ZEMA (dexamethasone)",
+   "use": "Symptomatic sarcoidosis",
+   "watch": "Prolonged use is associated with significant toxicity",
+   "standing": "Approved"
+  },
+  {
+   "text": "Infliximab is an anti-tumour necrosis factor antibody used for chronic sarcoidosis that has not responded to other treatments. In a randomised trial of 138 people with chronic pulmonary sarcoidosis, it improved lung function at 24 weeks compared with placebo, though the clinical importance of this small improvement is unclear. In the same trial, it improved the severity of extrapulmonary sarcoidosis at 24 weeks in people already receiving corticosteroids, but the benefit was not maintained after the drug was stopped. It is the tumour necrosis factor inhibitor with the most robust data among biologic agents. It must be used with caution in people with heart failure because it can make it worse.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "A phase 2, multicenter, randomized, double-blind, placebo-controlled study was conducted in 138 patients with chronic pulmonary sarcoidosis. Patients were randomized to receive intravenous infusions of infliximab (3 or 5 mg/kg) or placebo at Weeks 0, 2, 6, 12, 18, and 24 and were followed through Week 52. Measurements and main results The primary endpoint was the change from baseline to Week 24 in percent of predicted FVC. Major secondary efficacy parameters included Saint George's Respiratory Questionnaire, 6-min walk distance, Borg's CR10 dyspnea score, and the proportion of Lupus Pernio Physician's Global Assessment responders for patients with facial skin involvement. Patients in the combined infliximab groups (3 and 5 mg/kg) had a mean increase of 2.5% from baseline to Week 24 in the percent of predicted FVC, compared with no change in placebo-treated patients (p = 0.038). No significant differences between the treatment groups were observed for any of the major secondary endpoints at Week 24. Results of post hoc exploratory analyses suggested that patients with more severe disease tended to benefit more from infliximab treatment. Conclusions Infliximab therapy resulted in a statistically significant improvement in % predicted FVC at Week 24. The clinical importance of this finding is not clear."
+    },
+    {
+     "src": "S20",
+     "quote": "A prospective, randomised, double-blind, placebo-controlled trial was conducted, with infliximab at 3 and 5 mg x kg(-1) body weight administered over 24 weeks. Extrapulmonary organ severity was determined by a novel severity tool (extrapulmonary physician organ severity tool; ePOST) with an adjustment for the number of organs involved (ePOSTadj). In total, 138 patients enrolled in the trial of infliximab versus placebo for the treatment of chronic corticosteroid-dependent pulmonary sarcoidosis. The baseline severity of extrapulmonary organ involvement, as measured by ePOST, was similar across treatment groups. After 24 weeks of drug-therapy study, the change from baseline to week 24 in ePOST was greater for the combined infliximab group compared with the placebo group. After adjustment for the number of extrapulmonary organs involved, the improvement in ePOSTadj observed in the combined infliximab group was also greater than that observed in placebo-treated patients, after 24 weeks of therapy. The improvements in ePOST and ePOSTadj were not maintained during a subsequent 24-week washout period. Infliximab may be beneficial compared with placebo in the treatment of extrapulmonary sarcoidosis in patients already receiving corticosteroids, as assessed by the severity tool described in the present study."
+    },
+    {
+     "src": "S14",
+     "quote": "The most commonly prescribed class of biologic agents is tumor necrosis factor α (TNF-α) inhibitor; of these, infliximab is the TNF-α inhibitor with the most robust data. In a randomized controlled study of patients with chronic refractory pulmonary sarcoidosis comparing low-dose intravenous infusion of infliximab (3 mg/kg) and high-dose intravenous infusion of infliximab (5 mg/kg body weight) with intravenous placebo, a 2.5% increase in predicted FVC at 24 weeks was found in the treatment group whereas the placebo group experienced no improvement. This difference was statistically significant, although its clinical importance remained unclear."
+    },
+    {
+     "src": "S14",
+     "quote": "As with other organ involvement, infliximab is the preferred biologic agent if adequate response is not achieved with the use of glucocorticoids and DMARDS. Nonetheless, infliximab and other TNF-α inhibitors need to be used with caution because they are known to exacerbate heart failure."
+    }
+   ],
+   "name": "Infliximab",
+   "use": "Chronic sarcoidosis that has not responded to other treatments",
+   "watch": "Can make heart failure worse",
+   "standing": "In use"
+  },
+  {
+   "text": "Hydroxychloroquine is a disease-modifying drug. It is one of the less commonly used disease-modifying drugs, with less evidence to support its effect. It is one of the most commonly used disease-modifying drugs for skin sarcoidosis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Less commonly used DMARDs with less evidence to support their efficacy include azathioprine, leflunomide, mycophenolate, and chloroquine/hydroxychloroquine."
+    },
+    {
+     "src": "S14",
+     "quote": "The most commonly used DMARDs for skin sarcoidosis include hydroxychloroquine, chloroquine, and methotrexate."
+    }
+   ],
+   "name": "Hydroxychloroquine",
+   "use": "Skin sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Azathioprine is a disease-modifying drug. It is one of the less commonly used disease-modifying drugs, with less evidence to support its effect. It is also used in clinical practice and has some available data on its efficacy.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Less commonly used DMARDs with less evidence to support their efficacy include azathioprine, leflunomide, mycophenolate, and chloroquine/hydroxychloroquine."
+    },
+    {
+     "src": "S14",
+     "quote": "Other DMARDs used in clinical practice include mycophenolate, azathioprine, and cyclosporine."
+    },
+    {
+     "src": "S14",
+     "quote": "Other agents with some available data on their efficacy include cyclophosphamide, chloroquine/hydroxychloroquine, mycophenolate, azathioprine, and thalidomide."
+    }
+   ],
+   "name": "Azathioprine",
+   "use": "Sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Adalimumab is an anti-tumour necrosis factor antibody. Some data support its effect, but the evidence comes from case series and open-label studies. It is one of the most widely used biologic agents for eye sarcoidosis, although the data supporting its effect mainly come from studies of non-specific non-infectious uveitis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Adalimumab is another TNF-α inhibitor with some data to support its efficacy, although the evidence was based on case series and open-label studies."
+    },
+    {
+     "src": "S14",
+     "quote": "Infliximab and adalimumab are the most widely used of these drugs, although data supporting their efficacy are primarily derived from studies of nonspecific noninfectious uveitis."
+    }
+   ],
+   "name": "Adalimumab",
+   "use": "Sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Mycophenolate is a disease-modifying drug. It is one of the less commonly used disease-modifying drugs, with less evidence to support its effect. It is also used in clinical practice and has some available data on its efficacy.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Less commonly used DMARDs with less evidence to support their efficacy include azathioprine, leflunomide, mycophenolate, and chloroquine/hydroxychloroquine."
+    },
+    {
+     "src": "S14",
+     "quote": "Other DMARDs used in clinical practice include mycophenolate, azathioprine, and cyclosporine."
+    },
+    {
+     "src": "S14",
+     "quote": "Other agents with some available data on their efficacy include cyclophosphamide, chloroquine/hydroxychloroquine, mycophenolate, azathioprine, and thalidomide."
+    }
+   ],
+   "name": "Mycophenolate mofetil",
+   "use": "Sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Leflunomide is a disease-modifying drug. It is one of the less commonly used disease-modifying drugs, with less evidence to support its effect.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Less commonly used DMARDs with less evidence to support their efficacy include azathioprine, leflunomide, mycophenolate, and chloroquine/hydroxychloroquine."
+    }
+   ],
+   "name": "Leflunomide",
+   "use": "Sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Topical and locally injected corticosteroids are creams, ointments, eye drops or injections used for skin and eye sarcoidosis. For skin lesions, local treatment with a strong topical steroid or an injection into the lesion is the first-line treatment because it has limited side effects compared with tablets. For eye inflammation, eye drops are used for inflammation in the front of the eye, and an injection around or into the eye is used for inflammation in the back.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Local glucocorticoid treatment, either topical or intralesional, is first-line therapy because of its limited toxicity compared with systemic glucocorticoids and DMARDs. Ultrapotent formulations, such as clobetasol and halobetasol propionate, are generally required for topical therapy."
+    },
+    {
+     "src": "S14",
+     "quote": "Initial treatment of uveitis associated with sarcoidosis typically starts with local glucocorticoids, using eye drops for anterior uveitis and periocular/intravitreal injection or implant for posterior uveitis."
+    }
+   ],
+   "name": "Topical and locally injected corticosteroids",
+   "use": "Skin and eye sarcoidosis",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Sarcoidosis is thought to be caused by a mix of genes and environmental factors. Some genes, such as HLA-DRB1 and BTNL2, are linked to the disease. It is not passed down in a simple way.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Genes: HLA-DRB1, BTNL2."
+    },
+    {
+     "src": "S1",
+     "quote": "Inheritance: Multigenic/multifactorial."
+    },
+    {
+     "src": "S8",
+     "quote": "The disease develops in genetically predisposed individuals with exposure to an as-yet unknown antigen."
+    }
+   ],
+   "q": "Is sarcoidosis inherited?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Fatigue is a common symptom of sarcoidosis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Patients frequently suffer from cough, shortness of breath, chest pain and pronounced fatigue and are at risk of developing lung fibrosis or irreversible damage to other organs."
+    }
+   ],
+   "title": "Fatigue"
+  }
+ ],
+ "differ": [
+  {
+   "q": "Should patients with asymptomatic bilateral hilar lymphadenopathy have a lymph node biopsy?",
+   "a": {
+    "text": "The American Thoracic Society guideline suggests not sampling lymph nodes in patients with a high clinical suspicion for sarcoidosis, such as those with Löfgren's syndrome, lupus pernio, or Heerfordt's syndrome.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "In patients for whom there is a high clinical suspicion for sarcoidosis (e.g., Löfgren’s syndrome, lupus pernio, or Heerfordt’s syndrome), we suggest NOT sampling lymph nodes (conditional recommendation, very low-quality evidence)."
+     }
+    ]
+   },
+   "b": {
+    "text": "When deciding whether to biopsy, factors to weigh include the regional prevalence of other infections, patient-specific risk factors for cancer or infection, enlarging lymph nodes, the likelihood of close follow-up, and patient preference.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "Factors to consider when weighing the risks and benefits of biopsy may include: regional prevalence of alternative infectious etiologies; patient-specific risk factors for malignancy, infection, or enhanced procedural risk; enlarging lymph nodes; likelihood of obtaining close follow-up; and patient preference."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is the most likely cause of my symptoms, and how sure are you that it is sarcoidosis?",
+    "Do I need a biopsy to confirm the diagnosis, and if so, where will the sample be taken from?",
+    "What other conditions could be causing these symptoms, and how have they been ruled out?"
+   ]
+  },
+  {
+   "when": "About treatment",
+   "qs": [
+    "Do I need treatment right now, or can we wait and see if my symptoms improve on their own?",
+    "What are the benefits and risks of the treatment you are recommending?",
+    "How will we know if the treatment is working, and what tests will we need to monitor my progress?"
+   ]
+  },
+  {
+   "when": "About long-term care",
+   "qs": [
+    "What are the chances of my sarcoidosis coming back after treatment?",
+    "What are the long-term effects of the medicines I am taking?",
+    "How often will I need to have check-ups, and what will they involve?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The exact cause of sarcoidosis is not known.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "As the aetiology of sarcoidosis is unknown, no specific treatment and no pathognomic markers exist."
+    }
+   ]
+  },
+  {
+   "text": "The course of sarcoidosis is highly variable and difficult to predict.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Genetic factors affect not only the risk of developing sarcoidosis but also the disease course, which is highly variable and difficult to predict."
+    }
+   ]
+  }
+ ]
+}

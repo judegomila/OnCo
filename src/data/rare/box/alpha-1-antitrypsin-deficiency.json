@@ -1,0 +1,449 @@
+{
+ "orpha": "60",
+ "slug": "alpha-1-antitrypsin-deficiency",
+ "name": "Alpha-1-antitrypsin deficiency",
+ "synonyms": [
+  "Alpha-1-proteinase inhibitor deficiency",
+  "Alpha1-antitrypsin deficiency"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:60",
+   "url": "https://www.orpha.net/en/disease/detail/60",
+   "kind": "orphanet"
+  },
+  "S3": {
+   "label": "Marciniuk 2012: Alpha-1 antitrypsin deficiency targeted testing and augmentation therapy: a Canadian Thoracic Society clinical practice guideline",
+   "url": "https://doi.org/10.1155/2012/920918",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Campos 2009: Effects of a disease management program in individuals with alpha-1 antitrypsin deficiency",
+   "url": "https://doi.org/10.1080/15412550802607410",
+   "kind": "guideline"
+  },
+  "S8": {
+   "label": "Torres-Durán 2018: Alpha-1 antitrypsin deficiency: outstanding questions and future directions",
+   "url": "https://doi.org/10.1186/s13023-018-0856-9",
+   "kind": "review"
+  },
+  "S10": {
+   "label": "Townsend 2018: Systematic review: the natural history of alpha-1 antitrypsin deficiency, and associated liver disease",
+   "url": "https://doi.org/10.1111/apt.14537",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "McCarthy 2016: The Role of Neutrophils in Alpha-1 Antitrypsin Deficiency",
+   "url": "https://doi.org/10.1513/annalsats.201509-634kv",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Edgar 2017: Treatment of lung disease in alpha-1 antitrypsin deficiency: a systematic review",
+   "url": "https://doi.org/10.2147/copd.s130440",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Lomas 2016: Update on alpha-1 antitrypsin deficiency: New therapies",
+   "url": "https://doi.org/10.1016/j.jhep.2016.03.010",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Greulich 2016: Alpha-1-antitrypsin deficiency: increasing awareness and improving diagnosis",
+   "url": "https://doi.org/10.1177/1753465815602162",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Mitchell 2017: Liver Disease in Alpha-1 Antitrypsin Deficiency: Current Approaches and Future Directions",
+   "url": "https://doi.org/10.1007/s40139-017-0147-5",
+   "kind": "review"
+  },
+  "S21": {
+   "label": "Authors 1997: Alpha 1-antitrypsin deficiency: memorandum from a WHO meeting",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9447774/",
+   "kind": "study"
+  },
+  "S34": {
+   "label": "FDA label: Prolastin-C Liquid",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b620e6b-6a24-0957-1288-ae529c4cc3a2",
+   "kind": "label"
+  },
+  "S35": {
+   "label": "FDA label: GLASSIA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83473cbb-48e4-42a2-81b6-4c851423da7b",
+   "kind": "label"
+  },
+  "S36": {
+   "label": "FDA label: Aralast",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c9f9094-e043-4762-9cd5-90c859e09668",
+   "kind": "label"
+  },
+  "S37": {
+   "label": "FDA label: PROLASTIN-C",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91edab72-c889-470e-8315-1798b5548dca",
+   "kind": "label"
+  },
+  "S38": {
+   "label": "FDA label: Aralast NP",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9a5b46e-04da-41bd-bb5f-c4936b664fef",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Alpha-1-antitrypsin deficiency is an inherited condition in which the body makes too little of a protective protein. The low level of the protein can damage the lungs, while the faulty protein that builds up in the liver can damage that organ. It can cause early-onset emphysema and liver disease in children and adults.",
+  "evidence": [
+   {
+    "src": "S8",
+    "quote": "Alpha-1 antitrypsin deficiency (AATD) is a rare hereditary condition that leads to decreased circulating alpha-1 antitrypsin (AAT) levels, significantly increasing the risk of serious lung and/or liver disease in children and adults"
+   },
+   {
+    "src": "S13",
+    "quote": "The retention of mutant protein causes hepatic damage and cirrhosis whilst the lack of an important circulating protease inhibitor predisposes the individuals with severe α1-antitrypsin deficiency to early onset emphysema."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Alpha-1-antitrypsin deficiency (AATD) is a hereditary condition in which the body makes too little of a protective protein called alpha-1-antitrypsin (AAT). This protein is made in the liver and released into the blood, and it protects the lungs from an enzyme called neutrophil elastase. When AAT levels are low, the enzyme can damage lung tissue, leading to emphysema.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Alpha-1 antitrypsin deficiency (AATD) is a rare hereditary condition characterised by low circulating levels of the alpha-1 antitrypsin (AAT) protein, a serine protease inhibitor synthesised and secreted mainly by hepatocytes, that protects lung tissues from damage caused by proteolytic enzymes such as neutrophil elastase (NE). The AAT protein is encoded by the SERPINA1 gene"
+    },
+    {
+     "src": "S11",
+     "quote": "Alpha-1 antitrypsin deficiency (AATD) is characterized by low levels of circulating alpha-1 antitrypsin and an increased risk for emphysema, liver disease, and panniculitis. The reduced levels of alpha-1 antitrypsin in AATD predispose the lung to unopposed proteolytic activity, predominantly from neutrophil-derived proteases, chiefly neutrophil elastase. This leads to emphysema."
+    }
+   ]
+  },
+  {
+   "text": "AATD is inherited in an autosomal recessive pattern, meaning a person needs two copies of a faulty gene to have the condition. The most common severe form is caused by two Z alleles (PiZZ genotype). The condition is underdiagnosed; in many countries only 5-15% of people with the severe form have been identified. Diagnostic delay typically exceeds 5 years.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal recessive."
+    },
+    {
+     "src": "S14",
+     "quote": "According to recent data that are based on extrapolations, in many countries only 5-15% of homozygous individuals have been identified. Furthermore, the diagnostic delay typically exceeds 5 years, resulting in an average age at diagnosis of about 45 years."
+    },
+    {
+     "src": "S21",
+     "quote": "The most common deficiency allele is PI*Z and a large majority of individuals with severe AAT deficiency are PI type ZZ."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Most common severe genotype",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "The most common deficiency allele is PI*Z and a large majority of individuals with severe AAT deficiency are PI type ZZ."
+    }
+   ],
+   "value": "PiZZ"
+  },
+  {
+   "text": "Diagnostic delay",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "the diagnostic delay typically exceeds 5 years, resulting in an average age at diagnosis of about 45 years."
+    }
+   ],
+   "value": "Over 5 years"
+  },
+  {
+   "text": "Underdiagnosis",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Over 120,000 European individuals are estimated to have severe AATD and more than 90% of them are underdiagnosed."
+    }
+   ],
+   "value": "Over 90% undiagnosed in Europe"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A change in the SERPINA1 gene makes the liver produce a faulty AAT protein. More than 120 changes have been found in this gene. The Z change, whether present in one or two copies, causes the protein to fold wrongly and clump together. These clumps build up in the endoplasmic reticulum, a part of the liver cell. This can lead to long-term liver disease in some people.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The AAT protein is encoded by the SERPINA1 gene and over 120 mutations have been reported at this locus."
+    },
+    {
+     "src": "S8",
+     "quote": "The Z allele (both in homozygosis and heterozygosis) leads to misfolding and polymerisation of the protein, which accumulates in the endoplasmic reticulum (ER) of the hepatocytes, leading to chronic liver disease in some individuals."
+    }
+   ]
+  },
+  {
+   "text": "The faulty protein folds wrongly and clumps inside the liver cell. This means less AAT gets into the blood. With less AAT in the blood, the body cannot stop neutrophil elastase well.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "α1-Antitrypsin deficiency is characterised by the misfolding and intracellular polymerisation of mutant α1-antitrypsin within the endoplasmic reticulum of hepatocytes."
+    },
+    {
+     "src": "S8",
+     "quote": "As a consequence, lower circulating plasma levels of AAT are found in patients with AATD, resulting in incapacity to inhibit NE efficiently."
+    }
+   ]
+  },
+  {
+   "text": "Low AAT in the blood means the lungs are not protected from neutrophil elastase. This is an enzyme that breaks down lung tissue. This can lead to emphysema.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "The reduced levels of alpha-1 antitrypsin in AATD predispose the lung to unopposed proteolytic activity, predominantly from neutrophil-derived proteases, chiefly neutrophil elastase. This leads to emphysema."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Newborn and infant: Some babies with AATD are born with jaundice, which is yellowing of the skin and eyes, or liver problems. Most babies with the severe form, called PiZZ, have no symptoms and recover in early childhood. However, about 10 to 50 percent develop some form of liver abnormality. This can include high liver enzymes, cholestatic neonatal hepatitis, a large liver, and nutritional problems. These problems may continue through childhood. Prolonged jaundice in newborns is frequent, reported in 79 to 30 percent of cases.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The majority of infants with homozygous severe AATD (PiZZ) are asymptomatic and clinically recover in early childhood; however, about 10–50% develop some form of liver abnormality, including elevated liver enzymes, cholestatic neonatal hepatitis, hepatomegaly and nutritional problems which may persist throughout childhood."
+    },
+    {
+     "src": "S1",
+     "quote": "Prolonged neonatal jaundice: Frequent (79-30%)."
+    }
+   ],
+   "age": "Newborn to early childhood",
+   "title": "Liver disease in infancy"
+  }
+ ],
+ "body": [
+  {
+   "text": "In rare cases, AATD has been linked to a blood vessel inflammation called systemic vasculitis, including granulomatosis with polyangiitis. This link is not fully proven. This is because many different gene types are seen in people with granulomatosis with polyangiitis, and some of these people have normal AAT levels in their blood.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "In rare cases, AATD has also been associated with other conditions such as necrotising panniculitis and systemic vasculitis (granulomatosis with polyangiitis; GPA) although this connection is less well established since a variety of genotypes, some with circulating values in the normal range, are associated with GPA."
+    }
+   ],
+   "part": "Blood vessels",
+   "name": "Vasculitis"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "AAT levels can be falsely normal during an infection or inflammation. This is because AAT is an acute-phase reactant, meaning its levels rise when the body is fighting illness. This can make diagnosis harder. Phenotyping by isoelectric focusing is considered the gold standard for diagnosis.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Serum levels of A1AT can result in a false positive result because it is also an acute phase reactant and therefore elevated in the setting of inflammation. Phenotyping by isoelectric focusing is the gold standard of diagnosis."
+    }
+   ]
+  },
+  {
+   "text": "In children, AATD should be considered in any infant with persistent jaundice, high liver enzymes, or neonatal hepatitis. It should also be considered in older children with chronic liver disease, cirrhosis, or portal hypertension, and in children of people with AATD. In adults, it should be considered in people with COPD, especially if diagnosed before age 65 or with a smoking history of less than 20 pack years. It should also be considered in people with unexplained liver disease, necrotising panniculitis, granulomatosis with polyangiitis, or unexplained bronchiectasis.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "paediatricians should aim to diagnose the disease in: i) all infants with persistent unconjugated hyperbilirubinemia, elevated transaminases, neonatal hepatitis syndrome, or other evidence of liver damage; ii) older children with chronic liver disease, cirrhosis, or portal hypertension; iii) children of patients with AATD."
+    },
+    {
+     "src": "S8",
+     "quote": "Current recommendation documents and guidelines recommend/advise testing AAT levels in target populations, including individuals with COPD regardless of age or ethnicity, unexplained chronic liver disease, necrotising panniculitis, granulomatosis with polyangiitis, or unexplained bronchiectasis"
+    },
+    {
+     "src": "S3",
+     "quote": "The evidence supports the practice that targeted testing for A1AT deficiency be considered in individuals with COPD diagnosed before 65 years of age or with a smoking history of <20 pack years."
+    }
+   ]
+  }
+ ],
+ "alike": [],
+ "treatments": [
+  {
+   "text": "Intravenous AAT augmentation therapy, using products like Prolastin-C, Prolastin-C Liquid, Aralast, Aralast NP, and Glassia, is used for chronic augmentation and maintenance therapy in adults with severe AATD and clinically evident emphysema. Studies have shown it can slow the loss of lung tissue as measured by CT scan, but it was also associated with a small increase in exacerbations. However, its effect on pulmonary exacerbations and on the progression of emphysema has not been conclusively shown in randomised controlled trials. Severe allergic reactions, including anaphylaxis, can occur in people who are IgA deficient and have antibodies against IgA. The product is made from human plasma and carries a risk of transmitting infectious agents, including viruses, the variant Creutzfeldt-Jakob disease agent, and, theoretically, the Creutzfeldt-Jakob disease agent.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "PROLASTIN ® -C LIQUID is an Alpha 1 -Proteinase Inhibitor (Human) (Alpha 1 -PI) indicated for chronic augmentation and maintenance therapy in adults with clinical evidence of emphysema due to severe hereditary deficiency of Alpha 1 -PI (alpha 1-antitrypsin deficiency)."
+    },
+    {
+     "src": "S35",
+     "quote": "GLASSIA is an Alpha 1 -Proteinase Inhibitor (Human), indicated for chronic augmentation and maintenance therapy in individuals with clinically evident emphysema due to severe hereditary deficiency of Alpha 1 -PI, also known as alpha 1-antitrypsin (AAT) deficiency."
+    },
+    {
+     "src": "S36",
+     "quote": "ARALAST NP is indicated for chronic augmentation therapy in patients having congenital deficiency of α 1 –PI with clinically evident emphysema."
+    },
+    {
+     "src": "S37",
+     "quote": "PROLASTIN-C is an Alpha 1 -Proteinase Inhibitor (Human) (Alpha 1 -PI) indicated for chronic augmentation and maintenance therapy in adults with clinical evidence of emphysema due to severe hereditary deficiency of Alpha 1 -PI (alpha 1-antitrypsin deficiency)."
+    },
+    {
+     "src": "S38",
+     "quote": "ARALAST NP is an Alpha 1 -Proteinase Inhibitor (Alpha 1 -PI) indicated for chronic augmentation therapy in adults with clinically evident emphysema due to severe congenital deficiency of Alpha 1 -PI (alpha 1-antitrypsin deficiency)."
+    },
+    {
+     "src": "S12",
+     "quote": "Meta-analyses were only possible for RCTs of intravenous augmentation, which slowed progression of emphysema measured by CT density change, 0.79 g/L/year versus placebo ( P =0.002), and associated with a small increase in exacerbations 0.29/year ( P =0.02)."
+    },
+    {
+     "src": "S34",
+     "quote": "The effect of augmentation therapy with any Alpha 1 -PI, including PROLASTIN-C LIQUID, on pulmonary exacerbations and on the progression of emphysema in Alpha 1 -PI deficiency has not been conclusively demonstrated in randomized, controlled clinical trials."
+    },
+    {
+     "src": "S34",
+     "quote": "Severe hypersensitivity and anaphylactic reactions may occur in IgA deficient patients with antibodies against IgA."
+    },
+    {
+     "src": "S34",
+     "quote": "Because PROLASTIN-C LIQUID is made from human plasma, it may carry a risk of transmitting infectious agents, e.g., viruses, the variant Creutzfeldt-Jakob disease (vCJD) agent, and, theoretically, the Creutzfeldt-Jakob disease (CJD) agent."
+    }
+   ],
+   "name": "AAT augmentation therapy (Prolastin-C, Prolastin-C Liquid, Aralast, Aralast NP, Glassia)",
+   "use": "For chronic augmentation and maintenance therapy in adults with severe AATD and clinically evident emphysema",
+   "watch": "Severe allergic reactions (anaphylaxis) can occur in people who are IgA deficient and have antibodies against IgA. The product is made from human plasma and carries a risk of transmitting infectious agents, including viruses, the variant Creutzfeldt-Jakob disease (vCJD) agent, and, theoretically, the Creutzfeldt-Jakob disease (CJD) agent. The effect on pulmonary exacerbations and on the progression of emphysema has not been conclusively demonstrated in randomised controlled trials.",
+   "standing": "Approved"
+  },
+  {
+   "text": "Standard COPD management, such as smoking cessation, inhalers, and pulmonary rehabilitation, is used. However, these treatments may not work as well in AATD because the disease process is different. More studies are needed to see how well these treatments work in people with AATD.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Management of symptomatic lung disease is generally similar to usual COPD, including smoking cessation, inhalers, and pulmonary rehabilitation (PR)."
+    },
+    {
+     "src": "S12",
+     "quote": "All treatments for usual COPD may not be as efficacious in AATD due to important differences in disease process, and studies in specific treatments such as PR need to be appropriately powered to this disease group."
+    }
+   ],
+   "name": "Standard COPD management",
+   "use": "To manage symptoms of COPD and emphysema in AATD",
+   "watch": "There is limited evidence that standard COPD treatments work as well in AATD as in usual COPD. Further studies are needed.",
+   "standing": "In use"
+  },
+  {
+   "text": "Disease management programs are used to reduce exacerbations and improve health outcomes in people with AATD-related COPD. A study of 878 people over 2 years showed that total exacerbation rates, unscheduled doctor visits, and emergency room visits significantly decreased. The program improved health outcomes.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A total of 878 subjects completed the 2-year study."
+    },
+    {
+     "src": "S5",
+     "quote": "Total exacerbation rates, unscheduled physician visits and emergency room visits significantly decreased."
+    },
+    {
+     "src": "S5",
+     "quote": "The ADMAPP improved health outcomes in subjects with AATD-associated COPD."
+    }
+   ],
+   "name": "Disease management programs",
+   "use": "To reduce exacerbations and improve health outcomes in people with AATD-related COPD",
+   "watch": "Based on a study of 878 subjects over 2 years.",
+   "standing": "In use"
+  },
+  {
+   "text": "Liver transplantation is used to treat liver disease caused by AATD. It is the only effective treatment reported. Five-year survival is over 90 percent in children and over 80 percent in adults. After transplantation, the person expresses the donor's AAT type. This means liver disease does not come back, and the progression of lung disease stops.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "At this time, the only approved therapy for A1ATD-associated liver disease is orthotopic liver transplantation, which is curative."
+    },
+    {
+     "src": "S10",
+     "quote": "Liver transplantation was the only effective treatment reported and outcomes compare favourably to other indications, with 5-year survival reported as over 90% in children and over 80% in adults."
+    },
+    {
+     "src": "S15",
+     "quote": "Recipients express the donor phenotype; therefore, the progression of lung disease is halted, and they do not experience recurrence of liver disease."
+    }
+   ],
+   "name": "Liver transplantation",
+   "use": "To treat liver disease caused by AATD",
+   "watch": "After transplantation, the person expresses the donor's AAT type, so liver disease does not recur, and the progression of lung disease is halted.",
+   "standing": "In use"
+  },
+  {
+   "text": "Lung transplantation is used in AATD. The chance of dying after lung transplant is similar between people with AATD-related COPD and people with non-AATD-related COPD.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Mortality following lung transplant was comparable between AATD- and non-AATD-related COPD."
+    }
+   ],
+   "name": "Lung transplantation",
+   "use": "To treat lung disease in AATD",
+   "watch": "Survival after lung transplant is similar to that in people with COPD not caused by AATD.",
+   "standing": "In use"
+  }
+ ],
+ "family": [],
+ "living": [],
+ "differ": [],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is my child's or my specific AAT genotype, and what does that mean for my risk of lung or liver disease?",
+    "Should my family members be tested, and if so, which tests are recommended?",
+    "What symptoms should I watch for that would mean I need to contact the team urgently?"
+   ]
+  },
+  {
+   "when": "Managing lung disease",
+   "qs": [
+    "Am I a candidate for AAT augmentation therapy, and what would the expected benefits and risks be for me?",
+    "What is the best plan for managing my COPD symptoms, including inhalers and pulmonary rehabilitation?",
+    "How often should I have lung function tests and CT scans to monitor my condition?"
+   ]
+  },
+  {
+   "when": "Managing liver disease",
+   "qs": [
+    "How will my liver be monitored, and what tests (blood tests, ultrasound, biopsy) are recommended and how often?",
+    "Are there any clinical trials for liver disease that I or my child might be eligible for?",
+    "What lifestyle changes (diet, alcohol, exercise) can help protect my liver?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not yet known why some people with AATD develop severe lung or liver disease while others do not, even when they have the same gene type. Neither AAT levels in the blood nor the specific gene type are enough to predict which people will develop severe disease.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "Clinical data indicates that the severity of the symptoms found in AATD patients is highly variable and neither AAT serum levels nor phenotype are sufficient to identify which patients will develop severe lung or liver disease."
+    }
+   ]
+  },
+  {
+   "text": "The course of liver disease in alpha-1 antitrypsin deficiency (AATD) is highly variable. It is still unknown why some people develop AATD-related liver disease while others do not.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "The clinical course of AATD-related liver disease is highly variable and it is still unknown why some individuals develop AATD-related liver disease while others do not."
+    }
+   ]
+  },
+  {
+   "text": "We do not fully know the long-term effects of AAT replacement treatment. There is no clinical data showing the long-term effects of long-term replacement or maintenance treatment with PROLASTIN-C LIQUID. It has not been clearly shown in randomised controlled trials that replacement treatment with any alpha-1 antitrypsin (Alpha 1-PI), including PROLASTIN-C LIQUID, reduces lung flare-ups or slows the worsening of emphysema in Alpha 1-PI deficiency.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "Clinical data demonstrating the long-term effects of chronic augmentation or maintenance therapy with PROLASTIN-C LIQUID are not available."
+    },
+    {
+     "src": "S34",
+     "quote": "The effect of augmentation therapy with any Alpha 1 -PI, including PROLASTIN-C LIQUID, on pulmonary exacerbations and on the progression of emphysema in Alpha 1 -PI deficiency has not been conclusively demonstrated in randomized, controlled clinical trials."
+    }
+   ]
+  }
+ ]
+}

@@ -75,6 +75,11 @@
    "label": "Pousette 2026: Long-term outcomes of ceramic crowns in adolescents and young adults with amelogenesis imperfecta: final follow-up of a randomized split-mouth controlled clinical trial",
    "url": "https://doi.org/10.1016/j.jdent.2026.106794",
    "kind": "study"
+  },
+  "S29": {
+   "label": "Moreira-Santos 2020: Amelogenesis imperfecta: use of cyanoacrylate as a desensitizing agent and its impact on oral health-related quality of life",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32597781/",
+   "kind": "study"
   }
  },
  "tldr": {
@@ -87,23 +92,6 @@
   ]
  },
  "summary": [
-  {
-   "text": "Amelogenesis imperfecta (AI) is a heterogeneous group of genetic conditions characterized by defects in the formation of enamel in all teeth of both dentitions. The condition is caused by mutations in at least eighteen genes that present in isolation of other health problems, with many more implicated in syndromic AI. The enamel is abnormally thin, soft, fragile, pitted and/or badly discolored, leading to poor function and aesthetics.",
-   "evidence": [
-    {
-     "src": "S10",
-     "quote": "Amelogenesis imperfecta (AI) is a heterogeneous group of genetic conditions characterized by defects in the formation of enamel in all teeth of both dentitions."
-    },
-    {
-     "src": "S10",
-     "quote": "Mutations in the gene AMELX , encoding an extracellular matrix protein secreted by ameloblasts during enamel formation, were first identified as a cause of AI in 1991. Since then, mutations in at least eighteen genes have been shown to cause AI presenting in isolation of other health problems, with many more implicated in syndromic AI."
-    },
-    {
-     "src": "S10",
-     "quote": "AI enamel is abnormally thin, soft, fragile, pitted and/or badly discolored, with poor function and aesthetics, causing patients problems such as early tooth loss, severe embarrassment, eating difficulties, and pain."
-    }
-   ]
-  },
   {
    "text": "The condition is classified into several phenotypes, primarily hypoplastic (thin but mineralized enamel), hypomineralized (full thickness but weak enamel), which is further subdivided into hypomaturation and hypocalcified. The inheritance pattern can be autosomal dominant, autosomal recessive, or X-linked. The prevalence of AI ranges from 1 in 700 to 1 in 14,000 in different populations.",
    "evidence": [
@@ -122,7 +110,7 @@
    ]
   },
   {
-   "text": "Management of AI is complex and often requires a multidisciplinary approach involving pediatric dentists, orthodontists, maxillofacial surgeons, and restorative dentists. The goals of treatment are to prolong the life of the patient's own teeth and avoid or delay the need for extractions. Early recognition and appropriate preventive and restorative care are essential for successful management.",
+   "text": "Treating AI is complex. It usually needs several specialists, such as paediatric dentists, orthodontists, maxillofacial surgeons, and restorative dentists. The aim is to keep the patient’s own teeth for as long as possible and to avoid or delay pulling them out. Spotting AI early and giving the right preventive and restorative care are key to good management.",
    "evidence": [
     {
      "src": "S8",
@@ -152,7 +140,7 @@
    ]
   },
   {
-   "text": "People with AI report concerns about esthetics, hypersensitivity, function, and a general impact on well-being and social interaction. In patients with severe AI, OHRQoL increased after early crown therapy.",
+   "text": "People with AI report concerns about how their teeth look, tooth sensitivity, how well their teeth work, and how AI affects their well-being and social life. In one study of young people with severe AI, oral health-related quality of life scores were higher after early crown treatment than before.",
    "evidence": [
     {
      "src": "S15",
@@ -197,7 +185,7 @@
    "value": "Autosomal dominant, Autosomal recessive, X-linked dominant"
   },
   {
-   "text": "Ceramic crowns in adolescents and young adults with AI",
+   "text": "In one trial of adolescents and young adults with AI, after 13.4 years, 97.8% of the crowns (caps that cover the whole tooth) had lasted and were still in the mouth. The material the crown was made from made no significant difference to this (p=0.110). Nor did the type of amelogenesis imperfecta, the enamel condition also called AI (p=0.974). Among the crowns that had lasted, 97.0% were scored as excellent or acceptable. The edges, where the crown meets the tooth, were excellent in 76.1%.",
    "evidence": [
     {
      "src": "S28",
@@ -228,7 +216,7 @@
    ]
   },
   {
-   "text": "AI is a hereditary condition which affects the composition and structure of enamel in terms of hypoplasia and/or hypomineralization. The condition severely affects patients facing such difficulties as hypersensibility, loss of tooth substance and poor aesthetics.",
+   "text": "AI is an inherited condition. It changes the make-up and structure of enamel, causing it to be underdeveloped and/or poorly mineralised. This can seriously affect patients, causing tooth sensitivity, loss of tooth material, and poor appearance.",
    "evidence": [
     {
      "src": "S15",
@@ -259,7 +247,7 @@
    "title": "Early Onset"
   },
   {
-   "text": "Restoration with a compomer in the anterior region and stainless steel crowns in the posterior region is recommended for deciduous dentition. The challenges when treating such structural defects in mixed or permanent dentition are changing teeth and growing jaw, allowing only temporary restoration.",
+   "text": "For baby teeth, a compomer is recommended for the front teeth and stainless steel crowns for the back teeth. Treating these enamel problems in mixed or permanent teeth is harder because the teeth are changing and the jaw is growing. This means only temporary restorations are possible.",
    "evidence": [
     {
      "src": "S6",
@@ -270,7 +258,7 @@
    "title": "Primary and Mixed Dentition"
   },
   {
-   "text": "Adolescence: With the eruption of permanent teeth, ceramic crowns can be used in young individuals with AI.",
+   "text": "Adolescence: Ceramic crowns can be used in young people with AI.",
    "evidence": [
     {
      "src": "S16",
@@ -294,7 +282,7 @@
  ],
  "body": [
   {
-   "text": "The primary manifestation of AI is in the teeth, where the enamel is defective, affecting both primary and permanent teeth.",
+   "text": "AI mainly shows up in the teeth. The enamel is defective, affecting both baby and permanent teeth.",
    "evidence": [
     {
      "src": "S10",
@@ -305,7 +293,7 @@
    "name": "Enamel Defects"
   },
   {
-   "text": "AI can be associated with anterior open-bite malocclusion, which is more common in people with AI than in the general population.",
+   "text": "AI can be linked to an anterior open bite. This is more common in people with AI than in the general population.",
    "evidence": [
     {
      "src": "S8",
@@ -329,7 +317,7 @@
  ],
  "checks": [
   {
-   "text": "Frequent dental recall appointments are recommended to prevent progressive occlusal wear or early destruction by caries. The exact frequency is not specified in the sources, but regular monitoring is essential.",
+   "text": "Frequent dental recall appointments are recommended to prevent progressive occlusal wear or early destruction by caries.",
    "evidence": [
     {
      "src": "S11",
@@ -338,12 +326,12 @@
    ],
    "organ": "Teeth",
    "test": "Dental examination",
-   "who": "All patients with AI",
-   "start": "Upon diagnosis",
+   "who": "",
+   "start": "",
    "repeat": "Frequent"
   },
   {
-   "text": "Genetic testing is now advisable to supplement a clinical AI diagnosis, as new evidence on the genetic background of AI has emerged.",
+   "text": "Genetic testing is now recommended to support a clinical diagnosis of AI, as new evidence on its genetic causes has emerged.",
    "evidence": [
     {
      "src": "S16",
@@ -359,7 +347,7 @@
  ],
  "diagnosis": [
   {
-   "text": "Genetic testing: Genetic testing is advisable to supplement a clinical AI diagnosis.",
+   "text": "Genetic testing: Genetic testing is recommended to support a clinical diagnosis of AI.",
    "evidence": [
     {
      "src": "S16",
@@ -368,7 +356,7 @@
    ]
   },
   {
-   "text": "Differential diagnosis: It is necessary to distinguish AI from more common enamel defects such as fluorosis, molar incisor hypomineralization, and those caused by time-limited events like serious systemic illness.",
+   "text": "Differential diagnosis: It is important to tell AI apart from more common enamel defects. These include fluorosis, molar incisor hypomineralization, and defects caused by short-term events like serious illness.",
    "evidence": [
     {
      "src": "S10",
@@ -379,7 +367,7 @@
  ],
  "alike": [
   {
-   "text": "Dental fluorosis is a more common enamel defect that must be distinguished from AI.",
+   "text": "Dental fluorosis is a more common enamel defect that must be told apart from AI.",
    "evidence": [
     {
      "src": "S10",
@@ -389,7 +377,7 @@
    "name": "Fluorosis"
   },
   {
-   "text": "Molar Incisor Hypomineralization (MIH): MIH is a more common enamel defect that must be distinguished from AI.",
+   "text": "Molar Incisor Hypomineralization (MIH): MIH is a more common enamel defect that must be told apart from AI.",
    "evidence": [
     {
      "src": "S10",
@@ -401,7 +389,7 @@
  ],
  "treatments": [
   {
-   "text": "These are often recommended for children and adolescents with AI, as they can be easily adjusted according to the dento-alveolar development and are minimally invasive.",
+   "text": "These are often advised for children and teenagers with amelogenesis imperfecta (a condition that affects tooth enamel). They are easy to alter as the teeth and jaws grow. Fitting them also means little drilling or other treatment to the tooth.",
    "evidence": [
     {
      "src": "S8",
@@ -441,6 +429,36 @@
    "name": "Stainless steel crowns",
    "use": "Treatment in primary dentition",
    "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "In one report, 4 applications of sodium fluoride varnish did not relieve sensitivity affecting the molars.",
+   "evidence": [
+    {
+     "src": "S29",
+     "quote": "After 4 sodium fluoride varnish applications were unsuccessful in relieving sensitivity affecting the molars, cyanoacrylate was applied 5 times (at intervals of 7, 15, 30, and 180 days after the first application)."
+    }
+   ],
+   "name": "Fluoride varnish",
+   "use": "Tooth sensitivity",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "When the open bite is due to vertical jaw discrepancy, braces are difficult because of the enamel and short crowns, and jaw surgery is the choice of treatment. Surgery can carry risks of gum problems, root damage and loss of teeth.",
+   "evidence": [
+    {
+     "src": "S8",
+     "quote": "In cases of vertical dentoalveolar discrepancies, orthodontic alignment is difficult because of the enamel conditions and the height of the crowns. In this case, a multi-segment Le Fort 1 intrusion osteotomy is the choice of treatment[,,] combined with bilateral sagittal split osteotomy or genioplasty, where required."
+    },
+    {
+     "src": "S8",
+     "quote": "The risk of periodontal complications and damage to roots are some of the drawbacks of multi-segment Le Fort 1 osteotomy, which should be taken into account. Vascular impairment may also lead to aseptic necrosis of teeth, loss of teeth or even loss of major maxillary dentoalveolar segments."
+    }
+   ],
+   "name": "Orthodontic treatment and orthognathic surgery",
+   "use": "Anterior open bite",
+   "watch": "Surgery can cause gum problems, root damage and loss of teeth.",
    "standing": "In use"
   }
  ],
@@ -508,7 +526,7 @@
    "title": "Oral Hygiene"
   },
   {
-   "text": "This patient had a lot of psychological problems. He was concerned, as are many patients affected by AI or other enamel abnormalities.",
+   "text": "This patient was having many psychological difficulties. He was worried, and he is not alone in that. Many people with amelogenesis imperfecta, or with other conditions that affect the enamel (the hard outer layer of the teeth), feel the same way.",
    "evidence": [
     {
      "src": "S24",
@@ -531,7 +549,7 @@
     ]
    },
    "b": {
-    "text": "In young people with AI, new evidence suggests that single-tooth ceramic crowns should be the first choice of treatment.",
+    "text": "New findings point to single-tooth ceramic crowns as the best first treatment for young people with AI.",
     "evidence": [
      {
       "src": "S16",
@@ -569,7 +587,7 @@
  ],
  "unknowns": [
   {
-   "text": "The exact mechanisms by which some of the genes involved in AI affect enamel formation are not fully understood. Further research is needed to understand the pathways and processes essential for the development of healthy enamel.",
+   "text": "Several genes are involved in amelogenesis imperfecta, a condition that affects tooth enamel. For some of them, scientists do not yet fully understand how they affect the way enamel forms. More research is needed to learn which steps in the body are essential for healthy enamel to develop.",
    "evidence": [
     {
      "src": "S10",
@@ -578,7 +596,7 @@
    ]
   },
   {
-   "text": "The long-term effects of full-mouth rehabilitation with lithium disilicate ceramic crowns in patients with AI still necessitate further follow-ups, as the evidence is limited.",
+   "text": "Some people with amelogenesis imperfecta (a condition that affects tooth enamel) have their whole mouth restored with crowns made of lithium disilicate, a type of ceramic. There is only limited evidence about how this treatment works out in the long term. Patients still need to be followed up for longer to find out.",
    "evidence": [
     {
      "src": "S17",

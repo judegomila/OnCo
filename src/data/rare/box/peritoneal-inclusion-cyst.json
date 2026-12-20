@@ -46,6 +46,11 @@
    "url": "https://doi.org/10.1016/j.annpat.2023.04.001",
    "kind": "review"
   },
+  "S8": {
+   "label": "García-Mayor 2016: [Recurrent benign multicystic peritoneal mesothelioma: Approach to this rare condition]",
+   "url": "https://doi.org/10.1016/j.circir.2015.08.013",
+   "kind": "review"
+  },
   "S9": {
    "label": "Incesu 2024: Benign Multicystic Peritoneal Mesothelioma: Two Rare Cases and Review of the Literature",
    "url": "https://doi.org/10.2174/0115734056246439231023111720",
@@ -58,7 +63,7 @@
   }
  },
  "tldr": {
-  "text": "Peritoneal inclusion cysts are rare, benign fluid-filled sacs in the lining of the abdomen. They often form after surgery, endometriosis, or pelvic infection and can cause pain, bloating, and pressure on nearby organs. They are not cancer, but they can come back after treatment.",
+  "text": "Peritoneal inclusion cysts are benign fluid-filled sacs in the lining of the abdomen. They often form after surgery, endometriosis, or pelvic infection and can cause pain, bloating, and pressure on nearby organs. They are not cancer, but they can come back after treatment.",
   "evidence": [
    {
     "src": "S4",
@@ -72,15 +77,11 @@
  },
  "summary": [
   {
-   "text": "Peritoneal inclusion cysts (PICs), also called benign multicystic peritoneal mesothelioma, are rare benign cystic lesions of the peritoneum. They are most common in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease, though cases in men have been reported. The cysts arise from the accumulation of peritoneal fluid within adhesions.",
+   "text": "Peritoneal inclusion cysts are non-cancerous fluid-filled sacs in the lining of the abdomen. They are most common in women who have had abdominal surgery, endometriosis, or pelvic inflammatory disease, though men can also be affected. The cysts form when fluid builds up inside scar tissue.",
    "evidence": [
     {
      "src": "S4",
      "quote": "Peritoneal inclusion cysts (PICs) are benign cystic lesions that most commonly occur in women with a history of prior abdominal surgery, endometriosis, or pelvic inflammatory disease. They arise from the accumulation of peritoneal fluid within adhesions and are associated with high recurrence rates despite available treatment options."
-    },
-    {
-     "src": "S5",
-     "quote": "BMPM is a rare peritoneal neoplasm that develops mainly in women, during sexual activity."
     },
     {
      "src": "S10",
@@ -119,27 +120,6 @@
     {
      "src": "S3",
      "quote": "The histological and immunohistochemical evaluation of the peritoneal cysts showed positivity for mesothelial cells markers and for calretinin and confirmed the clinical hypothesis of BMPM."
-    }
-   ]
-  },
-  {
-   "text": "Treatment is individualised. Surgical resection is used to remove the cysts, with complete (R0) resection recommended to reduce recurrence. R0 resection with hyperthermic intraperitoneal chemotherapy (HIPEC) is the most recommended treatment. For recurrent cases, image-guided drainage with alcohol sclerotherapy has been used. In one case report, low-dose rapamycin (an mTOR inhibitor) led to complete and stable remission, but this is not an established treatment. Because recurrence rates are high, the goal of treatment should not be necessarily complete eradication, but symptomatic relief through individualized treatment, particularly in young women where aggressive treatment could affect fertility.",
-   "evidence": [
-    {
-     "src": "S5",
-     "quote": "The most recommended treatment is an R0 resection with HIPEC. This makes preoperative diagnosis mandatory in order to perform an optimal surgery. HIPEC is believed to extend disease-free survival. Indeed, R0 resection alone is associated with a recurrence rate of 50–60 %."
-    },
-    {
-     "src": "S4",
-     "quote": "The patient underwent surgical excision followed by image-guided drainage and alcohol sclerotherapy for recurrent disease."
-    },
-    {
-     "src": "S3",
-     "quote": "Long-term mTOR inhibition resulted in a complete and stable remission of BMPM."
-    },
-    {
-     "src": "S2",
-     "quote": "The high rates of recurrence suggest that the goal of treatment should not be necessarily complete eradication, but symptomatic relief through individualized treatment. This is a topic of particular importance, especially in young female where recurrence rates could be lower than those reported in adults and where an improperly aggressive treatment could have repercussions on fertility."
     }
    ]
   },
@@ -228,7 +208,7 @@
    ]
   },
   {
-   "text": "Peritoneal fluid, which normally lubricates the abdominal cavity, becomes trapped within these adhesions.",
+   "text": "Peritoneal fluid becomes trapped within these adhesions.",
    "evidence": [
     {
      "src": "S4",
@@ -283,8 +263,8 @@
      "quote": "A 65-year-old male with end-stage renal disease on hemodialysis for seven years presented with BMPM."
     }
    ],
-   "age": "All ages (rare in men)",
-   "title": "All ages (rare in men)"
+   "age": "Men",
+   "title": "Men"
   }
  ],
  "body": [
@@ -319,7 +299,7 @@
    "name": "Bowel and bladder"
   },
   {
-   "text": "In women, symptoms can include pelvic pain, pain during intercourse, and changes in menstrual bleeding.",
+   "text": "In women, symptoms can include abdominal pain, pain during intercourse, and changes in menstrual bleeding.",
    "evidence": [
     {
      "src": "S1",
@@ -352,7 +332,7 @@
  ],
  "diagnosis": [
   {
-   "text": "Pathological examination of the surgical specimen can confirm the diagnosis. The cysts are lined by mesothelial cells, which can be confirmed with immunohistochemical markers such as calretinin. In one case, the diagnosis was only made after surgery, when the pathology report confirmed the condition.",
+   "text": "Pathological examination of the surgical specimen can confirm the diagnosis. The cysts are lined by mesothelial cells, which can be confirmed with immunohistochemical markers such as calretinin.",
    "evidence": [
     {
      "src": "S5",
@@ -398,7 +378,7 @@
    "name": "Endometriosis"
   },
   {
-   "text": "This is a condition where jelly-like fluid accumulates in the abdomen. In one case, a 15-year-old male with a left-flank abdominal mass was suspected to have peritoneal pseudomyxoma, but the pathology review showed peritoneal inclusion cyst.",
+   "text": "In one case, a 15-year-old male with a left-flank abdominal mass was suspected to have peritoneal pseudomyxoma, but the pathology review showed peritoneal inclusion cyst.",
    "evidence": [
     {
      "src": "S6",
@@ -408,7 +388,38 @@
    "name": "Peritoneal pseudomyxoma"
   }
  ],
- "treatments": [],
+ "treatments": [
+  {
+   "text": "Surgical removal is the main treatment. The aim is to remove all of the affected tissue, but the cysts often come back.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Generally, resection is considered the sole treatment for benign mesotheliomas. However, this surgery needs to be R0 or it will expose to a certain recurrence."
+    },
+    {
+     "src": "S8",
+     "quote": "The most effective treatment is surgical, although there is a high tendency to local recurrence."
+    }
+   ],
+   "name": "Surgical removal of the cysts",
+   "use": "To remove the cysts",
+   "watch": "High chance of the cysts coming back",
+   "standing": "In use"
+  },
+  {
+   "text": "Some authors recommend regular check-ups instead of surgery for people without symptoms, because the cysts often come back after surgery.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Due to this high recurrence rate, some authors recommend regular surveillance over surgery for asymptomatic patients"
+    }
+   ],
+   "name": "Watchful waiting",
+   "use": "For people without symptoms",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
  "family": [],
  "living": [
   {
@@ -459,7 +470,7 @@
     ]
    },
    "b": {
-    "text": "Some authors consider the cysts to be a neoplastic condition, based on the slow but progressive growth of the lesions, the tendency to recur after surgical resection, and the high disease-related mortality in advanced stages. In one case, hyper-phosphorylation of p70S6 kinase in the cyst cells may support the neoplastic hypothesis.",
+    "text": "Some writers think the cysts are a growth, not just a collection of fluid. They point to the slow but steady growth of the cysts and the way they often come back after surgery. In one case, a change in a protein called p70S6 kinase in the cyst cells may back up this idea.",
     "evidence": [
      {
       "src": "S3",

@@ -58,6 +58,11 @@
    "url": "https://doi.org/10.1038/gim.2015.35",
    "kind": "review"
   },
+  "S14": {
+   "label": "Antzelevitch 2016: Brugada Syndrome: Clinical, Genetic, Molecular, Cellular, and Ionic Aspects",
+   "url": "https://doi.org/10.1016/j.cpcardiol.2015.06.002",
+   "kind": "review"
+  },
   "S16": {
    "label": "Sieira 2017: The definition of the Brugada syndrome",
    "url": "https://doi.org/10.1093/eurheartj/ehx490",
@@ -90,7 +95,7 @@
   }
  },
  "tldr": {
-  "text": "Brugada syndrome is an inherited heart rhythm condition that can cause sudden cardiac arrest, often during sleep. It is diagnosed by a specific pattern on an ECG, which may only appear during a sodium-channel blocker test. Treatment for symptomatic patients is an implantable defibrillator.",
+  "text": "Brugada syndrome is an inherited heart rhythm condition that can cause sudden cardiac arrest, often during sleep. It is diagnosed by a specific pattern on an ECG, which may only appear during a sodium-channel blocker test. People with symptoms usually have an implantable defibrillator fitted, while quinidine and epicardial ablation are used when arrhythmia keeps recurring.",
   "evidence": [
    {
     "src": "S12",
@@ -108,7 +113,7 @@
  },
  "summary": [
   {
-   "text": "Brugada syndrome is an inherited arrhythmia syndrome characterized by a coved-type ST-segment elevation in the right precordial leads and an increased risk of sudden cardiac death in the absence of structural heart disease. It is more commonly diagnosed in young to middle-aged males, though patient sex does not appear to impact prognosis. The ECG changes are often intermittent and may be provoked by fever or a sodium channel blocker challenge.",
+   "text": "Brugada syndrome is an inherited heart rhythm condition. It shows a raised ST segment in the right chest leads on an ECG and raises the risk of sudden cardiac death, even when the heart structure looks normal. It is more often diagnosed in young to middle-aged men, though sex does not seem to affect the outlook. The ECG changes can come and go and may be brought out by fever or a sodium channel blocker test.",
    "evidence": [
     {
      "src": "S12",
@@ -125,7 +130,7 @@
    ]
   },
   {
-   "text": "Growing evidence suggests the presence of an epicardial arrhythmic substrate within the right ventricular outflow tract. While SCN5A is the most commonly implicated gene, only 30-35% of diagnosed cases are attributable to pathogenic variants in known genes. Most cases are not associated with a single causative gene variant.",
+   "text": "Evidence from imaging, ablation and pathology points to an arrhythmia-prone area on the outer surface of the right ventricular outflow tract. SCN5A is the gene most often linked to the condition, yet a known pathogenic variant explains only 30-35% of diagnosed cases. Most cases do not trace back to a single causative gene variant.",
    "evidence": [
     {
      "src": "S12",
@@ -142,24 +147,7 @@
    ]
   },
   {
-   "text": "Risk stratification aims to identify those at increased risk of sudden cardiac death. Well-established factors include the presence of spontaneous ECG changes and a history of cardiac arrest or cardiogenic syncope. The value of programmed electrical stimulation for risk stratification remains controversial, with one registry finding that inducibility was not a predictor of events.",
-   "evidence": [
-    {
-     "src": "S12",
-     "quote": "Risk stratification aims to identify those who are at increased risk of sudden cardiac death, with well-established factors being the presence of spontaneous ECG changes and a history of cardiac arrest or cardiogenic syncope."
-    },
-    {
-     "src": "S3",
-     "quote": "Furthermore, the value of programmed electrical stimulation (PES) for risk stratification is highly debated."
-    },
-    {
-     "src": "S19",
-     "quote": "Our data show that VT/VF inducibility is unable to identify high-risk patients, whereas the presence of a spontaneous type I ECG, history of syncope, ventricular effective refractory period <200 ms, and QRS fragmentation seem useful to identify candidates for prophylactic implantable cardioverter defibrillator."
-    }
-   ]
-  },
-  {
-   "text": "Current management involves conservative measures in asymptomatic patients, including fever management and drug avoidance. Symptomatic patients typically undergo implantable cardioverter defibrillator insertion. Quinidine and epicardial ablation are used for patients with recurrent arrhythmia.",
+   "text": "For people without symptoms, current care is conservative and includes managing fever and avoiding certain drugs. People with symptoms usually have an implantable cardioverter defibrillator fitted. Quinidine and epicardial ablation are used when arrhythmia keeps recurring.",
    "evidence": [
     {
      "src": "S12",
@@ -168,7 +156,7 @@
    ]
   },
   {
-   "text": "Many drugs have been reported to induce the characteristic Brugada syndrome-linked ECG abnormalities and/or (fatal) ventricular tachyarrhythmias. Drugs were categorized into those to be avoided, preferably avoided, antiarrhythmic drugs, and diagnostic drugs. The level of evidence for most associations is C, as there are no randomized studies and few nonrandomized studies in Brugada syndrome patients.",
+   "text": "Many medicines have been reported to bring out the Brugada ECG pattern and/or fatal ventricular tachyarrhythmias. A review grouped them into four categories: drugs to avoid, drugs preferably avoided, antiarrhythmic drugs, and diagnostic drugs. Most of these links rest on level C evidence, because randomised studies are absent and non-randomised studies are few.",
    "evidence": [
     {
      "src": "S5",
@@ -227,31 +215,10 @@
    "value": "ICD"
   }
  ],
- "urgent": [
-  {
-   "text": "Fainting or loss of consciousness",
-   "evidence": [
-    {
-     "src": "S12",
-     "quote": "Brugada syndrome (BrS) is an \"inherited\" condition characterized by predisposition to syncope and cardiac arrest, predominantly during sleep."
-    }
-   ],
-   "sign": "Fainting or loss of consciousness"
-  },
-  {
-   "text": "Sudden cardiac arrest",
-   "evidence": [
-    {
-     "src": "S12",
-     "quote": "Brugada syndrome (BrS) is an \"inherited\" condition characterized by predisposition to syncope and cardiac arrest, predominantly during sleep."
-    }
-   ],
-   "sign": "Sudden collapse or unresponsiveness"
-  }
- ],
+ "urgent": [],
  "how": [
   {
-   "text": "Loss-of-function mutations in the SCN5A gene lead to lower expression levels of SCN5A or production of defective Na v 1.5 proteins and cause Brugada syndrome.",
+   "text": "Mutations in SCN5A that reduce the function of the sodium channel can lower the amount of channel protein or make defective protein, and this can cause Brugada syndrome.",
    "evidence": [
     {
      "src": "S10",
@@ -260,7 +227,7 @@
    ]
   },
   {
-   "text": "Growing evidence suggests the presence of an epicardial arrhythmic substrate within the right ventricular outflow tract.",
+   "text": "Imaging, ablation and pathology studies increasingly point to an arrhythmia-prone area on the outer surface of the right ventricular outflow tract.",
    "evidence": [
     {
      "src": "S12",
@@ -304,7 +271,7 @@
  ],
  "body": [
   {
-   "text": "Growing evidence suggests the presence of an epicardial arrhythmic substrate within the right ventricular outflow tract.",
+   "text": "Imaging, ablation and pathology studies increasingly point to an arrhythmia-prone area on the outer surface of the right ventricular outflow tract.",
    "evidence": [
     {
      "src": "S12",
@@ -318,7 +285,7 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "Diagnosis is based on a characteristic electrocardiographic pattern (coved type ST-segment elevation ≥2 mm followed by a negative T-wave in ≥1 of the right precordial leads V 1 to V 2 ), observed either spontaneously or during a sodium-channel blocker test.",
+   "text": "Doctors make the diagnosis from a specific pattern on an ECG, which is a tracing of the heart's electrical activity. This pattern is a coved-shaped rise of the ST segment of at least 2 mm, followed by a downward T wave. It must be seen in at least one of the right chest leads, V1 or V2. The pattern can appear on its own, or it can be brought out by a test using a sodium-channel blocker.",
    "evidence": [
     {
      "src": "S9",
@@ -327,16 +294,7 @@
    ]
   },
   {
-   "text": "The ECG manifestations are often dynamic or concealed and may be unmasked or modulated by sodium channel blockers, a febrile state, vagotonic agents, alpha-adrenergic agonists, beta-adrenergic blockers, tricyclic or tetracyclic antidepressants, a combination of glucose and insulin, hypo- and hyperkalemia, hypercalcemia, and alcohol and cocaine toxicity.",
-   "evidence": [
-    {
-     "src": "S2",
-     "quote": "The ECG manifestations of Brugada syndrome are often dynamic or concealed and may be unmasked or modulated by sodium channel blockers, a febrile state, vagotonic agents, alpha-adrenergic agonists, beta-adrenergic blockers, tricyclic or tetracyclic antidepressants, a combination of glucose and insulin, hypo- and hyperkalemia, hypercalcemia, and alcohol and cocaine toxicity."
-    }
-   ]
-  },
-  {
-   "text": "Clinical diagnosis requires a Brugada type I electrocardiographic pattern in combination with other clinical features. The most effective approach to unmasking this diagnostic pattern is the use of ajmaline and flecainide tests.",
+   "text": "A clinical diagnosis needs a Brugada type I ECG pattern plus other clinical features. Ajmaline and flecainide tests are the most effective way to unmask this diagnostic pattern.",
    "evidence": [
     {
      "src": "S13",
@@ -347,7 +305,7 @@
  ],
  "alike": [
   {
-   "text": "Defects of the SCN5A gene are associated with both LQT3 and Brugada syndrome. Flecainide may induce ST segment elevation in LQT3 patients, raising concerns about the safety of flecainide therapy and demonstrating an overlap between LQT3 and Brugada syndrome.",
+   "text": "Problems with the SCN5A gene, which makes the heart’s sodium channel, are linked to both LQT3 and Brugada syndrome. LQT3 is a type of long-QT syndrome, where the QT interval on the ECG is too long. Brugada syndrome shows ST-segment elevation in leads V1 to V3. These two patterns can appear in the same person, which raises questions about the actual differences between LQT3 and Brugada syndrome. Flecainide can bring out ST-segment elevation in people with LQT3. This raises safety concerns about using flecainide and shows an overlap between the two conditions.",
    "evidence": [
     {
      "src": "S21",
@@ -380,6 +338,19 @@
    "standing": "In use"
   },
   {
+   "text": "Quinidine is a medicine used for people with Brugada syndrome whose dangerous heart rhythms keep coming back.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Symptomatic patients typically undergo implantable cardioverter defibrillator insertion, with quinidine and epicardial ablation used for patients with recurrent arrhythmia."
+    }
+   ],
+   "name": "Quinidine",
+   "use": "Heart rhythm problems that keep coming back",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
    "text": "In a study of 9 patients with recurrent ventricular fibrillation, ablation of the right ventricular outflow tract epicardium made the arrhythmia non-inducible in 7 of 9 patients and normalized the ECG pattern in 89%.",
    "evidence": [
     {
@@ -397,19 +368,6 @@
    ],
    "name": "Epicardial ablation",
    "use": "For patients with recurrent ventricular fibrillation episodes.",
-   "watch": "",
-   "standing": "In use"
-  },
-  {
-   "text": "Isoproterenol infusion completely suppressed electrical storm of ventricular fibrillation in all five patients treated.",
-   "evidence": [
-    {
-     "src": "S6",
-     "quote": "Isoproterenol infusion (0.003 +/- 0.003 microg/kg/min for 24 +/- 13 days) completely suppressed electrical storm of VF in all five patients treated and was successfully replaced with oral medications, including denopamine, quinidine, isoproterenol, cilostazol, and bepridil alone or in combination."
-    }
-   ],
-   "name": "Isoproterenol",
-   "use": "Acute treatment for electrical storm of ventricular fibrillation.",
    "watch": "",
    "standing": "In use"
   },
@@ -433,11 +391,45 @@
    "use": "To improve specific electrocardiogram (ECG) patterns in Brugada syndrome patients.",
    "watch": "The trial asks what adverse events participants experience, including hypotension, acute renal failure, hepatic injury, ketoacidosis, hypoglycemic events, urinary tract infections, genital infections, bone fractures, and events leading to lower limb amputation.",
    "standing": "In trials"
+  },
+  {
+   "text": "Isoproterenol is a medicine given through a drip into a vein. In a study of patients with Brugada syndrome, it stopped the repeated dangerous heart rhythms in all five patients treated with it, and they were then moved onto tablets.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Isoproterenol infusion (0.003 +/- 0.003 microg/kg/min for 24 +/- 13 days) completely suppressed electrical storm of VF in all five patients treated and was successfully replaced with oral medications, including denopamine, quinidine, isoproterenol, cilostazol, and bepridil alone or in combination."
+    },
+    {
+     "src": "S14",
+     "quote": "Isoproterenol, cilostazol, and milrinone boost calcium channel current and drugs like quinidine, bepridil, and the Chinese herb extract Wenxin Keli inhibit the transient outward current, acting to diminish the AP notch and thus to suppress the substrate and trigger for ventricular tachycardia or fibrillation."
+    }
+   ],
+   "name": "Isoproterenol",
+   "use": "To stop repeated dangerous heart rhythms in Brugada syndrome, given as a drip into a vein.",
+   "watch": "No source gives a main risk or limit for this medicine in this condition.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Cilostazol is a tablet. In a study of patients with Brugada syndrome, it was one of several tablets, sometimes taken together, that people were moved onto after a drip into a vein had stopped repeated dangerous heart rhythms.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Isoproterenol infusion (0.003 +/- 0.003 microg/kg/min for 24 +/- 13 days) completely suppressed electrical storm of VF in all five patients treated and was successfully replaced with oral medications, including denopamine, quinidine, isoproterenol, cilostazol, and bepridil alone or in combination."
+    },
+    {
+     "src": "S14",
+     "quote": "Isoproterenol, cilostazol, and milrinone boost calcium channel current and drugs like quinidine, bepridil, and the Chinese herb extract Wenxin Keli inhibit the transient outward current, acting to diminish the AP notch and thus to suppress the substrate and trigger for ventricular tachycardia or fibrillation."
+    }
+   ],
+   "name": "Cilostazol",
+   "use": "One of several tablets that can be used after a drip into a vein has stopped repeated dangerous heart rhythms in Brugada syndrome.",
+   "watch": "No source gives a main risk or limit for this medicine in this condition.",
+   "standing": "In trials"
   }
  ],
  "family": [
   {
-   "text": "Orphanet lists inheritance as autosomal dominant or not applicable. Most cases are not associated with a single causative gene variant, and only 30-35% of diagnosed cases are attributable to pathogenic variants in known genes.",
+   "text": "Orphanet lists inheritance as autosomal dominant or not applicable. Most cases do not trace back to a single causative gene variant, and a known pathogenic variant explains only 30-35% of diagnosed cases.",
    "evidence": [
     {
      "src": "S1",
@@ -457,7 +449,7 @@
  ],
  "living": [
   {
-   "text": "Fever management and drug avoidance are important conservative measures for asymptomatic patients. Many drugs have been reported to induce the characteristic Brugada syndrome-linked ECG abnormalities and/or (fatal) ventricular tachyarrhythmias.",
+   "text": "For people without symptoms, managing fever and avoiding certain drugs are key conservative measures. Many medicines have been reported to bring out the Brugada ECG pattern and/or fatal ventricular tachyarrhythmias.",
    "evidence": [
     {
      "src": "S12",
@@ -475,7 +467,7 @@
   {
    "q": "Is programmed electrical stimulation a useful predictor of risk?",
    "a": {
-    "text": "Some studies suggest that inducibility of sustained ventricular arrhythmias during programmed ventricular stimulation is a good predictor of outcome in Brugada syndrome.",
+    "text": "One study found that inducing sustained ventricular arrhythmias during programmed ventricular stimulation was a good predictor of outcome in Brugada syndrome.",
     "evidence": [
      {
       "src": "S25",
@@ -484,7 +476,7 @@
     ]
    },
    "b": {
-    "text": "Other studies show that VT/VF inducibility is unable to identify high-risk patients, and that the value of programmed electrical stimulation for risk stratification is highly debated.",
+    "text": "In one registry, inducing ventricular tachycardia or fibrillation during a programmed electrical stimulation test did not predict later events. Other work says the value of this test for sorting risk is still debated.",
     "evidence": [
      {
       "src": "S19",
@@ -535,7 +527,7 @@
    ]
   },
   {
-   "text": "The underlying electrophysiological mechanism that causes an abnormal ECG pattern and ventricular tachycardia/ventricular fibrillation in patients with the Brugada syndrome remains unelucidated.",
+   "text": "We do not yet know the exact electrical cause of the abnormal heart tracing and fast, dangerous heart rhythms in Brugada syndrome.",
    "evidence": [
     {
      "src": "S18",
@@ -544,7 +536,7 @@
    ]
   },
   {
-   "text": "Risk stratification and clinical management of patients with Brugada syndrome remain challenging.",
+   "text": "Even with better tests and genetic checks, it is still hard to judge how risky the condition is and how to care for patients.",
    "evidence": [
     {
      "src": "S13",

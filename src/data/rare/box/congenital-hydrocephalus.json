@@ -249,7 +249,7 @@
    ]
   },
   {
-   "text": "CSF accumulates in the brain's ventricles, causing them to enlarge.",
+   "text": "CSF builds up in the brain's fluid spaces, making them bigger.",
    "evidence": [
     {
      "src": "S5",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "text": "The enlarged ventricles increase pressure inside the skull, which can compress and damage surrounding brain tissue.",
+   "text": "Excess cerebrospinal fluid in the ventricles can cause high pressure inside the skull, enlarged ventricles, and compression of surrounding brain tissue, which may lead to damage.",
    "evidence": [
     {
      "src": "S17",
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "text": "Postnatal diagnosis is based on clinical features such as an enlarged head and bulging fontanelle, confirmed by imaging such as CT or MRI. In a Tunisian study, 89% of patients presented with increased head circumference and 70% with a bulging fontanelle.",
+   "text": "In a Tunisian study, 89% of patients presented with increased head circumference and 70% with a bulging fontanelle. CT and MRI scans can be used to evaluate hydrocephalus.",
    "evidence": [
     {
      "src": "S8",
@@ -458,20 +458,24 @@
    "standing": "In use"
   },
   {
-   "text": "Endoscopic third ventriculostomy (ETV) is a procedure that creates a new passage for cerebrospinal fluid to drain, bypassing an obstruction. It is primarily recommended for cases of obstructive hydrocephalus where the anatomy is suitable.",
+   "text": "This operation makes a small opening in the floor of the third ventricle so that fluid can flow around a blockage. It is mainly suggested when the blockage is clearly identified and the anatomy is suitable.",
    "evidence": [
     {
      "src": "S17",
-     "quote": "Endoscopic third ventriculostomy is a technique that effectively establishes a new passage within the ventricular system. This novel pathway allows cerebrospinal fluid to bypass any obstructed routes and directly drain from the ventricles. Endoscopic third ventriculostomy is primarily recommended for cases of obstructive hydrocephalus, where the underlying cause of the condition is clearly identified, and the anatomy of the cerebrospinal fluid circulatory system is suitable for the procedure."
+     "quote": "Third ventriculostomy involves creating an alternative passage for CSF drainage by surgically creating a small hole in the floor of the third ventricle. This allows CSF to bypass the obstructed aqueduct, reducing pressure and promoting improved fluid flow."
+    },
+    {
+     "src": "S17",
+     "quote": "Endoscopic third ventriculostomy is primarily recommended for cases of obstructive hydrocephalus, where the underlying cause of the condition is clearly identified, and the anatomy of the cerebrospinal fluid circulatory system is suitable for the procedure."
     }
    ],
-   "name": "Endoscopic third ventriculostomy (ETV)",
+   "name": "Endoscopic third ventriculostomy",
    "use": "To create a new drainage pathway for cerebrospinal fluid in obstructive hydrocephalus",
-   "watch": "It is primarily recommended for cases of obstructive hydrocephalus where the anatomy is suitable.",
+   "watch": "It is mainly suggested when the blockage is clearly identified and the anatomy is suitable.",
    "standing": "In use"
   },
   {
-   "text": "External ventricular drainage involves inserting a catheter into the ventricular system to drain cerebrospinal fluid outside the body. It is commonly used for acute hydrocephalus as a temporary measure before definitive treatment.",
+   "text": "External ventricular drainage involves inserting a catheter into the ventricular system to drain cerebrospinal fluid outside the body. It is commonly used for acute traffic hydrocephalus as a temporary measure before definitive treatment.",
    "evidence": [
     {
      "src": "S17",
@@ -479,7 +483,7 @@
     }
    ],
    "name": "External ventricular drainage",
-   "use": "To temporarily drain cerebrospinal fluid in acute hydrocephalus",
+   "use": "To temporarily drain cerebrospinal fluid in acute traffic hydrocephalus",
    "watch": "It is a temporary measure before definitive treatment.",
    "standing": "In use"
   },
@@ -598,7 +602,7 @@
  ],
  "unknowns": [
   {
-   "text": "The precise genetic etiology has only been pinpointed in fewer than 5% of human instances. More occurrences of CH cases are required for comprehensive gene sequencing aimed at uncovering additional potential genetic loci.",
+   "text": "The exact genetic cause has only been found in fewer than 5% of people. We need more cases of congenital hydrocephalus to do full gene sequencing and find more possible gene spots.",
    "evidence": [
     {
      "src": "S15",
@@ -607,7 +611,7 @@
    ]
   },
   {
-   "text": "There is a lack of information concerning the biological basis of the brain abnormalities that are associated with congenital hydrocephalus.",
+   "text": "We do not know enough about the biological reasons for the brain changes seen in congenital hydrocephalus.",
    "evidence": [
     {
      "src": "S14",
@@ -616,7 +620,7 @@
    ]
   },
   {
-   "text": "A cohort study found an association between first trimester exposure to maternal use of antidepressants and an increased risk of isolated congenital hydrocephalus. The potential biological pathways by which antidepressants may cause hydrocephalus remain to be elucidated.",
+   "text": "A study found that taking antidepressants in the first three months of pregnancy was linked to a higher chance of isolated congenital hydrocephalus. The biological ways antidepressants might cause hydrocephalus are not yet clear.",
    "evidence": [
     {
      "src": "S22",
@@ -629,7 +633,7 @@
    ]
   },
   {
-   "text": "Further research is needed to establish robust genotype-phenotype correlations and develop safe and effective prenatal somatic cell gene therapy strategies for congenital hydrocephalus.",
+   "text": "More research is needed to link genes to symptoms and to create safe and effective prenatal somatic cell gene therapy for congenital hydrocephalus.",
    "evidence": [
     {
      "src": "S18",

@@ -1,0 +1,848 @@
+{
+ "orpha": "3389",
+ "slug": "tuberculosis",
+ "name": "Tuberculosis",
+ "synonyms": [],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:3389",
+   "url": "https://www.orpha.net/en/disease/detail/3389",
+   "kind": "orphanet"
+  },
+  "S4": {
+   "label": "Nahid 2016: Official American Thoracic Society/Centers for Disease Control and Prevention/Infectious Diseases Society of America Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis",
+   "url": "https://doi.org/10.1093/cid/ciw376",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Menzies 2007: Meta-analysis: new tests for the diagnosis of latent tuberculosis infection: areas of uncertainty and recommendations for research",
+   "url": "https://doi.org/10.7326/0003-4819-146-5-200703060-00006",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Mazurek 2010: Updated guidelines for using Interferon Gamma Release Assays to detect Mycobacterium tuberculosis infection - United States, 2010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20577159/",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Dheda 2017: The epidemiology, pathogenesis, transmission, diagnosis, and management of multidrug-resistant, extensively drug-resistant, and incurable tuberculosis",
+   "url": "https://doi.org/10.1016/s2213-2600(17)30079-6",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Houben 2016: The Global Burden of Latent Tuberculosis Infection: A Re-estimation Using Mathematical Modelling",
+   "url": "https://doi.org/10.1371/journal.pmed.1002152",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Pai 2016: Tuberculosis",
+   "url": "https://doi.org/10.1038/nrdp.2016.76",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Furin 2019: Tuberculosis",
+   "url": "https://doi.org/10.1016/s0140-6736(19)30308-3",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Chandra 2022: Immune evasion and provocation by Mycobacterium tuberculosis",
+   "url": "https://doi.org/10.1038/s41579-022-00763-4",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Collaborative 2018: Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis",
+   "url": "https://doi.org/10.1016/s0140-6736(18)31644-1",
+   "kind": "review"
+  },
+  "S20": {
+   "label": "Boehme 2010: Rapid molecular detection of tuberculosis and rifampin resistance",
+   "url": "https://doi.org/10.1056/nejmoa0907847",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "Tameris 2013: Safety and efficacy of MVA85A, a new tuberculosis vaccine, in infants previously vaccinated with BCG: a randomised, placebo-controlled phase 2b trial",
+   "url": "https://doi.org/10.1016/s0140-6736(13)60177-4",
+   "kind": "study"
+  },
+  "S22": {
+   "label": "Conradie 2020: Treatment of Highly Drug-Resistant Pulmonary Tuberculosis",
+   "url": "https://doi.org/10.1056/nejmoa1901814",
+   "kind": "study"
+  },
+  "S24": {
+   "label": "Sterling 2011: Three months of rifapentine and isoniazid for latent tuberculosis infection",
+   "url": "https://doi.org/10.1056/nejmoa1104875",
+   "kind": "study"
+  },
+  "S26": {
+   "label": "Marais 2004: The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15141729/",
+   "kind": "study"
+  },
+  "S27": {
+   "label": "Nemes 2018: Prevention of M. tuberculosis Infection with H4:IC31 Vaccine or BCG Revaccination",
+   "url": "https://doi.org/10.1056/nejmoa1714021",
+   "kind": "study"
+  },
+  "S29": {
+   "label": "Gler 2012: Delamanid for multidrug-resistant pulmonary tuberculosis",
+   "url": "https://doi.org/10.1056/nejmoa1112433",
+   "kind": "study"
+  },
+  "S30": {
+   "label": "Tait 2019: Final Analysis of a Trial of M72/AS01 E Vaccine to Prevent Tuberculosis",
+   "url": "https://doi.org/10.1056/nejmoa1909953",
+   "kind": "study"
+  },
+  "S31": {
+   "label": "Gillespie 2014: Four-month moxifloxacin-based regimens for drug-sensitive tuberculosis",
+   "url": "https://doi.org/10.1056/nejmoa1407426",
+   "kind": "study"
+  },
+  "S32": {
+   "label": "Walker 2015: Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study",
+   "url": "https://doi.org/10.1016/s1473-3099(15)00062-6",
+   "kind": "study"
+  },
+  "S39": {
+   "label": "NCT05381194: BPaL(M) Regimen for the Treatment of MDR/RR-TB",
+   "url": "https://clinicaltrials.gov/study/NCT05381194",
+   "kind": "trial"
+  },
+  "S40": {
+   "label": "NCT06917495: Short-Course Anti-tuberculosis Regimens for Mild Spinal Tuberculosis",
+   "url": "https://clinicaltrials.gov/study/NCT06917495",
+   "kind": "trial"
+  },
+  "S41": {
+   "label": "NCT04485156: Treatment Shortening of Drug-Sensitive Pulmonary Tuberculosis Using High Dose Rifampicin (Hi-DoRi-3)",
+   "url": "https://clinicaltrials.gov/study/NCT04485156",
+   "kind": "trial"
+  },
+  "S44": {
+   "label": "NCT06352970: Effects of Tuberculosis Infection on Development and Function of the Placenta",
+   "url": "https://clinicaltrials.gov/study/NCT06352970",
+   "kind": "trial"
+  },
+  "S46": {
+   "label": "NCT06127641: Rehabilitation of People With Post-tuberculosis Lung Disease",
+   "url": "https://clinicaltrials.gov/study/NCT06127641",
+   "kind": "trial"
+  },
+  "S52": {
+   "label": "NCT06649721: Innovating Shorter, All- Oral, Precised Treatment Regimen for Rifampicin Resistant Tuberculosis：BDLL Chinese Cohort",
+   "url": "https://clinicaltrials.gov/study/NCT06649721",
+   "kind": "trial"
+  },
+  "S57": {
+   "label": "FDA label: Isoniazid",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0013c0c8-513a-48f3-a918-5bc1750c96a7",
+   "kind": "label"
+  },
+  "S58": {
+   "label": "FDA label: Prednisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0016c77a-64fa-45a1-8721-4fd3a826a885",
+   "kind": "label"
+  },
+  "S59": {
+   "label": "FDA label: Medrol",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+   "kind": "label"
+  },
+  "S60": {
+   "label": "FDA label: Pyrazinamide",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00505856-75cc-4f66-947d-0e5e9349fc0e",
+   "kind": "label"
+  },
+  "S61": {
+   "label": "FDA label: Hydrocortisone",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+   "kind": "label"
+  },
+  "S62": {
+   "label": "FDA label: Cycloserine",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0071f9f3-a29b-4ba6-9555-69f672501cbc",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Tuberculosis is a disease you can catch from other people. It is caused by a type of germ called a bacterium. It usually affects the lungs, but it can also affect other parts of the body. At first, the body may keep the germs trapped in small clumps of tissue. This is called latent TB infection. Later, the infection can become active. The person may then have symptoms. These can include a cough, fever, sweating at night, and losing weight.",
+  "evidence": [
+   {
+    "src": "S11",
+    "quote": "Tuberculosis (TB) is an airborne infectious disease caused by organisms of the Mycobacterium tuberculosis complex. Although primarily a pulmonary pathogen, M. tuberculosis can cause disease in almost any part of the body."
+   },
+   {
+    "src": "S11",
+    "quote": "Infection with M. tuberculosis can evolve from containment in the host, in which the bacteria are isolated within granulomas (latent TB infection), to a contagious state, in which the patient will show symptoms that can include cough, fever, night sweats and weight loss."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Tuberculosis is a disease that spreads through the air. It is caused by a group of germs called the Mycobacterium tuberculosis complex. It usually affects the lungs, but the germ can also cause illness in almost any other part of the body.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Tuberculosis (TB) is an airborne infectious disease caused by organisms of the Mycobacterium tuberculosis complex. Although primarily a pulmonary pathogen, M. tuberculosis can cause disease in almost any part of the body."
+    }
+   ]
+  },
+  {
+   "text": "About 5 to 10 percent of infected people go on to develop active disease, most often in the lungs.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "For reasons that are not well understood, ~5–10% of infected individuals will develop active tuberculosis (TB), most often cavitary disease in the lungs."
+    }
+   ]
+  },
+  {
+   "text": "A quick DNA test called Xpert MTB/RIF can find tuberculosis and a type of drug resistance in a sample of untreated sputum. It takes less than 2 hours. A skin test called the tuberculin skin test, and blood tests called interferon-gamma release assays, may also help doctors diagnose a Mycobacterium tuberculosis infection.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "The MTB/RIF test provided sensitive detection of tuberculosis and rifampin resistance directly from untreated sputum in less than 2 hours with minimal hands-on time."
+    },
+    {
+     "src": "S6",
+     "quote": "In brief, TSTs and IGRAs (QFT-G, QFT-GIT, and T-Spot) may be used as aids in diagnosing M. tuberculosis infection."
+    }
+   ]
+  },
+  {
+   "text": "Treatment of drug-susceptible active tuberculosis usually requires a prolonged course of multiple antimicrobials. The standard regimen includes isoniazid, rifampin, and pyrazinamide for two months, followed by isoniazid and rifampin for four months.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Treatment usually requires a prolonged course of multiple antimicrobials, stimulating efforts to develop shorter drug regimens."
+    },
+    {
+     "src": "S60",
+     "quote": "The current recommendation of the CDC for drug-susceptible disease is to use a six-month regimen for initial treatment of active tuberculosis, consisting of isoniazid, rifampin and pyrazinamide given for 2 months, followed by isoniazid and rifampin for 4 months."
+    }
+   ]
+  },
+  {
+   "text": "Drug-resistant forms, including multidrug-resistant and extensively drug-resistant tuberculosis, are a major public health problem.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "MDR and XDR tuberculosis are associated with high morbidity and substantial mortality, are a threat to health-care workers, prohibitively expensive to treat, and are therefore a serious public health problem."
+    }
+   ]
+  },
+  {
+   "text": "The Bacillus Calmette-Guérin (BCG) vaccine is used around the world. It is mainly given to prevent serious, life-threatening tuberculosis in babies and young children. It has not stopped the spread of tuberculosis worldwide. Work is now being done to make newer vaccines that work better.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Although the Bacillus Calmette-Guérin (BCG) vaccine is used worldwide, mainly to prevent life-threatening TB in infants and young children, it has been ineffective in controlling the global TB epidemic. Thus, efforts are underway to develop newer vaccines with improved efficacy."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "Tuberculosis is the top cause of death from an infectious disease in adults around the world. More than 10 million people become newly sick with tuberculosis each year.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Tuberculosis remains the leading cause of death from an infectious disease among adults worldwide, with more than 10 million people becoming newly sick from tuberculosis each year."
+    }
+   ],
+   "value": "Leading cause of death"
+  },
+  {
+   "text": "More than 10 million people become newly sick from tuberculosis each year.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Tuberculosis remains the leading cause of death from an infectious disease among adults worldwide, with more than 10 million people becoming newly sick from tuberculosis each year."
+    }
+   ],
+   "value": ">10 million new cases"
+  },
+  {
+   "text": "About 5 to 10 percent of infected people develop active tuberculosis.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "For reasons that are not well understood, ~5–10% of infected individuals will develop active tuberculosis (TB), most often cavitary disease in the lungs."
+    }
+   ],
+   "value": "5-10% progression"
+  },
+  {
+   "text": "Approximately 1.7 billion people were estimated to have latent tuberculosis infection globally in 2014.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "We estimate that approximately 1.7 billion individuals were latently infected with Mycobacterium tuberculosis (M.tb) globally in 2014, just under a quarter of the global population."
+    }
+   ],
+   "value": "1.7 billion latent infections in 2014"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "The Mycobacterium tuberculosis germ spreads through tiny droplets in the air. These droplets come from a person who has an active infection in their lungs.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Mycobacterium tuberculosis is transmitted by aerosol from an individual with active pulmonary infection."
+    }
+   ]
+  },
+  {
+   "text": "The first cells infected are alveolar macrophages in the lungs.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "The first cells infected are alveolar macrophages."
+    }
+   ]
+  },
+  {
+   "text": "A type of immune cell called a dendritic cell travels to a nearby lymph node. There, it helps prepare T cells that are specific to the germ.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Dendritic cells travel to the draining lymph node, where antigen-specific T cells are primed."
+    }
+   ]
+  },
+  {
+   "text": "If the body’s adaptive immune system works well, most people who are infected develop a latent infection. This is a range of outcomes. It goes from the germ being completely cleared to a mild, hidden illness.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "With an effective adaptive immune response, most infected individuals develop latent infection, a spectrum of outcomes ranging from sterilized infection to subclinical disease."
+    }
+   ]
+  },
+  {
+   "text": "For reasons that are not well understood, about 5 to 10 percent of infected individuals will develop active tuberculosis, most often cavitary disease in the lungs.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "For reasons that are not well understood, ~5–10% of infected individuals will develop active tuberculosis (TB), most often cavitary disease in the lungs."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "In literature from before drug treatment existed, if a child was first infected before the age of 2, the infection frequently became a serious illness within the first 12 months, often without major symptoms beforehand.",
+   "evidence": [
+    {
+     "src": "S26",
+     "quote": "Primary infection before 2 years of age frequently progressed to serious disease within the first 12 months without significant prior symptoms."
+    }
+   ],
+   "age": "Before 2 years",
+   "title": "Infants and young children"
+  },
+  {
+   "text": "In literature from before drug treatment existed, if a child was first infected between the ages of 2 and 10, the infection rarely became a serious illness. When it did, there were usually clear clinical symptoms.",
+   "evidence": [
+    {
+     "src": "S26",
+     "quote": "Primary infection between 2 and 10 years of age rarely progressed to serious disease, and such progression was associated with significant clinical symptoms."
+    }
+   ],
+   "age": "2 to 10 years",
+   "title": "School-age children"
+  },
+  {
+   "text": "In literature from before drug treatment existed, if a person was first infected after the age of 10, the infection frequently became an adult-type illness.",
+   "evidence": [
+    {
+     "src": "S26",
+     "quote": "Primary infection after 10 years of age frequently progressed to adult-type disease."
+    }
+   ],
+   "age": "After 10 years",
+   "title": "Older children and adolescents"
+  }
+ ],
+ "body": [
+  {
+   "text": "The lungs are the most common site of tuberculosis, with cavitary disease being the most frequent form of active disease.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "For reasons that are not well understood, ~5–10% of infected individuals will develop active tuberculosis (TB), most often cavitary disease in the lungs."
+    }
+   ],
+   "part": "Lungs",
+   "name": "Pulmonary tuberculosis"
+  },
+  {
+   "text": "Mycobacterium tuberculosis can cause disease in almost any part of the body, including extrapulmonary sites such as the central nervous system and pericardium.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Although primarily a pulmonary pathogen, M. tuberculosis can cause disease in almost any part of the body."
+    },
+    {
+     "src": "S4",
+     "quote": "Specific recommendations on the use of case management strategies (including directly observed therapy), regimen and dosing selection in adults and children (daily vs intermittent), treatment of tuberculosis in the presence of HIV infection (duration of tuberculosis treatment and timing of initiation of antiretroviral therapy), as well as treatment of extrapulmonary disease (central nervous system, pericardial among other sites) are provided."
+    }
+   ],
+   "part": "Other organs",
+   "name": "Extrapulmonary tuberculosis"
+  }
+ ],
+ "checks": [
+  {
+   "text": "The tuberculin skin test and interferon-gamma release assays may be used as aids in diagnosing M. tuberculosis infection.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In brief, TSTs and IGRAs (QFT-G, QFT-GIT, and T-Spot) may be used as aids in diagnosing M. tuberculosis infection."
+    }
+   ],
+   "organ": "",
+   "test": "Tuberculin skin test or interferon-gamma release assay",
+   "who": "",
+   "start": "",
+   "repeat": ""
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "A quick DNA test called Xpert MTB/RIF can find tuberculosis and a type of drug resistance in a sample of untreated sputum. It takes less than 2 hours.",
+   "evidence": [
+    {
+     "src": "S20",
+     "quote": "The MTB/RIF test provided sensitive detection of tuberculosis and rifampin resistance directly from untreated sputum in less than 2 hours with minimal hands-on time."
+    }
+   ]
+  },
+  {
+   "text": "For latent tuberculosis infection, the tuberculin skin test and interferon-gamma release assays are used as aids in diagnosis.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In brief, TSTs and IGRAs (QFT-G, QFT-GIT, and T-Spot) may be used as aids in diagnosing M. tuberculosis infection."
+    }
+   ]
+  },
+  {
+   "text": "A review of tests for latent tuberculosis infection found that no test distinguishes active tuberculosis from latent tuberculosis infection.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "No test distinguishes active TB from latent TB."
+    }
+   ]
+  },
+  {
+   "text": "A large list of known genetic changes allows doctors to use whole-genome sequencing in the clinic. This can be used to predict if a germ is resistant to a drug, if it is sensitive to a drug, or to find drug patterns that cannot yet be predicted from the genes.",
+   "evidence": [
+    {
+     "src": "S32",
+     "quote": "A broad catalogue of genetic mutations enable data from whole-genome sequencing to be used clinically to predict drug resistance, drug susceptibility, or to identify drug phenotypes that cannot yet be genetically predicted."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "A review of tests for latent tuberculosis infection found that no test distinguishes active tuberculosis from latent tuberculosis infection.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "No test distinguishes active TB from latent TB."
+    }
+   ],
+   "name": "Latent tuberculosis infection"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Isoniazid is recommended for all forms of tuberculosis in which organisms are susceptible.",
+   "evidence": [
+    {
+     "src": "S57",
+     "quote": "Isoniazid is recommended for all forms of tuberculos in which organisms are susceptible."
+    }
+   ],
+   "name": "Isoniazid",
+   "use": "Treatment of tuberculosis in which organisms are susceptible",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Pyrazinamide is a medicine used to treat active TB in adults and children. It is given at the start of treatment, along with other TB drugs.",
+   "evidence": [
+    {
+     "src": "S60",
+     "quote": "Pyrazinamide is indicated for the initial treatment of active tuberculosis in adults and children when combined with other antituberculous agents."
+    }
+   ],
+   "name": "Pyrazinamide",
+   "use": "Initial treatment of active tuberculosis",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Cycloserine is used to treat active TB in the lungs or other parts of the body, including the kidneys. It is used when the TB germs are sensitive to it, and when the main TB drugs (streptomycin, isoniazid, rifampin, and ethambutol) have not worked well enough.",
+   "evidence": [
+    {
+     "src": "S62",
+     "quote": "Cycloserine is indicated in the treatment of active pulmonary and extrapulmonary tuberculosis (including renal disease) when the causative organisms are susceptible to this drug and when treatment with the primary medications (streptomycin, isoniazid, rifampin, and ethambutol) has proved inadequate."
+    }
+   ],
+   "name": "Cycloserine",
+   "use": "Treatment of active pulmonary and extrapulmonary tuberculosis when treatment with primary medications has proved inadequate",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Linezolid is associated with reduced mortality and improved treatment success in patients with multidrug-resistant tuberculosis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Compared with failure or relapse, treatment success was positively associated with the use of linezolid (adjusted risk difference 0·15, 95% CI 0·11 to 0·18), levofloxacin (0·15, 0·13 to 0·18), carbapenems (0·14, 0·06 to 0·21), moxifloxacin (0·11, 0·08 to 0·14), bedaquiline (0·10, 0·05 to 0·14), and clofazimine (0·06, 0·01 to 0·10)."
+    },
+    {
+     "src": "S14",
+     "quote": "There was a significant association between reduced mortality and use of linezolid (-0·20, -0·23 to -0·16), levofloxacin (-0·06, -0·09 to -0·04), moxifloxacin (-0·07, -0·10 to -0·04), or bedaquiline (-0·14, -0·19 to -0·10)."
+    },
+    {
+     "src": "S22",
+     "quote": "The expected linezolid toxic effects of peripheral neuropathy (occurring in 81% of patients) and myelosuppression (48%), although common, were manageable, often leading to dose reductions or interruptions in treatment with linezolid."
+    }
+   ],
+   "name": "Linezolid",
+   "use": "Treatment of multidrug-resistant tuberculosis",
+   "watch": "Peripheral neuropathy and myelosuppression",
+   "standing": "In use"
+  },
+  {
+   "text": "A combination of three drugs, bedaquiline, pretomanid, and linezolid, led to a good outcome 6 months after treatment ended in a high percentage of people with highly drug-resistant TB. Some harmful side effects were seen.",
+   "evidence": [
+    {
+     "src": "S22",
+     "quote": "The combination of bedaquiline, pretomanid, and linezolid led to a favorable outcome at 6 months after the end of therapy in a high percentage of patients with highly drug-resistant forms of tuberculosis; some associated toxic effects were observed."
+    }
+   ],
+   "name": "BPaL regimen",
+   "use": "Treatment of extensively drug-resistant tuberculosis",
+   "watch": "Some associated toxic effects were observed",
+   "standing": "In use"
+  },
+  {
+   "text": "Taking rifapentine and isoniazid together for 3 months was as good as taking isoniazid alone for 9 months at preventing TB. More people finished the 3-month course.",
+   "evidence": [
+    {
+     "src": "S24",
+     "quote": "The use of rifapentine plus isoniazid for 3 months was as effective as 9 months of isoniazid alone in preventing tuberculosis and had a higher treatment-completion rate."
+    },
+    {
+     "src": "S24",
+     "quote": "Long-term safety monitoring will be important."
+    }
+   ],
+   "name": "Rifapentine plus isoniazid",
+   "use": "Prevention of tuberculosis in latent infection",
+   "watch": "Long-term safety monitoring will be important",
+   "standing": "In use"
+  },
+  {
+   "text": "The BCG vaccine is used around the world. It is mainly given to prevent serious TB in babies and young children. However, it has not stopped the spread of TB worldwide.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "Although the Bacillus Calmette-Guérin (BCG) vaccine is used worldwide, mainly to prevent life-threatening TB in infants and young children, it has been ineffective in controlling the global TB epidemic."
+    }
+   ],
+   "name": "BCG vaccine",
+   "use": "Prevention of life-threatening TB in infants and young children",
+   "watch": "It has been ineffective in controlling the global TB epidemic",
+   "standing": "In use"
+  },
+  {
+   "text": "MVA85A was well tolerated and induced modest cell-mediated immune responses, but it did not show efficacy against tuberculosis or M tuberculosis infection in infants.",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "MVA85A was well tolerated and induced modest cell-mediated immune responses. Reasons for the absence of MVA85A efficacy against tuberculosis or M tuberculosis infection in infants need exploration."
+    }
+   ],
+   "name": "MVA85A vaccine",
+   "use": "Prevention of tuberculosis in infants",
+   "watch": "No efficacy against tuberculosis or M tuberculosis infection in infants",
+   "standing": "In trials"
+  },
+  {
+   "text": "In adults already infected with TB germs, the M72/AS01 E vaccine caused an immune response. It also protected against the infection becoming active lung TB for at least 3 years.",
+   "evidence": [
+    {
+     "src": "S30",
+     "quote": "Among adults infected with M. tuberculosis, vaccination with M72/AS01 E elicited an immune response and provided protection against progression to pulmonary tuberculosis disease for at least 3 years."
+    }
+   ],
+   "name": "M72/AS01 E vaccine",
+   "use": "Prevention of progression to pulmonary tuberculosis in infected adults",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "The H4:IC31 vaccine and a second BCG vaccine did not stop people’s TB blood tests from first turning positive. However, the second BCG vaccine reduced the number of people whose tests stayed positive. The H4:IC31 vaccine also reduced this, but the result was not statistically certain.",
+   "evidence": [
+    {
+     "src": "S27",
+     "quote": "Neither the H4:IC31 vaccine nor the BCG vaccine prevented initial QFT conversion, with efficacy point estimates of 9.4% (P=0.63) and 20.1% (P=0.29), respectively. However, the BCG vaccine reduced the rate of sustained QFT conversion, with an efficacy of 45.4% (P=0.03); the efficacy of the H4:IC31 vaccine was 30.5% (P=0.16)."
+    }
+   ],
+   "name": "H4:IC31 vaccine",
+   "use": "Prevention of M. tuberculosis infection",
+   "watch": "No prevention of initial QFT conversion",
+   "standing": "In trials"
+  },
+  {
+   "text": "Prednisone, Medrol (methylprednisolone) and hydrocortisone are steroid medicines. Their labels say they can be used, together with the usual anti-tuberculosis medicines, for fulminating or disseminated pulmonary tuberculosis, and for tuberculous meningitis with subarachnoid block or impending block.",
+   "evidence": [
+    {
+     "src": "S58",
+     "quote": "fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy"
+    },
+    {
+     "src": "S58",
+     "quote": "Tuberculous meningitis with subarachnoid block or impending block when used concurrently with appropriate antituberculous chemotherapy"
+    },
+    {
+     "src": "S59",
+     "quote": "Fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy"
+    },
+    {
+     "src": "S59",
+     "quote": "Tuberculous meningitis with subarachnoid block or impending block when used concurrently with appropriate antituberculous chemotherapy."
+    },
+    {
+     "src": "S61",
+     "quote": "Fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculosis chemotherapy"
+    },
+    {
+     "src": "S61",
+     "quote": "tuberculous meningitis with subarachnoid block or impending block when used concurrently with appropriate antituberculous chemotherapy"
+    }
+   ],
+   "name": "Prednisone, Medrol (methylprednisolone) and hydrocortisone",
+   "use": "Serious forms of tuberculosis, used with anti-tuberculosis medicines",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Rifampin (also called rifampicin) is a core medicine for active tuberculosis. It is used in the standard six-month regimen for drug-susceptible active disease, together with isoniazid and pyrazinamide for the first two months and then with isoniazid for the last four months. High-dose rifampin is being studied to shorten treatment of drug-susceptible pulmonary disease.",
+   "evidence": [
+    {
+     "src": "S60",
+     "quote": "The current recommendation of the CDC for drug-susceptible disease is to use a six-month regimen for initial treatment of active tuberculosis, consisting of isoniazid, rifampin and pyrazinamide given for 2 months, followed by isoniazid and rifampin for 4 months."
+    },
+    {
+     "src": "S41",
+     "quote": "The purpose of this study is to investigate the effectiveness and safety of the regimen including high dose rifampicin for individualized duration (3 months after Culture Conversion) for the treatment of drug-sensitive pulmonary tuberculosis."
+    }
+   ],
+   "name": "Rifampin",
+   "use": "Active tuberculosis (drug-susceptible)",
+   "watch": "The sources do not give a main risk or limit for rifampin itself.",
+   "standing": "Approved"
+  },
+  {
+   "text": "Ethambutol is one of the primary medicines used in the treatment of active tuberculosis. It is listed among the primary medications that cycloserine is used to replace when they have proved inadequate, and it appears in the control regimen of a trial testing shorter treatment of drug-susceptible pulmonary disease, and in the long-course regimen of a trial for mild spinal tuberculosis.",
+   "evidence": [
+    {
+     "src": "S62",
+     "quote": "Cycloserine is indicated in the treatment of active pulmonary and extrapulmonary tuberculosis (including renal disease) when the causative organisms are susceptible to this drug and when treatment with the primary medications (streptomycin, isoniazid, rifampin, and ethambutol) has proved inadequate."
+    },
+    {
+     "src": "S31",
+     "quote": "One group of patients received isoniazid, rifampin, pyrazinamide, and ethambutol for 8 weeks, followed by 18 weeks of isoniazid and rifampin (control group)."
+    },
+    {
+     "src": "S40",
+     "quote": "To evaluate the non-inferiority in efficacy between the rifapentine- and moxifloxacin-containing short-course regimens (with rifampicin replaced by rifapentine and ethambutol replaced by moxifloxacin, while isoniazid and pyrazinamide remaining the same as the empirical regimen) and the empirical long-course regimen, so as to determine whether it is possible to shorten the treatment duration to 26 weeks for patients with mild spinal tuberculosis."
+    }
+   ],
+   "name": "Ethambutol",
+   "use": "Active tuberculosis (drug-susceptible)",
+   "watch": "The sources do not give a main risk or limit for ethambutol itself.",
+   "standing": "Approved"
+  },
+  {
+   "text": "Levofloxacin and moxifloxacin are fluoroquinolone antibiotics used in tuberculosis. Moxifloxacin-containing regimens have been tested to shorten treatment of drug-susceptible pulmonary disease, but in a large trial noninferiority to the standard regimen was not shown, so shortening to four months was not effective in that setting. Levofloxacin was associated with better treatment success and lower mortality in a large analysis of people with multidrug-resistant tuberculosis. Moxifloxacin is also part of the BPaL(M) regimen being tested for multidrug- and rifampin-resistant disease, and of short-course regimens for mild spinal tuberculosis.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Compared with failure or relapse, treatment success was positively associated with the use of linezolid (adjusted risk difference 0·15, 95% CI 0·11 to 0·18), levofloxacin (0·15, 0·13 to 0·18), carbapenems (0·14, 0·06 to 0·21), moxifloxacin (0·11, 0·08 to 0·14), bedaquiline (0·10, 0·05 to 0·14), and clofazimine (0·06, 0·01 to 0·10)."
+    },
+    {
+     "src": "S14",
+     "quote": "There was a significant association between reduced mortality and use of linezolid (-0·20, -0·23 to -0·16), levofloxacin (-0·06, -0·09 to -0·04), moxifloxacin (-0·07, -0·10 to -0·04), or bedaquiline (-0·14, -0·19 to -0·10)."
+    },
+    {
+     "src": "S31",
+     "quote": "In the second group, we replaced ethambutol with moxifloxacin for 17 weeks, followed by 9 weeks of placebo (isoniazid group), and in the third group, we replaced isoniazid with moxifloxacin for 17 weeks, followed by 9 weeks of placebo (ethambutol group)."
+    },
+    {
+     "src": "S31",
+     "quote": "noninferiority for these regimens was not shown, which indicates that shortening treatment to 4 months was not effective in this setting."
+    },
+    {
+     "src": "S39",
+     "quote": "The objective of this study is to analyze the efficacy of a new regimen using Bedaquiline, Pretomanid, Linezolid, and Moxifloxacin for 24 weeks or Bedaquiline, Pretomanid, Linezolid for 26 weeks for the treatment of MDR/RR-TB through the clinical trial."
+    },
+    {
+     "src": "S40",
+     "quote": "To evaluate the non-inferiority in efficacy between the rifapentine- and moxifloxacin-containing short-course regimens (with rifampicin replaced by rifapentine and ethambutol replaced by moxifloxacin, while isoniazid and pyrazinamide remaining the same as the empirical regimen) and the empirical long-course regimen, so as to determine whether it is possible to shorten the treatment duration to 26 weeks for patients with mild spinal tuberculosis."
+    }
+   ],
+   "name": "Levofloxacin or moxifloxacin",
+   "use": "Multidrug-resistant tuberculosis and trials to shorten treatment of drug-susceptible disease",
+   "watch": "In one large trial, moxifloxacin-containing regimens that shortened treatment to four months did not show noninferiority to the standard regimen.",
+   "standing": "In use"
+  },
+  {
+   "text": "Delamanid is a medicine for multidrug-resistant tuberculosis. In a trial, adding it to a background regimen increased the proportion of people whose sputum cultures turned negative at two months. It is also part of the all-oral regimen being tested for rifampin-resistant pulmonary tuberculosis in a Chinese cohort.",
+   "evidence": [
+    {
+     "src": "S29",
+     "quote": "Delamanid (OPC-67683), a nitro-dihydro-imidazooxazole derivative, is a new antituberculosis medication that inhibits mycolic acid synthesis and has shown potent in vitro and in vivo activity against drug-resistant strains of Mycobacterium tuberculosis."
+    },
+    {
+     "src": "S29",
+     "quote": "Among patients who received a background drug regimen plus 100 mg of delamanid twice daily, 45.4% had sputum-culture conversion in liquid broth at 2 months, as compared with 29.6% of patients who received a background drug regimen plus placebo (P=0.008)."
+    },
+    {
+     "src": "S29",
+     "quote": "QT prolongation was reported significantly more frequently in the groups that received delamanid."
+    },
+    {
+     "src": "S52",
+     "quote": "The goal of this clinical trial is to evaluate the efficacy and safety of a 6-month all-oral regimen, consisting of Bedaquiline (BDQ, B), Delamanid (DLM, D), Linezolid (LZD, L), Levofloxacin (LFX) or Clofazimine (CFZ, C), or BDLLfxC regimen, to treat rifampin-resistant pulmonary tuberculosis (RR-TB) in Chinese teenagers and adults (aged 12 years or above)."
+    }
+   ],
+   "name": "Delamanid",
+   "use": "Multidrug-resistant tuberculosis and rifampin-resistant tuberculosis",
+   "watch": "In the trial, a longer heart rhythm interval on an electrocardiogram was reported more often in people taking delamanid.",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "Tuberculosis is not inherited.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Not applicable."
+    }
+   ],
+   "q": "Is tuberculosis inherited?"
+  }
+ ],
+ "living": [
+  {
+   "text": "TB can leave many long-term problems. Survivors can experience a transition from an acute illness to living with a complex, long-term condition. This includes lung disease that happens after TB.",
+   "evidence": [
+    {
+     "src": "S46",
+     "quote": "Tuberculosis (TB) can leave numerous sequelae, where survivors experience a transition from an acute illness to living with a multifaceted chronic illness. Post-TB lung disease (PD-PTB) encompasses lung diseases and pathologies that occur after one or more episodes of TB, which can affect the patient's lung health and cause disabling symptoms that strongly affect their long-term health."
+    }
+   ],
+   "title": "Long-term health"
+  },
+  {
+   "text": "A study is looking at pulmonary rehabilitation. The study aims to see if it improves how well people with post-TB lung disease can function and their quality of life.",
+   "evidence": [
+    {
+     "src": "S46",
+     "quote": "Thus, the aim of this study is to evaluate the effect of pulmonary rehabilitation (PR) on functionality and health-related quality of life (HRQoL) of people with PD-PTB and to build a PD-PTB severity scoring system based on the data."
+    }
+   ],
+   "title": "Rehabilitation"
+  },
+  {
+   "text": "An observational study is being done to see how TB infection affects the placenta. It also looks at whether TB can cause pregnancy problems by affecting the placenta.",
+   "evidence": [
+    {
+     "src": "S44",
+     "quote": "The goal of this observational study is to understand how tuberculosis (TB) infection impacts the function and development of the placenta, and whether TB infection can contribute to pregnancy-related disorders through effects on the placenta."
+    }
+   ],
+   "title": "Pregnancy"
+  }
+ ],
+ "differ": [],
+ "ask": [
+  {
+   "when": "Diagnosis",
+   "qs": [
+    "What tests are needed to confirm tuberculosis?",
+    "How can we tell if the infection is latent or active?",
+    "What does a positive test result mean for my child?"
+   ]
+  },
+  {
+   "when": "Treatment",
+   "qs": [
+    "What medications will be used, and for how long?",
+    "What side effects should we watch for?",
+    "How often will we need to come in for check-ups during treatment?"
+   ]
+  },
+  {
+   "when": "Prevention",
+   "qs": [
+    "Who else in the family needs to be tested?",
+    "Is preventive treatment recommended for my child?",
+    "What precautions should we take to prevent spreading the infection?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "For reasons that are not well understood, about 5 to 10 percent of infected individuals will develop active tuberculosis.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "For reasons that are not well understood, ~5–10% of infected individuals will develop active tuberculosis (TB), most often cavitary disease in the lungs."
+    }
+   ]
+  },
+  {
+   "text": "It is not clear if the body’s first line of immune defence can clear the infection in some people.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "Whether the innate immune response clears infection in some individuals is not clear."
+    }
+   ]
+  },
+  {
+   "text": "It is not well understood how TB germs behave while they are dormant in the body.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "In the face of this immune pressure, M. tuberculosis is thought to survive in a dormant state, although the physiology of the bacilli during latent infection is not well understood."
+    }
+   ]
+  },
+  {
+   "text": "How the genetic differences between M. tuberculosis strains leads to differences in transmission potential is not yet established.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "How the genetic differences between these strains leads to differences in transmission potential is not yet established."
+    }
+   ]
+  }
+ ]
+}

@@ -22,6 +22,11 @@
    "url": "https://doi.org/10.14740/jh522",
    "kind": "guideline"
   },
+  "S4": {
+   "label": "Kianian 2023: Perioperative Management of a Patient with Hemophilia C and Allergy to Fresh Frozen Plasma",
+   "url": "https://doi.org/10.1155/2023/8973346",
+   "kind": "guideline"
+  },
   "S5": {
    "label": "Kamel 2024: Diagnosis and management of factor XI alloinhibitors in patients with congenital factor XI deficiency-A large single-centre experience",
    "url": "https://doi.org/10.1111/hae.15081",
@@ -102,7 +107,7 @@
    ]
   },
   {
-   "text": "Management is individualized based on the patient's bleeding history and the nature of the procedure. For major surgeries, especially in patients with severe deficiency or a history of significant bleeding, factor XI levels are monitored and replenished using factor XI concentrates or fresh frozen plasma (FFP). FFP is the primary modality for replacing factor XI. Therapeutic plasma exchange (TPE) is an alternative for patients at risk of volume overload from FFP. Topical anti-fibrinolytics like tranexamic acid can also be used to avoid systemic side effects.",
+   "text": "Management is individualized based on the patient's bleeding history and the nature of the procedure. For major procedures in people with severe factor XI deficiency or a significant bleeding history, factor XI activity is monitored in the perioperative period and replenished using factor XI concentrates or fresh frozen plasma (FFP). FFP is the primary modality for replacing factor XI. Therapeutic plasma exchange (TPE) can be considered if there is concern for volume overload from simple infusion. Topical anti-fibrinolytics such as tranexamic acid can also be used and avoid systemic side effects such as thromboembolism.",
    "evidence": [
     {
      "src": "S2",
@@ -127,7 +132,7 @@
    ]
   },
   {
-   "text": "In women, factor XI deficiency can lead to menorrhagia (heavy menstrual bleeding) and an increased risk of postpartum hemorrhage. Management during pregnancy and delivery requires a multidisciplinary approach, with treatment individualized based on the patient's bleeding phenotype. Recombinant factor VIIa has also been used successfully in some cases. There is no demonstrated risk of abortions associated with the condition.",
+   "text": "In women, factor XI deficiency can lead to menorrhagia (heavy menstrual bleeding) and an increased risk of postpartum hemorrhage. Management during pregnancy and delivery requires a multidisciplinary approach, with treatment individualized based on the patient's bleeding phenotype. Recombinant factor VII has also been successfully used in some cases. There is no demonstrated risk of abortions associated with the condition.",
    "evidence": [
     {
      "src": "S2",
@@ -202,7 +207,7 @@
  "urgent": [],
  "how": [
   {
-   "text": "A mutation in the F11 gene on chromosome 4 leads to low or absent levels of factor XI in the blood.",
+   "text": "A mutation in the F11 gene on chromosome 4 is the cause of the disorder.",
    "evidence": [
     {
      "src": "S2",
@@ -262,7 +267,63 @@
   }
  ],
  "alike": [],
- "treatments": [],
+ "treatments": [
+  {
+   "text": "Tranexamic acid is an antifibrinolytic medicine. Topical preparations can be used and avoid systemic side effects such as thromboembolism. Some experts have recommended using it, though caution has been advised due to risk for thrombosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Topical preparations of anti-fibrinolytics such as ε-amino caproic acid or tranexamic acid can also be used and avoids the systemic side effects such as thromboembolism"
+    },
+    {
+     "src": "S2",
+     "quote": "While some experts have recommended using tranexamic acid, caution has been advised due to risk for thrombosis"
+    }
+   ],
+   "name": "Tranexamic acid",
+   "use": "Bleeding control",
+   "watch": "Risk of thrombosis",
+   "standing": "In use"
+  },
+  {
+   "text": "Fresh frozen plasma is the primary modality for replacing factor XI, though large volume may be required that could lead to volume overload-related complications. It can sometimes result in allergic reactions.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Therefore FFP is the primary modality for replacing factor XI"
+    },
+    {
+     "src": "S2",
+     "quote": "large volume of FFP may be required that could lead to volume overload-related complications"
+    },
+    {
+     "src": "S4",
+     "quote": "Normalization of fXI levels in patients with hemophilia C can be achieved with fresh frozen plasma (FFP), which sometimes results in allergic reactions."
+    }
+   ],
+   "name": "Fresh frozen plasma",
+   "use": "Replacing factor XI",
+   "watch": "Volume overload and allergic reactions",
+   "standing": "In use"
+  },
+  {
+   "text": "Two plasma-derived factor XI concentrates, Hemoleven and factor XI concentrate, have worked well. They are not widely used because they are not available in many parts of the world, including the USA. They can be used to replace factor XI before, during, or after surgery.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Two plasma-derived factor XI concentrates namely Hemoleven (a high purity product from LFB Biomedicaments, Les Ulis, France) and factor XI concentrate (a partially purified product from Bioproducts Laboratory, Elstree, UK) have shown efficacy, but have yet to be widely used due to unavailability in many parts of the world including USA."
+    },
+    {
+     "src": "S2",
+     "quote": "monitoring of factor XI activity in the perioperative period with replenishment using factor XI concentrates or FFP is recommended"
+    }
+   ],
+   "name": "Factor XI concentrate",
+   "use": "Replenishing factor XI in the perioperative period",
+   "watch": "Unavailability in many parts of the world",
+   "standing": "In use"
+  }
+ ],
  "family": [
   {
    "text": "The prevalence is much higher in the Ashkenazi Jewish population, where it is mainly caused by two specific variants. This is partly due to consanguinity (marriage between close relatives) in some communities.",
@@ -281,7 +342,7 @@
  ],
  "living": [
   {
-   "text": "Bleeding into the joints is rare but can happen with repetitive trauma, such as from playing sports. This is a consideration for physical activity.",
+   "text": "Bleeding into the joints is less common in factor XI deficiency. It can happen after repeated injury, for example in people who play sports.",
    "evidence": [
     {
      "src": "S2",

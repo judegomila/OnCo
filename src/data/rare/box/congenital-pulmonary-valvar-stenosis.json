@@ -203,7 +203,7 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "Doppler echocardiography is used to accurately assess the severity of pulmonary valvar stenosis by measuring the velocity of the jet stream through the pulmonary valve.",
+   "text": "A Doppler ultrasound of the heart can show how tight the pulmonary valve is. It does this by measuring how fast blood flows through the valve.",
    "evidence": [
     {
      "src": "S3",
@@ -224,7 +224,7 @@
  "alike": [],
  "treatments": [
   {
-   "text": "Valvotomy or valvuloplasty is recommended for patients with pressure gradients of 50 mm Hg or higher. Only 4% of operated patients required a second operation.",
+   "text": "Valvotomy or valvuloplasty is recommended for patients with pressure gradients of 50 mm Hg or higher. In this study, only 4% of operated patients required a second operation.",
    "evidence": [
     {
      "src": "S4",
@@ -236,8 +236,8 @@
     }
    ],
    "name": "Valvotomy or valvuloplasty",
-   "use": "To relieve severe narrowing of the pulmonary valve",
-   "watch": "Only 4% of operated patients required a second operation",
+   "use": "For patients with pressure gradients of 50 mm Hg or higher",
+   "watch": "In this study, only 4% of operated patients required a second operation",
    "standing": "In use"
   },
   {
@@ -282,7 +282,7 @@
    "title": "Pregnancy"
   },
   {
-   "text": "The vast majority of patients are asymptomatic, and final clinical status was excellent or good in 83% of patients in a long-term study.",
+   "text": "In a long-term follow-up study of a specific cohort, the vast majority of patients were asymptomatic, and final clinical status was excellent or good in 83%.",
    "evidence": [
     {
      "src": "S4",
@@ -334,7 +334,7 @@
    ]
   },
   {
-   "text": "Information on the outcome of pregnancy in patients with pulmonary valvar stenosis is scarce, mostly limited to cardiac complications observed during pregnancy.",
+   "text": "There is little information about how pregnancy goes for people with a tight pulmonary valve. Most reports only mention heart problems that happen during pregnancy.",
    "evidence": [
     {
      "src": "S2",

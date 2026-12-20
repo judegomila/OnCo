@@ -1,0 +1,1213 @@
+{
+ "orpha": "881",
+ "slug": "turner-syndrome",
+ "name": "Turner syndrome",
+ "synonyms": [
+  "45,X syndrome",
+  "45,X/46,XX syndrome"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:881",
+   "url": "https://www.orpha.net/en/disease/detail/881",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Gravholt 2017: Clinical practice guidelines for the care of girls and women with Turner syndrome: proceedings from the 2016 Cincinnati International Turner Syndrome Meeting",
+   "url": "https://doi.org/10.1530/eje-17-0430",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Gravholt 2019: Turner syndrome: mechanisms and management",
+   "url": "https://doi.org/10.1038/s41574-019-0224-4",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Gravholt 2024: Clinical practice guidelines for the care of girls and women with Turner syndrome",
+   "url": "https://doi.org/10.1093/ejendo/lvae050",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Oktay 2016: Fertility Preservation in Women with Turner Syndrome: A Comprehensive Review and Practical Guidelines",
+   "url": "https://doi.org/10.1016/j.jpag.2015.10.011",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Silberbach 2018: Cardiovascular Health in Turner Syndrome: A Scientific Statement From the American Heart Association",
+   "url": "https://doi.org/10.1161/hcg.0000000000000048",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Klein 2018: Estrogen Replacement in Turner Syndrome: Literature Review and Practical Considerations",
+   "url": "https://doi.org/10.1210/jc.2017-02183",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Álvarez-Nava 2018: Epigenetics in Turner syndrome",
+   "url": "https://doi.org/10.1186/s13148-018-0477-0",
+   "kind": "review"
+  },
+  "S23": {
+   "label": "Gravholt 2000: Occurrence of gonadoblastoma in females with Turner syndrome and Y chromosome material: a population study",
+   "url": "https://doi.org/10.1210/jcem.85.9.6800",
+   "kind": "study"
+  },
+  "S35": {
+   "label": "NCT07614152: The Efficacy and Safety of Inpegsomatropin Injection in Children With Turner Syndrome (TS) and Short Stature",
+   "url": "https://clinicaltrials.gov/study/NCT07614152",
+   "kind": "trial"
+  },
+  "S40": {
+   "label": "NCT07784582: Pre-pubertal Low Dose Transdermal Estradiol in Turner Syndrome",
+   "url": "https://clinicaltrials.gov/study/NCT07784582",
+   "kind": "trial"
+  },
+  "S43": {
+   "label": "NCT05330325: A Research Study to Compare Somapacitan Once a Week With Norditropin® Once a Day in Children Who Need Help to Grow",
+   "url": "https://clinicaltrials.gov/study/NCT05330325",
+   "kind": "trial"
+  },
+  "S48": {
+   "label": "FDA label: Norditropin",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1058e17c-9261-459c-a3e6-fae38d196c14",
+   "kind": "label"
+  },
+  "S49": {
+   "label": "FDA label: Nutropin",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=139d2038-e6a9-4ab1-ab00-aa7d8aa8df5f",
+   "kind": "label"
+  },
+  "S50": {
+   "label": "FDA label: SOGROYA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eadd03b4-adc3-4b88-8a24-9d205c5b85aa",
+   "kind": "label"
+  }
+ },
+ "tldr": {
+  "text": "Turner syndrome is a genetic condition in which a girl or woman has only one X chromosome, or a missing part of it. It can involve multiple organs through all stages of life, so care is shared by several specialists.",
+  "evidence": [
+   {
+    "src": "S4",
+    "quote": "Turner syndrome is a rare condition in women that is associated with either complete or partial loss of one X chromosome, often in mosaic karyotypes."
+   },
+   {
+    "src": "S2",
+    "quote": "Turner syndrome affects 25-50 per 100,000 females and can involve multiple organs through all stages of life, necessitating multidisciplinary approach to care."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Turner syndrome is a sex chromosome disorder. A girl or woman has one normal X chromosome. The second sex chromosome is missing or partly missing. It is the most common sex chromosome problem in women. It happens in about 1 in 2500 live births. The guideline says to think about this diagnosis in people who look female. They must have one X chromosome and a missing or partly missing second sex chromosome. They must also have one or more typical signs of the condition.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 1.1 We recommend considering a diagnosis of Turner syndrome (TS) in individuals with female phenotype with a karyotype containing one X chromosome and complete or partial absence of the second sex chromosome, associated with one or more typical clinical manifestations of TS (⨁⨁⨁⨁)."
+    },
+    {
+     "src": "S6",
+     "quote": "Turner syndrome (TS) affects 25-50 per 100 000 female individuals and can involve multiple organ systems through all stages of life, necessitating a multidisciplinary approach to care."
+    },
+    {
+     "src": "S7",
+     "quote": "Turner syndrome is the most common sex chromosome abnormality in women, occurring in approximately 1 in 2500 live births."
+    }
+   ]
+  },
+  {
+   "text": "The guideline recommends care from specialists with expertise in genetics, cardiology, endocrinology, reproductive medicine, audiology or otolaryngology, ophthalmology, neurodevelopment and mental health, with additional subspecialists as needed. It also recommends that girls and women with Turner syndrome attend specialist interdisciplinary or multidisciplinary clinics when available, in addition to their primary care provider.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.44 We recommend all individuals with TS receive care from specialists with expertise in genetics (and/or genetic counseling), cardiology, endocrinology, reproductive medicine, audiology/otolaryngology, ophthalmology, neurodevelopment and mental health. Additional subspecialists should be involved as needed, such as dermatology, gastroenterology, nephrology, orthopedics, podiatry, nutrition, and speech/occupational/physical therapy (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.45, We recommend that girls and women with TS attend specialist interdisciplinary or multidisciplinary clinics, when available, for health surveillance in addition to their primary care provider (⨁⨁○○)."
+    }
+   ]
+  },
+  {
+   "text": "Most people with Turner syndrome are short. Growth hormone has been used to treat this. Oxandrolone may be added. Oxandrolone is a type of male hormone that does not turn into oestrogen. The main aim is to help them reach a taller adult height. The guideline says to start growth hormone early. Growth problems start before birth. They are fast in the first years of life. Early treatment can stop more height potential being lost. Treatment may be offered from age 2. This is if there is evidence of growth failure, short stature, or a chance of being short.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Short stature, present in most individuals with TS, has been treated with growth hormone (GH), with or without oxandrolone (a non-aromatizable androgen), with the main outcome objective to increase adult height."
+    },
+    {
+     "src": "S6",
+     "quote": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential. Treatment may be offered from as young as 2 years of age in the following circumstances: evidence of growth failure (rate of growth below normal or declining), short stature, or likelihood of short stature."
+    }
+   ]
+  },
+  {
+   "text": "Most girls with Turner syndrome have low sex hormone levels. Their brain makes more of the hormones that tell the ovaries to work. They need hormone treatment to start puberty. It then keeps their adult body features, peak bone strength, and womb growth going. The guideline says to start low-dose oestrogen between ages 11 and 12. This is if follicle stimulating hormone is high on at least two tests done one after the other. The oestrogen dose should rise slowly. It should reach an adult replacement dose over 2 to 4 years. The guideline says to keep taking oestrogen and progesterone in a cycle until the usual age of menopause. This is about 50 to 55 years old.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most girls with Turner syndrome (TS) have hypergonadotropic hypogonadism and need hormonal replacement for induction of puberty and then for maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth."
+    },
+    {
+     "src": "S6",
+     "quote": "r 3.2 we recommend initiation of low dose estrogen replacement between 11 and 12 years of age, if fsh is elevated on at least two sequential measurements. estrogen dosage should be increased slowly to adult replacement dosage over 2-4 years (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 3.9 We recommend continuing cyclic estrogen and progesterone treatment until the usual age of menopause (approximately 50-55 years old) and then re-evaluate for possible continued lower dose of E2 and progesterone (⨁⨁○○)."
+    }
+   ]
+  },
+  {
+   "text": "Heart and blood vessel disease is a major worry. A two-flap aortic valve is common. Many people have blockages on the left side of the heart. These can be mild or severe. A big widening of the aorta in the chest may get worse. It can lead to a tear and burst in the aorta. The guideline says to do a heart ultrasound through the chest at diagnosis. This is for all children and adults with Turner syndrome. It should be done even if a fetal heart scan or a check after birth was normal. The guideline also says to tell people with Turner syndrome to get checked quickly if they have acute pain or discomfort in the chest, neck, shoulder, back, or side. This is especially true if it is sudden and severe, or if they have a widened aorta or a two-flap aortic valve. These symptoms can match a tear in the aorta.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Bicuspid aortic valve is common, and many have left-sided heart obstructive disease of varying severity, from hypoplastic left-sided heart syndrome to minimal aortic stenosis or coarctation of the aorta. Significant enlargement of the thoracic aorta may progress to catastrophic aortic dissection and rupture."
+    },
+    {
+     "src": "S6",
+     "quote": "r 4.7 we recommend that tte should be performed at the time of diagnosis in all children and adults with ts, even when a fetal echocardiogram or postnatal clinical examination was normal (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.12 We recommend that individuals with TS, especially with aortic dilation or BAV, should be counseled to seek prompt evaluation if they experience acute symptoms consistent with aortic dissection, such as chest, neck, shoulder, back, or flank discomfort, particularly if it is sudden in onset and severe (⨁⨁○○)."
+    }
+   ]
+  },
+  {
+   "text": "The guideline says to talk about the chance of lower fertility. This should be done in a way that fits the child’s age and understanding. Girls and parents should be counselled as soon as possible after diagnosis. This is about options for having a family. These include saving fertility, fostering, adoption, surrogacy, egg or embryo donation, or choosing not to have children. The guideline says to offer a referral to a fertility specialist. This specialist must have specific experience in Turner syndrome care. This should be offered to all people, when it fits their age and understanding. It should happen at diagnosis and then again over time.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 6.1 We recommend developmentally appropriate disclosure of the potential for reduced fertility in individuals with TS. We recommend disclosing that the probability to conceive is primarily associated with the presence of a 46,XX cell line and spontaneous menarche, and that there is increased risk of maternal and fetal complications in pregnancy compared to the general population (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 6.2 We recommend counselling of TS girls and parents, as early as possible after diagnosis, by the primary care provider, pediatric endocrinologist, or gynecologist, as appropriate, regarding family building options such as fertility preservation, foster care, adoption, surrogacy, egg or embryo donation or the choice to remain childless (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 6.3 We recommend offering a referral to a fertility specialist with specific expertise in TS care to all individuals with TS (or their parents/guardians), when developmentally appropriate, at the time of diagnosis and intermittently over time (⨁⨁○○)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Turner syndrome (TS) affects 25-50 per 100 000 female individuals and can involve multiple organ systems through all stages of life, necessitating a multidisciplinary approach to care."
+    }
+   ],
+   "value": "25-50 per 100,000 females"
+  },
+  {
+   "text": "What it is",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Turner syndrome is a rare condition in women that is associated with either complete or partial loss of one X chromosome, often in mosaic karyotypes."
+    }
+   ],
+   "value": "Sex chromosome disorder"
+  },
+  {
+   "text": "A common feature",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Short stature, present in most individuals with TS, has been treated with growth hormone (GH), with or without oxandrolone (a non-aromatizable androgen), with the main outcome objective to increase adult height."
+    }
+   ],
+   "value": "Short stature"
+  },
+  {
+   "text": "A common feature",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most girls with Turner syndrome (TS) have hypergonadotropic hypogonadism and need hormonal replacement for induction of puberty and then for maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth."
+    }
+   ],
+   "value": "Delayed puberty"
+  }
+ ],
+ "urgent": [
+  {
+   "text": "Sudden, severe chest, neck, shoulder, back, or flank discomfort can be a sign of aortic dissection, a serious tearing of the main artery. The guideline recommends that individuals with Turner syndrome, especially with aortic dilation or bicuspid aortic valve, be counseled to seek prompt evaluation if they experience these symptoms.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 4.12 We recommend that individuals with TS, especially with aortic dilation or BAV, should be counseled to seek prompt evaluation if they experience acute symptoms consistent with aortic dissection, such as chest, neck, shoulder, back, or flank discomfort, particularly if it is sudden in onset and severe (⨁⨁○○)."
+    }
+   ],
+   "sign": "Sudden, severe chest, neck, shoulder, back, or flank discomfort"
+  }
+ ],
+ "how": [
+  {
+   "text": "A girl is born with one normal X chromosome. The second sex chromosome is missing or partly missing.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "TS is a sex chromosome disorder that affects phenotypic female individuals who have one intact X chromosome and complete or partial absence of the second sex chromosome in association with one or more clinical manifestations."
+    }
+   ]
+  },
+  {
+   "text": "Growth problems in Turner syndrome start before birth. They are fast in the first years of life.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential."
+    }
+   ]
+  },
+  {
+   "text": "This can lead to short stature, which is present in most individuals with Turner syndrome.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Short stature, present in most individuals with TS, has been treated with growth hormone (GH), with or without oxandrolone (a non-aromatizable androgen), with the main outcome objective to increase adult height."
+    }
+   ]
+  },
+  {
+   "text": "It can also lead to ovarian insufficiency, meaning the ovaries do not produce enough hormones, which can cause delayed puberty.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most girls with Turner syndrome (TS) have hypergonadotropic hypogonadism and need hormonal replacement for induction of puberty and then for maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth."
+    }
+   ]
+  },
+  {
+   "text": "It can involve multiple organs through all stages of life, which is why a multidisciplinary approach to care is needed.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Turner syndrome affects 25-50 per 100,000 females and can involve multiple organs through all stages of life, necessitating multidisciplinary approach to care."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "Growth problems start before birth. They are fast in the first years of life.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential."
+    }
+   ],
+   "age": "Antenatal",
+   "title": "Before birth"
+  },
+  {
+   "text": "A newborn with Turner syndrome found or suspected before birth should have a heart ultrasound through the chest. This should be done on day 2 to day 3 of life. It should be done sooner if a heart problem is suspected. A full physical check is also needed. This should look closely at hip stability and swelling from lymph fluid. A heart ultrasound and a kidney ultrasound are also needed. Ideally, these should be done before the baby leaves hospital.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "r 4.4 we recommend that a newborn with prenatally diagnosed or suspected ts be examined with transthoracic echocardiography (tte) at day 2 to day 3 of life, sooner if chd is suspected, even if the fetal echocardiogram or postnatal clinical examination was normal (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.2 We recommend a comprehensive physical examination with particular attention to hip stability and lymphedema, echocardiography, and renal ultrasonography be obtained regardless of prenatal imaging results, ideally prior to discharge (⨁⨁○○)."
+    }
+   ],
+   "age": "Newborn",
+   "title": "Newborn"
+  },
+  {
+   "text": "Growth hormone treatment may be offered from age 2. This is if there is evidence of growth failure, short stature, or a chance of being short. A full eye check is recommended between 6 and 12 months of age. If the child is older, it should be done at diagnosis. A check of the ears with an otoscope is recommended every year in childhood. It is also recommended if symptoms appear. This is to find middle ear disease. Screening for coeliac disease is recommended from age 2. It should then be done every 2 to 5 years. Screening for low thyroid hormone is recommended every 1 to 2 years. This starts at age 2. It uses a test for thyroid stimulating hormone.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential. Treatment may be offered from as young as 2 years of age in the following circumstances: evidence of growth failure (rate of growth below normal or declining), short stature, or likelihood of short stature."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.6 We recommend a comprehensive ophthalmologic examination between 6 and 12 months of age, or at the time of diagnosis if older (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.8 We recommend otoscopy evaluation for detection of middle ear disease, including effusion and cholesteatoma, annually in childhood and with symptoms (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.30 We recommend screening for celiac disease by measuring tissue transglutaminase antibodies (TTG IgA with total IgA) in asymptomatic individuals starting at age 2 years, and subsequently every 2-5 years (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.41 We recommend screening for hypothyroidism with measurement of TSH every 1-2 years starting at 2 years of age and continuing through adulthood, and with new symptoms. If TSH is elevated, we suggest testing for anti-thyroid antibodies (⨁⨁○○)."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  },
+  {
+   "text": "Low-dose oestrogen treatment is recommended between ages 11 and 12. This is if follicle stimulating hormone is high on at least two tests done one after the other. Luteinizing hormone, follicle stimulating hormone, and anti-Müllerian hormone should be measured at ages 8 to 9. They should be measured every year until ages 11 to 12. This helps with a timely referral for fertility preservation if needed. A bone density scan using dual energy X-ray absorptiometry is recommended after growth is complete. It should be done before age 21.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "r 3.2 we recommend initiation of low dose estrogen replacement between 11 and 12 years of age, if fsh is elevated on at least two sequential measurements. estrogen dosage should be increased slowly to adult replacement dosage over 2-4 years (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 3.1 We recommend measuring luteinizing hormone (LH), follicle stimulating hormone (FSH) and anti-Müllerian hormone (AMH) at 8-9 years and yearly until 11-12 years to enable timely referral for fertility preservation if appropriate (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.35 We recommend obtaining a dual energy X-ray absorptiometry (DXA) scan after completion of growth but prior to 21 years of age and every 5-10 years throughout adulthood (⨁⨁○○)."
+    }
+   ],
+   "age": "Adolescence",
+   "title": "Adolescence"
+  },
+  {
+   "text": "Cyclic oestrogen and progesterone treatment is recommended until the usual age of menopause. This is about 50 to 55 years old. If there is no serious heart or blood vessel disease, a heart ultrasound through the chest should be done at least every 5 to 10 years in adults. Screening for diabetes is recommended every 1 to 2 years. This uses a test for haemoglobin A1c or fasting blood sugar. It starts at age 10 to 12, or sooner if diabetes symptoms appear.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 3.9 We recommend continuing cyclic estrogen and progesterone treatment until the usual age of menopause (approximately 50-55 years old) and then re-evaluate for possible continued lower dose of E2 and progesterone (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.8 We recommend that in the absence of significant cardiovascular disease (hypoplastic left heart syndrome, Shone's complex, aortic coarctation, bicuspid aortic valve (BAV), aortic dilation, or cardiac shunt) at the initial comprehensive screening, TTE should be performed at age 9-11 years, after growth completion or at transition to adult care, and at least every 5-10 years in adults. (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.24 We recommend screening for diabetes with measurement of hemoglobin A1c or fasting glucose every 1-2 years starting at age 10-12 years or sooner with symptoms of diabetes (⨁⨁○○)."
+    }
+   ],
+   "age": "Adulthood",
+   "title": "Adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "Most people with Turner syndrome are short. Growth problems start before birth. They are fast in the first years of life.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Short stature, present in most individuals with TS, has been treated with growth hormone (GH), with or without oxandrolone (a non-aromatizable androgen), with the main outcome objective to increase adult height."
+    },
+    {
+     "src": "S6",
+     "quote": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential."
+    }
+   ],
+   "part": "Growth",
+   "name": "Growth"
+  },
+  {
+   "text": "Most girls with Turner syndrome have hypergonadotropic hypogonadism, meaning the ovaries do not produce enough hormones. They need hormonal replacement to start puberty and to maintain secondary sex characteristics, peak bone mass, and uterine growth. Primary amenorrhea (not starting periods) and infertility are frequent features.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most girls with Turner syndrome (TS) have hypergonadotropic hypogonadism and need hormonal replacement for induction of puberty and then for maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth."
+    },
+    {
+     "src": "S1",
+     "quote": "Primary amenorrhea: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Female infertility: Very frequent (99-80%)."
+    }
+   ],
+   "part": "Ovaries",
+   "name": "Ovaries"
+  },
+  {
+   "text": "A two-flap aortic valve is common. Many people have blockages on the left side of the heart. These can be mild or severe. A big widening of the aorta in the chest may get worse. It can lead to a tear and burst in the aorta.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Bicuspid aortic valve is common, and many have left-sided heart obstructive disease of varying severity, from hypoplastic left-sided heart syndrome to minimal aortic stenosis or coarctation of the aorta. Significant enlargement of the thoracic aorta may progress to catastrophic aortic dissection and rupture."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  },
+  {
+   "text": "A kidney ultrasound is recommended at diagnosis. This is to find birth defects of the kidney and urinary tract. A horseshoe kidney and a kidney in the wrong place are occasional findings.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.21 We recommend a renal ultrasound at time of diagnosis to identify congenital anomalies of the kidney and urinary tract (⨁⨁⨁⨁)."
+    },
+    {
+     "src": "S1",
+     "quote": "Horseshoe kidney: Occasional (29-5%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Ectopic kidney: Occasional (29-5%)."
+    }
+   ],
+   "part": "Kidneys",
+   "name": "Kidneys"
+  },
+  {
+   "text": "The guideline recommends checking the thyroid from age 2. A blood test for TSH (a hormone that shows if the thyroid is working) should be done every 1 to 2 years, and again if new symptoms appear. This continues into adult life. Hashimoto thyroiditis is often found.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.41 We recommend screening for hypothyroidism with measurement of TSH every 1-2 years starting at 2 years of age and continuing through adulthood, and with new symptoms. If TSH is elevated, we suggest testing for anti-thyroid antibodies (⨁⨁○○)."
+    },
+    {
+     "src": "S1",
+     "quote": "Hashimoto thyroiditis: Frequent (79-30%)."
+    }
+   ],
+   "part": "Thyroid",
+   "name": "Thyroid"
+  },
+  {
+   "text": "We suggest checking the ears each year in childhood, and again if symptoms appear. This is to look for middle ear problems. Newborn hearing tests should be finished. If the result is normal, a hearing test suitable for the child's age should be done every 2 to 3 years in childhood and teenage years. Hearing problems are often found.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.8 We recommend otoscopy evaluation for detection of middle ear disease, including effusion and cholesteatoma, annually in childhood and with symptoms (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.9 We recommend newborn hearing screening be completed, and if this is normal, age-appropriate behavioral audiometric evaluation be conducted every 2-3 years in childhood and adolescence starting as soon as developmentally able (1-2 years of age), every 5 years in adults, and any time decreased hearing is suspected (⨁⨁⨁○)."
+    },
+    {
+     "src": "S1",
+     "quote": "Hearing impairment: Frequent (79-30%)."
+    }
+   ],
+   "part": "Ears and hearing",
+   "name": "Ears and hearing"
+  },
+  {
+   "text": "Low bone density (osteopenia) and very low bone density (osteoporosis) are very common. A bone density scan (DXA) is suggested after growth is finished, but before age 21. It should then be repeated every 5 to 10 years in adult life.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Osteopenia: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Osteoporosis: Very frequent (99-80%)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.35 We recommend obtaining a dual energy X-ray absorptiometry (DXA) scan after completion of growth but prior to 21 years of age and every 5-10 years throughout adulthood (⨁⨁○○)."
+    }
+   ],
+   "part": "Bones",
+   "name": "Bones"
+  }
+ ],
+ "checks": [
+  {
+   "text": "If the first full check finds no serious heart or blood vessel problems, a heart scan (TTE) is suggested at age 9 to 11. It should also be done after growth is finished, or when moving to adult care. In adults, it should be done at least every 5 to 10 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 4.8 We recommend that in the absence of significant cardiovascular disease (hypoplastic left heart syndrome, Shone's complex, aortic coarctation, bicuspid aortic valve (BAV), aortic dilation, or cardiac shunt) at the initial comprehensive screening, TTE should be performed at age 9-11 years, after growth completion or at transition to adult care, and at least every 5-10 years in adults. (⨁⨁○○)."
+    }
+   ],
+   "organ": "Heart",
+   "test": "Transthoracic echocardiography",
+   "who": "Individuals with Turner syndrome without significant cardiovascular disease at initial screening",
+   "start": "At initial comprehensive screening",
+   "repeat": "At age 9-11 years, after growth completion or at transition to adult care, and at least every 5-10 years in adults"
+  },
+  {
+   "text": "Newborn hearing tests should be finished. If the result is normal, a hearing test suitable for the age should be done every 2 to 3 years in childhood and teenage years. In adults, it should be done every 5 years. It should also be done any time a drop in hearing is suspected.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.9 We recommend newborn hearing screening be completed, and if this is normal, age-appropriate behavioral audiometric evaluation be conducted every 2-3 years in childhood and adolescence starting as soon as developmentally able (1-2 years of age), every 5 years in adults, and any time decreased hearing is suspected (⨁⨁⨁○)."
+    }
+   ],
+   "organ": "Ears",
+   "test": "Hearing screening",
+   "who": "All individuals with Turner syndrome",
+   "start": "Newborn",
+   "repeat": "Every 2-3 years in childhood and adolescence, every 5 years in adults, and any time decreased hearing is suspected"
+  },
+  {
+   "text": "We suggest checking the thyroid from age 2. A blood test for TSH (a hormone that shows if the thyroid is working) should be done every 1 to 2 years, and again if new symptoms appear. This continues into adult life.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.41 We recommend screening for hypothyroidism with measurement of TSH every 1-2 years starting at 2 years of age and continuing through adulthood, and with new symptoms. If TSH is elevated, we suggest testing for anti-thyroid antibodies (⨁⨁○○)."
+    }
+   ],
+   "organ": "Thyroid",
+   "test": "TSH measurement",
+   "who": "All individuals with Turner syndrome",
+   "start": "Age 2 years",
+   "repeat": "Every 1-2 years and with new symptoms"
+  },
+  {
+   "text": "For celiac disease, a blood test for tissue transglutaminase antibodies is suggested. This starts at age 2 for people with no symptoms. It should then be repeated every 2 to 5 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.30 We recommend screening for celiac disease by measuring tissue transglutaminase antibodies (TTG IgA with total IgA) in asymptomatic individuals starting at age 2 years, and subsequently every 2-5 years (⨁⨁○○)."
+    }
+   ],
+   "organ": "Gut",
+   "test": "Tissue transglutaminase antibodies",
+   "who": "All individuals with Turner syndrome",
+   "start": "Age 2 years",
+   "repeat": "Every 2-5 years"
+  },
+  {
+   "text": "For diabetes, a blood test for hemoglobin A1c or fasting glucose is suggested. This should be done every 1 to 2 years, starting at age 10 to 12. It should be done sooner if diabetes symptoms appear.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.24 We recommend screening for diabetes with measurement of hemoglobin A1c or fasting glucose every 1-2 years starting at age 10-12 years or sooner with symptoms of diabetes (⨁⨁○○)."
+    }
+   ],
+   "organ": "Pancreas",
+   "test": "Hemoglobin A1c or fasting glucose",
+   "who": "All individuals with Turner syndrome",
+   "start": "Age 10-12 years",
+   "repeat": "Every 1-2 years or sooner with symptoms"
+  },
+  {
+   "text": "A bone density scan (DXA) is suggested after growth is finished, but before age 21. It should then be repeated every 5 to 10 years in adult life.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.35 We recommend obtaining a dual energy X-ray absorptiometry (DXA) scan after completion of growth but prior to 21 years of age and every 5-10 years throughout adulthood (⨁⨁○○)."
+    }
+   ],
+   "organ": "Bones",
+   "test": "Dual energy X-ray absorptiometry (DXA) scan",
+   "who": "All individuals with Turner syndrome",
+   "start": "After completion of growth but prior to 21 years of age",
+   "repeat": "Every 5-10 years throughout adulthood"
+  },
+  {
+   "text": "Liver tests are suggested in childhood. From age 10, they should be done every 1 to 2 years. The basic test checks an enzyme called ALT.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.26 We recommend measuring liver enzymes (alanine aminotransferase (ALT) at minimum) in childhood and every 1-2 years starting at the age of 10 and continuing throughout the lifespan. Aspartate aminotransferase (AST), gamma-glutamyl transferase (GGT) and alkaline phosphatase (ALP) should be added in adults (⨁⨁○○)."
+    }
+   ],
+   "organ": "Liver",
+   "test": "Liver enzymes",
+   "who": "All individuals with Turner syndrome",
+   "start": "Childhood",
+   "repeat": "Every 1-2 years starting at the age of 10"
+  },
+  {
+   "text": "A kidney ultrasound is suggested at diagnosis to look for birth defects in the kidneys and urinary tract. For people with a missing kidney, two small kidneys, or a horseshoe kidney, a urine test for protein should be done every year.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.21 We recommend a renal ultrasound at time of diagnosis to identify congenital anomalies of the kidney and urinary tract (⨁⨁⨁⨁)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.22 We recommend performing laboratory testing or repeat imaging if there are new renal or urinary concerns, such as urinary tract infections and hypertension. Annual urinalysis for proteinuria is indicated in all individuals with renal agenesis, bilateral hypoplasia, or horseshoe kidney (⨁⨁○○)."
+    }
+   ],
+   "organ": "Kidneys",
+   "test": "Renal ultrasound",
+   "who": "All individuals with Turner syndrome",
+   "start": "At diagnosis",
+   "repeat": "At diagnosis, and repeat imaging if there are new renal or urinary concerns"
+  },
+  {
+   "text": "A full eye exam is suggested between 6 and 12 months of age. If the child is older, it should be done at diagnosis. Follow-up eye exams are suggested if the first one is abnormal, or if new eye or vision problems appear.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.6 We recommend a comprehensive ophthalmologic examination between 6 and 12 months of age, or at the time of diagnosis if older (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.7 We recommend follow-up ophthalmologic examinations if the initial examination is abnormal or if new visual or ocular concerns arise (⨁⨁○○)."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Comprehensive ophthalmologic examination",
+   "who": "All individuals with Turner syndrome",
+   "start": "Between 6 and 12 months of age, or at the time of diagnosis if older",
+   "repeat": "If the initial examination is abnormal or if new visual or ocular concerns arise"
+  },
+  {
+   "text": "Ears: otoscopy evaluation for detection of middle ear disease is recommended annually in childhood and with symptoms.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.8 We recommend otoscopy evaluation for detection of middle ear disease, including effusion and cholesteatoma, annually in childhood and with symptoms (⨁⨁○○)."
+    }
+   ],
+   "organ": "Ears",
+   "test": "Otoscopy evaluation",
+   "who": "All individuals with Turner syndrome",
+   "start": "Childhood",
+   "repeat": "Annually in childhood and with symptoms"
+  },
+  {
+   "text": "Dental: at least annual dental care is recommended from first tooth eruption, with particular attention to periodontal health.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.16 We recommend at least annual dental care from first tooth eruption throughout the lifespan, with particular attention to periodontal health (⨁⨁⨁○)."
+    }
+   ],
+   "organ": "Mouth",
+   "test": "Dental care",
+   "who": "All individuals with Turner syndrome",
+   "start": "From first tooth eruption",
+   "repeat": "At least annually"
+  },
+  {
+   "text": "Skin: annual skin assessment is recommended.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.19 We recommend annual skin assessment (⨁○○○)."
+    }
+   ],
+   "organ": "Skin",
+   "test": "Skin assessment",
+   "who": "All individuals with Turner syndrome",
+   "start": "",
+   "repeat": "Annually"
+  },
+  {
+   "text": "Scoliosis: physical examination to identify scoliosis is recommended at diagnosis and then at least annually until skeletal maturation.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.37 We recommend physical examination to identify scoliosis at diagnosis and then at least annually until skeletal maturation (⨁○○○)."
+    }
+   ],
+   "organ": "Spine",
+   "test": "Physical examination",
+   "who": "All individuals with Turner syndrome",
+   "start": "At diagnosis",
+   "repeat": "At least annually until skeletal maturation"
+  },
+  {
+   "text": "A blood test for vitamin D is suggested between ages 9 and 11. It should then be repeated every 2 to 3 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.34 We recommend routine screening for vitamin D deficiency using a serum 25 (OH) vitamin D level concentration between 9 and 11 years of age and every 2-3 years ongoing and treating with standard vitamin D supplement as necessary (⨁⨁○○)."
+    }
+   ],
+   "organ": "Bones",
+   "test": "Serum 25 (OH) vitamin D level",
+   "who": "All individuals with Turner syndrome",
+   "start": "Between 9 and 11 years of age",
+   "repeat": "Every 2-3 years ongoing"
+  },
+  {
+   "text": "A blood test for cholesterol and fats should be done by the age recommended by local guidelines, or when moving to adult care. It should then be repeated every 3 years.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 4.22 We recommend that an initial lipid profile should be obtained no later than the age of initial screening recommended by country-specific guidelines or at transition and repeated every 3 years. The diagnosis and treatment of hyperlipidemia in TS should be based on the appropriate pediatric or adult clinical guidelines for the general population (⨁⨁○○)."
+    }
+   ],
+   "organ": "Blood vessels",
+   "test": "Lipid profile",
+   "who": "All individuals with Turner syndrome",
+   "start": "No later than the age of initial screening recommended by country-specific guidelines or at transition",
+   "repeat": "Every 3 years"
+  },
+  {
+   "text": "Blood count: measurement of complete blood count to evaluate for anemia is suggested every 1-2 years in adolescents and adults.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.32 We suggest measurement of complete blood count to evaluate for anemia every 1-2 years in adolescents and adults (⨁⨁○○)."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Complete blood count",
+   "who": "Adolescents and adults with Turner syndrome",
+   "start": "Adolescence",
+   "repeat": "Every 1-2 years"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "Karyotyping is the best test to diagnose Turner syndrome. The guideline says that a chromosome analysis should count at least 30 cell images, called metaphases, as the first test. This can detect mosaicism present at a level of about 10%, with 95% confidence. This matches the 2010 American College of Medical Genetics and Genomics lab guideline and the 2019 European guidelines for constitutional chromosome analysis. If a quick result is needed, such as before birth or in a newborn, other tests can be used first. These include microarray, fluorescence in situ hybridization, and polymerase chain reaction. Chromosome analysis is then used as a second test to confirm the result.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Karyotyping is the gold standard test to diagnose TS. We recommend that a minimum of 30 metaphases be counted on a chromosome analysis as the first-line test which can detect approximately 10% mosaicism with 95% confidence limits, consistent with the original 2010 ACMG (American College of Medical Genetics and Genomics) laboratory guideline and the European guidelines for constitutional cytogenomic analysis (2019)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 1.6 When testing for TS, we recommend that a minimum of 30 metaphases be counted on a chromosome analysis as the first-line test. When a rapid test result is needed (eg, prenatally, newborn) other methods can be used as a first-line test (eg, microarray, fluorescence in situ hybridization (FISH), polymerase chain reaction (PCR)), with chromosome analysis as a second line confirmatory test (⨁⨁⨁○)."
+    }
+   ]
+  },
+  {
+   "text": "Some signs alone are enough to start a chromosome test. These include a fluid-filled neck area in a baby, called cystic hygroma, or fluid around the body, called hydrops. They also include unexplained short height, certain heart defects on the left side that block blood flow, but not a bicuspid aortic valve. Other signs are unexplained late puberty or first period, puberty that does not progress, or a period that stops after it has started. They also include typical face and body features, and infertility. A combination of at least two other signs is also a reason to test.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Certain features alone would prompt chromosome analysis, including fetal cystic hygroma or hydrops, unexplained short stature, left-sided outflow congenital heart defects (excluding BAV), unexplained delayed puberty/menarche, failure to progress puberty or secondary amenorrhea, characteristic facial and physical features, and infertility. Combinations of other features (at least two) are also an indication for testing."
+    }
+   ]
+  },
+  {
+   "text": "Even though the signs are often obvious, the delay in diagnosis can be long. The average age at diagnosis is about 15 years.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "Despite an often conspicuous phenotype, the diagnostic delay can be substantial and the average age at diagnosis is around 15 years of age."
+    }
+   ]
+  },
+  {
+   "text": "Microarray can give more detail than karyotyping. But it has limits in finding low levels of mixed cell types, called 45,X mosaicism, and in explaining structural changes. Studies show it can detect mosaicism as low as 5%. Exome and genome sequencing may be able to detect mosaicism as low as 5%.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "TS may also be diagnosed using newer methods such as microarray, and exome- and genome sequencing. Microarray can provide better resolution compared to karyotyping, but has limitations in detecting low level 45,X mosaicism (<10%, though studies show detection as low as 5%), and in interpreting structural variants (ie, mosaic isodicentric Xp chromosome). Exome/genome sequencing have the potential to detect mosaicism as low as 5% and"
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "The guideline says not to consider a diagnosis of Turner syndrome in people with one X chromosome and a missing part on the other X chromosome, if the missing part is beyond the Xq24 area. It also says not to consider the diagnosis in women over 50 with less than 5% mixed cell types, called 45,X mosaicism. People with a missing part beyond Xq24 often have no periods, either from the start or after they have started, without short height or other Turner syndrome signs. They should be described as having early loss of egg-making function, called premature ovarian insufficiency.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 1.2 We recommend against considering a diagnosis of TS in individuals with one X chromosome and a deletion distal to Xq24 on the other X chromosome, and in women over the age of 50 years with less than 5% 45,X mosaicism (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "Those who have a deletion distal to Xq24 frequently have primary or secondary amenorrhea without short stature or other TS features and should be referred to as having premature ovarian insufficiency."
+    }
+   ],
+   "name": "Premature ovarian insufficiency"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Growth hormone, called somatropin, is a lab-made human growth hormone. It is used to treat short height linked to Turner syndrome. The safety and effectiveness of Norditropin have been shown in children with short height linked to Turner syndrome. In a randomised, controlled trial, there was a statistically significant rise, compared with untreated controls, in middle ear infections and ear problems in patients taking somatropin. The rates were 43% versus 26% for middle ear infections, and 18% versus 5% for ear problems.",
+   "evidence": [
+    {
+     "src": "S48",
+     "quote": "NORDITROPIN is a recombinant human growth hormone indicated for: • Pediatric : Treatment of pediatric patients with growth failure due to inadequate secretion of endogenous growth hormone (GH), short stature associated with Noonan syndrome, short stature associated with Turner syndrome, short stature born small for gestational age (SGA) with no catch-up growth by age 2 to 4 years, Idiopathic Short Stature (ISS), and growth failure due to Prader-Willi Syndrome ( 1.1 )"
+    },
+    {
+     "src": "S48",
+     "quote": "Safety and effectiveness of NORDITROPIN in pediatric patients have been established in growth failure due to inadequate secretion of endogenous growth hormone, short stature associated with Noonan syndrome, short stature associated with Turner syndrome, short stature in children born small for gestational age (SGA) with no catch-up growth by age 2 years to 4 years of age, idiopathic short stature (ISS), and growth failure due to Prader-Willi syndrome (PWS)."
+    },
+    {
+     "src": "S49",
+     "quote": "In a randomized, controlled trial, there was a statistically significant increase, as compared to untreated controls, in otitis media (43% vs. 26%) and ear disorders (18% vs. 5%) in patients receiving somatropin."
+    }
+   ],
+   "name": "Growth hormone (somatropin)",
+   "use": "Short stature associated with Turner syndrome",
+   "watch": "Increased risk of otitis media and ear disorders",
+   "standing": "Approved"
+  },
+  {
+   "text": "Nutropin AQ is a lab-made human growth hormone. It is used to treat children with Turner syndrome. In a randomised, controlled trial, there was a statistically significant rise, compared with untreated controls, in middle ear infections and ear problems in patients taking somatropin. The rates were 43% versus 26% for middle ear infections, and 18% versus 5% for ear problems.",
+   "evidence": [
+    {
+     "src": "S49",
+     "quote": "Nutropin AQ is a recombinant human growth hormone indicated for: Pediatric Patients : Treatment of children with growth failure due to growth hormone deficiency (GHD), idiopathic short stature (ISS), Turner syndrome (TS), and chronic kidney disease (CKD) up to the time of renal transplantation ( 1.1 )."
+    },
+    {
+     "src": "S49",
+     "quote": "In a randomized, controlled trial, there was a statistically significant increase, as compared to untreated controls, in otitis media (43% vs. 26%) and ear disorders (18% vs. 5%) in patients receiving somatropin."
+    }
+   ],
+   "name": "Nutropin AQ",
+   "use": "Short stature associated with Turner syndrome in pediatric patients",
+   "watch": "Increased risk of otitis media and ear disorders",
+   "standing": "Approved"
+  },
+  {
+   "text": "SOGROYA is indicated for the treatment of growth failure associated with Turner syndrome. It is indicated for pediatric patients aged 2.5 years and older.",
+   "evidence": [
+    {
+     "src": "S50",
+     "quote": "SOGROYA is indicated for the treatment of pediatric patients aged 2.5 years and older with: • Growth failure due to inadequate secretion of endogenous growth hormone (GH). • Short stature born small for gestational age (SGA) and with no catch-up growth by 2 years of age. • Growth failure associated with Noonan syndrome (NS). • Idiopathic Short Stature (ISS). • Growth failure associated with Turner Syndrome (TS)."
+    }
+   ],
+   "name": "SOGROYA",
+   "use": "Growth failure associated with Turner syndrome",
+   "watch": "",
+   "standing": "Approved"
+  },
+  {
+   "text": "Most girls with Turner syndrome need treatment with the hormone oestrogen. At first it is used to bring on puberty. Later it helps to keep the body's adult features, build bones to their greatest strength and help the womb grow. The guideline recommends starting at a low dose between the ages of 11 and 12. This applies if a hormone called FSH (follicle-stimulating hormone) is high on two or more blood tests in a row. The dose should then go up slowly, reaching the adult level over 2 to 4 years. Where possible, the guideline suggests giving oestrogen through the skin. Oestrogen taken by mouth is the second choice. Another form, called ethinyl estradiol, carries more risks, but it is better than having no treatment.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Most girls with Turner syndrome (TS) have hypergonadotropic hypogonadism and need hormonal replacement for induction of puberty and then for maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth."
+    },
+    {
+     "src": "S6",
+     "quote": "r 3.2 we recommend initiation of low dose estrogen replacement between 11 and 12 years of age, if fsh is elevated on at least two sequential measurements. estrogen dosage should be increased slowly to adult replacement dosage over 2-4 years (⨁⨁⨁○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 3.4 We suggest E2 transdermal (TD) route when possible, with oral E2 as second choice. Ethinyl estradiol has more risks but is better than no treatment (⨁⨁○○)."
+    }
+   ],
+   "name": "Estrogen replacement",
+   "use": "Induction of puberty and maintaining secondary sex characteristics, attaining peak bone mass, and uterine growth",
+   "watch": "Ethinyl estradiol has more risks",
+   "standing": "In use"
+  },
+  {
+   "text": "A second hormone, progesterone, is added to the oestrogen treatment. The guideline recommends starting it once there is \"breakthrough bleeding\", which means bleeding from the womb while taking oestrogen. Progesterone is then taken for part of each month. In most cases this bleeding starts after about 18 to 24 months of taking oestrogen alone. It can also start later. The timing can depend on the stage of puberty, the level of oestrogen in the blood, how much the womb has grown, how thick its lining is and the oestrogen dose. The preferred choice is a type called micronised progesterone, which is made of very fine particles. The dose is 200 mg, taken on 10 to 12 days of every month.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 3.5 We recommend adding cyclic progesterone once breakthrough bleeding occurs (mostly this will be after about 18-24 months of unopposed estrogen exposure but this can occur later based on pubertal stage, serum E2 and uterine growth, endometrial thickness, and estrogen dose). The preferred option is micronized progesterone 200 mg for 10-12 days per month (⨁⨁⨁⨁)."
+    }
+   ],
+   "name": "Progesterone",
+   "use": "Added to estrogen treatment",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Freezing mature eggs is a proven way to keep fertility. The guideline says to use controlled egg growth and freezing of mature eggs as the main fertility option for women who can still make eggs. This is for people who have had their first period, are emotionally ready, and are in centres with enough experience in caring for women with Turner syndrome and with emotional and social support available.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Cryopreservation of mature oocytes and embryos is a proven fertility preservation approach, and cryopreservation of ovarian tissue is a promising technique with a growing number of live births, but remains investigational."
+    },
+    {
+     "src": "S6",
+     "quote": "R 6.6 We recommend controlled ovarian stimulation and oocyte cryopreservation, in females with a fertility potential, as the primary fertility preservation option in post-menarche individuals of appropriate psychological maturity, in centers with sufficient expertise in managing women with TS and the availability of psychosocial support (⨁⨁⨁○)."
+    }
+   ],
+   "name": "Oocyte cryopreservation",
+   "use": "Fertility preservation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Ovarian tissue can be removed and frozen to try to protect the chance of having children later. This method is promising, and the number of babies born after it is growing. However, it is still being researched and is not yet a proven treatment. The guideline makes the same recommendation for everyone with Turner syndrome, including children who are too young to decide for themselves. It says this should be offered in only two situations. One is as part of a research study that an institution's review board or an ethics board has approved. The other is when a clinical ethics board has given its approval.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "Cryopreservation of mature oocytes and embryos is a proven fertility preservation approach, and cryopreservation of ovarian tissue is a promising technique with a growing number of live births, but remains investigational."
+    },
+    {
+     "src": "S6",
+     "quote": "R 6.8 We recommend in all TS, including minors who cannot make their own decision, that ovarian tissue cryopreservation only be offered in the context of an institutional/ethics board approved research study or with clinical ethics board approval (⨁○○○)."
+    }
+   ],
+   "name": "Ovarian tissue cryopreservation",
+   "use": "Fertility preservation",
+   "watch": "Only to be offered in the context of an institutional/ethics board approved research study or with clinical ethics board approval",
+   "standing": "In trials"
+  },
+  {
+   "text": "For people who have already lost their egg supply, donating eggs or embryos, or adoption, are ways to meet the wish to be a parent. For people with Turner syndrome-related heart problems that make pregnancy unsafe, using a gestational surrogate can allow biological parenting using their own eggs.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "For those who have already lost their ovarian reserve, oocyte or embryo donation and adoption are strategies that allow fulfillment of the desire for parenting. For those with Turner syndrome-related cardiac contraindications to pregnancy, use of gestational surrogacy allows the possibility of biological parenting using their own oocytes."
+    }
+   ],
+   "name": "Oocyte or embryo donation",
+   "use": "Family building",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Removing the ovaries, or the ovaries and fallopian tubes, is considered for girls and women with Turner syndrome who have Y chromosome material found on standard karyotyping or fluorescence in situ hybridization, called FISH, analysis. The guideline says to make an individual decision about the operation. This includes talking about the timing, weighing the risk of a tumour called gonadoblastoma or dysgerminoma against the possible benefit of keeping egg-making function and fertility.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.40 We recommend individualized decision-making about gonadectomy/salpingo-oophrectomy in girls and women with TS and Y chromosome material identified on standard karyotyping or FISH analysis. This also includes a discussion of the timing of the procedure weighing risk of gonadoblastoma/dysgerminoma against the potential benefit of gonadal function and fertility (⨁⨁○○)."
+    }
+   ],
+   "name": "Gonadectomy",
+   "use": "To reduce the risk of gonadoblastoma in individuals with Y chromosome material",
+   "watch": "Loss of gonadal function and fertility",
+   "standing": "In use"
+  },
+  {
+   "text": "Aortic surgery is considered for adults with Turner syndrome and a widened aorta. The guideline says to make an informed, individual decision about the timing of planned aortic surgery, considering risk factors for the aorta tearing, called aortic dissection. This includes a moderate widening of the aorta, with an aortic height index over 23 mm per metre, an aortic size index over 2.3 cm per square metre, or a Z score over 3.5, plus at least one other risk factor. These are a bicuspid aortic valve, a narrowing of the aorta, high blood pressure, or a fast increase in aortic size of more than 3 mm per year. The risk of tearing probably rises if more than one extra risk factor is present. A severe widening of the aorta, with an aortic height index over 25 mm per metre, an aortic size index over 2.5 cm per square metre, or a Z score over 4, as a single risk factor should lead to an assessment for planned aortic surgery.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 4.15 For adults with TS, we recommend informed, individualized decision-making about the timing of elective aortic surgery, considering risk factors for aortic dissection, including moderate aortic dilation (AHI > 23 mm m −1 , ASI > 2.3 cm m −2 , or Z > 3.5) with at least one additional risk factor: BAV, aortic coarctation, hypertension, or a rapid increase in aortic diameter (>3 mm year −1 ). Dissection risk probably increases if more than one additional risk factor is present. Severe aortic dilation (AHI > 25 mm m −1 , ASI > 2.5 cm m −2 , or Z > 4) as a single risk factor should prompt an evaluation for elective aortic surgery (⨁○○○)."
+    }
+   ],
+   "name": "Aortic surgery",
+   "use": "To prevent aortic dissection in adults with aortic dilation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "The guideline suggests putting in small tubes in the eardrum early on, if a child has middle ear disease that keeps coming back or does not go away. It also says to act quickly if a child has a conductive hearing loss from middle ear disease. This means either putting in the tubes or using hearing aids.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.12 We suggest placement of tympanostomy tubes at the early stages of chronic or recurrent middle ear disease in childhood (as for a high-risk population) (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 7.13 We recommend rapid intervention with tympanostomy tube insertion or hearing aids for conductive hearing loss due to middle ear disease in childhood (⨁⨁○○)."
+    }
+   ],
+   "name": "Tympanostomy tubes",
+   "use": "To treat chronic or recurrent middle ear disease and conductive hearing loss",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Hearing aids or cochlear implantation are recommended for rehabilitation of sensorineural hearing loss.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.14 We recommend rehabilitation with hearing aids or cochlear implantation for sensorineural hearing loss (⨁⨁○○)."
+    }
+   ],
+   "name": "Hearing aids or cochlear implantation",
+   "use": "Rehabilitation of sensorineural hearing loss",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Compression garments, lymphatic massage, and referral to specialists in lymphedema care are suggested for any compromising lymphedema.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 7.20 We suggest use of compression garments, lymphatic massage, and referral to specialists in lymphedema care for any compromising lymphedema (⨁○○○)."
+    }
+   ],
+   "name": "Lymphedema care",
+   "use": "To manage lymphedema",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "A study is looking at a medicine called Inpegsomatropin. It is being tested in children who are short because of Turner syndrome. The study will compare Inpegsomatropin with another medicine, Givopegsomatropin. It will look at how well each works and whether they are safe.",
+   "evidence": [
+    {
+     "src": "S35",
+     "quote": "This is a multicenter, randomized, open-label, positive-controlled phase III confirmatory clinical study. A total of 84 children with short stature due to Turner Syndrome (TS) are planned to be enrolled. Stratified by age and karyotype, subjects will be randomized at a 1:1 ratio to either the test group or the positive control group with continuous treatment for 52 weeks. The study aims to compare the efficacy and safety of Inpegsomatropin-Injection versus Givopegsomatropin Solution Injection in children with TS-related short stature, so as to provide evidence for the new indication application of the investigational drug."
+    }
+   ],
+   "name": "Inpegsomatropin",
+   "use": "Short stature due to Turner syndrome",
+   "watch": "Under study",
+   "standing": "In trials"
+  },
+  {
+   "text": "A study is looking at a medicine called somapacitan. It is being tested in children with Turner syndrome. The study compares two medicines. These are used to treat children who were small at birth and stay small, or who have Turner syndrome, Noonan syndrome, or short stature with no clear cause.",
+   "evidence": [
+    {
+     "src": "S43",
+     "quote": "The study compares two medicines for treatment of children born small and who stay small, or with Turner Syndrome, Noonan Syndrome, or idiopathic short stature. The purpose of the study is to see how well treatment with somapacitan works compared to treatment with Norditropin®."
+    }
+   ],
+   "name": "Somapacitan",
+   "use": "Short stature in children with Turner syndrome",
+   "watch": "Under study",
+   "standing": "In trials"
+  },
+  {
+   "text": "A research study is looking at skin patches that give a girl the hormone estradiol. It wants to see if starting the patches between 8 and 11.5 years old is safe. This is for girls with Turner syndrome whose ovaries do not work. It also wants to see if the patches may help with two tests. These tests check how fast a girl works and her short-term memory.",
+   "evidence": [
+    {
+     "src": "S40",
+     "quote": "This is a research study to find out if treatment with transdermal estradiol patches started between 8 to 11.5 years is safe in girls with Turner syndrome who have ovarian failure and to see whether it may improve performance on two tests of working speed and short-term memory."
+    }
+   ],
+   "name": "Transdermal estradiol (pre-pubertal)",
+   "use": "To study safety and potential cognitive effects in pre-pubertal girls with Turner syndrome",
+   "watch": "Under study",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "The guideline says to check for Y chromosome material in girls with Turner syndrome. This is for those with a 45,X karyotype and signs of male development. The check can be done with PCR or another molecular method. Y chromosome material is a risk factor for a type of tumour called gonadoblastoma.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 1.14 We recommend screening for Y chromosomal material by PCR or other molecular method in TS individuals with a 45,X karyotype and signs of virilization (⨁⨁○○)."
+    },
+    {
+     "src": "S23",
+     "quote": "The presence of Y chromosome material in patients with Turner syndrome is a risk factor for the development of gonadoblastoma."
+    }
+   ],
+   "q": "What is the risk of gonadoblastoma?"
+  }
+ ],
+ "living": [
+  {
+   "text": "The guideline says to have a full check of the heart before planning a pregnancy. This should be done by a specialist in pregnancy and a heart specialist who knows about Turner syndrome. This is especially important if egg or embryo donation is being considered. If the aorta is very wide, and especially if there are other risks for a tear in the aorta, the guideline suggests avoiding pregnancy. This includes using assisted reproduction or conceiving naturally.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 6.5 We recommend thorough cardiac screening and appropriate counselling by a maternal–fetal medicine specialists and cardiologists with expertise in managing women with TS prior to planning a pregnancy, especially if oocyte or embryo donation is considered. (⨁⨁⨁⨁)"
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.34 In the presence of severe aortic dilation (AHI > 25 mm m −1 , ASI > 2.5 cm m −2 , or Z > 4) and especially when other risk factors for aortic dissection are present (previous aortic surgery, previous aortic dissection, or rapid aortic diameter increase (>3 mm year −1 ), BAV, hypertension, or aortic coarctation), we suggest that assisted reproductive technologies or spontaneous conception should be avoided (⨁○○○)."
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "The guideline says to keep an eye on general risk factors. These are linked to long-term medical conditions that can affect well-being and quality of life. It also says to use treatments that work for the general public. These are for thinking or emotional problems. They should be changed to fit the needs of girls and women with Turner syndrome.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 8.2 We recommend surveillance of generic risk factors associated with chronic medical conditions that can threaten well-being and quality of life (QoL) (Ungraded Good Practice Statement)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 8.3 We recommend that evidence-based interventions for cognitive or psychosocial problems in the general population be adapted to meet the needs of girls/women with TS (⨁⨁⨁○)."
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "The guideline says everyone with Turner syndrome should do regular aerobic exercise. This is part of a heart-healthy lifestyle. If the aorta is a normal size, it is reasonable to take part in all sports. If the aorta is a little to moderately wide, low and moderate competitive sports may be okay. But intense weight training should be avoided. If the aorta is moderately to severely wide, the person should not take part in competitive sports. They should also avoid intense weight training and any activity that risks a hit to the chest.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 4.27 We recommend regular aerobic physical activities as part of a heart healthy lifestyle for all individuals with TS (⨁○○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.29 We suggest that for individuals with normal aortic size (age < 15 years: Z < 2.5; age ≥ 15 years: AHI < 20 mm m −1 , ASI < 2.0 cm m −2 , or Z < 2.5), it is reasonable to participate in all sports (⨁○○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.30 We suggest that for individuals with a mild to moderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥ 15 years: AHI 20-23 mm m −1 , ASI 2.0-2.3 cm m −2 , or Z 2.5-3.5), participation in low and moderate static and dynamic competitive sports may be acceptable but intense weight-training should be avoided (⨁○○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "R 4.31 We suggest that individuals with a moderately to severely dilated aorta (age < 15 years: Z > 3.5; age ≥ 15 years: AHI > 23 mm m −1 , ASI > 2.3 cm m −2 , or Z > 3.5) should be advised not to participate in any competitive sports, intense weight-training, or physical activities with risk of contact injury to the chest (⨁○○○)."
+    }
+   ],
+   "title": "Movement"
+  },
+  {
+   "text": "The guideline says to keep taking estrogen and progesterone in a cycle. This should go on until the usual age of menopause, which is about 50 to 55 years old. After that, it is okay to think about continuing a lower dose. It also says not to use the diagnosis of Turner syndrome in women over 50. This is if they have less than 5% 45,X cells and have symptoms. This is because 45,X mosaicism can develop in older women. It happens because of age-related loss of one X chromosome.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "R 3.9 We recommend continuing cyclic estrogen and progesterone treatment until the usual age of menopause (approximately 50-55 years old) and then re-evaluate for possible continued lower dose of E2 and progesterone (⨁⨁○○)."
+    },
+    {
+     "src": "S6",
+     "quote": "In addition, a diagnosis of TS should not be used in women over the age of 50 years with less than 5% 45,X cells in case of symptoms, because 45,X mosaicism may develop in older women due to age-related loss of one of the X chromosomes."
+    }
+   ],
+   "title": "Getting older"
+  }
+ ],
+ "differ": [
+  {
+   "q": "What is the prevalence of Turner syndrome?",
+   "a": {
+    "text": "Turner syndrome affects 25-50 per 100,000 females.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "Turner syndrome affects 25-50 per 100,000 females and can involve multiple organs through all stages of life, necessitating multidisciplinary approach to care."
+     }
+    ]
+   },
+   "b": {
+    "text": "Turner syndrome affects 50 per 100,000 females.",
+    "evidence": [
+     {
+      "src": "S6",
+      "quote": "Turner syndrome (TS) affects 50 per 100 000 females. TS affects multiple organs through all stages of life, necessitating multidisciplinary care."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What is my child's karyotype and what does it mean for their health?",
+    "Which specialists should we see and how often?",
+    "What genetic testing is available for my child?"
+   ]
+  },
+  {
+   "when": "During childhood",
+   "qs": [
+    "When should we start growth hormone treatment and what are the benefits and risks?",
+    "What are the signs of middle ear disease and how is it treated?",
+    "What support is available for my child at school?"
+   ]
+  },
+  {
+   "when": "In adolescence and adulthood",
+   "qs": [
+    "When should we start estrogen replacement and what are the options?",
+    "What are the options for fertility preservation and family building?",
+    "What are the risks of pregnancy and how can they be managed?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "It is not fully understood how a missing X chromosome disrupts development. We have known since 1959 that Turner syndrome is caused by a missing or partly missing second sex chromosome. But the exact way this causes problems is still not clear.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Although it has been known since 1959 that TS is caused by a complete or partial deletion of the second sex chromosome, the mechanisms by which monosomy of the X chromosome disrupts development is still not well understood."
+    }
+   ]
+  },
+  {
+   "text": "The optimal estrogen replacement regimen is still being studied.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The optimal estrogen replacement regimen is still being studied."
+    }
+   ]
+  },
+  {
+   "text": "Current efficacy of fertility preservation approaches is unknown in this cohort.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "However, current efficacy of these approaches is unknown in this cohort."
+    }
+   ]
+  },
+  {
+   "text": "It is not yet known if there is a cut-off point. This would be a percentage of 45,X cells below which monitoring does not apply.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "In addition, it has not been determined whether there is a “cut-off” point of the percentage of 45,X below which surveillance does not apply."
+    }
+   ]
+  }
+ ]
+}

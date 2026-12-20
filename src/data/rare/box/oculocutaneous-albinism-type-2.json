@@ -33,11 +33,6 @@
    "url": "https://doi.org/10.1007/s00403-022-02335-1",
    "kind": "review"
   },
-  "S11": {
-   "label": "Teramae 2019: The Molecular Basis of Chemical Chaperone Therapy for Oculocutaneous Albinism Type 1A",
-   "url": "https://doi.org/10.1016/j.jid.2018.10.033",
-   "kind": "review"
-  },
   "S14": {
    "label": "Kubasch 2017: [Oculocutaneous and ocular albinism]",
    "url": "https://doi.org/10.1007/s00105-017-4061-x",
@@ -113,12 +108,8 @@
    ]
   },
   {
-   "text": "OCA2 is the most common form of albinism globally, with a prevalence of almost 1 in 3,900 in southern Africa, 1 in 10,000 in African Americans, and 1 in 30,000 in Caucasians. In three European countries, the mean prevalence of OCA was 1 in 12,000 (range 1 in 10,000 to 1 in 15,000), which may be underestimated because the phenotype in fair-skinned populations may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+   "text": "In three European countries, the average rate was 1 in 12,000, with a range from 1 in 10,000 to 1 in 15,000. These figures may be too low because the condition can be missed or called something else in people with fair skin.",
    "evidence": [
-    {
-     "src": "S9",
-     "quote": "OCA2 is the commonest globally with a prevalence of almost 1 in 3900 in southern parts of Africa, 1 in 10,000 in African Americans and 1 in 30,000 in Caucasians."
-    },
     {
      "src": "S7",
      "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
@@ -126,12 +117,8 @@
    ]
   },
   {
-   "text": "The main ocular features shared by oculocutaneous albinism and ocular albinism include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation, and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies. Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment.",
+   "text": "Vision is often reduced, with a range from 20/60 to 20/400, and colour vision can be affected.",
    "evidence": [
-    {
-     "src": "S9",
-     "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies."
-    },
     {
      "src": "S9",
      "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
@@ -139,12 +126,8 @@
    ]
   },
   {
-   "text": "People with oculocutaneous albinism have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas. These patients should be examined in the dermatology department at least once a year.",
+   "text": "People with this condition should have a skin check by a dermatology team at least once a year, and doctors should be alert to the possibility of skin cancer.",
    "evidence": [
-    {
-     "src": "S15",
-     "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
-    },
     {
      "src": "S15",
      "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
@@ -152,12 +135,8 @@
    ]
   },
   {
-   "text": "There is no effective treatment for OCA at present. Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations.",
+   "text": "The main priorities are steady protection from ultraviolet light to help prevent skin cancer, and regular preventive checks.",
    "evidence": [
-    {
-     "src": "S11",
-     "quote": "No effective treatment for OCA is available at present."
-    },
     {
      "src": "S14",
      "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
@@ -197,7 +176,7 @@
    "value": "20/60 to 20/400"
   },
   {
-   "text": "People with OCA2 are at increased risk of skin cancers, especially squamous cell carcinoma.",
+   "text": "People with OCA2 are more sensitive to ultraviolet radiation and have a higher chance of skin cancers, especially squamous cell carcinoma and basal cell carcinoma, with malignant melanoma less often.",
    "evidence": [
     {
      "src": "S15",
@@ -207,22 +186,7 @@
    "value": "Increased risk"
   }
  ],
- "urgent": [
-  {
-   "text": "Melanoma in oculocutaneous albinism patients are often amelanotic, which makes their clinical diagnosis very difficult. These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
-   "evidence": [
-    {
-     "src": "S15",
-     "quote": "Melanoma in oculocutaneous albinism patients are often amelanotic, which makes their clinical diagnosis very difficult."
-    },
-    {
-     "src": "S15",
-     "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
-    }
-   ],
-   "sign": "New or changing skin lesion"
-  }
- ],
+ "urgent": [],
  "how": [
   {
    "text": "Mutations in the OCA2 gene lead to a defective P protein.",
@@ -263,12 +227,8 @@
  ],
  "ages": [
   {
-   "text": "Age of onset is infancy or neonatal. Nystagmus (involuntary eye movements) in albinism is conjugate pendular or jerk type and develops within the first few weeks of life.",
+   "text": "The eye movement can be a swinging or jerky type, and it starts within the first few weeks of life.",
    "evidence": [
-    {
-     "src": "S1",
-     "quote": "Age of onset: Infancy, Neonatal."
-    },
     {
      "src": "S9",
      "quote": "Nystagmus in albinism is conjugate pendular or jerk type and develops within the first few weeks of life."
@@ -278,7 +238,7 @@
    "title": "Infancy"
   },
   {
-   "text": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment. High hyperopia and astigmatism are commonly reported in albinism.",
+   "text": "Vision is often reduced, with a range from 20/60 to 20/400, and colour vision can be affected. High hyperopia and astigmatism are commonly reported in albinism.",
    "evidence": [
     {
      "src": "S9",
@@ -293,7 +253,7 @@
    "title": "Childhood"
   },
   {
-   "text": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
+   "text": "People with this condition should have a skin check by a dermatology team at least once a year, and doctors should be alert to the possibility of skin cancer.",
    "evidence": [
     {
      "src": "S15",
@@ -306,7 +266,7 @@
  ],
  "body": [
   {
-   "text": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies.",
+   "text": "The main eye features shared by oculocutaneous albinism and ocular albinism include reduced vision, refractive errors, underdevelopment of the fovea, nystagmus from birth, light pigmentation of the iris and back of the eye, and misrouting of the visual pathways. The signs vary, and there is overlap with other conditions.",
    "evidence": [
     {
      "src": "S9",
@@ -357,7 +317,7 @@
  ],
  "checks": [
   {
-   "text": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion.",
+   "text": "People with this condition should have a skin check by a dermatology team at least once a year, and doctors should be alert to the possibility of skin cancer.",
    "evidence": [
     {
      "src": "S15",
@@ -371,7 +331,7 @@
    "repeat": "At least once a year"
   },
   {
-   "text": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology.",
+   "text": "The eye changes typical for albinism require timely diagnosis and care by institutions specialized in ophthalmology.",
    "evidence": [
     {
      "src": "S14",
@@ -387,7 +347,7 @@
  ],
  "diagnosis": [
   {
-   "text": "The hallmark clinical features of OCA include congenital hypopigmentation of the skin, hair and eyes, with an autosomal recessive inheritance mode.",
+   "text": "The hallmark features of oculocutaneous albinism include light pigmentation of the skin, hair and eyes from birth, and it is inherited in an autosomal recessive way.",
    "evidence": [
     {
      "src": "S9",
@@ -396,7 +356,7 @@
    ]
   },
   {
-   "text": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies.",
+   "text": "Because the subtypes of oculocutaneous albinism are not always distinguishable by clinical features, molecular analysis has become an important tool for classifying the types, which helps genetic counseling and can guide the development of new therapies.",
    "evidence": [
     {
      "src": "S21",
@@ -405,7 +365,7 @@
    ]
   },
   {
-   "text": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm, typically revealed using visual electrophysiology and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children.",
+   "text": "In albinism, more optic nerve fibres than usual cross at the chiasm. This can be shown with visual evoked potential testing, which is especially useful when the eye signs are unclear or the eye examination is hard, such as in young children.",
    "evidence": [
     {
      "src": "S9",
@@ -414,7 +374,7 @@
    ]
   },
   {
-   "text": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+   "text": "In three European countries, the average rate was 1 in 12,000, with a range from 1 in 10,000 to 1 in 15,000. These figures may be too low because the condition can be missed or called something else in people with fair skin.",
    "evidence": [
     {
      "src": "S7",
@@ -425,7 +385,7 @@
  ],
  "alike": [
   {
-   "text": "Ocular albinism is distinguished by predominant involvement of the ocular tissues and X-linked inheritance, with the ocular hypopigmentation occurring to a lesser degree than in OCA.",
+   "text": "Ocular albinism is distinguished by predominant involvement of the eye tissues and X-linked inheritance, with the eye hypopigmentation occurring to a lesser degree than in oculocutaneous albinism.",
    "evidence": [
     {
      "src": "S9",
@@ -435,7 +395,7 @@
    "name": "Ocular albinism"
   },
   {
-   "text": "Mild albinism phenotypes may be mistaken as infantile nystagmus syndrome or retinal dystrophy.",
+   "text": "Mild albinism phenotypes may be mistaken for infantile nystagmus syndrome or retinal dystrophy.",
    "evidence": [
     {
      "src": "S9",
@@ -445,7 +405,7 @@
    "name": "Infantile nystagmus syndrome"
   },
   {
-   "text": "In the differential diagnostics these can be distinguished from rarer syndromes with partial albinism, which are frequently associated with susceptibility to infections and neurological symptoms.",
+   "text": "When doctors are trying to work out what is wrong, they can tell these conditions apart from rarer groups of signs that include some albinism. Those rarer groups often also bring a higher chance of infections and problems with the nervous system.",
    "evidence": [
     {
      "src": "S14",
@@ -457,7 +417,7 @@
  ],
  "treatments": [
   {
-   "text": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations.",
+   "text": "The main treatment aims are to keep the skin protected from ultraviolet (UV) light all the time, to help prevent skin cancer, and to have regular check-ups to catch problems early.",
    "evidence": [
     {
      "src": "S14",
@@ -470,7 +430,7 @@
    "standing": "In use"
   },
   {
-   "text": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology.",
+   "text": "The eye changes that are typical of albinism need to be found early and looked after by eye care teams who specialise in eye conditions.",
    "evidence": [
     {
      "src": "S14",
@@ -485,7 +445,7 @@
  ],
  "family": [
   {
-   "text": "A total of 55 prenatal tests were performed in 37 families; in 26 families the propositus was the child, and in 11, a parent or a close relative.",
+   "text": "In one study of Israeli families, 55 tests before birth were done in 37 families. In 26 of these families, the child was the first person in the family to be known to have the condition. In 11 families, it was a parent or a close relative.",
    "evidence": [
     {
      "src": "S19",
@@ -497,7 +457,7 @@
  ],
  "living": [
   {
-   "text": "The presence of nystagmus does not limit the reading speed in albinism if words are presented with sufficient magnification. Rather, it is primarily the sensory visual impairments, such as reduced visual acuity, that limits reading ability.",
+   "text": "In albinism, the eye movement called nystagmus does not slow down reading if the words are made big enough. It is mainly the weaker sight itself, such as poor sharpness of vision, that limits how well a person can read.",
    "evidence": [
     {
      "src": "S9",
@@ -507,7 +467,7 @@
    "title": "School"
   },
   {
-   "text": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of people with oculocutaneous albinism.",
+   "text": "Poor sight, together with skin changes and the social pressure of being treated differently, may make life harder for people with oculocutaneous albinism.",
    "evidence": [
     {
      "src": "S16",
@@ -521,7 +481,7 @@
   {
    "q": "Is OCA2 more common in Africa or Europe?",
    "a": {
-    "text": "OCA2 is more common in Africa, with a prevalence of almost 1 in 3,900 in southern Africa.",
+    "text": "OCA2 is the commonest form globally, with a prevalence of almost 1 in 3,900 in southern parts of Africa.",
     "evidence": [
      {
       "src": "S9",
@@ -530,7 +490,7 @@
     ]
    },
    "b": {
-    "text": "In three European countries, the mean prevalence of OCA was 1 in 12,000 (range 1 in 10,000 to 1 in 15,000). This may be underestimated because the phenotype in fair-skinned populations may be missed or misdiagnosed as ocular albinism or isolated visual impairment.",
+    "text": "In three European countries, the average number of people with OCA was 1 in 12,000. The range was 1 in 10,000 to 1 in 15,000. This number may be too low. In people with fair skin, the signs may be missed or wrongly called ocular albinism or isolated visual impairment.",
     "evidence": [
      {
       "src": "S7",
@@ -577,7 +537,7 @@
    ]
   },
   {
-   "text": "Visual acuity has been correlated with the degree of melanin pigmentation at the macula, worse in those with the least or no pigment.",
+   "text": "How well a person can see has been linked to how much melanin pigment is in the macula, the part of the eye. Vision is worse in people who have the least or no pigment.",
    "evidence": [
     {
      "src": "S9",

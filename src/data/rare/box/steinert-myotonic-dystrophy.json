@@ -1,0 +1,701 @@
+{
+ "orpha": "273",
+ "slug": "steinert-myotonic-dystrophy",
+ "name": "Steinert myotonic dystrophy",
+ "synonyms": [
+  "Myotonic dystrophy type 1",
+  "Steinert disease"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:273",
+   "url": "https://www.orpha.net/en/disease/detail/273",
+   "kind": "orphanet"
+  },
+  "S2": {
+   "label": "Ashizawa 2018: Consensus-based care recommendations for adults with myotonic dystrophy type 1",
+   "url": "https://doi.org/10.1212/cpj.0000000000000531",
+   "kind": "guideline"
+  },
+  "S3": {
+   "label": "Lagrue 2019: A large multicenter study of pediatric myotonic dystrophy type 1 for evidence-based management",
+   "url": "https://doi.org/10.1212/wnl.0000000000006948",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Smith 2016: Myotonic Dystrophy Type 1 Management and Therapeutics",
+   "url": "https://doi.org/10.1007/s11940-016-0434-1",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Johnson 2019: Consensus-based care recommendations for congenital and childhood-onset myotonic dystrophy type 1",
+   "url": "https://doi.org/10.1212/cpj.0000000000000646",
+   "kind": "guideline"
+  },
+  "S6": {
+   "label": "Prior 2009: Technical standards and guidelines for myotonic dystrophy type 1 testing",
+   "url": "https://doi.org/10.1097/gim.0b013e3181abce0f",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Okkersen 2017: Brain imaging in myotonic dystrophy type 1: A systematic review",
+   "url": "https://doi.org/10.1212/wnl.0000000000004300",
+   "kind": "review"
+  },
+  "S11": {
+   "label": "Ozimski 2021: The hallmarks of myotonic dystrophy type 1 muscle dysfunction",
+   "url": "https://doi.org/10.1111/brv.12674",
+   "kind": "review"
+  },
+  "S13": {
+   "label": "Santoro 2017: Myotonic dystrophy type 1: role of CCG, CTC and CGG interruptions within DMPK alleles in the pathogenesis and molecular diagnosis",
+   "url": "https://doi.org/10.1111/cge.12954",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Logigian 2010: Mexiletine is an effective antimyotonia treatment in myotonic dystrophy type 1",
+   "url": "https://doi.org/10.1212/wnl.0b013e3181dc1a3a",
+   "kind": "study"
+  },
+  "S17": {
+   "label": "Okkersen 2018: Cognitive behavioural therapy with optional graded exercise therapy in patients with severe fatigue with myotonic dystrophy type 1: a multicentre, single-blind, randomised trial",
+   "url": "https://doi.org/10.1016/s1474-4422(18)30203-5",
+   "kind": "study"
+  },
+  "S21": {
+   "label": "Orngreen 2005: Aerobic training in patients with myotonic dystrophy type 1",
+   "url": "https://doi.org/10.1002/ana.20460",
+   "kind": "study"
+  },
+  "S25": {
+   "label": "Thornton 2023: Antisense oligonucleotide targeting DMPK in patients with myotonic dystrophy type 1: a multicentre, randomised, dose-escalation, placebo-controlled, phase 1/2a trial",
+   "url": "https://doi.org/10.1016/s1474-4422(23)00001-7",
+   "kind": "study"
+  }
+ },
+ "tldr": {
+  "text": "Steinert myotonic dystrophy is an inherited condition that causes muscle stiffness, weakness, and problems in the heart, breathing, brain, and other organs. It is passed from parent to child and can appear at any age, from birth to later life.",
+  "evidence": [
+   {
+    "src": "S2",
+    "quote": "myotonic dystrophy type 1 (DM1) is an autosomal dominant, triplet-repeat expansion disorder that affects somewhere between 1:3,000 and 1:8,000 individuals worldwide"
+   },
+   {
+    "src": "S2",
+    "quote": "DM1 is a multisystem and heterogeneous disease characterized by distal weakness, atrophy, and myotonia, as well as symptoms in the heart, brain, gastrointestinal tract, endocrine, and respiratory systems. Symptoms may occur at any age."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Steinert myotonic dystrophy, also called myotonic dystrophy type 1, is a genetic condition caused by an unstable repeat of three letters (CTG) in a gene called DMPK. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. The number of repeats can grow larger in each generation, a process called anticipation, which may lead to earlier symptoms in children.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Myotonic dystrophy type 1 (DM1) is an autosomal dominant disorder caused by a toxic CTG repeat expansion in the 3′UTR of the DMPK gene."
+    },
+    {
+     "src": "S5",
+     "quote": "The age of onset of DM1 is variable, and intergenerational repeat expansion (known as anticipation) may result in symptom onset during childhood."
+    }
+   ]
+  },
+  {
+   "text": "The condition affects many body systems. Muscle problems include stiffness (myotonia), weakness, and wasting. Other features include symptoms in the heart, brain, gastrointestinal tract, endocrine, and respiratory systems. The severity varies widely, even within the same family.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "DM1 is a multisystem and heterogeneous disease characterized by distal weakness, atrophy, and myotonia, as well as symptoms in the heart, brain, gastrointestinal tract, endocrine, and respiratory systems."
+    },
+    {
+     "src": "S2",
+     "quote": "The severity of the condition varies widely among affected individuals, even among members of the same family."
+    }
+   ]
+  },
+  {
+   "text": "There is currently no cure or treatment that changes the course of the disease. Care focuses on managing symptoms, preventing complications, and supporting daily life.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "At present, there is no curative or disease-modifying treatment, although clinical treatment trials have become more promising."
+    },
+    {
+     "src": "S4",
+     "quote": "Management focuses on genetic counseling, preserving function and independence, preventing cardiopulmonary complications, and symptomatic treatment (e.g., pain, myotonia, hypersomnolence, etc.)."
+    }
+   ]
+  },
+  {
+   "text": "Heart and breathing problems are the most serious complications. Anesthesia and certain medicines can be risky, and serious adverse events can occur before, during, and after surgery.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Cardiac complications are the second leading cause of death in DM1."
+    },
+    {
+     "src": "S2",
+     "quote": "Pulmonary complications are the leading cause of death in DM1 patients."
+    },
+    {
+     "src": "S2",
+     "quote": "DM1 patients have adverse reactions to medications used for anesthesia and analgesia, including opioids; interactions of the cardiac, respiratory, muscle, and CNS manifestations in each DM1 patient can lead to a variety of untoward responses, including mortality, before, during, and after surgery."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "myotonic dystrophy type 1 (DM1) is an autosomal dominant, triplet-repeat expansion disorder that affects somewhere between 1:3,000 and 1:8,000 individuals worldwide"
+    }
+   ],
+   "value": "1 in 3,000 to 8,000"
+  },
+  {
+   "text": "How it is inherited",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Autosomal dominant."
+    }
+   ],
+   "value": "Autosomal dominant"
+  },
+  {
+   "text": "A key muscle feature",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Myotonia with warm-up phenomenon: Very frequent (99-80%)."
+    }
+   ],
+   "value": "Muscle stiffness (myotonia)"
+  },
+  {
+   "text": "A common eye feature",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Posterior subcapsular cataract: Very frequent (99-80%)."
+    }
+   ],
+   "value": "Cataracts"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "A change in the DMPK gene makes a repeated section of letters (CTG) get longer.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Myotonic dystrophy type 1 (DM1) is an autosomal dominant disorder caused by a toxic CTG repeat expansion in the 3′UTR of the DMPK gene."
+    }
+   ]
+  },
+  {
+   "text": "The longer repeat makes a toxic RNA that traps proteins.",
+   "evidence": [
+    {
+     "src": "S11",
+     "quote": "On a molecular level, DM1 is caused by an expansion of CTG repeats in the 3' untranslated region (3'UTR) of the DM1 Protein Kinase (DMPK) gene which become pathogenic when transcribed into RNA forming ribonuclear foci comprised of auto complementary CUG hairpin structures that can bind proteins."
+    }
+   ]
+  },
+  {
+   "text": "This leads to muscle stiffness, weakness, and problems in other organs.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "DM1 is a multisystem and heterogeneous disease characterized by distal weakness, atrophy, and myotonia, as well as symptoms in the heart, brain, gastrointestinal tract, endocrine, and respiratory systems."
+    }
+   ]
+  },
+  {
+   "text": "The repeat can get even longer when passed from parent to child, so symptoms may start earlier in the next generation.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The age of onset of DM1 is variable, and intergenerational repeat expansion (known as anticipation) may result in symptom onset during childhood."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "At birth or in early infancy, the condition can cause very weak muscles, trouble breathing, and difficulty feeding.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Children with CDM often require intensive intervention at birth because of hypotonia, respiratory failure, and feeding difficulties."
+    }
+   ],
+   "age": "Birth to infancy",
+   "title": "Newborn and infant"
+  },
+  {
+   "text": "In childhood, children may have delays in thinking, attention, and speech.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "A continuum of highly prevalent neurodevelopmental alterations was observed, including cognitive slowing (83%), attention deficit (64%), written language (64%), and spoken language (63%) disorders."
+    }
+   ],
+   "age": "Childhood",
+   "title": "Childhood"
+  }
+ ],
+ "body": [
+  {
+   "text": "Stiffness, weakness, and wasting, especially in the hands and feet.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "DM1 is a multisystem and heterogeneous disease characterized by distal weakness, atrophy, and myotonia"
+    }
+   ],
+   "part": "Muscles",
+   "name": "Muscles"
+  },
+  {
+   "text": "Rhythm problems are the most common type of heart issue in this condition.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "The most common cardiac issues are arrhythmias (sinus bradycardia, heart block, atrial fibrillation and flutter, and ventricular tachycardia)."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  },
+  {
+   "text": "Breathing problems can be serious.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Pulmonary complications are the leading cause of death in DM1 patients."
+    }
+   ],
+   "part": "Lungs and breathing",
+   "name": "Lungs and breathing"
+  },
+  {
+   "text": "Problems with thinking can occur.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Advise patients that DM1 is also a “brain disorder” that can involve cognitive deficits and changes in cognition over time."
+    }
+   ],
+   "part": "Brain and thinking",
+   "name": "Brain and thinking"
+  },
+  {
+   "text": "Cataracts (clouding of the lens) can affect vision.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Relevant eye manifestations of DM1 include cataracts (occurring in most patients), strabismus, and other ocular motility problems, myopia, and astigmatism in congenital and juvenile-onset patients."
+    }
+   ],
+   "part": "Eyes",
+   "name": "Eyes"
+  },
+  {
+   "text": "A condition where the gut does not move properly (pseudo-obstruction) can occur.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "DM1 patients are at risk for pseudo-obstruction and experience other problems that may cause actual obstruction of small or large intestine"
+    }
+   ],
+   "part": "Digestive system",
+   "name": "Digestive system"
+  }
+ ],
+ "checks": [
+  {
+   "text": "Heart check (ECG) at diagnosis, then every year if normal and no symptoms.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "A 12-lead ECG should be performed at DM1 diagnosis, and if normal and the patient remains asymptomatic, ECG should be performed annually and warrants more investigation if the patient is symptomatic."
+    }
+   ],
+   "organ": "Heart",
+   "test": "ECG",
+   "who": "Children with DM1",
+   "start": "At diagnosis",
+   "repeat": "Annually"
+  },
+  {
+   "text": "Eye examination at diagnosis and at least once a year.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Ophthalmologic assessment should be performed at diagnosis and at least yearly to evaluate for hyperopia, stigmatism, strabismus, and visual acuity to prevent evolution of visual impairment."
+    }
+   ],
+   "organ": "Eyes",
+   "test": "Eye examination",
+   "who": "Children with DM1",
+   "start": "At diagnosis",
+   "repeat": "At least yearly"
+  },
+  {
+   "text": "Breathing tests, including lung function, at baseline and regularly (about every 6 months).",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Clinicians must monitor issues such as recurrent pneumonia at baseline and serially (±6 months), with pulmonary function tests, at least forced vital capacity (FVC)."
+    }
+   ],
+   "organ": "Lungs",
+   "test": "Pulmonary function tests",
+   "who": "Adults with DM1",
+   "start": "At baseline",
+   "repeat": "Serially (±6 months)"
+  },
+  {
+   "text": "Blood tests for blood sugar (HbA1c) and thyroid function at baseline and every 3 years.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Patients should have a HbA1c and thyroid-stimulating hormone and Free T4 level measured at baseline and every 3 years, or if there is a clinical suspicion."
+    }
+   ],
+   "organ": "Blood",
+   "test": "HbA1c and thyroid tests",
+   "who": "Children with DM1",
+   "start": "At baseline",
+   "repeat": "Every 3 years"
+  },
+  {
+   "text": "Blood tests for cholesterol at baseline and every 3 years.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Test for hyperlipidemia through serum blood lipid levels at baseline and every 3 years; more frequently if indicated."
+    }
+   ],
+   "organ": "Blood",
+   "test": "Blood lipid levels",
+   "who": "Adults with DM1",
+   "start": "At baseline",
+   "repeat": "Every 3 years"
+  }
+ ],
+ "diagnosis": [
+  {
+   "text": "A genetic test using Southern transfer and polymerase chain reaction can accurately identify people with the condition.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "The combination of Southern transfer and polymerase chain reaction provides an accurate means of identifying patients affected by myotonic dystrophy type 1."
+    }
+   ]
+  },
+  {
+   "text": "Some people have a smaller repeat (37 to 49) that is unlikely to cause symptoms but can grow larger in the next generation. These are called premutations.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Individuals with 37–49 CTG repeats are deemed very unlikely to develop detectable DM1 symptoms. However, such “premutations” can expand into the disease range in subsequent generations, particularly when transmitted by women."
+    }
+   ]
+  },
+  {
+   "text": "The repeat can have small interruptions that make standard genetic tests give a false negative result.",
+   "evidence": [
+    {
+     "src": "S13",
+     "quote": "the identification of these complex DMPK alleles leads to practical consequences in DM1 genetic counseling and testing, because these exams can give false negative results."
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "A family history of the condition can be a clue.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The diagnosis of DM1 should be suspected in any child with a family history of DM1 and/or presenting with one or more of the following features"
+    }
+   ],
+   "name": "Other causes of developmental delay"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Mexiletine is a medicine that can reduce muscle stiffness (myotonia). It has been shown to be effective and safe over 7 weeks. It is not suitable for people with heart problems.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "Mexiletine at dosages of 150 and 200 mg 3 times daily is effective, safe, and well-tolerated over 7 weeks as an antimyotonia treatment in DM1."
+    },
+    {
+     "src": "S2",
+     "quote": "Mexiletine is contraindicated for DM1 patients with cardiac involvement."
+    }
+   ],
+   "name": "Mexiletine",
+   "use": "To reduce muscle stiffness (myotonia)",
+   "watch": "Not suitable for people with heart problems",
+   "standing": "In use"
+  },
+  {
+   "text": "Cognitive behavioural therapy (CBT) can help people with severe fatigue to be more active and take part in social life. A trial showed an improvement in activity and participation at 10 months.",
+   "evidence": [
+    {
+     "src": "S17",
+     "quote": "Cognitive behavioural therapy increased the capacity for activity and social participation in patients with myotonic dystrophy type 1 at 10 months."
+    }
+   ],
+   "name": "Cognitive behavioural therapy (CBT)",
+   "use": "To help with severe fatigue and improve activity and social participation",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Baliforsen is a medicine called an antisense oligonucleotide (ASO). It targets DMPK mRNA. A trial found it was usually well tolerated. But it did not reach the muscles in high enough amounts.",
+   "evidence": [
+    {
+     "src": "S25",
+     "quote": "We aimed to investigate the safety of baliforsen (ISIS 598769), an ASO targeting DMPK mRNA."
+    },
+    {
+     "src": "S25",
+     "quote": "Baliforsen was generally well tolerated. However, skeletal muscle drug concentrations were below levels predicted to achieve substantial target reduction."
+    }
+   ],
+   "name": "Baliforsen",
+   "use": "To reduce DMPK mRNA levels",
+   "watch": "Did not reach muscles in high enough amounts",
+   "standing": "In trials"
+  },
+  {
+   "text": "A study suggests that aerobic training is safe. It can also improve fitness in people with myotonic dystrophy.",
+   "evidence": [
+    {
+     "src": "S21",
+     "quote": "The study indicates that aerobic training is safe and can improve fitness effectively in patients with myotonic dystrophy."
+    }
+   ],
+   "name": "Aerobic exercise",
+   "use": "To improve fitness",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Non-invasive ventilation (NIV) is a breathing support that most people with chronic respiratory insufficiency respond to.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Most patients with chronic respiratory insufficiency respond to noninvasive ventilatory support (NIV)."
+    }
+   ],
+   "name": "Non-invasive ventilation (NIV)",
+   "use": "To support breathing in chronic respiratory insufficiency",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Cataract surgery can be done when cataracts interfere with daily life, but anesthesia carries extra risks in this condition.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Surgically remove cataracts when they interfere with activities of daily living; see Surgery, anesthesia, and pain control section regarding anesthesia risk."
+    }
+   ],
+   "name": "Cataract surgery",
+   "use": "To improve vision when cataracts interfere with daily life",
+   "watch": "Anesthesia carries extra risks",
+   "standing": "In use"
+  },
+  {
+   "text": "For adults with myotonic dystrophy type 1, modafinil may be considered for excessive daytime sleepiness if a central cause is suspected. For children, stimulant therapy with a psychostimulant such as modafinil may be considered if central hypersomnia is suspected.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Consider modafinil for treatment if coexisting CNS alteration is suspected as the cause of EDS."
+    },
+    {
+     "src": "S5",
+     "quote": "Stimulant therapy with a psychostimulant such as modafinil (Provigil), methylphenidate, or other stimulant can be considered if central hypersomnia is suspected."
+    }
+   ],
+   "name": "Modafinil",
+   "use": "Excessive daytime sleepiness",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "For children with myotonic dystrophy type 1, a medicine that wakes the brain up, such as modafinil, methylphenidate, or another similar drug, may be tried if the child seems to be sleeping too much because of a problem in the brain. These medicines may help if the child has trouble paying attention and this is linked to very tiredness or too much sleep during the day.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Stimulant therapy with a psychostimulant such as modafinil (Provigil), methylphenidate, or other stimulant can be considered if central hypersomnia is suspected."
+    },
+    {
+     "src": "S5",
+     "quote": "Psychostimulants may be beneficial if attention deficits are associated with an impairing level of fatigue or EDS (see excessive daytime sleepiness)."
+    }
+   ],
+   "name": "Methylphenidate",
+   "use": "Excessive daytime sleepiness and attention deficits",
+   "watch": "",
+   "standing": "In use"
+  }
+ ],
+ "family": [
+  {
+   "text": "The condition is passed from parent to child in an autosomal dominant pattern. This means if one parent has the gene change, each child has a chance of inheriting it.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Genetic counseling in affected families should convey information about: ◦ The inheritance pattern of disease (autosomal dominant inheritance)"
+    }
+   ],
+   "q": "How is it passed in the family?"
+  },
+  {
+   "text": "A mother with very mild symptoms can have a child with a severe form of the condition.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Particular attention to the possibility of a minimally affected mother giving birth to a severely affected child"
+    }
+   ],
+   "q": "Can a mild parent have a severely affected child?"
+  },
+  {
+   "text": "Genetic counseling can help with decisions about testing and family planning, including options like prenatal or preimplantation genetic diagnosis.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Should receive parental counselling for prenatal genetic diagnosis or discussion of preimplantation genetic diagnosis."
+    }
+   ],
+   "q": "What options are there for family planning?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Schools should be given information about the condition.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Schools should be provided with specialist information about the care and management of a child with DM1."
+    }
+   ],
+   "title": "School"
+  },
+  {
+   "text": "Research suggests that 88% of people with the congenital or childhood form of the condition are unemployed over the age of 18.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Previous research suggests that 88% of individuals with congenital or childhood-onset myotonic dystrophy are unemployed over the age of 18 years."
+    }
+   ],
+   "title": "Work"
+  },
+  {
+   "text": "Women with the condition have a higher risk of complications during pregnancy and birth, including breathing problems and a difficult labor.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Have increased risk of miscarriage, preterm delivery, and respiratory insufficiency during pregnancy (especially in the 3rd trimester) and failed labor during delivery"
+    }
+   ],
+   "title": "Pregnancy"
+  },
+  {
+   "text": "People with psychiatric or behavioral disorders, a late-onset form, or cognitive complaints should be referred to a mental health professional for testing and follow-up.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Refer patients with psychiatric or behavioral disorders, those with late-onset phenotype, and patients with cognitive complaints to mental health care professional for testing and follow-up"
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "Moderate aerobic and resistance exercise is encouraged.",
+   "evidence": [
+    {
+     "src": "S2",
+     "quote": "Encourage moderate intensity (aerobic and resistance training) exercise."
+    }
+   ],
+   "title": "Movement"
+  }
+ ],
+ "differ": [
+  {
+   "q": "How common is the condition?",
+   "a": {
+    "text": "One source says it affects between 1 in 3,000 and 1 in 8,000 people worldwide.",
+    "evidence": [
+     {
+      "src": "S2",
+      "quote": "myotonic dystrophy type 1 (DM1) is an autosomal dominant, triplet-repeat expansion disorder that affects somewhere between 1:3,000 and 1:8,000 individuals worldwide"
+     }
+    ]
+   },
+   "b": {
+    "text": "Another source gives a point prevalence of 1-5 per 10,000 in the UK and worldwide.",
+    "evidence": [
+     {
+      "src": "S1",
+      "quote": "Point prevalence, Worldwide: 1-5 / 10 000. Point prevalence, United Kingdom: 1-5 / 10 000."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At the first appointment",
+   "qs": [
+    "What is the likely severity of my child's condition, and how might it change over time?",
+    "Which specialists should we see, and how often?",
+    "What tests do we need to start with, and how often will they be repeated?"
+   ]
+  },
+  {
+   "when": "When planning daily life",
+   "qs": [
+    "What kinds of exercise are safe and helpful for us?",
+    "What should we tell the school or workplace about the condition?",
+    "What support is available for mental health and learning?"
+   ]
+  },
+  {
+   "when": "When thinking about the future",
+   "qs": [
+    "What are the options for genetic testing for other family members?",
+    "What should we know about pregnancy and family planning?",
+    "What are the signs that we should seek urgent medical help?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "How the condition changes over time in the brain is not well understood, as long-term studies are rare.",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "Longitudinal studies are remarkably scarce."
+    }
+   ]
+  }
+ ]
+}

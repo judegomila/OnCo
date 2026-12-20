@@ -29,11 +29,6 @@
    "url": "https://doi.org/10.1093/brain/123.7.1516",
    "kind": "study"
   },
-  "S8": {
-   "label": "Micallef 2009: Effect of ascorbic acid in patients with Charcot-Marie-Tooth disease type 1A: a multicentre, randomised, double-blind, placebo-controlled trial",
-   "url": "https://doi.org/10.1016/s1474-4422(09)70260-1",
-   "kind": "study"
-  },
   "S9": {
    "label": "Gabreëls-Festen 1995: Charcot-Marie-Tooth disease type 1A: morphological phenotype of the 17p duplication versus PMP22 point mutations",
    "url": "https://doi.org/10.1007/bf00318579",
@@ -148,14 +143,14 @@
  ],
  "facts": [
   {
-   "text": "Most common form",
+   "text": "CMT1A is the commonest subtype of CMT and accounts for approximately 50% of CMT diagnosed by genetic testing.",
    "evidence": [
     {
      "src": "S2",
      "quote": "CMT1A is the commonest subtype of CMT, which is caused by duplication of peripheral myelin protein 22 (PMP22) gene and accounts for approximately 50% of CMT diagnosed by genetic testing."
     }
    ],
-   "value": "50%"
+   "value": "approximately 50%"
   },
   {
    "text": "Cause",
@@ -191,7 +186,7 @@
  "urgent": [],
  "how": [
   {
-   "text": "A person inherits a copy of the PMP22 gene that has been duplicated. This means there is an extra copy of the gene on chromosome 17.",
+   "text": "CMT1A is caused by a duplication on chromosome 17 that includes the PMP22 gene.",
    "evidence": [
     {
      "src": "S3",
@@ -209,7 +204,7 @@
    ]
   },
   {
-   "text": "These factors may disturb the myelination process, leading to axon degeneration, muscle weakness, and atrophy.",
+   "text": "These factors may upset the process that builds the protective coating around nerve fibres. This can lead to damage to the nerve fibres, weak muscles, and wasting of the muscles.",
    "evidence": [
     {
      "src": "S2",
@@ -307,20 +302,16 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "The diagnosis is made based on clinical examination and confirmation by genotyping. Patients typically have slowed nerve conduction velocities (NCVs).",
+   "text": "Patients with CMT1A typically have slowed nerve conduction velocities (NCVs).",
    "evidence": [
     {
      "src": "S4",
      "quote": "Patients with CMT1A typically have slowed nerve conduction velocities (NCVs), reduced compound motor and sensory nerve action potentials (CMAPs and SNAPs), distal weakness, sensory loss and decreased reflexes."
-    },
-    {
-     "src": "S8",
-     "quote": "Patients diagnosed with CMT1A according to clinical examination and confirmation by genotyping were randomly assigned in a 1:1:1 ratio to receive 1 g ascorbic acid per day, 3 g ascorbic acid per day, or placebo."
     }
    ]
   },
   {
-   "text": "It can be difficult to distinguish CMT1A caused by the PMP22 duplication from CMT1A caused by point mutations in the PMP22 gene based on clinical and nerve conduction findings alone. Genetic testing is needed to tell them apart. The point mutation form tends to be more severe.",
+   "text": "It can be difficult to distinguish CMT1A caused by the PMP22 duplication from CMT1A caused by point mutations in the PMP22 gene based on clinical and nerve conduction findings alone. The point mutation form tends to be more severe.",
    "evidence": [
     {
      "src": "S9",
@@ -353,7 +344,7 @@
    "standing": "In trials"
   },
   {
-   "text": "Multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals. A home-based balance training program has been shown to be feasible and may improve balance in people with CMT1A.",
+   "text": "Care from a team of different health professionals, along with support, can help people with the condition do more and take part in daily life. A balance training plan done at home was possible to carry out and safe. It may also help with balance in people with CMT1A.",
    "evidence": [
     {
      "src": "S3",
@@ -386,7 +377,7 @@
  "family": [],
  "living": [
   {
-   "text": "Multidisciplinary rehabilitation and supportive care can improve function and participation of affected individuals.",
+   "text": "Care from a team of different health professionals, along with support, can help people with the condition do more and take part in daily life.",
    "evidence": [
     {
      "src": "S3",
@@ -430,7 +421,7 @@
   {
    "q": "Does PXT3003 work for CMT1A?",
    "a": {
-    "text": "A large confirmatory trial (PREMIER) did not meet its main goal, suggesting that the drug may not work as well as hoped. The sponsor reported that the placebo group improved rather than declined, which made it hard to tell if the drug was having an effect.",
+    "text": "A large confirmatory trial (PREMIER) did not meet its main goal. The sponsor reported that the placebo group improved rather than declined, which made it hard to interpret the findings.",
     "evidence": [
      {
       "src": "S3",
@@ -439,7 +430,7 @@
     ]
    },
    "b": {
-    "text": "A later trial in China showed a small but statistically significant benefit of PXT3003 compared with placebo. This suggests that the drug may have some effect, but the benefit was modest and it is not yet clear how generalizable the findings are.",
+    "text": "A trial in China showed a small but statistically significant benefit of PXT3003 compared with placebo.",
     "evidence": [
      {
       "src": "S3",
@@ -486,7 +477,7 @@
    ]
   },
   {
-   "text": "It is not yet known how much benefit, if any, PXT3003 provides. The evidence from clinical trials is mixed, and it is not clear how generalizable the findings are. More research is needed to determine the therapeutic role of PXT3003.",
+   "text": "Across the studies, PXT3003 may help people with CMT1A, but how much it helps, how long that help lasts, and whether it works for everyone are not yet clear.",
    "evidence": [
     {
      "src": "S3",
@@ -495,7 +486,7 @@
    ]
   },
   {
-   "text": "Little is known about the prevalence and extent of autonomic dysfunction in CMT patients.",
+   "text": "We do not know much about how common problems with the body's automatic systems are in people with CMT, or how serious they are.",
    "evidence": [
     {
      "src": "S18",

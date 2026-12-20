@@ -94,7 +94,7 @@
  },
  "summary": [
   {
-   "text": "Achondroplasia is the most common form of nonlethal skeletal dysplasia, affecting more than 250,000 people worldwide. It is caused by a recurrent gain-of-function mutation in the FGFR3 gene, which impairs endochondral ossification, the process by which cartilage turns into bone. This results in disproportionate short stature, with the arms and legs being shorter than the trunk, a large head, and a flattened midface. The condition is inherited in an autosomal dominant pattern, although approximately 80% of cases arise from a new mutation in a child born to parents without the condition.",
+   "text": "Achondroplasia is the most common form of a non-fatal bone growth disorder. More than 250,000 people worldwide have it. It is caused by a repeated change in the FGFR3 gene. This gene makes a protein called fibroblast growth factor receptor 3. The change impairs endochondral ossification, the process by which cartilage turns into bone. The result is short height, with the arms and legs shorter than the body. The head is large, and the middle of the face is flat. It is passed from parent to child in an autosomal dominant way. This means one changed gene from one parent can cause it. But about 80% of cases are new changes in a child born to parents who do not have the condition.",
    "evidence": [
     {
      "src": "S3",
@@ -171,20 +171,6 @@
     }
    ],
    "sign": "Breathing difficulties, especially during sleep"
-  },
-  {
-   "text": "Symptoms such as weakness in the limbs, or difficulty with bladder control can indicate spinal cord compression and require evaluation.",
-   "evidence": [
-    {
-     "src": "S7",
-     "quote": "The symptoms of spinal canal stenosis include pain in the extremities, numbness, muscle weakness, motor impairment, intermittent claudication, bladder, and rectal disorders."
-    },
-    {
-     "src": "S7",
-     "quote": "Spinal decompression is recommended for managing the spinal canal stenosis associated with neurological symptoms."
-    }
-   ],
-   "sign": "Weakness in the limbs, or difficulty with bladder control"
   }
  ],
  "how": [
@@ -233,7 +219,7 @@
    ]
   },
   {
-   "text": "These anatomical changes can cause a range of complications, including breathing problems, ear infections, and spinal issues, which vary in severity and can appear at different ages.",
+   "text": "These anatomical changes can cause a range of complications, including breathing problems, ear infections, and spinal issues, which can appear at different ages.",
    "evidence": [
     {
      "src": "S14",
@@ -252,15 +238,11 @@
  ],
  "ages": [
   {
-   "text": "Early childhood (2-5 years): Children may develop recurrent ear infections, which can lead to hearing loss and speech delays. Obstructive sleep apnoea is common. Thoracolumbar kyphosis (curvature of the spine) may be present but often improves as the child starts to walk. Leg bowing (genu varum) may become more noticeable.",
+   "text": "Early childhood (2-5 years): Children may develop recurrent ear infections, which can lead to hearing loss and speech delays. Obstructive sleep apnoea is common. Leg bowing (genu varum) may become more noticeable.",
    "evidence": [
     {
      "src": "S7",
      "quote": "It is reported that almost 90% of children with ACH have experienced otitis media by age 2, and chronic and recurrent otitis media is observed in at least 25% of the children"
-    },
-    {
-     "src": "S3",
-     "quote": "Flexible kyphotic curves have been reported in over 90% of infants with achondroplasia, although the majority of these curves spontaneously improve once ambulation commences."
     },
     {
      "src": "S3",
@@ -279,7 +261,7 @@
    "title": "Early childhood"
   },
   {
-   "text": "Spinal stenosis (narrowing of the spinal canal) can begin to cause symptoms, such as pain or numbness in the legs. Obesity is a common concern and can worsen other complications. Limb lengthening surgery, if chosen, is typically considered after the age of 12. Genetic counselling becomes important as young people think about their future.",
+   "text": "Spinal stenosis (narrowing of the spinal canal) can begin to cause symptoms, such as pain or numbness in the legs. Obesity is a common concern and can worsen other complications. Limb lengthening surgery, if chosen, should be possible after the age of 12, under informed assent. Genetic counselling becomes important as young people think about their future.",
    "evidence": [
     {
      "src": "S3",
@@ -476,7 +458,7 @@
    "standing": "Approved"
   },
   {
-   "text": "Navepegritide (Yuviwel) is another CNP analogue, given as a once weekly injection. It is approved to increase linear growth in children aged 2 years and older with achondroplasia and open growth plates. Side effects include vomiting, injection site reactions, and pain in the limbs.",
+   "text": "Navepegritide, sold as Yuviwel, is another type of CNP, or C-type natriuretic peptide. It is given as an injection once a week. It is approved to help children aged 2 and older with achondroplasia and open growth plates grow taller. Side effects can include vomiting, reactions at the injection site, and pain in the arms or legs.",
    "evidence": [
     {
      "src": "S50",
@@ -598,7 +580,7 @@
    "standing": "In use"
   },
   {
-   "text": "Non-invasive positive pressure ventilation (NPPV), such as CPAP or BiPAP, uses a mask to help keep the airways open during sleep. It is suggested for managing obstructive sleep apnoea.",
+   "text": "Non-invasive positive pressure ventilation, or NPPV, uses a mask to help keep the airways open during sleep. The main types are CPAP, or continuous positive airway pressure, and BiPAP, or bilevel positive airway pressure. It is suggested for managing obstructive sleep apnoea.",
    "evidence": [
     {
      "src": "S7",
@@ -615,7 +597,7 @@
    "standing": "In use"
   },
   {
-   "text": "Growth hormone therapy has been tried to increase height in children with achondroplasia. While it can lead to a short-term increase in the speed of growth, it does not significantly change the final adult height. It is not approved for this purpose, although it is approved in Japan under specific criteria.",
+   "text": "Growth hormone therapy has been tried to increase height in children with achondroplasia. Some studies suggested growth improvement during short-term treatment, but it does not significantly change the final adult height. It is not approved for this purpose, although it is approved in Japan under specific criteria.",
    "evidence": [
     {
      "src": "S15",
@@ -655,6 +637,32 @@
    "use": "To support movement and independence in daily activities",
    "watch": "",
    "standing": "In use"
+  },
+  {
+   "text": "Surgery to correct bowed legs, such as a tibial osteotomy, can be used when bowing causes pain or changes how a person walks. In one multicentre review, 22% of people had had an osteotomy, most commonly between the ages of 12 and 20.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "For those individuals demonstrating pain, and/or an altered gait pattern, corrective surgery such as tibial osteotomies, fibula epiphysiodesis, or continuous distraction epiphysiodesis may be utilized.,, Hunter et al reported that 22% of individuals in their multicenter review had had osteotomies, most commonly between 12 and 20 years of age."
+    }
+   ],
+   "name": "Surgery to correct bowed legs",
+   "use": "To correct leg bowing that causes pain or an altered gait",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Endoscopic third ventriculostomy (ETV) is a procedure that can be used to treat hydrocephalus, a build-up of fluid in the brain, in people with achondroplasia. In two young people with chronic headache and enlarged brain ventricles, symptoms improved after ETV. An adequate preliminary investigation is required to determine whether the symptoms are caused by ventricular enlargement.",
+   "evidence": [
+    {
+     "src": "S7",
+     "quote": "When endoscopic third ventriculostomy was performed on two patients with ACH (12 and 14 yr old) who had chronic headache and enlarged lateral and third ventricles, the symptoms improved () . In cases with hydrocephalus and headache, it has been reported that the symptoms have disappeared following endoscopic third ventriculostomy (). Although only a small number of case reports have been seen, it has been recognized that the neurological symptoms have disappeared, and the VP shunt is considered to be effective for ventriculomegaly with neurological symptoms. Experience demonstrates the efficacy of endoscopic third ventriculostomy (ETV) (). However, an adequate preliminary investigation is required in order to determine whether the neurological symptoms are caused by ventricular enlargement."
+    }
+   ],
+   "name": "Endoscopic third ventriculostomy",
+   "use": "To treat hydrocephalus with neurological symptoms such as headache",
+   "watch": "Only a small number of case reports; an adequate preliminary investigation is required to determine whether the symptoms are caused by ventricular enlargement",
+   "standing": "In use"
   }
  ],
  "family": [
@@ -683,20 +691,6 @@
     }
    ],
    "title": "Development and learning"
-  },
-  {
-   "text": "Short stature and short arms can make everyday tasks like dressing, reaching, and using equipment challenging. Occupational therapy can help find solutions, such as adaptive equipment and modifications to the home, school, or workplace. This can help children and adults to be as independent as possible.",
-   "evidence": [
-    {
-     "src": "S15",
-     "quote": "In addition, short arms and limited elbow extension significantly limit autonomy in personal care (dressing, personal hygiene, etc.). Occupational therapy, particularly from school age on, is helpful in finding strategies to overcome these limitations."
-    },
-    {
-     "src": "S6",
-     "quote": "Measures that may help a person with achondroplasia to access their environment may include adaptations to the home, toys, clothing, as well as to school or work environments, and to enable driving"
-    }
-   ],
-   "title": "Daily living and independence"
   },
   {
    "text": "Pregnancy for women with achondroplasia requires careful planning and management. The narrow pelvis means that a caesarean section is usually necessary for delivery. A thorough evaluation and careful management during pregnancy and delivery are important to ensure the safety of both the mother and the baby.",
@@ -768,7 +762,7 @@
  ],
  "unknowns": [
   {
-   "text": "It is not yet known whether treatments like vosoritide will lead to an increase in final adult height, or what the long-term effects of the drug might be.",
+   "text": "It is not yet known whether vosoritide will lead to an increase in final adult height, or what the long-term effects of the drug might be.",
    "evidence": [
     {
      "src": "S20",
@@ -786,7 +780,7 @@
    ]
   },
   {
-   "text": "There are significant gaps in knowledge about the medical and social experiences of adults with achondroplasia. More research is needed to understand the long-term complications and how best to support adults as they age.",
+   "text": "There are significant gaps in knowledge about the medical and social experiences of adults with achondroplasia.",
    "evidence": [
     {
      "src": "S3",

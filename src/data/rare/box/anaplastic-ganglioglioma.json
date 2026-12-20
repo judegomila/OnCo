@@ -40,10 +40,15 @@
    "label": "NCT03919071: Dabrafenib Combined With Trametinib After Radiation Therapy in Treating Patients With Newly-Diagnosed High-Grade Glioma",
    "url": "https://clinicaltrials.gov/study/NCT03919071",
    "kind": "trial"
+  },
+  "S3": {
+   "label": "Rosselló 2017: Ganglioglioma Progression to Combined Anaplastic Ganglioglioma and Anaplastic Pleomorphic Xanthoastrocytoma. Case Report and Literature Review",
+   "url": "https://doi.org/10.1016/j.wneu.2017.09.072",
+   "kind": "review"
   }
  },
  "tldr": {
-  "text": "Anaplastic ganglioglioma is a rare brain tumour with both glial and nerve-cell parts. It commonly affects children and young adults, and surgery is the main treatment, with adjuvant radiation and chemotherapy sometimes added.",
+  "text": "Anaplastic ganglioglioma is a rare brain tumour with both glial and nerve-cell parts. It commonly affects children and young adults, and surgery is the main treatment. Adding radiation and chemotherapy may improve survival.",
   "evidence": [
    {
     "src": "S1",
@@ -79,7 +84,7 @@
    ]
   },
   {
-   "text": "Surgery is the cornerstone of therapy. Surgical details were available for 64 patients. A gross total or near total resection was reported in 21 cases (32.8%), and subtotal resection or debulking was reported in 25 cases (39.1%). Pediatric age and a gross total resection of tumor confer a better progression-free survival and overall survival.",
+   "text": "Surgery is the main treatment. In one study, surgical details were available for 64 patients. In 21 (32.8%), the surgeon removed all or almost all of the tumour. In 25 (39.1%), they removed part of it or reduced its size. The study found that pediatric age and removing all of the tumour are linked to the cancer staying away for longer and to living longer.",
    "evidence": [
     {
      "src": "S1",
@@ -92,7 +97,7 @@
    ]
   },
   {
-   "text": "Because of modest survival, there is an opportunity to improve survival with the addition of adjuvant radiation and chemotherapy. Whole genome sequencing and molecular characterization would help to derive the best treatment option.",
+   "text": "Because survival is not very good, adding radiation and chemotherapy after surgery may help. Testing the whole genome and looking at the tumour’s molecules could help choose the best treatment.",
    "evidence": [
     {
      "src": "S1",
@@ -160,28 +165,7 @@
    "value": "16 years"
   }
  ],
- "urgent": [
-  {
-   "text": "New abdominal symptoms in a patient with a central nervous system tumour and a ventriculoperitoneal shunt",
-   "evidence": [
-    {
-     "src": "S4",
-     "quote": "Even though rare, disease dissemination through VPS should be sought in patients with CNS tumors and VPS who develop new abdominal symptoms."
-    }
-   ],
-   "sign": "New abdominal symptoms"
-  },
-  {
-   "text": "Worsening headaches, nausea, vomiting, and mental status changes",
-   "evidence": [
-    {
-     "src": "S5",
-     "quote": "A 33-year-old woman, gravida 2 para 1, presented at 28 6/7 weeks with four months of worsening headaches, nausea, vomiting, and mental status changes due to a 7.5 cm anaplastic ganglioglioma."
-    }
-   ],
-   "sign": "Worsening headaches, nausea, vomiting, and mental status changes"
-  }
- ],
+ "urgent": [],
  "how": [
   {
    "text": "A rare tumour with both glial and neuronal cells develops in the central nervous system.",
@@ -207,15 +191,6 @@
     {
      "src": "S4",
      "quote": "Anaplastic gangliogliomas (AGG) are rare tumors of the central nervous system (CNS) that commonly affect children and young adults, with an unusual infratentorial presentation, which is related to hydrocephalus and a worse prognosis."
-    }
-   ]
-  },
-  {
-   "text": "The tumour can progress and spread, such as through a ventriculoperitoneal shunt to the peritoneum.",
-   "evidence": [
-    {
-     "src": "S4",
-     "quote": "We report a case of a brainstem AGG in a 2-year-old boy who underwent a ventriculoperitoneal shunting (VPS) and later presented peritoneal metastasis."
     }
    ]
   }
@@ -271,7 +246,7 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "In one case of a diffuse midline glioma with H3 K27M genotype that phenotypically mimicked anaplastic ganglioglioma, histological and immunohistochemical evaluation showed pleomorphic glial tumor cells, mitoses, calcifications, and atypical ganglioid cells compatible with the morphology of anaplastic ganglioglioma.",
+   "text": "In one case, a diffuse midline glioma with the H3 K27M change looked like anaplastic ganglioglioma. Under the microscope, it showed glial tumour cells that varied in shape and size, cell divisions, calcium deposits, and unusual ganglion-like cells that fit the look of anaplastic ganglioglioma.",
    "evidence": [
     {
      "src": "S2",
@@ -288,7 +263,7 @@
    ]
   },
   {
-   "text": "A comprehensive morphological and molecular workup, including methylome profiling, is important to avoid misdiagnosis, as a malignant glioma with an H3 K27M genotype can phenotypically mimic anaplastic ganglioglioma.",
+   "text": "A comprehensive morphological and molecular workup, including methylome profiling, is important for advanced patient care, as a malignant glioma with an H3 K27M genotype can phenotypically mimic anaplastic ganglioglioma.",
    "evidence": [
     {
      "src": "S2",
@@ -299,24 +274,11 @@
      "quote": "Thus, this is a very rare case of malignant glioma with H3 K27M genotype phenotypically mimicking anaplastic ganglioglioma."
     }
    ]
-  },
-  {
-   "text": "In the post-natal period, the onset of epileptic seizures means that the clinician has to resort to a broad differential diagnosis, as the tumour can be mistaken for other conditions like eclampsia.",
-   "evidence": [
-    {
-     "src": "S6",
-     "quote": "The onset of epileptic seizures during the early post-natal period means that the clinician has to resort to a broad differential diagnosis."
-    },
-    {
-     "src": "S6",
-     "quote": "Transcranial echo Doppler scan showed medium speeds and suggested eclampsia."
-    }
-   ]
   }
  ],
  "alike": [
   {
-   "text": "A malignant glioma with an H3 K27M genotype can phenotypically mimic anaplastic ganglioglioma. This case emphasizes the importance of comprehensive morphological and molecular workup including methylome profiling for advanced patient care.",
+   "text": "A malignant glioma with the H3 K27M change can look like anaplastic ganglioglioma. This case shows why a full look at the tumour’s shape and molecules, including methylome profiling, is important for good care.",
    "evidence": [
     {
      "src": "S2",
@@ -346,7 +308,7 @@
  ],
  "treatments": [
   {
-   "text": "Dabrafenib and trametinib are being studied in a phase II trial for children and young adults with high-grade glioma who have a BRAF V600 mutation. The combination may stop the growth of tumor cells by blocking BRAF and MEK.",
+   "text": "Dabrafenib and trametinib are being tested in a phase II trial for children and young adults with newly diagnosed high-grade glioma who have a BRAF V600 mutation, after radiation therapy. The two drugs may stop tumour cells growing by blocking BRAF and MEK.",
    "evidence": [
     {
      "src": "S9",
@@ -358,15 +320,57 @@
     }
    ],
    "name": "Dabrafenib and trametinib",
-   "use": "For high-grade glioma with BRAF V600 mutation",
+   "use": "For newly diagnosed high-grade glioma with BRAF V600 mutation, after radiation therapy",
    "watch": "Phase II trial",
    "standing": "In trials"
+  },
+  {
+   "text": "One report describes the best treatment at present as removing as much of the tumour as is safe, followed by radiotherapy and chemotherapy. A review says adding them may improve survival, but this is not yet certain.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Its current optimal treatment consists of maximal safe surgical resection and adjuvant chemoradiotherapy."
+    },
+    {
+     "src": "S1",
+     "quote": "However, because of modest survival, there is enough opportunity to improve survival with addition of adjuvant radiation and chemotherapy."
+    }
+   ],
+   "name": "Radiotherapy and chemotherapy after surgery",
+   "use": "After surgery",
+   "watch": "",
+   "standing": "In use"
+  },
+  {
+   "text": "Surgery is the main treatment for anaplastic ganglioglioma. In a study of 69 patients, surgical details were available for 64 patients; 21 had a full or near-full removal of the tumor, and 25 had a partial removal. The study found that a full removal was linked to better survival, so surgery should remain the main treatment.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "A total of 40 publications found eligible with 69 patients for individual patient data analysis."
+    },
+    {
+     "src": "S1",
+     "quote": "Surgical details were available for 64 patients."
+    },
+    {
+     "src": "S1",
+     "quote": "A gross total or near total resection was reported in 21 cases (32.8%), and subtotal resection or debulking was reported in 25 cases (39.1%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Pediatric age and a gross total resection of tumor confer a better progression-free survival and OS. Hence, surgery should remain the cornerstone of therapy."
+    }
+   ],
+   "name": "Surgical resection",
+   "use": "To remove the tumor",
+   "watch": "A full removal is linked to better survival.",
+   "standing": "In use"
   }
  ],
  "family": [],
  "living": [
   {
-   "text": "The diagnosis of a central nervous system malignancy in the early 3rd trimester presents management challenges to both neurosurgeons and obstetricians. In one case, subtotal tumor debulking was a viable means of prolonging gestation.",
+   "text": "Finding a central nervous system cancer in the early third trimester is hard to manage for both neurosurgeons and obstetricians. In one case, removing part of the tumour was a workable way to keep the pregnancy going longer.",
    "evidence": [
     {
      "src": "S5",
@@ -380,7 +384,7 @@
    "title": "Pregnancy"
   },
   {
-   "text": "In pregnancy, symptoms of anaplastic ganglioglioma are nonspecific, and the outcome for the mother can be fatal. A protocol for these cases has not yet been reported.",
+   "text": "Anaplastic ganglioglioma is a fast-growing type of brain or spinal cord tumour. During pregnancy, the symptoms it causes are not specific to this tumour, so they could have other causes. In one reported case, the mother died. No one has yet published an agreed plan for treating cases like this.",
    "evidence": [
     {
      "src": "S7",

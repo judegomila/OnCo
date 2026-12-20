@@ -23,11 +23,6 @@
    "url": "https://doi.org/10.1055/s-2002-31544",
    "kind": "guideline"
   },
-  "S4": {
-   "label": "Funayama 2017: Solitary bone cyst of a lumbar vertebra treated with percutaneous steroid injection: a case report and review of literature",
-   "url": "https://doi.org/10.1007/s00586-016-4736-5",
-   "kind": "review"
-  },
   "S5": {
    "label": "Hoshi 2023: Pathological fracture of a solitary bone cyst in the calcaneus: a case series and literature review",
    "url": "https://doi.org/10.1007/s00402-021-04202-6",
@@ -115,14 +110,14 @@
  ],
  "facts": [
   {
-   "text": "Benign pseudocyst",
+   "text": "Pseudocyst",
    "evidence": [
     {
      "src": "S2",
      "quote": "SBC is actually a pseudo-cyst. The bone cavity is not lined by an epithelial membrane."
     }
    ],
-   "value": "Benign pseudocyst"
+   "value": "Pseudocyst"
   },
   {
    "text": "Most common in children and young adults, with a peak in the second and third decades of life.",
@@ -180,7 +175,7 @@
    ]
   },
   {
-   "text": "Usually, a solitary bone cyst is radiolucent and unilocular with no or only slight expansion of bone and cortical thinning.",
+   "text": "Usually, a solitary bone cyst shows up as a dark area on an X-ray. It is a single space with no or only slight expansion of the bone and thinning of the outer layer.",
    "evidence": [
     {
      "src": "S2",
@@ -199,21 +194,6 @@
   }
  ],
  "ages": [
-  {
-   "text": "The condition is more common in children and young adults, with a peak in the second and third decades of life. These cysts are usually diagnosed between five and twenty years of age.",
-   "evidence": [
-    {
-     "src": "S2",
-     "quote": "the prevalence is higher in children and young adults around the 2nd and 3rd decades"
-    },
-    {
-     "src": "S7",
-     "quote": "These cysts are usually diagnosed between; five and twenty years of age"
-    }
-   ],
-   "age": "Childhood",
-   "title": "Childhood"
-  },
   {
    "text": "The condition can also occur in young adults, particularly in the third decade of life.",
    "evidence": [
@@ -243,7 +223,7 @@
    "name": "Long bones"
   },
   {
-   "text": "In the jaw, there is a strong predilection for the mandible, with over 90% of lesions found there. Cases that are not asymptomatic may be revealed by dental sensitivities, bone pain, intra-oral swelling or facial asymmetry.",
+   "text": "In the jaw, there is a strong preference for the lower jaw, with over 90% of lesions found there. Cases that are not asymptomatic may be revealed by dental sensitivities, bone pain, swelling inside the mouth, or facial asymmetry.",
    "evidence": [
     {
      "src": "S2",
@@ -276,7 +256,7 @@
  "checks": [],
  "diagnosis": [
   {
-   "text": "The solitary bone cyst appears on standard imaging exams (X-rays and CBCT) as a mostly unilocular radiolucency but may sometimes exhibit intralesional septa.",
+   "text": "A solitary bone cyst can be seen on the usual scans. These are X-rays and cone beam CT. It mostly shows up as a dark area made of a single space. Sometimes, though, thin dividing walls may be seen inside it.",
    "evidence": [
     {
      "src": "S2",
@@ -332,7 +312,7 @@
    "name": "Other jaw cysts"
   },
   {
-   "text": "In a case of a calcifying solitary bone cyst in the sacrum, a neurogenic tumor could be eliminated by the absence of neurological disorders, and the operating surgeon could macroscopically exclude a chordoma, known to be of soft consistency.",
+   "text": "One case involved a solitary bone cyst with calcium deposits in it (a calcifying cyst). It was in the sacrum, the bone at the base of the spine. The patient had no signs of nerve problems, so a tumour growing from nerve tissue could be ruled out. The surgeon could also rule out a chordoma, another type of tumour, by how the tissue looked and felt to them during the operation. Chordomas are known to be soft.",
    "evidence": [
     {
      "src": "S3",
@@ -392,23 +372,6 @@
    "use": "Long bone cysts",
    "watch": "Treatment failures are common, and it is not recommended for proximal femur lesions.",
    "standing": "In use"
-  },
-  {
-   "text": "For spinal cysts, percutaneous steroid injection may be considered if there is no evidence of thinned cortex or pathological fracture. In a case report, the patient was asymptomatic at 7 months with beginning bony healing.",
-   "evidence": [
-    {
-     "src": "S4",
-     "quote": "Local steroid injection should be considered as a minimally invasive intervention for a solitary bone cyst involving the spinal column with no evidence of thinned cortex or pathological fracture."
-    },
-    {
-     "src": "S4",
-     "quote": "At the final follow-up 7 months after treatment, the patient was asymptomatic and the beginning of bony healing was evident."
-    }
-   ],
-   "name": "Percutaneous steroid injection",
-   "use": "Spinal cysts",
-   "watch": "Only for cysts without thinned cortex or fracture.",
-   "standing": "In use"
   }
  ],
  "family": [],
@@ -428,7 +391,7 @@
   {
    "q": "Is decompression with cannulated screws a good treatment for long bone cysts?",
    "a": {
-    "text": "One study suggests continuous decompression using cannulated screws can be applied in unicameral bone cysts of the proximal humerus in patients with recurrent fractures and subjective complaints, but notes that treatment failures are common and comparable to other approaches.",
+    "text": "One study suggests that continuous decompression using cannulated screws can be used for unicameral bone cysts in the upper arm bone. This is for patients who have had repeated fractures and ongoing symptoms. However, the study notes that treatment often fails, and this is similar to other treatments.",
     "evidence": [
      {
       "src": "S6",
@@ -437,7 +400,7 @@
     ]
    },
    "b": {
-    "text": "The same study concludes that because of poor results and long-term disability related to weight bearing, treatment with cannulated screws cannot be recommended for lesions in the proximal femur.",
+    "text": "The same study concludes that treatment with cannulated screws cannot be recommended for cysts in the upper thigh bone. This is because results are poor and long-term disability is linked to weight bearing.",
     "evidence": [
      {
       "src": "S6",

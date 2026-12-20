@@ -46,11 +46,6 @@
    "url": "https://doi.org/10.1590/1678-4685-gmb-2019-0085",
    "kind": "review"
   },
-  "S11": {
-   "label": "Kou 2018: Novel frame shift mutation in ERCC6 leads to a severe form of Cockayne syndrome with postnatal growth failure and early death: A case report and brief literature review",
-   "url": "https://doi.org/10.1097/md.0000000000011636",
-   "kind": "review"
-  },
   "S12": {
    "label": "Paccosi 2022: A matter of delicate balance: Loss and gain of Cockayne syndrome proteins in premature aging and cancer",
    "url": "https://doi.org/10.3389/fragi.2022.960662",
@@ -87,7 +82,7 @@
  },
  "summary": [
   {
-   "text": "Cockayne syndrome (CS) is a rare autosomal recessive multisystem disorder. It is characterized by prenatal or postnatal growth failure, progressive neurological dysfunction, ocular and skeletal abnormalities, and premature ageing.",
+   "text": "Cockayne syndrome is a rare condition that affects many body systems. It is passed down from both parents. It can cause poor growth before or after birth, worsening problems with the nervous system, eye and bone problems, and early ageing.",
    "evidence": [
     {
      "src": "S16",
@@ -167,28 +162,7 @@
    "value": "Early cataracts"
   }
  ],
- "urgent": [
-  {
-   "text": "Jaundice (yellowing of the skin or eyes) after taking metronidazole.",
-   "evidence": [
-    {
-     "src": "S15",
-     "quote": "We report here the case of a 21-year-old CS patient who presented with jaundice following one week of treatment with MTZ combined with spiramycin for dental care."
-    }
-   ],
-   "sign": "Jaundice after taking metronidazole"
-  },
-  {
-   "text": "Difficulty swallowing.",
-   "evidence": [
-    {
-     "src": "S5",
-     "quote": "Our review indicates that individuals with CS experience significant early delays and later declines in communication and swallowing abilities."
-    }
-   ],
-   "sign": "Difficulty swallowing"
-  }
- ],
+ "urgent": [],
  "how": [
   {
    "text": "Mutations in the ERCC6 or ERCC8 genes lead to a lack of functional CSA or CSB proteins.",
@@ -255,7 +229,7 @@
    "title": "All ages"
   },
   {
-   "text": "Progressive gait ataxia is frequent. In one case, progressive spasticity led to complete loss of ambulation by age ten, with severe rigid bilateral equinovarus deformity.",
+   "text": "Worsening unsteady walking is common. In one person, worsening muscle stiffness led to a full loss of the ability to walk by age ten. This was with severe, stiff, inward and downward turning of both feet.",
    "evidence": [
     {
      "src": "S1",
@@ -353,7 +327,7 @@
  ],
  "checks": [
   {
-   "text": "Continuous orthopedic surveillance is warranted, as recurrent contractures and new joint deformities are expected even after successful surgery.",
+   "text": "Ongoing checks by a bone specialist are needed. This is because tight joints and new joint problems are expected even after successful surgery.",
    "evidence": [
     {
      "src": "S4",
@@ -369,7 +343,7 @@
  ],
  "diagnosis": [
   {
-   "text": "A four-centre clinical, molecular and cellular analysis of 124 patients with CS has been carried out.",
+   "text": "A study of 124 people with Cockayne syndrome has been done. It looked at their health, genes, and cells. It was done across four centres.",
    "evidence": [
     {
      "src": "S16",
@@ -378,7 +352,7 @@
    ]
   },
   {
-   "text": "About half of the patients with symptoms diagnostic for CS show cutaneous photosensitivity and an abnormal cellular response to UV light due to mutations in either the ERCC8 / CSA or ERCC6 / CSB gene.",
+   "text": "About half of the people with signs that point to Cockayne syndrome have sensitive skin to light. Their cells also react abnormally to ultraviolet light. This is due to changes in either the ERCC8 or ERCC6 gene.",
    "evidence": [
     {
      "src": "S16",
@@ -389,7 +363,7 @@
  ],
  "alike": [
   {
-   "text": "The clinical features of XP-CS are very similar to those of CS without XP, with the exception of skin cancers in XP-CS. Patients with XP/CS manifest, in addition to CS features, the classical XP characteristics (skin pigmentation and extremely high skin cancer predisposition).",
+   "text": "The health signs of Cockayne syndrome with xeroderma pigmentosum are overall very similar to those of Cockayne syndrome without it, with the exception of skin cancers in the combined condition. People with both conditions also show the usual xeroderma pigmentosum signs, which include skin pigmentation and an extremely high chance of skin cancer.",
    "evidence": [
     {
      "src": "S7",
@@ -403,7 +377,7 @@
    "name": "Xeroderma pigmentosum (XP)"
   },
   {
-   "text": "Cockayne syndrome has been considered a progeria, and many of the clinical features resemble accelerated aging.",
+   "text": "Cockayne syndrome has been thought of as a type of early ageing. Many of its health signs look like fast ageing.",
    "evidence": [
     {
      "src": "S6",
@@ -431,7 +405,7 @@
    "title": "School and work"
   },
   {
-   "text": "In one case, at the six-month follow-up after surgery, the patient was able to stand with support and remained engaged in structured physiotherapy.",
+   "text": "In one person, at the six-month check after surgery, they could stand with help. They also kept taking part in planned physiotherapy.",
    "evidence": [
     {
      "src": "S4",
@@ -451,33 +425,7 @@
    "title": "Genetic counseling"
   }
  ],
- "differ": [
-  {
-   "q": "Genotype-phenotype correlation",
-   "a": {
-    "text": "Some studies suggest that the type of mutation can influence the severity of the condition. For example, truncated mutations in ERCC6 may lead to a more severe phenotype.",
-    "evidence": [
-     {
-      "src": "S11",
-      "quote": "Our findings indicate truncated mutation in CS lead to more severe CS phenotype and add to the genotype-phenotype correlations in CS."
-     }
-    ]
-   },
-   "b": {
-    "text": "Other large studies have found it difficult to establish clear genotype-phenotype relationships, noting that the same mutation can cause different forms of CS in different patients.",
-    "evidence": [
-     {
-      "src": "S16",
-      "quote": "Studies performed thus far have failed to delineate clear genotype-phenotype relationships."
-     },
-     {
-      "src": "S9",
-      "quote": "Another interesting observation is that the same mutation may cause different forms of CS in different patients."
-     }
-    ]
-   }
-  }
- ],
+ "differ": [],
  "ask": [
   {
    "when": "At diagnosis",
@@ -506,7 +454,7 @@
  ],
  "unknowns": [
   {
-   "text": "The genetic background may be a key factor that needs to be taken into account in studies on the development, diversification of forms, and manifestations of the disease.",
+   "text": "The genes a person has may be a key factor. This needs to be considered in studies on how the disease develops, how its forms differ, and how it shows up.",
    "evidence": [
     {
      "src": "S9",
@@ -515,7 +463,7 @@
    ]
   },
   {
-   "text": "There is a significant knowledge gap regarding the clinical complications of swallowing and communication in CS, as larger cohort studies have not systematically assessed these areas.",
+   "text": "The authors did not find larger cohort reports that systematically assessed swallowing and communication in CS quantitatively, which they say indicates significant knowledge gaps regarding clinical complications impacting quality of life.",
    "evidence": [
     {
      "src": "S5",

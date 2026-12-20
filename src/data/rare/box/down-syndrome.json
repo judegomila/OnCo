@@ -63,15 +63,20 @@
    "url": "https://doi.org/10.1242/dmm.029728",
    "kind": "review"
   },
-  "S24": {
-   "label": "De 2014: Epigallocatechin-3-gallate, a DYRK1A inhibitor, rescues cognitive deficits in Down syndrome mouse models and in humans",
-   "url": "https://doi.org/10.1002/mnfr.201300325",
-   "kind": "study"
-  },
   "S31": {
    "label": "Bloemers 2007: Down syndrome: a novel risk factor for respiratory syncytial virus bronchiolitis--a prospective birth-cohort study",
    "url": "https://doi.org/10.1542/peds.2007-0788",
    "kind": "study"
+  },
+  "S32": {
+   "label": "NCT07778654: Vestibular Stimulation Versus Foot Intrinsic Muscle Exercises in Children With Down Syndrome",
+   "url": "https://clinicaltrials.gov/study/NCT07778654",
+   "kind": "trial"
+  },
+  "S41": {
+   "label": "NCT07248267: Effects of Vojta Therapy on Functional Mobility and Gait Parameters in Children With Down Syndrome",
+   "url": "https://clinicaltrials.gov/study/NCT07248267",
+   "kind": "trial"
   },
   "S52": {
    "label": "NCT06911944: Amyloid Lowering for Alzheimer's in Down's With Donanemab Investigation",
@@ -133,7 +138,7 @@
    ]
   },
   {
-   "text": "People with Down syndrome have a reduced exercise capacity, which results from an interaction between low peak oxygen uptake and poor exercise economy. Chronotropic incompetence (the heart not reaching its expected maximum rate during exercise) is the primary cause of low peak oxygen uptake. Structured exercise training can improve physical fitness.",
+   "text": "What we know so far suggests that people with Down syndrome can exercise less because two things work together: their body takes in less oxygen at its hardest, and they use oxygen less efficiently while moving. There are several possible reasons for this. One is that the heart does not reach the highest speed it should during exercise. This has been shown to be the main reason their oxygen intake is low. What we know so far also suggests that exercise training can help improve how well they can exercise and how their body works.",
    "evidence": [
     {
      "src": "S8",
@@ -146,7 +151,7 @@
    ]
   },
   {
-   "text": "There are significant gaps in the evidence base for managing adults with Down syndrome. Clinical guidelines recommend screening for specific conditions, but the lack of high-quality evidence limits the strength of many recommendations.",
+   "text": "There are significant gaps in the evidence base for managing adults with Down syndrome. The lack of high-quality evidence limits the strength of many recommendations and compromises clinical decision-making.",
    "evidence": [
     {
      "src": "S2",
@@ -203,7 +208,7 @@
    ]
   },
   {
-   "text": "This extra copy leads to overexpression of many genes on chromosome 21.",
+   "text": "This extra copy leads to overexpression of many genes and changes in the proteome.",
    "evidence": [
     {
      "src": "S5",
@@ -223,7 +228,7 @@
  ],
  "ages": [
   {
-   "text": "Antenatal: The condition can be detected during pregnancy through ultrasound or genetic testing.",
+   "text": "Before birth: The condition can be found during pregnancy. This is done by combining a scan of the baby, a test of the mother's blood, and a test of cell-free DNA in the mother's blood. The cell-free DNA test has a detection rate of 99.5% for trisomy 21.",
    "evidence": [
     {
      "src": "S1",
@@ -238,7 +243,7 @@
    "title": "Prenatal detection"
   },
   {
-   "text": "Neonatal: Babies are born with characteristic features and may have congenital heart disease that requires examination.",
+   "text": "Neonatal: Infants with a new or prenatal diagnosis of Down syndrome should be examined for signs of congenital heart disease and ideally undergo echocardiography.",
    "evidence": [
     {
      "src": "S1",
@@ -268,7 +273,7 @@
    "title": "Childhood"
   },
   {
-   "text": "Adults are at high risk of developing conditions such as thyroid disease, diabetes, depression, obsessive-compulsive disorder, hearing loss, atlantoaxial subluxation, and Alzheimer's disease.",
+   "text": "Adults with Down syndrome have a high risk of getting some other health problems. These include thyroid disease (a problem with the gland in the neck that makes hormones), diabetes (too much sugar in the blood) and hearing loss. They also include depression and obsessive-compulsive disorder (unwanted thoughts that keep coming back and actions a person feels they must repeat). Two others are Alzheimer's disease, which affects memory and thinking, and atlantoaxial subluxation, where the top two bones of the neck slip out of line with each other.",
    "evidence": [
     {
      "src": "S7",
@@ -424,7 +429,7 @@
    "standing": "In use"
   },
   {
-   "text": "A clinical trial is underway to learn if donanemab can reduce levels of amyloid in the brain and if it is safe and well-tolerated in participants with Down syndrome.",
+   "text": "Researchers are running a trial of a medicine called donanemab in people with Down syndrome. They want to find out whether it can lower the amount of amyloid, a protein that can build up in the brain. They also want to find out whether the medicine is safe for the people taking part, and whether they can take it without too many side effects.",
    "evidence": [
     {
      "src": "S52",
@@ -435,6 +440,40 @@
    "use": "To reduce levels of amyloid in the brain in people with Down syndrome and Alzheimer's disease",
    "watch": "Safety and tolerability are being evaluated in the trial.",
    "standing": "In trials"
+  },
+  {
+   "text": "Two trials are testing physical therapy approaches for balance and movement in children with Down syndrome, including vestibular stimulation, foot muscle exercises, and Vojta therapy.",
+   "evidence": [
+    {
+     "src": "S32",
+     "quote": "This study will compare the effects of vestibular stimulation exercises and foot intrinsic muscle exercises on balance and functional mobility in children with Down syndrome aged 4-15 years."
+    },
+    {
+     "src": "S41",
+     "quote": "This randomized clinical trial investigates the effects of Vojta therapy on functional mobility and gait parameters in children with down syndrome."
+    }
+   ],
+   "name": "Physical therapy",
+   "use": "Balance, walking and movement in children with Down syndrome",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "Surgery can repair the heart defects that occur in Down syndrome, including atrioventricular septal defects. Early repair is important to lower the risk of high blood pressure in the lungs. People with Down syndrome have better survival after many types of heart surgery than people without Down syndrome, especially after repair of complete atrioventricular septal defect.",
+   "evidence": [
+    {
+     "src": "S4",
+     "quote": "In individuals with DS and CHD, early repair is essential in minimizing the risk of developing PAH, which increases perioperative risk and may preclude repair."
+    },
+    {
+     "src": "S4",
+     "quote": "In fact, people with DS have better survival outcomes than those without DS after many types of cardiac surgery, especially for the well-studied primary repair of complete AVSD."
+    }
+   ],
+   "name": "Surgical repair of congenital heart defects",
+   "use": "Repair of heart defects in people with Down syndrome",
+   "watch": "",
+   "standing": "In use"
   }
  ],
  "family": [

@@ -42,7 +42,7 @@
  },
  "summary": [
   {
-   "text": "Microtia is a congenital malformation of the outer ear, where the ear is reduced in size, has underdeveloped landmarks, or is misshapen. It is often associated with the absence or narrowing of the ear canal. The condition is more common in males and is usually unilateral, with the right side affected more often than the left.",
+   "text": "Microtia is a birth defect of the outer ear (pinna). The ear may be small, have parts that did not develop fully, or be misshapen. It often comes with a missing or very narrow ear canal. It is more common in boys and usually affects one side, more often the right.",
    "evidence": [
     {
      "src": "S6",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "text": "The exact cause of microtia is unknown, but it is associated with both genetic and environmental factors. In 35% to 55% of cases, it is part of a syndrome. Maternal diabetes and exposure to certain medications like retinoids or thalidomide during pregnancy have been linked to the condition.",
+   "text": "The exact cause of microtia is unknown, but it is associated with both genetic and environmental factors. In 35% to 55% of cases, it is part of a syndrome. Maternal exposure to medications like retinoids or thalidomide during pregnancy has been identified, and an association with maternal diabetes has been suggested.",
    "evidence": [
     {
      "src": "S6",
@@ -164,7 +164,7 @@
  "urgent": [],
  "how": [
   {
-   "text": "Maternal exposure to medications during pregnancy, such as retinoids and thalidomide, have been identified. An association between maternal diabetes and microtia has also been suggested.",
+   "text": "Taking certain medicines during pregnancy, such as retinoids or thalidomide, has been linked to microtia. A link between the mother having diabetes and microtia has also been suggested.",
    "evidence": [
     {
      "src": "S6",
@@ -264,7 +264,7 @@
  ],
  "body": [
   {
-   "text": "The outer ear (pinna) is small, misshapen, or has underdeveloped landmarks. The ear canal may be narrow or blocked.",
+   "text": "The outer ear (pinna) is small, misshapen, or has underdeveloped landmarks. The ear canal may be absent or extremely narrow.",
    "evidence": [
     {
      "src": "S6",
@@ -290,7 +290,7 @@
    "name": "Speech and language"
   },
   {
-   "text": "In some cases, microtia is associated with brain abnormalities such as holoprosencephaly, though this is occasional.",
+   "text": "In some cases, microtia is associated with holoprosencephaly, though this is occasional.",
    "evidence": [
     {
      "src": "S1",
@@ -366,7 +366,7 @@
    ]
   },
   {
-   "text": "A CT scan of the temporal bone is not recommended in the newborn period. It is typically reserved for just before hearing reconstructive surgical options are discussed, around age five, or if there is a concern for cholesteatoma.",
+   "text": "A CT scan of the bone around the ear is not recommended for a newborn. It is usually done just before talking about surgery to improve hearing, around age five, or if there is a worry about a cholesteatoma (a skin growth in the ear).",
    "evidence": [
     {
      "src": "S6",
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "text": "A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "text": "If the baby seems to have a group of related birth defects (a syndrome) at birth, a referral to a genetics specialist is recommended.",
    "evidence": [
     {
      "src": "S6",
@@ -386,7 +386,7 @@
  ],
  "alike": [
   {
-   "text": "Microtia is associated with syndromes such as Oculo-Auriculo-Vertebral Spectrum, Treacher Collins syndrome, and CHARGE syndrome. A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "text": "Microtia can be part of conditions such as Oculo-Auriculo-Vertebral Spectrum, Treacher Collins syndrome, and CHARGE syndrome. If the baby seems to have a group of related birth defects (a syndrome) at birth, a referral to a genetics specialist is recommended.",
    "evidence": [
     {
      "src": "S6",
@@ -402,7 +402,7 @@
  ],
  "treatments": [
   {
-   "text": "Bone conduction sound processors (BCSP) such as Cochlear BAHA or Ponto can be worn on a softband. They are recommended for children under five to manage conductive hearing loss.",
+   "text": "Bone conduction sound processors such as Cochlear BAHA or Ponto can be worn on a soft band. For children under five, this non-surgical option is recommended because some surgically implanted devices are only approved by the FDA for children aged five and over.",
    "evidence": [
     {
      "src": "S6",
@@ -414,12 +414,12 @@
     }
    ],
    "name": "Bone conduction sound processors (BCSP)",
-   "use": "Conductive hearing loss in children under 5",
+   "use": "Non-surgical hearing amplification in children under 5",
    "watch": "",
    "standing": "In use"
   },
   {
-   "text": "Active implants with direct bone conduction without skin penetration (Osia, BoneBridge) are currently FDA approved for patients 12 years of age and older.",
+   "text": "Active implants that send sound directly through bone without going through the skin (Osia, BoneBridge) are currently approved by the US Food and Drug Administration (FDA) for patients aged 12 and older.",
    "evidence": [
     {
      "src": "S6",
@@ -515,11 +515,28 @@
    "use": "For patients who prefer not to undergo surgery",
    "watch": "",
    "standing": "In use"
+  },
+  {
+   "text": "A behind-the-ear hearing aid is a small device worn on the ear that amplifies sound. For suitable candidates, an experienced surgeon can repair the ear canal so that the new anatomy can hold a traditional behind-the-ear aid, which can further improve hearing.",
+   "evidence": [
+    {
+     "src": "S6",
+     "quote": "Ultimately, an experienced atresia surgeon must candidly discuss the predicted hearing gain expected from surgery compared to the available implantable bone conduction hearing devices, as well as the option of fitting an ear-level air-conduction hearing aid in the reconstructed ear canal as a good means to further improve hearing."
+    },
+    {
+     "src": "S6",
+     "quote": "It is reasonable for experienced surgeons to obtain improved air conduction thresholds with atresia repair for suitable candidates and create the anatomy that would allow the patient to accommodate a traditional behind-the-ear hearing aid."
+    }
+   ],
+   "name": "Conventional air conduction hearing aids",
+   "use": "To improve hearing in a reconstructed ear canal after atresia repair",
+   "watch": "This applies to suitable candidates and depends on the surgeon creating anatomy that can hold the aid.",
+   "standing": "In use"
   }
  ],
  "family": [
   {
-   "text": "Microtia can be inherited in an autosomal dominant or autosomal recessive pattern. In non-syndromic or sporadic cases, no single genetic mutation has been identified.",
+   "text": "Microtia can be passed down in an autosomal dominant or autosomal recessive pattern. In cases that are not part of a syndrome or that happen by chance, no single gene change has been found.",
    "evidence": [
     {
      "src": "S1",
@@ -533,7 +550,7 @@
    "q": "Is microtia inherited in our family?"
   },
   {
-   "text": "A genetics referral is recommended if the child appears to be syndromic at birth.",
+   "text": "If the baby seems to have a group of related birth defects (a syndrome) at birth, a referral to a genetics specialist is recommended.",
    "evidence": [
     {
      "src": "S6",
@@ -545,7 +562,7 @@
  ],
  "living": [
   {
-   "text": "After age 3, it is important to pursue an Individualized Education Plan (IEP) or 504 (c) plan through the school system to set the child up for success in the classroom.",
+   "text": "After age 3, it is important to ask the school for an Individualized Education Plan (IEP) or a 504 plan to help the child succeed in class.",
    "evidence": [
     {
      "src": "S6",
@@ -555,7 +572,7 @@
    "title": "School"
   },
   {
-   "text": "Parents of a newborn with microtia may experience intense emotions, especially guilt and frustration. Families should be encouraged to explore support groups or online communities to minimize feelings of isolation.",
+   "text": "Parents of a newborn with microtia may feel strong emotions, especially guilt and frustration. Families should be encouraged to look into support groups or online communities to reduce feelings of being alone.",
    "evidence": [
     {
      "src": "S6",
@@ -569,7 +586,7 @@
    "title": "Mental health"
   },
   {
-   "text": "Patients do not have chest wall deformities or limitations in future activities or sports after rib cartilage harvest for autologous cartilage reconstruction.",
+   "text": "After taking rib cartilage for ear reconstruction, patients do not have chest wall problems or limits on future activities or sports.",
    "evidence": [
     {
      "src": "S6",
@@ -583,7 +600,7 @@
   {
    "q": "What is the best age for microtia reconstruction?",
    "a": {
-    "text": "Some surgeons prefer performing the surgery when the patient is between 7 and 10 years of age, while others prefer the patient to be 4-6 years of age.",
+    "text": "In children, 49% of surgeons who repair microtia prefer to operate when the child is 7 to 10 years old. 40% prefer to operate when the child is 4 to 6 years old.",
     "evidence": [
      {
       "src": "S3",
@@ -592,7 +609,7 @@
     ]
    },
    "b": {
-    "text": "Proponents of early reconstruction emphasize the avoidance of psychosocial bullying when the microtic ear is reconstructed prior to integration into school. Critics of early reconstruction emphasize the importance of the child's informed assent in a significant, life-altering, elective procedure.",
+    "text": "Those who support early repair say it helps avoid bullying at school. Those who oppose early repair say the child should be old enough to understand and agree to a major, non-urgent operation that changes their life.",
     "evidence": [
      {
       "src": "S6",
@@ -630,7 +647,7 @@
  ],
  "unknowns": [
   {
-   "text": "The exact cause of microtia and atresia is unknown, and there may be a variety of different etiologies.",
+   "text": "The exact cause of microtia and atresia (a missing or blocked ear canal) is unknown, and there may be many different causes.",
    "evidence": [
     {
      "src": "S6",
@@ -639,7 +656,7 @@
    ]
   },
   {
-   "text": "In non-syndromic or sporadic cases, no single genetic mutation has been identified.",
+   "text": "In cases not linked to a wider condition, or that happen by chance, no single gene change has been found.",
    "evidence": [
     {
      "src": "S6",
@@ -648,7 +665,7 @@
    ]
   },
   {
-   "text": "Whether or not children with unilateral hearing loss from aural atresia actually gain benefit from amplification is still an emerging area of research.",
+   "text": "It is not yet clear if children with hearing loss in one ear due to aural atresia get real benefit from hearing aids. This is still being studied. At least one group found that bone conduction devices helped children with one-sided aural atresia to locate sounds and understand speech better.",
    "evidence": [
     {
      "src": "S6",

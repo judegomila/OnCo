@@ -1,0 +1,910 @@
+{
+ "orpha": "1915",
+ "slug": "fetal-alcohol-syndrome",
+ "name": "Fetal alcohol syndrome",
+ "synonyms": [
+  "ARND",
+  "Alcohol-related birth defects",
+  "Alcohol-related neurodevelopmental disorder",
+  "FAS",
+  "FASD",
+  "Fetal alcohol spectrum disorders",
+  "ARBD"
+ ],
+ "generated": "2026-12-20",
+ "model": "qwen3.8-27b (draft), claude-opus-5-5 (check)",
+ "sources": {
+  "S1": {
+   "label": "Orphanet ORPHA:1915",
+   "url": "https://www.orpha.net/en/disease/detail/1915",
+   "kind": "orphanet"
+  },
+  "S3": {
+   "label": "Wozniak 2019: Clinical presentation, diagnosis, and management of fetal alcohol spectrum disorder",
+   "url": "https://doi.org/10.1016/s1474-4422(19)30150-4",
+   "kind": "guideline"
+  },
+  "S4": {
+   "label": "Bertrand 2005: Guidelines for identifying and referring persons with fetal alcohol syndrome",
+   "url": "https://doi.org/10.1037/e491112006-001",
+   "kind": "guideline"
+  },
+  "S5": {
+   "label": "Peadon 2010: Distinguishing between attention-deficit hyperactivity and fetal alcohol spectrum disorders in children: clinical guidelines",
+   "url": "https://doi.org/10.2147/ndt.s7256",
+   "kind": "guideline"
+  },
+  "S7": {
+   "label": "Landgraf 2013: Diagnosis of fetal alcohol syndrome (FAS): German guideline version 2013",
+   "url": "https://doi.org/10.1016/j.ejpn.2013.03.008",
+   "kind": "guideline"
+  },
+  "S9": {
+   "label": "Paley 2009: Intervention for individuals with fetal alcohol spectrum disorders: treatment approaches and case management",
+   "url": "https://doi.org/10.1002/ddrr.67",
+   "kind": "guideline"
+  },
+  "S10": {
+   "label": "Popova 2017: Estimation of national, regional, and global prevalence of alcohol use during pregnancy and fetal alcohol syndrome: a systematic review and meta-analysis",
+   "url": "https://doi.org/10.1016/s2214-109x(17)30021-9",
+   "kind": "review"
+  },
+  "S12": {
+   "label": "Popova 2023: Fetal alcohol spectrum disorders",
+   "url": "https://doi.org/10.1038/s41572-023-00420-x",
+   "kind": "review"
+  },
+  "S14": {
+   "label": "Gupta 2016: An Update on Fetal Alcohol Syndrome-Pathogenesis, Risks, and Treatment",
+   "url": "https://doi.org/10.1111/acer.13135",
+   "kind": "review"
+  },
+  "S15": {
+   "label": "Weyrauch 2017: Comorbid Mental Disorders in Fetal Alcohol Spectrum Disorders: A Systematic Review",
+   "url": "https://doi.org/10.1097/dbp.0000000000000440",
+   "kind": "review"
+  },
+  "S16": {
+   "label": "Eberhart 2016: The Genetics of Fetal Alcohol Spectrum Disorders",
+   "url": "https://doi.org/10.1111/acer.13066",
+   "kind": "review"
+  },
+  "S18": {
+   "label": "Del 2017: A review of the physical features of the fetal alcohol spectrum disorders",
+   "url": "https://doi.org/10.1016/j.ejmg.2016.10.004",
+   "kind": "review"
+  },
+  "S24": {
+   "label": "Payne 2005: Health professionals' knowledge, practice and opinions about fetal alcohol syndrome and alcohol consumption in pregnancy",
+   "url": "https://doi.org/10.1111/j.1467-842x.2005.tb00251.x",
+   "kind": "study"
+  },
+  "S25": {
+   "label": "Wozniak 2015: Choline supplementation in children with fetal alcohol spectrum disorders: a randomized, double-blind, placebo-controlled trial",
+   "url": "https://doi.org/10.3945/ajcn.114.099168",
+   "kind": "study"
+  },
+  "S26": {
+   "label": "O'Connor 2006: A controlled social skills training for children with fetal alcohol spectrum disorders",
+   "url": "https://doi.org/10.1037/0022-006x.74.4.639",
+   "kind": "study"
+  },
+  "S29": {
+   "label": "Oesterheld 1998: Effectiveness of methylphenidate in Native American children with fetal alcohol syndrome and attention deficit/hyperactivity disorder: a controlled pilot study",
+   "url": "https://doi.org/10.1089/cap.1998.8.39",
+   "kind": "study"
+  },
+  "S34": {
+   "label": "NCT05686473: Psychoeducation of Parents to Children With FASD",
+   "url": "https://clinicaltrials.gov/study/NCT05686473",
+   "kind": "trial"
+  },
+  "S35": {
+   "label": "NCT06847165: Trigeminal Nerve Stimulation for Children With Prenatal Alcohol Exposure",
+   "url": "https://clinicaltrials.gov/study/NCT06847165",
+   "kind": "trial"
+  },
+  "S36": {
+   "label": "NCT06005181: The Synchrony Study: Examining Music Training for Children With FASD",
+   "url": "https://clinicaltrials.gov/study/NCT06005181",
+   "kind": "trial"
+  },
+  "S37": {
+   "label": "NCT05456321: CIFASD 5 tDCS and Cognitive Training",
+   "url": "https://clinicaltrials.gov/study/NCT05456321",
+   "kind": "trial"
+  },
+  "S38": {
+   "label": "NCT05960461: Families Moving Forward (FMF) Connect Pro for Mental Health Providers",
+   "url": "https://clinicaltrials.gov/study/NCT05960461",
+   "kind": "trial"
+  },
+  "S42": {
+   "label": "NCT07717190: Long-term Sustainability of the Effects of Dog-Assisted Therapy in Children and Adolescents With Fetal Alcohol Spectrum Disorder: a 12-month Longitudinal Study",
+   "url": "https://clinicaltrials.gov/study/NCT07717190",
+   "kind": "trial"
+  },
+  "S44": {
+   "label": "NCT07016009: Thrive Person-Centered Planning Program for Young Adults With Fetal Alcohol Spectrum Disorders",
+   "url": "https://clinicaltrials.gov/study/NCT07016009",
+   "kind": "trial"
+  }
+ },
+ "tldr": {
+  "text": "Fetal alcohol syndrome is a lifelong condition caused by alcohol exposure before birth. It can affect growth, the face, and the brain, and it is not inherited.",
+  "evidence": [
+   {
+    "src": "S4",
+    "quote": "Fetal alcohol syndrome (FAS) results from maternal alcohol use during pregnancy and carries lifelong consequences."
+   },
+   {
+    "src": "S1",
+    "quote": "Inheritance: Not applicable."
+   },
+   {
+    "src": "S9",
+    "quote": "The most severe consequence of such exposure, fetal alcohol syndrome (FAS), is characterized by a distinct constellation of characteristic facial anomalies, growth retardation, and central nervous system (CNS) dysfunction."
+   }
+  ]
+ },
+ "summary": [
+  {
+   "text": "Fetal alcohol syndrome (FAS) is the most severe form of fetal alcohol spectrum disorders (FASD), a group of conditions caused by alcohol exposure before birth. It is characterised by growth problems, a specific pattern of facial features, and problems with the central nervous system.",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The most severe consequence of such exposure, fetal alcohol syndrome (FAS), is characterized by a distinct constellation of characteristic facial anomalies, growth retardation, and central nervous system (CNS) dysfunction."
+    },
+    {
+     "src": "S12",
+     "quote": "PAE can cause fetal alcohol spectrum disorders (FASD), which are characterized by neurodevelopmental impairment with or without facial dysmorphology, congenital anomalies and poor growth."
+    }
+   ]
+  },
+  {
+   "text": "Fetal alcohol spectrum disorder is underdiagnosed. Diagnosis is difficult because mothers' drinking histories are often unreliable, there are no sensitive blood tests, and the facial features are not always present.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "Although prenatal alcohol exposure causes craniofacial anomalies, growth retardation, neurological abnormalities, cognitive impairment, and birth defects, fetal alcohol spectrum disorder is underdiagnosed."
+    },
+    {
+     "src": "S3",
+     "quote": "However, diagnosis remains challenging because of the poor reliability of self-reported maternal drinking histories, an absence of sensitive biomarkers, and the infrequency of diagnostic dysmorphic facial features among individuals with fetal alcohol spectrum disorder."
+    }
+   ]
+  },
+  {
+   "text": "A diagnosis of FAS can be made even if it is not known whether the mother drank alcohol, provided the physical features and brain problems are present and other causes are ruled out. The German guideline requires at least one growth deficit, three defined facial characteristics, and one central nervous system anomaly.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "If all of these features are present and differential diagnoses are excluded, the diagnosis of FAS can be made even if alcohol exposure during pregnancy is not confirmed."
+    },
+    {
+     "src": "S7",
+     "quote": "The following diagnostic criteria for FAS resulted: at least one deficit of growth, three defined facial characteristics and one functional or structural anomaly of the central nervous system."
+    }
+   ]
+  },
+  {
+   "text": "People with FAS often have intellectual disability and learning difficulties. Long-term studies show high rates of mental health problems, disrupted education, and trouble with the law in adolescents and young adults with FASD.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Intellectual disability: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%). Specific learning disability: Very frequent (99-80%)."
+    },
+    {
+     "src": "S5",
+     "quote": "Long-term studies show that adolescents and young adults with FASD have high rates of secondary disabilities including mental health problems (90%), inappropriate sexual behavior (49%), disrupted school education (60%), and trouble with the law (60%)."
+    }
+   ]
+  },
+  {
+   "text": "There is no approved medicine that reverses the damage of FAS. Early diagnosis can improve outcomes.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "The treatment options for FAS have recently started to be explored although none are currently approved clinically."
+    },
+    {
+     "src": "S4",
+     "quote": "Early recognition of FAS can result in better outcomes for persons who receive a diagnosis."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "How common it is",
+   "evidence": [
+    {
+     "src": "S10",
+     "quote": "the estimated prevalence of FAS in the general population was 14·6 per 10 000 people (95% CI 9·4-23·3)."
+    }
+   ],
+   "value": "14.6 per 10,000"
+  },
+  {
+   "text": "Fetal alcohol spectrum disorder (FASD) is a leading preventable cause of birth defects and developmental disability.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "FASD are a leading preventable cause of birth defects and developmental disability."
+    }
+   ],
+   "value": "Leading preventable cause"
+  },
+  {
+   "text": "Attention deficit hyperactivity disorder (ADHD) is the most commonly reported mental health diagnosis in people exposed to alcohol before birth.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "ADHD is the most commonly reported mental health diagnosis in individuals with prenatal alcohol exposure."
+    }
+   ],
+   "value": "Most common mental health diagnosis"
+  },
+  {
+   "text": "No safe dose of alcohol in pregnancy has been established",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "A safe dose of alcohol use during pregnancy has not been established."
+    }
+   ],
+   "value": "No safe dose"
+  }
+ ],
+ "urgent": [],
+ "how": [
+  {
+   "text": "Alcohol crosses the placenta and reaches the developing baby.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "Alcohol readily crosses the placenta and may disrupt fetal development."
+    }
+   ]
+  },
+  {
+   "text": "The baby's body processes alcohol more slowly than the mother's, so it stays in the baby's system longer.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "The differences in maternal and fetal enzymes, in terms of abundance and efficiency, in addition to reduced elimination, allow for alcohol to have a prolonged effect on the fetus."
+    }
+   ]
+  },
+  {
+   "text": "Alcohol can harm the developing baby through several methods. These include reactive oxygen species, lower levels of the body's own antioxidants, damage to mitochondria, lipid peroxidation, disrupted connections between brain cells, narrowed blood vessels in the placenta, and blocking of cofactors needed for fetal growth and development.",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "This can act as a teratogen through numerous methods including reactive oxygen species (generated as by products of CYP2E1), decreased endogenous antioxidant levels, mitochondrial damage, lipid peroxidation, disrupted neuronal cell-cell adhesion, placental vasoconstriction, and inhibition of cofactors required for fetal growth and development."
+    }
+   ]
+  },
+  {
+   "text": "Fetal alcohol syndrome (FAS) is the most severe result of alcohol exposure before birth. It is marked by a specific set of facial features, slow growth, and problems with the central nervous system (CNS).",
+   "evidence": [
+    {
+     "src": "S9",
+     "quote": "The most severe consequence of such exposure, fetal alcohol syndrome (FAS), is characterized by a distinct constellation of characteristic facial anomalies, growth retardation, and central nervous system (CNS) dysfunction."
+    }
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "text": "More alcohol reaching the baby and continued drinking during any stage of pregnancy are linked to a higher risk of fetal alcohol syndrome (FAS).",
+   "evidence": [
+    {
+     "src": "S14",
+     "quote": "Increased fetal exposure to alcohol and sustained alcohol intake during any trimester of pregnancy is associated with an increased risk of FAS."
+    }
+   ],
+   "age": "Antenatal",
+   "title": "Before birth"
+  },
+  {
+   "text": "The condition is present from birth.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Age of onset: Antenatal, Neonatal."
+    }
+   ],
+   "age": "Neonatal",
+   "title": "At birth"
+  },
+  {
+   "text": "Long-term studies found that teenagers and young adults with fetal alcohol spectrum disorder (FASD) often have further difficulties, known as secondary disabilities. Mental health problems affected 90%. Disrupted schooling affected 60%, and 60% had been in trouble with the law. Inappropriate sexual behaviour affected 49%.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Long-term studies show that adolescents and young adults with FASD have high rates of secondary disabilities including mental health problems (90%), inappropriate sexual behavior (49%), disrupted school education (60%), and trouble with the law (60%)."
+    }
+   ],
+   "age": "Adolescence and young adulthood",
+   "title": "Adolescence and young adulthood"
+  }
+ ],
+ "body": [
+  {
+   "text": "A smaller than usual head and unusual behaviour are both very common, seen in 80% to 99% of people. In people with fetal alcohol spectrum disorder, brain scans show differences from what is expected. These affect the brain's structure and how its outer layer (the cortex) develops. They also affect the fine detail of the brain's wiring (white matter), and how well different areas of the brain work together.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Microcephaly: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Atypical behavior: Very frequent (99-80%)."
+    },
+    {
+     "src": "S3",
+     "quote": "Neuroimaging shows abnormalities in brain structure, cortical development, white matter microstructure, and functional connectivity in individuals with fetal alcohol spectrum disorder."
+    }
+   ],
+   "part": "Brain and nervous system",
+   "name": "Brain and nervous system"
+  },
+  {
+   "text": "A thin upper lip, a smooth area between the nose and lip (philtrum), and short eye openings are characteristic of fetal alcohol syndrome.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "Physical features are necessary for the diagnosis of the fetal alcohol syndrome (FAS) and partial pFAS. Moreover, these features are specific and a diagnosis of FAS can be made even in the absence of knowledge of PAE. Not only growth deficits, microcephaly and the 3 facial features (short palpebral fissures, smooth philtrum and narrow vermillion of the upper lip) are characteristic"
+    },
+    {
+     "src": "S5",
+     "quote": "Individuals with FAS have specific facial features (including short palpebral fissures, flat philtrum, and thin upper lip), impaired prenatal and/or postnatal growth, and structural or functional problems of the central nervous system."
+    }
+   ],
+   "part": "Face",
+   "name": "Face"
+  },
+  {
+   "text": "Being smaller than expected before and after birth is very common.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Intrauterine growth retardation: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+    }
+   ],
+   "part": "Growth",
+   "name": "Growth"
+  },
+  {
+   "text": "A hole in the wall between the heart's upper chambers (atrial septal defect) can occur.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Atrial septal defect: Frequent (79-30%)."
+    }
+   ],
+   "part": "Heart",
+   "name": "Heart"
+  },
+  {
+   "text": "Problems with eye alignment (strabismus), drooping eyelids (ptosis), and small eyes (microphthalmia) can occur.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Strabismus: Frequent (79-30%). Ptosis: Frequent (79-30%). Microphthalmia: Frequent (79-30%)."
+    }
+   ],
+   "part": "Eyes",
+   "name": "Eyes"
+  },
+  {
+   "text": "Joint stiffness and problems with the spine can occur.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Joint stiffness: Frequent (79-30%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Vertebral segmentation defect: Frequent (79-30%)."
+    }
+   ],
+   "part": "Bones and joints",
+   "name": "Bones and joints"
+  },
+  {
+   "text": "Problems with how the immune system works can occur.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Abnormality of immune system physiology: Frequent (79-30%)."
+    }
+   ],
+   "part": "Immune system",
+   "name": "Immune system"
+  }
+ ],
+ "checks": [],
+ "diagnosis": [
+  {
+   "text": "Fetal alcohol syndrome (FAS) is diagnosed by looking for specific facial features, growth problems, and brain or nervous system issues. A diagnosis can be made even if it is not known whether the mother drank, as long as all these features are present and other causes are ruled out.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Individuals with FAS have specific facial features (including short palpebral fissures, flat philtrum, and thin upper lip), impaired prenatal and/or postnatal growth, and structural or functional problems of the central nervous system."
+    },
+    {
+     "src": "S5",
+     "quote": "If all of these features are present and differential diagnoses are excluded, the diagnosis of FAS can be made even if alcohol exposure during pregnancy is not confirmed."
+    },
+    {
+     "src": "S7",
+     "quote": "Confirmation of intrauterine alcohol exposure is not considered as a prerequisite for FAS diagnosis."
+    }
+   ]
+  },
+  {
+   "text": "The facial features to look for include a thin upper lip, a smooth philtrum (the area between the nose and lip), and short eye openings. Other features such as a narrow face and small jaw can also be present.",
+   "evidence": [
+    {
+     "src": "S18",
+     "quote": "the 3 facial features (short palpebral fissures, smooth philtrum and narrow vermillion of the upper lip) are characteristic"
+    },
+    {
+     "src": "S1",
+     "quote": "Narrow face: Very frequent (99-80%)."
+    },
+    {
+     "src": "S1",
+     "quote": "Micrognathia: Frequent (79-30%)."
+    }
+   ]
+  },
+  {
+   "text": "Diagnosis of fetal alcohol spectrum disorder (FASD) is often missed or delayed. It remains difficult because mothers' own accounts of drinking are not always reliable, there are no sensitive biomarkers, and the facial features are not always present. Fetal alcohol syndrome (FAS) is likely to be under-ascertained in Australia because health professionals lack knowledge of it.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The social and economic effects of FASD are profound, but the diagnosis is often missed or delayed and receives little public recognition."
+    },
+    {
+     "src": "S3",
+     "quote": "However, diagnosis remains challenging because of the poor reliability of self-reported maternal drinking histories, an absence of sensitive biomarkers, and the infrequency of diagnostic dysmorphic facial features among individuals with fetal alcohol spectrum disorder."
+    },
+    {
+     "src": "S24",
+     "quote": "FAS is likely to be under-ascertained in Australia due to a lack of knowledge of FAS by health professionals."
+    }
+   ]
+  },
+  {
+   "text": "There is an absence of sensitive biomarkers for diagnosis.",
+   "evidence": [
+    {
+     "src": "S3",
+     "quote": "an absence of sensitive biomarkers"
+    }
+   ]
+  }
+ ],
+ "alike": [
+  {
+   "text": "Children with fetal alcohol spectrum disorder (FASD) may have a different pattern of attention problems than children with ADHD alone. They may also respond differently to medication.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "there is evidence that children with FASD have a different profile on the four-factor model of attention than children with ADHD who do not have FASD."
+    },
+    {
+     "src": "S5",
+     "quote": "children with FASD appear to have a differential response to methylphenidate and dexamphetamine."
+    }
+   ],
+   "name": "Attention deficit hyperactivity disorder (ADHD)"
+  }
+ ],
+ "treatments": [
+  {
+   "text": "Methylphenidate is a stimulant medicine used to treat ADHD. In a small pilot study of 4 children with FAS or partial FAS and ADHD, it improved hyperactivity scores but not attention. Side effects were similar to those seen in other children.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Medications for ADHD include stimulant (methylphenidate and dexamphetamine) and nonstimulant medications (eg, atomoxetine)."
+    },
+    {
+     "src": "S29",
+     "quote": "This pilot study was designed to assess the short-term effectiveness and side effects of methylphenidate in treating symptoms of attention deficit hyperactivity disorder (ADHD) in Native American children (5 to 12 years old) with documented fetal alcohol syndrome (FAS) or partial fetal alcohol syndrome."
+    },
+    {
+     "src": "S29",
+     "quote": "Using strict criteria for the diagnosis of FAS and ADHD, a randomized double-blind cross-over study of two placebos and a fixed dose of methylphenidate was completed in 4 Native American children in a residential school."
+    },
+    {
+     "src": "S29",
+     "quote": "Methylphenidate significantly improved scores of the Hyperactivity Index Scale on the CPRS-48 and the CTRS-39 but not the Daydreaming-Attention score on the CTRS-39."
+    },
+    {
+     "src": "S29",
+     "quote": "Side effects were similar to those traditionally found in other populations."
+    }
+   ],
+   "name": "Methylphenidate",
+   "use": "To treat ADHD symptoms in children with FAS or partial FAS",
+   "watch": "May not improve attention. Side effects similar to other populations. Evidence from a very small pilot study (4 children).",
+   "standing": "In use"
+  },
+  {
+   "text": "Dexamphetamine is a stimulant medicine used to treat ADHD. There is some evidence that children with fetal alcohol spectrum disorder (FASD) may respond better to dexamphetamine than to methylphenidate, but the evidence is limited.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "Clinicians should consider trialing dexamphetamine first, because there is some evidence suggesting that children with FASD have a preferential response to dexamphetamine over methylphenidate."
+    },
+    {
+     "src": "S5",
+     "quote": "In a case series of 30 children with FASD and ADHD, 22% (of 23 children) responded to methylphenidate, while 79% (of 19 children) responded to dexamphetamine."
+    }
+   ],
+   "name": "Dexamphetamine",
+   "use": "To treat ADHD symptoms in children with FASD",
+   "watch": "Evidence is limited. May be preferred over methylphenidate in FASD, but more research is needed.",
+   "standing": "In use"
+  },
+  {
+   "text": "Two studies are looking at how well atomoxetine works. One of these is a randomised controlled trial. We do not yet know enough about using atomoxetine for FASD.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "The role of atomoxetine is being assessed in two studies including one randomized controlled trial."
+    },
+    {
+     "src": "S5",
+     "quote": "The evidence regarding atomoxetine use in FASD is pending."
+    }
+   ],
+   "name": "Atomoxetine",
+   "use": "To treat ADHD symptoms in children with FASD",
+   "watch": "Evidence is pending.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Choline is a nutrient that is being studied as a way to improve memory in children with FASD. A pilot study of 60 children found it was feasible and well tolerated, but the results need more research.",
+   "evidence": [
+    {
+     "src": "S25",
+     "quote": "The study was a double-blind, randomized, placebo-controlled pilot trial in children (aged 2.5-5 y at enrollment) with FASDs (n = 60) who received 500 mg choline or a placebo daily for 9 mo."
+    },
+    {
+     "src": "S25",
+     "quote": "The administration proved feasible, and choline was well tolerated."
+    },
+    {
+     "src": "S25",
+     "quote": "This pilot study suggests that an additional evaluation of choline supplementation as an intervention for memory functioning in children with FASDs is warranted."
+    }
+   ],
+   "name": "Choline",
+   "use": "To improve memory in children with FASD",
+   "watch": "Evidence from a pilot study. More research needed.",
+   "standing": "In trials"
+  },
+  {
+   "text": "A study of 100 children found that a child friendship training programme improved social skills and reduced problem behaviours, according to parents, but teachers did not report the same improvement.",
+   "evidence": [
+    {
+     "src": "S26",
+     "quote": "The efficacy of a child friendship training (CFT) versus a delayed treatment control (DTC) was assessed for 100 children ages 6 to 12 years with FASD."
+    },
+    {
+     "src": "S26",
+     "quote": "Children in the CFT showed clear evidence of improvement in their knowledge of appropriate social behavior, and according to parent report, CFT resulted in improved social skills and fewer problem behaviors compared with DTC."
+    },
+    {
+     "src": "S26",
+     "quote": "Teachers did not report improvement as a function of social skills treatment."
+    }
+   ],
+   "name": "Social skills training",
+   "use": "To improve social skills and reduce problem behaviours in children with FASD",
+   "watch": "Improvements may not be seen in the classroom. Evidence from one study.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Trigeminal nerve stimulation (TNS) is being studied for the first time in children with ADHD associated with prenatal alcohol exposure. It is FDA-cleared for ADHD generally.",
+   "evidence": [
+    {
+     "src": "S35",
+     "quote": "TNS has been successful in treating pediatric ADHD generally and it is US Food and Drug Administration (FDA)-cleared for this condition. But this will be the first time it is tried for ADHD specifically associated with PAE."
+    }
+   ],
+   "name": "Trigeminal nerve stimulation (TNS)",
+   "use": "To treat ADHD symptoms in children with prenatal alcohol exposure",
+   "watch": "First time being tried for ADHD associated with prenatal alcohol exposure.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Music training is being studied to see if it can improve behavioural or cognitive performance in children with FASD.",
+   "evidence": [
+    {
+     "src": "S36",
+     "quote": "The goal of this clinical trial is to examine if music training improves behavioral or cognitive performance in children with prenatal alcohol exposure who meet research criteria for a fetal alcohol spectrum disorder."
+    }
+   ],
+   "name": "Music training",
+   "use": "To improve behavioural or cognitive performance in children with FASD",
+   "watch": "Being studied in a clinical trial.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Cognitive training with transcranial direct current stimulation (tDCS) is being studied in children and adolescents with prenatal alcohol exposure. This is a randomized placebo-controlled trial.",
+   "evidence": [
+    {
+     "src": "S37",
+     "quote": "This is a randomized placebo-controlled trial of cognitive training with transcranial direct current stimulation (tDCS) for children and adolescents (ages 8 - 17 years) with prenatal alcohol exposure (PAE)."
+    }
+   ],
+   "name": "Cognitive training with tDCS",
+   "use": "To improve cognitive function in children and adolescents with prenatal alcohol exposure",
+   "watch": "Being studied in a clinical trial.",
+   "standing": "In trials"
+  },
+  {
+   "text": "Dog-assisted therapy is being studied to see if it can help children and adolescents with FASD improve social skills, behaviour, quality of life, and emotional well-being.",
+   "evidence": [
+    {
+     "src": "S42",
+     "quote": "This study looks at whether dog-assisted therapy helps children and adolescents with fetal alcohol spectrum disorder improve social skills, behavior, quality of life, and emotional well-being, and whether these benefits last over time."
+    }
+   ],
+   "name": "Dog-assisted therapy",
+   "use": "To improve social skills, behaviour, quality of life, and emotional well-being in children and adolescents with FASD",
+   "watch": "Being studied in a clinical trial.",
+   "standing": "In trials"
+  },
+  {
+   "text": "A trial is testing a caregiver app called Families Moving Forward Connect Pro, which is used with mental health providers to support families of people with fetal alcohol spectrum disorders.",
+   "evidence": [
+    {
+     "src": "S38",
+     "quote": "The goal of this clinical trial is to test a new provider-assisted version of the caregiver Families Moving Forward (FMF) Connect app (\"FMF Connect Pro\") with mental health providers in the United States. In FMF Connect Pro, mental health providers learn to do routine screening for prenatal alcohol exposure, diagnose fetal alcohol spectrum disorders (FASD), and support families in using the FMF Connect caregiver app."
+    }
+   ],
+   "name": "Families Moving Forward",
+   "use": "Supporting families of people with fetal alcohol spectrum disorders",
+   "watch": "",
+   "standing": "In trials"
+  },
+  {
+   "text": "A trial is testing a psychoeducation programme for parents of children with fetal alcohol spectrum disorders, aiming to help parents better understand and respond to their child's neurodevelopmental disabilities.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "By longitudinal, prospective research in children and adolescents with Fetal Alcohol Spectrum Disorders (FASD) and their parents to explore the beneficial effects of participating in a standardized intervention program in order to treat and reduce the consequences of early brain damage. By using elements from international programs based on psychoeducation and parent training, the investigators aim to help parents to better understand and respond to the neurodevelopmental disabilities of their children, and thereby improving behavioral problems and self-regulation deficits."
+    }
+   ],
+   "name": "Parent training and family support programmes",
+   "use": "Helping parents understand and respond to their child's neurodevelopmental disabilities",
+   "watch": "",
+   "standing": "In trials"
+  }
+ ],
+ "family": [
+  {
+   "text": "FAS is not passed down from parents. A child's genes may affect how much harm alcohol does to the baby.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Inheritance: Not applicable."
+    },
+    {
+     "src": "S16",
+     "quote": "The term \"fetal alcohol spectrum disorders\" (FASD) defines the full range of ethanol (EtOH)-induced birth defects. Numerous variables influence the phenotypic outcomes of embryonic EtOH exposure. Among these variables, genetics appears to play an important role, yet our understanding of the genetic predisposition to FASD is still in its infancy."
+    }
+   ],
+   "q": "Is FAS inherited?"
+  },
+  {
+   "text": "No one has been able to show that any amount of alcohol is safe to drink while pregnant.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "A safe dose of alcohol use during pregnancy has not been established."
+    }
+   ],
+   "q": "How can we prevent FAS?"
+  }
+ ],
+ "living": [
+  {
+   "text": "Very often, people with fetal alcohol syndrome (FAS) have a specific learning disability, which means difficulty with particular skills used in learning. Fetal alcohol spectrum disorder (FASD) is the wider group of conditions that includes FAS. Studies that followed people over a long time found that many teenagers and young adults with FASD have had their schooling disrupted.",
+   "evidence": [
+    {
+     "src": "S1",
+     "quote": "Specific learning disability: Very frequent (99-80%)."
+    },
+    {
+     "src": "S5",
+     "quote": "Long-term studies show that adolescents and young adults with FASD have high rates of secondary disabilities including mental health problems (90%), inappropriate sexual behavior (49%), disrupted school education (60%), and trouble with the law (60%)."
+    }
+   ],
+   "title": "School"
+  },
+  {
+   "text": "A person-centred planning programme is being evaluated for young adults with FASD.",
+   "evidence": [
+    {
+     "src": "S44",
+     "quote": "This study evaluates the Thrive person centered planning program for young adults with fetal alcohol spectrum disorders."
+    }
+   ],
+   "title": "Work"
+  },
+  {
+   "text": "Mental health problems are very common in teenagers and young adults with FASD. Doctors who treat mental health should think about FASD when they diagnose and treat mental illness.",
+   "evidence": [
+    {
+     "src": "S15",
+     "quote": "Mental health providers should routinely consider FASD in the diagnosis and management of mental illness and developmental disorders."
+    },
+    {
+     "src": "S5",
+     "quote": "Long-term studies show that adolescents and young adults with FASD have high rates of secondary disabilities including mental health problems (90%)"
+    }
+   ],
+   "title": "Mental health"
+  },
+  {
+   "text": "A trial is aiming to help parents better understand and respond to the neurodevelopmental disabilities of their children with FASD, and thereby improving behavioral problems and self-regulation deficits.",
+   "evidence": [
+    {
+     "src": "S34",
+     "quote": "the investigators aim to help parents to better understand and respond to the neurodevelopmental disabilities of their children, and thereby improving behavioral problems and self-regulation deficits."
+    }
+   ],
+   "title": "Behaviour"
+  },
+  {
+   "text": "Fetal alcohol spectrum disorder (FASD) has very serious effects on people's social lives and finances, and on society. Some things urgently need to happen. People with FASD should face less stigma (unfair judgement), have fair access to services and have a better quality of life. FASD also needs to be prevented in future generations.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "The social and economic effects of FASD are profound, but the diagnosis is often missed or delayed and receives little public recognition."
+    },
+    {
+     "src": "S12",
+     "quote": "Imperatives include reducing stigma, equitable access to services, improved quality of life for people with FASD and FASD prevention in future generations."
+    }
+   ],
+   "title": "Quality of life"
+  }
+ ],
+ "differ": [
+  {
+   "q": "What is the prevalence of FAS?",
+   "a": {
+    "text": "A review of studies estimated that 14.6 in every 10,000 people have fetal alcohol syndrome (FAS).",
+    "evidence": [
+     {
+      "src": "S10",
+      "quote": "the estimated prevalence of FAS in the general population was 14·6 per 10 000 people (95% CI 9·4-23·3)."
+     }
+    ]
+   },
+   "b": {
+    "text": "Orphanet lists the prevalence at birth in Europe as 1-9 per 100,000, and in Germany as 1-5 per 10,000.",
+    "evidence": [
+     {
+      "src": "S1",
+      "quote": "Prevalence at birth, Europe: 1-9 / 100 000. Prevalence at birth, Austria: 1-9 / 100 000. Prevalence at birth, Belgium: 1-9 / 100 000. Prevalence at birth, Germany: 1-5 / 10 000."
+     }
+    ]
+   }
+  },
+  {
+   "q": "How common is ADHD in FASD?",
+   "a": {
+    "text": "According to one guideline, up to 94% of people who were exposed to a lot of alcohol in the womb are diagnosed with attention deficit hyperactivity disorder (ADHD). ADHD is a condition that affects attention, activity levels and impulse control.",
+    "evidence": [
+     {
+      "src": "S5",
+      "quote": "Although attention deficit hyperactivity disorder (ADHD) is diagnosed in up to 94% of individuals with heavy prenatal alcohol exposure"
+     }
+    ]
+   },
+   "b": {
+    "text": "A review of studies found that attention deficit hyperactivity disorder (ADHD) occurred in 50% of people with fetal alcohol spectrum disorder (FASD).",
+    "evidence": [
+     {
+      "src": "S15",
+      "quote": "Attention-deficit/hyperactivity disorder occurred in 50% of persons with FASD (10 times the expected rate)."
+     }
+    ]
+   }
+  }
+ ],
+ "ask": [
+  {
+   "when": "At diagnosis",
+   "qs": [
+    "What features led you to suspect FAS in my child?",
+    "What other conditions have been ruled out?",
+    "What support services are available for my child and our family?",
+    "Who can we contact for more information about FAS?"
+   ]
+  },
+  {
+   "when": "About treatment",
+   "qs": [
+    "What are the options for managing my child's ADHD symptoms?",
+    "Are there any therapies or programmes that can help with learning and behaviour?",
+    "How will we know if a treatment is working?",
+    "What side effects should we watch for?"
+   ]
+  },
+  {
+   "when": "About the future",
+   "qs": [
+    "What can we expect as my child grows older?",
+    "What support will my child need at school and in adulthood?",
+    "How can we prepare for the challenges that may come up?",
+    "Is there a support group for families with FAS?"
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "A safe dose of alcohol in pregnancy has not been established.",
+   "evidence": [
+    {
+     "src": "S12",
+     "quote": "A safe dose of alcohol use during pregnancy has not been established."
+    }
+   ]
+  },
+  {
+   "text": "The exact relationship between FASD and ADHD is not well understood.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "the exact relationship between FASD and ADHD is unclear."
+    }
+   ]
+  },
+  {
+   "text": "Some people have both attention deficit hyperactivity disorder (ADHD) and fetal alcohol spectrum disorder (FASD). There is not enough good research to show which treatments or support work well for them.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "There is a paucity of good scientific evidence on effective interventions for individuals with ADHD and FASD."
+    }
+   ]
+  },
+  {
+   "text": "We do not yet fully understand the genes that may make a child more likely to have FASD.",
+   "evidence": [
+    {
+     "src": "S16",
+     "quote": "our understanding of the genetic predisposition to FASD is still in its infancy."
+    }
+   ]
+  },
+  {
+   "text": "Children with FASD are at high risk of other problems. These can include trouble at school and trouble with the law. Finding FASD early and treating its symptoms can help, especially if this happens before the child is six. We do not know why earlier help works better. There are few treatments made just for FASD.",
+   "evidence": [
+    {
+     "src": "S5",
+     "quote": "They are at high risk of secondary disabilities, which can be ameliorated by early diagnosis of FASD and management of its symptoms, especially if diagnosis is before the age of six years."
+    },
+    {
+     "src": "S5",
+     "quote": "The reason for the improved prognosis is unclear because there are few specific interventions for children with FASD"
+    },
+    {
+     "src": "S5",
+     "quote": "Long-term studies show that adolescents and young adults with FASD have high rates of secondary disabilities including mental health problems (90%), inappropriate sexual behavior (49%), disrupted school education (60%), and trouble with the law (60%)."
+    }
+   ]
+  }
+ ]
+}

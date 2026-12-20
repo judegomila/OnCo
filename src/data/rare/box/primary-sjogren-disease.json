@@ -69,11 +69,6 @@
    "url": "https://doi.org/10.1001/jama.2014.7682",
    "kind": "study"
   },
-  "S21": {
-   "label": "He 2022: Efficacy and Safety of Low-Dose Interleukin 2 for Primary Sjögren Syndrome: A Randomized Clinical Trial",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2022.41451",
-   "kind": "study"
-  },
   "S23": {
    "label": "Gao 2018: Prevalence, risk factors, and prognosis of interstitial lung disease in a large cohort of Chinese primary Sjögren syndrome patients: A case-control study",
    "url": "https://doi.org/10.1097/md.0000000000011003",
@@ -114,23 +109,6 @@
  },
  "summary": [
   {
-   "text": "Primary Sjögren disease is a systemic autoimmune disorder characterized by lymphocytic infiltration of the exocrine glands, particularly the salivary and lacrimal glands, leading to progressive glandular dysfunction. This results in the hallmark symptoms of xerostomia (dry mouth) and keratoconjunctivitis sicca (dry eyes). The disease is predominantly female, with a female-to-male ratio of 14:1, and typically presents in middle-aged women.",
-   "evidence": [
-    {
-     "src": "S10",
-     "quote": "Sjögren syndrome or Sjögren disease is a chronic form of autoimmune epithelitis characterized by lymphocytic infiltration of the exocrine glands, particularly the salivary and lacrimal glands, leading to progressive glandular dysfunction and subsequent xerostomia and xerophthalmia."
-    },
-    {
-     "src": "S12",
-     "quote": "The disease predominantly affects women, with an estimated female to male ratio of 14 to 1."
-    },
-    {
-     "src": "S5",
-     "quote": "It has been reported to occur most frequently in women between 40 and 50 years of age."
-    }
-   ]
-  },
-  {
    "text": "Beyond the glands, the disease can involve multiple organ systems. Systemic manifestations occur in 30-40% of patients and include synovitis, cutaneous vasculitis, polyneuropathy, interstitial lung disease, and tubulointerstitial nephritis. The most frequent form of nephropathy is tubulointerstitial nephritis, while glomerular involvement is less common but usually takes the form of membranoproliferative glomerulonephritis secondary to cryoglobulinaemia.",
    "evidence": [
     {
@@ -148,7 +126,7 @@
    ]
   },
   {
-   "text": "Neurological involvement is varied and can be divided into peripheral neuropathies and central nervous system conditions. Distal sensory and sensorimotor neuropathies are the most common peripheral manifestations. CNS manifestations include focal central lesions, conditions that mimic multiple sclerosis, encephalitis, aseptic meningitis, cerebellar syndromes, movement disorders, and problems with memory, cognition, and depression.",
+   "text": "Nervous system problems can vary. They can be split into peripheral nerve issues and central nervous system conditions. The most common peripheral nerve problems are distal sensory and sensorimotor neuropathies. Central nervous system problems can include focal central lesions, conditions that look like multiple sclerosis, encephalitis, aseptic meningitis, cerebellar syndromes, movement disorders, and issues with memory, thinking, and depression.",
    "evidence": [
     {
      "src": "S15",
@@ -165,7 +143,7 @@
    ]
   },
   {
-   "text": "A significant long-term risk of primary Sjögren disease is the development of non-Hodgkin lymphoma, predominantly a marginal zone histological type with primary extranodal involvement of the major salivary glands. Patients have a 10-44-fold greater risk of lymphoma than healthy individuals. Risk factors include cryoglobulinemia, and close follow-up of high-risk groups with longitudinal assessments is mandatory.",
+   "text": "People with primary Sjögren syndrome have a 10 to 44 times higher chance of getting lymphoma than people who are well. This chance is higher than the chance seen in people with systemic lupus erythematosus or rheumatoid arthritis. The lymphoma is usually a low-grade B-cell type, most often a marginal zone type. It often starts in the major salivary glands, especially the parotid gland. Cryoglobulin-related markers, both clinical and immunological, play a key role. High-risk groups need close follow-up. This means regular checks of all known risk factors, including cryoglobulin-related markers and the EULAR Sjögren's syndrome disease activity index.",
    "evidence": [
     {
      "src": "S17",
@@ -182,7 +160,7 @@
    ]
   },
   {
-   "text": "The pathophysiology involves augmented activity of the interferon system and B cell hyperactivity, resulting in hypergammaglobulinaemia, disturbed B cell subpopulation frequencies, and the production of autoantibodies. T cells and B cells infiltrate the affected glands and can form autoantibody-producing ectopic germinal centres. Genetic and epigenetic studies have identified associations with genes in both innate and adaptive immune pathways.",
+   "text": "The disease process involves increased activity of the interferon system and overactive B cells. This leads to high levels of antibodies, changes in B cell types, and the production of autoantibodies. T cells and B cells move into the affected glands and can form ectopic germinal centres that make autoantibodies. Genetic and epigenetic studies have found links to genes in both innate and adaptive immune pathways.",
    "evidence": [
     {
      "src": "S12",
@@ -199,7 +177,7 @@
    ]
   },
   {
-   "text": "Current treatment recommendations focus on the management of sicca symptoms and stimulation of residual glandular function with muscarinic agonists, but also suggest the use of various conventional synthetic DMARDs (such as hydroxychloroquine) and biologics (such as rituximab) for the treatment of specific organ manifestations. However, drugs with an effect on disease progression have not been successfully identified. Most of the available treatments are merely symptomatic with limited efficacy in both preventing glandular damage and suppressing systemic disease activity.",
+   "text": "Current treatment advice focuses on managing dry symptoms and helping the remaining gland function using muscarinic agonists. It also suggests using certain conventional synthetic DMARDs (like hydroxychloroquine) and biologics (like rituximab) for specific organ problems. However, no drugs have been found that change how the disease progresses. Most treatments only ease symptoms and have limited effect on preventing gland damage or controlling systemic disease activity.",
    "evidence": [
     {
      "src": "S12",
@@ -261,7 +239,7 @@
  "urgent": [],
  "how": [
   {
-   "text": "pSS is thought to develop when individuals with genetic susceptibility traits are exposed to disease-triggering environmental risk factors, leading to activation of both innate and adaptive immunity. Important factors in pSS immune pathology include augmented activity of the interferon system and B cell hyperactivity.",
+   "text": "pSS is thought to start when people with certain genetic traits are exposed to environmental triggers. This activates both innate and adaptive immunity. Key factors in the immune process include increased interferon system activity and overactive B cells.",
    "evidence": [
     {
      "src": "S12",
@@ -274,7 +252,7 @@
    ]
   },
   {
-   "text": "T cells and B cells infiltrate the affected glands, and can form autoantibody-producing ectopic germinal centres.",
+   "text": "T cells and B cells move into the affected glands. They can form ectopic germinal centres that produce autoantibodies.",
    "evidence": [
     {
      "src": "S12",
@@ -283,7 +261,7 @@
    ]
   },
   {
-   "text": "Sjögren syndrome is a chronic form of autoimmune epithelitis characterized by lymphocytic infiltration of the exocrine glands, particularly the salivary and lacrimal glands, leading to progressive glandular dysfunction and subsequent xerostomia and xerophthalmia.",
+   "text": "Sjögren syndrome is a long-term autoimmune condition. It causes immune cells to build up in the body's fluid-producing glands, especially the salivary and tear glands. This leads to the glands working less well over time, causing a dry mouth and dry eyes.",
    "evidence": [
     {
      "src": "S10",
@@ -402,7 +380,7 @@
    "name": "Kidneys"
   },
   {
-   "text": "The nervous system can be affected by peripheral neuropathies and central nervous system conditions. Distal sensory and sensorimotor neuropathies are the most common manifestations of peripheral nerve disease in primary Sjögren syndrome.",
+   "text": "The nervous system can be affected by peripheral nerve issues and central nervous system conditions. The most common peripheral nerve problems are distal sensory and sensorimotor neuropathies.",
    "evidence": [
     {
      "src": "S15",
@@ -419,7 +397,7 @@
  ],
  "checks": [
   {
-   "text": "Appropriate screening for renal complications must be performed at least once a year in patients with systemic pSS to facilitate early detection.",
+   "text": "Patients with systemic pSS need appropriate screening for kidney problems at least once a year to help find them early.",
    "evidence": [
     {
      "src": "S11",
@@ -433,7 +411,7 @@
    "repeat": "At least once a year"
   },
   {
-   "text": "Close follow-up of high-risk groups with longitudinal assessments of all known risk factors, including cryoglobulin-related markers and EULAR Sjögren's syndrome disease activity index measurement, is mandatory to monitor for lymphoma development.",
+   "text": "High-risk groups need close follow-up with regular checks of all known risk factors. This includes cryoglobulin-related markers and the EULAR Sjögren's syndrome disease activity index. This is essential to monitor for lymphoma development.",
    "evidence": [
     {
      "src": "S17",
@@ -449,7 +427,7 @@
  ],
  "diagnosis": [
   {
-   "text": "Diagnosis is often delayed for years because the clinical symptoms mimic those of other medical conditions such as xerostomia due to diabetes mellitus, psychotropic drugs, sialadenosis, and viral infections.",
+   "text": "Diagnosis is often delayed for years because the symptoms can look like other conditions. These include dry mouth from diabetes, certain mental health drugs, salivary gland swelling, and viral infections.",
    "evidence": [
     {
      "src": "S5",
@@ -458,7 +436,7 @@
    ]
   },
   {
-   "text": "The most widely accepted diagnostic criteria are the American and European Group (AECG) criteria, which require at least 4 of 6 parameters to be met, including positive results for the minor salivary gland biopsy or antibody test.",
+   "text": "The most widely accepted diagnostic criteria are the American and European Group (AECG) criteria. These require at least 4 of 6 parameters to be met. This includes positive results for a minor salivary gland biopsy or an antibody test.",
    "evidence": [
     {
      "src": "S5",
@@ -471,7 +449,7 @@
    ]
   },
   {
-   "text": "About 29% of individuals with pSS can present seronegativity for SS-A (anti-Ro) antibodies and about 33% can present seronegativity for SS-B (anti-La) antibodies.",
+   "text": "About 29% of people with pSS may not have SS-A (anti-Ro) antibodies. About 33% may not have SS-B (anti-La) antibodies.",
    "evidence": [
     {
      "src": "S2",
@@ -535,7 +513,7 @@
    "name": "Viral infections"
   },
   {
-   "text": "Multiple sclerosis can mimic central nervous system manifestations of Sjögren syndrome. In one case, the CSF test for oligoclonal band became the important differentiation diagnostic point, leading to a diagnosis of Sjögren syndrome rather than multiple sclerosis.",
+   "text": "Multiple sclerosis can look like the nerve problems seen in Sjögren syndrome. In one case, a spinal fluid test for certain immune markers was an important point in telling the two apart, along with past medical history, a tissue sample, and an autoantibody test. This led to a diagnosis of Sjögren syndrome, not multiple sclerosis.",
    "evidence": [
     {
      "src": "S7",
@@ -549,7 +527,7 @@
    "name": "Multiple sclerosis"
   },
   {
-   "text": "Systemic lupus erythematosus can be considered in the differential diagnosis. In one case, it was excluded as the patient demonstrated positive findings only in the anti-nuclear and anti-dsDNA antibody tests.",
+   "text": "Systemic lupus erythematosus can also be considered. In one case, it was ruled out because the patient only had positive results for two specific antibody tests.",
    "evidence": [
     {
      "src": "S7",
@@ -578,24 +556,7 @@
    "standing": "In use"
   },
   {
-   "text": "Low-dose interleukin 2 (LD-IL-2) was found to be effective and well tolerated in a randomized clinical trial, with more patients achieving ESSDAI score reduction of at least 3 points than in the placebo group.",
-   "evidence": [
-    {
-     "src": "S21",
-     "quote": "More patients in the LD-IL-2 group (20 [66.7%]) achieved ESSDAI score reduction of at least 3 points than in the placebo group (8 [26.7%]) at week 24 (P = .004)."
-    },
-    {
-     "src": "S21",
-     "quote": "In this randomized clinical trial, LD-IL-2 was effective and well tolerated in patients with pSS, and it restored immune balance, with enhanced regulatory T cells and CD24highCD27+ B cells."
-    }
-   ],
-   "name": "Low-dose interleukin 2 (LD-IL-2)",
-   "use": "Treatment of pSS",
-   "watch": "",
-   "standing": "In trials"
-  },
-  {
-   "text": "Mycophenolate sodium (MPS) was evaluated in a pilot trial and resulted in subjective improvement of ocular dryness and a reduced demand for artificial tear supplementations, but no significant alterations of objective parameters for dryness of eyes and mouth were observed.",
+   "text": "Mycophenolate sodium was tested in a small trial. It helped some patients feel less dry-eyed and use fewer artificial tears. However, it did not significantly change the measured signs of dry eyes or mouth.",
    "evidence": [
     {
      "src": "S25",
@@ -637,7 +598,7 @@
    "standing": "In use"
   },
   {
-   "text": "Glucocorticoids are the most commonly used treatment option for managing pSS-related peripheral neuropathy, when associated with vasculitis, followed by the use of intravenous immunoglobulin.",
+   "text": "Steroid medicines are the most common treatment for nerve damage linked to Sjögren syndrome when blood vessel inflammation is present. Intravenous immunoglobulin is the next most commonly used treatment option.",
    "evidence": [
     {
      "src": "S16",
@@ -665,7 +626,7 @@
  ],
  "family": [
   {
-   "text": "The occurrence of pSS is higher among siblings of patients with pSS, and the familial incidence of other autoimmune conditions is also higher.",
+   "text": "Siblings of people with Sjögren syndrome are more likely to develop it than the general public. Other autoimmune conditions also run more often in these families.",
    "evidence": [
     {
      "src": "S12",
@@ -675,7 +636,7 @@
    "q": "Is there a family history of autoimmune conditions?"
   },
   {
-   "text": "In pregnant women, anti-SSA/Ro and anti-SSB/La autoantibodies transfer across the placenta and might cause neonatal lupus with a congenital atrioventricular block in the developing child.",
+   "text": "In pregnancy, certain antibodies can pass from mother to baby through the placenta. This might cause a form of lupus in the newborn, including a serious heart rhythm problem.",
    "evidence": [
     {
      "src": "S12",
@@ -685,7 +646,7 @@
    "q": "What are the risks to the baby if I am pregnant or planning a pregnancy?"
   },
   {
-   "text": "The strongest known risk factor for developing pSS is female sex, with an average 14:1 female to male ratio across geolocations and ethnicities.",
+   "text": "Being female is the biggest known risk factor for Sjögren syndrome. Women are about 14 times more likely to have it than men, a pattern seen across different places and ethnic groups.",
    "evidence": [
     {
      "src": "S12",
@@ -697,7 +658,7 @@
  ],
  "living": [
   {
-   "text": "In a study of Italian patients, patients with pSS can have successful pregnancies, which might be followed by a mild relapse. Congenital heart block was the only cause of death for offspring of mothers with pSS.",
+   "text": "In a study of Italian patients, people with Sjögren syndrome can have successful pregnancies. A mild flare-up of symptoms might follow. A serious heart rhythm problem in the baby was the only cause of death in the children of mothers with the condition.",
    "evidence": [
     {
      "src": "S29",
@@ -707,7 +668,7 @@
    "title": "Pregnancy"
   },
   {
-   "text": "The adjusted hazard ratio of depressive disorder, anxiety disorder, and sleep disorder in subjects with pSS were significantly higher than those of the controls, highlighting the need for psychiatric evaluation and intervention.",
+   "text": "People with Sjögren syndrome had a significantly higher chance of developing depression, anxiety, and sleep problems than people without the condition. This shows the need for mental health checks and support.",
    "evidence": [
     {
      "src": "S28",
@@ -748,7 +709,7 @@
     ]
    },
    "b": {
-    "text": "A randomized clinical trial showed that the use of hydroxychloroquine compared with placebo did not improve symptoms during 24 weeks of treatment, and it had no efficacy in patients with anti-SSA autoantibodies, high IgG levels, or systemic involvement.",
+    "text": "A randomised trial found that hydroxychloroquine did not improve symptoms over 24 weeks compared with a placebo. It also did not work in people with anti-SSA autoantibodies, high IgG levels, or systemic involvement.",
     "evidence": [
      {
       "src": "S19",

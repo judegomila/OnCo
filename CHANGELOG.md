@@ -6,7 +6,14 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 20 December 2026
+- Rare disease drafts at the hidden address: eleven more, and a page too little survives to fill is held back
+
 ### 19 December 2026
+- Rare disease drafts at the hidden address: eleven more, and a page too little survives to fill is held back
+- Rare disease pipeline: 10 000 is ten thousand, a frequent sign is not an urgent one, and one bad quotation no longer sinks a true claim
+- Rare disease pipeline: empty reference brackets no longer fail a true quotation, and a line of Orphanet's record counts as one
+- Rare disease pipeline: a treatment whose text only repeats its name is sent back, however long the name
 - Rare disease drafts at the hidden address: six more, and pages for diseases with no published page
 - Rare disease drafts: a lung complication kept, without the figure on deaths
 - Rare disease drafts at the hidden address: six more, a warning no longer listed as a treatment, and survival figures left out

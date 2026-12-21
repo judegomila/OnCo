@@ -1,0 +1,876 @@
+{
+  "orpha": "324",
+  "slug": "fabry-disease",
+  "name": "Fabry disease",
+  "synonyms": [
+    "Alpha-galactosidase A deficiency",
+    "Anderson-Fabry disease",
+    "FD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:324",
+      "url": "https://www.orpha.net/en/disease/detail/324",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Desnick 2003: Fabry disease, an under-recognized multisystemic disorder: expert recommendations for diagnosis, management, and enzyme replacement therapy",
+      "url": "https://doi.org/10.7326/0003-4819-138-4-200302180-00014",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ortiz 2018: Fabry disease revisited: Management and treatment recommendations for adult patients",
+      "url": "https://doi.org/10.1016/j.ymgme.2018.02.014",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Eng 2006: Fabry disease: guidelines for the evaluation and management of multi-organ system involvement",
+      "url": "https://doi.org/10.1097/01.gim.0000237866.70357.c6",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Biegstraaten 2015: Recommendations for initiation and cessation of enzyme replacement therapy in patients with Fabry disease: the European Fabry Working Group consensus document",
+      "url": "https://doi.org/10.1186/s13023-015-0253-6",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Linhart 2020: An expert consensus document on the management of cardiovascular manifestations of Fabry disease",
+      "url": "https://doi.org/10.1002/ejhf.1960",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Germain 2019: Consensus recommendations for diagnosis, management and treatment of Fabry disease in paediatric patients",
+      "url": "https://doi.org/10.1111/cge.13546",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Rozenfeld 2017: Contribution of inflammatory pathways to Fabry disease pathogenesis",
+      "url": "https://doi.org/10.1016/j.ymgme.2017.09.004",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "McCafferty 2019: Migalastat: A Review in Fabry Disease",
+      "url": "https://doi.org/10.1007/s40265-019-01090-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Germain 2019: The effect of enzyme replacement therapy on clinical outcomes in male patients with Fabry disease: A systematic literature review by a European panel of experts",
+      "url": "https://doi.org/10.1016/j.ymgmr.2019.100454",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Lenders 2021: Fabry Disease: The Current Treatment Landscape",
+      "url": "https://doi.org/10.1007/s40265-021-01486-1",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "van 2020: Developments in the treatment of Fabry disease",
+      "url": "https://doi.org/10.1002/jimd.12228",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "MacDermot 2001: Anderson-Fabry disease: clinical manifestations and impact of disease in a cohort of 98 hemizygous males",
+      "url": "https://doi.org/10.1136/jmg.38.11.750",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Wilcox 2008: Females with Fabry disease frequently have major organ involvement: lessons from the Fabry Registry",
+      "url": "https://doi.org/10.1016/j.ymgme.2007.09.013",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Eng 2007: Fabry disease: baseline medical characteristics of a cohort of 1765 males and females in the Fabry Registry",
+      "url": "https://doi.org/10.1007/s10545-007-0521-2",
+      "kind": "study"
+    },
+    "S37": {
+      "label": "NCT07888998: Evaluation of the Effect of a Low-FODMAP Diet on Gastrointestinal Symptoms and Inflammatory Markers in Fabry Patients",
+      "url": "https://clinicaltrials.gov/study/NCT07888998",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "NCT07382128: Myocardial Perfusion CMR for Differentiating and Characterizing Hypertrophic Cardiomyopathy Phenotypes",
+      "url": "https://clinicaltrials.gov/study/NCT07382128",
+      "kind": "trial"
+    },
+    "S55": {
+      "label": "FDA label: Galafold",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66dbd928-0f1c-48b1-a832-54e4abd9f1db",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: ELFABRIO",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fb674bf-744e-431f-92ef-b2a5a66c8cf3",
+      "kind": "label"
+    },
+    "S57": {
+      "label": "FDA label: Fabrazyme",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=988513ab-b06f-4dd0-93f7-d2d4531dcce4",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Fabry disease is an inherited condition in which a missing enzyme lets a fatty substance build up in organs. It can damage the kidneys, heart and brain.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Fabry disease is an X-linked lysosomal storage disorder caused by mutations in the GLA gene leading to deficient α-galactosidase A activity, glycosphingolipid accumulation, and life-threatening complications."
+      },
+      {
+        "src": "S4",
+        "quote": "An insidious cascade of disease processes ultimately results in severe renal, cardiac, and central nervous system complications in adulthood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fabry disease is a genetic condition passed down through the X chromosome. It is a type of lysosomal storage disorder. It happens because of changes in the GLA gene. These changes mean the enzyme alpha-galactosidase A is missing or does not work well. As a result, a substance called globotriaosylceramide builds up in cells all over the body. Over time, this build-up damages organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fabry disease is an X-linked metabolic storage disorder due to the deficiency of lysosomal alpha-galactosidase A, and the subsequent accumulation of glycosphingolipids, primarily globotriaosylceramide, throughout the body."
+        },
+        {
+          "src": "S3",
+          "quote": "Fabry disease is an X-linked lysosomal storage disorder caused by mutations in the GLA gene leading to deficient α-galactosidase A activity, glycosphingolipid accumulation, and life-threatening complications."
+        }
+      ]
+    },
+    {
+      "text": "The disease has a wide range of presentations. The classic form starts in childhood with pain and reduced sweating. A later-onset form may mainly affect the heart. Women can be affected as severely as men, or not at all, because of how the X chromosome is switched off in their cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phenotypes vary from the \"classic\" phenotype, with pediatric onset and multi-organ involvement, to later-onset, a predominantly cardiac phenotype. Manifestations are diverse in female patients in part due to variations in residual enzyme activity and X chromosome inactivation patterns."
+        },
+        {
+          "src": "S4",
+          "quote": "Males with classical Fabry disease develop early symptoms including pain and hypohidrosis by the second decade of life reflecting disease progression in the peripheral and autonomic nervous systems."
+        },
+        {
+          "src": "S4",
+          "quote": "Disease presentation in female heterozygotes may be as severe as in males although women may also remain asymptomatic."
+        }
+      ]
+    },
+    {
+      "text": "In men, low enzyme activity in blood cells is the main test, but in women the enzyme level can be normal, so a genetic test is needed. A plasma marker called globotriaosylsphingosine can support the diagnosis and monitor the disease. In unclear cases, a biopsy of an affected organ can show the characteristic storage under an electron microscope.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Diagnostic confirmation in male patients is based on the detection of AGAL deficiency in blood leukocytes, whereas in women, due to the potentially high residual enzymatic activity, molecular genetic detection of a causal mutation is required."
+        },
+        {
+          "src": "S14",
+          "quote": "As a marker of disease burden, a pathologically elevated globotriaosylsphingosine (lyso-Gb 3 ) in plasma or urine can contribute to improved diagnosis and subsequent monitoring."
+        },
+        {
+          "src": "S5",
+          "quote": "In subjects with an uncertain FD diagnosis, a GVUS and a non-specific FD sign, the demonstration of characteristic storage in the affected organ (e.g. heart, kidney, aside from skin) by electron microscopy analysis, according to the judgment of an expert pathologist, in the absence of medication that can lead to storage, confirms FD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to clear the stored substance and slow organ damage. Enzyme replacement therapy gives the missing enzyme. Migalastat helps the body's own enzyme work, but only for people with certain gene changes. Guidelines advise starting disease-specific treatment early, before irreversible damage occurs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical trials have shown that recombinant human alpha-galactosidase A replacement therapy--the only disease-specific therapy currently available for Fabry disease--is safe and can reverse substrate storage in the lysosome, the pathophysiologic basis of the disease."
+        },
+        {
+          "src": "S12",
+          "quote": "Migalastat (Galafold™), a pharmacological chaperone, stabilizes and facilitates trafficking of amenable mutant forms of α-galactosidase A enzyme from the endoplasmic reticulum to lysosomes and increases its lysosomal activity."
+        },
+        {
+          "src": "S11",
+          "quote": "In Fabry disease, the activation of chronic inflammation over time leads to organ damage. Therefore, enzyme replacement therapy must be started early, before this process becomes irreversible."
+        }
+      ]
+    },
+    {
+      "text": "Management needs a team of specialists who check for organ involvement regularly. The plan should be personal, based on the person's symptoms and how much organ damage is present. Families should be offered genetic counselling because the condition is inherited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management of adult patients depends on 1) a personalized approach to care, reflecting the natural history of the specific disease phenotype; 2) comprehensive evaluation of disease involvement prior to ERT initiation; 3) early ERT initiation; 4) thorough routine monitoring for evidence of organ involvement in non-classic asymptomatic patients and response to therapy in treated patients; 5) use of adjuvant treatments for specific disease manifestations; and 6) management by an experienced multidisciplinary team."
+        },
+        {
+          "src": "S14",
+          "quote": "Due to X-linked inheritance, family history is important and genetic counseling is recommended for every family with member who has FD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1 to 9 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant, X-linked recessive."
+        }
+      ],
+      "value": "X-linked"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to adulthood"
+    },
+    {
+      "text": "A common early sign in men",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Neuropathic pain was present in 77% (n=93) with mean pain score of 5 (scale 0-10) despite treatment with anticonvulsants and opiates."
+        }
+      ],
+      "value": "Nerve pain in 77% of men studied"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A severe reaction during or shortly after an enzyme infusion is a medical emergency. The treatment should be stopped and medical treatment started at once.",
+      "evidence": [
+        {
+          "src": "S57",
+          "quote": "Life-threatening hypersensitivity reactions, including anaphylaxis, have been reported in FABRAZYME-treated patients."
+        },
+        {
+          "src": "S57",
+          "quote": "If a severe hypersensitivity reaction (e.g., anaphylaxis) occurs, discontinue FABRAZYME and immediately initiate appropriate medical treatment, including use of epinephrine."
+        }
+      ],
+      "sign": "A severe reaction during or shortly after an enzyme infusion"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the GLA gene means the body makes little or no working alpha-galactosidase A enzyme.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fabry disease is an X-linked lysosomal storage disorder caused by mutations in the GLA gene leading to deficient α-galactosidase A activity, glycosphingolipid accumulation, and life-threatening complications."
+        }
+      ]
+    },
+    {
+      "text": "Without enough enzyme, a fatty substance called globotriaosylceramide builds up inside cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fabry disease is an X-linked metabolic storage disorder due to the deficiency of lysosomal alpha-galactosidase A, and the subsequent accumulation of glycosphingolipids, primarily globotriaosylceramide, throughout the body."
+        }
+      ]
+    },
+    {
+      "text": "In Fabry disease, ongoing inflammation over time leads to organ damage.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In Fabry disease, the activation of chronic inflammation over time leads to organ damage."
+        }
+      ]
+    },
+    {
+      "text": "Over years, the kidneys, heart and brain are damaged.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An insidious cascade of disease processes ultimately results in severe renal, cardiac, and central nervous system complications in adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood and adolescence, the first signs are often nerve pain in the hands and feet, reduced sweating, small dark skin spots, and tummy problems after meals.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Childhood, adolescence (≤ 16 years) Peripheral/ autonomous nervous system: Acroparesthesia and neuropathic burning pain of the hands and feet, \"pain crises\" triggered by cold, heat, physical or emotional stress, intercurrent diseases, or alcohol consumption (detectable small-fiber neuropathy) Hypohidrosis, reduced saliva and tear production, impaired intestinal motility, orthostatic dysregulation, vertigo Skin: Angiokeratoma, mostly in groups gluteal, periumbilical, scrotal and on the thighs, sometimes on the lips, fingertips, mucous membranes (oral mucosa and conjunctiva) Gastrointestinal: Gastrointestinal complaints (postprandial abdominal pain, flatulence, diarrhea, gastric reflux)"
+        }
+      ],
+      "age": "Childhood and adolescence (up to 16)",
+      "title": "First signs"
+    },
+    {
+      "text": "In early adulthood, kidney problems such as protein in the urine and a thickened heart wall can appear, along with heart rhythm problems and small strokes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Early adulthood (17−30 years) In addition to the above-mentioned manifestations: Fabry nephropathy: Proteinuria and progressive renal insufficiency; often renal cysts (unclear cause), renal hypertension Fabry cardiomyopathy: Left ventricular hypertrophy (mostly concentric), conduction disorders (atrial fibrillation, supraventricular and ventricular tachycardia), valve dysfunction (mitral valve, aortic valve), angina pectoris, intramyocardial fibrosis (\"late enhancement\" in cardiac MRI) Cerebral manifestation: Transient ischemic attack (TIA), ischemic insult, rare intracerebral hemorrhage, ectasia of the basilar artery and white matter lesions (lesions of the white matter in the cerebral MRI), disturbed cerebral blood flow, lymphedema of the lower extremity, depression, psychoses, limited quality of life"
+        }
+      ],
+      "age": "Early adulthood (17 to 30)",
+      "title": "Organ damage becomes more likely"
+    },
+    {
+      "text": "In later adulthood, kidney failure needing dialysis, heart failure, and repeated strokes can develop if the disease is not controlled.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Later adulthood (> 30 years) Progression of the above-listed manifestations: Renal insufficiency (dialysis, renal transplantation), heart failure, malignant arrhythmia, recurrent TIAs and insults, vascular dementia"
+        }
+      ],
+      "age": "Later adulthood (over 30)",
+      "title": "Serious complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "Protein in the urine, a fall in kidney function, and eventually kidney failure that may need dialysis or a transplant.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Fabry nephropathy: Proteinuria and progressive renal insufficiency; often renal cysts (unclear cause), renal hypertension"
+        },
+        {
+          "src": "S14",
+          "quote": "Renal insufficiency (dialysis, renal transplantation)"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney disease"
+    },
+    {
+      "text": "A thickened heart wall, scarring, rhythm problems, heart failure, and in some people sudden cardiac death.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cardiac involvement is characterized by progressive cardiac hypertrophy, fibrosis, arrhythmias, heart failure and sudden cardiac death."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart disease"
+    },
+    {
+      "text": "Mini-strokes, strokes, white matter changes on scans, and depression or psychosis in some people.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Cerebral manifestation: Transient ischemic attack (TIA), ischemic insult, rare intracerebral hemorrhage, ectasia of the basilar artery and white matter lesions (lesions of the white matter in the cerebral MRI), disturbed cerebral blood flow, lymphedema of the lower extremity, depression, psychoses, limited quality of life"
+        }
+      ],
+      "part": "Brain and blood vessels",
+      "name": "Brain and blood vessel problems"
+    },
+    {
+      "text": "Burning pain in the hands and feet, reduced sweating, and problems with the autonomic nervous system that controls things like blood pressure and digestion.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Peripheral/ autonomous nervous system: Acroparesthesia and neuropathic burning pain of the hands and feet, \"pain crises\" triggered by cold, heat, physical or emotional stress, intercurrent diseases, or alcohol consumption (detectable small-fiber neuropathy) Hypohidrosis, reduced saliva and tear production, impaired intestinal motility, orthostatic dysregulation, vertigo"
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerve problems"
+    },
+    {
+      "text": "Spots called angiokeratomas, usually around the waist, bottom and thighs.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Skin: Angiokeratoma, mostly in groups gluteal, periumbilical, scrotal and on the thighs, sometimes on the lips, fingertips, mucous membranes (oral mucosa and conjunctiva)"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin spots"
+    },
+    {
+      "text": "A whorl-like pattern in the clear front part of the eye, and in some people cataracts.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Eyes: Cornea verticillata, tortuositas vasorum (conspicuous tortuosity of the conjunctival and retinal vessels), Fabry cataract"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye changes"
+    },
+    {
+      "text": "Gradual hearing loss, especially of high sounds, and ringing in the ears.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Ears: Progressive sensorineural hearing loss (particularly high frequencies), tinnitus"
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing loss"
+    },
+    {
+      "text": "Tummy pain after eating, diarrhoea, bloating, and acid reflux.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Gastrointestinal: Gastrointestinal complaints (postprandial abdominal pain, flatulence, diarrhea, gastric reflux)"
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut symptoms"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children who are not yet showing symptoms should have their organs checked by age 5 if they are a boy, or by age 12 to 15 if they are a girl. Children who are already showing symptoms should be checked straight away.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Organ involvement should be assessed by age 5 for asymptomatic boys (age 12-15 for asymptomatic girls), and immediately for children diagnosed via symptoms."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Assessment of organ involvement",
+      "who": "Children without symptoms",
+      "start": "By age 5 for boys, by age 12 to 15 for girls",
+      "repeat": "Not stated in this source"
+    },
+    {
+      "text": "People taking migalastat should have their response checked every 6 months, for example with kidney function tests and an echo of the heart. If things get worse, the team should review the treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In the EU and Australia, it is recommended that the response to migalastat therapy is monitored in patients every 6 months (e.g. renal function, echocardiographic parameters), and if meaningful clinical deterioration occurs, further clinical evaluation and/or discontinuation of migalastat treatment should be considered."
+        }
+      ],
+      "organ": "Kidneys and heart",
+      "test": "Renal function and echocardiographic parameters",
+      "who": "People taking migalastat",
+      "start": "After starting treatment",
+      "repeat": "Every 6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "In men, the diagnosis is usually confirmed by showing low alpha-galactosidase A enzyme activity in blood cells. A genetic test then looks for the underlying change, which also helps choose the right treatment.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In males, the determination of AGAL activity in blood leukocytes or from dried blood spots is the method of choice for confirmation a diagnosis. A pathologically low AGAL activity indicates the presence of FD."
+        },
+        {
+          "src": "S14",
+          "quote": "In men with pathologically decreased enzymatic AGAL activity, molecular genetic testing should be used to detect the underlying mutation in order to select an appropriate FD-specific therapy (see below)."
+        }
+      ]
+    },
+    {
+      "text": "In women, the enzyme level can be normal, so a genetic test showing a disease-causing change is needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In females, molecular genetic testing demonstrating a disease-causing mutation in the GLA gene is necessary to confirm the diagnosis, since women with FD often present with AGAL activities within the reference range."
+        }
+      ]
+    },
+    {
+      "text": "A blood or urine test for globotriaosylsphingosine can support the diagnosis and help monitor the disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "As a marker of disease burden, a pathologically elevated globotriaosylsphingosine (lyso-Gb 3 ) in plasma or urine can contribute to improved diagnosis and subsequent monitoring."
+        }
+      ]
+    },
+    {
+      "text": "When the results are unclear, a biopsy of an affected organ can be examined under an electron microscope. The characteristic storage material, sometimes called zebra bodies, confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In unclear diagnostic cases (disputed mutation, ambiguous AGAL activity and lyso-Gb 3 values, comorbidities) organ biopsies may be helpful. If biopsies are performed, electron microscopic multilamellar myelin bodies (so-called \"zebra bodies\" or \"paper roll phenomenon\") can be detected, which are pathognomonic for FD, but require special sample preparations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed, by about 14 years in men and 19 years in women.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "This paper demonstrates that in spite of the considerable burden of disease in both sexes that begins to manifest in childhood or adolescence, the recognition of the underlying diagnosis is delayed by 14 years in males and 19 years in females."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fabry disease can be mistaken for other causes of a thickened heart wall, such as hypertrophic cardiomyopathy from other gene changes or cardiac amyloidosis. Cardiac magnetic resonance imaging helps tell them apart.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "This observational study aims to evaluate myocardial perfusion abnormalities using quantitative and qualitative cardiac magnetic resonance (CMR) perfusion imaging in patients with hypertrophic cardiomyopathy (HCM) phenotypes, including sarcomeric and non-sarcomeric HCM, Anderson-Fabry disease (AFD), and cardiac amyloidosis."
+        }
+      ],
+      "name": "Hypertrophic cardiomyopathy and cardiac amyloidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Agalsidase beta (Fabrazyme) is an enzyme. It has been shown to reduce the stored substance in the blood, skin and kidneys, slow the fall in kidney function, and reduce or stabilise the thickened heart wall. In some people the body makes antibodies that reduce its effect.",
+      "evidence": [
+        {
+          "src": "S57",
+          "quote": "FABRAZYME ® is indicated for the treatment of adult and pediatric patients 2 years of age and older with confirmed Fabry disease."
+        },
+        {
+          "src": "S13",
+          "quote": "ERT significantly decreases globotriaosylceramide levels in plasma, urine, and in different kidney, heart, and skin cell types, slows the decline in estimated glomerular filtration rate, and reduces/stabilizes left ventricular mass and cardiac wall thickness."
+        },
+        {
+          "src": "S14",
+          "quote": "More critically, approximately 40% of all males with FD undergoing ERT produce antibodies against the infused enzyme (especially males without endogenous AGAL activity), leading to an inhibition of the infused enzyme, resulting in a worse disease course and poorer outcomes."
+        }
+      ],
+      "name": "Agalsidase beta (Fabrazyme)",
+      "use": "To replace the missing enzyme and slow organ damage",
+      "watch": "Antibodies in some people can reduce its effect",
+      "standing": "Approved"
+    },
+    {
+      "text": "Agalsidase alfa (Replagal) is another enzyme given by infusion every two weeks. It has similar effects to agalsidase beta in reducing the stored substance and slowing kidney and heart damage. It is not approved in the United States.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The current therapeutic options for Fabry disease include enzyme replacement therapy (ERT) with intravenous (IV) agalsidase beta (approved in the USA, EU and elsewhere) or agalsidase alfa (approved in the EU and elsewhere; not approved in the USA) every two weeks"
+        },
+        {
+          "src": "S13",
+          "quote": "ERT significantly decreases globotriaosylceramide levels in plasma, urine, and in different kidney, heart, and skin cell types, slows the decline in estimated glomerular filtration rate, and reduces/stabilizes left ventricular mass and cardiac wall thickness."
+        }
+      ],
+      "name": "Agalsidase alfa (Replagal)",
+      "use": "To replace the missing enzyme and slow organ damage",
+      "watch": "Not approved in the USA",
+      "standing": "Approved"
+    },
+    {
+      "text": "Migalastat (Galafold) is a medicine that helps the body's own enzyme work, but only for people with certain gene changes that respond to it. In trials it reduced the stored substance in the kidneys and blood. It is not for people whose gene change does not respond.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "GALAFOLD is indicated for the treatment of adults with a confirmed diagnosis of Fabry disease and an amenable galactosidase alpha gene ( GLA ) variant based on in vitro assay data"
+        },
+        {
+          "src": "S12",
+          "quote": "In the modified ITT population (i.e. patients with migalastat-amenable GLA mutations), relative to placebo, migalastat treatment significantly reduced the mean number of GL-3 inclusions/KIC and plasma lyso-globotriaosylsphingosine levels at 6 months."
+        },
+        {
+          "src": "S12",
+          "quote": "Migalastat is not indicated and should not be used in patients with Fabry disease who have non-amenable GLA mutations."
+        }
+      ],
+      "name": "Migalastat (Galafold)",
+      "use": "To help the body's own enzyme work, for people with responsive gene changes",
+      "watch": "Only works for certain gene changes",
+      "standing": "Approved"
+    },
+    {
+      "text": "Pegunigalsidase alfa (Elfabrio) is a newer enzyme. It has been approved for adults with confirmed Fabry disease.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "ELFABRIO is indicated for the treatment of adults with confirmed Fabry disease."
+        },
+        {
+          "src": "S14",
+          "quote": "Pegunigalsidase alfa (PRX-102, Protalix Biotherapeutics / Chiesi) is a novel PEGylated (PEG, polyethylene glycol) and covalently cross-linked form of AGAL, developed as ERT for FD and produced in tobacco cells (tobacco plant cell-based ProCellEx System) (Fig. a)."
+        }
+      ],
+      "name": "Pegunigalsidase alfa (Elfabrio)",
+      "use": "To replace the missing enzyme",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Medicines for nerve pain, such as pregabalin, gabapentin or duloxetine, can help. Tricyclic antidepressants are used with caution because they can affect the heart, which is often already affected in Fabry disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Tricyclic antidepressants (cave), serotonin and norepinephrine reuptake inhibitors (e.g., duloxetine, venlafaxine), carbamazepine, gabapentin, and pregabalin are considered as first-line options."
+        },
+        {
+          "src": "S14",
+          "quote": "This includes tricyclic antidepressants, which negatively influence the cardiac conduction system, which is often affected in FD."
+        }
+      ],
+      "name": "Nerve pain medicines (for example pregabalin, gabapentin, duloxetine)",
+      "use": "To relieve nerve pain",
+      "watch": "Tricyclic antidepressants can affect the heart and are used with caution",
+      "standing": "In use"
+    },
+    {
+      "text": "Angiotensin-converting enzyme inhibitors or angiotensin receptor blockers protect the kidneys by reducing protein in the urine and slowing kidney damage. A low-salt diet is also advised for people with protein in the urine.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A consistent antiproteinuric therapy with angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) was shown to decrease the progression of kidney disease in FD."
+        },
+        {
+          "src": "S14",
+          "quote": "Since a high-sodium diet can diminish the effect of ACE inhibitors and ARBs and is associated with an increased risk of progression to end-stage renal disease in patients with proteinuria, a low-sodium diet in FD patients with proteinuria is strongly indicated."
+        }
+      ],
+      "name": "Kidney-protecting medicines (ACE inhibitors or ARBs)",
+      "use": "To reduce protein in the urine and slow kidney damage",
+      "watch": "A low-salt diet is needed to keep them working well",
+      "standing": "In use"
+    },
+    {
+      "text": "For gut symptoms, medicines to slow diarrhoea and medicines to help the stomach empty can help. A low-FODMAP diet is being studied.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients with acute diarrhea can be treated with classical antidiarrheal medication such as loperamide. On the other hand, patients suffering from gastroparesis can benefit from treatments with pro-motility agents such as metoclopramide, which increase the contractile force and accelerate intraluminal transit."
+        },
+        {
+          "src": "S37",
+          "quote": "The aim of this randomized controlled study is to evaluate the effects of a six-week low-fermentable oligosaccharides, disaccharides, monosaccharides, and polyols (FODMAP) diet on gastrointestinal symptoms, inflammatory biomarkers, nutritional status, and quality of life in pediatric and adult patients with Fabry disease."
+        }
+      ],
+      "name": "Gut symptom treatment",
+      "use": "To relieve diarrhoea and help the stomach empty",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids or a cochlear implant can help with hearing loss.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pronounced hearing loss Hearing aids, cochlear implant"
+        }
+      ],
+      "name": "Hearing support",
+      "use": "To help with hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Substrate reduction therapies, such as lucerastat and venglustat, aim to stop the body making the stored substance in the first place. They are being tested in trials. Gene therapy, which puts a working copy of the gene into the body's cells, is also in trials.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Lucerastat (Idorsia) is a low molecular weight iminosugar inhibiting the upstream-located glucosylceramide synthase (GCS) and, thus, the biosynthesis of glycosphingolipids including downstream Gb 3 , indicating a potential new oral treatment alternative."
+        },
+        {
+          "src": "S14",
+          "quote": "Gene therapy is based on the introduction of DNA carrying the genetic code for the AGAL protein into patients’ cells."
+        },
+        {
+          "src": "S15",
+          "quote": "Treatments currently under evaluation in (pre)clinical trials are second generation enzyme replacement therapies (Pegunigalsidase-alfa, Moss-aGal), substrate reduction therapies (Venglustat and Lucerastat), mRNA- and gene-based therapy."
+        }
+      ],
+      "name": "Substrate reduction therapy and gene therapy",
+      "use": "To reduce the stored substance or replace the missing gene",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fabry disease is inherited in an X-linked way. The gene is on the X chromosome. Women have two X chromosomes, so they can be affected to varying degrees, or not at all, depending on which X chromosome is switched off in each cell.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Fabry disease is an X-linked disorder; the GLA gene is located on the long arm of the X chromosome. Consequently, female patients with the disease are heterozygous and are affected to varying degrees, ranging from seemingly asymptomatic to severe."
+        },
+        {
+          "src": "S12",
+          "quote": "This phenotypic heterogeneity is thought to arise partly due to lyonization, in which one copy of the X chromosome in all cells is randomly inactivated during early embryonic development."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counselling is recommended for every family with a member who has the condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Due to X-linked inheritance, family history is important and genetic counseling is recommended for every family with member who has FD."
+        }
+      ],
+      "q": "Can my children inherit it?"
+    },
+    {
+      "text": "Prenatal diagnosis is possible by measuring enzyme activity in cells from the placenta or amniotic fluid, or by genetic testing if the family's change is known.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Prenatal diagnosis can be performed by measuring AGAL activity in chorionic villi or cultured amniotic cells and, in the case of a mutation known in the family, by molecular genetic methods (see Table )."
+        }
+      ],
+      "q": "Can we find out before birth?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School and daily life can be affected by the disease. A neurologist with experience of Fabry disease should be consulted for nerve pain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Neuropathic pain often affects the everyday life of many FD patients, significantly lowering quality of life."
+        },
+        {
+          "src": "S14",
+          "quote": "However, if patients suffer from neuropathic pain, a neurologist with experience in FD should be consulted."
+        },
+        {
+          "src": "S19",
+          "quote": "Attendance at school, sports, and social activity were significantly affected by AFD."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "In one study of men, 56.6% were employed.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Only 56.6% (n=46) of patients were employed."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Data on enzyme replacement therapy in pregnancy have not shown a risk of birth defects, but data on migalastat are limited.",
+      "evidence": [
+        {
+          "src": "S57",
+          "quote": "Available data from a pregnancy sub-study within the Fabry Disease registry, post-marketing case reports, and case series with FABRAZYME use during pregnancy have not identified a drug-associated risk of major birth defects, miscarriage or other adverse maternal or fetal outcomes (see Data )."
+        },
+        {
+          "src": "S55",
+          "quote": "There were three pregnant women with Fabry disease exposed to GALAFOLD in clinical trials. As such, the available data are not sufficient to assess drug associated risks of major birth defects, miscarriage, or adverse maternal or fetal outcomes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Depression can occur, and the impact of the disease on quality of life is significant from the third decade of life onwards. Psychological support is part of the care.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Quality of life (QoL), as measured by the SF-36((R)) survey, was impaired at a later age than in males, but both genders experience significantly impaired QoL from the third decade of life onward."
+        },
+        {
+          "src": "S14",
+          "quote": "Depression Psychiatric/psychological care; serotonin reuptake inhibitors"
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should enzyme replacement therapy start in young boys with no symptoms?",
+      "a": {
+        "text": "Some experts say enzyme replacement therapy may be considered from age 16 even without symptoms, and the European consensus says it should not be started before age 5 but may be considered from 16.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "For males with classical FD, consensus was achieved that treatment with ERT may be considered in patients of 16 years or older even if they have no symptoms or clinical signs of organ involvement (Class IIB recommendation)."
+          },
+          {
+            "src": "S5",
+            "quote": "Although it was agreed that treatment of these patients should not be initiated at the age of 0–5 years, and that treatment may be considered in patients of 16 years or older, some advocated for initiation of treatment at the age of 6–10 years (33%) or 11–15 years (47%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "The paediatric guideline says enzyme replacement therapy should be considered for boys with no symptoms from age 7. It also says organ involvement should be checked by age 5.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "ERT should be considered for asymptomatic boys from the age of 7."
+          },
+          {
+            "src": "S9",
+            "quote": "Organ involvement should be assessed by age 5 for asymptomatic boys (age 12-15 for asymptomatic girls), and immediately for children diagnosed via symptoms."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What is the exact gene change, and does it respond to migalastat?",
+        "Do my family members need to be tested?",
+        "What tests will monitor my child's organs, and how often?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which treatment is right for my child, and why?",
+        "What are the signs of a serious reaction to the infusion, and what should we do?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What triggers should we avoid to prevent pain crises?",
+        "What support is available for school, work and mental health?",
+        "What should we plan for if my child is pregnant in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether starting enzyme replacement therapy before any organ damage is present gives a long-term benefit, because the data are still limited.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, others expressed their preference to wait until the patient presents with signs or symptoms of organ involvement, especially since data showing benefit from starting ERT in the asymptomatic state are still lacking."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how well the results from cardiac magnetic resonance scans at one centre can be applied to other centres.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For example, specific cardiac magnetic resonance machines were used to detect cardiac fibrosis. Whether the results can be extrapolated from one centre to others remains to be studied."
+        }
+      ]
+    },
+    {
+      "text": "In-vitro amenability of a gene change to migalastat does not always match the clinical response in the person.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Recent studies demonstrated that in vitro amenability does not always necessarily correspond to clinical amenability."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what the long-term effects of migalastat are on serious clinical events such as major kidney problems, and data in pregnant women, older people and people with severe kidney failure are limited.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "There is a paucity of data pertaining to the effects of migalastat therapy on severe clinical events (e.g. major kidney events) and in special populations of patients with Fabry disease, such as female patients who are pregnant or breast-feeding, patients aged ≥ 65 or < 16 years and/or patients with severe renal impairment (eGFR < 30 mL/min/1.73 m 2 /year)."
+        }
+      ]
+    }
+  ]
+}

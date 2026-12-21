@@ -1,0 +1,748 @@
+{
+  "orpha": "397",
+  "slug": "giant-cell-arteritis",
+  "name": "Giant cell arteritis",
+  "synonyms": [
+    "Horton disease",
+    "Temporal arteritis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:397",
+      "url": "https://www.orpha.net/en/disease/detail/397",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Koster 2018: Large-vessel giant cell arteritis: diagnosis, monitoring and management",
+      "url": "https://doi.org/10.1093/rheumatology/kex424",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Schmidt 2018: Ultrasound in the diagnosis and management of giant cell arteritis",
+      "url": "https://doi.org/10.1093/rheumatology/kex461",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ellis 1983: The ESR in the diagnosis and management of the polymyalgia rheumatica/giant cell arteritis syndrome",
+      "url": "https://doi.org/10.1136/ard.42.2.168",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Hayreh 2003: Management of giant cell arteritis. Our 27-year clinical study: new light on old controversies",
+      "url": "https://doi.org/10.1159/000070631",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Buttgereit 2016: Polymyalgia Rheumatica and Giant Cell Arteritis: A Systematic Review",
+      "url": "https://doi.org/10.1001/jama.2016.5444",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Dejaco 2017: The spectrum of giant cell arteritis and polymyalgia rheumatica: revisiting the concept of the disease",
+      "url": "https://doi.org/10.1093/rheumatology/kew273",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Samson 2017: Recent advances in our understanding of giant cell arteritis pathogenesis",
+      "url": "https://doi.org/10.1016/j.autrev.2017.05.014",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Soriano 2017: Visual loss and other cranial ischaemic complications in giant cell arteritis",
+      "url": "https://doi.org/10.1038/nrrheum.2017.98",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Li 2021: A meta-analysis of the epidemiology of giant cell arteritis across time and space",
+      "url": "https://doi.org/10.1186/s13075-021-02450-w",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Stone 2017: Trial of Tocilizumab in Giant-Cell Arteritis",
+      "url": "https://doi.org/10.1056/nejmoa1613849",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Blockmans 2006: Repetitive 18F-fluorodeoxyglucose positron emission tomography in giant cell arteritis: a prospective study of 35 patients",
+      "url": "https://doi.org/10.1002/art.21699",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Hoffman 2002: A multicenter, randomized, double-blind, placebo-controlled trial of adjuvant methotrexate treatment for giant cell arteritis",
+      "url": "https://doi.org/10.1002/art.10262",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Luqmani 2016: The Role of Ultrasound Compared to Biopsy of Temporal Arteries in the Diagnosis and Treatment of Giant Cell Arteritis (TABUL): a diagnostic accuracy and cost-effectiveness study",
+      "url": "https://doi.org/10.3310/hta20900",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Kermani 2013: Large-vessel involvement in giant cell arteritis: a population-based cohort study of the incidence-trends and prognosis",
+      "url": "https://doi.org/10.1136/annrheumdis-2012-202408",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Martínez-Taboada 2008: A double-blind placebo controlled trial of etanercept in patients with giant cell arteritis and corticosteroid side effects",
+      "url": "https://doi.org/10.1136/ard.2007.082115",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "De 1986: Azathioprine in giant cell arteritis/polymyalgia rheumatica: a double-blind study",
+      "url": "https://doi.org/10.1136/ard.45.2.136",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT07940270: Ultrasound Screening of the Aorta in Giant Cell Arteritis",
+      "url": "https://clinicaltrials.gov/study/NCT07940270",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT06500728: Visual Involvement in Giant Cell Arteritis",
+      "url": "https://clinicaltrials.gov/study/NCT06500728",
+      "kind": "trial"
+    },
+    "S47": {
+      "label": "FDA label: Tofidence",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00529b23-850a-42b9-a152-125a95b5242c",
+      "kind": "label"
+    },
+    "S48": {
+      "label": "FDA label: Rinvoq",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095",
+      "kind": "label"
+    },
+    "S49": {
+      "label": "FDA label: TYENNE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87ac5047-4f2b-4571-a8a8-32e08865f379",
+      "kind": "label"
+    },
+    "S50": {
+      "label": "FDA label: ZEMA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+      "kind": "label"
+    },
+    "S52": {
+      "label": "FDA label: Betamethasone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=024cd444-04e2-441a-9863-9e5db741e657",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Giant cell arteritis is an inflammatory condition of the medium and large arteries that occurs in people aged 50 years and older. It can cause headaches, impaired mastication, and vision problems, and it can also affect the aorta and other large blood vessels.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "GCA is a chronic, idiopathic, granulomatous vasculitis of medium and large arteries."
+      },
+      {
+        "src": "S8",
+        "quote": "Polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) are related inflammatory disorders occurring in persons aged 50 years and older."
+      },
+      {
+        "src": "S1",
+        "quote": "Headache: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Impaired mastication: Very frequent (99-80%)."
+      },
+      {
+        "src": "S12",
+        "quote": "GCA typically affects large and medium-sized arteries, with a predilection for the extracranial branches of the carotid artery."
+      },
+      {
+        "src": "S12",
+        "quote": "The most dreaded complication of GCA is visual loss, which affects about one in six patients and is typically caused by arteritis of the ophthalmic branches of the internal carotid artery."
+      },
+      {
+        "src": "S11",
+        "quote": "Giant cell arteritis (GCA) is a granulomatous vasculitis affecting large arteries, especially the aorta and the extracranial branches of the external carotid artery."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Giant cell arteritis is a long-term, cause-unknown, granulomatous inflammation of medium and large arteries. It includes overlapping forms, such as classic cranial arteritis and extra-cranial giant cell arteritis, also called large-vessel giant cell arteritis. It is the most common vasculitis in people aged 50 and over.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GCA is a chronic, idiopathic, granulomatous vasculitis of medium and large arteries. It comprises overlapping phenotypes including classic cranial arteritis and extra-cranial GCA, otherwise termed large-vessel GCA (LV-GCA)."
+        },
+        {
+          "src": "S12",
+          "quote": "Giant cell arteritis (GCA) is the most common form of vasculitis in individuals aged 50 years and over."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but it is thought to occur on a genetic background and be triggered by unknown environmental factors. These factors may activate dendritic cells in the outer layer of normal arteries, which make chemokines that recruit CD4+ T cells. These T cells become Th1 and Th17 cells, producing interferon-gamma and interleukin-17, respectively. Ongoing interferon-gamma exposure leads macrophages to form giant cells, the histological hallmark of giant cell arteritis. Immune cells then trigger destruction and remodelling of the arterial wall, leading to a new inner lining and progressive narrowing of the artery, which causes the ischaemic symptoms.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The cause of GCA has not been clearly identified but it is thought that GCA occurs on a genetic background and is triggered by unknown environmental factors that could activate and lead to the maturation of dendritic cells localized in the adventitia of normal arteries. These activated dendritic cells then produce chemokines which trigger the recruitment of CD4 + T cells, which in turn become activated, proliferate and polarize into Th1 and Th17 cells, which produce IFN-γ and IL-17, respectively. Exposed to IFN-γ, endothelial cells and vascular smooth muscle cells produce chemokines leading to the recruitment of further Th1 cells, CD8 + T cells and monocytes. The latter differentiate into macrophages, which, when persistently exposed to IFN-γ, form giant cells, the histological hallmark of GCA. With the contribution of vascular smooth muscle cells, immune cells then trigger the destruction and remodeling of the arterial wall, thus leading to the formation of a neo-intima resulting in progressive occlusion of the arterial lumen, which is responsible for the ischemic symptoms of GCA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S8",
+          "quote": "Polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) are related inflammatory disorders occurring in persons aged 50 years and older."
+        }
+      ],
+      "value": "Adults over 50"
+    },
+    {
+      "text": "Most dreaded complication",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most dreaded complication of GCA is visual loss, which affects about one in six patients and is typically caused by arteritis of the ophthalmic branches of the internal carotid artery."
+        }
+      ],
+      "value": "Visual loss"
+    },
+    {
+      "text": "Primary treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Glucocorticoids are the mainstay of therapy in LV-GCA, but their prolonged use is associated with multiple, sometimes serious, adverse effects."
+        }
+      ],
+      "value": "Glucocorticoids"
+    },
+    {
+      "text": "Incidence in Scandinavia",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pooled incidence of GCA was 10.00 [9.22, 10.78] cases per 100,000 people over 50 years old. This incidence was highest in Scandinavia 21.57 [18.90, 24.23], followed by North and South America 10.89 [8.78, 13.00], Europe 7.26 [6.05, 8.47], and Oceania 7.85 [- 1.48, 17.19]."
+        }
+      ],
+      "value": "21.57 per 100,000"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "This is a medical emergency because sight loss can happen in one or both eyes, but it can be prevented if the condition is found early and treated right away with steroids.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Giant cell arteritis (GCA) is the prime medical emergency in ophthalmology because of its dreaded complication of visual loss in one or both eyes, which is preventable if these patients are diagnosed early and treated immediately and aggressively with systemic corticosteroids."
+        }
+      ],
+      "sign": "Sudden vision loss or changes in vision"
+    }
+  ],
+  "how": [
+    {
+      "text": "Giant cell arteritis is thought to occur on a genetic background and be triggered by unknown environmental factors.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The cause of GCA has not been clearly identified but it is thought that GCA occurs on a genetic background and is triggered by unknown environmental factors that could activate and lead to the maturation of dendritic cells localized in the adventitia of normal arteries."
+        }
+      ]
+    },
+    {
+      "text": "These factors activate dendritic cells in the adventitia of normal arteries, which produce chemokines that recruit CD4+ T cells.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "These activated dendritic cells then produce chemokines which trigger the recruitment of CD4 + T cells, which in turn become activated, proliferate and polarize into Th1 and Th17 cells, which produce IFN-γ and IL-17, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The T cells become Th1 and Th17 cells, producing interferon-gamma and interleukin-17, respectively. Ongoing interferon-gamma exposure leads macrophages to form giant cells, the histological hallmark of giant cell arteritis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "These activated dendritic cells then produce chemokines which trigger the recruitment of CD4 + T cells, which in turn become activated, proliferate and polarize into Th1 and Th17 cells, which produce IFN-γ and IL-17, respectively."
+        },
+        {
+          "src": "S11",
+          "quote": "The latter differentiate into macrophages, which, when persistently exposed to IFN-γ, form giant cells, the histological hallmark of GCA."
+        }
+      ]
+    },
+    {
+      "text": "Immune cells trigger the destruction and remodeling of the arterial wall, leading to the formation of a neo-intima and progressive occlusion of the arterial lumen.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "With the contribution of vascular smooth muscle cells, immune cells then trigger the destruction and remodeling of the arterial wall, thus leading to the formation of a neo-intima resulting in progressive occlusion of the arterial lumen, which is responsible for the ischemic symptoms of GCA."
+        }
+      ]
+    },
+    {
+      "text": "This blockage is thought to be responsible for the ischaemic symptoms of giant cell arteritis, such as visual loss and brain lesions.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In the case of both the eye and the brain, ischaemic damage is thought to result from arterial stenosis or occlusion that occurs secondary to the inflammatory process."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Giant cell arteritis is a condition of older people, occurring in people aged 50 years and older.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) are related inflammatory disorders occurring in persons aged 50 years and older."
+        }
+      ],
+      "age": "50 years and older",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Headache and visual disturbances are characteristic of giant cell arteritis. Jaw claudication and scalp tenderness are also common symptoms. The most feared complication is visual loss, affecting about one in six patients, usually from inflammation of the eye branches of the internal carotid artery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Headache and visual disturbances including loss of vision are characteristic of GCA."
+        },
+        {
+          "src": "S12",
+          "quote": "The most dreaded complication of GCA is visual loss, which affects about one in six patients and is typically caused by arteritis of the ophthalmic branches of the internal carotid artery."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaw claudication: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scalp tenderness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head and neck",
+      "name": "Head and neck"
+    },
+    {
+      "text": "Ischaemic brain lesions are less common than visual lesions. They mostly result from inflammation of the vertebral or carotid arteries outside the skull.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ischaemic brain lesions are less common than visual lesions, and mostly result from vasculitis of the extradural vertebral or carotid arteries."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Giant cell arteritis can affect the aorta and its branches, leading to large-vessel giant cell arteritis. Vascular complications associated with large-vessel giant cell arteritis may be partly due to delayed diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It comprises overlapping phenotypes including classic cranial arteritis and extra-cranial GCA, otherwise termed large-vessel GCA (LV-GCA). Vascular complications associated with LV-GCA may be due, in part, to delayed diagnosis, highlighting the importance of early identification and prompt initiation of effective therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "Giant cell arteritis (GCA) is a granulomatous vasculitis affecting large arteries, especially the aorta and the extracranial branches of the external carotid artery."
+        }
+      ],
+      "part": "Large vessels",
+      "name": "Large vessels"
+    },
+    {
+      "text": "Constitutional symptoms and elevated inflammatory markers are common in both giant cell arteritis and polymyalgia rheumatica. Polymyalgia rheumatica symptoms in patients with giant cell arteritis correlate with inflammation around the shoulder joints.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Constitutional symptoms and elevated inflammatory markers (>90%) are common in both diseases."
+        },
+        {
+          "src": "S16",
+          "quote": "Polymyalgia rheumatica symptoms in patients with GCA correlate with (peri)synovitis of the shoulders."
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints and muscles"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors should consider checking for aortic aneurysms in all patients 5 years after the onset of giant cell arteritis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Vigilance and screening for aortic aneurysms should be considered in all patients 5 years after the incidence of GCA."
+        }
+      ],
+      "organ": "Aorta",
+      "test": "Screening for aortic aneurysms",
+      "who": "All patients",
+      "start": "5 years after the incidence of GCA",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "GCA is diagnosed from symptoms such as headache and visual problems, along with raised blood markers of inflammation. A biopsy of the temporal artery is still the main test to confirm the diagnosis. Ultrasound and magnetic resonance imaging of large blood vessels can show thickening of the vessel wall caused by inflammation, which supports a diagnosis of GCA.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of PMR is based on clinical features such as new-onset bilateral shoulder pain, including subdeltoid bursitis, muscle or joint stiffness, and functional impairment. Headache and visual disturbances including loss of vision are characteristic of GCA. Constitutional symptoms and elevated inflammatory markers (>90%) are common in both diseases."
+        },
+        {
+          "src": "S8",
+          "quote": "In GCA, temporal artery biopsy remains the standard for definitive diagnosis. Ultrasound and magnetic resonance imaging (MRI) of large vessels revealing inflammation-induced wall thickening support the diagnosis of GCA (specificity 78%-100% for ultrasound and 73%-97% for MRI)."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound is more sensitive than a temporal artery biopsy because a biopsy only looks at a small area of the body, while GCA affects the whole body. In acute GCA, ultrasound shows a thickening of the artery wall that cannot be squeezed flat, looks darker on the scan, and is usually all around the artery. The temporal and axillary arteries should be checked in people suspected of having GCA or PMR.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In acute GCA, US displays a non-compressible, hypoechoic, most commonly concentric arterial wall thickening. Temporal and axillary arteries should be examined in patients with suspected GCA and PMR."
+        },
+        {
+          "src": "S5",
+          "quote": "US is more sensitive than temporal artery biopsy (TAB) because TAB evaluates only a limited anatomical region in a systemic disease."
+        }
+      ]
+    },
+    {
+      "text": "In a review of 80 patients with PMR or GCA, the erythrocyte sedimentation rate was normal in 22.5% of cases at first presentation. Relying too much on this test as a screening tool delayed diagnosis in 10 patients. Serious complications happened in 4 patients whose test was normal or only slightly raised. Follow-up data at 4 weeks showed no clear link between changes in the test and changes in symptoms. At later visits, symptoms did not always match the test result.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A review of 80 patients with the polymyalgia rheumatica/giant cell arteritis (PMR/GCA) syndrome has revealed that the erythrocyte sedimentation rate (ESR) is normal in 22.5% of cases at presentation. Too much reliance on the ESR as a screening test led to delay in diagnosis in 10 patients. Serious complications occurred in 4 patients with a normal or minimally raised ESR. Analysis of follow-up data at 4 weeks showed no significant correlation between change in the ESR and change in symptoms, and at subsequent clinical attendances symptoms did not consistently parallel the ESR."
+        }
+      ]
+    },
+    {
+      "text": "The biopsy had a sensitivity of 39%, which was much lower than earlier reports and lower than ultrasound at 54%. The biopsy had a specificity of 100%, which was higher than ultrasound at 81%. If all suspected patients were scanned and biopsies were only done on those with negative scans, sensitivity rose to 65% and specificity stayed at 81%. This would cut the need for biopsies by 43%.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The sensitivity of biopsy was 39% [95% confidence interval (CI) 33% to 46%], which was significantly lower than previously reported and inferior to ultrasound (54%, 95% CI 48% to 60%); the specificity of biopsy (100%, 95% CI 97% to 100%) was superior to ultrasound (81%, 95% CI 73% to 88%). If we scanned all suspected patients and performed biopsies only on negative cases, sensitivity increased to 65% and specificity was maintained at 81%, reducing the need for biopsies by 43%."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PMR is a related condition that often overlaps with GCA. The old view of GCA focused on head symptoms like headache and visual problems. But symptoms outside the head, such as general illness, muscle pain, and pain in the limbs when walking, have long been recognised. These symptoms can happen with head GCA, appear as a separate group called large-vessel GCA, or overlap with PMR.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "GCA and PMR are conditions of older persons that frequently overlap. The traditional concept of GCA has focused on cranial symptoms such as headache and visual disturbance, but extra-cranial manifestations such as constitutional symptoms, polymyalgia and limb claudication have also long been recognized. These symptoms may coincide with cranial GCA, occur as an independent clinical subset [large-vessel (LV) GCA] or overlap with PMR."
+        }
+      ],
+      "name": "Polymyalgia rheumatica (PMR)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tocilizumab is a medicine that blocks the interleukin-6 receptor. It is used to treat giant cell arteritis in adults. In a one-year trial, 56% of patients who got tocilizumab every week and 53% who got it every other week were in sustained remission at week 52. This compared with 14% in the placebo group that had a 26-week prednisone taper and 18% in the placebo group that had a 52-week prednisone taper. More follow-up is needed to see how long remission lasts and whether the medicine is safe.",
+      "evidence": [
+        {
+          "src": "S47",
+          "quote": "TOFIDENCE™ (tocilizumab-bavi) is an interleukin-6 (IL-6) receptor antagonist indicated for treatment of: Rheumatoid Arthritis (RA) ( 1.1 ) Adult patients with moderately to severely active rheumatoid arthritis who have had an inadequate response to one or more Disease-Modifying Anti-Rheumatic Drugs (DMARDs). Giant Cell Arteritis (GCA) ( 1.2 ) Adult patients with giant cell arteritis."
+        },
+        {
+          "src": "S15",
+          "quote": "Sustained remission at week 52 occurred in 56% of the patients treated with tocilizumab weekly and in 53% of those treated with tocilizumab every other week, as compared with 14% of those in the placebo group that underwent the 26-week prednisone taper and 18% of those in the placebo group that underwent the 52-week prednisone taper (P Conclusions Tocilizumab, received weekly or every other week, combined with a 26-week prednisone taper was superior to either 26-week or 52-week prednisone tapering plus placebo with regard to sustained glucocorticoid-free remission in patients with giant-cell arteritis. Longer follow-up is necessary to determine the durability of remission and safety of tocilizumab."
+        },
+        {
+          "src": "S47",
+          "quote": "5 WARNINGS AND PRECAUTIONS Serious Infections – do not administer TOFIDENCE during an active infection, including localized infections. If a serious infection develops, interrupt TOFIDENCE until the infection is controlled. ( 5.1 ) Gastrointestinal (GI) perforation—use with caution in patients who may be at increased risk. ( 5.2 ) Hepatotoxicity- Monitor patients for signs and symptoms of hepatic injury. Modify or discontinue TOFIDENCE if abnormal liver tests persist or worsen or if clinical signs and symptoms of liver disease develop. ( 2.8 , 5.3 ) Laboratory monitoring—recommended due to potential consequences of treatment-related changes in neutrophils, platelets, lipids, and liver function tests. ( 2.8 , 5.4 ) Hypersensitivity reactions, including anaphylaxis and death and serious cutaneous reactions including Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) – discontinue TOFIDENCE, treat promptly, and monitor until reaction resolves ( 5.6 ) Live vaccines—Avoid use with TOFIDENCE. ( 5.9 , 7.3 )"
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Treatment of giant cell arteritis",
+      "watch": "Serious infections, gastrointestinal perforation, hepatotoxicity, laboratory abnormalities, hypersensitivity reactions, and live vaccines should be avoided.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Glucocorticoids are the main treatment for GCA, but using them for a long time can cause many side effects, some of them serious. Consensus guidelines say the first treatment for GCA is prednisone, 40 to 60 mg a day, followed by a tapering plan made for each person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Glucocorticoids are the mainstay of therapy in LV-GCA, but their prolonged use is associated with multiple, sometimes serious, adverse effects."
+        },
+        {
+          "src": "S8",
+          "quote": "According to consensus-based recommendations, initial therapy for PMR is prednisone, 12.5 to 25 mg/day or equivalent, and 40 to 60 mg/day for GCA, followed by individualized tapering regimens in both diseases."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Mainstay of therapy for GCA",
+      "watch": "Prolonged use is associated with multiple, sometimes serious, adverse effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate may cut the total amount of glucocorticoids needed by 20% to 44% and reduce relapses by 36% to 54% in both PMR and GCA. However, a randomised trial in several centres did not support adding methotrexate to control disease activity or to lower the total dose and side effects of corticosteroids in patients with GCA.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Adjunctive methotrexate may reduce cumulative glucocorticoid dosage by 20% to 44% and relapses by 36% to 54% in both PMR and GCA."
+        },
+        {
+          "src": "S19",
+          "quote": "Conclusion The results of this randomized, multicenter trial do not support the adjunctive use of MTX to control disease activity or to decrease the cumulative dose and toxicity of CS in patients with GCA."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Adjunctive therapy to reduce glucocorticoid dosage and relapses",
+      "watch": "A randomized, multicenter trial did not support its use to control disease activity or decrease cumulative corticosteroid dose and toxicity in GCA.",
+      "standing": "In use"
+    },
+    {
+      "text": "Etanercept was tested in a double-blind, placebo-controlled trial in patients with GCA who had side effects from corticosteroids. The small number of patients in this study means we cannot draw firm conclusions. Etanercept was well tolerated in this older group. Its role in treating GCA should be looked at in studies with more patients.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Conclusion The limited number of patients included in this study does not allow us to draw definitive conclusions. Etanercept therapy was well tolerated in this aged population. The therapeutic role of etanercept in patients with GCA should be evaluated in studies with a larger number of patients."
+        }
+      ],
+      "name": "Etanercept",
+      "use": "Treatment of GCA in patients with corticosteroid side effects",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Azathioprine was tested in a double-blind, placebo-controlled study to see if it could lower the maintenance prednisolone dose in 31 patients with PMR or GCA, or both. The study ran for one year, with checks every four weeks over 52 weeks. At the end of 52 weeks, there was a statistically significant difference in the average prednisolone dose between the two groups. The group taking azathioprine needed less steroid.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The ability of azathioprine to reduce the maintenance prednisolone requirement of 31 patients with polymyalgia rheumatica (PMR) or giant cell arteritis (GCA), or both, was tested in a double-blind placebo controlled study over one year. Clinical and laboratory assessments were made at four-weekly intervals over a period of 52 weeks. A statistically significant difference (p less than 0.05) in mean prednisolone dose was noted between the two groups at the end of 52 weeks, there being a fall in steroid requirement in the azathioprine treated group."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "To reduce maintenance prednisolone requirement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rinvoq (upadacitinib) is a Janus kinase (JAK) inhibitor. Its label lists giant cell arteritis among the conditions it is indicated for in adults, and it notes that serious infections, including some that are fatal, have been reported with this medicine.",
+      "evidence": [
+        {
+          "src": "S48",
+          "quote": "RINVOQ/RINVOQ LQ is a Janus kinase (JAK) inhibitor."
+        },
+        {
+          "src": "S48",
+          "quote": "Giant cell arteritis : Adverse reactions (≥ 5%) are upper respiratory tract infections, headache, fatigue, peripheral edema, cough, anemia, rash, herpes zoster, and nausea. ( 6.1 )"
+        },
+        {
+          "src": "S48",
+          "quote": "Serious and sometimes fatal infections have been reported in patients receiving RINVOQ."
+        },
+        {
+          "src": "S48",
+          "quote": "5.1 Serious Infections Serious and sometimes fatal infections have been reported in patients receiving RINVOQ. The most frequent serious infections reported with RINVOQ included pneumonia and cellulitis [see Adverse Reactions ( 6.1 )] . Among opportunistic infections, tuberculosis, multidermatomal herpes zoster, oral/esophageal candidiasis, and cryptococcosis, were reported with RINVOQ. A higher rate of serious infections was observed with RINVOQ 30 mg compared to RINVOQ 15 mg. Avoid use of RINVOQ/RINVOQ LQ in patients with an active, serious infection, including localized infections."
+        }
+      ],
+      "name": "Rinvoq (upadacitinib)",
+      "use": "Treatment of giant cell arteritis in adults",
+      "watch": "Serious and sometimes fatal infections have been reported; avoid use in patients with active, serious infection, including localized infections.",
+      "standing": "Approved"
+    },
+    {
+      "text": "TYENNE (tocilizumab-aazg) is a medicine that blocks the interleukin-6 receptor. Its label says it is used to treat giant cell arteritis in adults.",
+      "evidence": [
+        {
+          "src": "S49",
+          "quote": "TYENNE ® (tocilizumab-aazg) is an interleukin-6 (IL-6) receptor antagonist indicated for treatment of:"
+        },
+        {
+          "src": "S49",
+          "quote": "Giant Cell Arteritis (GCA) ( 1.2 ) • Adult patients with giant cell arteritis."
+        }
+      ],
+      "name": "TYENNE (tocilizumab-aazg)",
+      "use": "Treatment of giant cell arteritis in adult patients",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "ZEMA (dexamethasone) is a corticosteroid. Its label lists temporal arteritis under eye diseases. It also lists many possible side effects, including a lower resistance to infection, bone thinning, and mood changes.",
+      "evidence": [
+        {
+          "src": "S50",
+          "quote": "Ophthalmic diseases Sympathetic ophthalmia, temporal arteritis, uveitis, and ocular inflammatory conditions unresponsive to topical corticosteroids."
+        },
+        {
+          "src": "S50",
+          "quote": "The following adverse reactions have been reported with dexamethasone or other corticosteroids: Allergic reactions: Anaphylactoid reaction, anaphylaxis, angioedema. Cardiovascular: Bradycardia, cardiac arrest, cardiac arrhythmias, cardiac enlargement, circulatory collapse, congestive heart failure, fat embolism, hypertension, hypertrophic cardiomyopathy in premature infants, myocardial rupture following recent myocardial infarction (see WARNINGS, Cardio-renal ), edema, pulmonary edema, syncope, tachycardia, thromboembolism, thrombophlebitis, vasculitis. Dermatologic: Acne, allergic dermatitis, dry scaly skin, ecchymoses and petechiae, erythema, impaired wound healing, increased sweating, rash, striae, suppression of reactions to skin tests, thin fragile skin, thinning scalp hair, urticaria. Endocrine: Decreased carbohydrate and glucose tolerance, development of cushingoid state, hyperglycemia, glycosuria, hirsutism, hypertrichosis, increased requirements for insulin or oral hypoglycemic agents in diabetes, manifestations of latent diabetes mellitus, menstrual irregularities, secondary adrenocortical and pituitary unresponsiveness (particularly in times of stress, as in trauma, surgery, or illness), suppression of growth in pediatric patients. Fluid and electrolyte disturbances: Congestive heart failure in susceptible patients, fluid retention, hypokalemic alkalosis, potassium loss, sodium retention. Gastrointestinal: Abdominal distention, elevation in serum liver enzyme levels (usually reversible upon discontinuation), hepatomegaly, increased appetite, nausea, pancreatitis, peptic ulcer with possible perforation and hemorrhage, perforation of the small and large intestine (particularly in patients with inflammatory bowel disease), ulcerative esophagitis. Metabolic: Negative nitrogen balance due to protein catabolism. Musculoskeletal: Aseptic necrosis of femoral and humeral heads, loss of muscle mass, muscle weakness, osteoporosis, pathologic fracture of long bones, steroid myopathy, tendon rupture, vertebral compression fractures. Neurological/Psychiatric: Convulsions, depression, emotional instability, euphoria, headache, increased intracranial pressure with papilledema (pseudotumor cerebri) usually following discontinuation of treatment, insomnia, mood swings, neuritis, neuropathy, paresthesia, personality changes, psychic disorders, vertigo. Ophthalmic: Exophthalmos, glaucoma, increased intraocular pressure, posterior subcapsular cataracts. Other: Abnormal fat deposits, decreased resistance to infection, hiccups, increased or decreased motility and number of spermatozoa, malaise, moon face, weight gain."
+        }
+      ],
+      "name": "ZEMA (dexamethasone)",
+      "use": "Temporal arteritis (listed under ophthalmic diseases)",
+      "watch": "Adverse reactions include decreased resistance to infection, osteoporosis, and mood changes.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Betamethasone is a corticosteroid. Its label lists temporal arteritis under ophthalmic diseases, and it lists many possible adverse reactions, including decreased resistance to infection, osteoporosis, and mood changes.",
+      "evidence": [
+        {
+          "src": "S52",
+          "quote": "Ophthalmic Diseases Sympathetic ophthalmia, temporal arteritis, uveitis and ocular inflammatory conditions unresponsive to topical corticosteroids."
+        },
+        {
+          "src": "S52",
+          "quote": "Other Abnormal fat deposits, decreased resistance to infection, hiccups, increased or decreased motility and number of spermatozoa, malaise, moon face, weight gain."
+        },
+        {
+          "src": "S52",
+          "quote": "Musculoskeletal Aseptic necrosis of femoral and humeral heads, calcinosis (following intra-articular or intralesional use), Charcot-like arthropathy, loss of muscle mass, muscle weakness, osteoporosis, pathologic fracture of long bones, postinjection flare (following intra-articular use), steroid myopathy, tendon rupture, vertebral compression fractures."
+        },
+        {
+          "src": "S52",
+          "quote": "Neurologic/Psychiatric Convulsions, depression, emotional instability, euphoria, headache, increased intracranial pressure with papilledema (pseudotumor cerebri) usually following discontinuation of treatment, insomnia, mood swings, neuritis, neuropathy, paresthesia, personality changes, psychic disorders, vertigo."
+        }
+      ],
+      "name": "Betamethasone",
+      "use": "Temporal arteritis (listed under ophthalmic diseases)",
+      "watch": "Adverse reactions include decreased resistance to infection, osteoporosis, and mood changes.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "GCA has a multigenic or multifactorial inheritance. The cause of GCA is not clearly known, but it is thought to happen on a genetic background and be triggered by unknown environmental factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        },
+        {
+          "src": "S11",
+          "quote": "The cause of GCA has not been clearly identified but it is thought that GCA occurs on a genetic background and is triggered by unknown environmental factors that could activate and lead to the maturation of dendritic cells localized in the adventitia of normal arteries."
+        }
+      ],
+      "q": "Is GCA inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Giant cell arteritis is a condition of older people. It happens in people aged 50 years and older. It can affect the aorta and raise the risk of aortic widening and aneurysms. Aortic widening is an abnormal broadening of the aorta. When it gets large, it is called an aneurysm. This can lead to serious complications.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) are related inflammatory disorders occurring in persons aged 50 years and older."
+        },
+        {
+          "src": "S30",
+          "quote": "GCA causes inflammation in the blood vessel walls. It can affect the aorta and increase the risk of aortic dilatation and aneurysms. Aortic dilatation is an abnormal widening of the aorta. When it becomes large, it is called an aneurysm, and can lead to serious complications."
+        }
+      ],
+      "title": "Aortic complications"
+    },
+    {
+      "text": "Giant cell arteritis can cause ischemic changes, such as stroke and blindness. This happens through damage to arteries outside the skull. It is the most common vasculitis, an inflammation of blood vessels, in older adults.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "GCA is the most frequent vasculitis, an inflammation of vessels, in older adults. It involves large and medium-sized arteries and causes ischemic alterations such as stroke and blindness, through damage of extracranial arteries."
+        }
+      ],
+      "title": "Ischemic complications"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is methotrexate effective in GCA?",
+      "a": {
+        "text": "Adding methotrexate may lower the total steroid dose by 20% to 44% and cut relapses by 36% to 54% in both polymyalgia rheumatica and giant cell arteritis.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Adjunctive methotrexate may reduce cumulative glucocorticoid dosage by 20% to 44% and relapses by 36% to 54% in both PMR and GCA."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomised trial across several centres found no support for adding methotrexate to control disease activity or to lower the total dose and harm of corticosteroids in giant cell arteritis.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "Conclusion The results of this randomized, multicenter trial do not support the adjunctive use of MTX to control disease activity or to decrease the cumulative dose and toxicity of CS in patients with GCA."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis of GCA?",
+        "How reliable is the erythrocyte sedimentation rate (ESR) in diagnosing GCA?",
+        "What is the role of ultrasound and temporal artery biopsy in my diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the main risks of long-term glucocorticoid therapy?",
+        "Is tocilizumab a suitable option for me to reduce my steroid dose?",
+        "How will my treatment be tapered, and what signs should I watch for during this process?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "How often should I be screened for aortic aneurysms?",
+        "What symptoms should prompt me to seek immediate medical attention?",
+        "How will my disease activity be monitored over time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis of GCA is not fully understood. The cause of GCA has not been clearly identified. However, it is thought to occur on a genetic background. It is also thought to be triggered by unknown environmental factors.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Giant cell arteritis (GCA) is a granulomatous vasculitis affecting large arteries, especially the aorta and the extracranial branches of the external carotid artery. Its exact pathogenesis is not fully understood but major progress has been made in recent years, leading to new therapeutic targets like inhibition of the interleukin-6 pathway or the modulation of immune checkpoints. The cause of GCA has not been clearly identified but it is thought that GCA occurs on a genetic background and is triggered by unknown environmental factors that could activate and lead to the maturation of dendritic cells localized in the adventitia of normal arteries."
+        }
+      ]
+    },
+    {
+      "text": "The role that imaging methods play in assessing disease activity and long-term outcomes remains unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Advancements in imaging techniques, including magnetic resonance angiography, CT angiography, PET and colour duplex ultrasonography, have led to improvements in the diagnosis of LV-GCA; however, the role imaging modalities play in the assessment of disease activity and long-term outcomes remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The optimal initial dose and tapering treatment regimens for glucocorticoids in GCA are unknown.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Glucocorticoids remain the primary treatment, but the optimal initial dose and tapering treatment regimens are unknown."
+        }
+      ]
+    },
+    {
+      "text": "The implication of the finding that up to one-third of patients with polymyalgia rheumatica have subclinical large-vessel inflammation at disease onset for polymyalgia rheumatica management is unclear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Imaging studies have demonstrated that up to one-third of patients with PMR have subclinical LV inflammation at disease outset. The implication of this finding for PMR management is unclear."
+        }
+      ]
+    }
+  ]
+}

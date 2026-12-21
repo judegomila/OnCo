@@ -1,0 +1,643 @@
+{
+  "orpha": "79239",
+  "slug": "classic-galactosemia",
+  "name": "Classic galactosemia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79239",
+      "url": "https://www.orpha.net/en/disease/detail/79239",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Van 2014: A re-evaluation of life-long severe galactose restriction for the nutrition management of classic galactosemia",
+      "url": "https://doi.org/10.1016/j.ymgme.2014.04.004",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Coelho 2017: Sweet and sour: an update on classic galactosemia",
+      "url": "https://doi.org/10.1007/s10545-017-0029-3",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "van 2017: Fertility in adult women with classic galactosemia and primary ovarian insufficiency",
+      "url": "https://doi.org/10.1016/j.fertnstert.2017.05.013",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Delnoy 2021: Current and Future Treatments for Classic Galactosemia",
+      "url": "https://doi.org/10.3390/jpm11020075",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Fridovich-Keil 2022: Pathophysiology of long-term complications in classic galactosemia: What we do and do not know",
+      "url": "https://doi.org/10.1016/j.ymgme.2022.07.005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Panis 2024: Brain function in classic galactosemia, a galactosemia network (GalNet) members review",
+      "url": "https://doi.org/10.3389/fgene.2024.1355962",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Derks 2023: The hypergonadotropic hypogonadism conundrum of classic galactosemia",
+      "url": "https://doi.org/10.1093/humupd/dmac041",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Wang 2024: A case report of classic galactosemia with a GALT gene variant and a literature review",
+      "url": "https://doi.org/10.1186/s12887-024-04769-0",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Candela 2025: Primary ovarian insufficiency in Classic Galactosemia: a systematic review",
+      "url": "https://doi.org/10.1007/s40618-024-02527-8",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Rubio-Gozalbo 2019: The natural history of classic galactosemia: lessons from the GalNet registry",
+      "url": "https://doi.org/10.1186/s13023-019-1047-z",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Gubbels 2009: Pregnancy in classic galactosemia despite undetectable anti-Müllerian hormone",
+      "url": "https://doi.org/10.1016/j.fertnstert.2008.12.031",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Hoffmann 2012: Living situation, occupation and health-related quality of life in adult patients with classic galactosemia",
+      "url": "https://doi.org/10.1007/s10545-012-9469-y",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Quelhas 2024: Natural history of three late-diagnosed classic Galactosemia patients",
+      "url": "https://doi.org/10.1016/j.ymgmr.2024.101057",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Classic galactosemia is a rare inherited disorder of sugar metabolism that can cause life-threatening illness in newborns. A diet without lactose prevents the early danger, but many people still develop long-term problems with the brain, speech, bones and, in women, the ovaries.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Classic galactosemia is a rare inherited disorder of galactose metabolism caused by deficient activity of galactose-1-phosphate uridylyltransferase (GALT), the second enzyme of the Leloir pathway. It presents in the newborn period as a life-threatening disease, whose clinical picture can be resolved by a galactose-restricted diet. The dietary treatment proves, however, insufficient in preventing severe long-term complications, such as cognitive, social and reproductive impairments."
+      },
+      {
+        "src": "S1",
+        "quote": "Delayed speech and language development: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Osteoporosis: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Classic galactosemia is an autosomal recessive disorder caused by pathogenic variants in the GALT gene on chromosome 9, which lead to a severe deficiency of the enzyme galactose-1-phosphate uridylyltransferase. This enzyme is the second step in the Leloir pathway, the main route for breaking down galactose, a sugar found in milk. When the enzyme is missing, galactose and its by-products build up in the body, causing damage to organs such as the liver, brain, eyes and ovaries.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Classic galactosemia is caused by pathogenic genetic variants in the GALT gene, which is located on chromosome 9, leading to a severely diminished enzymatic activity."
+        },
+        {
+          "src": "S3",
+          "quote": "Classic galactosemia is a rare inherited disorder of galactose metabolism caused by deficient activity of galactose-1-phosphate uridylyltransferase (GALT), the second enzyme of the Leloir pathway."
+        },
+        {
+          "src": "S11",
+          "quote": "The alternative pathway of galactose metabolism is particularly active when there are deficiencies in Leloir pathway-associated enzymes, which can lead to the accumulation of galactose and other abnormal metabolites in the body, affecting the liver, kidneys, eyes, and brain and can be fatal."
+        },
+        {
+          "src": "S11",
+          "quote": "Due to the toxic effects of galactose metabolites, survivors may develop various long-term complications, such as cataracts, abnormal neurological development, speech impairment, growth restriction, and premature ovarian failure."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually appears in the first days of life after a baby starts drinking milk. Symptoms can include yellowing of the skin (jaundice), vomiting, poor feeding, an enlarged liver, and a serious infection called sepsis. Without treatment, the illness can be fatal in infancy. Newborn screening and starting a galactose-restricted diet in the first week of life are associated with a more favourable outcome and can resolve the acute neonatal symptoms.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Classic galactosemia symptoms typically appear in early life after consuming breast milk and/or formula containing lactose for a few days. The early symptoms include feeding difficulties, vomiting, hypoglycemia, diarrhea, jaundice, hepatomegaly, liver dysfunctions, lethargy, hypotonia, low eye pressure, renal tubular disease, cataracts, and sepsis. Untreated classical galactosemia often leads to fatal outcomes during infancy."
+        },
+        {
+          "src": "S13",
+          "quote": "Detection by newborn screening and commencement of diet in the first week of life were associated with a more favorable outcome."
+        },
+        {
+          "src": "S3",
+          "quote": "It presents in the newborn period as a life-threatening disease, whose clinical picture can be resolved by a galactose-restricted diet."
+        }
+      ]
+    },
+    {
+      "text": "Despite a lifelong diet, long-term complications are common. In a large registry, 85% of people developed brain impairments, 79.7% of women developed primary ovarian insufficiency (early loss of ovarian function), and 26.5% had reduced bone density. Brain problems can include developmental delay, speech and language difficulties, tremor, and behavioural or emotional issues. The exact cause of these long-term problems is not fully understood, but it is thought to involve the build-up of toxic by-products, changes in how proteins are decorated with sugars, and stress in the cells.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Most affected patients experienced neonatal manifestations (79.8%) and despite following a diet developed brain impairments (85.0%), primary ovarian insufficiency (79.7%) and a diminished bone mineral density (26.5%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Problems with cognitive function, neuropsychological/social emotional difficulties, neurological symptoms, and abnormalities in neuroimaging and electrophysiological assessments are frequently reported in this group of patients, with an enormous individual variability."
+        },
+        {
+          "src": "S6",
+          "quote": "Currently described contributing factors include accumulation of galactose metabolites (galactitol, galactonate and Gal-1-P), uridine diphosphate (UDP)-hexose alterations and impaired glycosylation, endoplasmic reticulum (ER) stress with subsequent unfolded protein response (UPR), induction and alteration of signaling pathways, and oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "For women with classic galactosemia, primary ovarian insufficiency is a major long-term complication, affecting around 80% of females. It can lead to irregular or absent periods and reduced fertility. However, spontaneous pregnancy is possible, even in women with very low ovarian reserve. In one study, 42.9% of women who tried to conceive became pregnant, a higher rate than in primary ovarian insufficiency from other causes. Fertility preservation options, such as freezing ovarian tissue at a young age, are available.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Since then, premature ovarian insufficiency (POI) with infertility has been widely recognized as a very frequent complication of galactosemia, affecting 80% of females, increasing up to 85% in women over 35 years of age."
+        },
+        {
+          "src": "S9",
+          "quote": "The clinical picture varies from primary amenorrhea to normal pubertal development in young adolescents, to irregular or absent menses later in life."
+        },
+        {
+          "src": "S5",
+          "quote": "Twenty-one women actively attempted to conceive or did not take adequate contraceptive precautions. Of these 21 women, nine became pregnant spontaneously (42.9%). This was higher than reported in primary ovarian insufficiency due to other causes (5%-10%)."
+        },
+        {
+          "src": "S14",
+          "quote": "To report a pregnancy in a patient with classic galactosemia despite signs of no ovarian reserve to draw attention to the limited predictive value of ovarian reserve tests in these patients."
+        },
+        {
+          "src": "S9",
+          "quote": "Owing to the progressive course of follicle loss, the timing of OTC in CG for many patients will be in the first decade of life and OTC for young prepubertal girls at the moment is the procedure of choice."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Brain involvement",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Most affected patients experienced neonatal manifestations (79.8%) and despite following a diet developed brain impairments (85.0%)"
+        }
+      ],
+      "value": "85%"
+    },
+    {
+      "text": "Ovarian involvement in women",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "primary ovarian insufficiency (79.7%)"
+        }
+      ],
+      "value": "79.7%"
+    },
+    {
+      "text": "Bone density reduction",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "and a diminished bone mineral density (26.5%)."
+        }
+      ],
+      "value": "26.5%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In a newborn, signs of liver failure or a serious infection are medical emergencies. These can include yellowing of the skin and eyes, vomiting, poor feeding, unusual sleepiness, and a swollen belly. They need urgent hospital care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It presents in the newborn period as a life-threatening disease, whose clinical picture can be resolved by a galactose-restricted diet."
+        },
+        {
+          "src": "S11",
+          "quote": "The early symptoms include feeding difficulties, vomiting, hypoglycemia, diarrhea, jaundice, hepatomegaly, liver dysfunctions, lethargy, hypotonia, low eye pressure, renal tubular disease, cataracts, and sepsis. Untreated classical galactosemia often leads to fatal outcomes during infancy."
+        }
+      ],
+      "sign": "Newborn with yellowing, vomiting, poor feeding, or unusual sleepiness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the GALT gene, one from each parent. This means the body makes very little or no GALT enzyme.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Classic galactosemia is caused by pathogenic genetic variants in the GALT gene, which is located on chromosome 9, leading to a severely diminished enzymatic activity."
+        }
+      ]
+    },
+    {
+      "text": "When the baby drinks milk, the sugar galactose is absorbed into the blood. Normally, the GALT enzyme helps break it down. Without enough enzyme, galactose and its by-products build up.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Lactose in breast milk and dairy products is hydrolyzed into galactose and glucose in the presence of intestinal lactase, after which galactose is absorbed into the blood via the intestines and metabolized in the liver via the Leloir pathway"
+        },
+        {
+          "src": "S6",
+          "quote": "In type I, classic galactosemia (OMIM 230400), the conversion of α - d -galactose-1-phosphate (Gal-1-P) to α - d -glucose-1-phosphate (Glc-1-P) and uridine diphosphate-galactose (UDP-Gal) is hampered by the severe GALT deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of these substances is toxic to cells. It can cause stress in the cells, changes in how proteins are processed, and damage to organs like the brain, eyes and ovaries.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently described contributing factors include accumulation of galactose metabolites (galactitol, galactonate and Gal-1-P), uridine diphosphate (UDP)-hexose alterations and impaired glycosylation, endoplasmic reticulum (ER) stress with subsequent unfolded protein response (UPR), induction and alteration of signaling pathways, and oxidative stress."
+        },
+        {
+          "src": "S11",
+          "quote": "Due to the toxic effects of galactose metabolites, survivors may develop various long-term complications, such as cataracts, abnormal neurological development, speech impairment, growth restriction, and premature ovarian failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn period: The illness usually starts in the first few days after the baby starts drinking milk. Symptoms can include yellowing, vomiting, an enlarged liver, and a serious infection. Without treatment, the illness can be fatal in infancy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Classic galactosemia symptoms typically appear in early life after consuming breast milk and/or formula containing lactose for a few days. The early symptoms include feeding difficulties, vomiting, hypoglycemia, diarrhea, jaundice, hepatomegaly, liver dysfunctions, lethargy, hypotonia, low eye pressure, renal tubular disease, cataracts, and sepsis. Untreated classical galactosemia often leads to fatal outcomes during infancy."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Acute illness"
+    },
+    {
+      "text": "Adolescence and adulthood: In women, primary ovarian insufficiency often becomes apparent, leading to irregular or absent periods. Some people may notice more tremor, memory issues, anxiety or depression at an older age. However, most people do not show a decline in thinking skills over time.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinical picture varies from primary amenorrhea to normal pubertal development in young adolescents, to irregular or absent menses later in life."
+        },
+        {
+          "src": "S8",
+          "quote": "Patients, nevertheless, do complain about motor and social function, and at older ages complaints about tremor, memory issues, anxiety and depression are reported more often."
+        },
+        {
+          "src": "S8",
+          "quote": "Based on current data and insights, the majority of patients do not exhibit cognitive decline."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Ovarian and other long-term complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is often affected in the newborn period, causing yellowing, an enlarged liver, and problems with blood clotting. With a diet, these acute problems improve.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The early symptoms include feeding difficulties, vomiting, hypoglycemia, diarrhea, jaundice, hepatomegaly, liver dysfunctions, lethargy, hypotonia, low eye pressure, renal tubular disease, cataracts, and sepsis."
+        },
+        {
+          "src": "S11",
+          "quote": "The dietary treatment results in a gradual resolution of the child’s jaundice and ascites and leads to a significant improvement in coagulation and liver function."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The brain is affected in 85% of people, even with a diet. This can show up as delays in thinking and learning, problems with speech and language (especially getting words out), tremor, and difficulties with balance or coordination. Some people also experience anxiety or depression.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "despite following a diet developed brain impairments (85.0%)"
+        },
+        {
+          "src": "S8",
+          "quote": "Cognitive problems frequently experienced are global developmental delay and language delay, with a below average mean total intelligence quotient (IQ) of 87."
+        },
+        {
+          "src": "S8",
+          "quote": "The language and speech impairments cannot solely be explained by lower cognitive abilities. Expressive language is mainly affected, with receptive language and comprehension being relatively preserved."
+        },
+        {
+          "src": "S8",
+          "quote": "Approximately half of the CG patients suffer from neurological complications, the most prevalent being tremor (31.0%), which may affect daily life in some cases. Other complications include general motor abnormalities, ataxia, dystonia and epilepsy."
+        },
+        {
+          "src": "S8",
+          "quote": "Psychiatric and behavioral problems such as depression and anxiety disorder are reported in 44.4% of the patients."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "In women, the ovaries are often affected, leading to primary ovarian insufficiency. This means the ovaries stop working properly, which can cause irregular or absent periods and make it harder to have a baby. It affects around 80% of women with the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "premature ovarian insufficiency (POI) with infertility has been widely recognized as a very frequent complication of galactosemia, affecting 80% of females"
+        },
+        {
+          "src": "S9",
+          "quote": "The clinical picture varies from primary amenorrhea to normal pubertal development in young adolescents, to irregular or absent menses later in life."
+        }
+      ],
+      "part": "Ovaries (in women)",
+      "name": "Ovaries"
+    },
+    {
+      "text": "The bones can be affected, with around 26.5% of people having reduced bone density. This is thought to be related to the low hormone levels from ovarian insufficiency in women and possibly a low intake of calcium.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "and a diminished bone mineral density (26.5%)."
+        },
+        {
+          "src": "S12",
+          "quote": "Early estrogen replacement therapy, calcium supplementation, and strategies to improve galactosylation should be considered to enhance bone mineralization, given the impact of hypogonadism and low calcium intake on bone density in these patients."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The eyes can be affected, with cataracts (a clouding of the lens) being a frequent finding, especially in the newborn period if the condition is not treated quickly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Untreated neonatal hypergalactosemia with Gal-1-P levels > 10 mg/dL can result in acute symptoms in the newborn period, including growth restriction, liver disease, and cataracts."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "The international guideline recommends regular, extensive screening for speech and language development. If a child does not meet the expected levels, treatment should be started, preferably in the first year of life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Current guidelines recommend regular extensive screening for speech and language delay, if children do not meet appropriate levels of speech or language treatment is initiated preferably during the first year of life."
+        }
+      ],
+      "organ": "Speech and language",
+      "test": "Speech and language screening",
+      "who": "Children",
+      "start": "From infancy",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "The Galactosemia Network has made recommendations for monitoring the gonadal (ovarian) function in affected girls and women.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The Galactosemia Network (GalNet, www.galactosemianetwork.org ) has made recommendations for monitoring the gonadal function in affected girls and women."
+        }
+      ],
+      "organ": "Ovaries",
+      "test": "Gonadal function monitoring",
+      "who": "Girls and women",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "This illness is often picked up by a baby’s first health check, a simple blood test offered to newborns in some places like Japan, Lithuania, the US, and parts of Europe. Not every country does this, such as China. If the first test suggests a problem, doctors can prove it by checking how much the GALT protein works inside red blood cells. They may also search for specific faults in the GALT gene.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most countries, including China, do not routinely conduct newborn screening (NBS) for galactosemia, essential for early disease identification. Some developed Western countries, including Japan (100%), Lithuania (100%), approximately one-third of European countries (39.2%), and the United States (100%), have implemented routine NBS."
+        },
+        {
+          "src": "S11",
+          "quote": "Quantitative measurements of GALT activity in red blood cells are the gold standard for diagnosing this disease, and this method can also identify variants with partial enzyme activity."
+        },
+        {
+          "src": "S11",
+          "quote": "Welling et al. postulated that if the detected variants in the GALT gene are reported as pathogenic, and present in compound heterozygous state, it is enough to confirm the diagnosis of Galatosemia."
+        }
+      ]
+    },
+    {
+      "text": "In some places, newborn screening is not routine, or the test can be negative. This can lead to a late diagnosis, sometimes in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The authors report the natural history of three patients with late-diagnosed Classic Galactosemia (CG) (at 16, 19 and 28 years). This was due to a combination of factors: absence of neonatal screening, absence of some typical acute neonatal symptoms, and negative galactosemia screening."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In the newborn period, the liver problems can look like other causes of jaundice and liver disease, such as infections or other metabolic disorders. The condition can be mistaken for these, leading to delays in diagnosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "After three hospitalizations and a series of examinations, infection-related and non-infection-related factors, such as Hepatolenticular degeneration (HLD) and Niemann-Pick disease (NPD), were ruled out. Therefore, non-infectious diseases commonly associated with liver dysfunctions, such as galactosemia, were prioritized."
+        }
+      ],
+      "name": "Other causes of newborn liver disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For women who want to have a baby in the future, freezing a piece of ovarian tissue (ovarian tissue cryopreservation) is an option. Because the ovaries can be affected from a young age, this needs to be done early, often before puberty. The success and safety data are still limited.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Owing to the progressive course of follicle loss, the timing of OTC in CG for many patients will be in the first decade of life and OTC for young prepubertal girls at the moment is the procedure of choice."
+        },
+        {
+          "src": "S9",
+          "quote": "In general, the data on safety, efficacy and outcomes on OTC are still limited."
+        }
+      ],
+      "name": "Ovarian tissue cryopreservation",
+      "use": "To preserve fertility in girls and women",
+      "watch": "It is a surgical procedure and the long-term outcomes are not fully known.",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet that removes milk sugars is life-saving for babies with classic galactosemia and resolves the newborn illness. It does not prevent the long-term problems that can affect the brain, speech, bones and ovaries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The galactose-restricted diet is life-saving for infants with classic galactosemia."
+        },
+        {
+          "src": "S3",
+          "quote": "It presents in the newborn period as a life-threatening disease, whose clinical picture can be resolved by a galactose-restricted diet. The dietary treatment proves, however, insufficient in preventing severe long-term complications, such as cognitive, social and reproductive impairments."
+        },
+        {
+          "src": "S6",
+          "quote": "The current cornerstone of treatment, a galactose-restricted diet, resolves the neonatal syndrome but fails to prevent burdensome chronic impairments. Most affected patients develop brain impairments (85.0%), primary ovarian insufficiency (79.9%) and a diminished bone mineral density (26.5%) (data based on a large cohort from the Galactosemia network registry (Registry | GalNet (galactosemianetwork.org))."
+        },
+        {
+          "src": "S8",
+          "quote": "The language and speech impairments cannot solely be explained by lower cognitive abilities."
+        }
+      ],
+      "name": "Galactose-free diet",
+      "use": "To treat the newborn illness and prevent its acute effects",
+      "watch": "It does not prevent long-term complications such as cognitive, social and reproductive impairments",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Classic galactosemia is inherited in an autosomal recessive way. This means a person needs to inherit two faulty copies of the GALT gene, one from each parent, to have the condition. Parents who are carriers have one faulty copy but do not have the disease themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S11",
+          "quote": "This is consistent with an autosomal recessive inheritance pattern."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Following the diet is a daily task that can be a burden, but many adults report that they are managing well. Some people may need support with education or work, as a significant number do not have a school leaving certificate or have completed an apprenticeship.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Getting along with galactosemia was rated as 'very good' or 'good' although following the diet was a burden."
+        },
+        {
+          "src": "S16",
+          "quote": "Frequently, patients had no school leaving certificate, and 30% of the patients had never started or never completed an apprenticeship."
+        }
+      ],
+      "title": "Daily life and work"
+    },
+    {
+      "text": "For women, the diagnosis of primary ovarian insufficiency can be a significant emotional and psychological burden. It is important to have open conversations with a specialist team about fertility options, including the possibility of spontaneous pregnancy and fertility preservation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A diagnosis of POI results in a significant psychological burden with a high incidence of depression and anxiety that urges adequate counseling at an early stage, appropriate treatment and timely discussion of fertility preservation options."
+        },
+        {
+          "src": "S9",
+          "quote": "In recent years, reports on spontaneous pregnancies in women with CG and POI have shifted the counseling paradigm, and at present, the possibility of a spontaneous pregnancy, albeit low, is discussed with the patients and families."
+        }
+      ],
+      "title": "Fertility and mental health"
+    },
+    {
+      "text": "Pregnancy is possible for women with classic galactosemia, even with primary ovarian insufficiency. Women who are pregnant continue their galactose-restricted diet. Studies have not found harmful effects on the babies of mothers with the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pregnant women with CG continue their galactose-restricted diet during pregnancy."
+        },
+        {
+          "src": "S9",
+          "quote": "reviewed a series of pregnancies and concluded that no harmful effects are observed in the fetuses of mothers with CG."
+        },
+        {
+          "src": "S5",
+          "quote": "Twenty-one women actively attempted to conceive or did not take adequate contraceptive precautions. Of these 21 women, nine became pregnant spontaneously (42.9%)."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How strict should the diet be?",
+      "a": {
+        "text": "Some sources suggest that a less strict diet, which only removes lactose from milk but allows galactose from other sources, is associated with fewer neurological complications.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Furthermore, a less strict diet (lactose free without further restrictions) was associated with less neurological complications."
+          },
+          {
+            "src": "S8",
+            "quote": "The natural history study showed that patients with a liberalized diet did not have a worse outcome neurologically."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that a strict galactose restriction, along with a specific mutation, was associated with a less favourable outcome in a large registry study, suggesting the relationship between diet strictness and outcome is complex.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "A homozygous p.Gln188Arg mutation, GALT enzyme activity of ≤ 1% and strict galactose restriction were associated with a less favorable outcome."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the diet involve day-to-day, and which foods are safe to eat?",
+        "What are the signs of a serious reaction that we should watch for in the first few weeks?",
+        "Who is the specialist team that will follow our child, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "During childhood",
+      "qs": [
+        "What speech and language screenings will my child have, and what support is available if there are delays?",
+        "How will my child's development and learning be monitored at school?",
+        "What should we do if my child develops a new symptom, like a tremor or a change in behaviour?"
+      ]
+    },
+    {
+      "when": "For girls and women",
+      "qs": [
+        "How will my daughter's ovarian function be monitored, and from what age?",
+        "What are the options for preserving fertility, and at what age should we consider them?",
+        "What can we expect regarding periods and the possibility of having a baby in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why the diet does not prevent long-term problems like brain and ovarian damage are not fully understood. Researchers are still investigating the role of toxic by-products, changes in cell signalling, and other factors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After its first description in 1908 and despite intense research in the past century, the exact pathogenic mechanisms underlying galactosemia are still not fully understood."
+        },
+        {
+          "src": "S7",
+          "quote": "Despite many decades of research involving both human subjects and model systems, the underlying pathophysiology of long-term complications in classic galactosemia (CG) remains poorly understood."
+        },
+        {
+          "src": "S6",
+          "quote": "Currently described contributing factors include accumulation of galactose metabolites (galactitol, galactonate and Gal-1-P), uridine diphosphate (UDP)-hexose alterations and impaired glycosylation, endoplasmic reticulum (ER) stress with subsequent unfolded protein response (UPR), induction and alteration of signaling pathways, and oxidative stress."
+        }
+      ]
+    }
+  ]
+}

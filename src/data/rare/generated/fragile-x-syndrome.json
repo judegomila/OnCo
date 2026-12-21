@@ -1,0 +1,666 @@
+{
+  "orpha": "908",
+  "slug": "fragile-x-syndrome",
+  "name": "Fragile X syndrome",
+  "synonyms": [
+    "FRAXA syndrome",
+    "FXS",
+    "FraX syndrome",
+    "Martin-Bell syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:908",
+      "url": "https://www.orpha.net/en/disease/detail/908",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McConkie-Rosell 2005: Genetic counseling for fragile x syndrome: updated recommendations of the national society of genetic counselors",
+      "url": "https://doi.org/10.1007/s10897-005-4802-x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lozano 2016: Fragile X syndrome: A review of clinical management",
+      "url": "https://doi.org/10.5582/irdr.2016.01048",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Biancalana 2015: EMQN best practice guidelines for the molecular genetic testing and reporting of fragile X syndrome and other fragile X-associated disorders",
+      "url": "https://doi.org/10.1038/ejhg.2014.185",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Davidson 2022: Behavioral Problems in Fragile X Syndrome: A Review of Clinical Management",
+      "url": "https://doi.org/10.7759/cureus.21840",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Hagerman 2017: Fragile X syndrome",
+      "url": "https://doi.org/10.1038/nrdp.2017.65",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Richter 2021: The molecular biology of FMRP: new insights into fragile X syndrome",
+      "url": "https://doi.org/10.1038/s41583-021-00432-0",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Ciaccio 2017: Fragile X syndrome: a review of clinical and molecular diagnoses",
+      "url": "https://doi.org/10.1186/s13052-017-0355-y",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fragile X syndrome is an inherited condition that causes learning difficulties, speech delays, and behavioural problems. It is the most common inherited cause of intellectual disability and autism.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "FXS is the most common inherited cause of intellectual disability and autism."
+      },
+      {
+        "src": "S10",
+        "quote": "Fragile X syndrome (FXS) is the leading inherited form of intellectual disability and autism spectrum disorder, and patients can present with severe behavioural alterations, including hyperactivity, impulsivity and anxiety, in addition to poor language development and seizures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fragile X syndrome is caused by a change in the FMR1 gene. A stretch of repeated letters in the gene grows too long, which stops the gene from making a protein called FMRP.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FXS is a trinucleotide repeat disorder, in which >200 repeats of the CGG motif in FMR1 leads to silencing of the gene and the consequent loss of its product, fragile X mental retardation 1 protein (FMRP)."
+        },
+        {
+          "src": "S11",
+          "quote": "Fragile X mental retardation protein (FMRP) is the product of the fragile X mental retardation 1 gene (FMR1), a gene that - when epigenetically inactivated by a triplet nucleotide repeat expansion - causes the neurodevelopmental disorder fragile X syndrome (FXS)."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for fragile X syndrome. Treatment focuses on managing medical problems and associated behaviours. This includes speech and language therapy, and sometimes medication for anxiety, hyperactivity, or aggression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The understanding of the neurobiology of FXS has led to many targeted treatments, but none have cured this disorder. The treatment of the medical problems and associated behaviors remain the most useful intervention for children with FXS."
+        },
+        {
+          "src": "S16",
+          "quote": "Speech and language therapy must be recommended to children, especially in that with early diagnosis. Most males show in fact moderate to severe delay in communication skills, while the communication skills of females are considerably less affected."
+        },
+        {
+          "src": "S16",
+          "quote": "Pharmacologic therapy may be recommended to improve behaviour problems (such as aggression, anxiety, hyperactivity, problems with impulse control, and poor attention span) and also to treat more severe disorders, such as ADHD or depression."
+        }
+      ]
+    },
+    {
+      "text": "Fragile X syndrome is a multi-systemic condition. While the brain is most affected, it can also cause problems with the heart, eyes, ears, and connective tissue.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The clinical spectrum of FXS is wide, presenting not only as an isolated intellectual disability but as a multi-systemic condition, involving predominantly the central nervous system but potentially affecting any apparatus."
+        },
+        {
+          "src": "S16",
+          "quote": "Connective tissue fragility also involves the heart because FXS patients can develop cardiac defects similar to those observed in CTDs."
+        },
+        {
+          "src": "S16",
+          "quote": "Ocular anomalies are known since the first reports of the condition and affect at least 25% of FXS children and a greater number of FXS adults."
+        },
+        {
+          "src": "S16",
+          "quote": "FXS children tend to have recurrent otitis media, which may lead to conductive hearing loss."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common inherited cause of intellectual disability",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FXS is the most common inherited cause of intellectual disability and autism."
+        }
+      ],
+      "value": "Most common inherited cause"
+    },
+    {
+      "text": "Prevalence in the general population",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prevalence of FXS is about 1 in 4,000 to 1 in 7,000 in the general population although the prevalence varies in different regions of the world."
+        }
+      ],
+      "value": "1 in 4,000 to 1 in 7,000"
+    },
+    {
+      "text": "Percentage of males with the full mutation who have intellectual disability",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The IQ of males with FM varies with studies, with a mean value of 40–51; 68% of FM males have an IQ score lower than 50, while 18% have a score above 70."
+        }
+      ],
+      "value": "68%"
+    },
+    {
+      "text": "Percentage of females with the full mutation who have some degree of cognitive impairment",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Females with FM present a wider range of phenotypic characteristics than men, depending on the XCI pattern: 70% of FM women present with some degree of cognitive impairment."
+        }
+      ],
+      "value": "70%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A part of the FMR1 gene repeats too many times. This stops the gene from making the FMRP protein.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FXS is a trinucleotide repeat disorder, in which >200 repeats of the CGG motif in FMR1 leads to silencing of the gene and the consequent loss of its product, fragile X mental retardation 1 protein (FMRP)."
+        }
+      ]
+    },
+    {
+      "text": "This stops the gene from making the FMRP protein. That causes fragile X syndrome, a disorder that affects brain development.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fragile X mental retardation protein (FMRP) is the product of the fragile X mental retardation 1 gene (FMR1), a gene that - when epigenetically inactivated by a triplet nucleotide repeat expansion - causes the neurodevelopmental disorder fragile X syndrome (FXS)."
+        }
+      ]
+    },
+    {
+      "text": "The lack of FMRP can also affect other parts of the body. This includes the heart and connective tissue.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The clinical spectrum of FXS is wide, presenting not only as an isolated intellectual disability but as a multi-systemic condition, involving predominantly the central nervous system but potentially affecting any apparatus."
+        },
+        {
+          "src": "S16",
+          "quote": "Connective tissue fragility also involves the heart because FXS patients can develop cardiac defects similar to those observed in CTDs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, babies may have low muscle tone and delays in reaching milestones like sitting or crawling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed gross motor development: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In early childhood, speech and language delays become more obvious. Some children may also show signs of autism or attention problems.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The psychomotor delay involves both walking age (mean = 2,12 years) and age at first words (mean = 2,43 years)."
+        },
+        {
+          "src": "S16",
+          "quote": "It is estimated that 30–50% males and 25% females with FXS have an Autism Spectrum Disorder (ASD) as a comorbidity."
+        },
+        {
+          "src": "S16",
+          "quote": "ADHD is considered one of the most common comorbidities in FXS, with more than one-half of male patients fulfilling the diagnostic criteria at some point in their lives."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, males may develop larger testicles. Some people may experience anxiety, depression, or other mental health issues.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In adult FXS men, the mean testicular volume is approximately 50 mL (normal mean testicular volume: <25 mL)."
+        },
+        {
+          "src": "S16",
+          "quote": "Anxiety disorder is another frequent trait of FXS subjects, with a prevalence that largely varies with studies in the range of 58–86%."
+        },
+        {
+          "src": "S16",
+          "quote": "The same trend also characterizes depression, which is prevalent in adolescents/adults rather than in children and has an overall prevalence of 8–12% in FXS individuals."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Learning difficulties, speech delays, behavioural problems, and seizures.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Fragile X syndrome (FXS) is the leading inherited form of intellectual disability and autism spectrum disorder, and patients can present with severe behavioural alterations, including hyperactivity, impulsivity and anxiety, in addition to poor language development and seizures."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Mitral valve prolapse and aortic root dilatation.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Recurrent findings are aortic root dilatation (approximately 25% of the patients) and mitral valve prolapse (3–50%); this latter feature is frequent in the general population but has a higher prevalence in CTDs."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Strabismus (crossed eyes) and refractive errors.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Strabismus and refractive errors have a higher prevalence in FXS than in the general population: that prevalence, considerably variable with studies, is 8–40% for strabismus and 17–59% for refractive errors (primarily hyperopia and astigmatisms, but myopia is also reported)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Recurrent ear infections, which can lead to hearing loss.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "FXS children tend to have recurrent otitis media, which may lead to conductive hearing loss."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Joint hypermobility, flat feet, and scoliosis.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Skeletal signs may include a high-arched palate, scoliosis, pectus excavatum, and flat feet."
+        },
+        {
+          "src": "S16",
+          "quote": "The skin can be soft, and joint hypermobility is present in about half of the patients, affecting predominantly the small joints (mostly metacarpal-phalangeal joints)."
+        }
+      ],
+      "part": "Connective tissue",
+      "name": "Connective tissue"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by a blood test that looks for a change in the FMR1 gene.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The diagnosis of FXS is based on the detection of an alteration of the Fragile X Mental Retardation-1 gene (FMR1), which maps at the Xq27.3 band."
+        },
+        {
+          "src": "S16",
+          "quote": "Initially, the diagnosis of FXS was based on the cytogenetic evaluation of the presence of FRAXA in peripheral blood lymphocytes (PBLs)."
+        }
+      ]
+    },
+    {
+      "text": "Some people may not have obvious physical features, so a genetic test is needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Notably, not all facial features are recognizable at a young age (most have been recorded only after puberty), and approximately 30% of young children with FXS will not have obvious dysmorphic features."
+        },
+        {
+          "src": "S16",
+          "quote": "The diagnosis of FXS is based on the detection of an alteration of the Fragile X Mental Retardation-1 gene (FMR1), which maps at the Xq27.3 band."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes learning difficulties and a large head.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Sotos Syndrome: ID, macrocephaly, behavioural problems, and epilepsy"
+        }
+      ],
+      "name": "Sotos syndrome"
+    },
+    {
+      "text": "This condition causes developmental delay and obesity.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Prader-Willi Syndrome: developmental delay, elements of facial appearance, sucking problems in neonatal age, obesity, and genital anomalies"
+        }
+      ],
+      "name": "Prader-Willi syndrome"
+    },
+    {
+      "text": "This condition causes intellectual disability and genital anomalies.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Klinefelter Syndrome: ID (20%) and genital anomalies"
+        }
+      ],
+      "name": "Klinefelter syndrome"
+    },
+    {
+      "text": "This is another type of fragile X syndrome, but it is usually milder.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "FRAXE: ID (generally milder than FXS), language impairment, hyperactivity, and autistic behaviour."
+        }
+      ],
+      "name": "FRAXE"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Speech and language therapy to help with communication delays.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Speech and language therapy must be recommended to children, especially in that with early diagnosis. Most males show in fact moderate to severe delay in communication skills, while the communication skills of females are considerably less affected."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "Communication delays",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Behavioural therapy to help manage aggression.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Behavioural therapy is another useful tool that helps normalize some of the symptoms, and it has been reported to be an effective approach for aggression in 71% of patients."
+        }
+      ],
+      "name": "Behavioural therapy",
+      "use": "Aggression",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medication can help with anxiety, hyperactivity, or aggression. This may include SSRIs or atypical antipsychotics.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most common classes of medication used by FXS patients are selective serotonin reuptake inhibitors (SSRIs) and atypical anti-psychotics, with SSRIs use being more common among females than males."
+        },
+        {
+          "src": "S16",
+          "quote": "Pharmacologic therapy may be recommended to improve behaviour problems (such as aggression, anxiety, hyperactivity, problems with impulse control, and poor attention span) and also to treat more severe disorders, such as ADHD or depression."
+        }
+      ],
+      "name": "Medication",
+      "use": "Anxiety, hyperactivity, or aggression",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Risperidone is a medication that has been shown to reduce self-injurious behaviour in people with fragile X syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The use of risperidone as a pharmacological treatment of SIB associated with FXS has been shown to be beneficial. FDA approval of risperidone in treating aggression and self-injury in children with ASD was achieved in 2006."
+        }
+      ],
+      "name": "Risperidone",
+      "use": "Self-injurious behaviour",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sertraline is a medication that has been shown to improve anxiety and language development in people with fragile X syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The use of sertraline in patients with FXS showed improvement in anxiety, hyperarousal, and language deficiencies."
+        }
+      ],
+      "name": "Sertraline",
+      "use": "Anxiety and language development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Occupational therapy is offered to adults with fragile X syndrome, and a study of people aged 0 to 63 found that 59% of males and 30% of females received it.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Physical therapy is needed in some cases, and occupational therapy must be offered to adults."
+        },
+        {
+          "src": "S16",
+          "quote": "A study by Martin et al., collecting males and females with FXS aged 0–63, showed that 72% of males and 47% of females receive one or more non-pharmacological therapy service. The most common service for both males and females is speech–language therapy (68% males, 42% females), followed by occupational therapy (59% males, 30% females), physical therapy (25% males, 10% females), and behaviour management therapy (21% males, 6% females)."
+        }
+      ],
+      "name": "Occupational therapy",
+      "use": "Support for daily living and sensory needs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Stimulants can be used to improve attention and hyperactivity in fragile X syndrome.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In approximately 60% of patients, drug treatment for psychological issues helped the remission of some symptoms; in particular, stimulants can be used to improve attention and hyperactivity, SSRIs for anxiety, alpha-agonists for hyperactivity and overarousal, and antipsychotics for irritable and aggressive behaviours."
+        }
+      ],
+      "name": "Stimulants",
+      "use": "Attention and hyperactivity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic counselling is advised for people and families with fragile X syndrome, and for those who carry or may carry the gene change. It covers tests, the chance of passing it on, and choices about having children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These recommendations describe the minimum standard criteria for genetic counseling and testing of individuals and families with fragile X syndrome, as well as carriers and potential carriers of a fragile X mutation."
+        },
+        {
+          "src": "S2",
+          "quote": "This document reviews the molecular genetics of fragile X syndrome, clinical phenotype (including the spectrum of premature ovarian failure and fragile X-associated tremor-ataxia syndrome), indications for genetic testing and interpretation of results, risks of transmission, family planning options, psychosocial issues, and references for professional and patient resources."
+        }
+      ],
+      "name": "Genetic counseling",
+      "use": "Testing, transmission risks, and family planning",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fragile X syndrome is inherited in an X-linked dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Boys are more often affected than girls. Girls have two X chromosomes, so they may have milder symptoms or no symptoms at all.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Females heterozygous for the FM allele have a 30% chance of having a normal intelligence quotient and a 25% chance of having ID with an IQ < 70; nonetheless, they can present learning deficits and emotional difficulties."
+        },
+        {
+          "src": "S9",
+          "quote": "The higher rate of males is explained by the X-linked nature of the disorder; however, a number of females are still impacted by the disorder."
+        }
+      ],
+      "q": "Why are boys more affected than girls?"
+    },
+    {
+      "text": "Women who carry the premutation may be at risk of early menopause. Men who carry the premutation may develop a condition called fragile X-associated tremor/ataxia syndrome (FXTAS) later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One is fragile X-associated primary ovarian insufficiency (FXPOI), which is characterized by a large spectrum of ovarian dysfunction phenotypes and possible early menopause as the end stage. The other is fragile X-associated tremor/ataxia syndrome (FXTAS), which is a late onset neurodegenerative disorder affecting males and females."
+        }
+      ],
+      "q": "What are the risks for carriers?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children may need support, such as speech and language therapy.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Speech and language therapy must be recommended to children, especially in that with early diagnosis."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Some adults with fragile X syndrome are able to work.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The percentage of working FXS patients varies largely with studies, in the range of 20–70%, with females being more frequently employed than males."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "People with fragile X syndrome are at higher risk of neuropsychiatric disorders.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "FXS patients are considered to be at a high risk of developing one or more neuropsychiatric disorders."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Some people may have joint hypermobility or flat feet.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Skeletal signs may include a high-arched palate, scoliosis, pectus excavatum, and flat feet."
+        },
+        {
+          "src": "S16",
+          "quote": "The skin can be soft, and joint hypermobility is present in about half of the patients, affecting predominantly the small joints (mostly metacarpal-phalangeal joints)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a cure for fragile X syndrome?",
+      "a": {
+        "text": "No, there is no cure for fragile X syndrome. Treatment focuses on managing medical problems and associated behaviours.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The understanding of the neurobiology of FXS has led to many targeted treatments, but none have cured this disorder. The treatment of the medical problems and associated behaviors remain the most useful intervention for children with FXS."
+          }
+        ]
+      },
+      "b": {
+        "text": "New treatments are being made that may undo the lack of FMRP. Today, drugs only treat the symptoms.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Pharmacological treatment of FXS is essentially symptom based, but the growing understanding of the molecular and biological mechanisms of the disease are paving the way to targeted therapy, which may reverse the effects of FMRP deficiency and be a real cure for the disease itself, not just its symptoms."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the genetic test result mean for my child?",
+        "What kind of support will my child need in school?",
+        "How often should we have check-ups for heart, eyes, and ears?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medication we are trying?",
+        "How can we tell if the therapy is working?",
+        "What should we do if my child has a seizure?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the risks for other family members?",
+        "Can we get genetic counselling for our family?",
+        "Where can we find support for parents and caregivers?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In females, the severity of symptoms is strongly connected to the X inactivation pattern.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The phenotype in females is strongly connected to the X inactivation (XCI) pattern."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to predict whether a person with the premutation will develop early menopause or FXTAS.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The incomplete penetrance of POI and FXTAS phenotypes makes it difficult to predict whether a carrier would develop one of the PM-associated conditions."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to reverse the effects of FMRP deficiency in people with fragile X syndrome.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pharmacological treatment of FXS is essentially symptom based, but the growing understanding of the molecular and biological mechanisms of the disease are paving the way to targeted therapy, which may reverse the effects of FMRP deficiency and be a real cure for the disease itself, not just its symptoms."
+        }
+      ]
+    }
+  ]
+}

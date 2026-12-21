@@ -18,7 +18,7 @@ export const noRisk = (w: string) => /\b(sources?|passages?)\b/i.test(w)
 export const placeholder = (w: string) => /^\W*(none|n\/?a|not (specified|stated|given|reported)|none (specified|stated|given|reported)|no (risks?|limits?) (specified|stated|given|reported))\W*$/i.test(w);
 
 type Page = {
-  treatments: Array<{ name: string; use?: string; watch: string; evidence?: Array<{ src: string; quote: string }> }>;
+  treatments: Array<{ name: string; text?: string; use?: string; watch: string; evidence?: Array<{ src: string; quote: string }> }>;
   urgent: Array<{ sign: string; text: string }>;
   sources?: Record<string, { label: string; kind: string }>;
 };
@@ -52,7 +52,17 @@ export function tidy(p: Page): string[] {
     if (!labelOnly(t)) continue;
     const brand = p.sources![t.evidence![0].src].label.replace(/^FDA label:\s*/i, "");
     const [n, b] = [t.name.split(/[\s(]/)[0].toLowerCase(), brand.split(/\s/)[0].toLowerCase()];
-    if (n !== b && n.length > 4 && distance(n, b) <= 2) { did.push(`name corrected to its label: ${t.name} -> ${brand}`); t.name = brand; }
+    if (n !== b && n.length > 4 && distance(n, b) <= 2) {
+      did.push(`name corrected to its label: ${t.name} -> ${brand}`);
+      // The misspelt word, wherever the page repeats it, becomes the label's.
+      const wrong = new RegExp(`\\b${t.name.split(/[\s(]/)[0]}\\b`, "gi");
+      const right = brand.split(/\s/)[0];
+      t.name = brand;
+      const words = t as { text?: string; use?: string; watch: string };
+      if (words.text) words.text = words.text.replace(wrong, right);
+      if (words.use) words.use = words.use.replace(wrong, right);
+      words.watch = words.watch.replace(wrong, right);
+    }
   }
   // Diuretics and calcium channel blockers were listed for polycystic kidney disease "In use", with nothing said of what
   // for, from passages warning they may harm (21 December 2026). A treatment nobody can say the use of is not one.

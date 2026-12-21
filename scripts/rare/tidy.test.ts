@@ -24,11 +24,12 @@ describe("rare page tidy-up", () => {
     const sources = { S1: { label: "FDA label: Omnipaque", kind: "label" }, S2: { label: "FDA label: GAMMAGARD Liquid", kind: "label" }, S3: { label: "FDA label: VYVGART Hytrulo", kind: "label" } };
     const p = { sources, urgent: [], treatments: [
       { name: "Omnipaque", watch: "", evidence: [{ src: "S1", quote: "Intravascular OMNIPAQUE 350 is indicated in adults for angiocardiography and peripheral arteriography." }] },
-      { name: "Gammapard Liquid", watch: "", evidence: [{ src: "S2", quote: "GAMMAGARD LIQUID is indicated as a therapy to improve neuromuscular disability." }] },
+      { name: "Gammapard Liquid", text: "Gammapard Liquid is a therapy for adults.", watch: "", evidence: [{ src: "S2", quote: "GAMMAGARD LIQUID is indicated as a therapy to improve neuromuscular disability." }] },
       { name: "Efgartigimod", watch: "", evidence: [{ src: "S3", quote: "VYVGART HYTRULO is indicated for the treatment of adult patients with CIDP." }] },
     ] };
     tidy(p);
     expect(p.treatments.map((t) => t.name)).toEqual(["GAMMAGARD Liquid", "Efgartigimod"]);
+    expect((p.treatments[0] as { text?: string }).text).toBe("GAMMAGARD Liquid is a therapy for adults.");
   });
   it("drops a treatment with no use given", () => {
     const p = { urgent: [], treatments: [{ name: "Diuretics", use: "", watch: "May harm" }, { name: "Tolvaptan", use: "To slow loss of kidney function", watch: "" }] };

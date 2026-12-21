@@ -1,0 +1,684 @@
+{
+  "orpha": "294",
+  "slug": "fetal-cytomegalovirus-syndrome",
+  "name": "Fetal cytomegalovirus syndrome",
+  "synonyms": [
+    "Antenatal CMV infection",
+    "Antenatal cytomegalovirus infection",
+    "Mother-to-child transmission of cytomegalovirus syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:294",
+      "url": "https://www.orpha.net/en/disease/detail/294",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pass 2018: Maternal and fetal cytomegalovirus infection: diagnosis, management, and prevention",
+      "url": "https://doi.org/10.12688/f1000research.12517.1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Auriti 2021: Pregnancy and viral infections: Mechanisms of fetal damage, diagnosis and prevention of neonatal adverse outcomes from cytomegalovirus to SARS-CoV-2 and Zika virus",
+      "url": "https://doi.org/10.1016/j.bbadis.2021.166198",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Iijima 2022: Pitfalls in the Serological Evaluation of Maternal Cytomegalovirus Infection as a Potential Cause of Fetal and Neonatal Involvements: A Narrative Literature Review",
+      "url": "https://doi.org/10.3390/jcm11175006",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Pesch 2024: Intrauterine Fetal Demise, Spontaneous Abortion and Congenital Cytomegalovirus: A Systematic Review of the Incidence and Histopathologic Features",
+      "url": "https://doi.org/10.3390/v16101552",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "D'Alberti 2024: Counseling in fetal medicine: Congenital cytomegalovirus infection",
+      "url": "https://doi.org/10.1016/j.ejogrb.2024.01.037",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Nigro 2012: Immunoglobulin therapy of fetal cytomegalovirus infection occurring in the first half of pregnancy--a case-control study of the outcome in children",
+      "url": "https://doi.org/10.1093/infdis/jir718",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetal cytomegalovirus syndrome is a viral infection passed from mother to baby during pregnancy. It can affect the brain, ears and eyes, though many babies are born with no signs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital cytomegalovirus infection is a major cause of central nervous system and sensory impairments that affect cognition, motor function, hearing, language development, vestibular function, and vision."
+      },
+      {
+        "src": "S2",
+        "quote": "Although the majority of infants with congenital CMV infection are normal at birth and survive without sequelae, around 15% will have damage to hearing, vision, cognition, or motor function with wide variation in the severity of impairments ."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "When a mother catches CMV for the first time during pregnancy, it can cross the placenta and infect the baby. The risk of the baby being infected is higher if the mother is infected later in pregnancy, but the damage to the baby is more likely if infection happens early.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As has been seen with other congenital infections, maternal CMV infection early in pregnancy is less likely to be transmitted to the fetus (around 20%), but the infected fetus is more likely to be symptomatic at birth and to have disabilities than with infection later in gestation – ."
+        },
+        {
+          "src": "S2",
+          "quote": "With maternal infection in the third trimester, the rate of transmission to the fetus is approximately 75% and disease is uncommon and less severe when it occurs ."
+        }
+      ]
+    },
+    {
+      "text": "Most babies with congenital CMV have no signs at birth. Of those who do show symptoms, about half will have lasting problems such as hearing loss, vision impairment, or developmental delay. Even babies who look well at birth can develop hearing loss later.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among congenitally infected newborns, around 90% have no signs or symptoms of congenital infection at birth and around 5–15% of these asymptomatic newborns have sequelae, almost entirely hearing loss."
+        },
+        {
+          "src": "S2",
+          "quote": "Follow-up studies that are not biased by oversampling of referral patients report that roughly 50% of congenitally infected newborns who are symptomatic will have sequelae , ."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis in pregnancy relies on an amniocentesis to look for the virus in the fluid around the baby. Ultrasound can show signs such as a small head, fluid in the brain, or an enlarged liver or spleen, but these signs are not unique to CMV.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive PCR or virus culture result from amniotic fluid is considered proof of fetal infection ."
+        },
+        {
+          "src": "S2",
+          "quote": "Microcephaly, periventricular calcifications or echogenicity, parenchymal echogenic foci, ventricular dilatation, pseudocysts, abnormal gyral development, and hypoplastic corpus callosum have been detected by ultrasound imaging of fetuses with CMV infection , ."
+        },
+        {
+          "src": "S2",
+          "quote": "Extracerebral signs of fetal infection include hyperechogenic bowel, enlargement of liver and spleen, ascites, hydrops, pericardial effusion, and placental enlargement ."
+        },
+        {
+          "src": "S2",
+          "quote": "The ultrasound abnormalities mentioned above are not specific for fetal CMV infection, but when fetal infection has been proven they can inform prognosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no approved medicine to treat the baby before birth. A blood product called CMV hyperimmune globulin has also been studied, but a randomised trial found it did not clearly help.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are currently no US Food and Drug Administration-approved treatments for fetal CMV infection, and the published results from studies of CMV HIG and antivirals in pregnant women with primary CMV infection fall well short of the type of evidence that will be required for such approval."
+        },
+        {
+          "src": "S2",
+          "quote": "A randomized clinical trial of CMV HIG found no difference in the severity of congenital CMV infection between babies of mothers who received CMV HIG and those who received placebo ."
+        }
+      ]
+    },
+    {
+      "text": "Prevention focuses on hygiene. Washing hands after changing nappies can reduce the risk of a mother catching CMV. There is currently no vaccine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regular hand washing, particularly after changing diapers, is a commonly recommended step to decrease the spread of infections and may reduce exposures to CMV"
+        },
+        {
+          "src": "S2",
+          "quote": "However, more than 15 years after that report was published, a licensed CMV vaccine appears to be years away."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the US and Europe",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital CMV infection is common, occurring in approximately 0.5% to 1% of live births in the US and Europe; higher rates are observed in low-income populations – ."
+        }
+      ],
+      "value": "0.5 to 1% of live births"
+    },
+    {
+      "text": "Babies with no signs at birth",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among congenitally infected newborns, around 90% have no signs or symptoms of congenital infection at birth and around 5–15% of these asymptomatic newborns have sequelae, almost entirely hearing loss."
+        }
+      ],
+      "value": "Around 90%"
+    },
+    {
+      "text": "Risk of the baby being infected if mother catches CMV for the first time",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk of transmission of CMV to the fetus after primary maternal infection is often estimated to be around 35%; however, the rate can range from roughly 20% to 75% of pregnancies ."
+        }
+      ],
+      "value": "Around 35%"
+    },
+    {
+      "text": "Leading cause of hearing and central nervous system impairments in children",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital CMV infection is a leading cause of hearing and central nervous system (CNS) impairments in children."
+        }
+      ],
+      "value": "Leading cause"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother catches the CMV virus, often from contact with a young child, or through sexual contact.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Contact with young children of preschool age, especially those who attend a day-care center and are younger than 3 years of age, carries a high risk of infection."
+        },
+        {
+          "src": "S2",
+          "quote": "Sexual activity is also an important means of transmitting CMV."
+        }
+      ]
+    },
+    {
+      "text": "The virus crosses the placenta and infects the baby, sometimes damaging the placenta itself and reducing the flow of oxygen and nutrients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is known that CMV replicates in cytotrophoblasts, and that CMV infection interferes with cytotrophoblasts differentiation and invasion, inhibits the proper development of new villi and leads to placental edema/fibrosis and impaired transport of oxygen and nutritive substances to the fetus, which may contribute to IUGR."
+        }
+      ]
+    },
+    {
+      "text": "The virus can affect the baby's brain, ears, eyes, liver, spleen and blood cells, causing the signs seen in fetal cytomegalovirus syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Sensorineural hearing impairment: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Splenomegaly: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Anemia: Frequent (79-30%). Abnormality of coagulation: Frequent (79-30%). Hepatomegaly: Frequent (79-30%). Conjugated hyperbilirubinemia: Frequent (79-30%). Elevated circulating hepatic transaminase concentration: Frequent (79-30%). Chorioretinitis: Frequent (79-30%). Microcephaly: Occasional (29-5%). Retinal hemorrhage: Occasional (29-5%). Optic atrophy: Occasional (29-5%). Jaundice: Occasional (29-5%). Petechiae: Occasional (29-5%). Seizure: Occasional (29-5%). Intrauterine growth retardation: Occasional (29-5%). Ventriculomegaly: Occasional (29-5%). Cerebral calcification: Occasional (29-5%). Hepatitis: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: the baby may have a small head, fluid in the brain, or an enlarged liver or spleen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microcephaly, periventricular calcifications or echogenicity, parenchymal echogenic foci, ventricular dilatation, pseudocysts, abnormal gyral development, and hypoplastic corpus callosum have been detected by ultrasound imaging of fetuses with CMV infection , ."
+        },
+        {
+          "src": "S2",
+          "quote": "Extracerebral signs of fetal infection include hyperechogenic bowel, enlargement of liver and spleen, ascites, hydrops, pericardial effusion, and placental enlargement ."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Fetal stage"
+    },
+    {
+      "text": "At birth: some babies have jaundice, a rash of small red spots, a small head, or an enlarged liver or spleen.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Symptoms of CMV infection detectable already at birth include intrauterine growth retardation (IUGR), purpura, jaundice, hepatosplenomegaly, microcephaly, hearing impairment, and thrombocytopenia."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Birth"
+    },
+    {
+      "text": "In the first year: babies who had no signs at birth may start to show hearing loss. Those with moderate or severe problems are usually identified by this age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Those with moderate or severe outcomes will usually be identified by 1 year of age."
+        },
+        {
+          "src": "S2",
+          "quote": "Among congenitally infected newborns, around 90% have no signs or symptoms of congenital infection at birth and around 5–15% of these asymptomatic newborns have sequelae, almost entirely hearing loss."
+        }
+      ],
+      "age": "First year",
+      "title": "Infancy"
+    },
+    {
+      "text": "Childhood: hearing loss can get worse over time, and problems with learning can develop.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Moreover, 10–15% of asymptomatic neonates develop long-term sequelae such as progressive sensorineural hearing loss and intellectual disability."
+        }
+      ],
+      "age": "Childhood",
+      "title": "School age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus can cause small head size, fluid in the brain, calcium deposits, or problems with how the brain is wired, leading to learning difficulties or movement problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microcephaly, periventricular calcifications or echogenicity, parenchymal echogenic foci, ventricular dilatation, pseudocysts, abnormal gyral development, and hypoplastic corpus callosum have been detected by ultrasound imaging of fetuses with CMV infection , ."
+        },
+        {
+          "src": "S2",
+          "quote": "Congenital cytomegalovirus infection is a major cause of central nervous system and sensory impairments that affect cognition, motor function, hearing, language development, vestibular function, and vision."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Hearing loss is a major lasting problem in children with congenital CMV. It can appear later and may get worse over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital CMV infection is a leading cause of hearing and central nervous system (CNS) impairments in children."
+        },
+        {
+          "src": "S7",
+          "quote": "Moreover, 10–15% of asymptomatic neonates develop long-term sequelae such as progressive sensorineural hearing loss and intellectual disability."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The virus can cause inflammation of the retina (chorioretinitis), bleeding in the eye, or damage to the optic nerve.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chorioretinitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinal hemorrhage: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The liver and spleen can become enlarged, and the baby may have jaundice (yellowing of the skin and eyes).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The baby may have a low platelet count, small red spots on the skin (petechiae), or anaemia (low red blood cells).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Petechiae: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The baby may be smaller than expected for how far along the pregnancy is (intrauterine growth restriction).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In pregnancy, the mother's blood is tested for CMV antibodies. A change from negative to positive, or the presence of certain antibodies, suggests a recent first-time infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conversion of CMV IgG antibody from negative to positive is the most straightforward confirmation but is possible only if there are paired serum samples that can pinpoint infection during pregnancy, an unlikely scenario."
+        },
+        {
+          "src": "S2",
+          "quote": "The presence of IgM antibody and low-avidity IgG antibody provides strong evidence of recent primary infection."
+        }
+      ]
+    },
+    {
+      "text": "To confirm the baby is infected, a sample of amniotic fluid is taken (amniocentesis) and tested for the virus using a test called PCR. This is usually done after 20 weeks and at least 6 weeks after the mother's infection started.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive PCR or virus culture result from amniotic fluid is considered proof of fetal infection ."
+        },
+        {
+          "src": "S2",
+          "quote": "Amniotic fluid collected prior to 20 weeks of gestation or less than 6 weeks from onset of maternal infection can be negative and fetal or congenital infection subsequently proven – ."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound can show signs that raise suspicion, such as a small head, calcium deposits in the brain, or an enlarged liver, but these signs can be caused by other things and a normal scan does not rule out CMV.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The ultrasound abnormalities mentioned above are not specific for fetal CMV infection, but when fetal infection has been proven they can inform prognosis."
+        },
+        {
+          "src": "S2",
+          "quote": "However, midgestation ultrasounds of infected fetuses were often normal when subsequent ultrasound or newborn exam revealed evidence of disease."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the baby's urine or saliva is tested for the virus within the first three weeks of life. A positive test after this time may mean the baby caught the virus after birth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After birth, a PCR assay of urine and/or saliva of the neonate should also be performed within the first 3 weeks of life."
+        },
+        {
+          "src": "S5",
+          "quote": "The finding of a positive PCR on urine and/or saliva after the first 3 weeks of life does not allow to distinguish with certainty the congenital infection from the perinatal one."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be missed if the mother's blood tests look like a past infection when it is actually a new one.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "When maternal serology shows positive CMV-IgG findings in the absence of CMV-IgM antibodies, the possibility of vertical transmission following a primary CMV infection is often ruled out simply because the result is suggestive of a previous CMV infection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Some ultrasound signs, such as fluid in the brain, can also be seen in pregnancies without CMV infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fetal ultrasound abnormalities often associated with CMV infection (choroid plexus cysts, hyperechogenic bowel, ventriculomegaly, and intrauterine growth retardation) were seen in a number of pregnancies that did not result in congenital CMV infection."
+        }
+      ],
+      "name": "Other causes of ultrasound findings"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valacyclovir is an antiviral medicine that the mother can take by mouth. A small study suggested that giving it early in pregnancy may reduce the chance of the baby being infected, but a large trial is needed to confirm this. It is not approved for this use.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A phase II open-label study of prenatal treatment of congenital CMV infection with oral valacyclovir reported advantageous biological effects and improved outcome compared with historical controls ."
+        },
+        {
+          "src": "S2",
+          "quote": "There are currently no US Food and Drug Administration-approved treatments for fetal CMV infection, and the published results from studies of CMV HIG and antivirals in pregnant women with primary CMV infection fall well short of the type of evidence that will be required for such approval."
+        }
+      ],
+      "name": "Valacyclovir",
+      "use": "To reduce the risk of the baby being infected, given to the mother early in pregnancy",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Ganciclovir is an antiviral medicine. It is given as a drip into a vein. A randomised trial showed it works for babies born with signs of CMV infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The efficacy of ganciclovir treatment of newborns with symptomatic congenital CMV infection was established by a randomized clinical trial comparing 6 weeks of intravenous ganciclovir with no treatment ."
+        }
+      ],
+      "name": "Ganciclovir",
+      "use": "To treat babies born with signs of CMV infection",
+      "watch": "Given by drip into a vein for six weeks",
+      "standing": "In use"
+    },
+    {
+      "text": "Hygiene measures, such as washing hands after changing nappies, can reduce the risk of a mother catching CMV during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regular hand washing, particularly after changing diapers, is a commonly recommended step to decrease the spread of infections and may reduce exposures to CMV"
+        },
+        {
+          "src": "S2",
+          "quote": "These three studies provide convincing evidence that information on sources of CMV infection, risk to the fetus from maternal infection during pregnancy, and methods to decrease risk can prevent maternal and congenital CMV infections in pregnant women who are seronegative."
+        }
+      ],
+      "name": "Hygiene measures",
+      "use": "To prevent a mother catching CMV during pregnancy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMV is not inherited. A parent who has had CMV in the past can pass it to a baby in a later pregnancy, but the risk is lower than with a first-time infection.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "CMV can also be transmitted from mother to fetus if the mother had CMV infection in the past and was immune at the time of conception."
+        },
+        {
+          "src": "S2",
+          "quote": "The presence of maternal immunity from past CMV infection decreases the risk of fetal infection by around 70% ."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "If one parent has had CMV, the chance of passing it to a baby in a future pregnancy is lower than if the mother catches it for the first time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk of transmission of CMV to the fetus after primary maternal infection is often estimated to be around 35%; however, the rate can range from roughly 20% to 75% of pregnancies ."
+        },
+        {
+          "src": "S2",
+          "quote": "Rates of congenital CMV infection due to non-primary maternal infection vary widely among populations, ranging from approximately 0.1% to 1% or higher"
+        }
+      ],
+      "q": "What is the risk in a future pregnancy?"
+    },
+    {
+      "text": "Good hygiene can help reduce the risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is evidence that public health approaches based on hygiene can dramatically reduce the rate of primary maternal cytomegalovirus infections during pregnancy."
+        }
+      ],
+      "q": "Are siblings at risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A woman who has had CMV can have future pregnancies. The risk of passing the virus to a baby is lower if she already has immunity, but it is not zero.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CMV can also be transmitted from mother to fetus if the mother had CMV infection in the past and was immune at the time of conception."
+        },
+        {
+          "src": "S2",
+          "quote": "The presence of maternal immunity from past CMV infection decreases the risk of fetal infection by around 70% ."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition can have a substantial negative impact on the quality of life of parents.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The negative impact on the quality of life of patients assessed at school age and of their parents is substantial ."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Some children may have movement difficulties, such as cerebral palsy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among the 10% who are symptomatic at birth, sequelae (singly or in combination), including hearing loss, vision impairment, mental retardation, or cerebral palsy, are much more frequent."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does CMV hyperimmune globulin help?",
+      "a": {
+        "text": "A case-control study suggests it may reduce the severity of the baby's infection, but this study was not randomised.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Conclusions These results support the efficacy of immunoglobulins for decreasing the severity of disabilities caused by fetal CMV infection after a primary maternal infection during pregnancy."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomised trial found no clear benefit in preventing the baby being infected or reducing the severity of the infection.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "A randomized, placebo-controlled, observer- and participant-blind clinical trial compared CMV HIG in women with primary CMV infection during pregnancy with a saline placebo ."
+          },
+          {
+            "src": "S2",
+            "quote": "Although the results of this clinical trial do not support the use of CMV HIG for either the prevention of CMV transmission from mother to fetus or the treatment of fetal infection, the relatively small sample size does not exclude a benefit."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Can valacyclovir given to the mother help the baby?",
+      "a": {
+        "text": "A small study suggested that giving valacyclovir to the mother during pregnancy may improve the baby's outcome.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "A phase II open-label study of prenatal treatment of congenital CMV infection with oral valacyclovir reported advantageous biological effects and improved outcome compared with historical controls ."
+          }
+        ]
+      },
+      "b": {
+        "text": "There is no approved treatment for fetal CMV infection, and the evidence for valacyclovir is not strong enough to recommend it as standard care.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "There are currently no US Food and Drug Administration-approved treatments for fetal CMV infection, and the published results from studies of CMV HIG and antivirals in pregnant women with primary CMV infection fall well short of the type of evidence that will be required for such approval."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "What are the chances of my baby being infected, and what does that mean for their health?",
+        "What tests can we do to find out if the baby is infected, and what are the risks of those tests?",
+        "If the baby is infected, what treatments are available and what do we know about how well they work?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What signs should we watch for in the first few months, and when should we contact the team?",
+        "What follow-up tests will my baby need, and how often?",
+        "What support is available for my child's hearing, vision, or development if problems are found?"
+      ]
+    },
+    {
+      "when": "Planning the future",
+      "qs": [
+        "If we have another baby, what is the risk of CMV, and how can we reduce it?",
+        "What should we tell my child's school or nursery about their condition?",
+        "Who can we talk to if we are feeling worried or stressed about the diagnosis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the virus damages the baby's brain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although the exact pathogenesis of CNS injury is unknown, some of the proposed mechanisms include: (1) direct viral infection leading to loss of neural stem cells and brain parenchyma; (2) disrupted proliferation of neural progenitor cells and (3) indirect damage mediated by viral-induced fetal and maternal inflammatory responses."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether valacyclovir given to the mother will help a baby who is already known to be infected before birth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "it is still unclear whether valacyclovir continues to exert a beneficial effect on fetuses with positive amniocentesis."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how often CMV causes a miscarriage or stillbirth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Estimates of IUFD and SA associated with CMV infection remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "A licensed CMV vaccine appears to be years away.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, more than 15 years after that report was published, a licensed CMV vaccine appears to be years away."
+        }
+      ]
+    }
+  ]
+}

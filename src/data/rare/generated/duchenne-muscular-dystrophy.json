@@ -1,0 +1,722 @@
+{
+  "orpha": "98896",
+  "slug": "duchenne-muscular-dystrophy",
+  "name": "Duchenne muscular dystrophy",
+  "synonyms": [
+    "DMD",
+    "Severe dystrophinopathy, Duchenne type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98896",
+      "url": "https://www.orpha.net/en/disease/detail/98896",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Birnkrant 2018: Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone health, and orthopaedic management",
+      "url": "https://doi.org/10.1016/s1474-4422(18)30025-5",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bushby 2010: Diagnosis and management of Duchenne muscular dystrophy, part 2: implementation of multidisciplinary care",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70272-8",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Birnkrant 2018: Diagnosis and management of Duchenne muscular dystrophy, part 3: primary care, emergency management, psychosocial care, and transitions of care across the lifespan",
+      "url": "https://doi.org/10.1016/s1474-4422(18)30026-7",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Moxley 2010: Change in natural history of Duchenne muscular dystrophy with long-term corticosteroid treatment: implications for management",
+      "url": "https://doi.org/10.1177/0883073810371004",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Gloss 2016: Practice guideline update summary: Corticosteroid treatment of Duchenne muscular dystrophy [RETIRED]: Report of the Guideline Development Subcommittee of the American Academy of Neurology",
+      "url": "https://doi.org/10.1212/wnl.0000000000002337",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Duan 2021: Duchenne muscular dystrophy",
+      "url": "https://doi.org/10.1038/s41572-021-00248-3",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ryder 2017: The burden, epidemiology, costs and treatment for Duchenne muscular dystrophy: an evidence review",
+      "url": "https://doi.org/10.1186/s13023-017-0631-3",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lim 2017: Eteplirsen in the treatment of Duchenne muscular dystrophy",
+      "url": "https://doi.org/10.2147/dddt.s97635",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Duan 2018: Systemic AAV Micro-dystrophin Gene Therapy for Duchenne Muscular Dystrophy",
+      "url": "https://doi.org/10.1016/j.ymthe.2018.07.011",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Crisafulli 2020: Global epidemiology of Duchenne muscular dystrophy: an updated systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s13023-020-01430-8",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Matthews 2016: Corticosteroids for the treatment of Duchenne muscular dystrophy",
+      "url": "https://doi.org/10.1002/14651858.cd003725.pub4",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Mendell 2020: Assessment of Systemic Delivery of rAAVrh74.MHCK7.micro-dystrophin in Children With Duchenne Muscular Dystrophy: A Nonrandomized Controlled Trial",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.1484",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Duboc 2005: Effect of perindopril on the onset and progression of left ventricular dysfunction in Duchenne muscular dystrophy",
+      "url": "https://doi.org/10.1016/j.jacc.2004.09.078",
+      "kind": "study"
+    },
+    "S51": {
+      "label": "FDA label: Deflazacort",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00df3169-b8e3-4584-823b-91b71807d1a6",
+      "kind": "label"
+    },
+    "S52": {
+      "label": "FDA label: Agamree",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0acc9647-83be-9175-e063-6294a90a7436",
+      "kind": "label"
+    },
+    "S53": {
+      "label": "FDA label: DUVYZAT",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1261e506-f078-4f8d-9738-b8c5aa01e7f8",
+      "kind": "label"
+    },
+    "S54": {
+      "label": "FDA label: Viltepso",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ffff9a8-6d6a-4dcb-8493-1b6cc3a5d123",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: Exondys 51",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Duchenne muscular dystrophy is a serious, worsening condition that weakens and wastes muscle. It makes moving harder over time. In the end, people may need a machine to help them breathe. It can also lead to an early death.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Duchenne muscular dystrophy is a severe, progressive, muscle-wasting disease that leads to difficulties with movement and, eventually, to the need for assisted ventilation and premature death."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Duchenne muscular dystrophy is a progressive muscle-wasting disease caused by mutations in the DMD gene that abolish dystrophin production. Muscles without dystrophin are more sensitive to damage, leading to progressive loss of muscle tissue and function, as well as cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Duchenne muscular dystrophy is a severe, progressive, muscle-wasting disease that leads to difficulties with movement and, eventually, to the need for assisted ventilation and premature death."
+        },
+        {
+          "src": "S9",
+          "quote": "The disease is caused by mutations in DMD (encoding dystrophin) that abolish the production of dystrophin in muscle. Muscles without dystrophin are more sensitive to damage, resulting in progressive loss of muscle tissue and function, in addition to cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "Initial symptoms such as delayed walking, frequent falls, and difficulty running or climbing stairs typically appear between ages 1 and 3. Calf, pelvis, and thigh muscles are often affected first and may appear noticeably bulkier than normal.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Initial symptoms such as delayed walking, frequent falls and difficulty running and climbing stairs tend to be first noticeable between the ages of 1 and 3 years with muscles around the calf, pelvis and thigh often affected first and appearing noticeably bulkier than normal."
+        }
+      ]
+    },
+    {
+      "text": "Children with Duchenne muscular dystrophy typically need a wheelchair by age 8 to 14 years as muscle weakening results in loss of ambulation. Once wheelchair-bound, complications such as scoliosis and muscular contractures progress more rapidly.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children with DMD typically need a wheelchair by the age of 8–14 years, as muscle weakening results in loss of ambulation. Once a patient becomes wheelchair bound, certain comorbid complications progress more rapidly including scoliosis and muscular contractures."
+        }
+      ]
+    },
+    {
+      "text": "Cardiomyopathy can develop in the late teens, causing the heart's chambers to enlarge and walls to thin. This can lead to breathing problems and becomes life-threatening once heart and respiratory muscles are damaged.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "DMD patients can develop symptoms of cardiomyopathy in the late teens, although the disease in this organ has likely started to develop earlier. Cardiomyopathy causes the heart’s chambers to enlarge and the walls to get thinner and in the late-teens or early 20s the condition is associated with breathing problems and once the heart and respiratory muscles are damaged the condition becomes life-threatening."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a coordinated, multidisciplinary approach. Corticosteroids are a standard treatment that can slow disease progression, though they carry side effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A coordinated, multidisciplinary approach to care is essential for optimum management of the primary manifestations and secondary complications of Duchenne muscular dystrophy (DMD)."
+        },
+        {
+          "src": "S7",
+          "quote": "Recent reports emphasize that longer term treatment with corticosteroids (greater than 3 years) produces important sustained benefits in neuromuscular function without causing major side effects."
+        },
+        {
+          "src": "S8",
+          "quote": "Prednisone 0.75 mg/kg/d is associated with significant risk of weight gain, hirsutism, and cushingoid appearance (Level B)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Duchenne muscular dystrophy is a fatal neuromuscular disorder affecting around one in 3,500-5,000 male births that is characterized by progressive muscular deterioration."
+        }
+      ],
+      "value": "1 in 3,500-5,000 male births"
+    },
+    {
+      "text": "Typical age when walking is lost",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children with DMD typically need a wheelchair by the age of 8–14 years, as muscle weakening results in loss of ambulation."
+        }
+      ],
+      "value": "8-14 years"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: DMD, LTBP4."
+        }
+      ],
+      "value": "DMD gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DMD gene stops the body from making dystrophin. This is a protein that normally stabilizes the muscle cell membrane.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The disease is caused by mutations in DMD (encoding dystrophin) that abolish the production of dystrophin in muscle."
+        },
+        {
+          "src": "S11",
+          "quote": "Duchenne muscular dystrophy is a fatal neuromuscular disorder affecting around one in 3,500-5,000 male births that is characterized by progressive muscular deterioration. It is inherited in an X-linked recessive fashion and is caused by loss-of-function mutations in the DMD gene coding for dystrophin, a cytoskeletal protein that stabilizes the plasma membrane of muscle fibers."
+        }
+      ]
+    },
+    {
+      "text": "Without dystrophin, muscle fibres are more sensitive to damage during normal use, leading to ongoing injury and death of muscle cells.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Muscles without dystrophin are more sensitive to damage, resulting in progressive loss of muscle tissue and function, in addition to cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "As muscle tissue is lost, muscles become weaker and waste away, starting in the hips, thighs, and calves.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "DMD occurs as a result of mutations in the dystrophin gene which leads to an absence or deficiency of the protein dystrophin and continuous degeneration of muscle fibres."
+        },
+        {
+          "src": "S10",
+          "quote": "Initial symptoms such as delayed walking, frequent falls and difficulty running and climbing stairs tend to be first noticeable between the ages of 1 and 3 years with muscles around the calf, pelvis and thigh often affected first and appearing noticeably bulkier than normal."
+        }
+      ]
+    },
+    {
+      "text": "Progressive weakness makes everyday movements harder, eventually leading to loss of walking ability, typically between ages 8 and 14.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children with DMD typically need a wheelchair by the age of 8–14 years, as muscle weakening results in loss of ambulation."
+        }
+      ]
+    },
+    {
+      "text": "The heart muscle and breathing muscles are also affected over time, which can lead to cardiomyopathy and respiratory insufficiency in the teens and twenties.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "DMD patients can develop symptoms of cardiomyopathy in the late teens, although the disease in this organ has likely started to develop earlier."
+        },
+        {
+          "src": "S10",
+          "quote": "Cardiomyopathy causes the heart’s chambers to enlarge and the walls to get thinner and in the late-teens or early 20s the condition is associated with breathing problems and once the heart and respiratory muscles are damaged the condition becomes life-threatening."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Birth to age 3: Symptoms may be subtle. Some children have delayed walking, frequent falls, or difficulty running and climbing stairs. Calf muscles may appear unusually large.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Initial symptoms such as delayed walking, frequent falls and difficulty running and climbing stairs tend to be first noticeable between the ages of 1 and 3 years with muscles around the calf, pelvis and thigh often affected first and appearing noticeably bulkier than normal."
+        }
+      ],
+      "age": "0-3 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Ages 8-14: Most children lose the ability to walk independently and need a wheelchair. Scoliosis (curvature of the spine) and joint contractures may develop or worsen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children with DMD typically need a wheelchair by the age of 8–14 years, as muscle weakening results in loss of ambulation. Once a patient becomes wheelchair bound, certain comorbid complications progress more rapidly including scoliosis and muscular contractures."
+        }
+      ],
+      "age": "8-14 years",
+      "title": "Late childhood to early teens"
+    },
+    {
+      "text": "Late teens to 20s: Heart muscle problems (cardiomyopathy) and breathing difficulties become more prominent. Once the heart and breathing muscles are damaged, the condition becomes life-threatening.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "DMD patients can develop symptoms of cardiomyopathy in the late teens, although the disease in this organ has likely started to develop earlier. Cardiomyopathy causes the heart’s chambers to enlarge and the walls to get thinner and in the late-teens or early 20s the condition is associated with breathing problems and once the heart and respiratory muscles are damaged the condition becomes life-threatening."
+        }
+      ],
+      "age": "Late teens-20s",
+      "title": "Adolescence to young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Progressive weakness and wasting of skeletal muscles, starting in the hips, thighs, and calves. Calf muscles may appear enlarged (pseudohypertrophy) early on.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Initial symptoms such as delayed walking, frequent falls and difficulty running and climbing stairs tend to be first noticeable between the ages of 1 and 3 years with muscles around the calf, pelvis and thigh often affected first and appearing noticeably bulkier than normal."
+        },
+        {
+          "src": "S1",
+          "quote": "Calf muscle hypertrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Skeletal muscles"
+    },
+    {
+      "text": "Cardiomyopathy develops, where the heart muscle weakens and the chambers enlarge. This can lead to breathing problems, typically becoming apparent in the late teens or early 20s.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Cardiomyopathy causes the heart’s chambers to enlarge and the walls to get thinner and in the late-teens or early 20s the condition is associated with breathing problems and once the heart and respiratory muscles are damaged the condition becomes life-threatening."
+        },
+        {
+          "src": "S1",
+          "quote": "Cardiomyopathy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Lungs and breathing: Respiratory muscles weaken over time, leading to respiratory insufficiency. Some people need assisted ventilation, often starting around age 20.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Very frequent (99-80%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Loss of ambulation occurred at a median age of 12 and ventilation starts at about 20 years."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory"
+    },
+    {
+      "text": "Scoliosis (curved spine) and joint contractures (tightening of joints) are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Brain and behaviour: Some people have cognitive impairment, learning difficulties, or behavioural issues such as attention problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S13",
+          "quote": "A proportion of DMD patients also experience behavioral and cognitive impairment with intellectual disability, attention hyperactivity disorder (ADHD) and autism spectrum disorders."
+        }
+      ],
+      "part": "Brain",
+      "name": "Cognitive and behavioural"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Duchenne muscular dystrophy is often suspected when a boy shows unusual muscle weakness or enlarged calf muscles. A blood test showing high levels of creatine kinase (a muscle enzyme) supports the suspicion.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "DMD can be suspected when a male child shows abnormal muscle function and hypertrophy but tends to be confirmed following additional clinical presentation (including distribution of weakness) and a complete medical and family history. Elevated levels of serum creatine kinase support further diagnostic work-up for DMD."
+        }
+      ]
+    },
+    {
+      "text": "If clinicians are not fully aware of the signs of Duchenne muscular dystrophy, diagnosis can be delayed. Newborn screening programmes check creatine kinase levels in blood spots.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "If clinicians are not fully aware of the manifestations of DMD then delays in diagnosis are likely."
+        },
+        {
+          "src": "S10",
+          "quote": "Creatine kinase (CK) levels in newborn screening blood spots were measured followed by genetic analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Becker muscular dystrophy is a milder form caused by the same gene.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Becker muscular dystrophy (BMD) is a mild form of DMD caused by in-frame deletion of the dystrophin gene."
+        }
+      ],
+      "name": "Becker muscular dystrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Deflazacort is a corticosteroid that helps slow the loss of muscle strength and function. It is approved for people with Duchenne muscular dystrophy aged 2 years and older.",
+      "evidence": [
+        {
+          "src": "S51",
+          "quote": "Deflazacort tablets are indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 2 years of age and older."
+        },
+        {
+          "src": "S8",
+          "quote": "Deflazacort may be offered for improving strength and timed motor function and delaying age at loss of ambulation by 1.4-2.5 years (Level C)."
+        },
+        {
+          "src": "S51",
+          "quote": "The most common adverse reactions (≥ 10% for deflazacort tablets and greater than placebo) are Cushingoid appearance, weight increased, increased appetite, upper respiratory tract infection, cough, pollakiuria, hirsutism, central obesity, and nasopharyngitis ( 6.1 )"
+        }
+      ],
+      "name": "Deflazacort",
+      "use": "To slow muscle weakness and loss of walking",
+      "watch": "Weight gain, Cushingoid appearance, and increased infection risk.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Prednisone is a corticosteroid used to improve muscle strength and function. It is recommended for people with Duchenne muscular dystrophy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In children with DMD, prednisone should be offered for improving strength (Level B) and pulmonary function (Level B)."
+        },
+        {
+          "src": "S7",
+          "quote": "indicating that prednisone has a beneficial effect on muscle strength and function in patients with Duchenne muscular dystrophy and recommended that corticosteroids be offered"
+        },
+        {
+          "src": "S8",
+          "quote": "Prednisone 0.75 mg/kg/d is associated with significant risk of weight gain, hirsutism, and cushingoid appearance (Level B)."
+        }
+      ],
+      "name": "Prednisone",
+      "use": "To improve muscle strength and function",
+      "watch": "Weight gain, hirsutism (excess hair growth), and Cushingoid appearance.",
+      "standing": "In use"
+    },
+    {
+      "text": "Agamree (vamorolone) is a corticosteroid approved for Duchenne muscular dystrophy in patients aged 2 years and older.",
+      "evidence": [
+        {
+          "src": "S52",
+          "quote": "AGAMREE is a corticosteroid indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 2 years of age and older."
+        },
+        {
+          "src": "S52",
+          "quote": "The most common adverse reactions (>10% for AGAMREE and greater than placebo) are cushingoid features, psychiatric disorders, vomiting, weight increased, and vitamin D deficiency. (6.1)"
+        }
+      ],
+      "name": "Agamree (vamorolone)",
+      "use": "To treat Duchenne muscular dystrophy",
+      "watch": "Cushingoid features, psychiatric disorders, vomiting, weight gain, and vitamin D deficiency.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Eteplirsen (Exondys 51) is a drug that helps the body make dystrophin by restoring the reading frame of the gene. It is approved for people with a specific type of mutation that allows exon 51 skipping.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "EXONDYS 51 is indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients who have a confirmed mutation of the DMD gene that is amenable to exon 51 skipping."
+        },
+        {
+          "src": "S11",
+          "quote": "In September 2016, the US Food and Drug Administration granted accelerated approval for eteplirsen (or Exondys 51), a drug that acts to promote dystrophin production by restoring the translational reading frame of DMD through specific skipping of exon 51 in defective gene variants."
+        },
+        {
+          "src": "S56",
+          "quote": "Hypersensitivity reactions, including bronchospasm, chest pain, cough, tachycardia, and urticaria, have occurred in patients treated with EXONDYS 51."
+        }
+      ],
+      "name": "Eteplirsen (Exondys 51)",
+      "use": "To increase dystrophin production in people with mutations amenable to exon 51 skipping",
+      "watch": "Hypersensitivity reactions including bronchospasm, chest pain, cough, and urticaria.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Viltolarsen (Viltepso) is approved for Duchenne muscular dystrophy in people with mutations amenable to exon 53 skipping. It was approved under accelerated approval based on increased dystrophin production.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "VILTEPSO is indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients who have a confirmed mutation of the DMD gene that is amenable to exon 53 skipping. This indication is approved under accelerated approval based on an increase in dystrophin production in skeletal muscle observed in patients treated with VILTEPSO"
+        },
+        {
+          "src": "S54",
+          "quote": "The most common adverse reactions (incidence ≥15% in patients treated with VILTEPSO) were upper respiratory tract infection, injection site reaction, cough, and pyrexia. ( 6.1 )"
+        }
+      ],
+      "name": "Viltolarsen (Viltepso)",
+      "use": "To increase dystrophin production in people with mutations amenable to exon 53 skipping",
+      "watch": "Upper respiratory tract infection, injection site reactions, cough, and fever are common.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Givinostat (Duvyzat) is a histone deacetylase inhibitor approved for Duchenne muscular dystrophy in patients aged 6 years and older.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "DUVYZAT is indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 6 years of age and older. DUVYZAT is a histone deacetylase inhibitor indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 6 years of age and older."
+        },
+        {
+          "src": "S53",
+          "quote": "Most common adverse reactions (≥10% in DUVYZAT-treated patients) are diarrhea, abdominal pain, thrombocytopenia, nausea/vomiting, hypertriglyceridemia, and pyrexia. ( 6.1 )"
+        }
+      ],
+      "name": "Givinostat (Duvyzat)",
+      "use": "To treat Duchenne muscular dystrophy",
+      "watch": "Low platelet counts (thrombocytopenia), high triglycerides, diarrhoea, and nausea.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Perindopril is a medicine that has been studied in Duchenne muscular dystrophy. A trial found that early treatment with perindopril delayed the onset and progression of left ventricle dysfunction in children.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Early treatment with perindopril delayed the onset and progression of prominent left ventricle dysfunction in children with DMD."
+        }
+      ],
+      "name": "Perindopril",
+      "use": "To delay heart muscle problems",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A gene therapy called systemic AAV micro-dystrophin is being tested in clinical trials. It aims to send a shortened version of the dystrophin gene to muscles all over the body, using a virus as a carrier. Early trials suggest it can be delivered safely and makes dystrophin in muscle.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "several clinical trials have been initiated to test the safety and tolerability of this promising therapy in DMD patients."
+        },
+        {
+          "src": "S21",
+          "quote": "This trial showed rAAVrh74.MHCK7.micro-dystrophin to be well tolerated and have minimal adverse events; the safe delivery of micro-dystrophin transgene; the robust expression and correct localization of micro-dystrophin protein; and improvements in creatine kinase levels and NSAA scores."
+        }
+      ],
+      "name": "Systemic AAV micro-dystrophin gene therapy",
+      "use": "To deliver a working copy of a shortened dystrophin gene to muscles",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Psychosocial support is an important part of care. This includes counselling for education and vocational needs, and help with mental health.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We discuss assessments and interventions that are designed to improve mental health and independence, functionality, and quality of life in critical domains of living, including health care, education, employment, interpersonal relationships, and intimacy."
+        },
+        {
+          "src": "S7",
+          "quote": "Educational, vocational, and other social counseling is now a vital part of management for Duchenne muscular dystrophy."
+        }
+      ],
+      "name": "Psychosocial support",
+      "use": "To support mental health, education, and quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are part of care recommendations for Duchenne muscular dystrophy and have been shown to improve muscle strength and function in the short term, with some evidence of benefit lasting up to two years.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Corticosteroids, now part of care recommendations for DMD, are largely in routine use, although questions remain over their ability to prolong walking, when to start treatment, longer-term balance of benefits versus harms, and choice of corticosteroid or regimen."
+        },
+        {
+          "src": "S15",
+          "quote": "Evidence from randomised controlled trials (RCTs) indicates that corticosteroids significantly improve muscle strength and function in boys with DMD in the short term (six months), and strength at two years (two-year data on function are very limited)."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To improve muscle strength and function",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Duchenne muscular dystrophy is inherited in an X-linked recessive pattern. This means the gene is on the X chromosome. Most affected people are boys. Mothers are usually carriers and may not have symptoms, though some can have mild muscle problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "Although primarily an X-linked condition affecting males, some female carriers are symptomatic for the disorder but usually exhibit a milder phenotype."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Education: Children with Duchenne muscular dystrophy can have learning difficulties. Educational and vocational counselling is an important part of care.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Educational, vocational, and other social counseling is now a vital part of management for Duchenne muscular dystrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Education and learning"
+    },
+    {
+      "text": "Growing up and transitions: As people with Duchenne muscular dystrophy live longer, they face transitions of care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "With prolonged survival, individuals with DMD face a unique set of challenges related to psychosocial issues and transitions of care."
+        }
+      ],
+      "title": "Transitions and independence"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How long do corticosteroids help?",
+      "a": {
+        "text": "Recent reports suggest that long-term corticosteroid treatment (more than 3 years) produces sustained benefits in muscle function without major side effects.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Recent reports emphasize that longer term treatment with corticosteroids (greater than 3 years) produces important sustained benefits in neuromuscular function without causing major side effects."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, a Cochrane review noted that there is no evidence from randomised controlled trials to establish the long-term effect of corticosteroids on prolonging walking, and that long-term benefits and hazards cannot be fully evaluated from published trials.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "There is no evidence other than from non-randomised trials to establish the effect of corticosteroids on prolongation of walking."
+          },
+          {
+            "src": "S15",
+            "quote": "We cannot evaluate long-term benefits and hazards of corticosteroid treatment or intermittent regimens from published RCTs."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of mutation does my child have, and does this affect which treatments might be suitable?",
+        "What will the regular check-ups involve, and how often will we need to see the different specialists?",
+        "How can we support my child's learning and emotional wellbeing at school?"
+      ]
+    },
+    {
+      "when": "When starting treatment",
+      "qs": [
+        "What are the expected benefits of this treatment for my child, and how will we know if it is working?",
+        "What side effects should we watch for, and what should we do if we notice them?",
+        "How will this treatment affect day-to-day life, such as school, exercise, and sleep?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What changes in care can we expect as my child grows older and loses the ability to walk?",
+        "How will we manage heart and breathing health in the long term?",
+        "What support is available for the family, and how can we prepare for transitions to adult care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether micro-dystrophin gene therapy will be effective in people. Human trials are still early.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "While these trials are not powered to reach a conclusion on clinical efficacy, findings will inform the field on the prospects of body-wide DMD therapy with a synthetic micro-dystrophin AAV vector."
+        }
+      ]
+    },
+    {
+      "text": "The long-term balance of benefits and harms of corticosteroid treatment is not fully established. It is unclear exactly when to start treatment and how to best choose a corticosteroid or regimen.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "questions remain over their ability to prolong walking, when to start treatment, longer-term balance of benefits versus harms, and choice of corticosteroid or regimen."
+        }
+      ]
+    }
+  ]
+}

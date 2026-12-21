@@ -1,0 +1,626 @@
+{
+  "orpha": "233",
+  "slug": "duane-retraction-syndrome",
+  "name": "Duane retraction syndrome",
+  "synonyms": [
+    "DRS",
+    "DURS",
+    "Duane syndrome",
+    "Stilling-Turk-Duane syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:233",
+      "url": "https://www.orpha.net/en/disease/detail/233",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kekunnaya 2017: Duane retraction syndrome: causes, effects and management strategies",
+      "url": "https://doi.org/10.2147/opth.s127481",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tibrewal 2015: Comparison of augmented superior rectus transposition with medial rectus recession for surgical management of esotropic Duane retraction syndrome",
+      "url": "https://doi.org/10.1016/j.jaapos.2015.02.006",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Gaur 2019: Management of Duane retraction syndrome: A simplified approach",
+      "url": "https://doi.org/10.4103/ijo.ijo_967_18",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chua 2005: Management of Duane retraction syndrome",
+      "url": "https://doi.org/10.3928/01913913-20050101-01",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Özkan 2017: Pearls and pitfalls in the management of Duane syndrome",
+      "url": "https://doi.org/10.4103/tjo.tjo_20_17",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Akbari 2017: Surgical treatment of Duane retraction syndrome",
+      "url": "https://doi.org/10.1016/j.joco.2017.08.008",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Prasad 2023: Duane syndrome: An overview on the current management",
+      "url": "https://doi.org/10.4103/tjo.tjo-d-23-00078",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Wabbels 2004: [Clinical and molecular genetic findings in isolated sporadic Duane syndrome]",
+      "url": "https://doi.org/10.1055/s-2004-813662",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Duane retraction syndrome is a congenital eye movement anomaly. It limits sideways eye movement and can make the eye pull back into the socket when the child looks toward the nose.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Duane retraction syndrome (DRS) is a congenital eye movement anomaly characterized by variable horizontal duction deficits, with narrowing of the palpebral fissure and globe retraction on attempted adduction, occasionally accompanied by upshoot or down-shoot."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Duane retraction syndrome is a congenital cranial dysinnervation disorder. The basic cause involves underdevelopment of the part of the brain that controls the lateral rectus muscle, with abnormal signals from another nerve to that muscle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "now considered a congenital cranial dysinnervation disorder (CCDD), giving better insights into the management of this challenging syndrome."
+        },
+        {
+          "src": "S12",
+          "quote": "Basic etiopathogenesis involves dysinnervation of the lateral rectus (LR) due to aplastic/hypoplastic abducens nucleus with a secondary aberrant supply to the LR by the medial rectus (MR) subnucleus of the oculomotor nerve."
+        }
+      ]
+    },
+    {
+      "text": "It affects one eye in most cases, and the left eye is more often involved. Girls are affected more often than boys. About 10% to 24% of cases involve both eyes. Most cases are sporadic, meaning they happen by chance, but some families have a pattern of inheritance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRS is also more commonly unilateral than bilateral, affecting the left eye more often.– Bilateral cases of DRS have been reported to range from 10% to 24% of all DRS cases presenting to the clinic.,,"
+        },
+        {
+          "src": "S2",
+          "quote": "It is usually a sporadic entity (80% cases) commonly affecting females, though familial cases have also been noted in 5%–10% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Common reasons for seeking medical attention include an abnormal head position, one eye appearing smaller than the other due to globe retraction, or abnormal eye movements. Sudden upward or downward jumps of the eye are also frequently seen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common reasons for seeking medical attention in DRS include an abnormal head position of the child, one of the eyes appearing smaller than the other due to globe retraction, pseudoptosis in adduction or abnormal eye movements."
+        },
+        {
+          "src": "S2",
+          "quote": "Upshoot and downshoot are abnormal vertical eye movements frequently seen in cases of DRS."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is usually made by a clinical eye examination. Some children have associated problems with the ears, spine, kidneys, heart, or upper limbs, so a wider check-up may be needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of this disease is usually clinical."
+        },
+        {
+          "src": "S15",
+          "quote": "Associated conditions in DURS patients most commonly involve the ear, the spinal column, the kidneys and the heart and the upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is individualized. There is no perfect method of treatment and no real cure.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is no perfect method of treatment and no real \"cure\" in DS."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical approach to these patients is challenging and must be individualized based on the amount of ocular deviation, abnormal head position, associated globe retraction and overshoots."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is among eye misalignment cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As discussed earlier, DRS represents about 1%–5% of all forms of strabismus."
+        }
+      ],
+      "value": "1-5%"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Huber type I DRS is the most common form of DRS with an earlier presentation, while Huber type II is the least common presentation."
+        }
+      ],
+      "value": "Type I"
+    },
+    {
+      "text": "Which eye is usually affected",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRS is also more commonly unilateral than bilateral, affecting the left eye more often.– Bilateral cases of DRS have been reported to range from 10% to 24% of all DRS cases presenting to the clinic.,,"
+        }
+      ],
+      "value": "Left eye"
+    },
+    {
+      "text": "Proportion of cases involving both eyes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bilateral cases of DRS have been reported to range from 10% to 24% of all DRS cases presenting to the clinic.,,"
+        }
+      ],
+      "value": "10-24%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The crucial time for development of the congenital malformations associated with this condition is around the fourth to eighth week of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Generally, the crucial time for development of these congenital malformations was found to be around the fourth to eighth week of gestation."
+        }
+      ]
+    },
+    {
+      "text": "Because the sixth nerve is missing or weak, the lateral rectus muscle does not get its normal nerve supply. It may instead receive abnormal signals from the third cranial nerve.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Basic etiopathogenesis involves dysinnervation of the lateral rectus (LR) due to aplastic/hypoplastic abducens nucleus with a secondary aberrant supply to the LR by the medial rectus (MR) subnucleus of the oculomotor nerve."
+        }
+      ]
+    },
+    {
+      "text": "When the eye pulls back into the socket as the child looks inward, this is a key sign of the condition. It is thought to be caused by tight, scarred muscles, and sometimes by muscles attaching in an unusual place.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Globe retraction in adduction, which is a characteristic feature of DRS, is found to be due to tight fibrotic muscles, sometimes with anomalous insertions."
+        }
+      ]
+    },
+    {
+      "text": "Head turns are very commonly seen in this condition, especially in cases affecting one eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Head turns are very commonly seen in DRS, especially unilateral cases in both esotropic and exotropic types."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the condition is present but may not be obvious. It may first appear as a limited outward eye movement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Though DRS is present at birth, in the early stages, it may appear only as an abduction deficit."
+        }
+      ],
+      "age": "Birth",
+      "title": "Early infancy"
+    },
+    {
+      "text": "As the muscles become tighter over time, the eye pulling back and the limited movement may become more pronounced.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As LR inelasticity and tightness develops with time, globe retraction and limitation of motility may be more pronounced."
+        }
+      ],
+      "age": "Infancy to early childhood",
+      "title": "Infancy to early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Common signs include an abnormal head position, one eye appearing smaller due to globe retraction, and abnormal eye movements. In one study, 16.9% of patients had amblyopia (lazy eye).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common reasons for seeking medical attention in DRS include an abnormal head position of the child, one of the eyes appearing smaller than the other due to globe retraction, pseudoptosis in adduction or abnormal eye movements."
+        },
+        {
+          "src": "S6",
+          "quote": "Twenty percent of cases were complicated by absent binocular stereoacuity and 16.9% had amblyopia."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Sensorineural hearing impairment can occur in some cases. A hearing test is recommended for all cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common among these is the presence of unilateral or bilateral sensorineural deafness, as found by Kirkham in 11% of 112 patients with DRS in his case series, and he has recommended a detailed family history and audiologic examination for all cases of DRS."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Associated conditions can involve the spinal column and the upper limbs. Abnormalities of the radius can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Associated conditions in DURS patients most commonly involve the ear, the spinal column, the kidneys and the heart and the upper limbs."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the radius: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine and skeleton",
+      "name": "Spine and skeleton"
+    },
+    {
+      "text": "Kidney abnormalities, such as an ectopic kidney, can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ectopic kidney: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Heart abnormalities can occur in some cases.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Associated conditions in DURS patients most commonly involve the ear, the spinal column, the kidneys and the heart and the upper limbs."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Systemic evaluation: If genetic testing shows mutations associated with syndromic forms, a complete systemic evaluation including spine X-ray, renal function tests, and audiometry is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations such as SALL4, SALL1 and those involving chromosomes 8 and 22 are often associated with syndromic DRS; hence, a complete systemic evaluation including X-ray spine, renal function tests and audiometry is mandated, if these mutations are tested positive."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Systemic evaluation (spine X-ray, renal function tests, audiometry)",
+      "who": "If syndromic mutations are found",
+      "start": "After genetic testing",
+      "repeat": "As recommended by the team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made by a clinical eye examination.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of this disease is usually clinical."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging is considered ideal in all cases of this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MRI would be ideal in all cases of DRS, as a variable endophenotype has been noted by Demer et al."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing may be considered. Mutations in the CHN1 gene have been linked to some cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis of the autosomal dominant variant has been found to be associated with mutations in the CHN1 gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for a sixth nerve palsy, which can have serious neurological implications. It is important to explain the presentation so it is not mistaken for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thus, it is important to explain to the parents and, if necessary, the pediatrician regarding the involved eye and discuss the presentation of DRS, so that is not mistaken for abducens nerve palsy, which may have serious neurologic implications."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This can look similar because it also causes limited outward eye movement. However, in sixth nerve palsy, the eye misalignment and the limited movement are proportional, while in Duane retraction syndrome, the misalignment is often smaller than the limited movement would suggest.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The abduction deficit in DRS accompanies a disproportionately smaller primary position deviation. This helps to distinguish it from a sixth nerve palsy, where the primary deviation and the abduction limitation are in proportion to each other."
+        }
+      ],
+      "name": "Sixth nerve palsy"
+    },
+    {
+      "text": "This is a condition that can look like Duane retraction syndrome but develops later in life, often after trauma or illness. It causes limited outward movement and globe retraction, but the history of a triggering event helps distinguish it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These patients present with limitation of abduction along with globe retraction in abduction. They usually have history of some kind if trauma, systemic illness and diplopia, differentiating it from true DRS."
+        }
+      ],
+      "name": "Acquired retraction syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This surgery weakens the muscle that pulls the eye inward. It is used to correct eye misalignment. It is a common surgery for esotropic Duane retraction syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unilateral MR recession is very commonly practiced in such cases and can correct up to 20 prism diopters (PD) of esotropia."
+        }
+      ],
+      "name": "Medial rectus recession",
+      "use": "To correct eye misalignment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This surgery moves the upper vertical eye muscle to help pull the eye outward. It can improve both the eye misalignment and the limited outward movement. It is often combined with medial rectus recession.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although both the procedures successfully correct esotropia in Duane syndrome, SRT with or without MRc has the additional advantage of improving abduction."
+        }
+      ],
+      "name": "Superior rectus transposition",
+      "use": "To correct eye misalignment and improve limited outward movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This surgery weakens the muscle that pulls the eye outward. It is used for exotropic Duane retraction syndrome, where the eye turns outward.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cases with isolated unilateral exotropic DRS can be managed with unilateral LR recession if the deviation is within 20 PD, increasing the surgical dosage compared to the standard surgical dose."
+        }
+      ],
+      "name": "Lateral rectus recession",
+      "use": "To correct outward eye misalignment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This surgery is a method of treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "LR periosteal fixation is the most recently described method of treatment for DS."
+        }
+      ],
+      "name": "Lateral rectus periosteal fixation",
+      "use": "To treat this condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This can be used to help diagnose the condition and to show what the result of surgery might be. In 53% of cases, the eye misalignment was reduced for a long time. This was seen in 88 patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Botulinum toxin A (BTXA) may be used for diagnostic purpose in DS to demonstrate the possible postoperative result, and in 53% of cases, long-term reduction of the deviation was obtained out of 88 patients."
+        }
+      ],
+      "name": "Botulinum toxin A injection",
+      "use": "To assess potential surgical benefit",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lateral rectus resection is a procedure that shortens the lateral rectus muscle. In selected cases of esotropic Duane retraction syndrome, it has been shown to improve esotropia and abduction, with a low risk of worsening retraction or limiting adduction when performed appropriately.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Kraft compared unilateral recession and resection with bilateral medial rectus recession for esotropic DRS and showed that small lateral rectus resection can be a safe and effective component of surgery. It has a low risk of worsening retraction or limiting adduction when performed in appropriate cases, including: 1) patients with esotropia of at least 25 PD; 2) mild retraction on adduction; 3) clinically normal adduction; 4) significantly limited abduction; 5) no or mild up/down shoots. Surgery involved medial rectus recession up to 5.0 mm and lateral rectus resection of maximum 3.5 mm. This approach led to clinically significant improvement in abduction."
+        },
+        {
+          "src": "S2",
+          "quote": "In certain cases, when esotropia is at least 25 PD with normal adduction and significantly limited abduction, MR recession can be combined with LR resection. This procedure is suitable in the absence of severe globe retraction and upshoots or downshoots. Kraft, in his study, has recommended resecting the LR by not more than 3–3.5 mm and recessing MR not more than 5 mm in these patients. He found that with this approach, the adduction deficit induced in the DRS eye was less than that with bi-MR recessions, though both achieved a significant improvement in esotropia and abduction."
+        }
+      ],
+      "name": "Lateral rectus resection",
+      "use": "Esotropic Duane retraction syndrome with limited abduction",
+      "watch": "Risk of worsening retraction or limiting adduction if not performed in appropriate cases",
+      "standing": "In use"
+    },
+    {
+      "text": "Glasses can help straighten the head in Duane retraction syndrome. In some people, ordinary glasses alone can do this. If both eyes are affected and the eyes can still work together, prism glasses are the better option if treatment is needed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with DRS can have high hyperopia and resulting accommodative esotropia, which is important to correct prior to surgery. Sometimes, spectacles alone can correct abnormal head posture in DRS."
+        },
+        {
+          "src": "S10",
+          "quote": "Bilateral DRS can be associated with fusion. Such cases usually have little or no deviation in primary position, limited eye movements, and relatively immobile globes. Surgery can be unpredictable in these patients, and prisms are better treatment if needed."
+        }
+      ],
+      "name": "Prism glasses",
+      "use": "Abnormal head posture and bilateral DRS with fusion",
+      "watch": "Surgery can be unpredictable in bilateral DRS with fusion",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases are sporadic, meaning they happen by chance and are not inherited. However, about 5% to 10% of cases are familial. In some families, the condition is passed from parent to child in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is usually a sporadic entity (80% cases) commonly affecting females, though familial cases have also been noted in 5%–10% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "DRS has been commonly found to be a sporadic disorder, but in 10% of cases, it may be familial, which includes an autosomal dominant mode of inheritance in associated syndromes."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "In families where the condition is passed from parent to child, it can follow an autosomal dominant pattern. In one described syndrome, not everyone who carries the gene change has the condition, a pattern called incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRS has been commonly found to be a sporadic disorder, but in 10% of cases, it may be familial, which includes an autosomal dominant mode of inheritance in associated syndromes."
+        },
+        {
+          "src": "S2",
+          "quote": "In DRS with associated malformation syndromes, the Duane radial ray syndrome has been found to have a dominant inheritance with incomplete penetrance."
+        }
+      ],
+      "q": "What is the chance of my child having it?"
+    },
+    {
+      "text": "Genetic testing can help identify the specific gene change in some families. This can help with genetic counseling and may allow earlier diagnosis in other family members. Testing for the CHN1 gene may be considered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Members of families with DRS as an autosomal dominant trait should be screened for mutations in the CHN1 gene, enhancing genetic counseling and permitting earlier diagnosis."
+        }
+      ],
+      "q": "Should we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Intelligence is usually normal in this condition, though intellectual disability has been reported in a few cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although intelligence is usually normal in DRS, intellectual disability has been reported in a few cases of DRS with borderline intelligence and cases of autism spectrum disorder associated with fetal thalidomide exposure or HOXA1-related syndromes."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "There is evidence that the muscles and bones of the face can become uneven if the face is turned abnormally.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Evidence exists that facial musculoskeletal asymmetry may develop in the context of abnormal face turns."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery necessary for all children with Duane retraction syndrome?",
+      "a": {
+        "text": "Some experts think that having surgery at a young age, even as early as one year old, may stop problems caused by holding the head in an abnormal position for a long time.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Thus, surgery in younger age, as soon as one year old, could prevent the complications resulting from prolonged abnormal head posture."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts think the general rule is not to have surgery unless there are clear reasons to do so.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The general principle is not to operate unless clear-cut indications are present."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is botulinum toxin A useful in treating Duane retraction syndrome?",
+      "a": {
+        "text": "Some studies suggest that botulinum toxin A can provide long-term improvement in some patients, with a 53% success rate in one series.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Botulinum toxin A (BTXA) may be used for diagnostic purpose in DS to demonstrate the possible postoperative result, and in 53% of cases, long-term reduction of the deviation was obtained out of 88 patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies suggest that the results are usually relative and short-term, and that its main role is to simulate the effect of surgery rather than as a definitive treatment.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In most patients, the results of injection have been relative and short-term. The most important role of injection is that it can be used to simulate the effect of surgery."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Duane retraction syndrome does my child have?",
+        "Are there any other body abnormalities we should check for?",
+        "What is the chance of this being passed to other children?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the goals of surgery for my child?",
+        "What are the risks and benefits of the proposed surgery?",
+        "What will my child's eyes look like after surgery?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often will my child need eye checks?",
+        "What signs should we watch for that mean we should contact you sooner?",
+        "Is there anything we can do at home to help my child's eyes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The condition is usually found to happen by chance, not passed down in a family. But in 10% of cases, it may run in families. This can include a pattern where one copy of a changed gene from one parent is enough to cause the condition, seen in related conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRS has been commonly found to be a sporadic disorder, but in 10% of cases, it may be familial, which includes an autosomal dominant mode of inheritance in associated syndromes."
+        }
+      ]
+    }
+  ]
+}

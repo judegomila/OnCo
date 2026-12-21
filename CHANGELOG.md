@@ -6,9 +6,13 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 21 December 2026
+- Rare disease pages written on the open model go to the site, labelled as such: 23 new pages, one held
+- chore: draft change proposals that need review (#595)
+
 ### 20 December 2026
-- Rare disease pages: medicines for other conditions are no longer listed as treatments, and six more drafts at the hidden address
-- Rare disease drafts at the hidden address: eleven more, and a page too little survives to fill is held back
+- Rare disease pages written on the open model go to the site, labelled as such: 23 new pages, one held
+- Rare disease pipeline: a box-only checking mode, withdrawn medicines left out, and stricter rules for added treatments
 - Rare disease drafts at the hidden address: rewritten in plain words, with main treatments that were missing, and nine more
 - Rare disease pipeline: text copied from a source is reworded, missing main treatments are asked for, and a source outage is waited out
 - chore: draft change proposals that need review (#593)

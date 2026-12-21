@@ -66,6 +66,30 @@ async function orphaBlock(file: string, code: string): Promise<string> {
   return m ? s.slice(m.index, s.indexOf("</Disorder>", m.index)) : "";
 }
 
+type Product = { marketing_status?: string; active_ingredients?: Array<{ name: string }> };
+const ingredients = (p: Product) => (p.active_ingredients ?? []).map((a) => a.name.toUpperCase()).sort().join("+");
+/**
+ * True when no product with these ingredients is still sold, under any name: Relyvrio, withdrawn in 2024 after its
+ * last trial failed, held the amyotrophic lateral sclerosis page back for leaving it out (20 December 2026). Exservan
+ * is discontinued too, but riluzole is still sold. A medicine the FDA's list does not hold, as some biologicals, counts as sold.
+ */
+export const offMarket = (own: Product[], all: Product[]) => {
+  const mine = new Set(own.map(ingredients).filter(Boolean));
+  return mine.size > 0 && [...own, ...all].filter((p) => mine.has(ingredients(p))).every((p) => /^discontinued$/i.test(p.marketing_status ?? ""));
+};
+/** Looked up by application number, or by brand where the label arrives without one, as Relyvrio's does. */
+async function withdrawn(application: string | undefined, brand: string | undefined): Promise<boolean> {
+  if (!application && !brand) return false;
+  const products = async (search: string) => {
+    const r = await get(`https://api.fda.gov/drug/drugsfda.json?${new URLSearchParams({ search, limit: "100" })}`);
+    return r ? ((await r.json()).results as Array<{ products?: Product[] }>).flatMap((x) => x.products ?? []) : [];
+  };
+  const own = await products(application ? `application_number:"${application}"` : `products.brand_name:"${brand!.replace(/"/g, "")}"`);
+  if (!own.length || !offMarket(own, [])) return false;
+  const first = own.flatMap((p) => p.active_ingredients ?? [])[0]?.name;
+  return first ? offMarket(own, await products(`products.active_ingredients.name:"${first}" AND products.marketing_status:("Prescription" "Over-the-counter")`)) : false;
+}
+
 type Hit = { pmid?: string; pmcid?: string; doi?: string; title: string; authorString?: string; pubYear?: string; abstractText?: string; isOpenAccess?: string };
 async function epmc(query: string, n: number, sort = "CITED desc"): Promise<Hit[]> {
   const r = await get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?${new URLSearchParams({ query: `${query} AND SRC:MED`, format: "json", resultType: "core", pageSize: String(n), sort })}`);
@@ -145,7 +169,7 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
   const forms = [...new Set([name, ...(eponym ? [`${first}'s ${rest.join(" ")}`] : []), ...searched.slice(1).filter((x) => x.length >= 4)])].slice(0, 8);
   const seen = new Set<string>();
   type Label = { set_id: string; openfda?: { generic_name?: string[]; brand_name?: string[]; application_number?: string[] }; spl_product_data_elements?: string[] } & Record<string, unknown>;
-  const label = (l: Label) => {
+  const label = async (l: Label) => {
     // Newer labels can arrive with no openfda block: Gomekli's did, and was listed as "medicine", which the pipeline's
     // missing-medicine check skips. The product line still starts with the name ("Gomekli mirdametinib MIRDAMETINIB ...").
     // Some product lines open with a boxed warning: a doxorubicin label was named "WARNING", and the Wilms tumour page
@@ -156,6 +180,7 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     const key = medicineKey(l.openfda?.generic_name?.[0], product) || l.set_id;
     if (seen.has(key)) return;
     seen.add(key);
+    if (await withdrawn(l.openfda?.application_number?.[0], brand)) { console.log(`no longer sold, left out: ${brand}`); return; }
     add("label", `FDA label: ${brand ?? "medicine"}`, `https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=${l.set_id}`, plain(["indications_and_usage", "warnings_and_cautions", "adverse_reactions", "use_in_specific_populations"].map((k) => ((l[k] as string[] | undefined) ?? []).join(" ").slice(0, 3500)).join("\n")));
   };
   // Not everything with a label is approved. The FDA's record of an approved product has an application number; a
@@ -165,14 +190,14 @@ export async function gather(code: string, labels: string[] = []): Promise<Pack>
     const r = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `set_id:"${id}"`, limit: "1" })}`);
     const l = r ? (await r.json()).results?.[0] : undefined;
     if (!l) throw new Error(`the FDA label ${id} named for this disease could not be read`);
-    label(l);
+    await label(l);
   }
   for (const f of forms) {
     const fda = await get(`https://api.fda.gov/drug/label.json?${new URLSearchParams({ search: `indications_and_usage:"${f}"`, limit: "10" })}`);
     // The search ignores case, so the abbreviation "ALPS" found a face cream made with water "from the Alps", and the
     // pipeline refused the page for leaving it out (11 December 2026). An abbreviation must appear in capitals.
     const names = (l: Label) => ((l.indications_and_usage as string[] | undefined) ?? []).join(" ");
-    for (const l of fda ? (await fda.json()).results as Label[] : []) if (!unapproved(l) && isFor(names(l), f, [name, ...synonyms])) label(l);
+    for (const l of fda ? (await fda.json()).results as Label[] : []) if (!unapproved(l) && isFor(names(l), f, [name, ...synonyms])) await label(l);
   }
 
   const pack: Pack = { orpha: code, slug: slugOf(name), name, synonyms, gathered: new Date().toISOString().slice(0, 10), sources };

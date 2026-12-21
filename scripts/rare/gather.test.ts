@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isFor, medicineKey } from "./gather";
+import { isFor, medicineKey, offMarket } from "./gather";
 
 describe("which FDA labels belong to a disease", () => {
   it("does not take a label for a different disease with the same abbreviation", () => {
@@ -19,6 +19,12 @@ describe("which FDA labels belong to a disease", () => {
     expect(isFor("REBLOZYL is indicated for anemia due to beta thalassemia in adults. REBLOZYL is not indicated for use in patients with non-transfusion dependent beta-thalassemia.", "Beta-thalassemia", [])).toBe(true);
     expect(isFor("indicated for: Treatment of Cryopyrin-Associated Periodic Syndromes (CAPS), including Muckle-Wells Syndrome (MWS) in adults.", "Muckle-Wells syndrome", [])).toBe(true);
     expect(isFor("prophylaxis in patients at high risk of developing infections due to graft-versus-host disease (GVHD).", "GVHD", ["Graft versus host disease", "GVHD"])).toBe(true);
+  });
+  it("leaves out a medicine nobody sells any more, not a brand whose medicine is still sold", () => {
+    const p = (marketing_status: string, ...names: string[]) => ({ marketing_status, active_ingredients: names.map((name) => ({ name })) });
+    expect(offMarket([p("Discontinued", "SODIUM PHENYLBUTYRATE", "TAURURSODIOL")], [p("Prescription", "SODIUM PHENYLBUTYRATE")])).toBe(true);
+    expect(offMarket([p("Discontinued", "RILUZOLE")], [p("Prescription", "RILUZOLE")])).toBe(false);
+    expect(offMarket([], [])).toBe(false);
   });
   it("tells two medicines of the same salt apart, and one medicine of two salts together", () => {
     const k = (p: string) => medicineKey(undefined, p.split(" "));

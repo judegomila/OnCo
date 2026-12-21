@@ -1,0 +1,787 @@
+{
+  "orpha": "858",
+  "slug": "congenital-toxoplasmosis",
+  "name": "Congenital toxoplasmosis",
+  "synonyms": [
+    "Mother-to-child transmission of toxoplasmosis",
+    "Toxoplasma embryofetopathy",
+    "Toxoplasma embryopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:858",
+      "url": "https://www.orpha.net/en/disease/detail/858",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Boyer 2005: Risk factors for Toxoplasma gondii infection in mothers of infants with congenital toxoplasmosis: Implications for prenatal management and screening",
+      "url": "https://doi.org/10.1016/j.ajog.2004.07.031",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Peyron 2019: Maternal and Congenital Toxoplasmosis: Diagnosis and Treatment Recommendations of a French Multidisciplinary Working Group",
+      "url": "https://doi.org/10.3390/pathogens8010024",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Baquero-Artigao 2013: [The Spanish Society of Pediatric Infectious Diseases Guidelines for the diagnosis and treatment of congenital toxoplasmosis]",
+      "url": "https://doi.org/10.1016/j.anpedi.2012.12.001",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Garcia-Méric 2010: [Management of congenital toxoplasmosis in France: current data]",
+      "url": "https://doi.org/10.1016/j.lpm.2009.09.016",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Khan 2018: Congenital toxoplasmosis: An overview of the neurological and ocular manifestations",
+      "url": "https://doi.org/10.1016/j.parint.2018.07.004",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Bollani 2022: Congenital Toxoplasmosis: The State of the Art",
+      "url": "https://doi.org/10.3389/fped.2022.894573",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Pomares 2016: Laboratory Diagnosis of Congenital Toxoplasmosis",
+      "url": "https://doi.org/10.1128/jcm.00487-16",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "El 2018: Global initiative for congenital toxoplasmosis: an observational and international comparative clinical analysis",
+      "url": "https://doi.org/10.1038/s41426-018-0164-4",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Garweg 2022: Long-Term Outcomes in Children with Congenital Toxoplasmosis-A Systematic Review",
+      "url": "https://doi.org/10.3390/pathogens11101187",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "de 2016: Performance of Polymerase Chain Reaction Analysis of the Amniotic Fluid of Pregnant Women for Diagnosis of Congenital Toxoplasmosis: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0149938",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Bobić 2019: Prevention and mitigation of congenital toxoplasmosis. Economic costs and benefits in diverse settings",
+      "url": "https://doi.org/10.1016/j.fawpar.2019.e00058",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Elbez-Rubinstein 2009: Congenital toxoplasmosis and reinfection during pregnancy: case report, strain characterization, experimental model of reinfection, and review",
+      "url": "https://doi.org/10.1086/595793",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Cortina-Borja 2010: Prenatal treatment for serious neurological sequelae of congenital toxoplasmosis: an observational prospective cohort study",
+      "url": "https://doi.org/10.1371/journal.pmed.1000351",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Wallon 1999: Congenital toxoplasmosis: systematic review of evidence of efficacy of treatment in pregnancy",
+      "url": "https://doi.org/10.1136/bmj.318.7197.1511",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Peyron 2011: Long-term impact of treated congenital toxoplasmosis on quality of life and visual performance",
+      "url": "https://doi.org/10.1097/inf.0b013e31820bb5f3",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Freeman 2008: Predictors of retinochoroiditis in children with congenital toxoplasmosis: European, prospective cohort study",
+      "url": "https://doi.org/10.1542/peds.2007-2169",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Faucher 2012: Long-term ocular outcome in congenital toxoplasmosis: a prospective cohort of treated children",
+      "url": "https://doi.org/10.1016/j.jinf.2011.10.008",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Gavinet 1997: Congenital toxoplasmosis due to maternal reinfection during pregnancy",
+      "url": "https://doi.org/10.1128/jcm.35.5.1276-1277.1997",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital toxoplasmosis is an infection of the unborn child caused by the parasite Toxoplasma gondii crossing the placenta. It can affect the eyes, brain and other organs, and many babies look well at birth but may develop problems later.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Congenital toxoplasmosis is the result of transplacental fetal infection by Toxoplasma gondii after the primary maternal infection."
+      },
+      {
+        "src": "S11",
+        "quote": "Congenitally infected newborns are usually asymptomatic at birth, but at risk for tardive sequelae, such as blindness."
+      },
+      {
+        "src": "S11",
+        "quote": "When congenital infection is evident, disease include retinochoroiditis, cerebral calcifications, hydrocephalus, neurocognitive impairment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital toxoplasmosis happens when a mother is infected with Toxoplasma gondii for the first time during pregnancy. The parasite crosses the placenta and infects the baby. The chance of passing it on is low in the first three months, but can reach 90% in the final days. The baby’s illness is more severe if the infection happens early.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk of mother-to-child transmission depends on the term of pregnancy at the time of maternal infection. The risk is lower than 5% in the first trimester but can reach 90% in the last days of pregnancy. Inversely, however, fetal disease is more severe when contamination occurs early in pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "Most mothers infected during pregnancy have no symptoms, and fewer than half of mothers of infants with congenital toxoplasmosis in one study recognised a risk factor or compatible illness. Systematic serological screening of pregnant women is recommended in some countries, such as France, where monthly testing of non-immune women has been offered since 1992.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Women infected with toxoplasmosis during pregnancy do not present symptoms in most cases, but the consequences of the congenital infection may be severe for the unborn child."
+        },
+        {
+          "src": "S3",
+          "quote": "Only 48% of mothers recognized epidemiologic risk factors (direct or indirect exposure to raw/undercooked meat or to cat excrement) or gestational illnesses that were compatible with acute acquired toxoplasmosis during pregnancy."
+        },
+        {
+          "src": "S4",
+          "quote": "Since 1992, France has offered systematic serological testing to non-immune pregnant women, monthly until delivery."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis combines polymerase chain reaction (PCR) testing of amniotic fluid, and ultrasound or magnetic resonance imaging of the fetal brain. Neonatal diagnosis uses PCR of the placenta or blood, detection of specific IgM and IgA antibodies, ocular examination, and cranial ultrasound. False-negative results are common, and diagnosis may require demonstrating a rise in IgG titres or antibodies persisting beyond one year of age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prenatal diagnosis of congenital toxoplasmosis is based on a combination of examinations: PCR testing for the parasite in amniotic fluid, mouse inoculation, fetal ultrasonography, and magnetic resonance imaging. Neonatal screening consists of PCR of the placenta, mouse inoculation, detection of specific IgM and IgA in the newborn, ocular fundus examinations by indirect ophthalmoscopy, and transfontanellar ultrasonography."
+        },
+        {
+          "src": "S6",
+          "quote": "Neonatal diagnosis with IgM/IgA antibodies or blood/cerebrospinal fluid PCR may be difficult because false-negative results frequently occur. In these cases diagnosis is possible by demonstrating a rise in IgG titers during follow-up or by the detection of antibodies beyond one year of age."
+        }
+      ]
+    },
+    {
+      "text": "If a mother is thought to have an acute infection, treatment starts with spiramycin to lower the chance of passing it on. If the baby is confirmed to be infected, treatment changes to a combination of pyrimethamine and a sulfonamide. Infected children take the pyrimethamine-sulfonamide combination for 12 to 24 months. Treatment after birth does not stop all eye lesions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As soon as maternal infection is suspected, preventive treatment with spiramycin begins; the treatment is changed to a combination of pyrimethamine-sulfonamide if fetal infection is proved."
+        },
+        {
+          "src": "S7",
+          "quote": "As soon as infection is confirmed, infected children are treated with the pyrimethamine-sulfonamide combination for 12 to 24 months."
+        },
+        {
+          "src": "S7",
+          "quote": "Recent multicenter studies show that postnatal treatment does not prevent ocular lesions: 5% of treated children had choroiditis lesions at birth, 20% at 5 years, and 30% at 8 years of age."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes vary by region. In European children, ocular lesions are present in about 17% after 3 years and 24% after 6 years, with recurrences or new lesions in about a third up to 12 years after the first lesion. In South America, the burden is much heavier, with 60-80% of affected individuals presenting with ocular lesions and recurrences in more than 50% of patients.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In European patients, lesions are present in 17% of children after 3 years and in 24% of children after a follow-up of 6 years."
+        },
+        {
+          "src": "S14",
+          "quote": "During long-term follow-up, 33.8% of children with CT will develop recurrences or new ocular lesions up to 12 years after the appearance of the first lesion."
+        },
+        {
+          "src": "S14",
+          "quote": "In South America, the burden of disease, namely the incidence and severity of ocular manifestations and their impact on visual function, are much more severe, with 60-80% of affected individuals presenting with ocular lesions. Recurrences are observed in more than 50% of patients and are more frequent than in Europe."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Risk of transmission in the last days of pregnancy",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk is lower than 5% in the first trimester but can reach 90% in the last days of pregnancy."
+        }
+      ],
+      "value": "Up to 90%"
+    },
+    {
+      "text": "Very frequent sign in Orphanet data",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of retinal pigmentation: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Retinal pigmentation abnormality"
+    },
+    {
+      "text": "Estimated global annual incidence",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "recently, the global annual incidence of CT was estimated to be 190,000 cases (95% confidence interval [CI], 179,000 to 206,300)"
+        }
+      ],
+      "value": "190,000 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother is infected with Toxoplasma gondii during pregnancy, often without any symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Women infected with toxoplasmosis during pregnancy do not present symptoms in most cases, but the consequences of the congenital infection may be severe for the unborn child."
+        }
+      ]
+    },
+    {
+      "text": "The parasite crosses the placenta and infects the fetus. The chance of this happening is lower in early pregnancy and higher in late pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk of mother-to-child transmission depends on the term of pregnancy at the time of maternal infection. The risk is lower than 5% in the first trimester but can reach 90% in the last days of pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The parasite can damage the developing brain, eyes and other organs. Damage is more severe when infection happens early in pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Inversely, however, fetal disease is more severe when contamination occurs early in pregnancy."
+        },
+        {
+          "src": "S11",
+          "quote": "When congenital infection is evident, disease include retinochoroiditis, cerebral calcifications, hydrocephalus, neurocognitive impairment."
+        }
+      ]
+    },
+    {
+      "text": "Many babies are born looking well, but can develop eye or neurological problems later in childhood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Congenitally infected newborns are usually asymptomatic at birth, but at risk for tardive sequelae, such as blindness."
+        },
+        {
+          "src": "S11",
+          "quote": "When congenital infection is evident, disease include retinochoroiditis, cerebral calcifications, hydrocephalus, neurocognitive impairment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most babies have no obvious signs, but some may have eye lesions, brain calcifications, swelling of the liver or spleen, jaundice, or a small head.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most infants infected in utero are born with no obvious signs of toxoplasmosis, but up to 80% developed learning and visual disabilities later in life."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral calcification: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of retinal pigmentation: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "In infancy and childhood: eye lesions such as retinochoroiditis can appear or come back, and learning or visual disabilities can develop. In treated children, the first eye lesion can occur as late as 12 years after birth.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The first ocular lesion could occur as late as 12 years after birth."
+        },
+        {
+          "src": "S14",
+          "quote": "retinochoroiditis being the most frequent manifestation of CT"
+        },
+        {
+          "src": "S14",
+          "quote": "In European patients, lesions are present in 17% of children after 3 years and in 24% of children after a follow-up of 6 years."
+        },
+        {
+          "src": "S14",
+          "quote": "During long-term follow-up, 33.8% of children with CT will develop recurrences or new ocular lesions up to 12 years after the appearance of the first lesion."
+        },
+        {
+          "src": "S6",
+          "quote": "Most infants infected in utero are born with no obvious signs of toxoplasmosis, but up to 80% developed learning and visual disabilities later in life."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cerebral calcifications, hydrocephalus (fluid build-up in the brain), microcephaly (small head), seizures, hypotonia (low muscle tone), and cognitive impairment or global developmental delay can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebral calcification: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Hepatomegaly (enlarged liver), jaundice, raised liver enzymes, anaemia, and low platelet count can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver and blood",
+      "name": "Liver and blood"
+    },
+    {
+      "text": "Intrauterine growth retardation and failure to thrive in infancy can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "In France, seronegative pregnant women are tested monthly until delivery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Since 1992, France has offered systematic serological testing to non-immune pregnant women, monthly until delivery."
+        }
+      ],
+      "organ": "Mother (pregnancy)",
+      "test": "Serological testing",
+      "who": "Seronegative pregnant women",
+      "start": "During pregnancy",
+      "repeat": "Monthly until delivery"
+    },
+    {
+      "text": "People affected should have regular medical and eye checks. This continues until they can describe their own vision problems, and at least until they are 8 to 10 years old.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "affected individuals deserve to obtain regular clinical and ophthalmological controls until they are able to report visual symptoms, minimally until the age of 8–10 years of life"
+        }
+      ],
+      "organ": "Eyes and general",
+      "test": "Clinical and ophthalmological controls",
+      "who": "Children with congenital toxoplasmosis",
+      "start": "After diagnosis",
+      "repeat": "Regularly until at least 8-10 years of age"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A mother’s infection is diagnosed by a change in blood test results, or by finding IgM antibodies and a low IgG avidity test.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Acute maternal infection is diagnosed by seroconversion or by the detection of IgM antibodies and a low IgG avidity test."
+        }
+      ]
+    },
+    {
+      "text": "Fetal infection is found by PCR testing of amniotic fluid. This is best done after 18 weeks of pregnancy and within five weeks of the mother’s diagnosis. At that time, the test is 87% sensitive and 99% specific.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For identification of fetal infection, polymerase chain reaction (PCR) testing of amniotic fluid after 18 weeks gestation should be performed."
+        },
+        {
+          "src": "S15",
+          "quote": "The sensitivity of the method, if performed up to five weeks after maternal diagnosis, was 87% and specificity was 99%."
+        }
+      ]
+    },
+    {
+      "text": "Newborn diagnosis uses PCR of the placenta or blood, tests for specific IgM and IgA antibodies, an eye exam, and a cranial ultrasound. False-negative results are common. So diagnosis may need a rise in IgG levels over time, or antibodies that last beyond one year of age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Neonatal screening consists of PCR of the placenta, mouse inoculation, detection of specific IgM and IgA in the newborn, ocular fundus examinations by indirect ophthalmoscopy, and transfontanellar ultrasonography."
+        },
+        {
+          "src": "S6",
+          "quote": "Neonatal diagnosis with IgM/IgA antibodies or blood/cerebrospinal fluid PCR may be difficult because false-negative results frequently occur. In these cases diagnosis is possible by demonstrating a rise in IgG titers during follow-up or by the detection of antibodies beyond one year of age."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging findings such as calcifications, hydrocephalus, or microcephaly can be suggestive but are not diagnostic, because other causes can produce similar findings. Retinal examination can be highly suggestive or, at times, diagnostic.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Findings can be suggestive but are not diagnostic of CT since other etiologies may result in similar findings"
+        },
+        {
+          "src": "S12",
+          "quote": "Retinochoroidal lesions can be highly suggestive or, at times, diagnostic of CT"
+        },
+        {
+          "src": "S12",
+          "quote": "Brain calcifications, hydrocephaly, microcephaly Ultrasound, computed tomography, brain magnetic resonance imaging"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Brain imaging findings such as calcifications, hydrocephalus, or microcephaly can be seen in other conditions, so they are suggestive but not diagnostic of congenital toxoplasmosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Findings can be suggestive but are not diagnostic of CT since other etiologies may result in similar findings"
+        },
+        {
+          "src": "S12",
+          "quote": "Brain calcifications, hydrocephaly, microcephaly Ultrasound, computed tomography, brain magnetic resonance imaging"
+        }
+      ],
+      "name": "Other causes of brain imaging findings"
+    },
+    {
+      "text": "It is almost impossible to tell a congenital retinal lesion from an acquired one using the clinical picture alone.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "From the clinical picture of an ocular lesion, it is virtually impossible to differentiate a congenital from an acquired lesion."
+        }
+      ],
+      "name": "Acquired ocular toxoplasmosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Spiramycin is given to mothers with acute infection during pregnancy to prevent or reduce transmission to the fetus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In these cases, spiramycin should be initiated to prevent transmission to the fetus."
+        },
+        {
+          "src": "S13",
+          "quote": "Spiramycin concentrates in the placenta and blocks or delays transmission to the fetus, resulting in fewer infections or a milder infection."
+        },
+        {
+          "src": "S11",
+          "quote": "Therefore, the risk of fetal infection should be assessed and preventive treatment with spiramycin must be introduced as soon as possible to reduce the risk of mother-to-child transmission, and the severity of fetal infection."
+        }
+      ],
+      "name": "Spiramycin",
+      "use": "Prevent transmission to the fetus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pyrimethamine, sulfadiazine, and folinic acid are given to mothers when fetal infection is confirmed. Infected children are treated with a pyrimethamine-sulfonamide combination after birth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If fetal infection is confirmed, the mothers should be treated with pyrimethamine, sulfadiazine and folinic acid."
+        },
+        {
+          "src": "S7",
+          "quote": "As soon as infection is confirmed, infected children are treated with the pyrimethamine-sulfonamide combination for 12 to 24 months."
+        }
+      ],
+      "name": "Pyrimethamine, sulfadiazine, and folinic acid",
+      "use": "Treat confirmed fetal infection and infected children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A shunt is used to treat hydrocephalus, a build-up of fluid in the brain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CSF shunting for the treatment of hydrocephalus"
+        },
+        {
+          "src": "S14",
+          "quote": "Ventriculoperitoneal shunt placement in patients with CT and even severe hydrocephalus can lead to favourable clinical and cognitive outcomes if performed early."
+        }
+      ],
+      "name": "CSF shunting",
+      "use": "Treat hydrocephalus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A combination of pyrimethamine, azithromycin, and corticosteroids is used for treating ocular toxoplasmosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "a combination of pyrimethamine, azithromycin, and corticosteroids for treating ocular toxoplasmosis"
+        }
+      ],
+      "name": "Pyrimethamine, azithromycin, and corticosteroids",
+      "use": "Treat ocular toxoplasmosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Congenital toxoplasmosis is not inherited. It is caused by a mother's first infection with the parasite during pregnancy, which is then passed to the fetus through the placenta.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "Congenital toxoplasmosis is the result of transplacental fetal infection by Toxoplasma gondii after the primary maternal infection."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "A woman who was immune to toxoplasmosis before pregnancy can be reinfected during pregnancy, leading to congenital infection in her baby.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "We present a case of disseminated congenital toxoplasmosis in a newborn born to a mother who had been immunized against toxoplasmosis before conception. The mother was reinfected, likely by ingestion of imported raw horse meat during pregnancy."
+        },
+        {
+          "src": "S32",
+          "quote": "A case of congenital toxoplasmic chorioretinitis was diagnosed (specific-immunoglobulin G [IgG] and -IgM comparative Western blot analysis) in a baby whose mother was immune during pregnancy."
+        }
+      ],
+      "q": "Can a mother who has had toxoplasmosis before pass it to her baby?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In treated individuals, congenital toxoplasmosis has little effect on quality of life and visual function. The overall global quality-of-life score in one study was close to the expected normal range for the general population.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "The overall global quality-of-life score (74.7 ± 14.2) was close to the expected normal range for the general population (73.7 ± 15.3)."
+        },
+        {
+          "src": "S29",
+          "quote": "Our data reveal that treated congenital toxoplasmosis has little effect on the quality of life and visual function of the affected individuals."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "In South America, quality of life seems much worse in cases that were diagnosed later, treated less well, and more severe.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In South America, in contrast, quality of life seems to be much more compromised in less early diagnosed, less well-treated and more severely manifested instances, as is the rule in South America."
+        }
+      ],
+      "title": "Quality of life in South America"
+    },
+    {
+      "text": "A few children with poor sight or learning difficulties may need a special school. But no child was unable to finish school or get a job.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Some of the small number with visual or cognitive impairment required special school programs, but no children were unable to finish school or enter the workforce."
+        }
+      ],
+      "title": "School and work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does prenatal treatment reduce the risk of serious neurological sequelae?",
+      "a": {
+        "text": "One observational prospective cohort study found that prenatal treatment reduced the risk of serious neurological sequelae, with an adjusted odds ratio of 0.24.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "Prenatal treatment reduced the risk of SNSD. The odds ratio for prenatal treatment, adjusted for gestational age at maternal seroconversion, was 0.24 (95% Bayesian credible intervals 0.07-0.71)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A systematic review of studies comparing treated and untreated pregnant women found it unclear whether antenatal treatment reduces congenital transmission, with five studies showing treatment was effective and four that it was not.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "It is unclear whether antenatal treatment in women with presumed toxoplasmosis reduces congenital transmission of Toxoplasma gondii."
+          },
+          {
+            "src": "S24",
+            "quote": "five studies showed that treatment was effective and four that it was not."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Does prenatal treatment reduce the risk of retinochoroiditis?",
+      "a": {
+        "text": "One European study followed people over time. It found that treating the mother before birth did not change the age when eye lesions first appeared or came back.",
+        "evidence": [
+          {
+            "src": "S30",
+            "quote": "Prenatal treatment had no significant effect on the age at first or subsequent lesions."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies and reviews report that early treatment is associated with improved outcomes and reduced severity of disease.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Recent studies have demonstrated that screening and treatment for toxoplasmosis during gestation result in a decrease of vertical transmission and clinical sequelae. Early treatment was associated with improved outcomes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "Should I be screened for toxoplasmosis, and how often?",
+        "What are the signs of a new infection in me, and what should I do if I think I have been exposed?",
+        "If I am infected, what tests will be done to check whether the baby is affected?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What tests will my baby have to confirm or rule out the infection?",
+        "What treatment will my baby need, and for how long?",
+        "What side effects should I watch for with the treatment?"
+      ]
+    },
+    {
+      "when": "Long term",
+      "qs": [
+        "How often will my child need eye and developmental checks?",
+        "What signs of a relapse should I look for at home?",
+        "What support is available for my child's learning or vision if needed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no consensus regarding screening during pregnancy, prenatal or postnatal treatment, or short or medium term follow-up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no consensus regarding screening during pregnancy, prenatal/postnatal treatment or short or medium term follow-up."
+        }
+      ]
+    },
+    {
+      "text": "A randomized controlled trial is needed to prove that prenatal treatment works in general, and that specific drugs work in particular.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A randomized controlled trial is required to prove the efficacy of prenatal treatment in general and of specific drugs, in particular."
+        }
+      ]
+    },
+    {
+      "text": "No consensus exists about the duration of postnatal treatment, with 3 months recommended in Denmark versus 12 months in France.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Furthermore no consensus exists about the duration of postnatal treatment (3 months in Denmark versus 12 months in France)."
+        }
+      ]
+    },
+    {
+      "text": "The overall effectiveness of prenatal education has not been properly assessed. The impact of specific educational interventions has not been properly assessed either.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The overall effectiveness of prenatal education has not been adequately assessed, nor has the impact of specific educational interventions."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "orpha": "2932",
+  "slug": "chronic-inflammatory-demyelinating-polyneuropathy",
+  "name": "Chronic inflammatory demyelinating polyneuropathy",
+  "synonyms": [
+    "CIDP",
+    "Chronic inflammatory demyelinating polyradiculoneuropathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2932",
+      "url": "https://www.orpha.net/en/disease/detail/2932",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Van 2021: European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of chronic inflammatory demyelinating polyradiculoneuropathy: Report of a joint Task Force-Second revision",
+      "url": "https://doi.org/10.1111/ene.14959",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Barohn 1989: Chronic inflammatory demyelinating polyradiculoneuropathy. Clinical characteristics, course, and recommendations for diagnostic criteria",
+      "url": "https://doi.org/10.1001/archneur.1989.00520440064022",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Lehmann 2019: Chronic inflammatory demyelinating polyneuropathy: update on diagnosis, immunopathogenesis and treatment",
+      "url": "https://doi.org/10.1136/jnnp-2019-320314",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Bunschoten 2019: Progress in diagnosis and treatment of chronic inflammatory demyelinating polyradiculoneuropathy",
+      "url": "https://doi.org/10.1016/s1474-4422(19)30144-9",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Broers 2019: Incidence and Prevalence of Chronic Inflammatory Demyelinating Polyradiculoneuropathy: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1159/000494291",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Oaklander 2017: Treatments for chronic inflammatory demyelinating polyradiculoneuropathy (CIDP): an overview of systematic reviews",
+      "url": "https://doi.org/10.1002/14651858.cd010369.pub2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Querol 2021: Systematic literature review of burden of illness in chronic inflammatory demyelinating polyneuropathy (CIDP)",
+      "url": "https://doi.org/10.1007/s00415-020-09998-8",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Stino 2021: Chronic inflammatory demyelinating polyradiculoneuropathy-Diagnostic pitfalls and treatment approach",
+      "url": "https://doi.org/10.1002/mus.27046",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Rodríguez 2019: Chronic inflammatory demyelinating polyneuropathy as an autoimmune disease",
+      "url": "https://doi.org/10.1016/j.jaut.2019.04.021",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Dyck 2018: History, Diagnosis, and Management of Chronic Inflammatory Demyelinating Polyradiculoneuropathy",
+      "url": "https://doi.org/10.1016/j.mayocp.2018.03.026",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Eftimov 2020: Diagnostic challenges in chronic inflammatory demyelinating polyradiculoneuropathy",
+      "url": "https://doi.org/10.1093/brain/awaa265",
+      "kind": "review"
+    },
+    "S27": {
+      "label": "van 2018: Subcutaneous immunoglobulin for maintenance treatment in chronic inflammatory demyelinating polyneuropathy (PATH): a randomised, double-blind, placebo-controlled, phase 3 trial",
+      "url": "https://doi.org/10.1016/s1474-4422(17)30378-2",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Nobile-Orazio 2012: Intravenous immunoglobulin versus intravenous methylprednisolone for chronic inflammatory demyelinating polyradiculoneuropathy: a randomised controlled trial",
+      "url": "https://doi.org/10.1016/s1474-4422(12)70093-5",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT06858722: Ripertamab for the Treatment of Chronic Inflammatory Demyelinating Polyneuropathy",
+      "url": "https://clinicaltrials.gov/study/NCT06858722",
+      "kind": "trial"
+    },
+    "S46": {
+      "label": "NCT07091630: A Study to Assess the Efficacy and Safety of Empasiprubart in Adults With CIDP",
+      "url": "https://clinicaltrials.gov/study/NCT07091630",
+      "kind": "trial"
+    },
+    "S53": {
+      "label": "NCT06920004: A Study to Assess Efficacy and Safety of Empasiprubart Versus IVIg in Adults With CIDP",
+      "url": "https://clinicaltrials.gov/study/NCT06920004",
+      "kind": "trial"
+    },
+    "S55": {
+      "label": "FDA label: Gamunex-C",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fe97dac-d952-40f5-9c6a-67cda048ad8f",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: VYVGART Hytrulo",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6",
+      "kind": "label"
+    },
+    "S57": {
+      "label": "FDA label: Hizentra",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b58f5ff-0316-49a3-b585-1f6003ddb953",
+      "kind": "label"
+    },
+    "S58": {
+      "label": "FDA label: HYQVIA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ca2c26f-4be2-48cd-be5b-486e350654ba",
+      "kind": "label"
+    },
+    "S59": {
+      "label": "FDA label: Panzyga",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9306c5f7-ddf9-5190-d0c1-31ba9ca2d0e0",
+      "kind": "label"
+    },
+    "S60": {
+      "label": "FDA label: GAMMAGARD Liquid",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d42adca-0dd7-4df7-864d-5a7feee52130",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "CIDP is a rare condition where the immune system attacks the nerves outside the brain and spinal cord. This causes weakness and loss of feeling. It can start at any age. It can be treated.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is a rare and heterogeneous but treatable immune-mediated neuropathy."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+      },
+      {
+        "src": "S16",
+        "quote": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is characterized by progressive weakness and sensory loss"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CIDP is a chronic, immune-mediated disorder of the peripheral nerves. It is characterised by progressive weakness and sensory loss, often affecting the ability to walk and perform daily activities. The condition has a typical form and several variants such as multifocal, focal, distal, motor, or sensory CIDP.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is characterized by progressive weakness and sensory loss, often affecting patients' ability to walk and perform activities of daily living independently."
+        },
+        {
+          "src": "S3",
+          "quote": "Typical CIDP and CIDP variants were distinguished. The previous term \"atypical CIDP\" was replaced by \"CIDP variants\" because these are well characterized entities (multifocal, focal, distal, motor, or sensory CIDP)."
+        },
+        {
+          "src": "S11",
+          "quote": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is a rare and heterogeneous but treatable immune-mediated neuropathy."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on clinical findings and nerve conduction studies showing demyelinating changes. There is no single diagnostic biomarker. Nerve ultrasound and MRI can be helpful, and testing for autoantibodies against nodal proteins such as neurofascin and contactin-1 can identify specific subgroups.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "With the lack of a diagnostic biomarker, the diagnosis relies on clinical suspicion, clinical findings, and the demonstration of demyelinating changes on electrodiagnostic (EDx) testing and nerve pathology."
+        },
+        {
+          "src": "S11",
+          "quote": "Nerve ultrasound and MRI could be helpful in diagnosis."
+        },
+        {
+          "src": "S10",
+          "quote": "identifying subgroups of patients who harbour antibodies against nodal proteins such as neurofascin and contactin-1."
+        }
+      ]
+    },
+    {
+      "text": "First-line treatments are intravenous immunoglobulin (IVIg) or corticosteroids. Plasma exchange is recommended if these are ineffective. For maintenance, IVIg, subcutaneous immunoglobulin, or corticosteroids are used. If the maintenance dose is high, combination treatments or adding an immunosuppressant may be considered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The principal treatment recommendations were: (a) intravenous immunoglobulin (IVIg) or corticosteroids are strongly recommended as initial treatment in typical CIDP and CIDP variants; (b) plasma exchange is strongly recommended if IVIg and corticosteroids are ineffective; (c) IVIg should be considered as first-line treatment in motor CIDP (Good Practice Point); (d) for maintenance treatment, IVIg, subcutaneous immunoglobulin or corticosteroids are recommended; (e) if the maintenance dose of any of these is high, consider either combination treatments or adding an immunosuppressant or immunomodulatory drug (Good Practice Point); and (f) if pain is present, consider drugs against neuropathic pain and multidisciplinary management (Good Practice Point)."
+        }
+      ]
+    },
+    {
+      "text": "The disease course is variable. Some patients have a monophasic course, while others have a relapsing course. Maintenance treatments are often required for years and require careful adjustment to avoid undertreatment or overtreatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The course was monophasic in 32 patients (53.3%) and relapsing in 28 (46.6%)."
+        },
+        {
+          "src": "S11",
+          "quote": "maintenance treatments are often required for years, and treatment regimens require careful and regular adjustments to avoid undertreatment or overtreatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the pooled prevalence rate was 2.81 per 100,000 (95% CI 1.58-4.39; I2 = 99.1%)."
+        }
+      ],
+      "value": "2.81 per 100,000"
+    },
+    {
+      "text": "Most common symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatiguable weakness of proximal limb muscles: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Weakness and tingling"
+    },
+    {
+      "text": "First-line treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "intravenous immunoglobulin (IVIg) or corticosteroids are strongly recommended as initial treatment in typical CIDP and CIDP variants"
+        }
+      ],
+      "value": "IVIg or corticosteroids"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "value": "Any age"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly attacks the peripheral nerves.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The symptoms are due to autoimmune inflammation of peripheral nerves."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation causes demyelination, which slows or blocks nerve signals.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The pathophysiology of CIDP is inflammatory demyelination that manifests as slowed conduction velocities, temporal dispersion, and conduction block on nerve conduction studies"
+        }
+      ]
+    },
+    {
+      "text": "CIDP is characterised by progressive weakness and sensory loss.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) is characterized by progressive weakness and sensory loss"
+        }
+      ]
+    },
+    {
+      "text": "Over time, this can affect the ability to walk and perform daily activities.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "often affecting patients' ability to walk and perform activities of daily living independently."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "CIDP can start in childhood, teenage years, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Numbness and tingling can occur. Sensory ataxia, a lack of balance due to poor sensation, is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Somatic sensory dysfunction: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensory ataxia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Sensation",
+      "name": "Sensory loss"
+    },
+    {
+      "text": "Reduced or absent tendon reflexes are a very common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Areflexia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Reflexes",
+      "name": "Reduced reflexes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical findings and nerve conduction studies showing demyelinating changes. There is no single biomarker. Nerve ultrasound and autoantibody testing can be helpful but are not yet part of standard guidelines.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "With the lack of a diagnostic biomarker, the diagnosis relies on clinical suspicion, clinical findings, and the demonstration of demyelinating changes on electrodiagnostic (EDx) testing and nerve pathology."
+        },
+        {
+          "src": "S19",
+          "quote": "In this update we will discuss the pitfalls in diagnosing CIDP and the value of newly introduced diagnostic tests such as nerve ultrasound and testing for autoantibodies, which are not yet part of the guidelines."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CIDP can look like other nerve conditions. It is important to check for conditions like osteosclerotic myeloma, monoclonal gammopathies, and HIV. These can look like CIDP.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Other neuropathies can resemble CIDP, and it is important to identify these to ensure correct treatment of these various conditions. Consequently, metastatic bone surveys (for osteosclerotic myeloma), serum electrophoresis with immunofixation (for monoclonal gammopathies), and human immunodeficiency virus testing should be considered for testing in patients with suspected CIDP."
+        }
+      ],
+      "name": "Other neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is a first-line treatment. It has been shown to improve neuromuscular disability and impairment. Common side effects include headache, fever, and high blood pressure. Serious side effects can occur, including kidney problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "intravenous immunoglobulin (IVIg) or corticosteroids are strongly recommended as initial treatment in typical CIDP and CIDP variants"
+        },
+        {
+          "src": "S55",
+          "quote": "GAMUNEX-C FlexBag is indicated for the treatment of CIDP in adults to improve neuromuscular disability and impairment and for maintenance therapy to prevent relapse."
+        },
+        {
+          "src": "S55",
+          "quote": "CIDP : Headache, pyrexia, hypertension, chills, rash, nausea, arthralgia, and asthenia."
+        },
+        {
+          "src": "S55",
+          "quote": "Acute renal dysfunction/failure, acute tubular necrosis, proximal tubular nephropathy, osmotic nephrosis and death may occur upon use of IGIV products"
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "First-line treatment and maintenance",
+      "watch": "Headache, fever, high blood pressure, kidney problems",
+      "standing": "Approved"
+    },
+    {
+      "text": "Corticosteroids are another first-line treatment. Long-term use can cause serious side effects. In one trial, more patients stopped methylprednisolone than IVIg.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "intravenous immunoglobulin (IVIg) or corticosteroids are strongly recommended as initial treatment in typical CIDP and CIDP variants"
+        },
+        {
+          "src": "S13",
+          "quote": "Observational studies tell us that prolonged use of corticosteroids sometimes causes serious side-effects."
+        },
+        {
+          "src": "S31",
+          "quote": "More patients stopped methylprednisolone (11 [52%] of 21) than IVIg (three [13%] of 24; relative risk 0·54, 95% CI 0·34-0·87; p=0·0085)."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line treatment and maintenance",
+      "watch": "Serious side effects with prolonged use",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasma exchange is recommended if IVIg and corticosteroids do not work. Complications can occur. These include problems with venous access and changes in blood pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "plasma exchange is strongly recommended if IVIg and corticosteroids are ineffective"
+        },
+        {
+          "src": "S13",
+          "quote": "According to observational studies, adverse events related to difficult venous access, use of citrate, and haemodynamic changes occur in 3% to17% of plasma exchange procedures."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "If IVIg and corticosteroids are ineffective",
+      "watch": "Venous access problems, blood pressure changes",
+      "standing": "In use"
+    },
+    {
+      "text": "Subcutaneous immunoglobulin (SCIg) is an alternative for maintenance treatment. A large trial showed it reduced relapse rates compared to placebo. Common side effects are local reactions at the injection site.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "for maintenance treatment, IVIg, subcutaneous immunoglobulin or corticosteroids are recommended"
+        },
+        {
+          "src": "S27",
+          "quote": "In the intention-to-treat set, 36 (63% [95% CI 50-74]) patients on placebo, 22 (39% [27-52]) on low-dose SCIg, and 19 (33% [22-46]) on high-dose SCIg had a relapse or were withdrawn from the study for other reasons (p=0·0007)."
+        },
+        {
+          "src": "S57",
+          "quote": "The most common adverse reactions (ARs) observed in ≥5% of study subjects receiving HIZENTRA were local reactions (e.g., swelling, redness, heat, pain, hematoma and itching at the infusion site)"
+        }
+      ],
+      "name": "Subcutaneous immunoglobulin (SCIg)",
+      "use": "Maintenance treatment",
+      "watch": "Local reactions at injection site",
+      "standing": "In use"
+    },
+    {
+      "text": "Efgartigimod is a newer treatment. It is approved for CIDP in adults. Injection site reactions are common.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "VYVGART HYTRULO is indicated for the treatment of adult patients with: generalized myasthenia gravis (gMG) chronic inflammatory demyelinating polyneuropathy (CIDP)"
+        },
+        {
+          "src": "S56",
+          "quote": "Injection site reactions were common (≥ 15%) in patients with gMG and CIDP who were treated with VYVGART HYTRULO"
+        }
+      ],
+      "name": "Efgartigimod",
+      "use": "Treatment for CIDP in adults",
+      "watch": "Injection site reactions",
+      "standing": "Approved"
+    },
+    {
+      "text": "Immunosuppressants and immunomodulators such as azathioprine, methotrexate, and rituximab are used to treat CIDP. The evidence for their benefit is limited.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Pharmacological treatments target autoimmune dysfunction and include corticosteroids, intravenous immunoglobulin, subcutaneous immunoglobulin, plasma exchange, immunosuppressive and immunomodulatory agents such as methotrexate, cyclophosphamide, rituximab, and mycophenolate mofetil."
+        },
+        {
+          "src": "S13",
+          "quote": "It is uncertain whether azathioprine is of benefit as the quality of evidence is very low. Methotrexate may not be of benefit and IFN beta-1a is probably not of benefit."
+        }
+      ],
+      "name": "Immunosuppressants and immunomodulators",
+      "use": "Treatment for CIDP",
+      "watch": "Limited evidence of benefit",
+      "standing": "In use"
+    },
+    {
+      "text": "Ripertamab is being tested in a late-stage trial. The trial wants to see if it lowers the risk of the disease coming back in CIDP. It is not yet recruiting.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Status: NOT_YET_RECRUITING. Phase: PHASE3."
+        },
+        {
+          "src": "S34",
+          "quote": "The goal of this clinical trial is to learn if ripertamab works to treat chronic inflammatory demyelinating polyneuropathy. It will also learn about the safety of ripertamab. The main questions it aims to answer are: Does ripertamab reduce the risk of recurrence in patients?"
+        }
+      ],
+      "name": "Ripertamab",
+      "use": "To reduce risk of recurrence",
+      "watch": "Safety unknown",
+      "standing": "In trials"
+    },
+    {
+      "text": "Empasiprubart is being tested in late-stage trials. The trials want to check how well it works and how safe it is in adults with CIDP. One trial compares it with IVIg.",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "Status: RECRUITING. Phase: PHASE3."
+        },
+        {
+          "src": "S46",
+          "quote": "The main purpose of this study is to demonstrate the efficacy and safety of empasiprubart in adults with CIDP."
+        },
+        {
+          "src": "S53",
+          "quote": "Status: RECRUITING. Phase: PHASE3."
+        },
+        {
+          "src": "S53",
+          "quote": "The main purpose of this study is to compare empasiprubart and IVIg for treating people with CIDP."
+        }
+      ],
+      "name": "Empasiprubart",
+      "use": "Treatment for CIDP",
+      "watch": "Safety and efficacy being assessed",
+      "standing": "In trials"
+    },
+    {
+      "text": "HyQvia is a maintenance treatment for adults with CIDP. It is meant to prevent relapse of neuromuscular disability and impairment. The label lists local reactions, headache, fever, nausea, tiredness, redness, and itching as the most common reactions in CIDP. It warns of severe hypersensitivity reactions. This is especially true for people with antibodies against IgA. It also warns of blood clots, aseptic meningitis, and acute intravascular hemolysis. The label notes that antibodies to the hyaluronidase component can develop. The clinical significance of these antibodies is not known.",
+      "evidence": [
+        {
+          "src": "S58",
+          "quote": "HYQVIA is an Immune Globulin Infusion (Human), 10% with a Recombinant Human Hyaluronidase (rHuPH20) indicated for the treatment of Primary Immunodeficiency (PI) in adults and pediatric patients two years of age and older. ( 1.1 ) Maintenance therapy in adults with chronic inflammatory demyelinating polyneuropathy (CIDP) ( 1.2 )"
+        },
+        {
+          "src": "S58",
+          "quote": "HYQVIA is indicated for the treatment of chronic inflammatory demyelinating polyneuropathy (CIDP) as maintenance therapy to prevent relapse of neuromuscular disability and impairment in adults."
+        },
+        {
+          "src": "S58",
+          "quote": "CIDP: The most common adverse reactions observed in >5% of patients were local reactions, headache, pyrexia, nausea, fatigue, erythema, pruritus. ( 6 )"
+        },
+        {
+          "src": "S58",
+          "quote": "IgA-deficient patients with anti-IgA antibodies are at greater risk of severe hypersensitivity and anaphylactic reactions. ( 5.1 ) Thrombosis may occur following treatment with immune globulin products including HYQVIA. ( 5.2 ) Antibodies to rHuPH20 can develop. The potential exists for such antibodies to cross-react with endogenous Hyaluronidase (PH20) which is known to be expressed in the adult male testes, epididymis, and sperm. It is unknown whether these antibodies may interfere with fertilization in humans. The clinical significance of these antibodies is not known. ( 5.3 ) Aseptic Meningitis Syndrome (AMS) may occur. Discontinue treatment if AMS symptoms appear. ( 5.4 ) Acute intravascular hemolysis may occur. Monitor for clinical signs and symptoms of hemolysis and hemolytic anemia. ( 5.5 )"
+        }
+      ],
+      "name": "HyQvia",
+      "use": "Maintenance therapy in adults with CIDP to prevent relapse of neuromuscular disability and impairment",
+      "watch": "Severe hypersensitivity reactions, especially in people with antibodies against IgA; blood clots; aseptic meningitis; acute intravascular hemolysis; antibodies to the hyaluronidase component can develop and their clinical significance is not known",
+      "standing": "Approved"
+    },
+    {
+      "text": "Panzyga treats adults with chronic inflammatory demyelinating polyneuropathy (CIDP). It aims to improve nerve and muscle function. In clinical trials, the most common side effects were headache, fever, skin inflammation, and high blood pressure. The medicine warns of severe allergic reactions. This risk is higher for people with antibodies against IgA. It also warns of kidney failure, high protein levels in the blood, low sodium, inflammation of the brain lining, red blood cell breakdown, and lung problems. The safety and effectiveness of Panzyga have not been established in children with CIDP.",
+      "evidence": [
+        {
+          "src": "S59",
+          "quote": "PANZYGA is an immune globulin intravenous (human) - ifas 10% liquid preparation indicated for the treatment of: Primary humoral immunodeficiency (PI) in patients 2 years of age and older ( 1.1 ). Chronic immune thrombocytopenia (ITP) in adults ( 1.2 ). Chronic inflammatory demyelinating polyneuropathy (CIDP) in adults (1.3)"
+        },
+        {
+          "src": "S59",
+          "quote": "PANZYGA is indicated for the treatment of adults with chronic inflammatory demyelinating polyneuropathy (CIDP) to improve neuromuscular disability and impairment."
+        },
+        {
+          "src": "S59",
+          "quote": "CIDP in adults: The most common adverse reactions observed at a rate of more than 5% in subjects in clinical trials were: headache, fever, dermatitis and blood pressure increased."
+        },
+        {
+          "src": "S59",
+          "quote": "IgA-deficient patients with antibodies against IgA are at greater risk of developing severe hypersensitivity and anaphylactic reactions to PANZYGA. Epinephrine should be available immediately to treat any severe acute hypersensitivity reactions ( 5.1 ). Monitor renal function, including blood urea nitrogen and serum creatinine, and urine output in patients at risk of developing acute renal failure ( 5.2 ). Hyperproteinemia, increased serum osmolarity and hyponatremia may occur in patients receiving PANZYGA ( 5.3 ). Hemolysis that is either intravascular or due to enhanced red blood cell sequestration can develop subsequent to PANZYGA treatments. Risk factors for hemolysis include high doses and non-O-blood group. Closely monitor patients for hemolysis and hemolytic anemia ( 5.6 ). Aseptic Meningitis Syndrome may occur in patients receiving PANZYGA, especially with high doses or rapid infusion ( 5.5 ). Monitor patients for pulmonary adverse reactions [transfusion-related acute lung injury (TRALI)] ( 5.7 )."
+        },
+        {
+          "src": "S59",
+          "quote": "Treatment of Chronic Inflammatory Demyelinating Polyneuropathy (CIDP) in children The safety and effectiveness of PANZYGA have not been established in pediatric patients with CIDP."
+        }
+      ],
+      "name": "Panzyga",
+      "use": "Treatment of adults with CIDP to improve neuromuscular disability and impairment",
+      "watch": "Severe hypersensitivity reactions, especially in people with antibodies against IgA; renal failure; hyperproteinemia, increased serum osmolarity, and hyponatremia; hemolysis; aseptic meningitis; pulmonary adverse reactions; safety and effectiveness not established in pediatric patients with CIDP",
+      "standing": "Approved"
+    },
+    {
+      "text": "Gammapard Liquid is a therapy for adult patients with CIDP. It aims to improve neuromuscular disability and impairment. The label lists headache, fever, anemia, low white blood cell count, low neutrophil count, illness, increased blood creatinine, dizziness, migraine, drowsiness, tremor, dry nose, upper abdominal pain, vomiting, chills, nasopharyngitis, and pain in extremity as the most common reactions in CIDP. It warns of severe hypersensitivity reactions. This is especially true for people with antibodies against IgA. It also warns of renal dysfunction or failure, hyperproteinemia, increased serum viscosity, hyponatremia, thrombosis, aseptic meningitis, hemolytic anemia, and pulmonary adverse reactions. The label notes that the safety and effectiveness of Gammapard Liquid have not been studied in immunoglobulin-naive patients with CIDP. Maintenance therapy has not been studied beyond 6 months.",
+      "evidence": [
+        {
+          "src": "S60",
+          "quote": "GAMMAGARD LIQUID is an immune globulin infusion (human) indicated as a: ▪ Replacement therapy for primary humoral immunodeficiency (PI) in adult and pediatric patients two years of age or older. ( 1.1 ) ▪ Maintenance therapy to improve muscle strength and disability in adult patients with Multifocal Motor Neuropathy (MMN). ( 1.2 ) ▪ Therapy to improve neuromuscular disability and impairment in adult patients with Chronic Inflammatory Demyelinating Polyneuropathy (CIDP). ( 1.3 )"
+        },
+        {
+          "src": "S60",
+          "quote": "GAMMAGARD LIQUID is indicated as a therapy to improve neuromuscular disability and impairment in adult patients with Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)."
+        },
+        {
+          "src": "S60",
+          "quote": "Chronic Inflammatory Demyelinating Polyneuropathy (CIDP) The most common adverse reactions observed in ≥5% of clinical study subjects receiving GAMMAGARD LIQUID for CIDP were headache, pyrexia, anemia, leukopenia, neutropenia, illness, blood creatinine increased, dizziness, migraine, somnolence, tremor, nasal dryness, abdominal pain upper, vomiting, chills, nasopharyngitis, and pain in extremity."
+        },
+        {
+          "src": "S60",
+          "quote": "▪ IgA deficient patients with antibodies to IgA are at greater risk of developing severe hypersensitivity and anaphylactic reaction. ( 5.1 ) ▪ Monitor renal function, including blood urea nitrogen, serum creatinine, and urine output in patients at risk of acute renal failure. ( 5.2 ) ▪ Hyperproteinemia, increased serum viscosity and hyponatremia may occur. ( 5.3 ) ▪ Thrombosis may occur. Monitor for signs and symptoms of thrombosis and assess blood viscosity for those at risk for hyperviscosity. ( 5.4 ) ▪ Aseptic Meningitis Syndrome (AMS) may occur. ( 5.5 ) ▪ Hemolytic anemia can develop. Monitor for clinical signs and symptoms of hemolysis and hemolytic anemia. ( 5.6 ) ▪ Monitor patients for pulmonary adverse reactions (transfusion-related acute lung injury, TRALI). ( 5.7 )"
+        },
+        {
+          "src": "S60",
+          "quote": "Limitations of Use: ▪ Safety and effectiveness of GAMMAGARD LIQUID has not been studied in immunoglobulin-naïve patients with CIDP. ( 1.3 ) ▪ GAMAGARD LIQUID maintenance therapy in CIDP has not been studied beyond 6 months ( 1.3 )"
+        }
+      ],
+      "name": "Gammapard Liquid",
+      "use": "Therapy to improve neuromuscular disability and impairment in adult patients with CIDP",
+      "watch": "Severe hypersensitivity reactions, especially in people with antibodies against IgA; renal dysfunction or failure; hyperproteinemia, increased serum viscosity, and hyponatremia; thrombosis; aseptic meningitis; hemolytic anemia; pulmonary adverse reactions; safety and effectiveness not studied in immunoglobulin-naive patients with CIDP; maintenance therapy not studied beyond 6 months",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "CIDP is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is CIDP inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "CIDP can affect physical function. It can cause pain and depression. Treatment can be burdensome. This is due to side effects and the setting where treatment is given.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Humanistic burden studies revealed that patients experienced physical and psychosocial burden, including impaired physical function, pain and depression."
+        },
+        {
+          "src": "S15",
+          "quote": "Treatments may be burdensome, due to adverse events and reduced independence caused by treatment administration setting."
+        }
+      ],
+      "title": "Daily life and work"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of CIDP do I have, and how does that affect treatment?",
+        "What tests are needed to confirm the diagnosis and rule out other conditions?",
+        "What are the expected benefits and risks of the recommended treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What side effects should I watch for, and when should I contact the team?",
+        "How often will I need to be monitored, and what will those checks involve?"
+      ]
+    },
+    {
+      "when": "Long-term planning",
+      "qs": [
+        "What is the likely course of my condition, and how might it change over time?",
+        "What are the options if the current treatment stops working or causes too many side effects?",
+        "How can I manage the physical and emotional impact of CIDP on my daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of CIDP is multifactorial. Both genetic and environmental factors contribute.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Like all autoimmune diseases, the etiology is multifactorial, with both genetic and environmental factors contributing to it."
+        }
+      ]
+    },
+    {
+      "text": "It is not known which treatment is most effective for all patients. There is disagreement about which treatment is best, and more research is needed to identify predictors of response and compare long-term benefits.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "CIDP usually responds to treatments that reduce inflammation, but there is disagreement about which treatment is most effective."
+        },
+        {
+          "src": "S13",
+          "quote": "We need further research to identify predictors of response to different treatments and to compare their long-term benefits, safety and cost-effectiveness."
+        }
+      ]
+    }
+  ]
+}

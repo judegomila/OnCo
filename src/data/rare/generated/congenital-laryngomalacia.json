@@ -1,0 +1,389 @@
+{
+  "orpha": "2373",
+  "slug": "congenital-laryngomalacia",
+  "name": "Congenital laryngomalacia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2373",
+      "url": "https://www.orpha.net/en/disease/detail/2373",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Faria 2014: Medical and surgical management of congenital laryngomalacia: a case-control study",
+      "url": "https://doi.org/10.1177/0194599814541921",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Seri 2026: Successful anesthetic management of a patient with congenital laryngomalacia undergoing left inguinal hernia repair",
+      "url": "https://doi.org/10.4103/sja.sja_698_25",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hazkani 2026: Congenital Laryngomalacia: Pathophysiology, Clinical Spectrum, and Holistic Management",
+      "url": "https://doi.org/10.1016/j.otc.2026.03.008",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Zhu 2013: [Anesthetic management for pediatric congenital laryngomalacia]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24029476/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Kilpatrick 2014: Prospective quality of life assessment in congenital laryngomalacia",
+      "url": "https://doi.org/10.1016/j.ijporl.2014.01.001",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital laryngomalacia is a birth condition where the top of the voice box is soft and collapses during breathing. It is the most common cause of noisy breathing in babies, and most cases improve with careful watching and feeding changes.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Laryngomalacia is the most common congenital anomaly of the larynx and a leading cause of inspiratory stridor in infants."
+      },
+      {
+        "src": "S4",
+        "quote": "Congenital laryngomalacia is the most common cause of infant stridor and arises from interacting structural, neuromuscular, and inflammatory mechanisms that produce dynamic supraglottic collapse."
+      },
+      {
+        "src": "S4",
+        "quote": "Most infants respond to conservative management, particularly targeted feeding modifications, while acid suppression offers benefit in selective cases."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital laryngomalacia is the most common congenital anomaly of the larynx and the leading cause of inspiratory stridor in infants. It arises from structural, neuromuscular, and inflammatory mechanisms that cause the top of the airway to collapse during breathing. The condition presents on a spectrum, from mild noisy breathing to severe obstruction, aspiration, and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laryngomalacia is the most common congenital anomaly of the larynx and a leading cause of inspiratory stridor in infants."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital laryngomalacia is the most common cause of infant stridor and arises from interacting structural, neuromuscular, and inflammatory mechanisms that produce dynamic supraglottic collapse."
+        },
+        {
+          "src": "S4",
+          "quote": "Disease severity spans mild stridor to significant obstruction, aspiration, and failure to thrive, often influenced by comorbid medical conditions."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use a soft tube with a camera to look at the voice box. This is called flexible laryngoscopy. They may also use tests that show how the child swallows. In some cases, they use a small camera under general anaesthesia to look at the voice box and windpipe. This is called microdirect laryngoscopy and bronchoscopy. A full check of the upper airway is needed to get the right diagnosis and care. This includes any other health problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis relies on flexible laryngoscopy supported by instrumental swallowing studies and microdirect laryngoscopy and bronchoscopy when indicated."
+        },
+        {
+          "src": "S3",
+          "quote": "A comprehensive evaluation of the upper airway is essential in children suspected of having laryngomalacia to ensure accurate diagnosis and appropriate management of both the primary condition and any associated comorbidities."
+        }
+      ]
+    },
+    {
+      "text": "Most babies get better with careful care. This often means changing how they feed. In some cases, medicine to reduce stomach acid helps. For babies with moderate to severe disease, careful medical care and close watching may be a good option instead of surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most infants respond to conservative management, particularly targeted feeding modifications, while acid suppression offers benefit in selective cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Conclusions Medical management and close observation of infants with moderate to severe congenital laryngomalacia may be a viable alternative to supraglottoplasty in appropriately selected infants."
+        }
+      ]
+    },
+    {
+      "text": "Surgery to open the top of the voice box, called supraglottoplasty, gives lasting improvement for severe disease. It greatly improves how babies do and how families feel. In a study of 51 babies, there was no difference in average weight percentile between the surgery group and the non-surgery group at the last check.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Supraglottoplasty provides effective, durable improvement for severe disease and significantly enhances infant outcomes and family quality of life."
+        },
+        {
+          "src": "S2",
+          "quote": "Fifty-one infants newly diagnosed with moderate to severe congenital laryngomalacia. Seventeen infants underwent supraglottoplasty and 34 matched controls had medical management, which included acid suppression therapy, speech and swallowing therapy, and/or high-calorie formula."
+        },
+        {
+          "src": "S2",
+          "quote": "Results There was no difference in the mean weight percentile between the surgical and nonsurgical groups at the time of last follow-up (P = .89)."
+        }
+      ]
+    },
+    {
+      "text": "Giving anaesthesia to these patients is hard. The airway can block, especially when the anaesthesia starts and wears off. Key points include a full check before surgery. The anaesthetic team uses a technique where the baby breathes on their own. They use only medicines through a vein, called total intravenous anaesthesia. The anaesthesia depth must be right. Careful monitoring during surgery is essential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anesthetic management in these patients presents significant challenges due to the potential for airway obstruction, particularly during induction and emergence from anesthesia."
+        },
+        {
+          "src": "S5",
+          "quote": "Conclusion Key points of anesthetic management for pediatric congenital laryngomalacia include sufficient preoperative evaluation, spontaneous respiration anesthesia technique with total intravenous anesthesia, suitable anesthesia depth and intensive intraoperative monitoring."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of infant stridor",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital laryngomalacia is the most common cause of infant stridor and arises from interacting structural, neuromuscular, and inflammatory mechanisms that produce dynamic supraglottic collapse."
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "Annual incidence worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Laryngomalacia is very frequent in this condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Laryngomalacia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Structural, neuromuscular, and inflammatory mechanisms interact to produce dynamic supraglottic collapse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital laryngomalacia is the most common cause of infant stridor and arises from interacting structural, neuromuscular, and inflammatory mechanisms that produce dynamic supraglottic collapse."
+        }
+      ]
+    },
+    {
+      "text": "Noisy breathing and stridor are key signs of the condition. They can show how much the airway is blocked.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stridor and noisy breathing are key clinical manifestations that may signify varying degrees of respiratory compromise and can provide insight into the level of airway obstruction."
+        }
+      ]
+    },
+    {
+      "text": "In more severe cases, the condition can lead to significant obstruction, aspiration, and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease severity spans mild stridor to significant obstruction, aspiration, and failure to thrive, often influenced by comorbid medical conditions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Onset"
+    },
+    {
+      "text": "Most infants respond to conservative management, particularly targeted feeding modifications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most infants respond to conservative management, particularly targeted feeding modifications, while acid suppression offers benefit in selective cases."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Management"
+    }
+  ],
+  "body": [
+    {
+      "text": "The larynx (voice box) is the primary site of the condition, with dynamic supraglottic collapse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital laryngomalacia is the most common cause of infant stridor and arises from interacting structural, neuromuscular, and inflammatory mechanisms that produce dynamic supraglottic collapse."
+        }
+      ],
+      "part": "Larynx",
+      "name": "Larynx"
+    },
+    {
+      "text": "The condition can lead to aspiration and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease severity spans mild stridor to significant obstruction, aspiration, and failure to thrive, often influenced by comorbid medical conditions."
+        }
+      ],
+      "part": "Feeding",
+      "name": "Feeding"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use flexible laryngoscopy to look at the voice box. They may also use instrumental swallowing studies. In some cases, they use microdirect laryngoscopy and bronchoscopy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis relies on flexible laryngoscopy supported by instrumental swallowing studies and microdirect laryngoscopy and bronchoscopy when indicated."
+        }
+      ]
+    },
+    {
+      "text": "A comprehensive evaluation of the upper airway is essential to ensure accurate diagnosis and appropriate management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A comprehensive evaluation of the upper airway is essential in children suspected of having laryngomalacia to ensure accurate diagnosis and appropriate management of both the primary condition and any associated comorbidities."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Most infants respond to conservative management, particularly targeted feeding modifications. Acid suppression offers benefit in selective cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most infants respond to conservative management, particularly targeted feeding modifications, while acid suppression offers benefit in selective cases."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Most infants",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Acid suppression offers benefit in selective cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most infants respond to conservative management, particularly targeted feeding modifications, while acid suppression offers benefit in selective cases."
+        }
+      ],
+      "name": "Acid suppression",
+      "use": "Selective cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to open the top of the voice box, called supraglottoplasty, gives lasting improvement for severe disease. It greatly improves how babies do and how families feel.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Supraglottoplasty provides effective, durable improvement for severe disease and significantly enhances infant outcomes and family quality of life."
+        }
+      ],
+      "name": "Supraglottoplasty",
+      "use": "Severe disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medical management and close observation may be a viable alternative to supraglottoplasty in appropriately selected infants with moderate to severe disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conclusions Medical management and close observation of infants with moderate to severe congenital laryngomalacia may be a viable alternative to supraglottoplasty in appropriately selected infants."
+        }
+      ],
+      "name": "Medical management and close observation",
+      "use": "Moderate to severe disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Quality of life improves in all patients. It may improve more in patients who have surgery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conclusions Prospective QOL assessment of children with laryngomalacia and their families reveals a significant burden of disease. Quality of life improves in all patients but may improve more significantly in patients managed surgically."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Anaesthetic care needs careful planning for the airway. The baby should breathe on their own. A team of different specialists must work together. This helps keep the patient safe and gives the best results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It highlights the critical importance of meticulous airway planning, the maintenance of spontaneous ventilation, and a collaborative, multidisciplinary approach to optimize patient safety and outcomes."
+        }
+      ],
+      "title": "Anesthesia"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How severe is my child's condition?",
+        "What are the signs of worsening symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing my child's condition?",
+        "What are the risks and benefits of surgery?",
+        "How will my child's feeding be managed?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will my child need follow-up appointments?",
+        "What should I watch for at home?",
+        "When can we expect improvement?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Point prevalence worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "orpha": "48",
+  "slug": "congenital-bilateral-absence-of-vas-deferens",
+  "name": "Congenital bilateral absence of vas deferens",
+  "synonyms": [
+    "CBAVD",
+    "Congenital bilateral agenesis of vas deferens",
+    "Congenital bilateral aplasia of vas deferens"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:48",
+      "url": "https://www.orpha.net/en/disease/detail/48",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grzegorczyk 2012: Management of male infertility due to congenital bilateral absence of vas deferens should not ignore the diagnosis of cystic fibrosis",
+      "url": "https://doi.org/10.1111/j.1439-0272.2012.01288.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chiang 2019: The role of SLC9A3 in Taiwanese patients with congenital bilateral absence of vas deferens (CBAVD)",
+      "url": "https://doi.org/10.1016/j.jfma.2019.01.019",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "de 2018: Congenital bilateral absence of the vas deferens as an atypical form of cystic fibrosis: reproductive implications and genetic counseling",
+      "url": "https://doi.org/10.1111/andr.12450",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Cai 2022: Congenital Bilateral Absence of the Vas Deferens",
+      "url": "https://doi.org/10.3389/fgene.2022.775123",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Cui 2020: Mutations of the cystic fibrosis transmembrane conductance regulator gene in males with congenital bilateral absence of the vas deferens: Reproductive implications and genetic counseling (Review)",
+      "url": "https://doi.org/10.3892/mmr.2020.11456",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zou 2022: A patient with 47, XYY mosaic karyotype and congenital absence of bilateral vas deferens: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12894-022-00965-1",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Tan 2021: [Gene mutations in congenital bilateral absence of the vas deferens: An update]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34914322/",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sindvani 2026: X-linked congenital bilateral absence of the vas deferens: a truncating pathogenic variant in ADGRG2: case report, reproductive outcome, and literature review",
+      "url": "https://doi.org/10.1007/s10815-026-03852-y",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lu 2014: Association of cystic fibrosis transmembrane-conductance regulator gene mutation with negative outcome of intracytoplasmic sperm injection pregnancy in cases of congenital bilateral absence of vas deferens",
+      "url": "https://doi.org/10.1016/j.fertnstert.2014.01.033",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Pruksananonda 1998: Successful pregnancy in a case of azoospermia from congenital bilateral absence of vas deferens (CBAVD) using percutaneous epididymal sperm aspiration (PESA) and intracytoplasmic sperm injection (ICSI)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9623039/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital bilateral absence of the vas deferens is a birth defect in which the tubes that carry sperm are missing on both sides. It causes male infertility.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital bilateral absence of vas deferens. ORPHA:48. Also called: CBAVD; Congenital bilateral agenesis of vas deferens; Congenital bilateral aplasia of vas deferens."
+      },
+      {
+        "src": "S5",
+        "quote": "Congenital bilateral absence of the vas deferens (CBAVD) is clinically characterized by the absence of the bilateral vas deferens; the main clinical manifestation is infertility, accounting for 1-2% of male infertility cases."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CBAVD is a congenital malformation of the male reproductive system where the vas deferens is absent on both sides. It is a major cause of obstructive azoospermia, meaning sperm are produced but cannot exit the body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Congenital bilateral absence of the vas deferens (CBAVD) is a congenital malformation of the male reproductive system and one of the important causes of obstructive azoospermia and male infertility."
+        },
+        {
+          "src": "S5",
+          "quote": "Although lack of the vas deferens in CBAVD patients causes infertility due to the inability to release sperm, the testes of CBAVD patients have spermatogenic function."
+        }
+      ]
+    },
+    {
+      "text": "The genetic background of CBAVD is complex. Mutations in ADGRG2 and SLC9A3 are also involved. In some populations, such as in Taiwan, a combination of SLC9A3 deletions and CFTR variants is common.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "And the mutations of adhesion G protein-coupled receptor G2 (ADGRG2), solute carrier family 9 isoform 3 (SLC9A3) and other genes are also found to be involved in the development and progression of CBAVD."
+        },
+        {
+          "src": "S3",
+          "quote": "Most of Taiwanese CBAVD have at least one variant of SLC9A3 deletion and CFTR IVS8-5T, which co-contribute to Taiwanese CBAVD."
+        }
+      ]
+    },
+    {
+      "text": "Men with CBAVD may have kidney abnormalities, such as a missing kidney on one side. Some men may have a late diagnosis of cystic fibrosis after being investigated for infertility.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Unilateral renal agenesis: Frequent (79-30%). Seminal vesicle agenesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "We describe the case of cystic fibrosis late diagnosis performed in a 49-year-old infertile men with CBAVD. CFTR molecular testing detected two mutations F508del and A455E corresponding to a cystic fibrosis genotype."
+        }
+      ]
+    },
+    {
+      "text": "Fertility can be achieved through sperm retrieval surgery and assisted reproductive technology. Genetic counseling is essential because there is a risk of passing CFTR mutations to children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, CBAVD patients can achieve fertility through sperm retrieval surgery and assisted reproductive technology (ART)."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, genetic counseling should be offered to couples undergoing ART to discuss the probability of having offspring that carry CFTR gene mutations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in infertility clinics",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital bilateral absence of the vas deferens (CBAVD) is found in 1% to 2% of males with infertility and is present in 6% of obstructive azoospermia cases."
+        }
+      ],
+      "value": "1-2% of male infertility"
+    },
+    {
+      "text": "The main genetic cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CFTR mutation is the main pathogenic cause of CBAVD and CF, and ADGRG2 mutation is the second most common cause."
+        }
+      ],
+      "value": "CFTR gene mutation"
+    },
+    {
+      "text": "Link to cystic fibrosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nearly 95% of men with cystic fibrosis (CF, an autosomal recessive disorder) have CBAVD."
+        }
+      ],
+      "value": "95% of men with CF"
+    },
+    {
+      "text": "Associated kidney issues",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Unilateral renal agenesis: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79% have kidney absence"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In CBAVD, the main cause is a change in a gene. CBAVD and cystic fibrosis share a similar genetic background.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The main pathogenic mechanism of CBAVD is gene mutation, and CBAVD and CF have a common genetic mutation background."
+        }
+      ]
+    },
+    {
+      "text": "The tubes that carry sperm (vas deferens) fail to form or disappear before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congenital bilateral absence of vas deferens. ORPHA:48. Also called: CBAVD; Congenital bilateral agenesis of vas deferens; Congenital bilateral aplasia of vas deferens."
+        }
+      ]
+    },
+    {
+      "text": "Sperm are still made in the testes, but they have no way to leave the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although lack of the vas deferens in CBAVD patients causes infertility due to the inability to release sperm, the testes of CBAVD patients have spermatogenic function."
+        }
+      ]
+    },
+    {
+      "text": "This leads to obstructive azoospermia, where no sperm are found in the semen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Obstructive azoospermia: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth, but it is usually not noticed until a man tries to have a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S5",
+          "quote": "Congenital bilateral absence of the vas deferens (CBAVD) is clinically characterized by the absence of the bilateral vas deferens; the main clinical manifestation is infertility, accounting for 1-2% of male infertility cases."
+        }
+      ],
+      "age": "Adolescent to Adult",
+      "title": "Diagnosis in adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The vas deferens and often the seminal vesicles are missing or underdeveloped. The testes usually work normally and produce sperm.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Absent vas deferens: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seminal vesicle agenesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "the testes of CBAVD patients have spermatogenic function."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    },
+    {
+      "text": "Some men are born with only one kidney or have other kidney shape issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Unilateral renal agenesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal renal morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "A man with CBAVD may have lung problems like bronchiectasis or obstructive disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pneumological evaluation revealed a severe obstructive respiratory disease, bronchiectasis and high sweat chloride levels."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A physical exam may show that the vas deferens cannot be felt, and an ultrasound can check for the seminal vesicles.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the bilateral vas deferens and epididymis were not palpable. Transrectal ultrasound showed that the left seminal vesicle was missing, and the right seminal vesicle was atrophied."
+        }
+      ]
+    },
+    {
+      "text": "If the CFTR test is negative and a kidney ultrasound looks normal, doctors should look for harmful changes in the ADGRG2 gene.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pathogenic variants in ADGRG2 are important to look for when CFTR analysis is negative and renal ultrasonography is normal."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Many men prefer percutaneous epididymal sperm aspiration (PESA) over micro epididymal sperm aspiration (MESA). PESA does not need a general anaesthetic. It also avoids the pain after surgery and the risk of a blood clot forming. This means the husband can usually get back to his normal activities quickly.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Percutaneous epididymal sperm aspiration (PESA) is more acceptable to patients than micro epididymal sperm aspiration (MESA) because it eliminates the requirement for a general anaesthetic, post-operative pain, and the risk of haematoma formation, thus allowing a rapid return to normal activity of the husband."
+        }
+      ],
+      "name": "Sperm retrieval surgery",
+      "use": "To collect sperm for fertility treatment",
+      "watch": "Risk of haematoma or pain, though PESA is less invasive than MESA.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intracytoplasmic sperm injection (ICSI) is used with sperm retrieved from the man to help the partner conceive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microsurgical or percutaneous epididymal sperm aspiration and intracytoplasmic sperm injection (ICSI) are proposed to overcome male infertility due to congenital bilateral absence of vas deferens (CBAVD)."
+        },
+        {
+          "src": "S11",
+          "quote": "The rate of miscarriages and stillbirths per embryo transferred was higher in men with CBAVD than in those with non-CBAVD obstruction"
+        }
+      ],
+      "name": "Intracytoplasmic sperm injection (ICSI)",
+      "use": "To fertilize eggs with retrieved sperm",
+      "watch": "Higher risk of miscarriage or stillbirth compared to non-CBAVD cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "Couples having fertility treatment should be offered genetic counseling. This is to talk about the chance of having a child who carries CFTR gene changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, genetic counseling should be offered to couples undergoing ART to discuss the probability of having offspring that carry CFTR gene mutations."
+        }
+      ],
+      "name": "Genetic counseling",
+      "use": "To discuss risks of passing on genetic mutations",
+      "watch": "Offspring may carry CFTR mutations or have cystic fibrosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Using pre-implantation genetic diagnosis, sperm retrieval, intracytoplasmic sperm injection, and in vitro fertilization, men with CBAVD can have children who do not carry CFTR gene changes. This prevents the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "With the use of pre‑implantation genetic diagnosis, testicular or epididymal sperm aspiration, intracytoplasmic sperm injection and in vitro fertilization, patients affected by CBAVD are able to have children who do not carry CFTR gene mutations, thereby preventing disease."
+        }
+      ],
+      "name": "Pre-implantation genetic diagnosis (PGD)",
+      "use": "To select embryos without CFTR mutations",
+      "watch": "Requires IVF and embryo testing.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Almost 95% of men with cystic fibrosis (CF, a condition passed from parents to children in a recessive way) have CBAVD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nearly 95% of men with cystic fibrosis (CF, an autosomal recessive disorder) have CBAVD."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Men with CBAVD can have children using sperm retrieval surgery and assisted reproductive technology (ART).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, CBAVD patients can achieve fertility through sperm retrieval surgery and assisted reproductive technology (ART)."
+        }
+      ],
+      "title": "Fertility and family planning"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genes were tested, and what were the results?",
+        "Do I need a check-up for my lungs or kidneys?",
+        "What are the chances of my partner carrying a CFTR mutation?"
+      ]
+    },
+    {
+      "when": "Before fertility treatment",
+      "qs": [
+        "Which sperm retrieval method is best for me?",
+        "What are the risks of miscarriage with ICSI in CBAVD?",
+        "Should we consider pre-implantation genetic diagnosis?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How can we reduce the risk of our child having cystic fibrosis?",
+        "Are there any long-term health effects I should watch for?",
+        "Who can I talk to for ongoing genetic support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to understand exactly how SLC9A3 works with CFTR in different parts of the body. This could lead to new treatments for cystic fibrosis and CBAVD.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research can explore the definite mechanism of SLC9A3 and its role interacting with CFTR in different organ systems, which can contribute to novel treatment for the patients with cystic fibrosis and CBAVD."
+        }
+      ]
+    }
+  ]
+}

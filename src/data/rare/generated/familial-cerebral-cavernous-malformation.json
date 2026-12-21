@@ -1,0 +1,396 @@
+{
+  "orpha": "221061",
+  "slug": "familial-cerebral-cavernous-malformation",
+  "name": "Familial cerebral cavernous malformation",
+  "synonyms": [
+    "Familial brain cavernous angioma",
+    "Familial cerebral cavernoma",
+    "Hereditary brain cavernous angioma",
+    "Hereditary cerebral cavernoma",
+    "Hereditary cerebral cavernous malformation"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:221061",
+      "url": "https://www.orpha.net/en/disease/detail/221061",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Lanfranconi 2020: Propranolol for familial cerebral cavernous malformation (Treat_CCM): study protocol for a randomized controlled pilot trial",
+      "url": "https://doi.org/10.1186/s13063-020-4202-x",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Geraldo 2023: Natural history of familial cerebral cavernous malformation syndrome in children: a multicenter cohort study",
+      "url": "https://doi.org/10.1007/s00234-022-03056-y",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Schock 2026: Cognitive Function and Quality of Life in Familial Cerebral Cavernous Malformation: Associations With Lesion Burden and Gray Matter Volume",
+      "url": "https://doi.org/10.1002/brb3.72022",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Tsang 2025: Association of Quality of Life Domains and Clinical Symptoms in Patients With Familial Cerebral Cavernous Malformation",
+      "url": "https://doi.org/10.1161/jaha.124.035926",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial cerebral cavernous malformation is an inherited condition that causes clusters of leaky blood vessels in the brain and spinal cord. These can bleed, leading to seizures and nerve problems. It is passed from parent to child in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Cerebral cavernous malformations (CCMs) are vascular malformations characterized by clusters of enlarged leaky capillaries in the central nervous system. They may result in intracranial haemorrhage, epileptic seizure(s), or focal neurological deficits, and potentially lead to severe disability."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial cerebral cavernous malformation (FCCM) is a genetic disorder where clusters of enlarged, leaky blood vessels form in the central nervous system. It accounts for about one-fifth of all cerebral cavernous malformation cases. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cerebral cavernous malformations (CCMs) are vascular malformations characterized by clusters of enlarged leaky capillaries in the central nervous system. They may result in intracranial haemorrhage, epileptic seizure(s), or focal neurological deficits, and potentially lead to severe disability. Globally, CCMs represent the second most common intracranial vascular malformation in humans, and their familial form (FCCMs) accounts for one-fifth of cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The main risks are bleeding from these vessels, which can cause seizures and focal neurological deficits. In a study of 41 children, the 5-year annual risk of a symptomatic bleed was 5.0% per person-year. Children with a previous bleed, a CCM2 gene change, or a family history of the condition had a higher risk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They may result in intracranial haemorrhage, epileptic seizure(s), or focal neurological deficits, and potentially lead to severe disability."
+        },
+        {
+          "src": "S4",
+          "quote": "Forty-one children (53.7% males) were included, of whom 15 (36.3%) presenting with symptomatic hemorrhage. Seven symptomatic hemorrhages occurred during 140.5 person-years of follow-up, yielding a 5-year annual hemorrhage rate of 5.0% per person-year. The 1-, 2-, and 5-year cumulative risks of symptomatic hemorrhage were 7.3%, 14.6%, and 17.1%, respectively. The latter was higher in children with prior symptomatic hemorrhage (33.3%), CCM2 genotype (33.3%), and positive family history (20.7%)."
+        }
+      ]
+    },
+    {
+      "text": "In a study of children, brain imaging at diagnosis can help predict future bleeding. Having more lesions in the brainstem or the back of the brain (posterior fossa) on the first scan were independent predictors of a future symptomatic bleed. In a separate study, the condition can also affect thinking and memory, with more lesions linked to poorer memory performance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Number of brainstem (adjusted hazard ratio [HR] = 1.37, P = 0.005) and posterior fossa (adjusted HR = 1.64, P = 0.004) CCM at first brain MRI were significant independent predictors of prospective symptomatic hemorrhage."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with higher lesion burden exhibited significantly poorer verbal and figural memory performance (U = 27.500, z = -2.570, p = 0.010; U = 37.500, z = -1.992, p = 0.046), though no statistically significant differences were observed in attention or executive function."
+        }
+      ]
+    },
+    {
+      "text": "Currently, surgery to remove a specific lesion is the main treatment option. A pilot trial is testing whether the blood pressure medicine propranolol can help modify disease progression. Quality of life studies show that people with this condition often report more anxiety, pain, and physical difficulties than a reference population, especially if they have had a bleed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neurosurgical excision, and perhaps stereotactic radiosurgery, is the only available therapeutic option. Case reports suggest that propranolol might modify disease progression."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients with fCCM reported significantly worse anxiety (52.71 [95% CI, 51.23-54.20]), pain (52.50 [95% CI, 50.93-54.07]), and physical functioning (52.96 [95% CI, 51.40-54.52]), but better social participation (46.95 [95% CI, 45.35-48.54]) versus reference. Prior intracranial hemorrhage was associated with worse anxiety (+3.11 [95% CI, 0.10-6.12]), fatigue (+3.68 [95% CI, 0.61-6.76]), physical functioning (+3.79 [95% CI, 0.74-6.84]), and social participation (+4.42 [95% CI, 1.28-7.56])."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "Share of all cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Globally, CCMs represent the second most common intracranial vascular malformation in humans, and their familial form (FCCMs) accounts for one-fifth of cases."
+        }
+      ],
+      "value": "One-fifth"
+    },
+    {
+      "text": "Risk of a bleed in children",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Seven symptomatic hemorrhages occurred during 140.5 person-years of follow-up, yielding a 5-year annual hemorrhage rate of 5.0% per person-year."
+        }
+      ],
+      "value": "5.0% per year"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of several genes (such as CCM2, KRIT1, PDCD10, or PIK3CA) is passed from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PIK3CA, CCM2, KRIT1, PDCD10."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a genetic disorder in which clusters of enlarged, leaky capillaries form in the central nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cerebral cavernous malformations (CCMs) are vascular malformations characterized by clusters of enlarged leaky capillaries in the central nervous system."
+        },
+        {
+          "src": "S5",
+          "quote": "Familial cerebral cavernous malformation (FCCM) is a genetic disorder characterized by lesion multiplicity within the central nervous system."
+        }
+      ]
+    },
+    {
+      "text": "These vessels can cause bleeding in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They may result in intracranial haemorrhage, epileptic seizure(s), or focal neurological deficits, and potentially lead to severe disability."
+        }
+      ]
+    },
+    {
+      "text": "Seizures, cerebral hemorrhage, and headaches are very frequent features of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%). Cerebral hemorrhage: Very frequent (99-80%). Headache: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the risk of a symptomatic bleed is about 5% per year over a 5-year period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Seven symptomatic hemorrhages occurred during 140.5 person-years of follow-up, yielding a 5-year annual hemorrhage rate of 5.0% per person-year."
+        }
+      ],
+      "age": "Children",
+      "title": "Childhood risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "Clusters of leaky vessels can cause bleeding and seizures. More lesions in the brainstem or back of the brain increase the risk of bleeding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cerebral cavernous malformations (CCMs) are vascular malformations characterized by clusters of enlarged leaky capillaries in the central nervous system. They may result in intracranial haemorrhage, epileptic seizure(s), or focal neurological deficits, and potentially lead to severe disability."
+        },
+        {
+          "src": "S4",
+          "quote": "Number of brainstem (adjusted hazard ratio [HR] = 1.37, P = 0.005) and posterior fossa (adjusted HR = 1.64, P = 0.004) CCM at first brain MRI were significant independent predictors of prospective symptomatic hemorrhage."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Lesions can occasionally form in the spinal cord. Muscle weakness and tingling are frequent features of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spinal cord lesion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "Occasionally, small blood vessel clusters can form in the retina or the layer behind the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal cavernous angioma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Choroidal hemangioma: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Some people may have small blood vessel marks on their skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vascular skin abnormality: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can look for changes in genes like CCM2, KRIT1, PDCD10, or PIK3CA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PIK3CA, CCM2, KRIT1, PDCD10."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A pilot trial is testing whether propranolol can help modify disease progression in people with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Case reports suggest that propranolol might modify disease progression. Methods Treat_CCM is a prospective, randomized, open-label, blinded endpoint (PROBE), parallel-group trial involving six Italian clinical centres with central reading of brain magnetic resonance imaging (MRI) and adverse events. Patients with symptomatic FCCMs are randomized (2:1 ratio) either to propranolol (40-80 mg twice daily) in addition to standard care or to standard care alone (i.e. anti-epileptic drugs or headache treatments)."
+        }
+      ],
+      "name": "Propranolol",
+      "use": "To see if it can modify disease progression",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Medicines to control seizures or treat headaches are used as standard care to manage symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "standard care alone (i.e. anti-epileptic drugs or headache treatments)"
+        }
+      ],
+      "name": "Anti-epileptic drugs or headache treatments",
+      "use": "To manage seizures or headaches",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed from parent to child in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition often report more anxiety, pain, and physical difficulties than the general population. Having had a bleed or having headaches can make these problems worse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with fCCM reported significantly worse anxiety (52.71 [95% CI, 51.23-54.20]), pain (52.50 [95% CI, 50.93-54.07]), and physical functioning (52.96 [95% CI, 51.40-54.52]), but better social participation (46.95 [95% CI, 45.35-48.54]) versus reference. Prior intracranial hemorrhage was associated with worse anxiety (+3.11 [95% CI, 0.10-6.12]), fatigue (+3.68 [95% CI, 0.61-6.76]), physical functioning (+3.79 [95% CI, 0.74-6.84]), and social participation (+4.42 [95% CI, 1.28-7.56]). Headaches were associated with worse depression (+3.17 [95% CI, 0.18-6.17]), fatigue (+4.14 [95% CI, 0.70-7.59]), pain (+3.88 [95% CI, 0.40-7.37]), and sleep disturbance (+2.94 [95% CI, 0.03-5.85])."
+        }
+      ],
+      "title": "Mental health and daily life"
+    },
+    {
+      "text": "Having more lesions in the brain is linked to poorer memory. This can affect how well a person can learn or remember things.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with higher lesion burden exhibited significantly poorer verbal and figural memory performance (U = 27.500, z = -2.570, p = 0.010; U = 37.500, z = -1.992, p = 0.046), though no statistically significant differences were observed in attention or executive function."
+        }
+      ],
+      "title": "Thinking and memory"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the chance my child will have a bleed in the next few years?",
+        "Which parts of the brain are the lesions in, and does that change the risk?",
+        "Should we do genetic testing for my child and other family members?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Is surgery the right option for my child's specific lesion?",
+        "Are there any clinical trials for new medicines that my child could join?",
+        "How will we know if a medicine is working?"
+      ]
+    },
+    {
+      "when": "For day-to-day life",
+      "qs": [
+        "Are there any activities my child should avoid to lower the risk of a bleed?",
+        "How can we help my child if they have memory problems?",
+        "Who can we talk to for support with anxiety or stress?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if propranolol can safely and effectively modify disease progression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treat_CCM will evaluate the safety and efficacy of propranolol for CCMs following promising case reports in a randomized controlled trial."
+        }
+      ]
+    }
+  ]
+}

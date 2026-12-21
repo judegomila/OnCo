@@ -1,0 +1,710 @@
+{
+  "orpha": "2444",
+  "slug": "congenital-pulmonary-airway-malformation",
+  "name": "Congenital pulmonary airway malformation",
+  "synonyms": [
+    "CCAM",
+    "CPAM",
+    "Congenital cystic adenomatoid malformation of the lung",
+    "Congenital cystic adenomatous malformation of the lung",
+    "Congenital cystic disease of the lung"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2444",
+      "url": "https://www.orpha.net/en/disease/detail/2444",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kapralik 2016: Surgical versus conservative management of congenital pulmonary airway malformation in children: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2015.11.022",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lo 2008: Lack of consensus among Canadian pediatric surgeons regarding the management of congenital cystic adenomatoid malformation of the lung",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2007.12.016",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wesley 1986: Diagnosis and management of congenital cystic disease of the lung in children",
+      "url": "https://doi.org/10.1016/s0022-3468(86)80833-8",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Peranteau 2008: Prenatal course and postnatal management of peripheral bronchial atresia: association with congenital cystic adenomatoid malformation of the lung",
+      "url": "https://doi.org/10.1159/000151337",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Revillon 1993: Congenital cystic adenomatoid malformation of the lung: prenatal management and prognosis",
+      "url": "https://doi.org/10.1016/0022-3468(93)90504-e",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Chow 2007: Management and outcome of antenatally diagnosed congenital cystic adenomatoid malformation of the lung",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17277390/",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Wong 2018: Congenital pulmonary airway malformation: advances and controversies",
+      "url": "https://doi.org/10.1016/s2352-4642(18)30035-x",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Kane 2020: The Utility of the Congenital Pulmonary Airway Malformation-Volume Ratio in the Assessment of Fetal Echogenic Lung Lesions: A Systematic Review",
+      "url": "https://doi.org/10.1159/000502841",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "de 2021: Mucinous Adenocarcinoma With Intrapulmonary Metastasis Harboring KRAS and GNAS Mutations Arising in Congenital Pulmonary Airway Malformation",
+      "url": "https://doi.org/10.1093/ajcp/aqaa245",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Muntean 2022: Neonatal congenital pulmonary airway malformation associated with mucinous adenocarcinoma and KRAS mutations",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2021.12.018",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sullivan 2017: Optimal age for elective surgery of asymptomatic congenital pulmonary airway malformation: a meta-analysis",
+      "url": "https://doi.org/10.1007/s00383-017-4079-2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Bonnard 2020: Thoracoscopic Lobectomy for Congenital Pulmonary Airway Malformation: Where Are We in 2019?",
+      "url": "https://doi.org/10.1055/s-0040-1702221",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Ottomeyer 2023: Early resection of a rare congenital pulmonary airway malformation causing severe progressive respiratory distress in a preterm neonate: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12887-023-04049-3",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Lau 2017: Is congenital pulmonary airway malformation really a rare disease? Result of a prospective registry with universal antenatal screening program",
+      "url": "https://doi.org/10.1007/s00383-016-3991-1",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Narayanasamy 2019: Airway management of congenital pulmonary airway malformation resection in neonates and infants: A case cohort study",
+      "url": "https://doi.org/10.1111/pan.13648",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "An 2022: Prenatal ultrasound measurements of mild congenital pulmonary airway malformation and long-term prognosis: A retrospective cohort study",
+      "url": "https://doi.org/10.1002/ijgo.13778",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Gul 2005: Monochorionic triamniotic triplet pregnancy with a co-triplet fetus discordant for congenital cystic adenomatoid malformation of the lung",
+      "url": "https://doi.org/10.1186/1742-4755-2-2",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Miao 2026: Prenatal characteristics and prognosis of congenital pulmonary airway malformation: a retrospective multicenter cohort study",
+      "url": "https://doi.org/10.1038/s41598-025-34642-8",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Bakhuizen 2024: No Pathogenic DICER1 Gene Variants in a Cohort Study of 28 Children With Congenital Pulmonary Airway Malformation",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2023.10.031",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT05701514: The COllaborative Neonatal Network for the First CPAM Trial",
+      "url": "https://clinicaltrials.gov/study/NCT05701514",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Congenital pulmonary airway malformation is a group of congenital lung malformations that are often detected prenatally. It is a heterogeneous condition, and most cases are found using maternal ultrasound screening.",
+    "evidence": [
+      {
+        "src": "S17",
+        "quote": "Congenital pulmonary airway malformations (CPAMs) are a heterogenous collection of congenital lung malformations, often diagnosed prenatally."
+      },
+      {
+        "src": "S13",
+        "quote": "Congenital pulmonary airway malformation (CPAM) has an estimated prevalence in Europe of 1.06/10,000 live births with most being detected using maternal ultrasound screening."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital pulmonary airway malformation (CPAM) is a group of congenital lung malformations that are often detected prenatally. The condition is heterogeneous. In one prospective registry, the estimated incidence rose from about 1 in 27,400 live births in the earlier period to about 1 in 7,200 live births in the later period.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Congenital pulmonary airway malformations (CPAMs) are a heterogenous collection of congenital lung malformations, often diagnosed prenatally."
+        },
+        {
+          "src": "S18",
+          "quote": "The incidence rate during the past and recent period was estimated as ~1 in 27,400 and ~1 in 7200 live births, respectively (p = 0.024)."
+        }
+      ]
+    },
+    {
+      "text": "Removing a CPAM (congenital pulmonary airway malformation) that causes no symptoms is a safe choice. This planned surgery prevents the risk of symptoms developing, which may result in a more complicated surgery and recovery. However, Canadian paediatric surgeons do not agree on how to handle a CCAM (congenital cystic adenomatoid malformation) that is quiet at birth. 67% of these surgeons advised removing the lesion. Also, 80% of babies who started without surgery eventually needed it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Elective resection of asymptomatic CPAM lesions is safe and prevents the risk of symptom development, which may result in a more complicated surgery and recovery."
+        },
+        {
+          "src": "S5",
+          "quote": "Sixty-seven percent of responders recommend resection of persistent but asymptomatic CCAM; there was neither consensus with regard to age at which resection is performed (2-18 months) nor technical considerations at resection (61% open, 83% lobectomy). Among the responders who do not recommend resection, the frequency of follow-up was variable (every 3 months to every year), as were the imaging modality used and the length of follow-up (3 years to indefinitely); 80% of neonates in whom nonoperative management was recommended initially ultimately underwent resection."
+        }
+      ]
+    },
+    {
+      "text": "Finding the condition before birth lets doctors watch it in the womb and after the baby is born. In one review of 32 cases found before birth, 13 babies showed the cyst getting smaller as pregnancy went on. However, this shrinking seen on ultrasound may not mean the problem is truly gone. A CT scan of the chest should be considered for all newborns with a CCAM (congenital cystic adenomatoid malformation) found before birth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Thirty-two cases of congenital cystic adenomatoid malformation of the lung diagnosed antenatally are reported. Antenatal diagnosis has made it possible to document the progress of the condition in utero and the postnatal prognosis. It has been possible to advise on termination and intrauterine intervention, to counsel the parents, and to plan arrangements for delivery and postnatal care among obstetricians, neonatologists, and pediatric surgeons. According to Stocker's classification there were 12 cases of type I, 15 of type II, and 5 of type III. Five pregnancies were terminated. Antenatal drainage of a cyst was performed in four patients with two survivors. Thirteen babies showed relative regression of the cyst as pregnancy progressed."
+        },
+        {
+          "src": "S9",
+          "quote": "In-utero regression of congenital cystic adenomatoid malformation on antenatal ultrasound may not represent genuine resolution. Computed tomographic thorax should be considered in all newborns with antenatally diagnosed congenital cystic adenomatoid malformation, and if confirmed early operation before first hospital discharge is recommended."
+        }
+      ]
+    },
+    {
+      "text": "Turning into cancer is a possible risk, but we do not know how common it is. A single centre looked back at 210 infants and children who had surgery to remove a CPAM (congenital pulmonary airway malformation). Three of these infants had surgery for breathing trouble. Tests later showed they had Stocker type 1 CPAM with clear signs of mucinous adenocarcinoma. Genetic tests found somatic KRAS mutations in all three cases. No extra treatment was needed. All three are now free of the disease and have no symptoms at their latest check-up.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malignant transformation is a possible complication though its prevalence is unknown and previous reports have usually been in older children."
+        },
+        {
+          "src": "S13",
+          "quote": "210 infants and children underwent resectional surgery for CPAM during the period 1994-2020, with 43(20.5%) undergoing surgery during the neonatal period. Of these, 3 infants, all males, had undergone surgical resection for respiratory distress (at 3, 4 and 8 days of life) with subsequent histological confirmation as Stocker type 1 CPAM with clear foci of mucinous adenocarcinoma. Subsequent genetic analysis showed somatic KRAS (Kirsten Rat Sarcoma Viral Oncogene) mutations in all three cases. No adjuvant treatment was required, and all are asymptomatic and disease-free at most recent follow-up (8 months, 2 and 6 years)"
+        }
+      ]
+    },
+    {
+      "text": "A team of different specialists must follow these patients. This is because about 10 to 15% will develop a long-term lung disease and asthma. If the team chooses not to operate, a CT scan should be used to watch how the CPAM (congenital pulmonary airway malformation) changes. Surgeons should use minimally invasive methods whenever they can. The benefits of lung function tests are not clearly defined, but this approach allows for a fast recovery after surgery.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A multidisciplinary team is required to follow these patients since approximately 10 to 15% will develop a chronic lung disease and asthma. In the case of conservative management, computed tomography scan should be perform to monitor the evolution of the CPAM. Minimally invasive surgery should be used whenever possible, although the advantages of pulmonary function tests are not clearly defined, allowing a postoperative fast-track management."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Estimated incidence in a prospective registry with universal antenatal screening",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The incidence rate during the past and recent period was estimated as ~1 in 27,400 and ~1 in 7200 live births, respectively (p = 0.024)."
+        }
+      ],
+      "value": "~1 in 7,200 live births"
+    },
+    {
+      "text": "Proportion of patients who develop chronic lung disease and asthma",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A multidisciplinary team is required to follow these patients since approximately 10 to 15% will develop a chronic lung disease and asthma."
+        }
+      ],
+      "value": "10-15%"
+    },
+    {
+      "text": "Proportion of neonates in whom nonoperative management was recommended initially who ultimately underwent resection",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "80% of neonates in whom nonoperative management was recommended initially ultimately underwent resection."
+        }
+      ],
+      "value": "80%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Congenital pulmonary airway malformations are a heterogeneous collection of congenital lung malformations.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Congenital pulmonary airway malformations (CPAMs) are a heterogenous collection of congenital lung malformations, often diagnosed prenatally."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often diagnosed prenatally using maternal ultrasound screening.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Congenital pulmonary airway malformation (CPAM) has an estimated prevalence in Europe of 1.06/10,000 live births with most being detected using maternal ultrasound screening."
+        }
+      ]
+    },
+    {
+      "text": "Some babies are well at birth, but some develop respiratory distress or recurrent pulmonary infections.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All except two asymptomatic patients presented with either progressive respiratory distress or recurrent pulmonary infections, and had cystic changes noted on chest roentgenograms."
+        }
+      ]
+    },
+    {
+      "text": "In-utero regression of the cyst may occur, but this may not represent genuine resolution.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In-utero regression of congenital cystic adenomatoid malformation on antenatal ultrasound may not represent genuine resolution."
+        }
+      ]
+    },
+    {
+      "text": "Malignant transformation is a possible complication, with somatic KRAS (Kirsten Rat Sarcoma Viral Oncogene) mutations found in cases of mucinous adenocarcinoma arising in CPAM (congenital pulmonary airway malformation).",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Subsequent genetic analysis showed somatic KRAS (Kirsten Rat Sarcoma Viral Oncogene) mutations in all three cases."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition is often diagnosed prenatally using maternal ultrasound screening. Some cases show relative regression of the cyst as pregnancy progresses.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Congenital pulmonary airway malformation (CPAM) has an estimated prevalence in Europe of 1.06/10,000 live births with most being detected using maternal ultrasound screening."
+        },
+        {
+          "src": "S8",
+          "quote": "Thirteen babies showed relative regression of the cyst as pregnancy progressed."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal detection and possible regression"
+    },
+    {
+      "text": "Neonatal: Some babies develop respiratory distress in the neonatal period. In one study, only eight of 20 babies born alive had symptoms in the neonatal period. Two developed serious infective complications in infancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Postnatal outcome: only eight of 20 babies born alive had symptoms in neonatal period. Two developed serious infective complications in infancy, one with documented in-utero regression."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Respiratory symptoms and infections"
+    },
+    {
+      "text": "Infancy: Elective surgery may be performed around 4 months of age. In one review, 15 babies had elective surgery around 4 months.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Treatment consisted of observation in 4, embolization in 2, operation as an emergency in 3, and electively around 4 months in 15."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Elective surgery"
+    },
+    {
+      "text": "Childhood: About 10 to 15% of children will develop a long-term lung disease and asthma. Turning into cancer is a possible risk, though past reports have usually been in older children.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A multidisciplinary team is required to follow these patients since approximately 10 to 15% will develop a chronic lung disease and asthma."
+        },
+        {
+          "src": "S13",
+          "quote": "Malignant transformation is a possible complication though its prevalence is unknown and previous reports have usually been in older children."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Chronic lung disease and malignancy risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "Congenital pulmonary airway malformations are a heterogeneous collection of congenital lung malformations. The condition can cause respiratory distress, recurrent pulmonary infections, and pneumothorax.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Congenital pulmonary airway malformations (CPAMs) are a heterogenous collection of congenital lung malformations, often diagnosed prenatally."
+        },
+        {
+          "src": "S6",
+          "quote": "All except two asymptomatic patients presented with either progressive respiratory distress or recurrent pulmonary infections, and had cystic changes noted on chest roentgenograms."
+        },
+        {
+          "src": "S23",
+          "quote": "The newborn with CCAM developed a pneumothorax on the right side, recovered after treatment, and was discharged after one month."
+        }
+      ],
+      "part": "Lung",
+      "name": "Lung"
+    },
+    {
+      "text": "Abnormality of the pleura is an occasional finding, occurring in 29-5% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the pleura: Occasional (29-5%)."
+        }
+      ],
+      "part": "Pleura",
+      "name": "Pleura"
+    }
+  ],
+  "checks": [
+    {
+      "text": "If the CPAM (congenital pulmonary airway malformation) is managed conservatively, a computed tomography scan should be performed to monitor its evolution.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In the case of conservative management, computed tomography scan should be perform to monitor the evolution of the CPAM."
+        }
+      ],
+      "organ": "Lung",
+      "test": "Computed tomography scan",
+      "who": "Patients with conservative management",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "A CT scan of the chest should be considered for all newborns with a congenital cystic adenomatoid malformation found before birth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Computed tomographic thorax should be considered in all newborns with antenatally diagnosed congenital cystic adenomatoid malformation, and if confirmed early operation before first hospital discharge is recommended."
+        }
+      ],
+      "organ": "Lung",
+      "test": "Computed tomographic thorax",
+      "who": "Newborns with antenatally diagnosed CCAM",
+      "start": "Newborn",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often found before birth using ultrasound scans of the mother. Better screening methods have shown that congenital pulmonary airway malformation is more common than we used to think.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Congenital pulmonary airway malformation (CPAM) has an estimated prevalence in Europe of 1.06/10,000 live births with most being detected using maternal ultrasound screening."
+        },
+        {
+          "src": "S10",
+          "quote": "Advances in antenatal screening have provided evidence that the prevalence of congenital pulmonary airway malformation is higher than previously thought."
+        }
+      ]
+    },
+    {
+      "text": "After birth, doctors checked the size of the cystic malformation. They used chest x-rays and CT scans in 25 cases. They used angiography in 6 cases. In one study, CT scans of the chest found lung tissue problems in six of seven cases. These cases had normal or unclear chest x-ray results.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "After delivery the extent of the cystic malformation was assessed by chest x-rays and computed tomography scanning in 25 and angiography in 6."
+        },
+        {
+          "src": "S9",
+          "quote": "Pulmonary parenchymal abnormalities were detected on computed tomography of the thorax in six of seven cases with normal or non-specific chest radiograph findings."
+        }
+      ]
+    },
+    {
+      "text": "It can be hard to tell CPAMs (congenital pulmonary airway malformations) apart from pleuropulmonary blastoma (PPB). In one group study, no harmful mutations or copy number changes in the DICER1 gene were found in the DNA from CPAM tissue. This suggests the original CPAM diagnoses were correct.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Distinguishing congenital pulmonary airway malformations (CPAMs) from pleuropulmonary blastoma (PPB) can be challenging."
+        },
+        {
+          "src": "S25",
+          "quote": "No pathogenic mutations and no copy number variations of the DICER1 gene were found in the DNA extracted from CPAM tissue (0/28). Conclusions Our findings suggest that the initial CPAM diagnoses were correct."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pulmonary sequestration, congenital adenomatoid malformation, congenital lobar overinflation, and bronchogenic cysts are four birth defects. They may show up as abnormal cystic areas in the chest cavity in early life. They share similar clinical and embryologic features. They are often hard to diagnose, and all need surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pulmonary sequestration, congenital adenomatoid malformation (CAM), congenital lobar overinflation (CLO), and bronchogenic cysts are four congenital lesions that may present as abnormal cystic areas within the pleural cavity in early life. They share similar clinical and embryologic characteristics, are frequently difficult to diagnose, and all require surgical treatment."
+        }
+      ],
+      "name": "Pulmonary sequestration, congenital lobar overinflation, bronchogenic cysts"
+    },
+    {
+      "text": "Peripheral bronchial atresia is a newly found fetal lung problem. It is often quiet and managed without surgery. However, recent studies suggest it plays a part in the cause of microcystic maldevelopment in congenital cystic adenomatoid malformations. These conditions need removal to lower the risk of infection, pneumothorax, and malignant degeneration.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Peripheral bronchial atresia (PBA), a newly identified fetal lung lesion, is often asymptomatic and managed nonoperatively. However, recent studies suggest that bronchial atresia plays a role in the etiology of microcystic maldevelopment present in congenital cystic adenomatoid malformations (CCAM) which require resection to decrease the risk of infection, pneumothorax and malignant degeneration."
+        }
+      ],
+      "name": "Peripheral bronchial atresia"
+    },
+    {
+      "text": "It can be hard to tell congenital pulmonary airway malformations apart from pleuropulmonary blastoma. Patients previously diagnosed with congenital pulmonary airway malformation may have been misdiagnosed, and we may have missed pleuropulmonary blastomas linked to DICER1, a diagnosis with important clinical implications for patients and their families.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Distinguishing congenital pulmonary airway malformations (CPAMs) from pleuropulmonary blastoma (PPB) can be challenging. Previously diagnosed patients with CPAM may have been misdiagnosed and we may have missed DICER1-associated PPBs, a diagnosis with important clinical implications for patients and their families."
+        }
+      ],
+      "name": "Pleuropulmonary blastoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove a congenital pulmonary airway malformation before symptoms appear is safe and prevents the risk of symptoms developing, which may lead to a more complicated surgery and recovery. In one systematic review, 70 patients had surgery before symptoms developed, and seven had postoperative complications (10.0%). 63 developed symptoms while being watched and then had surgery, with 20 complications (31.8%).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Elective resection of asymptomatic CPAM lesions is safe and prevents the risk of symptom development, which may result in a more complicated surgery and recovery."
+        },
+        {
+          "src": "S2",
+          "quote": "Out of 168 patients, 70 underwent surgery before symptoms developed with seven experiencing postoperative complications (10.0%); 63 developed symptoms while being managed expectantly and subsequently underwent surgery with 20 complications (31.8%)."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "Treatment of CPAM",
+      "watch": "Postoperative complications",
+      "standing": "In use"
+    },
+    {
+      "text": "Keyhole surgery for congenital pulmonary airway malformation is still debated and is used by about 50% of surgeons in Europe. Minimally invasive surgery should be used whenever possible, although the benefits of lung function tests are not clearly defined, allowing a fast-track recovery after surgery.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Thoracoscopic surgery for congenital pulmonary airway malformation (CPAM) is still a matter of debate and used by approximately 50% of the surgeons in Europe."
+        },
+        {
+          "src": "S15",
+          "quote": "Minimally invasive surgery should be used whenever possible, although the advantages of pulmonary function tests are not clearly defined, allowing a postoperative fast-track management."
+        }
+      ],
+      "name": "Thoracoscopic surgery",
+      "use": "Minimally invasive surgical approach for CPAM",
+      "watch": "Still a matter of debate",
+      "standing": "In use"
+    },
+    {
+      "text": "Watching and waiting is a reasonable option in cases with no symptoms, but surgery might be needed in some. Babies with a CVR below 1.0 still need to be closely watched after birth. Watching and waiting is safe and possible for babies with no symptoms, but if breathing symptoms start, active consideration of surgery is needed.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Patients with CVR <1.0 still need to be closely observed after birth. Conservative management is a reasonable option in asymptomatic cases, but surgery might be necessary in some."
+        },
+        {
+          "src": "S24",
+          "quote": "Conservative observation is safe and feasible for asymptomatic infants, whereas the onset of respiratory symptoms warrants active consideration of surgical intervention."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Management of asymptomatic CPAM",
+      "watch": "Close observation required; surgery might be necessary",
+      "standing": "In use"
+    },
+    {
+      "text": "A clinical trial is recruiting to compare watching and waiting to planned surgery in children with congenital pulmonary airway malformation who have no symptoms. Children in the surgery group will have the malformation removed between 6 and 9 months of age. Children in the control group will be watched. The follow-up plan will be the same for both groups and last for 5 years.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The goal of this clinical trial is to compare conservative wait-and-see management to elective surgical intervention, in asymptomatic Congenital Pulmonary Airway Malformation (CPAM) children. Children assigned to the intervention group will undergo surgical resection of the CPAM between 6 and 9 months of age. Children assigned to the control group will be monitored conservatively. The follow-up scheme will be uniform for both treatment groups and last for 5 years."
+        }
+      ],
+      "name": "Clinical trial: Elective surgical resection vs conservative management",
+      "use": "Comparison of management strategies for asymptomatic CPAM",
+      "watch": "Recruiting; results not yet available",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for congenital pulmonary airway malformation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Turning into cancer is a possible complication, though how common it is is unknown. This highlights the importance of discussing the risk of cancer in prenatal and postnatal counselling.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malignant transformation is a possible complication though its prevalence is unknown and previous reports have usually been in older children."
+        },
+        {
+          "src": "S13",
+          "quote": "This underlines the importance of discussing the risk of malignancy in prenatal and postnatal counselling."
+        }
+      ],
+      "q": "What is the risk of malignancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of different specialists is needed to follow these patients because about 10 to 15% will develop a chronic lung disease and asthma. If watching and waiting is chosen, a CT scan should be done to monitor how the congenital pulmonary airway malformation changes.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A multidisciplinary team is required to follow these patients since approximately 10 to 15% will develop a chronic lung disease and asthma. In the case of conservative management, computed tomography scan should be perform to monitor the evolution of the CPAM."
+        }
+      ],
+      "title": "Long-term follow-up"
+    },
+    {
+      "text": "A good outcome was recorded at an average follow-up of 22 months (range, 2 months-7 years) in one study of 23 babies with congenital cystic adenomatoid malformation diagnosed before birth. Fifteen babies had surgery to remove the malformation, one of whom died because of severe pre-existing underdeveloped lungs, and nine had minor postoperative complications.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Twenty-four of 33 cases were referred to Queen Mary Hospital for postnatal management and for whom comprehensive records were available for analysis in 23. Interventions Postnatal interventions in their babies included investigational imaging for congenital cystic adenomatoid malformation and surgery. Main outcome measures Antenatal and postnatal outcome, as well as pathology of the excised lesions. Results Antenatal outcome: termination of pregnancy in two cases and spontaneous abortion in one; in-utero regression was documented in nine cases and in one hydropic change was apparent. Postnatal outcome: only eight of 20 babies born alive had symptoms in neonatal period. Two developed serious infective complications in infancy, one with documented in-utero regression. Pulmonary parenchymal abnormalities were detected on computed tomography of the thorax in six of seven cases with normal or non-specific chest radiograph findings. Among nine cases with in-utero regression, congenital cystic adenomatoid malformation was confirmed by operative histology in five and abnormal computed tomography findings in three. Fifteen babies underwent surgical excision, one of whom died because of severe pre-existing pulmonary hypoplasia and nine endured minor postoperative complications. A favourable outcome was documented at a mean follow-up of 22 months (range, 2 months-7 years)."
+        }
+      ],
+      "title": "Post-surgical outcomes"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should asymptomatic CPAM be resected or managed conservatively?",
+      "a": {
+        "text": "Planned removal of a CPAM (congenital pulmonary airway malformation) that is not causing symptoms is safe. It can stop symptoms from appearing later. If symptoms do appear, the operation and recovery may be harder.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Elective resection of asymptomatic CPAM lesions is safe and prevents the risk of symptom development, which may result in a more complicated surgery and recovery."
+          }
+        ]
+      },
+      "b": {
+        "text": "For babies with no symptoms, it is safe and possible to just watch and wait. If breathing problems start, doctors should actively think about surgery.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "Conservative observation is safe and feasible for asymptomatic infants, whereas the onset of respiratory symptoms warrants active consideration of surgical intervention."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the optimal age for elective surgery of asymptomatic CPAM?",
+      "a": {
+        "text": "There was no agreement on the age for surgery (2 to 18 months) or on the surgical method (61% open surgery, 83% removal of a lung lobe).",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "there was neither consensus with regard to age at which resection is performed (2-18 months) nor technical considerations at resection (61% open, 83% lobectomy)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A meta-analysis found no statistically significant difference in complications between babies operated on at 3 months and 6 months. Surgery seems safe at all ages, with no deaths and similar complication rates. The evidence was not strong enough to recommend a best age for planned removal.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Meta-analysis results indicate no statistically significant differences for complications within the 3-month and 6-month age comparison groups [odds ratio (OR) 4.20, 95% confidence interval (CI) 0.78-22.77, I 2 = 0%; OR 2.39, 95% CI 0.63-9.11, I 2 = 0%, respectively]. Older patients were significantly favoured for 3-month and 6-month age comparison groups for length of hospital stay [mean difference (MD) 4.13, 95% CI 2.31-5.96, I 2 = 0%; MD 3.38, 95% CI 0.44-6.31, I 2 = 0%, respectively]. Borderline statistical significance was observed for chest tube duration in patients ≥6 months of age (MD 1.06, 95% CI 0.02-2.09, I 2 = 0%). No mortalities were recorded. Surgical treatment appears to be safe at all ages, with no mortalities and similar rates of complications between age groups. The included evidence was not sufficient to make a conclusive recommendation on optimal age for elective resection."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of CPAM does my child have, and what does that mean for their outlook?",
+        "What are the signs of respiratory distress or infection that we should watch for at home?",
+        "How often will my child need imaging scans, and what are the risks of radiation exposure?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the benefits and risks of surgery compared to watchful waiting for my child's specific case?",
+        "What is the expected recovery time, and what complications should we be aware of?",
+        "Will my child need any special follow-up after surgery, and how long will that last?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What is the risk of my child developing chronic lung disease or asthma in the future?",
+        "How is the risk of malignancy monitored, and what symptoms should prompt us to seek immediate care?",
+        "What support is available for my child's physical activity, school, and emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The true incidence of congenital pulmonary airway malformation is yet to be determined. Only a larger scale study can reveal its true incidence.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Owing to limited published studies, the true incidence is yet to be determined."
+        },
+        {
+          "src": "S18",
+          "quote": "Here, we presented our best estimated incidence rate of CPAM, yet only a larger scale study can reveal its true incidence."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how common turning into cancer is. We also do not know the underlying driver mutations, aside from KRAS gain-of-function mutations, in this setting. The long-term outcomes for these patients are also unknown.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malignant transformation is a possible complication though its prevalence is unknown and previous reports have usually been in older children."
+        },
+        {
+          "src": "S12",
+          "quote": "Underlying driver mutations in addition to KRAS gain-of-function mutations in this setting and the long-term outcomes of these patients are unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether breathing through one lung is needed during keyhole surgery to remove a lung lobe, and if so, what is the best technique to achieve it.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "It is not clear whether one-lung ventialtion is indicated during thoracoscopic lobectomy and if so, what is the best technique achieve it."
+        }
+      ]
+    },
+    {
+      "text": "No clear international agreement has developed on the best CVR thresholds for predicting fetal and neonatal outcomes. Further large-scale studies are required to determine the true usefulness of this well-established index.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Since then, no clear international consensus has evolved as to the optimal CVR thresholds for the prediction of fetal/neonatal outcomes."
+        },
+        {
+          "src": "S11",
+          "quote": "Further large-scale studies are required to determine the true utility of this well-established index."
+        }
+      ]
+    }
+  ]
+}

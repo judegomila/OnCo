@@ -30,7 +30,11 @@ const SIGNED = signoff as Record<string, Signoff>;
 
 const src = (c: Claim) => c.evidence[0].src;
 
-export type GeneratedPage = { slug: string; hub: string; generated: string; signed?: Signoff; dossier: Dossier; schedule?: Schedule };
+export type GeneratedPage = { slug: string; hub: string; generated: string; signed?: Signoff; dossier: Dossier; schedule?: Schedule;
+  /** True when the claims were checked by the open model on OnCo's own computer, not by Claude (owner, 21 December 2026). */
+  openModel?: boolean };
+/** The checking model is the last name in `model`: "qwen3.8-27b (draft), qwen3.8-27b (check)", or "claude-opus-5-5". */
+export const openModelChecked = (model: string) => !/claude/i.test(model.split(",").pop() ?? model);
 
 export function page(g: Generated): GeneratedPage {
   const signed = SIGNED[g.slug];
@@ -57,7 +61,7 @@ export function page(g: Generated): GeneratedPage {
   const schedule: Schedule | undefined = g.checks.length
     ? { subject: g.slug, note: "From published recommendations. A specialist may advise more or fewer.", checks: g.checks.map((c) => ({ organ: c.organ, test: c.test, who: c.who, start: c.start, repeat: c.repeat, src: src(c) })), sources: Object.fromEntries(g.checks.map((c) => [src(c), g.sources[src(c)]])) }
     : undefined;
-  return { slug: g.slug, hub: g.hub ?? g.slug, generated: g.generated, signed, dossier, schedule };
+  return { slug: g.slug, hub: g.hub ?? g.slug, generated: g.generated, signed, dossier, schedule, ...(openModelChecked(g.model) ? { openModel: true } : {}) };
 }
 
 export const generatedPages: GeneratedPage[] = GENERATED.map(page);

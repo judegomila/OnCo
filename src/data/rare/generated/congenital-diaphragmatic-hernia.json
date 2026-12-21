@@ -1,0 +1,428 @@
+{
+  "orpha": "2140",
+  "slug": "congenital-diaphragmatic-hernia",
+  "name": "Congenital diaphragmatic hernia",
+  "synonyms": [
+    "CDH"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2140",
+      "url": "https://www.orpha.net/en/disease/detail/2140",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Snoek 2016: Standardized Postnatal Management of Infants with Congenital Diaphragmatic Hernia in Europe: The CDH EURO Consortium Consensus - 2015 Update",
+      "url": "https://doi.org/10.1159/000444210",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Clark 1998: Current surgical management of congenital diaphragmatic hernia: a report from the Congenital Diaphragmatic Hernia Study Group",
+      "url": "https://doi.org/10.1016/s0022-3468(98)90522-x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wynn 2013: Outcomes of congenital diaphragmatic hernia in the modern era of management",
+      "url": "https://doi.org/10.1016/j.jpeds.2012.12.036",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ruano 2012: A randomized controlled trial of fetal endoscopic tracheal occlusion versus postnatal management of severe isolated congenital diaphragmatic hernia",
+      "url": "https://doi.org/10.1002/uog.10142",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Deprest 2014: Prenatal management of the fetus with isolated congenital diaphragmatic hernia in the era of the TOTAL trial",
+      "url": "https://doi.org/10.1016/j.siny.2014.09.006",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Zani 2022: Congenital diaphragmatic hernia",
+      "url": "https://doi.org/10.1038/s41572-022-00362-w",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Chandrasekharan 2017: Congenital Diaphragmatic hernia - a review",
+      "url": "https://doi.org/10.1186/s40748-017-0045-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cordier 2020: Prenatal diagnosis, imaging, and prognosis in Congenital Diaphragmatic Hernia",
+      "url": "https://doi.org/10.1053/j.semperi.2019.07.002",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Chatterjee 2020: Update on Congenital Diaphragmatic Hernia",
+      "url": "https://doi.org/10.1213/ane.0000000000004324",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Harrison 2003: A randomized trial of fetal endoscopic tracheal occlusion for severe fetal congenital diaphragmatic hernia",
+      "url": "https://doi.org/10.1056/nejmoa035005",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT05666986: Engagement in Physical Activities and Sports in Adolescents With Diaphragmatic Hernia",
+      "url": "https://clinicaltrials.gov/study/NCT05666986",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Congenital diaphragmatic hernia is a birth defect where a gap in the diaphragm lets abdominal organs move into the chest, squeezing the lungs. This can cause breathing problems and high blood pressure in the lungs after birth.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Congenital diaphragmatic hernia (CDH) is a rare birth defect characterized by incomplete closure of the diaphragm and herniation of fetal abdominal organs into the chest that results in pulmonary hypoplasia, postnatal pulmonary hypertension owing to vascular remodelling and cardiac dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital diaphragmatic hernia (CDH) is a rare birth defect where the diaphragm does not form correctly. Stomach organs move up into the chest. This causes the lungs to grow too small and the blood pressure in the lung arteries to stay high.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Congenital diaphragmatic hernia (CDH) is a rare developmental defect of the diaphragm, characterized by herniation of abdominal contents into the chest that results in varying degrees of pulmonary hypoplasia and pulmonary hypertension (PH)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically diagnosed prenatally via ultrasound, which also helps in risk stratification. Fetal MRI and echocardiography are used alongside ultrasound.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "CDH is typically diagnosed with antenatal ultrasonography, which also aids in risk stratification, alongside fetal MRI and echocardiography."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal management focuses on cardiopulmonary stabilization, gentle ventilation, and treatment of pulmonary hypertension. In severe cases, extracorporeal membrane oxygenation (ECMO) may be required. Management is followed by surgery.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Postnatal management focuses on cardiopulmonary stabilization and, in severe cases, can involve extracorporeal life support."
+        },
+        {
+          "src": "S10",
+          "quote": "The main focus of management includes gentle ventilation, hemodynamic monitoring and treatment of pulmonary hypertension followed by surgery."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 births"
+    },
+    {
+      "text": "Prenatal Detection",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Antenatal ultrasound screening identifies more than 60% of Congenital Diaphragmatic Hernia (CDH) cases"
+        }
+      ],
+      "value": "Over 60%"
+    },
+    {
+      "text": "Side of Defect",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The defect was left-sided in 78%, right-sided in 21%, and bilateral in 1%."
+        }
+      ],
+      "value": "78% left-sided"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The diaphragm fails to close completely during fetal development.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Congenital diaphragmatic hernia (CDH) is a rare birth defect characterized by incomplete closure of the diaphragm"
+        }
+      ]
+    },
+    {
+      "text": "Abdominal organs herniate through the defect into the chest cavity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "and herniation of fetal abdominal organs into the chest"
+        }
+      ]
+    },
+    {
+      "text": "The hole lets stomach organs move into the chest. These organs take up space that the growing lungs need.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The defect allows viscera to herniate through the defect into the chest, competing for space with the developing lungs."
+        }
+      ]
+    },
+    {
+      "text": "When the baby is born, the small lungs cause breathing problems. The blood pressure in the lung arteries also stays high.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "At birth, pulmonary hypoplasia leads to respiratory insufficiency and persistent pulmonary hypertension"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The age of onset for congenital diaphragmatic hernia is neonatal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Infancy and childhood: Survivors may experience long-term issues such as pulmonary dysfunction, gastroesophageal reflux, musculoskeletal deformities, and neurodevelopmental impairment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Survivors often have long-term, multisystem morbidities, including pulmonary dysfunction, gastroesophageal reflux, musculoskeletal deformities and neurodevelopmental impairment."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Long-term"
+    }
+  ],
+  "body": [
+    {
+      "text": "Abnormal cardiovascular system morphology is a frequent sign in congenital diaphragmatic hernia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The primary defect is a gap or absence in the diaphragm, which may range from a small aperture to complete absence.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The defect may range from a small aperture in the posterior muscle rim to complete absence of diaphragm."
+        }
+      ],
+      "part": "Diaphragm",
+      "name": "Diaphragm"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart scans were done when the babies were 1 month and 3 months old. Two heart specialists checked the results separately at a central review team.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Echocardiograms were performed at 1 month and 3 months of age and analyzed at a central core by 2 cardiologists independently."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "Infants with CDH",
+      "start": "1 month",
+      "repeat": "At 1 month and 3 months of age"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis is typically made via ultrasound, which identifies more than 60% of cases. Fetal MRI and echocardiography are used alongside ultrasound for risk stratification.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Antenatal ultrasound screening identifies more than 60% of Congenital Diaphragmatic Hernia (CDH) cases and provides the opportunity for in utero referral to a tertiary care center for expert assessment and perinatal management."
+        },
+        {
+          "src": "S9",
+          "quote": "CDH is typically diagnosed with antenatal ultrasonography, which also aids in risk stratification, alongside fetal MRI and echocardiography."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Congenital diaphragmatic hernia (CDH) is a condition where a hole in the diaphragm lets stomach organs move into the chest. This stops the lungs from developing normally.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital Diaphragmatic hernia (CDH) is a condition characterized by a defect in the diaphragm leading to protrusion of abdominal contents into the thoracic cavity interfering with normal development of the lungs."
+        }
+      ],
+      "name": "Other causes of neonatal respiratory distress"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Inhaled nitric oxide is often used to treat high blood pressure in the lungs in CDH. It is not approved by the US Food and Drug Administration for this specific use.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although inhaled nitric oxide is not approved by FDA for the treatment of PPHN induced by CDH, it is commonly used."
+        }
+      ],
+      "name": "Inhaled nitric oxide",
+      "use": "Treatment of pulmonary hypertension",
+      "watch": "Not FDA-approved for CDH-induced PPHN.",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors used a cut below the ribs in 91% of patients. They used a tube to drain fluid from the chest in 76%.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A subcostal approach was used in 91% of patients, with pleural drainage used in 76%."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "Correction of the diaphragmatic defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Extracorporeal membrane oxygenation is a form of support that can be used in severe cases when other treatments do not work. It is typically considered after conventional medical management has failed, for infants at least 34 weeks' gestation or weighing more than 2 kg, with no major lethal anomalies.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Extracorporeal membrane oxygenation (ECMO) is typically considered after failure of conventional medical management for infants ≥ 34 weeks' gestation or with weight >2 kg with CDH and no associated major lethal anomalies."
+        },
+        {
+          "src": "S9",
+          "quote": "Postnatal management focuses on cardiopulmonary stabilization and, in severe cases, can involve extracorporeal life support."
+        }
+      ],
+      "name": "Extracorporeal membrane oxygenation",
+      "use": "Severe cases when other treatments do not work",
+      "watch": "Typically considered after failure of conventional medical management for infants at least 34 weeks' gestation or weighing more than 2 kg, with no major lethal anomalies",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "In about one-third of cases, CDH has a polygenic origin, meaning several genes are involved. Inheritance is often multigenic or multifactorial.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although the aetiology remains unknown, CDH has a polygenic origin in approximately one-third of cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors often have long-term problems affecting several body systems. These can include lung dysfunction, gastroesophageal reflux, musculoskeletal deformities, and neurodevelopmental impairment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Survivors often have long-term, multisystem morbidities, including pulmonary dysfunction, gastroesophageal reflux, musculoskeletal deformities and neurodevelopmental impairment."
+        }
+      ],
+      "title": "Long-term health"
+    },
+    {
+      "text": "Adolescents with CDH may face barriers to taking part in physical activities and sports. This is the focus of ongoing research.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "The objective is to understand how a population of adolescents - who have undergone diaphragm surgery within their first month of life (i.e. subjects who have been carriers of a rare impacting disease such as congenital diaphragmatic hernia (CDH)) - engages in physical and sports activities and what can be the hindering factors as well as the factors facilitating these practices."
+        }
+      ],
+      "title": "Physical activity"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does FETO improve survival in severe CDH?",
+      "a": {
+        "text": "Some studies suggest that FETO, or fetal endoscopic tracheal occlusion, can help more babies survive when they have severe CDH on its own. CDH is congenital diaphragmatic hernia.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "FETO improves neonatal survival in cases with isolated severe CDH."
+          }
+        ]
+      },
+      "b": {
+        "text": "In this group of unborn babies with a hole in the diaphragm, blocking the windpipe did not help them live longer or reduce illness.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Tracheal occlusion did not improve survival or morbidity rates in this cohort of fetuses with congenital diaphragmatic hernia."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before birth",
+      "qs": [
+        "What is the lung-to-head ratio and what does it mean for my baby's prognosis?",
+        "Is my baby a candidate for fetal endoscopic tracheal occlusion (FETO)?",
+        "Where should we plan to deliver the baby?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What is the plan for managing my baby's breathing and blood pressure?",
+        "When will the surgical repair be performed?",
+        "What are the signs that my baby is not improving?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What long-term health issues should we watch for?",
+        "What follow-up appointments are needed?",
+        "How can we support my child's development and physical activity?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CDH remains unknown. However, in about one-third of cases, it has a polygenic origin.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although the aetiology remains unknown, CDH has a polygenic origin in approximately one-third of cases."
+        }
+      ]
+    },
+    {
+      "text": "Predicting persistent pulmonary hypertension of the newborn still needs to be improved.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Notwithstanding this, prediction of persistent pulmonary hypertension of the newborn still needs to be improved."
+        }
+      ]
+    }
+  ]
+}

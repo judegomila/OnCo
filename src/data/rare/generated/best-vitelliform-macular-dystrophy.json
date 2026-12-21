@@ -1,0 +1,209 @@
+{
+  "orpha": "1243",
+  "slug": "best-vitelliform-macular-dystrophy",
+  "name": "Best vitelliform macular dystrophy",
+  "synonyms": [
+    "BMD",
+    "BVMD",
+    "Best disease",
+    "Best macular dystrophy",
+    "Early-onset vitelliform macular dystrophy",
+    "Juvenile-onset vitelliform macular dystrophy",
+    "Polymorphic vitelline macular degeneration",
+    "Vitelliform macular dystrophy type 2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1243",
+      "url": "https://www.orpha.net/en/disease/detail/1243",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iannaccone 2011: Autosomal recessive best vitelliform macular dystrophy: report of a family and management of early-onset neovascular complications",
+      "url": "https://doi.org/10.1001/archophthalmol.2010.367",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bianco 2024: Multimodal imaging in Best Vitelliform Macular Dystrophy: Literature review and novel insights",
+      "url": "https://doi.org/10.1177/11206721231166434",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Aguirre 2025: Canine Best disease as a translational model",
+      "url": "https://doi.org/10.1038/s41433-024-03578-0",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "NCT07185256: Safety and Tolerability of Subretinally Injected OPGx-BEST1 in Patients With Best Vitelliform Macular Dystrophy (BVMD) or Autosomal-Recessive Bestrophinopathy (ARB)",
+      "url": "https://clinicaltrials.gov/study/NCT07185256",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Best vitelliform macular dystrophy is a dominantly inherited retinal disease. It usually starts in childhood or adolescence.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Best Vitelliform Macular Dystrophy (BVMD) is a dominantly inherited retinal disease caused by dominant variants in the BEST1 gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The disease is generally slow to progress. Most people under the age of 40 keep good vision in at least one eye, but vision can decline as the condition moves into later stages. The rate of change is very different from person to person, and it is not always possible to predict how quickly it will move.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Over the course of the disease, 75% of patients under the age of 40 years maintain a visual acuity of 20/40 or better in at least one eye although 75% of patients older than 30 years have a visual acuity of 20/100 or worse in at least one eye."
+        },
+        {
+          "src": "S4",
+          "quote": "However, follow-up studies suggest that the progression across different stages varies considerably, and it is almost unpredictable: these stages are not observed in all patients, nor do they occur consecutively, with lesions in stages II to IV evolving into one another within a few years."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the age of onset is below 40 years with a median of around 19 years but may vary from 4 to 65 years."
+        }
+      ],
+      "value": "Median age 19"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main visual symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The build-up of waste material forms the yellow, egg-yolk-like lesion that is the hallmark of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "its hallmark finding is a central yellow vitelliform or egg-yolk-like lesion, which is composed of lipofuscin and unphagocytosed photoreceptor outer segments (POS)."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The condition affects the macula, the central part of the retina. This can lead to blurred or distorted central vision, difficulty seeing fine details, and problems with colour vision. The yellow lesion in the macula is the main sign of the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Color vision defect: Frequent (79-30%). Visual field defect: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Although BVMD is characterized by a wide spectrum of macular abnormalities, its hallmark finding is a central yellow vitelliform or egg-yolk-like lesion, which is composed of lipofuscin and unphagocytosed photoreceptor outer segments (POS)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no cure for Best vitelliform macular dystrophy, but there are treatments to manage complications. If new blood vessels grow under the macula, they can be treated with injections of a medicine called an anti-VEGF agent into the eye. This can help to stop the bleeding and fluid, and in some cases, vision can improve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Visual acuity recovered to 20/20 OS after serial intravitreal bevacizumab injections."
+        },
+        {
+          "src": "S4",
+          "quote": "Anti-VEGF treatment for exudative MNV in BVMD is largely endorsed while the non-exudative forms remain stable without receiving any treatment, which may even accelerate atrophic changes with consequent functional deterioration."
+        }
+      ],
+      "name": "Anti-VEGF injections",
+      "use": "To treat new blood vessels (choroidal neovascularization)",
+      "watch": "The treatment is for a complication, not the underlying condition. It may not be needed if the blood vessels are not causing problems.",
+      "standing": "In use"
+    },
+    {
+      "text": "A gene therapy called OPGx-BEST1 is being tested in a clinical trial to see if it can treat the condition. The trial aims to learn if the treatment works and to check its safety. It is not yet available to the public.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The goal of this clinical trial is to learn if drug OPGx-BEST1 works to treat BVMD and ARB Bestrophinopathy. It will also learn about the safety of drug OPGx-BEST1."
+        }
+      ],
+      "name": "OPGx-BEST1",
+      "use": "To treat Best vitelliform macular dystrophy",
+      "watch": "This is an experimental treatment in a clinical trial. It is not yet approved for use.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What stage of the condition does my child have?",
+        "How often will we need to come back for eye checks?",
+        "What are the signs of a complication that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "When discussing family planning",
+      "qs": [
+        "What are the chances of my partner and I having a child with the condition?",
+        "Can we have a genetic test to find out if we carry the gene?",
+        "What are our options if we do carry the gene?"
+      ]
+    },
+    {
+      "when": "When vision changes",
+      "qs": [
+        "Could this change be a sign of new blood vessels?",
+        "What treatments are available if a complication develops?",
+        "How will this affect my child's daily life and school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the condition causes the eye's cells to change is not fully understood. Researchers are still learning about how the BEST1 gene works and how a change in it leads to retinal disorders.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While there is no question that mutations in BEST1 cause retinal disorders, the specific function of the protein, and some of the pathways leading from mutant gene to disease, are not well understood."
+        }
+      ]
+    }
+  ]
+}

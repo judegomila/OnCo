@@ -1,0 +1,676 @@
+{
+  "orpha": "499009",
+  "slug": "congenital-syphilis",
+  "name": "Congenital syphilis",
+  "synonyms": [
+    "MTCT of syphilis",
+    "Mother-to-child transmission of syphilis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:499009",
+      "url": "https://www.orpha.net/en/disease/detail/499009",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Saloojee 2004: The prevention and management of congenital syphilis: an overview and recommendations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15356934/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Arnold 2000: Congenital syphilis: A guide to diagnosis and management",
+      "url": "https://doi.org/10.1093/pch/5.8.463",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fang 2022: Congenital Syphilis Epidemiology, Prevention, and Management in the United States: A 2022 Update",
+      "url": "https://doi.org/10.7759/cureus.33009",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fanella 2024: Diagnosis and management of congenital syphilis: Avoiding missed opportunities",
+      "url": "https://doi.org/10.1093/pch/pxae044",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Thean 2022: New trends in congenital syphilis: epidemiology, testing in pregnancy, and management",
+      "url": "https://doi.org/10.1097/qco.0000000000000875",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Rowe 2018: Congenital Syphilis: A Discussion of Epidemiology, Diagnosis, Management, and Nurses' Role in Early Identification and Treatment",
+      "url": "https://doi.org/10.1097/anc.0000000000000534",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Moseley 2024: Resurgence of congenital syphilis: new strategies against an old foe",
+      "url": "https://doi.org/10.1016/s1473-3099(23)00314-6",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gilmour 2023: Congenital Syphilis: a Review of Global Epidemiology",
+      "url": "https://doi.org/10.1128/cmr.00126-22",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Keuning 2020: Congenital syphilis, the great imitator-case report and review",
+      "url": "https://doi.org/10.1016/s1473-3099(20)30268-1",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sankaran 2023: Congenital Syphilis-An Illustrative Review",
+      "url": "https://doi.org/10.3390/children10081310",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Rac 2020: Congenital syphilis: A contemporary update on an ancient disease",
+      "url": "https://doi.org/10.1002/pd.5728",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Sheffield 2002: Congenital syphilis after maternal treatment for syphilis during pregnancy",
+      "url": "https://doi.org/10.1067/mob.2002.121541",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Wendel 2002: Treatment of syphilis in pregnancy and prevention of congenital syphilis",
+      "url": "https://doi.org/10.1086/342108",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Zhou 2007: Occurrence of congenital syphilis after maternal treatment with azithromycin during pregnancy",
+      "url": "https://doi.org/10.1097/01.olq.0000246314.35047.91",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "FDA label: Pfizerpen",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec07bcce-fc40-4a35-8c32-6577e0ac192c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Congenital syphilis is an infection passed from mother to baby during pregnancy or birth. It is preventable with testing and treatment during pregnancy.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Congenital syphilis is caused by the spirochete, Treponema pallidum , which can be transmitted from an infected mother to her fetus during pregnancy or by contact with a maternal lesion at the time of delivery."
+      },
+      {
+        "src": "S12",
+        "quote": "This condition is highly preventable through antenatal identification of syphilis infection and treatment with penicillin during pregnancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital syphilis is caused by the bacterium Treponema pallidum, which can be passed from an infected mother to her baby during pregnancy or at delivery. It is a preventable infection, but cases are rising in the United States and Canada, despite the availability of effective treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Syphilis is caused by the spirochete bacterium Treponema pallidum. Syphilis left untreated, or inadequately treated during pregnancy, can result in congenital syphilis (CS)."
+        },
+        {
+          "src": "S14",
+          "quote": "Congenital syphilis is caused by the spirochete, Treponema pallidum , which can be transmitted from an infected mother to her fetus during pregnancy or by contact with a maternal lesion at the time of delivery."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital syphilis (CS) has dramatically increased in the United States (US) in the past decade despite the widespread availability of penicillin."
+        },
+        {
+          "src": "S5",
+          "quote": "The current epidemic of congenital syphilis in Canada (especially Western Canada) is a preventable public health emergency."
+        }
+      ]
+    },
+    {
+      "text": "The infection can cause a wide range of problems, from no symptoms at birth to severe illness, stillbirth, or death. When symptoms are present, they can involve the skin, bones, liver, spleen, brain, eyes, and teeth. More than half of infected infants may have no visible signs at birth, which makes diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Clinical manifestations at birth can vary widely ranging from asymptomatic infection to stillbirth or neonatal death."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis of congenital syphilis is problematic since more than half of all infants are asymptomatic, and signs in symptomatic infants may be subtle and nonspecific."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Keratitis: Occasional (29-5%). Glaucoma: Occasional (29-5%). Cataract: Occasional (29-5%). Uveitis: Occasional (29-5%). Intrauterine growth retardation: Occasional (29-5%). Pancreatitis: Occasional (29-5%). Anemia: Occasional (29-5%). Frontal bossing: Occasional (29-5%). Diarrhea: Occasional (29-5%). Malabsorption: Occasional (29-5%). Pneumonia: Occasional (29-5%). Lymphadenopathy: Occasional (29-5%). Prolonged neonatal jaundice: Occasional (29-5%). Mulberry molar: Occasional (29-5%). CSF pleocytosis: Occasional (29-5%). Rhinitis: Occasional (29-5%). Notched primary central incisor: Occasional (29-5%). Chorioretinitis: Occasional (29-5%). Neurodevelopmental delay: Occasional (29-5%). Myocarditis: Occasional (29-5%). Palmoplantar scaling skin: Occasional (29-5%). Semilunar tooth: Occasional (29-5%). Synovitis: Occasional (29-5%). Hyperplasia of the maxilla: Occasional (29-5%). Hydrocephalus: Very rare (<4-1%). Optic atrophy: Very rare (<4-1%). Seizure: Very rare (<4-1%). Meningitis: Very rare (<4-1%). Hypoglycemia: Very rare (<4-1%). Tibial bowing: Very rare (<4-1%). Cranial nerve paralysis: Very rare (<4-1%). Concave nasal ridge: Very rare (<4-1%). Petechiae: Frequent (79-30%). Purpura: Frequent (79-30%). Hepatosplenomegaly: Frequent (79-30%). Premature birth: Frequent (79-30%). Hydrops fetalis: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Extramedullary hematopoiesis: Frequent (79-30%). Large placenta: Frequent (79-30%). Periostitis: Frequent (79-30%). Maculopapular exanthema: Frequent (79-30%). Osteochondrosis: Frequent (79-30%). Nephrotic syndrome: Occasional (29-5%). High palate: Occasional (29-5%). Hearing impairment: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Prevention relies on screening pregnant women for syphilis and treating those who are infected. A single test during pregnancy is not enough; guidelines recommend testing at the first visit and twice during the third trimester. Treating the mother's partner is also part of prevention.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Current rates suggest that screening for syphilis should be performed at the first prenatal care visit and twice during the third trimester."
+        },
+        {
+          "src": "S6",
+          "quote": "A single antenatal test for syphilis is insufficient; more frequent testing in pregnancy is necessary even for women deemed to be low risk."
+        },
+        {
+          "src": "S5",
+          "quote": "The cornerstone of prevention is identification, treatment, and follow-up during pregnancy, including of partners."
+        }
+      ]
+    },
+    {
+      "text": "Even when mothers are treated, some babies are still born with congenital syphilis. Risk is higher when the mother's infection is in an earlier stage, when treatment is given late in pregnancy, or when the baby is born early.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "High VDRL titers at treatment and delivery, earlier maternal stage of syphilis, the interval from treatment to delivery, and delivery of an infant at < or =36 weeks' gestation are associated with the delivery of a congenitally infected neonate after adequate treatment for maternal syphilis."
+        }
+      ]
+    },
+    {
+      "text": "Long-term problems can include hearing loss, cerebral palsy, hydrocephalus, and musculoskeletal deformity. Timely treatment during pregnancy may prevent these effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although congenital syphilis is a rare disease in Canada, infected infants may experience severe sequelae, including cerebral palsy, hydrocephalus, sensorineural hearing loss and musculoskeletal deformity."
+        },
+        {
+          "src": "S3",
+          "quote": "Timely treatment of congenital syphilis during pregnancy may prevent all of the above sequelae."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000. Point prevalence, United States: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-9 per 100,000 in Europe; 1-5 per 10,000 in the US"
+    },
+    {
+      "text": "Preventability",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This condition is highly preventable through antenatal identification of syphilis infection and treatment with penicillin during pregnancy."
+        }
+      ],
+      "value": "Highly preventable"
+    },
+    {
+      "text": "Asymptomatic cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of congenital syphilis is problematic since more than half of all infants are asymptomatic, and signs in symptomatic infants may be subtle and nonspecific."
+        }
+      ],
+      "value": "More than half are asymptomatic"
+    },
+    {
+      "text": "Global burden",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In 2020, the global rate of congenital syphilis was 425 cases per 100 000 livebirths-substantially higher than WHO's elimination target of 50 cases per 100 000 livebirths."
+        }
+      ],
+      "value": "425 cases per 100,000 live births globally in 2020"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Syphilis is an infection caused by the bacterium Treponema pallidum.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Syphilis is caused by the spirochete bacterium Treponema pallidum."
+        }
+      ]
+    },
+    {
+      "text": "The germ that causes this illness can move from an infected mother to her unborn baby while the baby is in the womb. It can also pass to the baby if the baby touches a sore on the mother during birth.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Congenital syphilis is caused by the spirochete, Treponema pallidum , which can be transmitted from an infected mother to her fetus during pregnancy or by contact with a maternal lesion at the time of delivery."
+        }
+      ]
+    },
+    {
+      "text": "The infection can cause skin and organ problems, or it can be asymptomatic.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Vertical transmission of spirochaetes can lead to congenital infection of the fetus in pregnant women who are inadequately treated or not treated at all, causing various clinical manifestations including stillbirth and neonatal death, cutaneous and visceral manifestations, or asymptomatic infection."
+        }
+      ]
+    },
+    {
+      "text": "It is hard to find this illness in babies. More than half of babies show no signs. In babies who do show signs, the signs may be small and not clearly point to this illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of congenital syphilis is problematic since more than half of all infants are asymptomatic, and signs in symptomatic infants may be subtle and nonspecific."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The infection can cause the baby to grow slowly, have fluid around the body, or be born early.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature birth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrops fetalis: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may have a rash, bleeding spots, swollen liver and spleen, or low platelet counts.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Petechiae: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Purpura: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Maculopapular exanthema: Frequent (79-30%)."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Problems can include tooth abnormalities, hearing loss, and eye problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mulberry molar: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Notched primary central incisor: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Semilunar tooth: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Keratitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Rashes, scaling, and bleeding spots can appear on the skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Petechiae: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Purpura: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Maculopapular exanthema: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palmoplantar scaling skin: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "These organs can become enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The bones can develop inflammation or changes in shape.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Periostitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteochondrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tibial bowing: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frontal bossing: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The infection can affect the brain, causing seizures, fluid buildup, or developmental delays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Meningitis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Problems can include inflammation, cataracts, and vision loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Uveitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorioretinitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The teeth can develop unusual shapes, such as a mulberry molar, a notched primary central incisor, or a semilunar tooth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mulberry molar: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Notched primary central incisor: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Semilunar tooth: Occasional (29-5%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "The infection can cause low blood cell counts.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Extramedullary hematopoiesis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Screening for syphilis should be done at the first prenatal visit and twice during the third trimester.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Current rates suggest that screening for syphilis should be performed at the first prenatal care visit and twice during the third trimester."
+        }
+      ],
+      "organ": "Pregnancy",
+      "test": "Syphilis screening",
+      "who": "Pregnant women",
+      "start": "First prenatal visit",
+      "repeat": "Twice during the third trimester"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be difficult because more than half of infected babies have no symptoms at birth, and the signs that are present can be subtle and look like other conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of congenital syphilis is problematic since more than half of all infants are asymptomatic, and signs in symptomatic infants may be subtle and nonspecific."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use blood tests for the baby, and sometimes tests of the spinal fluid or X-rays of the bones.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Neonatal management includes risk stratification based on maternal syphilis history, evaluation (nontreponemal testing, complete blood counts, cerebrospinal fluid, and long-bone analysis), treatment with penicillin, and followup treponemal testing."
+        }
+      ]
+    },
+    {
+      "text": "A negative test during early pregnancy does not rule out the infection, as the mother may have been infected after the test was done.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Because the mother was tested negative for syphilis antibodies at 16 weeks of gestation, a diagnosis of congenital syphilis was initially not considered. This case shows that transmission of T pallidum can still occur in high-income countries with a high rate of antenatal screening."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The signs of congenital syphilis can be subtle and nonspecific, making it easy to mistake for other infections or conditions in newborns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of congenital syphilis is problematic since more than half of all infants are asymptomatic, and signs in symptomatic infants may be subtle and nonspecific."
+        }
+      ],
+      "name": "Other newborn infections"
+    },
+    {
+      "text": "Because the symptoms can be so varied and not unique to syphilis, doctors are advised to consider congenital syphilis in any severe or hard-to-diagnose infection in a baby, even if the mother tested negative earlier in pregnancy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Congenital syphilis should be considered in any severe and diagnostically challenging infectious disease case, even in the context of negative antenatal screening."
+        }
+      ],
+      "name": "Hard-to-diagnose infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Penicillin is the main treatment for syphilis in pregnancy and for congenital syphilis in the baby. It is the only recommended treatment for syphilis during pregnancy.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Benzathine Penicillin G remains the only recommended treatment of syphilis during pregnancy."
+        },
+        {
+          "src": "S32",
+          "quote": "Syphilis (T. pallidum) including congenital syphilis."
+        }
+      ],
+      "name": "Penicillin",
+      "use": "To treat syphilis in pregnancy and congenital syphilis in the baby",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Azithromycin has been tried as an alternative for mothers who are allergic to penicillin, but it has not been shown to be effective in preventing congenital syphilis.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The failure of azithromycin in preventing congenital syphilis in our report suggests that azithromycin should not be recommended as an alternative in treating syphilitic pregnant women or fetal syphilis."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "As an alternative for penicillin-allergic mothers",
+      "watch": "It has failed to prevent congenital syphilis in a small study and should not be recommended.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Congenital syphilis is not an inherited condition. It is not caused by a gene, so it does not run in families in the way genetic conditions do.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For a baby who has been treated, follow-up treponemal testing is part of management.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Neonatal management includes risk stratification based on maternal syphilis history, evaluation (nontreponemal testing, complete blood counts, cerebrospinal fluid, and long-bone analysis), treatment with penicillin, and followup treponemal testing."
+        }
+      ],
+      "title": "Follow-up"
+    },
+    {
+      "text": "Infected infants may experience lasting problems such as cerebral palsy, hydrocephalus, hearing loss, and musculoskeletal deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although congenital syphilis is a rare disease in Canada, infected infants may experience severe sequelae, including cerebral palsy, hydrocephalus, sensorineural hearing loss and musculoskeletal deformity."
+        }
+      ],
+      "title": "Long-term effects"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "How often will I be tested for syphilis during my pregnancy?",
+        "What happens if my test is positive?",
+        "How will my partner be tested and treated?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What tests will my baby need to check for syphilis?",
+        "What are the signs I should watch for at home?",
+        "How long will my baby need to be treated?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What follow-up checks will my child need?",
+        "What long-term effects should we watch for?",
+        "Who should we contact if we have concerns later on?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the best way to manage an affected fetus is.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "However, optimal management of the affected fetus has not been established; collaborative management with a specialist is recommended."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough evidence to know if antibiotics other than penicillin, such as ceftriaxone, are effective for treating syphilis in pregnancy.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Azithromycin and ceftriaxone offer potential alternatives for penicillin-allergic women, but insufficient data on efficacy limit their use in pregnancy."
+        }
+      ]
+    }
+  ]
+}

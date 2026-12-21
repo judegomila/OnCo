@@ -1,0 +1,507 @@
+{
+  "orpha": "99953",
+  "slug": "charcot-marie-tooth-disease-type-4g",
+  "name": "Charcot-Marie-Tooth disease type 4G",
+  "synonyms": [
+    "CMT4G",
+    "HMSNR",
+    "Hereditary motor and sensory neuropathy, Russe Type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99953",
+      "url": "https://www.orpha.net/en/disease/detail/99953",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chetlin 2004: Resistance training effectiveness in patients with Charcot-Marie-Tooth disease: recommendations for exercise prescription",
+      "url": "https://doi.org/10.1016/j.apmr.2003.12.025",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4G is an inherited nerve condition that weakens the muscles and reduces feeling in the hands and feet. It is caused by changes in the HK1 gene and starts in childhood or adolescence.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4G. ORPHA:99953. Also called: CMT4G; HMSNR; Hereditary motor and sensory neuropathy, Russe Type."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: HK1."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal upper limb muscle weakness: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal sensory impairment: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4G (CMT4G) is a rare autosomal recessive form of Charcot-Marie-Tooth disease, also known as hereditary motor and sensory neuropathy, Russe type. It is caused by changes in the HK1 gene. The condition affects the peripheral nerves, leading to a combination of motor and sensory problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4G. ORPHA:99953. Also called: CMT4G; HMSNR; Hereditary motor and sensory neuropathy, Russe Type.\nGenes: HK1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically begins in childhood or adolescence. It is characterised by very frequent loss of reflexes, changes in the shape of the feet, and reduced sensation to vibration and touch. Nerve tests usually show both slow nerve conduction and damage to the nerve fibres themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Areflexia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired vibratory sensation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal sensory impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased motor nerve conduction velocity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral axonal neuropathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Demyelinating peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Muscle weakness is common, affecting both the legs and arms. This often leads to difficulties with walking and balance. The exact number of people affected worldwide is unknown, though it has been reported in the Czech Republic.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait imbalance: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Point prevalence, Czech Republic: 1-5 / 10 000."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug treatment for this condition. Management focuses on rehabilitation therapy and surgical procedures for skeletal deformities. Genetic testing can help with genetic counseling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S5",
+          "quote": "The genetic diagnosis of CMT is critical for accurate prognostication, genetic counseling, and in the future, specific targeted therapies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene involved in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HK1."
+        }
+      ],
+      "value": "HK1"
+    },
+    {
+      "text": "How the condition is passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The typical age when symptoms first appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    },
+    {
+      "text": "The estimated number of people affected in the Czech Republic.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Czech Republic: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to damage to the protective covering of the nerves and the nerve fibres themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Peripheral axonal neuropathy: Very frequent (99-80%). Demyelinating peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "As a result, signals from the brain to the muscles and from the body to the brain are slowed down or blocked.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased motor nerve conduction velocity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased distal sensory nerve action potential: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "This causes muscles in the hands and feet to become weak, and reduces the ability to feel touch and vibration.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired vibratory sensation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal sensory impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the weakness and loss of feeling can make walking difficult and lead to changes in the shape of the feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms usually begin in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood or adolescence",
+      "title": "Onset"
+    },
+    {
+      "text": "The condition is a slowly progressive one, meaning it gets gradually worse over time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The symptoms and exam findings of CMT typically present insidiously and include distal predominant features of slowly progressive muscle weakness and wasting"
+        }
+      ],
+      "age": "Progression",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nerves in the arms and legs are affected, leading to weakness and loss of feeling in the hands and feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal sensory impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Peripheral nerves"
+    },
+    {
+      "text": "Muscles in the legs and arms can become weak and waste away, making it hard to move the feet and hands.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal amyotrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The feet can change shape, often becoming high-arched or turning inwards, which can make walking difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pes cavus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Feet",
+      "name": "Feet"
+    },
+    {
+      "text": "The spine can become curved, a condition known as scoliosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor will look at the symptoms and family history, and carry out nerve-conduction studies and DNA testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction tests are used to see how fast signals travel along the nerves. In this condition, the signals are usually slow.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased motor nerve conduction velocity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in the HK1 gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HK1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other types of Charcot-Marie-Tooth disease, as they all cause similar nerve problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other CMT types"
+    },
+    {
+      "text": "It can also be confused with conditions that cause nerve damage from other causes, such as toxins or vitamin deficiencies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases with notable distal motor involvement, acquired inflammatory etiologies, significant toxic exposures (such as lead or chemotherapeutic agents like vincristine) or certain vitamin deficiencies (such as thiamine, B12, or copper), and genetic causes become more relevant on the differential."
+        }
+      ],
+      "name": "Acquired neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physiotherapy and exercise can help keep muscles strong and improve the ability to do everyday tasks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "name": "Physiotherapy and exercise",
+      "use": "To improve strength and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Braces or splints can be worn on the feet and ankles to help with walking.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ],
+      "name": "Orthoses",
+      "use": "To support the feet and ankles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to correct skeletal deformities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments"
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct skeletal deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive way. This means a person needs to have two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy are usually not affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect how a person walks and moves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait imbalance: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Who can we speak to for genetic counselling?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What kind of physiotherapy would be best for us?",
+        "Do we need a brace or splint for the feet?",
+        "When would surgery be considered?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we keep the muscles as strong as possible?",
+        "What should we look for when checking the feet?",
+        "Are there any activities we should avoid?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with this condition worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "orpha": "137686",
+  "slug": "asherman-syndrome",
+  "name": "Asherman syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137686",
+      "url": "https://www.orpha.net/en/disease/detail/137686",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Deans 2018: Live birth rate and obstetric complications following the hysteroscopic management of intrauterine adhesions including Asherman syndrome",
+      "url": "https://doi.org/10.1093/humrep/dey237",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Khan 2023: Etiology, Risk Factors, and Management of Asherman Syndrome",
+      "url": "https://doi.org/10.1097/aog.0000000000005309",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jegaden 2023: Asherman Syndrome after Uterine Artery Embolization: A Cohort Study about Surgery Management and Fertility Outcomes",
+      "url": "https://doi.org/10.1016/j.jmig.2023.02.012",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Azizi 2018: Stem cell therapy in Asherman syndrome and thin endometrium: Stem cell- based therapy",
+      "url": "https://doi.org/10.1016/j.biopha.2018.03.091",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Gharibeh 2022: Cell-based therapy in thin endometrium and Asherman syndrome",
+      "url": "https://doi.org/10.1186/s13287-021-02698-8",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Guo 2019: Reproductive outcomes after surgical treatment of asherman syndrome: A systematic review",
+      "url": "https://doi.org/10.1016/j.bpobgyn.2018.12.009",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Di 2020: Evaluation and treatment of infertile women with Asherman syndrome: an updated review focusing on the role of hysteroscopy",
+      "url": "https://doi.org/10.1016/j.rbmo.2020.03.021",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Doroftei 2020: Mini-Review of the New Therapeutic Possibilities in Asherman Syndrome-Where Are We after One Hundred and Twenty-Six Years?",
+      "url": "https://doi.org/10.3390/diagnostics10090706",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Puente 2021: Intrauterine infusion of platelet-rich plasma for severe Asherman syndrome: a cutting-edge approach",
+      "url": "https://doi.org/10.1007/s13304-020-00828-0",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Guo 2023: Adjuvants to prevent reformation of adhesions following adhesiolysis for Asherman syndrome: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1080/14647273.2023.2254492",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Aghajanova 2021: Autologous platelet-rich plasma treatment for moderate-severe Asherman syndrome: the first experience",
+      "url": "https://doi.org/10.1007/s10815-021-02328-5",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Mára 2023: The perinatal outcomes of women treated for Asherman syndrome: a propensity score-matched cohort study",
+      "url": "https://doi.org/10.1093/humrep/dead092",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Tarafdari 2023: Spontaneous pregnancy in a case with concurrent uterine artery embolization induced transient premature ovarian failure and Asherman syndrome: a case report",
+      "url": "https://doi.org/10.1093/omcr/omad056",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Vancaillie 2020: Asherman syndrome: Audit of a single-operator cohort of 423 cases",
+      "url": "https://doi.org/10.1111/ajo.13182",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Santamaria 2026: Autologous cell therapy with CD133+ bone marrow-derived stem cells for Asherman Syndrome: a phase 1/2 trial",
+      "url": "https://doi.org/10.1038/s41467-025-67850-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Asherman syndrome is a rare acquired condition where scar tissue forms inside the uterus, often after a procedure during pregnancy. This scarring can block the uterine cavity, leading to lighter or absent periods and making it difficult to become pregnant.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Asherman syndrome is a rare acquired clinical condition resulting in the obliteration of the uterine cavity causedby the presence of partial or complete fibrous intrauterine adhesions involving at least two-thirds of the uterine cavity potentially obstructing the internal cervical orifice."
+      },
+      {
+        "src": "S12",
+        "quote": "Common reported symptoms of the disease are alterations of the menstrual pattern with decreased menstrual bleeding leading up to amenorrhoea and infertility."
+      },
+      {
+        "src": "S5",
+        "quote": "Asherman syndrome is characterized by a triad of symptoms including pain, menstrual abnormalities, and infertility and is a result of intrauterine scar tissue after instrumentation of a gravid uterus."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Asherman syndrome is an acquired condition caused by damage to the inner lining of the uterus, the endometrium. This damage is most often the result of surgical procedures performed on a pregnant uterus, such as a curettage after a miscarriage or birth, or a caesarean section. The injury triggers the formation of fibrous scar tissue, known as intrauterine adhesions, which can partially or completely close off the uterine cavity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asherman syndrome is characterized by a triad of symptoms including pain, menstrual abnormalities, and infertility and is a result of intrauterine scar tissue after instrumentation of a gravid uterus."
+        },
+        {
+          "src": "S12",
+          "quote": "Asherman syndrome is a rare acquired clinical condition resulting in the obliteration of the uterine cavity causedby the presence of partial or complete fibrous intrauterine adhesions involving at least two-thirds of the uterine cavity potentially obstructing the internal cervical orifice."
+        },
+        {
+          "src": "S13",
+          "quote": "The latest reports demonstrated that trauma to the endometrium is the main cause of intrauterine adhesion formation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not inherited. It is an acquired clinical event. The most common risk factors are procedures that involve scraping the uterine wall, particularly in the weeks following a birth or miscarriage. Infections, such as genital tuberculosis, and certain surgical treatments for other conditions, like uterine artery embolization, can also cause the scarring.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S13",
+          "quote": "Risk factors Common factors Frequency (number of patients) Reference Miscarriage curettage Postpartum curettage Diagnostic curettage C-section Trophoblastic disease evacuation Infection (Genital tuberculosis) Abdominal myomectomy 66.7% (1237) 21.5% (400) 1.6% (30) 2% (38) 0.6% (11) 4% (74) 1.3% (24)"
+        },
+        {
+          "src": "S7",
+          "quote": "IUA after uterine embolization is severe, and more difficult to treat than other synechiae, probably related to endometrial necrosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed using hysteroscopy, which is considered the gold standard. This procedure allows direct view of the inside of the uterine cavity. Saline sonohysterography is typically the most sensitive diagnostic tool, but hysteroscopy is the criterion standard.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Saline sonohysterogram is typically the most sensitive diagnostic tool; however, hysteroscopy is the criterion standard for diagnosis."
+        },
+        {
+          "src": "S12",
+          "quote": "Hysteroscopy is currently considered the gold standard diagnostic and therapeutic approach for patients with intrauterine adhesions."
+        },
+        {
+          "src": "S13",
+          "quote": "Despite all the above and the developments, hysteroscopy is rightly called the gold standard due to the fact that it allows direct real view visualization of the endometrial cavity."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is hysteroscopic adhesiolysis, a surgical procedure to cut away the scar tissue and restore the normal shape of the uterine cavity. To prevent the adhesions from growing back, several methods are used, but there is no consensus on the ideal method. The success of the treatment depends heavily on how severe the scarring is.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment includes hysteroscopic-guided lysis of adhesion, with restoration of the anatomy of the uterine cavity. Several modalities are used in an attempt to reduce the reformation of scar tissue after surgery; however, there is no consensus on the ideal method."
+        },
+        {
+          "src": "S10",
+          "quote": "The pregnancy rate in women with severe adhesion was significantly lower than that in women with mild adhesion (P = 0.021)."
+        }
+      ]
+    },
+    {
+      "text": "While many women regain normal periods after surgery, the outlook for pregnancy is more complex. Pregnancies following treatment for Asherman syndrome are considered moderate to high risk. There is an increased chance of complications related to the placenta, as well as a higher risk of preterm birth and heavy bleeding after delivery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The live birth rate is 63.7%, and obstetric complications including placentation issues, prematurity and postpartum hysterectomy require that pregnancies in women after treatment for IUA should be considered moderate to high risk."
+        },
+        {
+          "src": "S5",
+          "quote": "At present, most individuals can have restoration of menstrual function; however, lower pregnancy rates and obstetric complications are not uncommon. These complications are worse for patients with a higher grade of disease."
+        },
+        {
+          "src": "S23",
+          "quote": "Perinatal complications including placental issues, high blood loss, and prematurity in women after treatment for AS should be considered as moderate to high risk, especially in patients who have undergone more than one hysteroscopy (HS) or repeated postpartum instrumental revisions of the uterine cavity (Dilation and Curettage; D&C)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "A frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormality of the menstrual cycle: Frequent (79-30%)."
+        }
+      ],
+      "value": "Menstrual changes"
+    },
+    {
+      "text": "The primary treatment",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Hysteroscopy is currently considered the gold standard diagnostic and therapeutic approach for patients with intrauterine adhesions."
+        }
+      ],
+      "value": "Hysteroscopy"
+    },
+    {
+      "text": "Pregnancy risk after treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "obstetric complications including placentation issues, prematurity and postpartum hysterectomy require that pregnancies in women after treatment for IUA should be considered moderate to high risk."
+        }
+      ],
+      "value": "Moderate to high risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The inner lining of the uterus is damaged by a surgical procedure during or after pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asherman syndrome is characterized by a triad of symptoms including pain, menstrual abnormalities, and infertility and is a result of intrauterine scar tissue after instrumentation of a gravid uterus."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by the presence of fibrous scar tissue called adhesions inside the uterus.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Asherman syndrome is a rare acquired clinical condition resulting in the obliteration of the uterine cavity causedby the presence of partial or complete fibrous intrauterine adhesions involving at least two-thirds of the uterine cavity potentially obstructing the internal cervical orifice."
+        }
+      ]
+    },
+    {
+      "text": "Asherman syndrome is a complex condition. It means the space inside the womb and/or the neck of the womb is partly or fully removed.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Asherman syndrome is a multifaceted condition describing the partial or complete removal of the uterine cavity and/or cervical canal."
+        }
+      ]
+    },
+    {
+      "text": "Common symptoms include changes in the menstrual pattern, with lighter periods leading up to absent periods, and infertility.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Common reported symptoms of the disease are alterations of the menstrual pattern with decreased menstrual bleeding leading up to amenorrhoea and infertility."
+        }
+      ]
+    },
+    {
+      "text": "The scar tissue also makes it difficult for an embryo to implant and for a pregnancy to develop, causing infertility or pregnancy loss.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In addition, IUA might prevent implantation of the blastocyst, impair the blood supply to the uterus and early fetus, and finally result in the recurrent miscarriage or infertility in the AS patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition appears in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the uterus. Scar tissue forms inside the uterine cavity, which can block the flow of menstrual blood and prevent a pregnancy from taking hold.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Asherman syndrome is a rare acquired clinical condition resulting in the obliteration of the uterine cavity causedby the presence of partial or complete fibrous intrauterine adhesions involving at least two-thirds of the uterine cavity potentially obstructing the internal cervical orifice."
+        }
+      ],
+      "part": "Uterus",
+      "name": "Uterine cavity"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often suspected when a woman has a history of a miscarriage or postpartum curettage followed by trouble getting pregnant.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Asherman syndrome should be considered in any woman with a history of miscarriage or postpartum curettage who then fails to conceive again."
+        }
+      ]
+    },
+    {
+      "text": "Hysteroscopy is the most accurate way to diagnose the condition. A thin camera is passed through the cervix to look directly at the inside of the uterus and see the adhesions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite all the above and the developments, hysteroscopy is rightly called the gold standard due to the fact that it allows direct real view visualization of the endometrial cavity."
+        }
+      ]
+    },
+    {
+      "text": "Other tests, such as an ultrasound with saline (sonohysterogram) or an X-ray with dye (hysterosalpingography), can be used to look for signs of the condition, but they are not as reliable as hysteroscopy and can sometimes give false results.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Saline sonohysterogram is typically the most sensitive diagnostic tool; however, hysteroscopy is the criterion standard for diagnosis."
+        },
+        {
+          "src": "S13",
+          "quote": "It was also shown that approximately 38.3% of HSG examinations were false-positive."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The symptoms of Asherman syndrome, such as absent periods and infertility, can also be caused by premature ovarian insufficiency.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Both these syndromes are causes of amenorrhea and infertility."
+        }
+      ],
+      "name": "Premature ovarian insufficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A doctor uses a hysteroscope to cut away the scar tissue and open up the uterine cavity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment includes hysteroscopic-guided lysis of adhesion, with restoration of the anatomy of the uterine cavity."
+        }
+      ],
+      "name": "Hysteroscopic adhesiolysis",
+      "use": "To cut away scar tissue and restore the shape of the uterine cavity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small balloon or an intrauterine device (IUD) may be placed in the uterus after surgery to keep the walls apart and stop new adhesions from forming.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Adhesion reformation with various methods to prevented IUA reformation when compared with controls were: second-look hysteroscopy: [risk ratio (RR): 0.21, 95% confidence interval (CI): 0.05-0.90 ( p = 0.02)]; intrauterine contraceptive device: RR: 0.64, 95% CI: 0.36-1.12 ( p = 0.12); continuous intrauterine balloon: RR: 0.18, 95% CI: 0.05-0.68 ( p = 0.01); intermittent intrauterine balloon: RR: 0.50, 95% CI: 0.31-0.80 ( p = 0.004); anti-adhesion gel: RR: 0.80, 95% CI: 0.58-1.10 ( p = 0.17); amnion graft: RR: 0.63, 95% CI: 0.44-0.91 ( p = 0.01)."
+        }
+      ],
+      "name": "Intrauterine balloon or IUD",
+      "use": "To prevent scar tissue from reforming after surgery",
+      "watch": "The effectiveness of different devices varies, and there is no single best method.",
+      "standing": "In use"
+    },
+    {
+      "text": "Hormone therapy with oestrogen is used as a preventive approach after surgery.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "techniques such as hormonal manipulation with estrogen, foreign agents dedicated to increasing the blood flow, or physical constructs specifically designed for the uterine cavity fits within the current preventive approaches against IUAs."
+        }
+      ],
+      "name": "Hormone therapy",
+      "use": "To help prevent scar tissue from forming after surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is an experimental treatment where a person's own stem cells are collected and put into the uterus to try to repair the damaged lining. Early trials show it is safe and may help some women.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Autologous CD133+ bone marrow-derived stem cell (BMDSC) therapy has been designated as an Orphan Drug by the EMA and FDA for the treatment of Asherman Syndrome (AS). This phase 1/2, non-randomized, open-label, single-arm trial assessed the safety and efficacy of this novel therapy in 20 infertile women with moderate to severe AS, unresponsive to prior hysteroscopic treatments."
+        },
+        {
+          "src": "S28",
+          "quote": "Our findings suggest that autologous CD133 + BMDSC therapy is a safe and effective treatment for AS."
+        }
+      ],
+      "name": "Stem cell therapy",
+      "use": "To regenerate the damaged uterine lining in people who have not responded to other treatments",
+      "watch": "It is still being studied in clinical trials.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Asherman syndrome is not a genetic condition. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy after treatment for Asherman syndrome is considered higher risk. A woman's care team will need to monitor the pregnancy closely and counsel her appropriately.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our data suggest that women with IUA should be treated as moderate-high risk obstetric patients in subsequent pregnancy and counselled appropriately."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does platelet-rich plasma (PRP) help?",
+      "a": {
+        "text": "One case report describes a woman whose scar tissue and thin uterine lining improved after platelet-rich plasma (PRP) was put into the uterus, and she then had a successful pregnancy.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "We report a case of AS with adhesion recurrence and endometrial atrophy who was successfully treated with intrauterine autologous platelet-rich plasma (PRP) infusion. This therapy allowed endometrial tissue regeneration, leading to increased vascularity and endometrium thickness, and restoration of endometrial function that led to a successful pregnancy."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one study, adding platelet-rich plasma (PRP) to standard treatment did not lead to a significant increase in the thickness of the uterine lining or in pregnancy rates.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "However, we did not observe any significant EMT increase or improved pregnancy rates after adding PRP infusion, compared to standard treatment only."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How severe are the adhesions, and how much of the uterine cavity is involved?",
+        "What are the chances of my periods returning to normal after treatment?",
+        "What are the chances of me being able to get pregnant naturally after treatment?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What is the best method to prevent the adhesions from coming back in my case?",
+        "What are the risks of the surgery, and how can they be minimized?",
+        "Should I be referred to a specialist who treats this condition often?"
+      ]
+    },
+    {
+      "when": "Planning a pregnancy",
+      "qs": [
+        "How will my pregnancy be monitored, and what specific risks should I watch for?",
+        "Where should I have my baby, and what kind of care team will I need?",
+        "What are the signs of a problem with the placenta that I should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which combination of treatments is the most effective for preventing the scar tissue from growing back after surgery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Several modalities are used in an attempt to reduce the reformation of scar tissue after surgery; however, there is no consensus on the ideal method."
+        }
+      ]
+    },
+    {
+      "text": "The safety and effectiveness of new treatments like stem cell therapy are not yet fully established.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Despite its promising nature, further research is required for improving the procedure and the safety of this strategy."
+        }
+      ]
+    }
+  ]
+}

@@ -27,7 +27,10 @@ const ROOT = process.cwd();
 const STATE = join(ROOT, ".cache", "rare", "batch.json");
 const GEN = process.env.RARE_OUT ? join(ROOT, process.env.RARE_OUT) : join(ROOT, "src", "data", "rare", "generated");
 const BOXED = !!process.env.RARE_OUT;
-const DRAFT_URL = process.env.RARE_DRAFT_URL;
+/** RARE_DRAFT_URLS, comma-separated, spreads the pipelines across several copies of the model (one per GPU) in turn. */
+const DRAFT_URLS = (process.env.RARE_DRAFT_URLS ?? process.env.RARE_DRAFT_URL ?? "").split(",").map((u) => u.trim()).filter(Boolean);
+const DRAFT_URL = DRAFT_URLS[0];
+let turn = 0;
 const arg = (k: string, d: number) => { const i = process.argv.indexOf(k); return i > 0 ? Number(process.argv[i + 1]) : d; };
 const budget = arg("--budget", 0), parallel = arg("--parallel", 3), restArg = arg("--rest", 0);
 const REST = join(ROOT, ".cache", "rare", "rest");
@@ -89,7 +92,8 @@ const revising = (d: { orpha: string }) => state[d.orpha]?.status === "revise";
 
 function run(d: { orpha: string; name: string }): Promise<void> {
   return new Promise<void>((done) => {
-    const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha, ...(revising(d) ? ["--revise"] : [])], { cwd: ROOT });
+    const url = DRAFT_URLS.length ? DRAFT_URLS[turn++ % DRAFT_URLS.length] : undefined;
+    const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha, ...(revising(d) ? ["--revise"] : [])], { cwd: ROOT, env: url ? { ...process.env, RARE_DRAFT_URL: url } : process.env });
     let out = "";
     child.stdout.on("data", (b) => { out += b; });
     child.stderr.on("data", (b) => { out += b; });

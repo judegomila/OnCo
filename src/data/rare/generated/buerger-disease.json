@@ -1,0 +1,484 @@
+{
+  "orpha": "36258",
+  "slug": "buerger-disease",
+  "name": "Buerger disease",
+  "synonyms": [
+    "Thromboangiitis obliterans"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:36258",
+      "url": "https://www.orpha.net/en/disease/detail/36258",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Fazeli 2015: Mechanisms of thrombosis, available treatments and management challenges presented by thromboangiitis obliterans",
+      "url": "https://doi.org/10.2174/0929867322666150429112111",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kulkarni 2011: Management of thromboangiitis obliterans using distraction osteogenesis: A retrospective study",
+      "url": "https://doi.org/10.4103/0019-5413.83954",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Rivera-Chavarría 2016: Thromboangiitis obliterans (Buerger's disease)",
+      "url": "https://doi.org/10.1016/j.amsu.2016.03.028",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Modaghegh 2018: Endovascular Treatment of Thromboangiitis Obliterans (Buerger's Disease)",
+      "url": "https://doi.org/10.1177/1538574417744085",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Fazeli 2021: Recent Updates and Advances in Winiwarter-Buerger Disease (Thromboangiitis Obliterans): Biomolecular Mechanisms, Diagnostics and Clinical Consequences",
+      "url": "https://doi.org/10.3390/diagnostics11101736",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cacione 2018: Stem cell therapy for treatment of thromboangiitis obliterans (Buerger's disease)",
+      "url": "https://doi.org/10.1002/14651858.cd012794.pub2",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Shapouri-Moghaddam 2019: Molecular mechanisms regulating immune responses in thromboangiitis obliterans: A comprehensive review",
+      "url": "https://doi.org/10.22038/ijbms.2019.31119.7513",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Galyfos 2023: A systematic review and meta-analysis of early and late outcomes after endovascular angioplasty among patients with thromboangiitis obliterans and chronic limb ischemia",
+      "url": "https://doi.org/10.1016/j.jvs.2022.09.017",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Fiessinger 1990: Trial of iloprost versus aspirin treatment for critical limb ischaemia of thromboangiitis obliterans. The TAO Study",
+      "url": "https://doi.org/10.1016/0140-6736(90)90346-7",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "De 2012: Treatment of thromboangiitis obliterans (Buerger's disease) with bosentan",
+      "url": "https://doi.org/10.1186/1471-2261-12-5",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Farquhar 2022: Thromboangiitis obliterans in pregnancy - Case report and literature review",
+      "url": "https://doi.org/10.1177/1753495x20980251",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Le 2021: Women and Pregnancy in Thromboangiitis Obliterans",
+      "url": "https://doi.org/10.1159/000512596",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "FDA label: ISOXSUPRINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18d6b14d-3ceb-4922-8d54-8c5b0fe23d7c",
+      "kind": "label"
+    },
+    "S33": {
+      "label": "FDA label: Omnipaque",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fa9bff0-676b-45d9-9d77-a6363c63395f",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Buerger disease is an inflammatory condition that blocks the small and medium-sized blood vessels in the arms and legs. It is strongly linked to tobacco use and can cause sores and tissue death in the hands and feet.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Thromboangiitis obliterans (TAO) is a thrombotic-occlusive and an inflammatory peripheral arterial disease with unidentified aetiology."
+      },
+      {
+        "src": "S7",
+        "quote": "It is a nonatherosclerotic inflammatory disorder of unknown etiology that affects small and medium-sized vessels of the extremities and has a strong association with smoking"
+      },
+      {
+        "src": "S1",
+        "quote": "Gangrene: Very frequent (99-80%). Skin ulcer: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Buerger disease, also known as thromboangiitis obliterans, is a non-atherosclerotic inflammatory and thrombotic condition affecting the small and medium-sized arteries, veins, and nerves of the extremities. It affects men ages between 25 and 35 years and is strongly associated with smoking. The exact cause is unknown, but it is believed to involve a combination of hereditary susceptibility, tobacco exposure, immune and coagulation responses.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is a nonatherosclerotic inflammatory disorder of unknown etiology that affects small and medium-sized vessels of the extremities and has a strong association with smoking , . This panarteritis affects men ages between 25 and 35 years and can involved arteries, veins and nerves of arm and legs"
+        },
+        {
+          "src": "S13",
+          "quote": "Thromboangiitis obliterans, also known as Buerger's disease, is a non-atherosclerotic, segmental inflammatory pathology that most commonly affects the small- and medium-sized arteries, veins, and nerves in the upper and lower extremities. The etiology is unknown, but involves hereditary susceptibility, tobacco exposure, immune and coagulation responses."
+        }
+      ]
+    },
+    {
+      "text": "The disease progresses through acute, subacute, and chronic phases, characterized by inflammatory thrombi that can lead to vessel occlusion. Unlike other vasculitides, the internal elastic lamina of the affected vessels remains intact. The inflammatory process involves T-cells, B-cells, and dendritic cells.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathological features accompanying TAO are categorized in three phases including acute, subacute and chronic, according to the thrombus pattern and the nature of the inflammatory cells. In contrast to other forms of vasculitis, the normal structure of the affected vessel, and particularly the internal elastic lamina, remains intact in all three phases of TAO"
+        },
+        {
+          "src": "S14",
+          "quote": "The aggregates of immunoglobulin and complement, along with the presence of the CD4(+) and CD8(+) T-lymphocytes, CD20(+) B-lymphocytes, and S-100-positive dendritic cells are also indicative of the endothelial activation next to the internal elastic lamina that they all undergo structural alterations"
+        }
+      ]
+    },
+    {
+      "text": "Prognosis is closely linked to smoking status. Continued smoking is associated with disease progression, increased risk of amputation, and poorer outcomes. Smoking cessation has a highly protective effect against amputation. The risk of major amputation increases over time, with reported rates of 25% at 5 years, 38% at 10 years, and 46% at 20 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The multivariate analysis demonstrated that the duration of smoking has a significant relationship with adverse outcome, namely major amputation and could not demonstrate an influence of number of cigarettes smoked per day, the age of disease onset or gender on limb salvage from amputation. Smoking cessation had a highly protective effect with respect to avoiding amputations"
+        },
+        {
+          "src": "S7",
+          "quote": "Amputation risk of the long-term results of TAO management are 25% per 5 years, 38% per 10 years and 46% per 20 years"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Strong link to tobacco",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is a nonatherosclerotic inflammatory disorder of unknown etiology that affects small and medium-sized vessels of the extremities and has a strong association with smoking"
+        }
+      ],
+      "value": "Tobacco"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This panarteritis affects men ages between 25 and 35 years"
+        }
+      ],
+      "value": "25-35 years"
+    },
+    {
+      "text": "Prevalence in peripheral arterial disease",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The prevalence of the disease among all patients with peripheral arterial disease varies from as low as 0.5 to 5.6% in Western Europe to as high as 45 to 63% in India"
+        }
+      ],
+      "value": "0.5-63%"
+    },
+    {
+      "text": "Risk of amputation",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Amputation risk of the long-term results of TAO management are 25% per 5 years, 38% per 10 years and 46% per 20 years"
+        }
+      ],
+      "value": "25-46%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The cause of Buerger disease is unknown, but it involves hereditary susceptibility, tobacco exposure, immune and coagulation responses.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology is unknown, but involves hereditary susceptibility, tobacco exposure, immune and coagulation responses."
+        }
+      ]
+    },
+    {
+      "text": "Buerger disease is characterized by blood clots (thrombi) in the medium-sized arteries and veins, along with a marked inflammatory response.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thromboangiitis obliterans (TAO), also known as Buerger disease, is characterized by thrombosis in medium-sized arteries and veins along with a marked inflammatory response."
+        }
+      ]
+    },
+    {
+      "text": "Thrombotic events can lead to limb loss in patients with Buerger disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thrombotic events can lead to limb loss in TAO patients, who are typically young male smokers of low socioeconomic status."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease affects men ages between 25 and 35 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This panarteritis affects men ages between 25 and 35 years"
+        }
+      ],
+      "age": "25-35 years",
+      "title": "Young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the small and medium-sized vessels of the extremities and can involve the arteries, veins, and nerves of the arms and legs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is a nonatherosclerotic inflammatory disorder of unknown etiology that affects small and medium-sized vessels of the extremities and has a strong association with smoking , . This panarteritis affects men ages between 25 and 35 years and can involved arteries, veins and nerves of arm and legs"
+        }
+      ],
+      "part": "Arms and legs",
+      "name": "Extremities"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical criteria, such as the Shionoya criteria, which include a history of smoking, onset before age 50, and the absence of atherosclerotic risk factors. Angiography may show characteristic corkscrew-shaped collaterals, but these are not specific to Buerger disease. Vessel biopsy is rarely needed unless the presentation is atypical.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnostic criteria of TAO still vary, despite the fact that the need for strict criteria was postulated 30 years ago. Some criteria are: Shionoya, Mills and Japanese Ministry of Health and Welfare, but the most used are Shionoya Criteria"
+        },
+        {
+          "src": "S7",
+          "quote": "Clinical criteria 1. Smoking history 2. Onset before the age of 50 years 3. Infrapopliteal arterial occlusions 4. Either upper limb involvement or phlebitis migrans 5. Absence of atherosclerotic risk factors other than smoking."
+        },
+        {
+          "src": "S7",
+          "quote": "Typical arteriographic lesions are described as corkscrew-shaped collaterals, known as Martorell's sign, which may represent compensatory changes in vasa vasorum, in the presence of segmental lesions, or in occlusions in the distal extremity"
+        },
+        {
+          "src": "S7",
+          "quote": "Unfortunately, corkscrew collaterals are not pathognomonic of Buerger's disease as they may be seen in diseases such as systemic lupus erythromatosis, mixed connective tissue disease, scleroderma, CREST (calcinosis, Raynaud's syndrome, oesophageal dysmotility, sclerodactyly and telangiectasia) syndrome or any other small vessel occlusive disease or in patients with cocaine, amphetamine, or cannabis ingestion"
+        },
+        {
+          "src": "S7",
+          "quote": "Vessel biopsy is rarely indicated, unless the patient presents atypically, such as at an older age or with large-sized artery involvement."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Buerger disease can be mistaken for atherosclerosis, other vasculitides, or conditions caused by drug use. It is important to rule out these other causes, as the corkscrew-shaped collaterals seen on angiography can also occur in systemic lupus erythematosus, scleroderma, and in patients using cocaine, amphetamines, or cannabis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The exclusion of arteriosclerosis or risk factors of other occlusive vasculopathies is the most crucial criterion. Vascular disease to be ruled out: arteriosclerosis obliterans, traumatic arterial thrombosis, popliteal arterial entrapping syndrome, occlusive vasculopathy due to systemic lupus erythematosus or scleroderma diffusum, Behcet's disease"
+        },
+        {
+          "src": "S7",
+          "quote": "Unfortunately, corkscrew collaterals are not pathognomonic of Buerger's disease as they may be seen in diseases such as systemic lupus erythromatosis, mixed connective tissue disease, scleroderma, CREST (calcinosis, Raynaud's syndrome, oesophageal dysmotility, sclerodactyly and telangiectasia) syndrome or any other small vessel occlusive disease or in patients with cocaine, amphetamine, or cannabis ingestion"
+        }
+      ],
+      "name": "Atherosclerosis and other vasculitides"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Complete abstinence from all forms of tobacco is the cornerstone of management and has a highly protective effect against amputation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Currently, complete abstinence from the use of all tobacco is the corner stone of management."
+        },
+        {
+          "src": "S7",
+          "quote": "Smoking cessation had a highly protective effect with respect to avoiding amputations"
+        }
+      ],
+      "name": "Smoking cessation",
+      "use": "Cornerstone of management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Iloprost, a prostacyclin analogue, has been shown to be effective in relieving rest pain and healing ulcers in patients with Buerger disease. A randomized trial showed it was more effective than aspirin for ulcer healing and pain relief.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "152 patients with thromboangiitis obliterans (Buerger's disease) and pain from critical leg ischaemia were randomly allocated to receive iloprost, a chemically stable prostacyclin analogue, or low-dose aspirin, for 28 days in a double-blind trial."
+        },
+        {
+          "src": "S17",
+          "quote": "After 21-28 days, 58 (85%) of 68 iloprost-treated patients showed ulcer healing or relief of ischaemic pain, compared with 11 (17%) of 65 in the aspirin-treated group."
+        }
+      ],
+      "name": "Iloprost",
+      "use": "Relief of rest pain and ulcer healing",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Endovascular angioplasty is a technically feasible treatment for patients with critical limb ischemia. A meta-analysis of 15 studies showed a high technical success rate and acceptable limb salvage rates, though reintervention may be needed, especially in patients who continue to smoke.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Overall, 15 eligible studies were included (only endovascular in 11 studies and both endovascular and open repair in 4 studies)."
+        },
+        {
+          "src": "S15",
+          "quote": "Endovascular angioplasty for patients with TO and chronic limb ischemia was associated with optimal safety and low complication rates. The technical success and late outcomes were acceptable."
+        },
+        {
+          "src": "S9",
+          "quote": "Percutaneous transluminal angioplasty can be considered as a technically feasible and potentially effective treatment for patients with TAO and CLI, as well as a last resort for limb salvage when other options have failed. However, reintervention may be required, especially in patients who continue smoking."
+        }
+      ],
+      "name": "Endovascular angioplasty",
+      "use": "Limb salvage in critical limb ischemia",
+      "watch": "Reintervention may be required, especially in patients who continue smoking.",
+      "standing": "In use"
+    },
+    {
+      "text": "Bosentan, a drug that blocks certain blood-vessel signals, may help people with Buerger disease (also called thromboangiitis obliterans) feel better, show better blood-flow scans, and have better blood-vessel lining function. More research is needed to be sure.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Bosentan treatment may result in an improvement of clinical, angiographic and endothelial function outcomes. Bosentan should be investigated further in the management of TAO patients. Larger studies are required to confirm these results."
+        }
+      ],
+      "name": "Bosentan",
+      "use": "Clinical improvement in ulcers and pain",
+      "watch": "Larger studies needed.",
+      "standing": "In trials"
+    },
+    {
+      "text": "The FDA label for isoxsuprine classifies it as possibly effective for the relief of symptoms in thromboangiitis obliterans.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "INDICATIONS Based on a review of this drug by the National Academy of Sciences-National Research and/or other information, the FDA has classified the indications as follows: Possibly Effective For the relief of symptoms associated with cerebrovascular insufficiency. In peripheral vascular disease of arteriosclerosis obliterans, thromboangitis obliterans (Buerger's disease) and Raynaud's disease."
+        }
+      ],
+      "name": "Isoxsuprine",
+      "use": "Relief of symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Omnipaque is a contrast dye used in imaging. Its label says it is indicated for peripheral arteriography.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Intravascular OMNIPAQUE 350 is indicated in adults for angiocardiography (ventriculography, selective coronary arteriography), aortography including studies of the aortic root, aortic arch, ascending aorta, abdominal aorta and its branches, intravenous digital subtraction angiography of the head, neck, abdominal, renal and peripheral vessels, peripheral arteriography, and excretory urography."
+        }
+      ],
+      "name": "Omnipaque",
+      "use": "Imaging of the blood vessels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Buerger disease is not considered a hereditary condition. It is strongly associated with tobacco use, and genetic factors may play a role in susceptibility, but it is not inherited in a simple pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S13",
+          "quote": "The etiology is unknown, but involves hereditary susceptibility, tobacco exposure, immune and coagulation responses."
+        }
+      ],
+      "q": "Is Buerger disease inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy in women with Buerger disease is rare. Some case reports suggest that pregnancy may worsen thrombotic symptoms due to the hypercoagulable state, but other studies indicate that the disease course is not significantly affected by pregnancy.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The small number of published cases have frequently reported worsening of thrombotic symptoms, due to the hypercoagulable state of pregnancy, and potential pregnancy complications of intra-uterine growth restriction and pre-term labour."
+        },
+        {
+          "src": "S29",
+          "quote": "TAO does not seem to affect pregnancy complications, and pregnancy does not seem to interfere with the course of TAO."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does pregnancy affect the course of Buerger disease?",
+      "a": {
+        "text": "Some case reports suggest that pregnancy can worsen thrombotic symptoms due to the hypercoagulable state of pregnancy.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "The small number of published cases have frequently reported worsening of thrombotic symptoms, due to the hypercoagulable state of pregnancy"
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of 224 patients found that pregnancy does not seem to interfere with the course of the disease, and none of the patients experienced a disease flare during pregnancy.",
+        "evidence": [
+          {
+            "src": "S29",
+            "quote": "Among 224 TAO patients, 22.8% were women. Demographic data, clinical manifestations, and outcomes were similar between men and women. Twenty-one (41.2%) women had 48 pregnancies. Thirty-six (75%) pregnancies with on term and complication free delivery occurred. None of the patients experienced a disease flare of TAO during pregnancy. TAO does not seem to affect pregnancy complications, and pregnancy does not seem to interfere with the course of TAO."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm Buerger disease and rule out other conditions?",
+        "How will my smoking history affect my diagnosis and treatment plan?",
+        "What are the Shionoya criteria, and do I meet them?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the treatments being recommended for me?",
+        "How important is it to stop all forms of tobacco, including smokeless tobacco?",
+        "What should I expect from endovascular angioplasty or other procedures?"
+      ]
+    },
+    {
+      "when": "Lifestyle",
+      "qs": [
+        "What daily activities or movements should I avoid to protect my limbs?",
+        "How can I manage pain and prevent sores from getting worse?",
+        "What signs should I watch for that would mean I need to seek urgent care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear whether the initial process in Buerger disease is thrombosis or inflammation, which makes it difficult to determine the best treatment approach.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is still unknown whether the initial process is thrombosis or inflammation, so it is difficult to ascertain whether managing inflammation or thrombosis improves the outcome of the disease."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific biomarker that can definitively differentiate Buerger disease from atherosclerosis or other vasculitides.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "to our knowledge, there is no specific and definitive marker for differentiating TAO from atherosclerosis or vasculitis."
+        }
+      ]
+    }
+  ]
+}

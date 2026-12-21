@@ -1,0 +1,535 @@
+{
+  "orpha": "3286",
+  "slug": "catecholaminergic-polymorphic-ventricular-tachycardia",
+  "name": "Catecholaminergic polymorphic ventricular tachycardia",
+  "synonyms": [
+    "Bidirectional ventricular tachycardia induced by catecholamine",
+    "CPVT",
+    "Malignant paroxysmal ventricular tachycardia",
+    "Polymorphic ventricular tachycardia induced by catecholamines"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3286",
+      "url": "https://www.orpha.net/en/disease/detail/3286",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "De 2015: Clinical Management of Catecholaminergic Polymorphic Ventricular Tachycardia: The Role of Left Cardiac Sympathetic Denervation",
+      "url": "https://doi.org/10.1161/circulationaha.115.015731",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kaufman 2009: Mechanisms and clinical management of inherited channelopathies: long QT syndrome, Brugada syndrome, catecholaminergic polymorphic ventricular tachycardia, and short QT syndrome",
+      "url": "https://doi.org/10.1016/j.hrthm.2009.02.009",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pflaumer 2012: Guidelines for the diagnosis and management of Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1016/j.hlc.2011.10.008",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Paludan-Müller 2017: Integration of 60,000 exomes and ACMG guidelines question the role of Catecholaminergic Polymorphic Ventricular Tachycardia-associated variants",
+      "url": "https://doi.org/10.1111/cge.12847",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Wleklinski 2020: Molecular and tissue mechanisms of catecholaminergic polymorphic ventricular tachycardia",
+      "url": "https://doi.org/10.1113/jp276757",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Roston 2018: Implantable cardioverter-defibrillator use in catecholaminergic polymorphic ventricular tachycardia: A systematic review",
+      "url": "https://doi.org/10.1016/j.hrthm.2018.06.046",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Roston 2021: Burst Exercise Testing Can Unmask Arrhythmias in Patients With Incompletely Penetrant Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1016/j.jacep.2021.02.013",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Singh 2019: Sudden cardiac death in Long QT syndrome (LQTS), Brugada syndrome, and catecholaminergic polymorphic ventricular tachycardia (CPVT)",
+      "url": "https://doi.org/10.1016/j.pcad.2019.05.006",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Pérez-Riera 2018: Catecholaminergic polymorphic ventricular tachycardia, an update",
+      "url": "https://doi.org/10.1111/anec.12512",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Imberti 2016: Clinical Challenges in Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1016/j.hlc.2016.01.012",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Kannankeril 2017: Efficacy of Flecainide in the Treatment of Catecholaminergic Polymorphic Ventricular Tachycardia: A Randomized Clinical Trial",
+      "url": "https://doi.org/10.1001/jamacardio.2017.1320",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Penttinen 2015: Antiarrhythmic Effects of Dantrolene in Patients with Catecholaminergic Polymorphic Ventricular Tachycardia and Replication of the Responses Using iPSC Models",
+      "url": "https://doi.org/10.1371/journal.pone.0125366",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Ng 2020: An International Multicenter Evaluation of Inheritance Patterns, Arrhythmic Risks, and Underlying Mechanisms of CASQ2 -Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1161/circulationaha.120.045723",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Peltenburg 2022: An International Multicenter Cohort Study on β-Blockers for the Treatment of Symptomatic Children With Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1161/circulationaha.121.056018",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Cheung 2019: Pregnancy in Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://doi.org/10.1016/j.jacep.2018.10.019",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Catecholaminergic polymorphic ventricular tachycardia is a rare inherited heart rhythm disorder. It causes dangerous, fast heartbeats during exercise or strong emotion, even though the heart looks normal at rest.",
+    "evidence": [
+      {
+        "src": "S16",
+        "quote": "Catecholaminergic polymorphic ventricular tachycardia is a rare devastating lethal inherited disorder or sporadic cardiac ion channelopathy characterized by unexplained syncopal episodes, and/or sudden cardiac death (SCD), aborted SCD (ASCD), or sudden cardiac arrest (SCA) observed in children, adolescents, and young adults without structural heart disease, consequence of adrenergically mediated arrhythmias: exercise-induced, by acute emotional stress, atrial pacing, or β-stimulant infusion, even when the electrocardiogram is normal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CPVT is an inherited arrhythmia syndrome where the heart's electrical system misfires during high adrenaline states. The resting electrocardiogram is usually normal, and the heart structure is typically healthy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT) is an inherited arrhythmia syndrome, characterised by polymorphic ventricular tachycardia induced by adrenergic stress. CPVT can be caused by mutations the cardiac ryanodine receptor gene (RYR2) or mutations in the cardiac calsequestrin gene CASQ2. Structural heart disease is usually absent and the baseline ECG is usually normal."
+        }
+      ]
+    },
+    {
+      "text": "The condition is primarily caused by mutations in genes that control calcium release in heart muscle cells. These include RYR2, CASQ2, TRDN, CALM1, CALM2, and CALM3.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "At present, mutations in six genes involved in SR calcium release have been identified as the genetic cause of CPVT: RYR2 (encoding ryanodine receptor calcium release channel), CASQ2 (encoding cardiac calsequestrin), TRDN (encoding triadin), CALM1, CALM2 and CALM3 (encoding identical calmodulin protein)."
+        }
+      ]
+    },
+    {
+      "text": "Beta-blockers are the first-line treatment, but they do not work for everyone. Flecainide is an additional medicine that has shown promise in reducing arrhythmias when beta-blockers are not enough.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Besides removal of triggers treatment with beta blockers is currently a class I indication in clinically diagnosed patients. Beta blockage should be titrated up to an effective level. The addition of flecainide seems to be a promising approach in patients where arrhythmias are not completely suppressed by beta blockers."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may consider an implantable cardioverter-defibrillator (ICD) or a surgery called left cervical sympathetic denervation under special circumstances.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A cardioverter-defibrillator (ICD) or left cervical sympathetic denervation might be considered under special circumstances."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition is inherited, family members should be tested. Genetic counselling is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counselling is recommended and all first degree relatives should be properly evaluated."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Ventricular tachycardia: Very frequent (99-80%). Cardiac arrest: Frequent (79-30%). Palpitations: Frequent (79-30%). Vertigo: Frequent (79-30%). Supraventricular tachycardia: Frequent (79-30%). Atrial fibrillation: Frequent (79-30%). Polymorphic ventricular tachycardia: Frequent (79-30%). Syncope: Occasional (29-5%). Sudden cardiac death: Occasional (29-5%). Ventricular fibrillation: Occasional (29-5%)."
+        }
+      ],
+      "value": "Ventricular tachycardia"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to adulthood"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Fainting during exercise or strong emotion is a sign of a dangerous heart rhythm. It needs immediate medical attention to prevent a more serious event.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Catecholaminergic polymorphic ventricular tachycardia is a rare devastating lethal inherited disorder or sporadic cardiac ion channelopathy characterized by unexplained syncopal episodes, and/or sudden cardiac death (SCD), aborted SCD (ASCD), or sudden cardiac arrest (SCA) observed in children, adolescents, and young adults without structural heart disease, consequence of adrenergically mediated arrhythmias: exercise-induced, by acute emotional stress, atrial pacing, or β-stimulant infusion, even when the electrocardiogram is normal."
+        }
+      ],
+      "sign": "Fainting during exercise or strong emotion"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits a change in a gene that controls calcium in heart muscle cells.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "At present, mutations in six genes involved in SR calcium release have been identified as the genetic cause of CPVT: RYR2 (encoding ryanodine receptor calcium release channel), CASQ2 (encoding cardiac calsequestrin), TRDN (encoding triadin), CALM1, CALM2 and CALM3 (encoding identical calmodulin protein)."
+        }
+      ]
+    },
+    {
+      "text": "The deadly arrhythmias are caused by unregulated calcium release from the sarcoplasmic reticulum.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is now established that the deadly arrhythmias are caused by unregulated 'pathological' calcium release from the sarcoplasmic reticulum (SR), the major calcium storage organelle in striated muscle."
+        }
+      ]
+    },
+    {
+      "text": "CPVT is a condition where the heart beats in an irregular, fast rhythm. This rhythm is triggered by stress or excitement. The full name is Catecholaminergic Polymorphic Ventricular Tachycardia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT) is an inherited arrhythmia syndrome, characterised by polymorphic ventricular tachycardia induced by adrenergic stress."
+        }
+      ]
+    },
+    {
+      "text": "The combination of the genetic change and adrenaline triggers a fast, irregular heart rhythm.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Catecholaminergic polymorphic ventricular tachycardia is a rare devastating lethal inherited disorder or sporadic cardiac ion channelopathy characterized by unexplained syncopal episodes, and/or sudden cardiac death (SCD), aborted SCD (ASCD), or sudden cardiac arrest (SCA) observed in children, adolescents, and young adults without structural heart disease, consequence of adrenergically mediated arrhythmias: exercise-induced, by acute emotional stress, atrial pacing, or β-stimulant infusion, even when the electrocardiogram is normal."
+        }
+      ]
+    },
+    {
+      "text": "This fast rhythm can cause fainting, palpitations, or in severe cases, cardiac arrest.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Ventricular tachycardia: Very frequent (99-80%). Cardiac arrest: Frequent (79-30%). Palpitations: Frequent (79-30%). Vertigo: Frequent (79-30%). Supraventricular tachycardia: Frequent (79-30%). Atrial fibrillation: Frequent (79-30%). Polymorphic ventricular tachycardia: Frequent (79-30%). Syncope: Occasional (29-5%). Sudden cardiac death: Occasional (29-5%). Ventricular fibrillation: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can start in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Age of onset"
+    },
+    {
+      "text": "In a study of people with a specific gene change (CASQ2), the median age of onset for those who experienced a potentially fatal arrhythmic event was 7 years.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Among CASQ2 homozygotes and compound heterozygotes, clinical penetrance was 97.1% and 26 of 34 (76.5%) individuals had experienced a potentially fatal arrhythmic event with a median age of onset of 7 years (95% CI, 6-11)."
+        }
+      ],
+      "age": "Around 7 years",
+      "title": "Onset in CASQ2-related CPVT"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart is the main organ affected. The condition causes dangerous, fast heart rhythms that can lead to fainting or cardiac arrest.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Catecholaminergic polymorphic ventricular tachycardia is a rare devastating lethal inherited disorder or sporadic cardiac ion channelopathy characterized by unexplained syncopal episodes, and/or sudden cardiac death (SCD), aborted SCD (ASCD), or sudden cardiac arrest (SCA) observed in children, adolescents, and young adults without structural heart disease, consequence of adrenergically mediated arrhythmias: exercise-induced, by acute emotional stress, atrial pacing, or β-stimulant infusion, even when the electrocardiogram is normal."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People who share a parent or child with someone who has CPVT should be checked. This includes genetic advice.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counselling is recommended and all first degree relatives should be properly evaluated."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Evaluation of first-degree relatives",
+      "who": "First-degree relatives",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult because the resting electrocardiogram is normal. Doctors may use exercise testing to try to trigger the abnormal heart rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with CPVT present with exercise-induced syncope and sudden cardiac death but normal resting electrocardiograms. Exercise or isoproterenol infusion may cause increased ventricular ectopy or bidirectional ventricular tachycardia."
+        }
+      ]
+    },
+    {
+      "text": "Standard exercise tests may not always be sensitive enough to find the problem. A newer type of test called 'burst exercise testing' may be more effective.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Catecholaminergic polymorphic ventricular tachycardia (CPVT) is characterized by cardiac arrest during sudden exertion. However, standard exercise stress testing (EST) lacks sensitivity, leading to misdiagnosis and undertreatment. After a nondiagnostic standard gradual EST, we report 6 patients who underwent a novel burst exercise test characterized by sudden high workload at the outset of testing. In 5 of 6 patients, the burst EST induced new and more complex arrhythmias versus standard EST, which compelled medication initiation in 3 patients."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can help confirm the diagnosis, but it only finds a cause in about half of cases.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In addition, the diagnostic process remains very challenging and can be supported by genetic analysis in only about half of the cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CPVT can look like other inherited heart rhythm problems, such as long QT syndrome or Brugada syndrome. All of these can cause fainting or sudden death.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In this review, we will focus on the presentation and management of three major inherited syndromes that lead to SCD in patients without structural heart disease: long QT syndrome (LQTS), Brugada syndrome, and catecholaminergic polymorphic ventricular tachycardia (CPVT). All these syndromes can present in patients who are asymptomatic or, at the other extreme, with syncope and even SCD."
+        }
+      ],
+      "name": "Long QT syndrome, Brugada syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Nadolol, or propranolol if nadolol is unavailable, should be the preferred beta-blocker for treating symptomatic children with CPVT.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Nadolol, or propranolol if nadolol is unavailable, should be the preferred β-blocker for treating symptomatic children with CPVT."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "Preferred treatment for symptomatic children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Flecainide is a medicine that can be added to beta-blockers if they are not enough. It has been shown to reduce the number of dangerous heart rhythms during exercise.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In this randomized clinical trial of patients with CPVT, flecainide plus β-blocker significantly reduced ventricular ectopy during exercise compared with placebo plus β-blocker and β-blocker alone."
+        }
+      ],
+      "name": "Flecainide",
+      "use": "Added to beta-blockers if they are not enough",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In this group of people with CPVT, implantable cardioverter defibrillators were common. They were linked to many shocks and complications.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In this population with CPVT, ICDs were common and associated with a high burden of shocks and complications."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "Common in CPVT",
+      "watch": "High risk of shocks and complications",
+      "standing": "In use"
+    },
+    {
+      "text": "Left cardiac sympathetic denervation (LCSD) is an effective antifibrillatory intervention for patients with CPVT. It can be considered when syncope occurs despite optimal medical therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LCSD is an effective antifibrillatory intervention for patients with CPVT. Whenever syncope occurs despite optimal medical therapy, LCSD could be considered the next step rather than an ICD and could complement ICDs in patients with recurrent shocks."
+        }
+      ],
+      "name": "Left cardiac sympathetic denervation (LCSD)",
+      "use": "When syncope occurs despite optimal medical therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dantrolene is a medicine. It was given by drip to a small group of people with a specific type of CPVT. It reduced extra heartbeats in some of them.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "In conclusion, we demonstrate that dantrolene given intravenously shows antiarrhythmic effects in a portion of CPVT1 patients and that iPSC derived CM models replicate these individual drug responses."
+        }
+      ],
+      "name": "Dantrolene",
+      "use": "Studied in a small group of patients with a specific type of CPVT",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "CPVT can be passed down in two ways. In one way, one changed gene copy is enough. In the other, two changed gene copies are needed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is CPVT inherited?"
+    },
+    {
+      "text": "Parents, siblings and children of someone with CPVT should be checked. Genetic counselling is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counselling is recommended and all first degree relatives should be properly evaluated."
+        }
+      ],
+      "q": "Who else in the family should be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy does not seem to raise the risk of heart events in people with CPVT, if they take their beta-blocker medicine.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The combined pregnancy and postpartum arrhythmic risk in CPVT patients was not elevated compared with the nonpregnant period. Most patients had pregnancies before diagnosis, and all patients with events were not taking beta-blockers at the time of the event."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Removing triggers is part of the treatment for CPVT.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Besides removal of triggers treatment with beta blockers is currently a class I indication in clinically diagnosed patients."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the prevalence of CPVT 1 in 10,000 or 1 in 132?",
+      "a": {
+        "text": "One source estimates the prevalence to be 1 in 10,000.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "CPVT has an estimated prevalence of 1:10,000 and has mainly been associated with variants in calcium-regulating genes."
+          }
+        ]
+      },
+      "b": {
+        "text": "One study predicted the prevalence to be 1 in 132.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "We predicted the CPVT prevalence to be 1:132."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of CPVT does my child have, and what does that mean for their risk?",
+        "Which beta-blocker is best for my child, and how will we know if it is working?",
+        "What triggers should we avoid in daily life, and how strict do we need to be?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "If the beta-blocker is not enough, what are the next steps, like flecainide or an ICD?",
+        "What are the pros and cons of an ICD for my child?",
+        "Is left cardiac sympathetic denervation (LCSD) an option for us, and what does the surgery involve?"
+      ]
+    },
+    {
+      "when": "For the whole family",
+      "qs": [
+        "Who else in our family should be tested, and what will that testing involve?",
+        "What does the genetic result mean for my other children and future pregnancies?",
+        "How can we get support for the emotional stress of living with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular mechanisms that cause the dangerous calcium release in heart cells are not fully understood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Important questions remain regarding the molecular mechanisms that are responsible for the pathological calcium release, regarding the tissue origin of the arrhythmic beats that initiate ventricular tachycardia, and regarding optimal therapeutic approaches."
+        }
+      ]
+    },
+    {
+      "text": "It is not always clear which patients will benefit most from an ICD or other strong treatments.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Determining which patients need pharmacologic treatment and those who would benefit from more aggressive treatment such as sympathectomies and implantable defibrillators is not always clear."
+        }
+      ]
+    },
+    {
+      "text": "The true number of people with CPVT is still unknown. It may be higher than expected.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Firstly, from an epidemiological standpoint the actual prevalence of CPVT is still unknown and possibly underestimated."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "orpha": "49042",
+  "slug": "dentinogenesis-imperfecta",
+  "name": "Dentinogenesis imperfecta",
+  "synonyms": [
+    "DGI",
+    "DGI without OI",
+    "DI",
+    "Dentinogenesis imperfecta without osteogenesis imperfecta",
+    "Non-syndromic DGI",
+    "Non-syndromic dentinogenesis imperfecta",
+    "Opalescent teeth without OI",
+    "Opalescent teeth without osteogenesis imperfecta"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:49042",
+      "url": "https://www.orpha.net/en/disease/detail/49042",
+      "kind": "orphanet"
+    },
+    "S5": {
+      "label": "Stephen 2002: Dental management of severe dentinogenesis imperfecta in a mild form of osteogenesis imperfecta",
+      "url": "https://doi.org/10.17796/jcpd.26.2.r852g46052604266",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Azpiazu-Flores 2022: Interdisciplinary Management of a Patient with Dentinogenesis Imperfecta Type II Using a Combination of CAD-CAM and Analog Techniques: A Clinical Report",
+      "url": "https://doi.org/10.1111/jopr.13556",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Akhlaghi 2016: Dental Management of a Child with Dentinogenesis Imperfecta: A Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27928242/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Dhaliwal 2010: Dentinogenesis imperfecta--clinical presentation and management",
+      "url": "https://doi.org/10.12968/denu.2010.37.6.364",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Sawan 2021: Clear Aligners in Patients with Amelogenesis and Dentinogenesis Imperfecta",
+      "url": "https://doi.org/10.1155/2021/7343094",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gadi 2023: Morphological and Ultrastructural Collagen Defects: Impact and Implications in Dentinogenesis Imperfecta",
+      "url": "https://doi.org/10.3390/dj11040095",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Garrocho-Rangel 2019: Dentinogenesis Imperfecta Type II in Children: A Scoping Review",
+      "url": "https://doi.org/10.17796/1053-4625-43.3.1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Zhang 2024: A novel approach to full-mouth rehabilitation of dentinogenesis imperfecta type II: Case series with review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000036882",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Riou 2025: Physiology of dentinogenesis and pathophysiology of dentinogenesis imperfecta: how does it affect dentin structure and biomechanics?",
+      "url": "https://doi.org/10.1016/j.actbio.2025.10.009",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Gilani 2025: The genetics of non-syndromic dentinogenesis imperfecta: a systematic review",
+      "url": "https://doi.org/10.1007/s40368-024-00992-6",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Gulati 2019: A histological continuum between dentinogenesis imperfecta and dentin dysplasia: A case report with literature review",
+      "url": "https://doi.org/10.4103/ijdr.ijdr_318_18",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dentinogenesis imperfecta is a rare inherited condition that makes the hard tissue inside the teeth, called dentin, form incorrectly. This makes teeth look discolored, wear down quickly, and become fragile. It usually appears in childhood when the first teeth come in.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Yellow-brown discoloration of the teeth: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Fragile teeth: Frequent (79-30%)."
+      },
+      {
+        "src": "S7",
+        "quote": "Defective dentin development results in discolored teeth that are prone to wear and fracture."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dentinogenesis imperfecta (DI) is a hereditary disorder affecting the development of dentin, the hard tissue beneath the enamel. It is inherited in an autosomal dominant pattern, meaning one copy of the altered gene is enough to cause the condition. The condition can occur on its own or as part of a syndrome, most notably osteogenesis imperfecta (OI), a condition that affects bone strength.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S8",
+          "quote": "Dentinogenesis imperfecta (DI) is a hereditary condition which affects the development of dentine in both the primary and permanent dentitions."
+        },
+        {
+          "src": "S5",
+          "quote": "Dentinogenesis Imperfecta (DI), in which the teeth are discolored, translucent and brittle, can occur in isolation as a familial trait and as a component of the skeletal dysplasia Osteogenesis Imperfecta (OI)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is classified into three main types. Type I is associated with osteogenesis imperfecta. Type II, also known as hereditary opalescent dentin, affects both the primary and permanent teeth equally. Type III is a rare form, often described as having a 'shell-like' appearance, that has only been reported in patients from Brandywine.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dentinogensis imperfecta has been classified by Shields et al, into three categories: Type I is associated with osteogenesis imperfecta. Primary teeth are more severely affected than permanent teeth. In Type II, which is also known as heredity opalescent dentin, primary and permanent dentition are equally affected. Type III is rare and most commonly affects the permanent dentition, and gives them a shell-like appearance. It has only been reported in patients from Brandywine, where there is a large population of patients suffering from this condition."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, the teeth often appear discolored, ranging from amber and translucent to greyish-brown. The enamel is prone to chipping away from the underlying dentin, which leads to rapid wear and a reduction in the height of the teeth. Radiographically, a hallmark feature is the early obliteration of the pulp chamber and root canals.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common clinical manifestations of DI are tooth discoloration (varying from amber-like translucent gray or brownish purple to yellowish brown) and excessive tooth wear. The enamel might peel off to leave dentin exposed, making it susceptible to severe and rapid decay."
+        },
+        {
+          "src": "S7",
+          "quote": "Other features of DI include bulbous crowns with marked cervical constrictions and partial or total precocious obliteration of pulpal space."
+        },
+        {
+          "src": "S13",
+          "quote": "Structural defects are characterized by bulbous crowns, cervical constrictions, small pulp chambers, and partially or completely obliterated root canals."
+        }
+      ]
+    },
+    {
+      "text": "Management is primarily focused on preserving the remaining tooth structure. In children, the placement of stainless steel crowns on primary molars as soon as they erupt is a common strategy to prevent excessive loss of tooth structure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In order to prevent excessive loss of tooth structure, placement of stainless steel crowns (SSCs) on deciduous and young permanent posterior teeth is recommended as soon as such teeth erupt."
+        },
+        {
+          "src": "S13",
+          "quote": "Early restoration of primary molars and permanent first molars during mixed dentition with stainless steel crowns is an effective method to prevent tooth wear."
+        }
+      ]
+    },
+    {
+      "text": "The underlying cause of the condition is a defect in the formation of dentin. In the isolated forms, this is most commonly linked to mutations in the dentin sialophosphoprotein (DSPP) gene. Teeth with the condition show abnormal collagen structure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dentinogenesis imperfecta (DI) is a hereditary dentin defect caused by an autosomal dominant mutation in dentin sialophosphoprotein gene."
+        },
+        {
+          "src": "S16",
+          "quote": "DSPP mutations were the most frequently reported, with 59 documented mutations."
+        },
+        {
+          "src": "S10",
+          "quote": "The most prevalent findings on collagen in DI teeth were increased coarse collagen fibres and decreased fibre quantity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        },
+        {
+          "src": "S7",
+          "quote": "Dentinogensis imperfecta (DI) is the most common hereditary disorder of dentin formation (1:8000), which is inherited as an autosomal dominant trait with high penetrance and a low mutation rate."
+        }
+      ],
+      "value": "1 in 8,000 (general) or 1 to 5 in 10,000 (Europe)"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "A key feature of the condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Obliteration of the pulp chamber: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Obliterated pulp chamber"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DSPP gene is passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S7",
+          "quote": "Dentinogenesis imperfecta (DI) is a hereditary dentin defect caused by an autosomal dominant mutation in dentin sialophosphoprotein gene."
+        }
+      ]
+    },
+    {
+      "text": "This change means the dentin does not develop correctly. The dentin becomes weak and is prone to wear and fracture.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Defective dentin development results in discolored teeth that are prone to wear and fracture."
+        },
+        {
+          "src": "S10",
+          "quote": "The most prevalent findings on collagen in DI teeth were increased coarse collagen fibres and decreased fibre quantity."
+        }
+      ]
+    },
+    {
+      "text": "The hard outer layer of enamel chips away easily, exposing the softer dentin underneath.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The enamel might peel off to leave dentin exposed, making it susceptible to severe and rapid decay."
+        },
+        {
+          "src": "S14",
+          "quote": "Clinically, the enamel of DI-affected teeth detaches quickly from the dentin, leading to rapid wear of the dentin under normal masticatory forces."
+        }
+      ]
+    },
+    {
+      "text": "The exposed dentin wears down very quickly with normal chewing.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Clinically, the enamel of DI-affected teeth detaches quickly from the dentin, leading to rapid wear of the dentin under normal masticatory forces."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, the space inside the tooth where the nerve lives (the pulp chamber) fills in.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Other features of DI include bulbous crowns with marked cervical constrictions and partial or total precocious obliteration of pulpal space."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is usually noticed in childhood. The primary teeth are often more severely affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S9",
+          "quote": "The primary dentition has a more striking appearance than the secondary dentition, which seems to be less impacted."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The permanent teeth are also affected but often appear less severe than the primary teeth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The primary dentition has a more striking appearance than the secondary dentition, which seems to be less impacted."
+        },
+        {
+          "src": "S13",
+          "quote": "DI affects both primary and permanent teeth, but even though primary teeth are often more severely affected."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Discolored teeth are a frequent feature. The pulp chamber inside the tooth fills in, which is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Yellow-brown discoloration of the teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Obliteration of the pulp chamber: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Some people with the condition may have loose or hypermobile joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "In the form of the condition that is part of osteogenesis imperfecta, the bones are also affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dentinogenesis Imperfecta (DI), in which the teeth are discolored, translucent and brittle, can occur in isolation as a familial trait and as a component of the skeletal dysplasia Osteogenesis Imperfecta (OI)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "In some cases, the white part of the eye (the sclera) may have a bluish tint, which is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blue sclerae: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made based on the appearance of the teeth and a family history of the condition.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The diagnosis is based on family history, and detailed clinical examination, while genetic diagnosis may become useful in the future once sufficient disease-causing mutations have been discovered."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in genes such as DSPP, COL1A1, or COL1A2.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "It highlights the role of DSPP, COL1A1 and COL1A2 and the potential involvement of other genes, emphasizing the effectiveness of whole-exome sequencing in identifying causative mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another genetic condition that affects the teeth. It can be very difficult to tell apart from dentinogenesis imperfecta, and some experts believe they are part of the same spectrum of disease.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Dentinogenesis Imperfecta and dentin dysplasia are genetic oral diseases inherited in a simple autosomal dominant mode, with high penetrance and a low mutation rate. Both of them are present with bulbous crowns, marked cervical constrictions, severe attritions, few periapical radiolucencies, and premature tooth loss."
+        },
+        {
+          "src": "S18",
+          "quote": "Here, we present a case with overlapping features of both dentinogenesis imperfecta and dentin dysplasia asserting both the anomalies to be part of the same continuum of the genetic event."
+        }
+      ],
+      "name": "Dentin dysplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stainless steel crowns are a common first-line treatment for the back teeth in children. They are placed as soon as the teeth come in to protect them from wearing down too quickly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In order to prevent excessive loss of tooth structure, placement of stainless steel crowns (SSCs) on deciduous and young permanent posterior teeth is recommended as soon as such teeth erupt."
+        }
+      ],
+      "name": "Stainless steel crowns",
+      "use": "To protect primary and young permanent back teeth from wear",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For more severe cases, full-coverage crowns may be needed. These can be complex to fit because the teeth are often worn down and have little structure left to hold onto.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The full-coverage crowns are the preferred choice for the teeth with extensive tooth wear. However, the worn teeth are always unable to provide sufficient retention for crowns restoration."
+        }
+      ],
+      "name": "Full-coverage crowns",
+      "use": "To restore teeth that are severely worn down",
+      "watch": "The worn teeth may not provide enough structure for the crown to stay in place, and the restorations can come loose.",
+      "standing": "In use"
+    },
+    {
+      "text": "Computer-aided design and manufacturing (CAD/CAM) technology is increasingly used to help plan and make complex restorations. It can be used to create guides for placing dental implants or to make precise crowns and bridges.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Computer-aided design and computer-aided manufacturing (CAD-CAM) technologies permit the creation of highly accurate devices and dental prostheses that simplify the planning and execution of advanced implant surgery and full-mouth rehabilitation."
+        },
+        {
+          "src": "S13",
+          "quote": "CAD/CAM procedures, permitting accurate and effective treatment, possess promising potential in the treatment of DI-affected dentitions."
+        }
+      ],
+      "name": "CAD/CAM technology",
+      "use": "To plan and create complex restorations and guides for surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic treatment, such as braces or clear aligners, can be used to correct the position of the teeth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There are many forms of orthodontic management for AI and DI, including removable appliances, functional appliances, and fixed appliances."
+        }
+      ],
+      "name": "Orthodontic treatment",
+      "use": "To correct the position of the teeth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In some cases, dental implants may be used to replace teeth that cannot be saved.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The implant-supported fixed or removable dentures is a predictable approach, but the cost is expensive and the implant placement should be prudently planned."
+        }
+      ],
+      "name": "Dental implants",
+      "use": "To replace teeth that have been lost",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can appear in every generation of a family.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a Cape Town family, 20 persons in 3 generations had mild OI, with the additional manifestation of severe DI."
+        }
+      ],
+      "q": "Why does it affect family members differently?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The appearance of the teeth can be a source of embarrassment for children and young people. Early treatment can help improve the look of the teeth and support a child's confidence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early diagnosis and proper treatment are necessary to achieve better functional and esthetic results and minimize nutritional deficiencies and psychosocial distress."
+        }
+      ],
+      "title": "School and social life"
+    },
+    {
+      "text": "Treatment aims to restore the ability to chew, improve esthetics and speech, and reduce the tendency to develop caries, periapical lesions and pain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "to re-establish the oral mastication, esthetics, and speech, and the development of vertical growth of alveolar bone and facial muscles; to reduce the tendency to develop caries, periapical lesions and pain; to preserve vitality, form, and size of the dentition"
+        }
+      ],
+      "title": "Eating and drinking"
+    },
+    {
+      "text": "Good oral hygiene is essential to prevent further damage to the teeth and to keep the gums healthy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Periodontal therapy requires intensive care and good oral hygiene to protect dental hard tissues and restorations from deteriorating further from caries."
+        }
+      ],
+      "title": "Oral hygiene"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are types II and III of the condition the same?",
+      "a": {
+        "text": "Some experts believe that types II and III are the same condition, just with different levels of severity. They suggest that type II is a moderate form and type III is a severe form.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In their review, it was suggested that types II and III DI are the same condition with variably severity. They denoted type II as moderate DI and type III as severe DI."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts still use the traditional classification, which sees type II and type III as separate conditions based on their different appearances.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Dentinogensis imperfecta has been classified by Shields et al, into three categories: Type I is associated with osteogenesis imperfecta. Primary teeth are more severely affected than permanent teeth. In Type II, which is also known as heredity opalescent dentin, primary and permanent dentition are equally affected. Type III is rare and most commonly affects the permanent dentition, and gives them a shell-like appearance."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of dentinogenesis imperfecta does my child have?",
+        "Will my child's permanent teeth be affected in the same way as their baby teeth?",
+        "What is the main goal of the treatment plan?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Why have you recommended this type of restoration?",
+        "How long will the treatment take, and how many visits will it need?",
+        "What are the risks of the treatment, and what are the alternatives?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will my child need to see the dentist for check-ups?",
+        "What should we do if a restoration comes loose or breaks?",
+        "Are there any foods or habits we should avoid to protect the teeth?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way in which the genetic changes lead to the problems seen in the teeth is not fully understood. More research is needed to understand the detailed structure of the dentin in this condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although the formation, structure, and biomechanical properties of dentin are well-studied, the impact of dentinogenesis imperfecta (DI) on dentin tissue structure and properties remains poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to make restorations that bond more effectively to the abnormal dentin. This is an area of active research.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The use of adhesive systems that have the capability to form chemical bonds with collagen fibres is an area of research for the future of restorative dentistry in DI patients."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "orpha": "1114",
+  "slug": "aplasia-cutis-congenita",
+  "name": "Aplasia cutis congenita",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1114",
+      "url": "https://www.orpha.net/en/disease/detail/1114",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bharti 2011: Aplasia cutis congenita: clinical management of a rare congenital anomaly",
+      "url": "https://doi.org/10.1097/scs.0b013e3181f73937",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Browning 2013: Aplasia cutis congenita: approach to evaluation and management",
+      "url": "https://doi.org/10.1111/dth.12106",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Silberstein 2014: Aplasia cutis congenita: clinical management and a new classification system",
+      "url": "https://doi.org/10.1097/prs.0000000000000638",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ahcan 2002: Management of aplasia cutis congenita in a non-scalp location",
+      "url": "https://doi.org/10.1054/bjps.2002.3915",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Başterzi 2007: Aplasia cutis congenita of the scalp and calvarium: conservative wound management with novel wound dressing materials",
+      "url": "https://doi.org/10.1097/01.scs.0000246500.84935.4f",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Humphrey 2018: A practical approach to the evaluation and treatment of an infant with aplasia cutis congenita",
+      "url": "https://doi.org/10.1038/jp.2017.142",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Perry 2017: Aplasia cutis congenita type V: a case report and review of the literature",
+      "url": "https://doi.org/10.1111/ijd.13611",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Yang 2020: Aplasia cutis congenita in Korea: Single center experience and literature review",
+      "url": "https://doi.org/10.1111/ped.14192",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Bouali 2024: Large aplasia cutis congenita of the vertex conservative management",
+      "url": "https://doi.org/10.1007/s00381-023-06190-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Thadchanamoorthy 2021: Multiple aplasia cutis congenita type V and fetus papyraceous: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-021-02662-3",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Kariminejad 2019: Widespread aplasia cutis congenita in sibs with PLEC1 and ITGB4 variants",
+      "url": "https://doi.org/10.1002/ajmg.a.61260",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Marneros 2024: Aplasia Cutis Congenita Pathomechanisms Reveal Key Regulators of Skin and Skin Appendage Morphogenesis",
+      "url": "https://doi.org/10.1016/j.jid.2024.05.014",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Mukhtar-Yola 2020: Aplasia cutis congenita: a report of two cases from National Hospital Abuja, Nigeria and review of the literature",
+      "url": "https://doi.org/10.11604/pamj.2020.36.291.24523",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Schaffer 2008: Symmetric truncal aplasia cutis congenita following multifetal reduction of a sextuplet pregnancy",
+      "url": "https://doi.org/10.1016/j.jpeds.2008.07.009",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Kuemmet 2020: Low risk of clinically important central nervous system dysraphism in a cohort study of 69 patients with isolated aplasia cutis congenita of the head",
+      "url": "https://doi.org/10.1111/pde.14117",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Sasi 2026: Suspected SCALP syndrome (sebaceous nevus, CNS malformations, aplasia cutis congenita, limbal dermoid, and pigmented nevus) and the spectrum of mosaic RASopathies: ophthalmic and systemic manifestations in a paediatric cohort",
+      "url": "https://doi.org/10.1080/13816810.2026.2758263",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Aplasia cutis congenita is a rare birth condition where skin is missing, usually on the top of the head. It can be isolated or associated with other conditions.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aplasia cutis congenita (ACC) is a rare congenital disorder characterized by absence of skin and adjacent tissue that usually affects the scalp, but any part of the body may be affected."
+      },
+      {
+        "src": "S3",
+        "quote": "Aplasia cutis congenita (ACC) refers to any condition in which there is absence of skin at birth. This can be isolated ACC occurring on the scalp, with or without underlying ectopic neural tissue, or ACC can be associated with other conditions such as Adams-Oliver syndrome or epidermolysis bullosa."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aplasia cutis congenita (ACC) is a group of different conditions where a baby is born without some skin. It often shows up as one missing patch on the top of the head. In some cases, it can also affect deeper parts, such as the skull or the tough covering of the brain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Aplasia cutis congenita (ACC) is a heterogeneous group of disorders characterized by localized or widespread absence of skin."
+        },
+        {
+          "src": "S10",
+          "quote": "Aplasia cutis congenita (ACC) is a relatively rare congenital anomaly that most commonly occurs as a solitary cutaneous defect on the scalp. Depth of involvement varies, and involvement of deeper calvarium and dural structures can be seen in more severe cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare, with a prevalence at birth of 1 to 5 per 10,000 worldwide. It can occur in isolation or as part of a syndrome, such as Adams-Oliver syndrome or epidermolysis bullosa. The etiology is multifactorial, involving genetic, environmental, and exogenous causes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+        },
+        {
+          "src": "S3",
+          "quote": "This can be isolated ACC occurring on the scalp, with or without underlying ectopic neural tissue, or ACC can be associated with other conditions such as Adams-Oliver syndrome or epidermolysis bullosa."
+        },
+        {
+          "src": "S18",
+          "quote": "The etiology and pathophysiology of ACC are not well understood, rather it appears to be multifactorial in some, as both genetics, environmental and exogenous causes have been implicated."
+        }
+      ]
+    },
+    {
+      "text": "How we treat this condition depends on how big it is, where it is, and which body parts are in danger. If the area is small and the tissue underneath is safe, we use bandages and creams. We remove the scar later. If the area is large, or if important body parts are showing, we need surgery soon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of this anomaly depends on size, location, and structures at risk. Small lesions with intact underlying structures and lesions affecting extremities are treated in a conservative fashion with dressings and ointments followed by delayed scar excision."
+        },
+        {
+          "src": "S2",
+          "quote": "Larger ACC lesions or lesions with exposure of vital structures require early surgical intervention."
+        }
+      ]
+    },
+    {
+      "text": "Surgical options include scalp flaps, split- and full-thickness skin grafts, and cranioplasty. Conservative management carries risks of desiccation, necrosis, and slow healing. The timing of surgery remains controversial due to the risks associated with both approaches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Delayed definitive repair can then be performed using scalp flaps, split- and full-thickness skin grafts, cultured epithelial autografts, delayed split rib cranioplasty, tissue expansion, and composite cranioplasty."
+        },
+        {
+          "src": "S18",
+          "quote": "The conservative treatment exposes the patient to the risk of desiccation and necrosis of the aplasia cutis congenita tenuous wound bed and related morbidities, superior sagittal sinus thrombosis, hemorrhage, infection and slow wound healing."
+        },
+        {
+          "src": "S4",
+          "quote": "Its management and the timing of surgery remain controversial because of the risks involved with both conservative and surgical approaches."
+        }
+      ]
+    },
+    {
+      "text": "Scientists have found specific gene changes that cause this condition. These include changes in the PLEC, ITGB4, BMS1, DLL4, and UBA2 genes. The condition can be passed down in two ways. It may be autosomal dominant, meaning one changed gene is enough. Or it may be autosomal recessive, meaning two changed genes are needed. New research suggests that specific changes in the KCTD1 or KCTD15 genes cause the condition. These changes stop the KCTD1 and KCTD15 proteins from working together. This happens in cells called cranial neural crest cells.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PLEC, ITGB4, BMS1, DLL4, UBA2."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        },
+        {
+          "src": "S17",
+          "quote": "Dominant-negative mutations in the genes KCTD1 or KCTD15 cause ACC owing to loss of function of KCTD1/KCTD15 complexes in cranial neural crest cells (NCCs), which normally form midline cranial suture mesenchymal cells that express keratinocyte growth factors."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The scalp was the most commonly affected site (50 cases, 71.43%)."
+        }
+      ],
+      "value": "Scalp"
+    },
+    {
+      "text": "Common presentation",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Scarring was the most common manifestation (39/70, 55.71%)."
+        }
+      ],
+      "value": "Scarring"
+    },
+    {
+      "text": "Associated with fetus papyraceous",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Aplasia cutis congenita (ACC) in a symmetric, stellate pattern on the trunk or extremities is classically associated with a fetus papyraceus."
+        }
+      ],
+      "value": "Associated with fetus papyraceous"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Heavy or uncontrollable bleeding from the skin defect is dangerous because it can be deadly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The main complications of larger defects include infection, bleeding and trombosis that may be deadly."
+        }
+      ],
+      "sign": "Heavy or uncontrollable bleeding from the skin defect"
+    }
+  ],
+  "how": [
+    {
+      "text": "The most widely accepted model describes tension that disrupts the skin from properly approximating during fetal development.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The most widely accepted pathophysiology model describes the tension that disrupts the skin from properly approximating during fetal development."
+        }
+      ]
+    },
+    {
+      "text": "This disruption prevents the skin layers from forming correctly, often on the top of the head where tension is highest.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The proximity of scalp aplasia cutis congenita to the scalp hair whorl, which is thought to be the point of maximum tensile force during rapid brain growth, has led to the hypothesis that tension induced disruption of the overlying skin occurs at 10-15 weeks of gestation when hair direction, patterning and rapid brain growth occur."
+        }
+      ]
+    },
+    {
+      "text": "The baby is born with a patch of missing skin. The depth of the missing area can vary. In more severe cases, the missing area can extend into the deeper skull bone and the protective lining of the brain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Aplasia cutis congenita (ACC) is a term describing absence of skin at birth."
+        },
+        {
+          "src": "S10",
+          "quote": "Depth of involvement varies, and involvement of deeper calvarium and dural structures can be seen in more severe cases."
+        }
+      ]
+    },
+    {
+      "text": "Small areas where the deeper structures are intact are treated gently. This involves using dressings and ointments. Later, the scar may be removed in a separate procedure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Small lesions with intact underlying structures and lesions affecting extremities are treated in a conservative fashion with dressings and ointments followed by delayed scar excision."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth: The skin defect is present and may be noticed immediately or after a few months if small.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The lesions are typically noticed at birth, although parents may not seek care for several months especially if lesions are small."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn period"
+    },
+    {
+      "text": "In one case, the lesions resolved spontaneously within 4 weeks, leaving scars.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "She was treated with tropical antibacterial ointment, and all lesions resolved spontaneously within 4 weeks, leaving scars."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Healing and scarring"
+    },
+    {
+      "text": "In one case, physiotherapy started to stop joints from becoming stiff. Follow-up care was planned together with the plastic surgery team.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Physiotherapy was commenced to prevent contracture formation, and follow-up was arranged in collaboration with the plastic surgical team."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Long-term follow-up"
+    }
+  ],
+  "body": [
+    {
+      "text": "The scalp was the most commonly affected site.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The scalp was the most commonly affected site (50 cases, 71.43%)."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Head and scalp"
+    },
+    {
+      "text": "In severe cases, the defect can extend to the skull bone and the dura (the membrane covering the brain), increasing the risk of serious complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although ACC is more often superficial and small, it can be large and involve the underlying structures such as skull and dura, thus increasing the risk of hemorrhage, infection, and mortality."
+        }
+      ],
+      "part": "Skull and dura",
+      "name": "Skull and brain covering"
+    },
+    {
+      "text": "Defects can also occur on the arms, legs, or trunk, often in a symmetric pattern associated with a lost twin (fetus papyraceous).",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Aplasia cutis congenita (ACC) in a symmetric, stellate pattern on the trunk or extremities is classically associated with a fetus papyraceus."
+        }
+      ],
+      "part": "Limbs and trunk",
+      "name": "Body and limbs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose ACC by looking at the skin. There are no special changes under a microscope that prove it. A ring of hair around the edge of the missing skin may point to problems underneath.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Aplasia cutis congenita is primarily a clinical diagnosis with no specific histological alterations."
+        },
+        {
+          "src": "S22",
+          "quote": "The hair collar sign may be a marker of underlying defects."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "SCALP syndrome is a rare condition that links missing skin with other features, such as fatty skin growths and brain or spinal cord problems. It is thought to sit within a group of conditions called mosaic RASopathies. Because the exact gene change is not always tested, the diagnosis in a single case should be seen as a working one. The missing skin is the main feature that helps tell it apart.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "SCALP syndrome is best regarded as lying within the spectrum of mosaic RASopathies; in the absence of lesional molecular testing, the diagnosis in individual cases should be considered provisional, with aplasia cutis congenita serving as the key clinical discriminator."
+        }
+      ],
+      "name": "SCALP syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Conservative management with dressings and ointments is used for small, superficial defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Small lesions with intact underlying structures and lesions affecting extremities are treated in a conservative fashion with dressings and ointments followed by delayed scar excision."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Small, superficial defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical intervention, such as skin grafts or scalp flaps, is used for larger defects or those with exposed vital structures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Larger ACC lesions or lesions with exposure of vital structures require early surgical intervention."
+        },
+        {
+          "src": "S2",
+          "quote": "Delayed definitive repair can then be performed using scalp flaps, split- and full-thickness skin grafts, cultured epithelial autografts, delayed split rib cranioplasty, tissue expansion, and composite cranioplasty."
+        }
+      ],
+      "name": "Surgical intervention",
+      "use": "Larger defects or exposed vital structures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The writers stress the need for emergency split-thickness skin grafting for large missing skin areas, or when large veins or the main vein in the head are exposed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The authors emphasize the role of emergency split-thickness skin grafting in the treatment of large aplasia cutis congenita or ones with large veins or sagittal sinus exposure."
+        }
+      ],
+      "name": "Emergency split-thickness skin grafting",
+      "use": "Large defects with exposed veins or sagittal sinus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics were given to a baby with a scalp defect and suspected meningitis, and to another with a scalp defect and meningitis, as part of their care.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A diagnosis of aplasia cutis congenita with possible meningitis was made ( and ). Baby had routine care as per protocol including: oxygen, intravenous fluids, antibiotics at meningitis doses, dressing with sofra-tulle and normal saline soaked gauze."
+        },
+        {
+          "src": "S18",
+          "quote": "He was treated with parenteral antibiotics and wound was cleaned daily and dressed with betadine. Complications included CSF leakage and meningitis, which resolved over time."
+        }
+      ],
+      "name": "Systemic antibiotics",
+      "use": "Infection",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "ACC can be passed down in a family in two main ways: autosomal dominant or autosomal recessive. It can also happen by chance, with no family history. Genetic testing can find changes in genes such as PLEC, ITGB4, BMS1, DLL4, and UBA2.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PLEC, ITGB4, BMS1, DLL4, UBA2."
+        }
+      ],
+      "q": "How is this condition inherited in our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, physiotherapy started to stop joints from becoming stiff. Follow-up care was planned together with the plastic surgery team.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Physiotherapy was commenced to prevent contracture formation, and follow-up was arranged in collaboration with the plastic surgical team."
+        }
+      ],
+      "title": "Daily life and follow-up"
+    },
+    {
+      "text": "In one case, the child was treated as an outpatient under medical supervision. A district nurse changed the dressings at home regularly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The child was treated under medical supervision on an outpatient basis, with regular dressing changes at home by a district nurse."
+        }
+      ],
+      "title": "Home care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should surgery be done early or can we wait for the wound to heal on its own?",
+      "a": {
+        "text": "Early surgical intervention is required for large defects or those with exposed vital structures.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Larger ACC lesions or lesions with exposure of vital structures require early surgical intervention."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts suggest that even large defects can be managed conservatively, allowing for complete wound closure without early surgery.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Based on a review of the literature, we report this case to demonstrate that even for the largest skin and bone defects, an initial conservative approach may allow for complete wound closure without the need for early surgical intervention."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How large and deep is the defect, and what structures are involved?",
+        "What is the plan for managing the wound, and what are the risks of each approach?",
+        "Do we need imaging to check for underlying bone or brain abnormalities?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs should we watch for that would mean we need to come back to the hospital?",
+        "How should we care for the wound at home, and how often do we need to come for check-ups?",
+        "What can we expect for the healing process, and how long will it take?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will the scar need any further treatment, and when can we start that?",
+        "Are there any genetic tests we should consider for our family?",
+        "What support is available for us as a family, and how can we access it?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of ACC is not fully understood. It seems to have more than one cause in some cases. Genetics, the environment, and outside factors have all been linked to it.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The etiology and pathophysiology of ACC are not well understood, rather it appears to be multifactorial in some, as both genetics, environmental and exogenous causes have been implicated."
+        }
+      ]
+    },
+    {
+      "text": "The risk of a problem with the development of the brain or spinal cord in people with ACC is not known. However, knowing about any structural problems underneath can help guide care.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The risk of central nervous system dysraphism in patients with aplasia cutis congenita is not known; however, knowledge of underlying structural defects can inform management considerations."
+        }
+      ]
+    }
+  ]
+}

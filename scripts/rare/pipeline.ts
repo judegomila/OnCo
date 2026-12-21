@@ -19,6 +19,7 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { house } from "./house";
+import { noRisk, tidy } from "./tidy";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { z } from "zod";
@@ -251,9 +252,7 @@ async function main() {
   // "None specified" was printed as what to watch for (aplasia cutis congenita, 20 December 2026), and a summary
   // paragraph repeated the opening word for word (annular pancreas).
   // Ritlecitinib's "watch" read "well tolerated", which is no risk, and tofersen's that "the sources" gave none.
-  const noRisk = (w: string) => /\b(sources?|passages?)\b/i.test(w) || /\b(well[- ]tolerated|safe|no (serious )?(side effects|adverse|complications)|no patient (had|experienced)|without (side effects|complications))\b/i.test(w) && !/\b(risk|caution|avoid|monitor|infection|bleed|harm|pain|relapse|recur|but|however)\b/i.test(w);
-  for (const t of draft.treatments) if (noRisk(t.watch)) t.watch = "";
-  for (const t of draft.treatments) if (/^\W*(none|n\/?a|not (specified|stated|given|reported)|none (specified|stated|given|reported)|no (risks?|limits?) (specified|stated|given|reported))\W*$/i.test(t.watch)) t.watch = "";
+  tidy(draft);
   draft.summary = draft.summary.filter((c) => norm(c.text) !== norm(draft.tldr.text));
   writeFileSync(join(dir, "draft.json"), JSON.stringify(draft, null, 1));
 

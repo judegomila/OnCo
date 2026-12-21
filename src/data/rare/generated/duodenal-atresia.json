@@ -1,0 +1,470 @@
+{
+  "orpha": "1203",
+  "slug": "duodenal-atresia",
+  "name": "Duodenal atresia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1203",
+      "url": "https://www.orpha.net/en/disease/detail/1203",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Guelfand 2021: Laparoscopic Management of Congenital Intestinal Obstruction: Duodenal Atresia and Small Bowel Atresia",
+      "url": "https://doi.org/10.1089/lap.2021.0395",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Nabzdyk 2014: Management of patients with combined tracheoesophageal fistula, esophageal atresia, and duodenal atresia",
+      "url": "https://doi.org/10.1016/j.ijscr.2013.09.016",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Qiang 2020: Management of duodenal atresia associated with situs inversus abdominus: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000021439",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Mentessidou 2017: Laparoscopic Repair of Duodenal Atresia: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1007/s00268-017-3937-3",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Jones 2020: The Role of Fibroblast Growth Factor 10 Signaling in Duodenal Atresia",
+      "url": "https://doi.org/10.3389/fphar.2020.00250",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Abou 2017: Twin pregnancy complicated by esophageal atresia, duodenal atresia, gastric perforation, and hypoplastic left heart structures in one twin: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-016-1195-x",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Doval 2023: Combined esophageal and duodenal atresia: A review of the literature from 1950 to 2020",
+      "url": "https://doi.org/10.1016/j.arcped.2023.05.004",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Atiyat 2025: Global Prevalence of Duodenal Atresia in Trisomy 21: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1055/a-2471-6435",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Vinycomb 2020: Quality of life outcomes in children born with duodenal atresia",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2019.11.017",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Bora 2024: Imaging the Double Bubble: A Case of Duodenal Atresia Detected in Late Pregnancy",
+      "url": "https://doi.org/10.7759/cureus.68759",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Duodenal atresia is a congenital foregut malformation. It can cause persistent emesis, bilious emesis, gastric distention, and feeding difficulties in newborns. Duodeno-duodeno anastomosis is the treatment of choice.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Duodenal atresia (DA) is a congenital foregut malformation affecting 1 in 5,000–10,000 live births."
+      },
+      {
+        "src": "S8",
+        "quote": "The postnatal presentation includes obstructive symptoms, such as persistent emesis, bilious emesis, gastric distention, and/or feeding difficulties within the 1st day or 2 of life."
+      },
+      {
+        "src": "S3",
+        "quote": "Today, duodeno-duodeno anastomosis is still the treatment of choice, and it can be performed safely by minimally invasive surgery"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Duodenal atresia is a congenital blockage of the duodenum, the first part of the small intestine. It occurs in about 1 in 5,000 to 10,000 live births. The condition is often detected during pregnancy due to excess amniotic fluid and a characteristic 'double bubble' sign on ultrasound.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital duodenal atresia and duodenal stenosis are frequent causes of intestinal obstruction and occur in 1 per 5000-10,000 live births."
+        },
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prenatal double bubble sign: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown, but it is linked to genetic factors. In mice, a problem with a specific growth signal called FGF10 is a strong cause of the condition. In humans, it is often seen in babies with Down syndrome, and some families have a pattern of inheritance.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The cause of DA is not known."
+        },
+        {
+          "src": "S11",
+          "quote": "Interruption of FGF10/FGFR2b signaling is the best demonstrated genetic link to DA in mice"
+        },
+        {
+          "src": "S11",
+          "quote": "In humans, a genetic etiology is supported by the association between Trisomy 21 and DA, and reports of familial inheritance patterns."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is surgery to reconnect the two ends of the intestine. This can be done through a large cut (open) or through small cuts (laparoscopic). Both methods are safe and have similar results, though the laparoscopic method takes longer to perform.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Today, duodeno-duodeno anastomosis is still the treatment of choice, and it can be performed safely by minimally invasive surgery"
+        },
+        {
+          "src": "S10",
+          "quote": "LRDA shows comparable safety and efficacy with the open repair, although it is associated with significantly longer operative time."
+        }
+      ]
+    },
+    {
+      "text": "Long-term quality of life is usually the same as for other children. However, some babies have other health problems, such as heart defects.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Children undergoing DA surgery in the neonatal period typically grow up to have a QoL comparable to a healthy population."
+        },
+        {
+          "src": "S12",
+          "quote": "In addition to trisomy 21, DA is associated with cardiac defects, annular pancreas, malrotation, anorectal atresia, and genitourinary anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital duodenal atresia and duodenal stenosis are frequent causes of intestinal obstruction and occur in 1 per 5000-10,000 live births."
+        }
+      ],
+      "value": "1 in 5,000 to 10,000"
+    },
+    {
+      "text": "Too much fluid around the baby (polyhydramnios) is a very frequent sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Link to Down syndrome",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The pooled prevalence of duodenal atresia in Down syndrome is 3.0%"
+        }
+      ],
+      "value": "3.0%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the first part of the baby's small intestine does not open up properly.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Studies indicated that DA results from the theory of “failure to recanalise” after 7 weeks’ gestation"
+        }
+      ]
+    },
+    {
+      "text": "This leaves a blockage or a complete gap in the duodenum.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Three morphological types of DA are described, reflecting increasing degrees of obstruction and discontinuity"
+        }
+      ]
+    },
+    {
+      "text": "In about half of babies, the fluid around the baby builds up because the baby cannot absorb amniotic fluid.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Approximately 50% of infants with DA will have polyhydramnios due to the inability to absorb amniotic fluid."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the baby's stomach swells.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The postnatal presentation includes obstructive symptoms, such as persistent emesis, bilious emesis, gastric distention"
+        }
+      ]
+    },
+    {
+      "text": "The baby vomits, often with bile, and cannot keep food down.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The postnatal presentation includes obstructive symptoms, such as persistent emesis, bilious emesis, gastric distention, and/or feeding difficulties"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is often seen before birth as a 'double bubble' sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prenatal double bubble sign: Frequent (79-30%)."
+        }
+      ],
+      "age": "Antenatal (before birth)",
+      "title": "Before birth"
+    },
+    {
+      "text": "After surgery, most children grow and develop normally and have a good quality of life.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Children undergoing DA surgery in the neonatal period typically grow up to have a QoL comparable to a healthy population."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The stomach swells.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The postnatal presentation includes obstructive symptoms, such as persistent emesis, bilious emesis, gastric distention"
+        }
+      ],
+      "part": "Digestive system (stomach)",
+      "name": "Stomach"
+    },
+    {
+      "text": "The condition can be linked to other health problems, including heart defects and a ring of tissue around the intestine.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In addition to trisomy 21, DA is associated with cardiac defects, annular pancreas, malrotation, anorectal atresia, and genitourinary anomalies."
+        }
+      ],
+      "part": "Other body parts",
+      "name": "Associated conditions"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found during pregnancy using an ultrasound scan. A 'double bubble' sign can be a clue.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "To evaluate DA, perinatal ultrasound may be the 1st diagnostic test. Other ultrasonic signs may include a double bubble"
+        }
+      ]
+    },
+    {
+      "text": "After birth, an X-ray of the tummy can show an air-filled, dilated abdomen and proximal duodenum, which confirmed the diagnosis.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Postpartum abdominal radiographs confirmed the diagnosis, showing an air-filled, dilated abdomen and proximal duodenum with no distal bowel without any gas."
+        }
+      ]
+    },
+    {
+      "text": "The final confirmation of the exact type of blockage is usually made during the operation to fix it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinical symptoms and examinations can assist diagnosis, the definitive cause should be ascertained by surgical approach."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The 'double bubble' sign on a scan is not only seen in duodenal atresia, so doctors must look for other clues to be sure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Preoperative upper gastrointestinal angiography can identify the site of obstruction, and the double bubble sign can assist diagnosis. However, this sign is not unique to DA."
+        }
+      ],
+      "name": "Other bowel blockages"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is the main surgery to fix the blockage. It involves joining the two ends of the duodenum together.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Today, duodeno-duodeno anastomosis is still the treatment of choice, and it can be performed safely by minimally invasive surgery"
+        }
+      ],
+      "name": "Duodenoduodenostomy",
+      "use": "To reconnect the blocked intestine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a way to do the surgery through small cuts in the tummy. It is safe and works as well as the open method, but takes longer.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "LRDA shows comparable safety and efficacy with the open repair, although it is associated with significantly longer operative time."
+        }
+      ],
+      "name": "Laparoscopic repair",
+      "use": "A minimally invasive way to do the surgery",
+      "watch": "It takes longer to perform than the open method.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is the open way to do the surgery.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "LRDA shows comparable safety and efficacy with the open repair"
+        }
+      ],
+      "name": "Open repair",
+      "use": "A way to do the surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a tube put into the stomach to help drain fluid, especially if the baby has other problems like a blockage in the food pipe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A gastrostomy tube is placed first for gastric decompression before TEF ligation and EA repair can be safely undertaken."
+        }
+      ],
+      "name": "Gastrostomy tube",
+      "use": "To drain the stomach in complex cases",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact way it is passed down in families is not known. However, it is often seen in babies with Down syndrome, and some families have had more than one child with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S11",
+          "quote": "In humans, a genetic etiology is supported by the association between Trisomy 21 and DA, and reports of familial inheritance patterns."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most children who have the surgery as a baby go on to have a quality of life that is the same as other children.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Children undergoing DA surgery in the neonatal period typically grow up to have a QoL comparable to a healthy population."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Children who also have Down syndrome may have a lower overall quality of life, but their tummy-related quality of life is usually the same as other children with the condition.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Children with DA and trisomy 21 were more likely to have reduced overall QoL, albeit without an associated difference in gastrointestinal QoL score."
+        }
+      ],
+      "title": "Down syndrome"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should the food pipe and the intestine be fixed in one operation or two?",
+      "a": {
+        "text": "Some doctors suggest fixing both problems at the same time if the baby is healthy enough.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "We suggest that a simultaneous approach can be safely performed on patients in good physical condition, with a birth weight over 1500 g, and with no major respiratory distress"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other doctors suggest a step-by-step approach, fixing one problem first and then the other later.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "While some authors support repair of all defects in one surgery, we recommend a staged approach."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before the operation",
+      "qs": [
+        "What type of surgery will my baby have, and why is it the best choice?",
+        "What other health problems should we look for, and how will they be checked?",
+        "How long will my baby be in hospital after the operation?"
+      ]
+    },
+    {
+      "when": "After the operation",
+      "qs": [
+        "When can my baby start feeding from the breast or a bottle?",
+        "What signs should we look for that might mean there is a problem with the join?",
+        "How will we know if my baby is growing well?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will my baby need any more operations or check-ups in the future?",
+        "What can we expect for my child's long-term health and development?",
+        "Should we have any genetic tests for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition in humans is not yet known. Determining the cause is a clinical and scientific imperative.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The cause of DA is not known."
+        },
+        {
+          "src": "S11",
+          "quote": "Determining the etiology of DA in humans is a clinical and scientific imperative."
+        }
+      ]
+    }
+  ]
+}

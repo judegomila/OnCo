@@ -1,0 +1,333 @@
+{
+  "orpha": "1880",
+  "slug": "ebstein-malformation-of-the-tricuspid-valve",
+  "name": "Ebstein malformation of the tricuspid valve",
+  "synonyms": [
+    "Ebstein anomaly of the tricuspid valve"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1880",
+      "url": "https://www.orpha.net/en/disease/detail/1880",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Krieger 2012: Diagnosis and management of ebstein anomaly of the tricuspid valve",
+      "url": "https://doi.org/10.1007/s11936-012-0209-2",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brown 2009: Ebstein malformation of the tricuspid valve: current concepts in management and outcomes",
+      "url": "https://doi.org/10.1007/s11936-009-0041-5",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hösch 2014: The total right/left-volume index: a new and simplified cardiac magnetic resonance measure to evaluate the severity of Ebstein anomaly of the tricuspid valve: a comparison with heart failure markers from various modalities",
+      "url": "https://doi.org/10.1161/circimaging.113.001467",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ebstein malformation is a rare heart condition present from birth. It affects the tricuspid valve and the right side of the heart, which can make it harder for the heart to pump blood effectively.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Ebstein anomaly (EA) is a rare congenital heart defect that may not be detected until late in adolescence or adulthood."
+      },
+      {
+        "src": "S2",
+        "quote": "EA is the result of failure of delamination of the TV leaflets from the interventricular septum, resulting in adherence of the leaflets to the underlying myocardium."
+      },
+      {
+        "src": "S3",
+        "quote": "Ebstein anomaly is a myopathy of the right ventricle that results in variable degrees of failure of delamination of the tricuspid valve leaflets from the underlying endocardium, leading to severe tricuspid valve regurgitation and some degree of right ventricular dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ebstein anomaly is a rare congenital heart defect where the tricuspid valve leaflets fail to separate properly from the heart muscle. This causes the valve to be displaced and often leaky, affecting the right ventricle's ability to pump blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EA is the result of failure of delamination of the TV leaflets from the interventricular septum, resulting in adherence of the leaflets to the underlying myocardium."
+        },
+        {
+          "src": "S2",
+          "quote": "This results in a wide variety of abnormalities, including apical and posterior displacement of the dilated TV annulus; dilation of the \"atrialized\" portion of the RV; and fenestrations, redundancy, and tethering of the anterior leaflet of the TV."
+        },
+        {
+          "src": "S3",
+          "quote": "Ebstein anomaly is a myopathy of the right ventricle that results in variable degrees of failure of delamination of the tricuspid valve leaflets from the underlying endocardium, leading to severe tricuspid valve regurgitation and some degree of right ventricular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "CMR can provide a detailed assessment of the heart's size and function, including a new measure called the total right/left-volume index, which correlates with heart failure markers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The aim of this study was to focus on the interaction of the pathologically altered right heart with the anatomically-supposedly-normal left heart and to derive from cardiac magnetic resonance (CMR) a simple imaging measure for the clinical severity of Ebstein anomaly."
+        },
+        {
+          "src": "S4",
+          "quote": "A total right/left-volume index was defined from end-diastolic volume measurements in CMR: total right/left-volume index=(RA+aRV+fRV)/(LA+LV)."
+        },
+        {
+          "src": "S4",
+          "quote": "In patients with Ebstein anomaly, the easily acquired index of right-sided to left-sided heart volumes from CMR correlated well with established heart failure markers."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the severity of the condition. Medical management is often used in children and adults, but many patients eventually require surgery. Tricuspid valve repair, particularly the cone repair, is preferred when possible. Valve replacement or other procedures may be needed if the valve cannot be repaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In children and adults, medical management may be used, but most patients eventually require surgery."
+        },
+        {
+          "src": "S3",
+          "quote": "Tricuspid valve repair is preferred; we believe the cone repair is the most anatomic repair and is the operation of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "Tricuspid valve replacement may be necessary in cases in which the valve is not repairable."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often associated with other heart defects, such as an atrial septal defect (a hole in the wall between the heart's upper chambers) and a patent ductus arteriosus (a blood vessel that should close after birth but remains open).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Patent ductus arteriosus: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A common associated heart defect",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Atrial septal defect"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In neonates or infants, severe heart failure or profound cyanosis (a bluish tint to the skin) that does not improve with medical therapy is a sign that surgery is required.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In neonates or infants who remain in congestive heart failure or profoundly cyanotic while receiving appropriate medical therapy, operation is required."
+        }
+      ],
+      "sign": "Severe heart failure or bluish skin in a baby"
+    }
+  ],
+  "how": [
+    {
+      "text": "The tricuspid valve leaflets fail to separate from the heart muscle during development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EA is the result of failure of delamination of the TV leaflets from the interventricular septum, resulting in adherence of the leaflets to the underlying myocardium."
+        }
+      ]
+    },
+    {
+      "text": "This causes the valve to be displaced and the right ventricle to be enlarged.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This results in a wide variety of abnormalities, including apical and posterior displacement of the dilated TV annulus; dilation of the \"atrialized\" portion of the RV; and fenestrations, redundancy, and tethering of the anterior leaflet of the TV."
+        }
+      ]
+    },
+    {
+      "text": "The malformed valve often leaks, causing blood to flow backwards.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The malformed TV is usually regurgitant, but may rarely be stenotic."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to symptoms like fatigue, palpitations, and shortness of breath, and heart failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palpitations: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In neonates and infants, the condition can present with severe heart failure and cyanosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In neonates or infants who remain in congestive heart failure or profoundly cyanotic while receiving appropriate medical therapy, operation is required."
+        }
+      ],
+      "age": "Neonates and infants",
+      "title": "Severe presentation"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart is the main organ affected. The tricuspid valve and the right ventricle are malformed, which can lead to poor blood flow and heart failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EA is the result of failure of delamination of the TV leaflets from the interventricular septum, resulting in adherence of the leaflets to the underlying myocardium."
+        },
+        {
+          "src": "S3",
+          "quote": "Ebstein anomaly is a myopathy of the right ventricle that results in variable degrees of failure of delamination of the tricuspid valve leaflets from the underlying endocardium, leading to severe tricuspid valve regurgitation and some degree of right ventricular dysfunction."
+        }
+      ],
+      "part": "Heart",
+      "name": "Tricuspid valve and right ventricle"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition may not be detected until late in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ebstein anomaly (EA) is a rare congenital heart defect that may not be detected until late in adolescence or adulthood."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Tricuspid valve repair, particularly the cone repair, is the preferred surgical option.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tricuspid valve repair is preferred; we believe the cone repair is the most anatomic repair and is the operation of choice."
+        }
+      ],
+      "name": "Tricuspid valve repair (cone repair)",
+      "use": "To fix the malformed tricuspid valve",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tricuspid valve replacement may be necessary if the valve cannot be repaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tricuspid valve replacement may be necessary in cases in which the valve is not repairable."
+        }
+      ],
+      "name": "Tricuspid valve replacement",
+      "use": "To replace a valve that cannot be repaired",
+      "watch": "May be necessary if repair is not possible",
+      "standing": "In use"
+    },
+    {
+      "text": "A bidirectional cavopulmonary shunt is a procedure that can be useful in patients with severe right ventricular enlargement or poor function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A bidirectional cavopulmonary shunt is useful in patients with severe right ventricular dilatation and/or dysfunction."
+        }
+      ],
+      "name": "Bidirectional cavopulmonary shunt",
+      "use": "For severe right ventricular enlargement or poor function",
+      "watch": "Used in severe cases",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the severity of my child's condition?",
+        "What are the signs of worsening heart function that we should watch for?",
+        "How often will we need to have check-ups and tests?"
+      ]
+    },
+    {
+      "when": "When considering treatment",
+      "qs": [
+        "Is my child a candidate for valve repair or replacement?",
+        "What are the risks and benefits of the recommended surgery?",
+        "What will life be like after surgery?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "Are there any activities my child should avoid?",
+        "How will this condition affect my child's future, including pregnancy if applicable?",
+        "Who should we contact if we have concerns between appointments?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

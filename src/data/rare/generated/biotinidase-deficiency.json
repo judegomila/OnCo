@@ -1,0 +1,545 @@
+{
+  "orpha": "79241",
+  "slug": "biotinidase-deficiency",
+  "name": "Biotinidase deficiency",
+  "synonyms": [
+    "Juvenile-onset multiple carboxylase deficiency",
+    "Late-onset multiple carboxylase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79241",
+      "url": "https://www.orpha.net/en/disease/detail/79241",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cowan 2010: Technical standards and guidelines for the diagnosis of biotinidase deficiency",
+      "url": "https://doi.org/10.1097/gim.0b013e3181e4cc0f",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Canda 2020: Biotinidase Deficiency: Prevalence, Impact And Management Strategies",
+      "url": "https://doi.org/10.2147/phmt.s198656",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sayegh 2020: Diagnosis and management of symptomatic profound biotinidase deficiency in a tertiary care center in Lebanon",
+      "url": "https://doi.org/10.1016/j.clinbiochem.2020.09.008",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Benn 2025: Evaluating reproductive carrier screening using biotinidase deficiency as a model: Variants identified, variant rates, and management",
+      "url": "https://doi.org/10.1016/j.gim.2024.101345",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tagliaferri 2026: Current management of biotinidase deficiency following newborn screening in Italy: evidence from a clinical nationwide survey",
+      "url": "https://doi.org/10.1016/j.ymgme.2026.110264",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Wolf 2016: Biotinidase deficiency and our champagne legacy",
+      "url": "https://doi.org/10.1016/j.gene.2015.10.010",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kannan 2023: A Rare Biotinidase Deficiency in the Pediatrics Population: Genotype-Phenotype Analysis",
+      "url": "https://doi.org/10.1055/s-0042-1757887",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Abdi 2024: Ophthalmic manifestations of biotinidase deficiency: report of a case and review of literature",
+      "url": "https://doi.org/10.1080/13816810.2023.2296921",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Canda 2018: Single center experience of biotinidase deficiency: 259 patients and six novel mutations",
+      "url": "https://doi.org/10.1515/jpem-2018-0148",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Hendriksz 2005: Successful pregnancy in a treated patient with biotinidase deficiency",
+      "url": "https://doi.org/10.1007/s10545-005-0060-7",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Ortolano 2025: Enzymatic Evolution and Longitudinal Recovery in Biotinidase Deficiency: Genotypic and Clinical Insights from the Follow-Up of a Newborn-Screened Cohort in Emilia-Romagna, Italy",
+      "url": "https://doi.org/10.3390/metabo15090605",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Yaralı 2024: A retrospective study on biotinidase deficiency: analysis of the Eastern Anatolia region patient cohort",
+      "url": "https://doi.org/10.1080/00365513.2024.2420320",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Biotinidase deficiency is an inherited metabolic condition that stops the body from recycling the vitamin biotin. If untreated, it can cause skin rashes, seizures, and hearing or vision loss, but biotin tablets can prevent or improve these problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Biotinidase deficiency is an autosomal recessively inherited disorder of biotin recycling that is associated with neurologic and cutaneous consequences if untreated."
+      },
+      {
+        "src": "S3",
+        "quote": "Clinically untreated patients with BD can present with variable neurological and dermatological signs, such as seizures, hypotonia, feeding problems, developmental delay, hearing loss, optic atrophy ataxia, alopecia, and skin rash."
+      },
+      {
+        "src": "S2",
+        "quote": "Fortunately, the clinical features of the disorder can be ameliorated or prevented by administering pharmacological doses of the vitamin biotin."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Biotinidase deficiency is an autosomal recessive disorder of biotin recycling. The body cannot reuse biotin, a vitamin. Without treatment, this leads to neurological and skin problems. The condition is treatable with high-dose biotin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biotinidase deficiency is an autosomal recessively inherited disorder of biotin recycling that is associated with neurologic and cutaneous consequences if untreated."
+        },
+        {
+          "src": "S9",
+          "quote": "Biotinidase is the enzyme that is necessary for the recycling of the vitamin, biotin."
+        },
+        {
+          "src": "S2",
+          "quote": "Fortunately, the clinical features of the disorder can be ameliorated or prevented by administering pharmacological doses of the vitamin biotin."
+        }
+      ]
+    },
+    {
+      "text": "The condition is divided into partial and profound deficiency based on enzyme activity. Partial deficiency has 10% to 30% enzyme activity and is often mild or asymptomatic. Profound deficiency has 0% to 10% activity. Symptoms can appear from infancy to adulthood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is classified into two levels based on the biotinidase enzyme activity: partial deficiency (10%-30% enzyme activity) and profound deficiency (0%-10% enzyme activity)."
+        },
+        {
+          "src": "S10",
+          "quote": "A high frequency of newborns are affected with the partial deficiency worldwide. They are mostly asymptomatic, but symptoms may appear during stressful conditions such as fasting or viral infections."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical findings of patients with partial BD reported in the literature show that it can occur from infancy to adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening is a way to find the condition early. In Italy, it has been part of the expanded newborn screening program since 2017. If the result is abnormal, further tests are done to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Biotinidase deficiency (BD) is a treatable inherited metabolic disorder included in the Italian expanded newborn screening program since 2017."
+        },
+        {
+          "src": "S2",
+          "quote": "Newborn screening and confirmatory diagnosis of biotinidase deficiency encompasses both enzymatic and molecular testing approaches."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with biotin is effective. It can reverse skin symptoms and improve neurological outcomes. If started at birth or before symptoms appear, it can prevent essentially all symptoms. Some features may not fully reverse if they have already developed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "treatment with Biotin is known to reverse cutaneous symptoms and improve neurological outcome."
+        },
+        {
+          "src": "S9",
+          "quote": "Fortunately, essentially all symptoms can be prevented if treatment is initiated at birth or before the symptoms develop."
+        },
+        {
+          "src": "S9",
+          "quote": "Symptomatic individuals can be markedly improved by treating them with pharmacological doses of biotin; however, some clinical features may be irreversible."
+        }
+      ]
+    },
+    {
+      "text": "There is variability in how the condition is managed. A survey in Italy found differences in how long treatment continues. For partial deficiency, it is not always clear if lifelong treatment is needed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management of partial deficiency was particularly variable, especially regarding lifelong supplementation, follow-up intensity, and diagnostic re-evaluation."
+        },
+        {
+          "src": "S8",
+          "quote": "These findings support the need for harmonized, evidence-based recommendations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The main treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fortunately, the clinical features of the disorder can be ameliorated or prevented by administering pharmacological doses of the vitamin biotin."
+        }
+      ],
+      "value": "Biotin"
+    },
+    {
+      "text": "When it can start",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "From birth to adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child is born with two copies of a faulty gene for biotinidase. This means the body cannot make enough of the enzyme that recycles biotin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S9",
+          "quote": "Biotinidase is the enzyme that is necessary for the recycling of the vitamin, biotin."
+        }
+      ]
+    },
+    {
+      "text": "Without enough biotinidase, the body cannot reuse biotin. When this happens, it can lead to acidosis, low blood sugar, and abnormal breakdown of body substances.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Biotinidase (BTD) deficiency is a rare autosomal recessive metabolic disorder caused by insufficient biotin metabolism, where it cannot recycle the vitamin biotin."
+        },
+        {
+          "src": "S10",
+          "quote": "The BTD deficiency causes late-onset biotin-responsive multiple carboxylase deficiency, which leads to acidosis or lactic acidosis, hypoglycemia, and abnormal catabolism."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of harmful substances affects the brain, nerves, skin, and eyes. This can cause seizures, hearing loss, vision problems, and skin rashes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically untreated patients with BD can present with variable neurological and dermatological signs, such as seizures, hypotonia, feeding problems, developmental delay, hearing loss, optic atrophy ataxia, alopecia, and skin rash."
+        }
+      ]
+    },
+    {
+      "text": "If the condition is found early and treated with biotin, symptoms can be prevented.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Fortunately, essentially all symptoms can be prevented if treatment is initiated at birth or before the symptoms develop."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns can be found by screening. If treated at birth, they can avoid symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Outcomes of newborn screening programs support the fact that biotin treatment started after birth prevents patients with biotinidase deficiency from developing symptoms."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Infants and young children may have seizures, feeding problems, or developmental delay if the condition is not treated. Skin rashes and hair loss can also appear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically untreated patients with BD can present with variable neurological and dermatological signs, such as seizures, hypotonia, feeding problems, developmental delay, hearing loss, optic atrophy ataxia, alopecia, and skin rash."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "Older children and adults can develop symptoms later in life. These signs might show up when the body is under stress, for example during fasting or a viral infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical findings of patients with partial BD reported in the literature show that it can occur from infancy to adulthood."
+        },
+        {
+          "src": "S10",
+          "quote": "They are mostly asymptomatic, but symptoms may appear during stressful conditions such as fasting or viral infections."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nerves can be affected. This can cause seizures, low muscle tone, balance problems, and developmental delay. Hearing loss and vision loss can also happen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically untreated patients with BD can present with variable neurological and dermatological signs, such as seizures, hypotonia, feeding problems, developmental delay, hearing loss, optic atrophy ataxia, alopecia, and skin rash."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The skin can get a rash, and hair can fall out.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "The eyes can be affected, causing vision loss. This is due to damage to the optic nerve, which is the nerve that carries messages from the eye to the brain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most prevalent ophthalmic manifestation of BD is optic atrophy, which might be misdiagnosed as multiple sclerosis or neuromyelitis optica, especially in late-onset BD cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The body's chemistry can be affected. This can cause acid to build up in the blood, which is called acidosis. It can also cause low blood sugar.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The BTD deficiency causes late-onset biotin-responsive multiple carboxylase deficiency, which leads to acidosis or lactic acidosis, hypoglycemia, and abnormal catabolism."
+        },
+        {
+          "src": "S1",
+          "quote": "Metabolic ketoacidosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Body chemistry",
+      "name": "Body chemistry"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with biotinidase deficiency should have their eyes checked every year. This is to look for any signs of damage to the optic nerve.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Also, patients with BD should undergo regular annual ophthalmologic examinations to be checked for any signs of eye involvement."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye examination",
+      "who": "People with biotinidase deficiency",
+      "start": "After diagnosis",
+      "repeat": "Every year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by newborn screening. A dried blood spot is checked for biotinidase activity. If the result is low, more tests are done to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newborn screening and confirmatory diagnosis of biotinidase deficiency encompasses both enzymatic and molecular testing approaches."
+        },
+        {
+          "src": "S8",
+          "quote": "After an abnormal screening result, biotinidase activity was reassessed using different matrices: dried blood spot in 59.1% of centres, plasma in 22.7%, and serum in 18.2%."
+        }
+      ]
+    },
+    {
+      "text": "If the condition is not found by screening, it can be diagnosed when a child has symptoms. A doctor may check the level of biotinidase in the blood and look for the faulty gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, unscreened patients are diagnosed when symptomatic; treatment with Biotin is known to reverse cutaneous symptoms and improve neurological outcome."
+        },
+        {
+          "src": "S14",
+          "quote": "The diagnosis of BD should be based on plasma biotinidase activity and molecular analysis."
+        }
+      ]
+    },
+    {
+      "text": "Vision loss can be mistaken for other conditions, like multiple sclerosis. If a child has unexplained vision problems, especially with other signs like seizures or developmental delay, biotinidase deficiency should be considered.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most prevalent ophthalmic manifestation of BD is optic atrophy, which might be misdiagnosed as multiple sclerosis or neuromyelitis optica, especially in late-onset BD cases."
+        },
+        {
+          "src": "S11",
+          "quote": "Ophthalmologists must consider BD in children with unexplained ophthalmologic complaints, especially when other characteristic signs of BD (e.g., developmental delay, seizure) are present."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Biotinidase deficiency can be mistaken for multiple sclerosis or neuromyelitis optica, especially if it causes vision loss.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most prevalent ophthalmic manifestation of BD is optic atrophy, which might be misdiagnosed as multiple sclerosis or neuromyelitis optica, especially in late-onset BD cases."
+        }
+      ],
+      "name": "Multiple sclerosis or neuromyelitis optica"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Biotin is the main treatment for biotinidase deficiency. It is a vitamin that the body needs. Taking biotin helps the body use the vitamin properly and can reverse skin symptoms and improve neurological outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fortunately, the clinical features of the disorder can be ameliorated or prevented by administering pharmacological doses of the vitamin biotin."
+        },
+        {
+          "src": "S5",
+          "quote": "treatment with Biotin is known to reverse cutaneous symptoms and improve neurological outcome."
+        }
+      ],
+      "name": "Biotin",
+      "use": "To treat biotinidase deficiency",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Biotinidase deficiency is inherited in an autosomal recessive way. This means a child needs to inherit two faulty copies of the gene, one from each parent, to have the condition. Parents who carry one faulty copy are called carriers and do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Purpose To review biotinidase gene (BTD) variants identified in a large, diverse, reproductive carrier screening (RCS) cohort and outline management of heterozygotes with pathogenic or likely pathogenic (P/LP) variants."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with biotinidase deficiency can live normally if they take their biotin medicine. It is vital to keep taking the treatment, even when they feel fine. This is because symptoms may return during stressful times, such as fasting or viral infections.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "They are mostly asymptomatic, but symptoms may appear during stressful conditions such as fasting or viral infections."
+        },
+        {
+          "src": "S19",
+          "quote": "Most patients were asymptomatic, and mild symptoms were effectively prevented with biotin treatment."
+        }
+      ],
+      "title": "Everyday life"
+    },
+    {
+      "text": "Pregnancy can be safe for women with biotinidase deficiency if they are treated with biotin. There is a report of a woman with the condition who had a healthy pregnancy while taking biotin.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "We report a patient with biotinidase deficiency treated with biotin during pregnancy with favourable outcome."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my child's biotinidase level low enough to need treatment?",
+        "How often will we need to check my child's biotinidase level?",
+        "What signs should we watch for that might mean the treatment is not working?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will my child need to take biotin?",
+        "What should we do if my child is ill or not eating well?",
+        "Will my child need any special tests, like eye checks, while on treatment?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should my siblings be tested for biotinidase deficiency?",
+        "Can I have a baby if I have biotinidase deficiency?",
+        "What should I tell my child's school or doctor about their condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people have symptoms and others do not. More research is needed to understand how the faulty gene affects the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical responsiveness to Biotin may be related to the underlying genetic mutation, although no clear genotype-phenotype correlation in biotinidase deficiency is proven."
+        }
+      ]
+    },
+    {
+      "text": "A study found that enzyme activity can increase with age.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "This study provides new evidence that BTD activity in patients with BD increases progressively, supporting the concept of age-dependent enzyme recovery."
+        }
+      ]
+    }
+  ]
+}

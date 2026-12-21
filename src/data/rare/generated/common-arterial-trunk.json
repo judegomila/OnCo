@@ -1,0 +1,734 @@
+{
+  "orpha": "3384",
+  "slug": "common-arterial-trunk",
+  "name": "Common arterial trunk",
+  "synonyms": [
+    "CAT",
+    "Common aorticopulmonary trunk",
+    "Common truncus arteriosus",
+    "Persistent truncus arteriosus",
+    "Truncus arteriosus",
+    "Truncus arteriosus communis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3384",
+      "url": "https://www.orpha.net/en/disease/detail/3384",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Brizard 1997: Management strategy and long-term outcome for truncus arteriosus",
+      "url": "https://doi.org/10.1016/s1010-7940(97)01155-x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Rodefeld 2002: Neonatal truncus arteriosus repair: surgical techniques and clinical management",
+      "url": "https://doi.org/10.1053/pcsu.2002.31497",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Bakar 2020: Multicenter Analysis of Truncal Valve Management and Outcomes in Children with Truncus Arteriosus",
+      "url": "https://doi.org/10.1007/s00246-020-02405-z",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Naimo 2021: Surgery for Truncus Arteriosus: Contemporary Practice",
+      "url": "https://doi.org/10.1016/j.athoracsur.2020.06.036",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Konstantinov 2023: Congenital Aortic Valve Repair When the Options aren't Good: Truncus Arteriosus and Transposition of the Great Arteries",
+      "url": "https://doi.org/10.1053/j.pcsu.2022.12.004",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Hrfi 2022: Outcome of truncus arteriosus repair: 20 years of single-center experience comparing early versus late surgical repair",
+      "url": "https://doi.org/10.1017/s104795112100408x",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sharma 2016: Persistent truncus arteriosus on dual source CT",
+      "url": "https://doi.org/10.1007/s11604-016-0559-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Chikkabyrappa 2019: Common Arterial Trunk: Physiology, Imaging, and Management",
+      "url": "https://doi.org/10.1177/1089253218821382",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Parikh 2018: Perioperative and Anesthetic Considerations in Truncus Arteriosus",
+      "url": "https://doi.org/10.1177/1089253218778826",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Tay 2019: Long-term quality of life in adults following truncus arteriosus repair",
+      "url": "https://doi.org/10.1093/icvts/ivz198",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Laux 2022: Accuracy and impact of prenatal diagnosis of common arterial trunk",
+      "url": "https://doi.org/10.1002/uog.24873",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Sengupta 2023: Natural History of Truncal Root Dilatation and Truncal Valve Regurgitation in Truncus Arteriosus",
+      "url": "https://doi.org/10.1016/j.athoracsur.2023.03.030",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Steckham 2017: Pregnancy in Women With Repaired Truncus Arteriosus: A Case Series",
+      "url": "https://doi.org/10.1016/j.cjca.2017.09.018",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Hoendermis 2008: Severe pregnancy-induced deterioration of truncal valve regurgitation in an adolescent patient with repaired truncus arteriosus",
+      "url": "https://doi.org/10.1159/000106679",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Wittek 2024: Diagnosis, Management and Outcome of Truncus Arteriosus Communis Diagnosed during Fetal Life-Cohort Study and Systematic Literature Review",
+      "url": "https://doi.org/10.3390/jcm13206143",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT05452720: MASA Valve Early Feasibility Study",
+      "url": "https://clinicaltrials.gov/study/NCT05452720",
+      "kind": "trial"
+    },
+    "S30": {
+      "label": "NCT06771687: High Intensity Interval Training in Patients With a Right Ventricle to Pulmonary Artery Conduit",
+      "url": "https://clinicaltrials.gov/study/NCT06771687",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "NCT05809310: Effects Branch PA Stenting d-TGA, ToF and TA",
+      "url": "https://clinicaltrials.gov/study/NCT05809310",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Common arterial trunk is a rare congenital heart condition where one main blood vessel leaves the heart instead of two. It causes blue-tinged skin and fast breathing in newborns, and needs heart surgery to fix.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Truncus arteriosus is a congenital cardiac lesion in which failure of embryonic truncal septation results in a single semilunar valve and single arterial trunk providing both pulmonary and systemic circulations."
+      },
+      {
+        "src": "S12",
+        "quote": "Common arterial trunk (CAT), or truncus arteriosus, is a rare form of cyanotic congenital heart disease"
+      },
+      {
+        "src": "S12",
+        "quote": "most commonly presenting with mild cyanosis and significant tachypnea"
+      },
+      {
+        "src": "S13",
+        "quote": "Most patients with this lesion are symptomatic in the neonatal period with cyanosis and/or congestive heart failure and undergo complete repair in the first weeks of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Common arterial trunk is a rare congenital heart defect where a single blood vessel supplies the body and lungs instead of two separate vessels. It is strongly linked to a missing piece of chromosome 22, known as 22q11.2 deletion syndrome.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Common arterial trunk (CAT), or truncus arteriosus, is a rare form of cyanotic congenital heart disease and is highly associated with DiGeorge syndrome (microdeletion 22q11.2)."
+        },
+        {
+          "src": "S13",
+          "quote": "Truncus arteriosus is a congenital cardiac lesion in which failure of embryonic truncal septation results in a single semilunar valve and single arterial trunk providing both pulmonary and systemic circulations."
+        }
+      ]
+    },
+    {
+      "text": "Newborns often show blue-tinged skin and fast breathing. Some babies may seem well at first, but the condition can lead to heart failure if not treated. The exact look of the heart varies, which affects how quickly surgery is needed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The clinical presentation is highly variable depending on the anatomical variation; however, most commonly presenting with mild cyanosis and significant tachypnea, although these patients can often go undetected in the immediate newborn period."
+        },
+        {
+          "src": "S13",
+          "quote": "Most patients with this lesion are symptomatic in the neonatal period with cyanosis and/or congestive heart failure and undergo complete repair in the first weeks of life."
+        },
+        {
+          "src": "S11",
+          "quote": "The exact preoperative diagnosis and delineation of anatomy are very important because the optimal timing and procedure for truncus arteriosus repair are decided on the basis of the morphological characteristics."
+        }
+      ]
+    },
+    {
+      "text": "Surgery is the main treatment, usually done in the first weeks of life. The operation fixes the hole between the heart's lower chambers and connects the right side of the heart to the lung arteries using a tube called a conduit. This tube will need replacing as the child grows.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The surgical management of CAT is complete repair in the neonatal period with resection of branch PAs from the CAT with placement of a right ventricular (RV)-to-PA conduit and patch closure of the ventricular septal defect."
+        },
+        {
+          "src": "S12",
+          "quote": "Overall surgical outcomes are excellent in most centers, with the expectation that the child will eventually outgrow the RV-to-PA conduit and require reoperation."
+        }
+      ]
+    },
+    {
+      "text": "After surgery, many children do well and can live into adulthood. However, they often need more operations later, especially to replace the tube or fix the main heart valve. The main valve can leak or narrow, which may need repair or replacement.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Despite this, the long-term outcomes of truncus arteriosus repair are good, with many patients being asymptomatic and with a quality of life comparable to the general population."
+        },
+        {
+          "src": "S8",
+          "quote": "The use of a conduit during truncus arteriosus repair invariably requires reoperation on the right ventricular outflow tract."
+        },
+        {
+          "src": "S23",
+          "quote": "Truncal valve or root intervention was required in 38 patients (19.7%)."
+        },
+        {
+          "src": "S22",
+          "quote": "four of five cases of postnatally confirmed significant truncal valve stenosis were diagnosed prenatally"
+        }
+      ]
+    },
+    {
+      "text": "Before surgery, doctors use ultrasound of the heart to see the exact shape of the blood vessels. Other scans like CT or MRI may be needed for complex cases. Knowing the details helps the surgical team plan the best operation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Transthoracic echocardiography is adequate for diagnosis and detailed anatomical delineation in the majority."
+        },
+        {
+          "src": "S11",
+          "quote": "Dual-source computed tomographic evaluation with three-dimensional post-processing is highly valuable for delineating its precise morphology and to identify and characterize the associated anomalies."
+        },
+        {
+          "src": "S11",
+          "quote": "The exact preoperative diagnosis and delineation of anatomy are very important because the optimal timing and procedure for truncus arteriosus repair are decided on the basis of the morphological characteristics."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "At birth"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cyanosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Blue-tinged skin"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Before birth, the heart's main blood vessels do not split into two separate tubes as they should.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "failure of embryonic truncal septation results in a single semilunar valve and single arterial trunk"
+        }
+      ]
+    },
+    {
+      "text": "One single vessel leaves the heart and carries blood to both the body and the lungs.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "single arterial trunk providing both pulmonary and systemic circulations"
+        }
+      ]
+    },
+    {
+      "text": "There is a hole between the heart's lower chambers, which lets blood mix.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "a single great vessel (truncus) that arises over a large ventricular septal defect"
+        },
+        {
+          "src": "S13",
+          "quote": "Truncus arteriosus is a congenital cardiac lesion in which failure of embryonic truncal septation results in a single semilunar valve and single arterial trunk providing both pulmonary and systemic circulations."
+        }
+      ]
+    },
+    {
+      "text": "Because oxygen-poor and oxygen-rich blood mix, the skin can look blue and the heart works harder.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "most commonly presenting with mild cyanosis and significant tachypnea"
+        },
+        {
+          "src": "S13",
+          "quote": "Truncus arteriosus is a congenital cardiac lesion in which failure of embryonic truncal septation results in a single semilunar valve and single arterial trunk providing both pulmonary and systemic circulations."
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, the extra blood flow to the lungs can cause heart failure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The physiologic basis for improved outcomes with earlier repair is the avoidance of damaging sequelae of pulmonary overcirculation and heart failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, the condition can sometimes be found before birth.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Prenatal diagnosis is highly feasible, allowing proper delivery planning and postnatal management."
+        },
+        {
+          "src": "S27",
+          "quote": "Advances in prenatal imaging and early diagnosis have enhanced the management of TAC, allowing for the detailed planning of delivery and immediate postnatal care in specialized centers."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Newborns often show blue-tinged skin and fast breathing in the first days or weeks of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Most patients with this lesion are symptomatic in the neonatal period with cyanosis and/or congestive heart failure"
+        },
+        {
+          "src": "S12",
+          "quote": "most commonly presenting with mild cyanosis and significant tachypnea"
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal"
+    },
+    {
+      "text": "Surgery is usually done in the first weeks of life to fix the heart.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "undergo complete repair in the first weeks of life"
+        }
+      ],
+      "age": "First weeks",
+      "title": "Infancy"
+    },
+    {
+      "text": "As the child grows, the tube used in surgery may become too small and need replacing.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the child will eventually outgrow the RV-to-PA conduit and require reoperation"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Many adults who had the surgery do well, but they may need more heart checks or operations over time.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "many children are now living well into adulthood after repair of truncus arteriosus"
+        },
+        {
+          "src": "S8",
+          "quote": "albeit with a high rate of reoperation"
+        },
+        {
+          "src": "S23",
+          "quote": "Continued longitudinal follow-up is warranted in this higher-risk cohort."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart has one main blood vessel instead of two, and a hole between the lower chambers.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "single semilunar valve and single arterial trunk providing both pulmonary and systemic circulations"
+        },
+        {
+          "src": "S26",
+          "quote": "a single great vessel (truncus) that arises over a large ventricular septal defect"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The lungs get too much blood flow, which can cause high pressure in the lung arteries.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The physiologic basis for improved outcomes with earlier repair is the avoidance of damaging sequelae of pulmonary overcirculation and heart failure."
+        },
+        {
+          "src": "S10",
+          "quote": "Post-surgery, we observed pulmonary hypertension in 6(12%) patients in early repair group comparing with 11(69%) patients in late repair group"
+        },
+        {
+          "src": "S10",
+          "quote": "Late repair caries higher risk of persistent pulmonary hypertension (37.5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The skin can look blue.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "most commonly presenting with mild cyanosis and significant tachypnea"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular heart checks are needed after surgery to watch the valve and the tube.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Continued longitudinal follow-up is warranted in this higher-risk cohort."
+        },
+        {
+          "src": "S23",
+          "quote": "Truncal valve or root intervention was required in 38 patients (19.7%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The use of a conduit during truncus arteriosus repair invariably requires reoperation on the right ventricular outflow tract."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Heart checks",
+      "who": "Children and adults after surgery",
+      "start": "After surgery",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A heart ultrasound is the main test to find this condition. It shows the shape of the heart and blood vessels.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Transthoracic echocardiography is adequate for diagnosis and detailed anatomical delineation in the majority."
+        }
+      ]
+    },
+    {
+      "text": "CT or MRI scans may be used for more complex cases to see the blood vessels clearly.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Additional imaging modalities such as cardiac catheterization, computed tomography angiography, or cardiac magnetic resonance imaging can be helpful in those with more complex pulmonary artery (PA) or aortic anatomy"
+        }
+      ]
+    },
+    {
+      "text": "The condition can sometimes be found before birth, but details may be hard to see.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The accuracy of prenatal diagnosis of CAT is insufficient to tailor neonatal management and to predict outcome."
+        },
+        {
+          "src": "S22",
+          "quote": "Fetal evaluation of truncal valve function underestimated the presence (no agreement; κ = 0.09) and severity (slight agreement; κ = 0.19) of insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "Some babies may seem well at first, so the condition can be missed in the first days of life.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "these patients can often go undetected in the immediate newborn period"
+        },
+        {
+          "src": "S12",
+          "quote": "most commonly presenting with mild cyanosis and significant tachypnea"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A heart ultrasound can tell the difference by showing the exact shape of the blood vessels.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Transthoracic echocardiography is adequate for diagnosis and detailed anatomical delineation in the majority."
+        }
+      ],
+      "name": "Diagnosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery is the main treatment. It fixes the hole in the heart and connects the right side to the lung arteries with a tube.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The surgical management of CAT is complete repair in the neonatal period with resection of branch PAs from the CAT with placement of a right ventricular (RV)-to-PA conduit and patch closure of the ventricular septal defect."
+        },
+        {
+          "src": "S12",
+          "quote": "Overall surgical outcomes are excellent in most centers, with the expectation that the child will eventually outgrow the RV-to-PA conduit and require reoperation."
+        }
+      ],
+      "name": "Heart surgery",
+      "use": "To fix the heart",
+      "watch": "The tube will need replacing as the child grows.",
+      "standing": "In use"
+    },
+    {
+      "text": "The main heart valve may need repair or replacement if it leaks or narrows.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Truncal valve interventions were performed in 5 of 64 patients with mild insufficiency; 5 of 16 patients with mild-to-moderate insufficiency; 17 of 35 patients with moderate insufficiency; 5 of 9 patients with moderate-to-severe insufficiency; and all 10 patients with severe insufficiency."
+        },
+        {
+          "src": "S9",
+          "quote": "By systematically employing these techniques, valve replacement should be avoidable in most children."
+        },
+        {
+          "src": "S22",
+          "quote": "four of five cases of postnatally confirmed significant truncal valve stenosis were diagnosed prenatally"
+        },
+        {
+          "src": "S23",
+          "quote": "Truncal valve or root intervention was required in 38 patients (19.7%)."
+        }
+      ],
+      "name": "Valve repair or replacement",
+      "use": "To fix a leaking or narrow valve",
+      "watch": "The valve may need more operations over time.",
+      "standing": "In use"
+    },
+    {
+      "text": "A new heart valve called the MASA Valve is being tested in a study. The study will check if it is safe and may help the group of patients who need surgery to rebuild the tube that carries blood from the right ventricle of the heart.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The objective of the trial is to evaluate the safety and probable benefit of MASA Valve in the indicated subset of patients requiring Right Ventricular Outflow Tract Reconstruction (RVOTR)."
+        }
+      ],
+      "name": "MASA Valve",
+      "use": "To replace the tube in the heart",
+      "watch": "It is still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A study is testing if a type of exercise training can help people with the tube do more physical activity.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The goal of this clinical trial is to learn if a specific type of exercise training (high intensity interval training) can improve exercise capacity in people with a congenital heart defect that required the creation of a new connection between the right ventricle and pulmonary artery."
+        }
+      ],
+      "name": "High intensity interval training",
+      "use": "To improve exercise capacity",
+      "watch": "It is still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A study is testing if putting a stent in the lung arteries can help people do more exercise.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The goal of this randomized controlled trial is to identify the effects of percutaneous interventions for branch PA stenosis on exercise capacity in patients with d-TGA, ToF and TA."
+        },
+        {
+          "src": "S31",
+          "quote": "Tests: Percutaneous intervention (stent) for PA stenosis."
+        }
+      ],
+      "name": "Branch PA stenting",
+      "use": "To improve exercise capacity",
+      "watch": "It is still being studied.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is often linked to a missing piece of chromosome 22, called 22q11.2 deletion.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "highly associated with DiGeorge syndrome (microdeletion 22q11.2)"
+        },
+        {
+          "src": "S27",
+          "quote": "a 22q11 microdeletion identified in 27% of tested cases"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many adults who had the surgery do well and can live normal lives. They may need regular heart checks.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "many children are now living well into adulthood after repair of truncus arteriosus"
+        },
+        {
+          "src": "S21",
+          "quote": "Adult survivors of TA have similar quality of life compared with age-matched Australian controls measured by SF-6D."
+        },
+        {
+          "src": "S23",
+          "quote": "Continued longitudinal follow-up is warranted in this higher-risk cohort."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Women who had the surgery can have babies, but they need careful checks before and during pregnancy.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Although women with repaired TA can do well during pregnancy, they require careful preconception assessment and surveillance."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "A study is testing if special exercise training can help people do more exercise.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The goal of this clinical trial is to learn if a specific type of exercise training (high intensity interval training) can improve exercise capacity in people with a congenital heart defect that required the creation of a new connection between the right ventricle and pulmonary artery."
+        },
+        {
+          "src": "S30",
+          "quote": "Can a 12-week home-based high intensity interval exercise training program increase the exercise capacity?"
+        }
+      ],
+      "title": "Exercise"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should surgery be done?",
+      "a": {
+        "text": "Some experts say surgery should be done in the first weeks of life to avoid heart failure.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Truncus arteriosus is now ideally repaired in the neonatal period with low morbidity and mortality."
+          },
+          {
+            "src": "S6",
+            "quote": "The physiologic basis for improved outcomes with earlier repair is the avoidance of damaging sequelae of pulmonary overcirculation and heart failure."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts say it is safe to wait until 2-3 months if the baby is stable, which can lower the risk of surgery.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Evaluation of a consistent policy of elective repair of truncus arteriosus at 2-3 months of age for the patients who are independent of hospital ward care, and long-term outcome."
+          },
+          {
+            "src": "S3",
+            "quote": "Deferral of surgery to 2-3 months of age is possible and lowers the surgical risk."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the exact shape of my child's heart and blood vessels?",
+        "What are the risks of the surgery for my child?",
+        "How soon after birth should the surgery be done?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will my child need heart checks?",
+        "What signs should I watch for that mean my child needs urgent help?",
+        "When will my child need the next operation?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Can my child do normal activities like school and sports?",
+        "What should I know about having a baby in the future if my child is a girl?",
+        "Who should I see for genetic counseling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear how to best manage the main heart valve to avoid more operations.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Truncal valve management in patients with truncus arteriosus is a clinical challenge, and indications for truncal valve intervention have not been defined."
+        },
+        {
+          "src": "S7",
+          "quote": "Conservative surgical approach to truncal valve management may be justifiable."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the MASA Valve will work well. This early study aims to see if the device can succeed. It will collect early data to help plan a larger future study and/or apply for official approval.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "As an early feasibility study, the purpose is determine the feasibility of success of the device in order to gather early data towards a future pivotal study and/or regulatory clearance submission."
+        }
+      ]
+    }
+  ]
+}

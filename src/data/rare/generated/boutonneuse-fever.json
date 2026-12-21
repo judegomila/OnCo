@@ -1,0 +1,419 @@
+{
+  "orpha": "83313",
+  "slug": "boutonneuse-fever",
+  "name": "Boutonneuse fever",
+  "synonyms": [
+    "Mediterranean spotted fever"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83313",
+      "url": "https://www.orpha.net/en/disease/detail/83313",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Spernovasilis 2021: Mediterranean Spotted Fever: Current Knowledge and Recent Advances",
+      "url": "https://doi.org/10.3390/tropicalmed6040172",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cambrea 2023: Boutonneuse Fever in Southeastern Romania",
+      "url": "https://doi.org/10.3390/microorganisms11112734",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bella 1990: Randomized trial of doxycycline versus josamycin for Mediterranean spotted fever",
+      "url": "https://doi.org/10.1128/aac.34.5.937",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Ruiz 1992: Evaluation of ciprofloxacin and doxycycline in the treatment of Mediterranean spotted fever",
+      "url": "https://doi.org/10.1007/bf01961857",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Bentov 2003: Mediterranean spotted fever during pregnancy: case presentation and literature review",
+      "url": "https://doi.org/10.1016/s0301-2115(02)00303-2",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Espejo 2019: Mediterranean spotted fever in the elderly: a prospective cohort study",
+      "url": "https://doi.org/10.1007/s10096-019-03558-3",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Cascio 2002: [Macrolides in the treatment of children with Mediterranean spotted fever]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12704264/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Boutonneuse fever, also called Mediterranean spotted fever, is an infection caused by a bacterium carried by dog ticks. It causes fever, a rash, and a dark spot. It is treatable with antibiotics.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Boutonneuse fever. ORPHA:83313. Also called: Mediterranean spotted fever."
+      },
+      {
+        "src": "S2",
+        "quote": "Mediterranean spotted fever (MSF) is an emerging tick-borne rickettsiosis of the spotted fever group (SFG), endemic in the Mediterranean basin. By virtue of technological innovations in molecular genetics, it has been determined that the causative agent of MSF is Rickettsia conorii subspecies conorii . The arthropod vector of this bacterium is the brown dog tick Rhipicephalus sanguineus ."
+      },
+      {
+        "src": "S2",
+        "quote": "Typical symptoms of MSF include fever, maculopapular rash, and a characteristic eschar (\"tache noire\")."
+      },
+      {
+        "src": "S2",
+        "quote": "Doxycycline remains the treatment of choice, while preventive measures are focused on modification of human behavior and vector control strategies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Boutonneuse fever is a tick-borne infection caused by the bacterium Rickettsia conorii. It is found in the Mediterranean basin and the Black Sea region. The brown dog tick, Rhipicephalus sanguineus, spreads the infection to people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mediterranean spotted fever (MSF) is an emerging tick-borne rickettsiosis of the spotted fever group (SFG), endemic in the Mediterranean basin. By virtue of technological innovations in molecular genetics, it has been determined that the causative agent of MSF is Rickettsia conorii subspecies conorii . The arthropod vector of this bacterium is the brown dog tick Rhipicephalus sanguineus ."
+        },
+        {
+          "src": "S3",
+          "quote": "Boutonneuse fever (BF) is an eruptive disease and is classified as a spotted fever, which is endemic in the Mediterranean basin (i.e., Marseille fever or Mediterranean spotted fever) and the Black Sea, caused by Rickettsia conorii , with dog ticks being a vector (i.e., Rhipicephalus sanguineus )."
+        }
+      ]
+    },
+    {
+      "text": "The infection spreads through the body's blood vessel lining, which causes the main symptoms. Typical symptoms include a fever, a rash, and a dark spot called an eschar. Some people may have more severe complications affecting multiple organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical symptoms of MSF include fever, maculopapular rash, and a characteristic eschar (\"tache noire\"). Atypical clinical features and severe multi-organ complications may also be present. All of these manifestations arise from the disseminated infection of the endothelium by R. conorii conorii ."
+        }
+      ]
+    },
+    {
+      "text": "The disease can affect people of all ages. Older adults are more likely to have a severe form of the illness. The exact animals that carry the bacteria in the wild are not fully understood, but dogs and other mammals may be involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S13",
+          "quote": "Severe MSF was more frequent in the elderly (26.4% vs. 10.5%; p = 0.002)."
+        },
+        {
+          "src": "S2",
+          "quote": "The true nature of the reservoir of R. conorii conorii has not been completely deciphered yet, although many authors theorize that the canine population, other mammals, and the ticks themselves could potentially contribute as reservoirs."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "Skin rash",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "The tick that carries the infection",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The arthropod vector of this bacterium is the brown dog tick Rhipicephalus sanguineus ."
+        }
+      ],
+      "value": "Brown dog tick"
+    },
+    {
+      "text": "The main treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Doxycycline remains the treatment of choice"
+        }
+      ],
+      "value": "Doxycycline"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The brown dog tick is the vector that carries the bacterium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The arthropod vector of this bacterium is the brown dog tick Rhipicephalus sanguineus ."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria travel through the blood and infect the lining of the blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of these manifestations arise from the disseminated infection of the endothelium by R. conorii conorii ."
+        }
+      ]
+    },
+    {
+      "text": "This infection causes a fever and a rash to appear on the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical symptoms of MSF include fever, maculopapular rash, and a characteristic eschar (\"tache noire\")."
+        }
+      ]
+    },
+    {
+      "text": "A dark spot called an eschar is a typical symptom.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical symptoms of MSF include fever, maculopapular rash, and a characteristic eschar (\"tache noire\")."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can happen at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin often develops a rash, a dark spot (eschar), and sometimes small red or purple spots (petechiae).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Typical symptoms of MSF include fever, maculopapular rash, and a characteristic eschar (\"tache noire\")."
+        },
+        {
+          "src": "S1",
+          "quote": "Petechiae: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The kidneys can be affected, leading to reduced function.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The liver can be affected, which can be seen in blood tests.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The blood can be affected, with a low platelet count and a low white blood cell count.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Leukopenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The lungs can rarely be affected, which can lead to breathing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use blood tests to look for antibodies against the bacteria or to find the bacteria's genetic material.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several methods exist for the diagnosis of MSF. Serological tests are widely used and molecular techniques have become increasingly available."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Doxycycline is the main antibiotic used to treat the infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Doxycycline remains the treatment of choice"
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Main treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ciprofloxacin is another antibiotic that has been shown to be effective and safe for treating the infection.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Both therapeutic regimens were effective and safe. Although more expensive than doxycycline, ciprofloxacin is a bactericidal compound which is better tolerated and has a lower risk of toxicity and of development of resistance. It can be considered, together with doxycycline, as an antibiotic of first choice in the treatment of Mediterranean spotted fever."
+        }
+      ],
+      "name": "Ciprofloxacin",
+      "use": "Alternative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clarithromycin and azithromycin are antibiotics that could be an acceptable alternative for treating children.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "On the basis of these studies we think that clarithromycin and azithromycin could constitute an acceptable alternative to chloramphenicol and to tetracyclines for the treatment of MSF in children"
+        }
+      ],
+      "name": "Clarithromycin and azithromycin",
+      "use": "Treatment for children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chloramphenicol is an antibiotic that can be used during pregnancy, though other options may also be possible.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "During pregnancy, the treatment of choice for Mediterranean spotted fever is chloramphenicol, but it seems that Azithromycin could be another possible option."
+        }
+      ],
+      "name": "Chloramphenicol",
+      "use": "Treatment during pregnancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Josamycin is an antibiotic that can be used as an alternative, especially for pregnant women or people who are allergic to tetracyclines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Josamycin is a useful therapeutic alternative that may be particularly convenient for pregnant women and patients with a history of allergy to tetracyclines."
+        }
+      ],
+      "name": "Josamycin",
+      "use": "Alternative for pregnant women or those with tetracycline allergy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This is not a genetic condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnant women can get the infection, and there are antibiotics available to treat it.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "During pregnancy, the treatment of choice for Mediterranean spotted fever is chloramphenicol, but it seems that Azithromycin could be another possible option."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests confirm the diagnosis?",
+        "How long will the fever last after starting treatment?",
+        "What should I look for in the rash?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which antibiotic is best for my child?",
+        "Are there any side effects I should watch for?",
+        "How will we know the treatment is working?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How can we prevent tick bites in the future?",
+        "Do I need any follow-up blood tests?",
+        "When can my child return to normal activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact animals that carry the bacteria in the wild are not fully known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The true nature of the reservoir of R. conorii conorii has not been completely deciphered yet, although many authors theorize that the canine population, other mammals, and the ticks themselves could potentially contribute as reservoirs."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "orpha": "839",
+  "slug": "congenital-nephrotic-syndrome-finnish-type",
+  "name": "Congenital nephrotic syndrome, Finnish type",
+  "synonyms": [
+    "Finnish congenital nephrosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:839",
+      "url": "https://www.orpha.net/en/disease/detail/839",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Holmberg 1995: Management of congenital nephrotic syndrome of the Finnish type",
+      "url": "https://doi.org/10.1007/bf00858984",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Coulthard 1989: Management of Finnish congenital nephrotic syndrome by unilateral nephrectomy",
+      "url": "https://doi.org/10.1007/bf00850226",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Slaughenhoupt 1998: Urologic management of congenital nephrotic syndrome of the Finnish type",
+      "url": "https://doi.org/10.1016/s0090-4295(97)00646-8",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Anderson 2022: Congenital Nephrotic Syndrome of the Finnish Type in a Dominican Newborn: An Overview and Case Report",
+      "url": "https://doi.org/10.1891/11-t-745",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital nephrotic syndrome, Finnish type is a rare inherited kidney condition that causes the body to lose large amounts of protein in the urine from before birth. This can lead to swelling, low protein levels in the blood, and kidney failure if not treated.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital nephrotic syndrome of the Finnish type (CNF) is a rare autosomal recessively inherited disease characterised by intrauterine onset of massive urinary loss of proteins, 90% of which is albumin."
+      },
+      {
+        "src": "S5",
+        "quote": "Congenital nephrotic syndrome of the Finnish type (CNS-FT) is a rare genetic condition that causes massive proteinuria, hypoproteinemia, hypercholesterolemia, and edema that progresses to end-stage renal disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital nephrotic syndrome, Finnish type (CNF) is a rare condition passed down from both parents. It is linked to the NPHS1 gene. The condition involves losing large amounts of protein, mostly albumin, into the urine while still in the womb. In the past, all children with CNF died, usually within the first six months of life. Today, a child with CNF can live a normal life by treating the protein loss and fixing their nutrition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital nephrotic syndrome of the Finnish type (CNF) is a rare autosomal recessively inherited disease characterised by intrauterine onset of massive urinary loss of proteins, 90% of which is albumin."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: NPHS1."
+        },
+        {
+          "src": "S2",
+          "quote": "Historically, all CNF patients died, usually within the first 6 months of life. Today, a normal life can be achieved for a child with CNF by correcting the protein deficiency and normalising nutrition."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence at birth in Finland is 1 to 5 per 10,000. It can be detected before birth through elevated levels of alpha-fetoprotein in the amniotic fluid.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Finland: 1-5 / 10 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated amniotic fluid alpha-fetoprotein: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves correcting the protein deficiency with intravenous albumin and providing nutritional support. Because the kidneys continue to lose protein, they eventually stop working. The standard treatment is to remove both kidneys (bilateral nephrectomy), followed by dialysis and then a kidney transplant. Some centres have tried removing only one kidney (unilateral nephrectomy) to reduce protein loss, but this is not the standard of care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accomplished by early intravenous albumin supplementation, nutritional support, aggressive treatment of complications and early renal transplantation, after bilateral nephrectomy and peritoneal dialysis."
+        },
+        {
+          "src": "S4",
+          "quote": "Bilateral nephrectomy followed by dialysis and transplantation should remain the standard of care in 1997 for children with severe CNS."
+        },
+        {
+          "src": "S3",
+          "quote": "We treated a boy by unilateral nephrectomy at 3 months. The reduced protein loss allowed home management with albumin infusions and resulted in a substantial rise in his plasma IgG levels."
+        }
+      ]
+    },
+    {
+      "text": "Children with CNF can develop serious infections and severe physical and developmental retardation. The condition also affects the teeth, with delayed eruption of permanent teeth being very common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, it consistently results in protein malnutrition which may lead to serious infections and severe physical and developmental retardation, as well as the subsequent burden of dialysing an anephric child."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of permanent teeth: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence at birth in Finland",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Finland: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "Protein loss",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterised by intrauterine onset of massive urinary loss of proteins, 90% of which is albumin."
+        }
+      ],
+      "value": "90% albumin"
+    },
+    {
+      "text": "Historical outcome",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Historically, all CNF patients died, usually within the first 6 months of life."
+        }
+      ],
+      "value": "Historically, all patients died"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The damaged filters let large amounts of protein, mostly albumin, leak into the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterised by intrauterine onset of massive urinary loss of proteins, 90% of which is albumin."
+        }
+      ]
+    },
+    {
+      "text": "The body loses so much protein that levels in the blood fall, causing swelling and high cholesterol.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "causes massive proteinuria, hypoproteinemia, hypercholesterolemia, and edema"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the kidneys stop working, leading to kidney failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "progresses to end-stage renal disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can cause fluid around the baby (fetal hydrops) and high levels of alpha-fetoprotein in the amniotic fluid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Symptoms may manifest in utero as fetal hydrops"
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated amniotic fluid alpha-fetoprotein: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth or in the first few days: Large amounts of protein in the urine can be seen.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "or during the first few days to months of life."
+        },
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "In the first months of life: Historically, all patients died. Kidney function can decline, and dialysis may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Historically, all CNF patients died, usually within the first 6 months of life."
+        },
+        {
+          "src": "S3",
+          "quote": "The glomerular filtration rate declined fairly rapidly after unilateral nephrectomy, so he needed peritoneal dialysis by 16 months"
+        }
+      ],
+      "age": "Infancy",
+      "title": "First months"
+    },
+    {
+      "text": "Permanent teeth may come in late.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of permanent teeth: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Later childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys lose large amounts of protein. The structure of the kidneys is abnormal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterised by intrauterine onset of massive urinary loss of proteins"
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal renal tubule morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Protein levels in the blood are very low, and cholesterol levels are high.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "causes massive proteinuria, hypoproteinemia, hypercholesterolemia"
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Swelling (oedema) can occur all over the body due to low protein levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital nephrotic syndrome of the Finnish type (CNS-FT) is a rare genetic condition that causes massive proteinuria, hypoproteinemia, hypercholesterolemia, and edema that progresses to end-stage renal disease."
+        }
+      ],
+      "part": "Skin and tissues",
+      "name": "Skin and tissues"
+    },
+    {
+      "text": "Permanent teeth often come in later than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of permanent teeth: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Before birth: High levels of alpha-fetoprotein in the amniotic fluid can be a sign. Ultrasound may show fluid around the baby (fetal hydrops).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated amniotic fluid alpha-fetoprotein: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Symptoms may manifest in utero as fetal hydrops"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Intravenous albumin is given as part of the management of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accomplished by early intravenous albumin supplementation, nutritional support, aggressive treatment of complications and early renal transplantation, after bilateral nephrectomy and peritoneal dialysis."
+        }
+      ],
+      "name": "Intravenous albumin",
+      "use": "Management of the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support is given as part of the management of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accomplished by early intravenous albumin supplementation, nutritional support, aggressive treatment of complications and early renal transplantation, after bilateral nephrectomy and peritoneal dialysis."
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "Management of the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bilateral nephrectomy is a step in the management of the condition, followed by dialysis and then a kidney transplant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accomplished by early intravenous albumin supplementation, nutritional support, aggressive treatment of complications and early renal transplantation, after bilateral nephrectomy and peritoneal dialysis."
+        },
+        {
+          "src": "S4",
+          "quote": "Bilateral nephrectomy followed by dialysis and transplantation should remain the standard of care in 1997 for children with severe CNS."
+        }
+      ],
+      "name": "Bilateral nephrectomy",
+      "use": "Step in management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Peritoneal dialysis is used as part of the management of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "after bilateral nephrectomy and peritoneal dialysis."
+        },
+        {
+          "src": "S3",
+          "quote": "so he needed peritoneal dialysis by 16 months, which was straightforward as he still maintained a good urine output."
+        }
+      ],
+      "name": "Peritoneal dialysis",
+      "use": "Management of the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Kidney transplantation is part of the standard of care for children with severe CNS, following bilateral nephrectomy and dialysis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral nephrectomy followed by dialysis and transplantation should remain the standard of care in 1997 for children with severe CNS."
+        }
+      ],
+      "name": "Kidney transplantation",
+      "use": "Standard of care for severe CNS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Unilateral nephrectomy has been tried in a few cases to reduce protein loss, but it is not the standard treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We treated a boy by unilateral nephrectomy at 3 months. The reduced protein loss allowed home management with albumin infusions and resulted in a substantial rise in his plasma IgG levels."
+        },
+        {
+          "src": "S4",
+          "quote": "Although a few medical centers advocate a less invasive unilateral nephrectomy or percutaneous renal ablation, most institutions still recommend bilateral nephrectomy"
+        }
+      ],
+      "name": "Unilateral nephrectomy",
+      "use": "To reduce protein loss",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition can develop serious infections and severe physical and developmental retardation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, it consistently results in protein malnutrition which may lead to serious infections and severe physical and developmental retardation"
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Permanent teeth may come in later than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of permanent teeth: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Teeth"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should one or both kidneys be removed?",
+      "a": {
+        "text": "Most institutions recommend removing both kidneys (bilateral nephrectomy) to manage patients in whom aggressive medical management fails.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "most institutions still recommend bilateral nephrectomy to manage patients with CNS in whom aggressive medical management fails."
+          }
+        ]
+      },
+      "b": {
+        "text": "A few centres advocate removing only one kidney (unilateral nephrectomy) as a less invasive option that can reduce protein loss and allow home management.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "We treated a boy by unilateral nephrectomy at 3 months. The reduced protein loss allowed home management with albumin infusions and resulted in a substantial rise in his plasma IgG levels."
+          },
+          {
+            "src": "S4",
+            "quote": "Although a few medical centers advocate a less invasive unilateral nephrectomy or percutaneous renal ablation"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What are the signs of serious infection we should watch for?",
+        "How will we manage the protein loss at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will we need to give albumin infusions?",
+        "What nutritional support does my child need?",
+        "When will we need to start dialysis?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the options for a kidney transplant?",
+        "How will this affect my child's growth and development?",
+        "What should we expect with their teeth?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition (pathogenesis) is not fully understood, even though the gene has been found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The CNF gene has been localised to the long arm of chromosome 19, but the pathogenesis remains unclear."
+        }
+      ]
+    }
+  ]
+}

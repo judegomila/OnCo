@@ -312,7 +312,8 @@ export function RareView({ id, preview }: { id: string; preview?: { page: Genera
           </div>
           <p className="mt-4 text-sm"><Link href={routeFor(r.hub)} className="underline">The medical summary of {r.hub.name}, with its sources</Link></p>
         </Section>}
-        <p className="mt-10 text-sm text-muted">This page is information, not medical advice. Last checked {made?.generated ?? "8 December 2026"}.</p>
+        {made?.openModel ? <p className="mt-10 text-sm text-muted">This page was written by an open AI model running on OnCo&rsquo;s own computer. A program and the same model checked each statement against the passage it cites, and a sample of these pages was read again by a second AI model, but this one has not been checked line by line. A doctor or nurse who knows this condition is the best guide to whether it applies to you.</p> : null}
+        <p className={made?.openModel ? "mt-3 text-sm text-muted" : "mt-10 text-sm text-muted"}>This page is information, not medical advice. Last checked {made?.generated ?? "8 December 2026"}.</p>
       </Container>
     </>
   );

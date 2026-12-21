@@ -1,0 +1,369 @@
+{
+  "orpha": "35122",
+  "slug": "congenital-sucrase-isomaltase-deficiency",
+  "name": "Congenital sucrase-isomaltase deficiency",
+  "synonyms": [
+    "CSID",
+    "Congenital sucrose intolerance",
+    "Disaccharide intolerance"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35122",
+      "url": "https://www.orpha.net/en/disease/detail/35122",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Treem 1999: Sacrosidase therapy for congenital sucrase-isomaltase deficiency",
+      "url": "https://doi.org/10.1097/00005176-199902000-00008",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Roth 2024: A starch- and sucrose-reduced diet may lead to improvement of intestinal and extraintestinal symptoms in more conditions than irritable bowel syndrome and congenital sucrase-isomaltase deficiency",
+      "url": "https://doi.org/10.1016/j.nut.2023.112254",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "FDA label: Sucraid",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d613bb7f-c3f4-462e-81a2-da2347cc4b6b",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Congenital sucrase-isomaltase deficiency is a rare inherited condition where the gut lacks enzymes to break down sucrose and isomaltose. This causes digestive symptoms like diarrhea and stomach pain.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital sucrase-isomaltase deficiency. ORPHA:35122. Also called: CSID; Congenital sucrose intolerance; Disaccharide intolerance."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Diarrhea: Very frequent (99-80%). Abdominal pain: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital sucrase-isomaltase deficiency (CSID) is an autosomal recessive disorder linked to the SI gene. It leads to a lack of sucrase and isomaltase enzymes, causing diarrhea when these sugars are consumed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SI."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition can present from infancy through adulthood. In Europe, the point prevalence is estimated at 1 to 5 per 10,000 people. Common symptoms include very frequent diarrhea and abdominal pain, and frequent nausea, vomiting, and constipation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%). Abdominal pain: Very frequent (99-80%). Vomiting: Frequent (79-30%). Nausea: Frequent (79-30%). Constipation: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Sucraid (sacrosidase) is an FDA-approved oral solution for treating sucrase deficiency in CSID patients aged 5 months and older.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sucraid ® (sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older."
+        }
+      ]
+    },
+    {
+      "text": "Clinical studies have shown that sacrosidase is safe and effective in preventing gastrointestinal symptoms in CSID patients consuming a normal diet. A randomized, double-blind trial in 28 children used sucrose breath hydrogen tests to evaluate the treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sacrosidase is a safe, effective, well-accepted treatment to prevent gastrointestinal symptoms in patients with CSID consuming a normal diet."
+        },
+        {
+          "src": "S2",
+          "quote": "Twenty-eight children (aged 5 months to 11 years) underwent a randomized, double-blind trial consisting of two phases: 1) three sucrose breath H2 tests with three single-dose treatments (placebo, sacrosidase, and sacrosidase plus milk), and 2) a dose-response phase consisting of four multidose treatments, each for 10 days of full-strength sacrosidase, 1:10 dilution, 1:100 dilution, and 1:1000 dilution."
+        }
+      ]
+    },
+    {
+      "text": "Adverse reactions reported in clinical studies of Sucraid include abdominal pain, vomiting, nausea, diarrhea, constipation, insomnia, headache, nervousness, and dehydration. Hypersensitivity reactions such as wheezing, rash, and pruritus have also been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The reported adverse reactions (number of patients) were as follows: abdominal pain (4), vomiting (3), nausea (2), diarrhea (2), constipation (2), insomnia (1), headache (1), nervousness (1), and dehydration (1). Hypersensitivity reactions (wheezing, rash, and pruritis) have been reported (see WARNINGS)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Very frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Diarrhea (99-80%)"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sucraid ® (sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older."
+        }
+      ],
+      "value": "Sucraid (sacrosidase)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a non-working SI gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like diarrhea, stomach pain, and gas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flatulence: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Symptoms can begin in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "Childhood: Treatment with sacrosidase is approved for those 5 months and older.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sucraid ® (sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Diagnosis and treatment"
+    },
+    {
+      "text": "Adolescence and Adulthood: The condition can also be diagnosed in later life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Late diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effects are in the gut, causing diarrhea, abdominal pain, gas, nausea, vomiting, and constipation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flatulence: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vomiting: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Constipation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Digestive symptoms"
+    },
+    {
+      "text": "Some people experience fatigue and poor appetite.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor appetite: Frequent (79-30%)."
+        }
+      ],
+      "part": "General health",
+      "name": "Systemic effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Sucraid (sacrosidase) is an oral solution for treating sucrase deficiency in CSID.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sucraid ® (sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older."
+        },
+        {
+          "src": "S5",
+          "quote": "The reported adverse reactions (number of patients) were as follows: abdominal pain (4), vomiting (3), nausea (2), diarrhea (2), constipation (2), insomnia (1), headache (1), nervousness (1), and dehydration (1). Hypersensitivity reactions (wheezing, rash, and pruritis) have been reported (see WARNINGS)."
+        }
+      ],
+      "name": "Sucraid (sacrosidase)",
+      "use": "Treatment of sucrase deficiency in CSID",
+      "watch": "Adverse reactions include abdominal pain, vomiting, nausea, diarrhea, constipation, insomnia, headache, nervousness, and dehydration. Hypersensitivity reactions (wheezing, rash, and pruritus) have been reported.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Eating less starch and sugar might help some people lose weight, feel better, and have fewer symptoms. This could be true for more than just those with irritable bowel syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A starch- and sucrose-reduced diet may lead to weight reduction, reduced symptoms, and improved well-being in several patient categories, not only in patients suffering from irritable bowel syndrome."
+        }
+      ],
+      "name": "Starch- and sucrose-reduced diet",
+      "use": "Symptom management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CSID is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is CSID inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CSID can eat a normal diet if they take sacrosidase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sacrosidase is a safe, effective, well-accepted treatment to prevent gastrointestinal symptoms in patients with CSID consuming a normal diet."
+        }
+      ],
+      "title": "Diet"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests confirm the diagnosis of CSID?",
+        "How will we know if the treatment is working?",
+        "What should we do if symptoms get worse?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How should we take Sucraid with meals?",
+        "What side effects should we watch for?",
+        "Can we eat a normal diet with treatment?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "Should other family members be tested?",
+        "What are the chances for future children?",
+        "Where can we find support groups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Future randomized trials should be done.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future randomized trials should be done."
+        }
+      ]
+    }
+  ]
+}

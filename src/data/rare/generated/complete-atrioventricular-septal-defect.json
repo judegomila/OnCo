@@ -1,0 +1,448 @@
+{
+  "orpha": "1329",
+  "slug": "complete-atrioventricular-septal-defect",
+  "name": "Complete atrioventricular septal defect",
+  "synonyms": [
+    "CAVC",
+    "Complete AVSD",
+    "Complete atrioventricular canal",
+    "Complete atrioventricular canal defect",
+    "Complete atrioventricular septal defect with atrial and ventricular components"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1329",
+      "url": "https://www.orpha.net/en/disease/detail/1329",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Atz 2011: Surgical management of complete atrioventricular septal defect: associations with surgical technique, age, and trisomy 21",
+      "url": "https://doi.org/10.1016/j.jtcvs.2010.08.093",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Williams 1983: Individualized surgical management of complete atrioventricular canal",
+      "url": "https://doi.org/10.1016/s0022-5223(19)39060-9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gatzoulis 1994: Complete atrioventricular septal defect with tetralogy of Fallot: diagnosis and management",
+      "url": "https://doi.org/10.1136/hrt.71.6.579",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Lenko 2018: Influence of staged repair and primary repair on outcomes in patients with complete atrioventricular septal defect and tetralogy of Fallot: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1093/icvts/ivx267",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mureşan 2016: Complete atrioventricular septal defect in the era of prenatal diagnosis",
+      "url": "https://doi.org/10.11152/mu-879",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Azzab 2022: The effect of surgical technique, age, and Trisomy 21 on early outcome of surgical management of complete atrioventricular canal defect",
+      "url": "https://doi.org/10.1017/s1047951121003139",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Szmerdt 2026: Long-term outcomes of complete atrioventricular canal defect repair: a systematic literature review comparing children with and without Down Syndrome",
+      "url": "https://doi.org/10.1017/s1047951126125566",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sarilar 2026: Complete atrioventricular septal defect, Australian repair: Technique and long-term results",
+      "url": "https://doi.org/10.1177/02184923251399044",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Meza 2019: The Congenital Heart Surgeon's Society Complete Atrioventricular Septal Defect Cohort: Baseline, Preintervention Echocardiographic Characteristics",
+      "url": "https://doi.org/10.1053/j.semtcvs.2018.02.004",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Laitinen 1997: Amrinone versus dopamine-nitroglycerin after reconstructive surgery for complete atrioventricular septal defect",
+      "url": "https://doi.org/10.1016/s1053-0770(97)90123-3",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Complete atrioventricular septal defect is a congenital heart condition that can cause heart failure signs in infancy and is strongly associated with Down syndrome.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Congestive heart failure: Frequent (79-30%)."
+      },
+      {
+        "src": "S13",
+        "quote": "Complete atrioventricular canal defect is strongly associated with Down syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Complete atrioventricular septal defect is a congenital heart condition. It involves a primum atrial septal defect and a left-to-right shunt.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primum atrial septal defect: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Left-to-right shunt: Very frequent (99-80%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Complete atrioventricular septal defect (CAVSD) is a fetal cardiac malformation (5% of all cardiac malformations) that can be detected prenatally with a reserved prognosis."
+        }
+      ]
+    },
+    {
+      "text": "In one group of patients, the left atrioventricular valve leaked moderately or more in 22% at 6 months. Patients with Down syndrome seem to have good long-term results for the valve. There may be a higher risk of heart rhythm problems that need a pacemaker, and this needs more study.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moderate or greater LAVVR occurred in 22% at 6 months, and the strongest predictor for this was moderate or greater LAVVR at 1 month (odds ratio, 6.9; 95% confidence interval, 2.2-21.7; P"
+        },
+        {
+          "src": "S13",
+          "quote": "Patients with Down syndrome appear to have favourable long-term valve-related outcomes, whereas survival data are inconsistent and may reflect non-cardiac comorbidities. A possibly higher risk of conduction disturbances requiring pacing warrants further investigation in standardised long-term comparative studies."
+        }
+      ]
+    },
+    {
+      "text": "A rare combination of complete atrioventricular septal defect with tetralogy of Fallot occurs in about 1% of all atrioventricular canal defects. Both primary repair and staged repair are acceptable options for this condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Complete atrioventricular septal defect with tetralogy of Fallot is a rare congenital heart disease. The combination of these lesions occurs in about 1% of all patients with atrioventricular canal defects and in 5-6% of patients with tetralogy of Fallot."
+        },
+        {
+          "src": "S9",
+          "quote": "Therefore, both the primary repair and the staged repair are acceptable options for repair of complete atrioventricular septal defect with tetralogy of Fallot."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Share of all cardiac malformations",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Complete atrioventricular septal defect (CAVSD) is a fetal cardiac malformation (5% of all cardiac malformations) that can be detected prenatally with a reserved prognosis."
+        }
+      ],
+      "value": "5%"
+    },
+    {
+      "text": "Prenatal detection rate",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The percentage of antenatal diagnostic of CAVSD is between 57-92%."
+        }
+      ],
+      "value": "57-92%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A left-to-right shunt is very frequent in this condition, and pulmonary venous hypertension is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Left-to-right shunt: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary venous hypertension: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Prenatal: The defect can be detected before birth, often during the mid-trimester scan at 19-24 weeks of gestation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Generally, the diagnostic can be established during the mid-trimester scan at 19-24 weeks of gestation."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal detection"
+    },
+    {
+      "text": "Age of onset is infancy or neonatal. Symptoms such as fast breathing, sweating, and feeding difficulties are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachypnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Symptom onset"
+    },
+    {
+      "text": "Infancy: In a recent study, the median age at surgery was 3.7 months, with a range from 9 days to 1.1 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The median age at surgery was 3.7 months (range, 9 days to 1.1 years)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Surgical repair"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cardiomegaly, right ventricular hypertrophy, and right ventricular failure are frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cardiomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular failure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Elevated pulmonary artery pressure, recurrent pneumonia, and pulmonary venous hypertension are associated findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated pulmonary artery pressure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent pneumonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary venous hypertension: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Hepatomegaly is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal ultrasound can detect the defect. The diagnosis is often made during the mid-trimester scan at 19-24 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Generally, the diagnostic can be established during the mid-trimester scan at 19-24 weeks of gestation."
+        }
+      ]
+    },
+    {
+      "text": "In a group of patients with complete atrioventricular septal defect and tetralogy of Fallot, a left atrioventricular valve with three leaflets, seen in certain ultrasound views, was the feature that showed the defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A tri-leaflet left atrioventricular valve as seen in parasternal short axis views was the diagnostic feature of atrioventricular septal defect, with tetralogy of Fallot diagnosed from the presence of anterocephalad deviation of the outlet septum producing subvalvar pulmonary stenosis as seen in subcostal right anterior oblique views."
+        }
+      ]
+    },
+    {
+      "text": "The defect can be missed preoperatively if the characteristic features are not specifically looked for on echocardiography.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of an atrioventricular septal defect was missed preoperatively in one patient with tetralogy of Fallot. The characteristic goose neck deformity on the left ventriculogram was not present and the tri-leaflet nature of the left atrioventricular valve was not sought on echocardiography."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In a group of patients with complete atrioventricular septal defect and tetralogy of Fallot, the full repair closed the atrioventricular septal defect using a combined right atrial and ventricular approach, rebuilt the atrioventricular valves, and relieved the blockage in the right ventricular outflow tract.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Total correction consisted of closure of the atrioventricular septal defect by a combined right atrial and ventricular approach, reconstruction of the atrioventricular valves, and relief of the obstruction within the right ventricular outflow tract."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To close the defect and reconstruct the valves",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The Australian technique is a surgical method where the bridging leaflets are brought directly to the septal crest without a ventricular patch. It keeps the left ventricular outflow tract shape better and helps the left atrioventricular valve close evenly.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The Australian technique-characterized by direct approximation of bridging leaflets to the septal crest without a ventricular patch-demonstrates superior preservation of LVOT architecture and promotes symmetrical LAVV coaptation."
+        }
+      ],
+      "name": "Australian technique",
+      "use": "Surgical repair of the defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pulmonary artery banding may be used in infants less than 4 to 5 kg, while larger infants and children undergo correction primarily.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pulmonary artery is banded in infants less than 4 to 5 kg; larger infants and children undergo correction primarily."
+        }
+      ],
+      "name": "Pulmonary artery banding",
+      "use": "To reduce blood flow to the lungs in infants not ready for complete repair",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Amrinone is a drug studied after heart repair. It gave a higher cardiac output, better oxygen balance, and lower pulmonary vascular resistance than dopamine and nitroglycerin.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "With this dosage regimen, amrinone provides a higher cardiac output, more favorable oxygen dynamics, and lower pulmonary vascular resistance than dopamine and nitroglycerin."
+        }
+      ],
+      "name": "Amrinone",
+      "use": "To support heart function after surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is strongly associated with Down syndrome, which is a genetic condition. However, the inheritance pattern for the heart defect itself is not applicable according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S13",
+          "quote": "Complete atrioventricular canal defect is strongly associated with Down syndrome."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition and Down syndrome may have a higher risk of conduction disturbances requiring pacemaker implantation, which warrants further investigation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "A possibly higher risk of conduction disturbances requiring pacing warrants further investigation in standardised long-term comparative studies."
+        }
+      ],
+      "title": "Pacemaker risk"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What surgical technique will be used, and why is it the best choice for my child?",
+        "What are the risks of the surgery, and how will they be managed?",
+        "How long will my child stay in hospital, and what will the recovery look like?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What signs should I watch for that might indicate a problem with the valve or heart rhythm?",
+        "How often will my child need follow-up appointments, and what tests will be done?",
+        "Are there any activities or medications my child should avoid?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is the long-term outlook for my child's heart function?",
+        "How will my child's condition affect their daily life, school, or activities?",
+        "What should I expect in terms of future surgeries or interventions?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal timing, surgical technique, and the influence of Down syndrome on the outcome of surgical repair remain uncertain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The optimal timing, surgical technique, and the influence of Trisomy 21 on the outcome of surgical repair of Complete Atrioventricular Canal Defect remains uncertain."
+        }
+      ]
+    },
+    {
+      "text": "The idea of 'unbalance' in complete atrioventricular septal defect is hard to define using baseline echocardiographic measurements. More analysis is needed to measure how much unbalance indices contribute to patient outcome.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The concept of \"unbalance\" is difficult to define using baseline echocardiographic indices. These findings suggest that the indices may describe different morphologic and functional characteristics. Further analysis is necessary to quantify the contributions of unbalance indices to patient outcome."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet fully know how people with Down syndrome do over the long term compared with people who have a normal set of chromosomes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Although early surgical outcomes have improved, long-term outcomes in patients with Down syndrome compared with those with a normal karyotype remain incompletely defined."
+        }
+      ]
+    }
+  ]
+}

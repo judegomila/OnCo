@@ -1,0 +1,553 @@
+{
+  "hub": "tumour-marker",
+  "orpha": "1199",
+  "slug": "esophageal-atresia",
+  "name": "Esophageal atresia",
+  "synonyms": [
+    "CEA",
+    "Congenital esophageal atresia",
+    "EA/TEF",
+    "Esophageal atresia with or without trachea-esophageal fistula",
+    "Oesophageal atresia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1199",
+      "url": "https://www.orpha.net/en/disease/detail/1199",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Krishnan 2016: ESPGHAN-NASPGHAN Guidelines for the Evaluation and Treatment of Gastrointestinal and Nutritional Complications in Children With Esophageal Atresia-Tracheoesophageal Fistula",
+      "url": "https://doi.org/10.1097/mpg.0000000000001401",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lal 2017: Perioperative management and outcomes of esophageal atresia and tracheoesophageal fistula",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2016.11.046",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tambucci 2017: Anastomotic Strictures after Esophageal Atresia Repair: Incidence, Investigations, and Management, Including Treatment of Refractory and Recurrent Strictures",
+      "url": "https://doi.org/10.3389/fped.2017.00120",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wheatley 1993: Efficacy of the Nissen fundoplication in the management of gastroesophageal reflux following esophageal atresia repair",
+      "url": "https://doi.org/10.1016/s0022-3468(05)80354-9",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "van 2019: Oesophageal atresia",
+      "url": "https://doi.org/10.1038/s41572-019-0077-0",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pardy 2019: Prenatal detection of esophageal atresia: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/aogs.13536",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yang 2016: Outcomes of thoracoscopy versus thoracotomy for esophageal atresia with tracheoesophageal fistula repair: A PRISMA-compliant systematic review and meta-analysis",
+      "url": "https://doi.org/10.1097/md.0000000000004428",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Shieh 2017: Long-gap esophageal atresia",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2017.02.009",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Gottrand 2016: Motility, digestive and nutritional problems in Esophageal Atresia",
+      "url": "https://doi.org/10.1016/j.prrv.2015.11.005",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Way 2019: Thoracoscopy vs. thoracotomy for the repair of esophageal atresia and tracheoesophageal fistula: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s00383-019-04527-9",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Koivusalo 2005: Health-related quality of life in adult patients with esophageal atresia--a questionnaire study",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2004.10.014",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Deurloo 2005: Quality of life in adult survivors of correction of esophageal atresia",
+      "url": "https://doi.org/10.1001/archsurg.140.10.976",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Pedersen 2013: Esophageal atresia: gastroesophageal functional follow-up in 5-15 year old children",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2013.07.019",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT06860919: Prospective Evaluation of the Results of Multidisciplinary Follow-up After a Transitional Consultation for Esophageal Atresia",
+      "url": "https://clinicaltrials.gov/study/NCT06860919",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "NCT05995171: Long Term Outcome of Easophageal Atresia : Transmics Profiles in Adolescence",
+      "url": "https://clinicaltrials.gov/study/NCT05995171",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT07941713: Respiratory Restriction Leaded by Conventional or Minimally Invasive Sugical Repair of Oesophageal Atresia in Children",
+      "url": "https://clinicaltrials.gov/study/NCT07941713",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Esophageal atresia is a birth defect where the food pipe does not connect properly, often with an abnormal link to the windpipe. Babies usually need surgery soon after birth to fix it, and many will need follow-up care for feeding and breathing problems.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Oesophageal atresia (EA) is a congenital abnormality of the oesophagus that is caused by incomplete embryonic compartmentalization of the foregut. EA commonly occurs with a tracheo-oesophageal fistula (TEF)."
+      },
+      {
+        "src": "S17",
+        "quote": "Esophageal atresia (EA) and tracheoesophageal fistula (TEF) require emergency surgery in the neonatal period to prevent aspiration and respiratory compromise."
+      },
+      {
+        "src": "S10",
+        "quote": "Despite these achievements, long-term gastrointestinal and respiratory complications and comorbidities in patients born with EA are common and lead to decreased quality of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Esophageal atresia is a congenital condition where the esophagus ends in a blind pouch instead of connecting to the stomach. It is frequently associated with a tracheoesophageal fistula, an abnormal connection between the esophagus and the trachea. The condition is caused by incomplete embryonic compartmentalization of the foregut.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Oesophageal atresia (EA) is a congenital abnormality of the oesophagus that is caused by incomplete embryonic compartmentalization of the foregut. EA commonly occurs with a tracheo-oesophageal fistula (TEF)."
+        },
+        {
+          "src": "S36",
+          "quote": "Oesophageal atresia (OAEA), a malformation of the oesophagus present from birth, is characterized by the interruption of the continuity of the oesophagus, which then ends in a cul-de-sac."
+        }
+      ]
+    },
+    {
+      "text": "The most common anatomical type is proximal esophageal atresia with a distal tracheoesophageal fistula, accounting for 85% of cases in a large multi-institutional cohort. Pure esophageal atresia without a fistula is less common, occurring in about 7% of cases. Associated anomalies, such as congenital heart disease, are present in a significant proportion of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common anatomy was proximal EA with distal TEF (n=335; 85%) followed by pure EA (n=27; 7%). Clinically significant congenital heart disease (CHD) was present in 137 (35%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Associated birth defects or anomalies, such as VACTERL association, trisomy 18 or 21 and CHARGE syndrome, occur in the majority of patients born with EA."
+        }
+      ]
+    },
+    {
+      "text": "Long-term follow-up is essential to manage these complications. A multidisciplinary approach is recommended. New diagnostic tools, such as high-resolution impedance manometry and pH-multichannel intraluminal impedance testing, are now used to better understand and manage these long-term issues.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Patients with EA need a systematic follow-up with a multidisciplinary team."
+        },
+        {
+          "src": "S10",
+          "quote": "The implementation of several new diagnostic and screening tools in clinical care, including high-resolution impedance manometry, pH-multichannel intraluminal impedance testing and disease-specific quality of life questionnaires now provide better insight into these problems and may contribute to better long-term outcomes in the future."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 births"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common anatomy was proximal EA with distal TEF (n=335; 85%)"
+        }
+      ],
+      "value": "Proximal EA with distal TEF (85%)"
+    },
+    {
+      "text": "Most common complication",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anastomotic stricture (AS) is the most common complication following operative repair."
+        }
+      ],
+      "value": "Anastomotic stricture"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early development, the foregut does not divide properly into the esophagus and trachea.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Oesophageal atresia (EA) is a congenital abnormality of the oesophagus that is caused by incomplete embryonic compartmentalization of the foregut."
+        }
+      ]
+    },
+    {
+      "text": "This results in the esophagus ending in a blind pouch, and often an abnormal connection (fistula) forms between the esophagus and the trachea.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Oesophageal atresia (OAEA), a malformation of the oesophagus present from birth, is characterized by the interruption of the continuity of the oesophagus, which then ends in a cul-de-sac."
+        },
+        {
+          "src": "S10",
+          "quote": "EA commonly occurs with a tracheo-oesophageal fistula (TEF)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn: The condition has a neonatal onset. Surgery is performed in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S17",
+          "quote": "Esophageal atresia (EA) and tracheoesophageal fistula (TEF) require emergency surgery in the neonatal period to prevent aspiration and respiratory compromise."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Children are at risk of developing long-term gastrointestinal problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These children face gastrointestinal (GI) problems not only in early childhood but also through adolescence and adulthood."
+        },
+        {
+          "src": "S15",
+          "quote": "Digestive and nutritional problems remain frequent in children with EA both in early infancy and at long-term follow-up."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "Some adults continue to experience symptoms like dysphagia and regurgitation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These children face gastrointestinal (GI) problems not only in early childhood but also through adolescence and adulthood."
+        },
+        {
+          "src": "S21",
+          "quote": "However, the incidence of regurgitation (17% vs 10%) and dysphagia (10% vs 2%) was significantly higher in patients with EA (P"
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary defect is in the esophagus, which ends in a blind pouch. After repair, the esophagus often has poor motility (dysmotility), which can lead to complications.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Oesophageal atresia (OAEA), a malformation of the oesophagus present from birth, is characterized by the interruption of the continuity of the oesophagus, which then ends in a cul-de-sac."
+        },
+        {
+          "src": "S10",
+          "quote": "Oesophageal motility disorders are probably ubiquitous in patients after undergoing EA repair and often underlie these complications and comorbidities."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophagus"
+    },
+    {
+      "text": "A tracheoesophageal fistula can cause aspiration and respiratory compromise. Long-term respiratory problems, such as restrictive ventilatory defects, are also common.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Esophageal atresia (EA) and tracheoesophageal fistula (TEF) require emergency surgery in the neonatal period to prevent aspiration and respiratory compromise."
+        },
+        {
+          "src": "S1",
+          "quote": "Restrictive ventilatory defect: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Lungs and airways"
+    },
+    {
+      "text": "Clinically significant congenital heart disease is present in about 35% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically significant congenital heart disease (CHD) was present in 137 (35%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Multidisciplinary follow-up is recommended.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Patients with EA need a systematic follow-up with a multidisciplinary team."
+        }
+      ],
+      "organ": "General",
+      "test": "Multidisciplinary follow-up",
+      "who": "All patients",
+      "start": "",
+      "repeat": "Systematic"
+    },
+    {
+      "text": "Routine follow-up with endoscopy and pH-metry is warranted.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Routine follow-up with endoscopy and pH-metry in EA patients is warranted."
+        }
+      ],
+      "organ": "Esophagus",
+      "test": "Endoscopy and pH-metry",
+      "who": "Children with EA",
+      "start": "",
+      "repeat": "Routine"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis: Ultrasound can sometimes detect the condition, but it has a low sensitivity (31.7%). Polyhydramnios (excess amniotic fluid) and a small or absent stomach bubble are common signs. Magnetic resonance imaging (MRI) and amniotic fluid analysis have higher diagnostic accuracy when performed following a suspicious ultrasound.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Overall, prenatal ultrasound had a sensitivity of 31.7%."
+        },
+        {
+          "src": "S11",
+          "quote": "Polyhydramnios was present in 56.3% of cases affected by esophageal atresia, and a small or absent stomach was identified in 50.0% cases."
+        },
+        {
+          "src": "S11",
+          "quote": "when performed following a suspicious ultrasound, fetal magnetic resonance imaging had an good overall diagnostic accuracy for esophageal atresia, with a sensitivity of 94.7%, a specificity of 89.3%"
+        },
+        {
+          "src": "S11",
+          "quote": "Finally, amniotic fluid analysis with an esophageal atresia index ≥3 had a sensitivity of 89.9% and a specificity of 99.6% in detecting esophageal atresia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Aspiration: Occasional (29-5%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aspiration: Occasional (29-5%)."
+        }
+      ],
+      "name": "Aspiration"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical repair is the primary treatment. It involves dividing the tracheoesophageal fistula and reconnecting the two ends of the esophagus. This can be done via an open approach (thoracotomy) or a minimally invasive approach (thoracoscopy).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "EA is treated surgically to restore the oesophageal interruption and, if present, ligate and divide the TEF."
+        },
+        {
+          "src": "S12",
+          "quote": "TR and COR show a similar complication rates of leaks and strictures for EA/TEF repair."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To restore the continuity of the esophagus and divide the fistula",
+      "watch": "Complications include anastomotic leak and stricture.",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic dilation is the cornerstone of treatment for anastomotic strictures. The goal is to relieve symptoms and allow for age-appropriate oral feeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The cornerstone of treatment is endoscopic dilation, whose primary aims are to achieve symptom relief, allow age-appropriate capacity for oral feeding, and reduce the risk of pulmonary aspiration."
+        }
+      ],
+      "name": "Endoscopic dilation",
+      "use": "To treat anastomotic strictures",
+      "watch": "Some patients may experience recurrent and refractory strictures.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nissen fundoplication is a surgical procedure used to treat gastroesophageal reflux. However, it has a higher failure rate in patients with EA compared to the general population, and postoperative dysphagia is a significant complication.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Wrap disruption and recurrent reflux occurred in 7 of the 21 (33%), a markedly higher incidence than the 10% figure seen in 220 children without EA who have undergone fundoplication at this institution."
+        },
+        {
+          "src": "S6",
+          "quote": "In addition, postoperative dysphagia requiring prolonged gastrostomy feedings complicated eight otherwise successful initial or redo-fundoplications."
+        }
+      ],
+      "name": "Nissen fundoplication",
+      "use": "To treat gastroesophageal reflux",
+      "watch": "High incidence of postoperative dysphagia and recurrent reflux.",
+      "standing": "In use"
+    },
+    {
+      "text": "For long-gap esophageal atresia, where the two ends of the esophagus are too far apart for a primary repair, delayed primary anastomosis or esophageal replacement may be necessary. Esophageal replacement is only needed in a minority of cases.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Efforts to preserve the native esophagus have been successful with delayed primary anastomosis and tension-based esophageal growth induction processes."
+        },
+        {
+          "src": "S14",
+          "quote": "Esophageal replacement is necessary in a minority of cases, with the conduit of choice and patient outcomes largely dependent on institutional expertise."
+        }
+      ],
+      "name": "Delayed primary anastomosis / Esophageal replacement",
+      "use": "To treat long-gap esophageal atresia",
+      "watch": "Outcomes are largely dependent on institutional expertise.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of esophageal atresia is not applicable, meaning it is not typically passed from parent to child in a simple genetic pattern. However, it can be associated with genetic syndromes such as trisomy 18 or 21 and CHARGE syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "Associated birth defects or anomalies, such as VACTERL association, trisomy 18 or 21 and CHARGE syndrome, occur in the majority of patients born with EA."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many adults who had esophageal atresia report a good quality of life. However, some continue to experience symptoms such as dysphagia (difficulty swallowing) and regurgitation, which can affect their daily lives.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "In general, after EA correction, patients perceive their generic and disease-specific QOL to be good."
+        },
+        {
+          "src": "S21",
+          "quote": "However, the incidence of regurgitation (17% vs 10%) and dysphagia (10% vs 2%) was significantly higher in patients with EA (P"
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "A systematic transition of care to adult services is important. This includes initiating adult medical, psychological, and social follow-up and establishing a personalized follow-up schedule.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the importance of a systematic transition of care to adulthood."
+        },
+        {
+          "src": "S33",
+          "quote": "1. initiate adult medical, psychological and social follow-up; 2. empower these adults in their future care; 3. establish a personalized follow-up schedule."
+        }
+      ],
+      "title": "Transition to adult care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is thoracoscopy or thoracotomy better for repair?",
+      "a": {
+        "text": "Some studies suggest that thoracoscopy has advantages, such as earlier extubation and shorter hospital stay, although operative time is longer.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Although associated with a longer operative time, TR has the advantages of an earlier time to extubation and 1st oral feeding, and shorter hospital stay."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies found no statistically significant difference in morbidity between the two approaches, suggesting they are equally safe.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Repair of EA/TEF is safe, with no statistically significant differences in morbidity when compared with an open approach."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of esophageal atresia does my baby have?",
+        "Are there any other associated anomalies, such as heart or kidney problems?",
+        "What is the plan for surgery, and when will it be performed?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What are the signs of a complication, such as a leak or stricture?",
+        "How will we know if my child is feeding well?",
+        "What is the follow-up schedule for the first year?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term risks of this condition?",
+        "How will we manage feeding difficulties or reflux if they occur?",
+        "When will my child be able to transition to adult care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of esophageal atresia is not fully understood. While some genes and signaling pathways have been identified, our understanding of the pathophysiology lags behind improvements in surgical and clinical care.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although several studies have revealed signalling pathways and genes potentially involved in the development of EA, our understanding of the pathophysiology of EA lags behind the improvements in surgical and clinical care of patients born with this anomaly."
+        }
+      ]
+    },
+    {
+      "text": "The impact of thoracoscopy on lung function is not yet clearly established.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "A newer, less invasive technique called thoracoscopy uses small incisions and appears to cause fewer chest deformities, but its impact on lung function has not yet been clearly established."
+        }
+      ]
+    }
+  ]
+}

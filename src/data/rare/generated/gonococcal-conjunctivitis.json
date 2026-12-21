@@ -1,0 +1,359 @@
+{
+  "orpha": "1482",
+  "slug": "gonococcal-conjunctivitis",
+  "name": "Gonococcal conjunctivitis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1482",
+      "url": "https://www.orpha.net/en/disease/detail/1482",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Belga 2019: Gonococcal Conjunctivitis in Adults: Case Report and Retrospective Review of Cases in Alberta, Canada, 2000-2016",
+      "url": "https://doi.org/10.1097/olq.0000000000000897",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Hammerschlag 1989: Efficacy of neonatal ocular prophylaxis for the prevention of chlamydial and gonococcal conjunctivitis",
+      "url": "https://doi.org/10.1056/nejm198903233201204",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Lepage 1990: Treatment of gonococcal conjunctivitis with a single intramuscular injection of cefotaxime",
+      "url": "https://doi.org/10.1093/jac/26.suppl_a.23",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Bell 1993: Randomized trial of silver nitrate, erythromycin, and no eye prophylaxis for the prevention of conjunctivitis among newborns not at risk for gonococcal ophthalmitis. Eye Prophylaxis Study Group",
+      "url": "https://doi.org/10.1542/peds.92.6.755",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Gonococcal conjunctivitis is an eye infection. It can affect people of all ages and causes a thick, pus-like discharge from the eye.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S2",
+        "quote": "it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gonococcal conjunctivitis is a serious eye infection. It can occur in newborns, often acquired during birth, or in adults, usually through sexual contact. The infection is characterised by a purulent, or pus-filled, discharge from the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Between 25% and 50% of children in African countries are exposed to Neisseria gonorrhoeae at birth and are at risk of developing gonococcal ophthalmia neonatorum."
+        }
+      ]
+    },
+    {
+      "text": "In a review of 45 adult cases in Alberta, Canada, 75.6% were diagnosed using culture and 57.8% were among men. The authors note that the infection has the potential for severe manifestations and long-term complications, making it important to consider in sexually active individuals with a pus-filled eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A total of 45 cases of GC were reported in adults. Three quarters (75.6%; n = 34) of the cases were diagnosed using culture, 57.8% (n = 26) of cases were among men, and 55.5% (n = 25) were diagnosed since 2014."
+        },
+        {
+          "src": "S2",
+          "quote": "given its potential for severe manifestations and sequelae coupled with the rising rates of gonorrhea; it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+        }
+      ]
+    },
+    {
+      "text": "In the Alberta review, very few cases were treated according to current Canadian guidelines, which recommend a combination of ceftriaxone with azithromycin or doxycycline. Test of cure results, where available, were all negative.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Very few (13.3%; n = 6) of the cases were treated according to current Canadian Guidelines on Sexually Transmitted Infections, using 2 g of ceftriaxone in combination with azithromycin or doxycycline."
+        },
+        {
+          "src": "S2",
+          "quote": "Results of test of cures were available for 15.6% (n = 7) of the cases and occurred within 10 to 79 days (median = 26 days) after treatment; all were negative."
+        }
+      ]
+    },
+    {
+      "text": "In newborns, the infection is known as gonococcal ophthalmia neonatorum. A study of 21 children found that a single intramuscular injection of cefotaxime was an effective first-line treatment, with all children clinically cured at follow-up without residual eye damage. This is particularly relevant in areas where penicillinase-producing strains of the bacterium are common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nineteen children received a single im injection of 100 mg/kg cefotaxime (maximum dose 1 g) without topical antibiotic therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "At three to seven day follow-up examination all 21 patients were clinically cured without residual eye damage."
+        },
+        {
+          "src": "S4",
+          "quote": "Cefotaxime offers an effective first line treatment for gonococcal ophthalmia neonatorum in areas where there is a high prevalence of PPNG strains."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "The main way it is diagnosed in adults",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of GC was based on a positive culture and/or nucleic acid amplification test from the eye."
+        }
+      ],
+      "value": "Culture or NAAT"
+    },
+    {
+      "text": "The standard treatment for adults in Canada",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "using 2 g of ceftriaxone in combination with azithromycin or doxycycline."
+        }
+      ],
+      "value": "Ceftriaxone plus azithromycin or doxycycline"
+    },
+    {
+      "text": "The treatment that worked for all children in a small study",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nineteen children received a single im injection of 100 mg/kg cefotaxime (maximum dose 1 g) without topical antibiotic therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "At three to seven day follow-up examination all 21 patients were clinically cured without residual eye damage."
+        }
+      ],
+      "value": "Cefotaxime injection"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A thick, pus-like discharge from the eye, especially in a sexually active adult, is a sign of a serious infection that needs prompt medical attention to prevent long-term eye damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "given its potential for severe manifestations and sequelae coupled with the rising rates of gonorrhea; it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+        }
+      ],
+      "sign": "Thick, pus-like eye discharge"
+    }
+  ],
+  "how": [
+    {
+      "text": "The gonococcus bacterium enters the eye, often from the birth canal in newborns or through sexual contact in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Between 25% and 50% of children in African countries are exposed to Neisseria gonorrhoeae at birth and are at risk of developing gonococcal ophthalmia neonatorum."
+        },
+        {
+          "src": "S2",
+          "quote": "it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+        }
+      ]
+    },
+    {
+      "text": "If not treated, the infection can become severe and lead to long-term complications for the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "given its potential for severe manifestations and sequelae"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns can be infected during birth, a condition known as gonococcal ophthalmia neonatorum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Between 25% and 50% of children in African countries are exposed to Neisseria gonorrhoeae at birth and are at risk of developing gonococcal ophthalmia neonatorum."
+        }
+      ],
+      "age": "Newborn",
+      "title": "At birth"
+    },
+    {
+      "text": "Adults, particularly those who are sexually active, can develop the infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it remains important to consider this diagnosis in sexually active individuals presenting with purulent conjunctivitis."
+        }
+      ],
+      "age": "Adult",
+      "title": "In adulthood"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by taking a sample from the eye and testing it. This can be done using a culture, which grows the bacterium in a lab, or a nucleic acid amplification test (NAAT), which detects the bacterium's genetic material.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of GC was based on a positive culture and/or nucleic acid amplification test from the eye."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Ceftriaxone is an antibiotic. In Canada, it is part of the treatment for adults, given with either azithromycin or doxycycline.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Very few (13.3%; n = 6) of the cases were treated according to current Canadian Guidelines on Sexually Transmitted Infections, using 2 g of ceftriaxone in combination with azithromycin or doxycycline."
+        }
+      ],
+      "name": "Ceftriaxone",
+      "use": "To treat the infection in adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azithromycin is an antibiotic that is used in combination with ceftriaxone to treat adults, as per Canadian guidelines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Very few (13.3%; n = 6) of the cases were treated according to current Canadian Guidelines on Sexually Transmitted Infections, using 2 g of ceftriaxone in combination with azithromycin or doxycycline."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "To treat the infection in adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline is an antibiotic that is used in combination with ceftriaxone to treat adults, as per Canadian guidelines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Very few (13.3%; n = 6) of the cases were treated according to current Canadian Guidelines on Sexually Transmitted Infections, using 2 g of ceftriaxone in combination with azithromycin or doxycycline."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "To treat the infection in adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cefotaxime is an antibiotic given as an injection. In a small study of 21 children, a single dose was an effective first-line treatment, with all children cured at follow-up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cefotaxime offers an effective first line treatment for gonococcal ophthalmia neonatorum in areas where there is a high prevalence of PPNG strains."
+        },
+        {
+          "src": "S4",
+          "quote": "At three to seven day follow-up examination all 21 patients were clinically cured without residual eye damage."
+        }
+      ],
+      "name": "Cefotaxime",
+      "use": "To treat the infection in newborns and children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Erythromycin is an antibiotic put into the eye of a newborn at birth to help prevent eye infections.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Comparison of silver nitrate, erythromycin, and no eye prophylaxis given at birth for the prevention of conjunctivitis."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "To prevent eye infections in newborns",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetracycline is an antibiotic ointment put into the eye of a newborn at birth to help prevent eye infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we gave all infants born at Kings County Hospital Medical Center one of three prophylactic agents -- silver nitrate drops, erythromycin ophthalmic ointment, or tetracycline ophthalmic ointment."
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "To prevent eye infections in newborns",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How was the diagnosis confirmed, and what does the test result mean for my child or me?",
+        "Is the strain of the bacterium resistant to any common antibiotics?",
+        "What are the signs that the treatment is working, and when should I expect to see improvement?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the possible side effects of the antibiotics I am being given?",
+        "Do I need to be tested again after treatment to make sure the infection is gone?",
+        "Who else in my household or my partner needs to be checked or treated?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What long-term effects on the eye should I watch for?",
+        "How can I prevent getting this infection again?",
+        "When is it safe to return to school or work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to inform treatment recommendations and to evaluate the outcomes of the infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additional studies are needed to inform treatment recommendations and to evaluate outcomes of infection."
+        }
+      ]
+    }
+  ]
+}

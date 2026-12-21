@@ -1,0 +1,375 @@
+{
+  "orpha": "1906",
+  "slug": "fetal-valproate-spectrum-disorder",
+  "name": "Fetal valproate spectrum disorder",
+  "synonyms": [
+    "Fetal valproate syndrome",
+    "Fetal valproic acid syndrome",
+    "Valproic acid embryopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1906",
+      "url": "https://www.orpha.net/en/disease/detail/1906",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Clayton-Smith 2019: Diagnosis and management of individuals with Fetal Valproate Spectrum Disorder; a consensus statement from the European Reference Network for Congenital Malformations and Intellectual Disability",
+      "url": "https://doi.org/10.1186/s13023-019-1064-y",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Parodi 2021: Chromatin Imbalance as the Vertex Between Fetal Valproate Syndrome and Chromatinopathies",
+      "url": "https://doi.org/10.3389/fcell.2021.654467",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fetal valproate spectrum disorder is a pattern of differences reported in some children exposed to valproate during pregnancy. It can affect the body, face, and development.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "A pattern of major and minor congenital anomalies, facial dysmorphic features, and neurodevelopmental difficulties, including cognitive and social impairments has been reported in some children exposed to sodium valproate (VPA) during pregnancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fetal valproate spectrum disorder (FVSD) is a term used to describe the broad range of effects seen following valproate exposure in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The outcome of the review and group discussions leads us to propose the term Fetal Valproate Spectrum Disorder (FVSD) as we feel this better encompasses the broad range of effects seen following VPA exposure in utero."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not inherited. The risk is higher when the medication is taken during the first three months of pregnancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "The amount of fetal harm appears to be linked to the maternal concentration of the drug, especially when it occurs in the first trimester during fetal organogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Some children with FVSD have complex needs and benefit from a team of different health professionals. The condition can have lifelong effects on health, development, and behaviour.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FVSD can have medical, developmental and neuropsychological impacts with life-long consequences and affected individuals benefit from the input of a number of different health professionals."
+        }
+      ]
+    },
+    {
+      "text": "The facial features of FVSD can be very subtle and are sometimes hard to see. Not every child with the condition has obvious physical differences, which can make diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In fact, not all the FVSD individuals even display dysmorphisms, which can be age dependent and rather subtle, thus recognizable only by experienced dysmorphologists."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fetal valproate syndrome (FVS, OMIM #609442) is a condition resulting from the therapeutic management of epileptic mothers with VPA during their pregnancy"
+        }
+      ],
+      "value": "Valproate in pregnancy"
+    },
+    {
+      "text": "Narrow mouth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A woman takes valproate during pregnancy for epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fetal valproate syndrome (FVS, OMIM #609442) is a condition resulting from the therapeutic management of epileptic mothers with VPA during their pregnancy"
+        }
+      ]
+    },
+    {
+      "text": "The medication affects the baby's development in the womb, especially during the first three months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The amount of fetal harm appears to be linked to the maternal concentration of the drug, especially when it occurs in the first trimester during fetal organogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to physical differences, facial features, and difficulties with learning and behaviour after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A pattern of major and minor congenital anomalies, facial dysmorphic features, and neurodevelopmental difficulties, including cognitive and social impairments has been reported in some children exposed to sodium valproate (VPA) during pregnancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The baby is exposed to valproate in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Children may have a narrow mouth, thin upper lip, and a long area between the nose and upper lip.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin vermilion border: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Long philtrum: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Children may have difficulties with learning, attention, and behaviour, including autism spectrum disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neurological development is impaired in many affected individuals. An increased risk of attention deficit hyperactivity disorder (ADHD) and ASD is often observed in these patients."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Some children are born with heart defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FVSD is characterized by major and minor malformations, facial dysmorphia and impaired development with particular risks related to NTDs, congenital heart disease, ophthalmological, and genitourinary abnormalities, cleft palate, overlapping fingers, and scalp defects."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Some children are born with spina bifida, where the spine does not close properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Among the teratogen-induced congenital malformations, the most commonly observed include spina bifida, atrial septal defects, cleft palate, hypospadias, polydactyly, and craniosynostosis."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be difficult because the facial features are often subtle and not every child has obvious physical differences.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In fact, not all the FVSD individuals even display dysmorphisms, which can be age dependent and rather subtle, thus recognizable only by experienced dysmorphologists."
+        }
+      ]
+    },
+    {
+      "text": "Doctors need to know if the mother took valproate during pregnancy to make a diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fetal valproate spectrum disorder diagnosis has been challenging in many ways, from gathering correct information about prenatal VPA exposure, to obtaining a comprehensive grasp of the clinically varied diagnostic phenotypic signs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FVSD can look like other genetic conditions called chromatinopathies, such as Kabuki syndrome and CHARGE syndrome, because they share overlapping features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Remarkably, critically examining the phenotype of FVSD and chromatinopathies, they shared several overlapping features that can be observed despite the different etiologies of these disorders, suggesting the possible existence of a common perturbed mechanism(s) during embryonic development."
+        },
+        {
+          "src": "S3",
+          "quote": "Kabuki syndrome (OMIM #147920 and #300867) and CHARGE syndrome (OMIM #214800) are among the most well-known and studied chromatinopathies, for the cascading effect of the causative genes on different cell pathways."
+        }
+      ],
+      "name": "Chromatinopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Care focuses on managing the medical, developmental and neuropsychological needs of the child through a number of different health professionals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FVSD can have medical, developmental and neuropsychological impacts with life-long consequences and affected individuals benefit from the input of a number of different health professionals."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Managing medical, developmental and neuropsychological needs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Folic acid may help protect against negative effects on thinking and learning caused by valproate treatment. This protection is particularly noted for language skills.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While folic acid has not be shown to be effective in reducing the prevalence of NTDs, it has been shown to be protective in limiting adverse cognitive consequences of VPA treatment, especially with respect to language skills."
+        }
+      ],
+      "name": "Folic acid",
+      "use": "Limiting adverse cognitive consequences of valproate treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FVSD is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "If a mother needs to take valproate, doctors can discuss the risks and benefits before pregnancy to help make the best decision for her and her baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, many of these risks can be mitigated through comprehensive prenatal maternal care by carefully selecting the type and dose of AEDs prior to conception and continuing to follow a proper therapeutic regimen throughout pregnancy."
+        }
+      ],
+      "q": "What can be done before pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with FVSD may need support with learning and behaviour. A team of health professionals can help with this.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FVSD can have medical, developmental and neuropsychological impacts with life-long consequences and affected individuals benefit from the input of a number of different health professionals."
+        }
+      ],
+      "title": "Learning and behaviour"
+    },
+    {
+      "text": "Mothers who take valproate need to work closely with their doctors to manage their condition and reduce the risk to their baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is strongly recommended that VPA administration should be avoided during pregnancy; however, if necessary, a slow-release formulation that limits peak concentrations of the drug using the lowest efficacious dose possible should be given along with the administration of a high dose of folic acid."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific risks for my child based on when and how much valproate was taken?",
+        "What tests do you recommend to check for physical and developmental differences?",
+        "Who should be part of my child's care team?"
+      ]
+    },
+    {
+      "when": "For mothers planning a pregnancy",
+      "qs": [
+        "What are the risks of taking valproate during pregnancy for me and my baby?",
+        "Are there other treatments that might be safer for me?",
+        "How can I prepare for pregnancy to reduce the risks?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What kind of support will my child need at school and as they grow up?",
+        "How often should we have check-ups for my child's development and health?",
+        "What should we watch for that might need urgent attention?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood exactly how valproate causes these changes in the baby's development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The molecular mechanisms underlying FVSD have not been fully established, although the consequences of in utero VPA exposure have been investigated for several decades."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear how the facial features of FVSD are linked to the level of developmental difficulties a child may have.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, the correlation between typical dysmorphic facial features and developmental outcomes is unclear."
+        }
+      ]
+    }
+  ]
+}

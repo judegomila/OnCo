@@ -365,19 +365,6 @@
       "use": "Relief of symptoms",
       "watch": "",
       "standing": "In use"
-    },
-    {
-      "text": "Omnipaque is a contrast dye used in imaging. Its label says it is indicated for peripheral arteriography.",
-      "evidence": [
-        {
-          "src": "S33",
-          "quote": "Intravascular OMNIPAQUE 350 is indicated in adults for angiocardiography (ventriculography, selective coronary arteriography), aortography including studies of the aortic root, aortic arch, ascending aorta, abdominal aorta and its branches, intravenous digital subtraction angiography of the head, neck, abdominal, renal and peripheral vessels, peripheral arteriography, and excretory urography."
-        }
-      ],
-      "name": "Omnipaque",
-      "use": "Imaging of the blood vessels",
-      "watch": "",
-      "standing": "In use"
     }
   ],
   "family": [

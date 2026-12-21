@@ -1,0 +1,917 @@
+{
+  "orpha": "730",
+  "slug": "autosomal-dominant-polycystic-kidney-disease",
+  "name": "Autosomal dominant polycystic kidney disease",
+  "synonyms": [
+    "ADPKD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:730",
+      "url": "https://www.orpha.net/en/disease/detail/730",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Gansevoort 2016: Recommendations for the use of tolvaptan in autosomal dominant polycystic kidney disease: a position statement on behalf of the ERA-EDTA Working Groups on Inherited Kidney Disorders and European Renal Best Practice",
+      "url": "https://doi.org/10.1093/ndt/gfv456",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Luciano 2014: Extra-renal manifestations of autosomal dominant polycystic kidney disease (ADPKD): considerations for routine screening and management",
+      "url": "https://doi.org/10.1093/ndt/gft437",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Gimpel 2019: International consensus statement on the diagnosis and management of autosomal dominant polycystic kidney disease in children and young people",
+      "url": "https://doi.org/10.1038/s41581-019-0155-2",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Cornec-Le 2019: Autosomal dominant polycystic kidney disease",
+      "url": "https://doi.org/10.1016/s0140-6736(18)32782-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Chebib 2025: Autosomal Dominant Polycystic Kidney Disease: A Review",
+      "url": "https://doi.org/10.1001/jama.2025.0310",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Marlais 2016: Hypertension in autosomal dominant polycystic kidney disease: a meta-analysis",
+      "url": "https://doi.org/10.1136/archdischild-2015-310221",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Torres 2012: Tolvaptan in patients with autosomal dominant polycystic kidney disease",
+      "url": "https://doi.org/10.1056/nejmoa1205511",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Walz 2010: Everolimus in patients with autosomal dominant polycystic kidney disease",
+      "url": "https://doi.org/10.1056/nejmoa1003491",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Schrier 2014: Blood pressure in early autosomal dominant polycystic kidney disease",
+      "url": "https://doi.org/10.1056/nejmoa1402685",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Spithoven 2014: Renal replacement therapy for autosomal dominant polycystic kidney disease (ADPKD) in Europe: prevalence and survival--an analysis of data from the ERA-EDTA Registry",
+      "url": "https://doi.org/10.1093/ndt/gfu017",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Schrier 2002: Cardiac and renal effects of standard versus rigorous blood pressure control in autosomal-dominant polycystic kidney disease: results of a seven-year prospective randomized study",
+      "url": "https://doi.org/10.1097/01.asn.0000018407.60002.b9",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT06786260: Di-PKD: A Pilot Trial of Dietary Intervention in Patients With Autosomal Dominant Polycystic Kidney Disease",
+      "url": "https://clinicaltrials.gov/study/NCT06786260",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "NCT07228364: Safety, Tolerability and Pharmacokinetics of AZD1613 in Adults With Autosomal Dominant Polycystic Kidney Disease",
+      "url": "https://clinicaltrials.gov/study/NCT07228364",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "NCT07282821: Bempedoic Acid Therapy for Polycystic Kidney Disease",
+      "url": "https://clinicaltrials.gov/study/NCT07282821",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT06714006: Phase 1 Study to Evaluate the Safety and Tolerability of Intravenously Administered PYC-003",
+      "url": "https://clinicaltrials.gov/study/NCT06714006",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT05460169: Renal Denervation in ADPKD- RDN-ADPKD Study",
+      "url": "https://clinicaltrials.gov/study/NCT05460169",
+      "kind": "trial"
+    },
+    "S45": {
+      "label": "NCT03273413: Statin Therapy in Patients With Early Stage ADPKD",
+      "url": "https://clinicaltrials.gov/study/NCT03273413",
+      "kind": "trial"
+    },
+    "S46": {
+      "label": "NCT07454174: Metabolic Impacts of Ren-Nu: A Dietary Program for Polycystic Kidney Disease",
+      "url": "https://clinicaltrials.gov/study/NCT07454174",
+      "kind": "trial"
+    },
+    "S49": {
+      "label": "NCT07981012: A Clinical Trial to Learn More About the Safety and Effects of Farabursen in People With Autosomal Dominant Polycystic Kidney Disease (ADPKD)",
+      "url": "https://clinicaltrials.gov/study/NCT07981012",
+      "kind": "trial"
+    },
+    "S50": {
+      "label": "FDA label: Jynarque",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant polycystic kidney disease is an inherited condition in which fluid-filled cysts grow in both kidneys, slowly reducing kidney function. It can also affect the liver, blood vessels and heart. High blood pressure and kidney problems are common in adulthood.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Autosomal dominant polycystic kidney disease (ADPKD) is the most common hereditary kidney disease and one of the most common causes of end-stage kidney disease. Multiple clinical manifestations, such as enlarged kidneys filled with growing cysts, hypertension, and multiple extrarenal complications, including liver cysts, intracranial aneurysms, and cardiac valvular disease, show that ADPKD is a systemic disorder."
+      },
+      {
+        "src": "S12",
+        "quote": "ADPKD is typically diagnosed in individuals aged 27 to 42 years and is primarily caused by pathogenic variants in the PKD1 (78%) or PKD2 (15%) genes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The disease is not limited to the kidneys. Liver cysts are very common, especially in older adults. Some people develop high blood pressure. About 9% to 14% of people develop bulges in the blood vessels of the brain, called intracranial aneurysms, which can burst. Heart valve problems, particularly mitral valve prolapse, are also seen in this condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "More than 90% of patients older than 35 years have hepatic cysts, which may cause abdominal discomfort and occasionally require medical or surgical intervention."
+        },
+        {
+          "src": "S12",
+          "quote": "Hypertension affects 70% to 80% of patients with ADPKD, and approximately 9% to 14% develop intracranial aneurysms, which have a rupture rate of 0.57 per 1000 patient-years."
+        },
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with an ultrasound scan of the kidneys. In children, a normal scan does not rule out the disease because cysts may not yet be visible. Genetic testing can confirm the diagnosis, particularly in children with early or severe disease, or when there is no family history. The Mayo Imaging Classification, based on kidney size, helps quantify the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ultrasonography is the current radiological method of choice for screening. Sonographic detection of one or more cysts in an at-risk child is highly suggestive of ADPKD, but a negative scan cannot rule out ADPKD in childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "Genetic testing is recommended for infants with very-early-onset symptomatic disease and for children with a negative family history and progressive disease."
+        },
+        {
+          "src": "S12",
+          "quote": "The severity of kidney disease can be quantified using the Mayo Imaging Classification (MIC), which stratifies patients based on total kidney volume adjusted for height and age and ranges from 1A to 1E."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on protecting kidney function and managing complications. Controlling blood pressure is central to care, and low salt intake is recommended for everyone. Tolvaptan, a medicine that blocks a hormone called vasopressin, is approved to slow the loss of kidney function in adults whose disease is progressing quickly. It must be used carefully because it can cause liver damage and makes people urinate very frequently. Other medicines, such as mTOR inhibitors and somatostatin analogues, are not recommended.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Optimal management of ADPKD includes systolic blood pressure lower than 120 mm Hg for most patients, but lower than 110/75 mm Hg for patients with MIC 1C to 1E who have an estimated glomerular filtration rate (eGFR) greater than 60 mL/min/1.73 m2 and are younger than 50 years, dietary sodium restriction ( 2.5 L daily)."
+        },
+        {
+          "src": "S50",
+          "quote": "JYNARQUE is indicated to slow kidney function decline in adults at risk of rapidly progressing autosomal dominant polycystic kidney disease (ADPKD)."
+        },
+        {
+          "src": "S50",
+          "quote": "JYNARQUE can cause serious and potentially fatal liver injury."
+        },
+        {
+          "src": "S50",
+          "quote": "Most common observed adverse reactions with JYNARQUE (incidence >10% and at least twice that for placebo) were thirst, polyuria, nocturia, pollakiuria and polydipsia"
+        },
+        {
+          "src": "S6",
+          "quote": "mTOR inhibitors and somatostatin analogues are not recommended."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. Most people with the condition have an affected parent, but in some families the change appears for the first time. A diagnosis in childhood can affect insurance and future choices.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S12",
+          "quote": "Most persons with ADPKD have an affected parent, but de novo disease is suggested in 10% to 25% of families."
+        },
+        {
+          "src": "S6",
+          "quote": "Establishing a clinical or genetic diagnosis may have a substantial impact on the future ability of the child to secure insurance policies or to gain access to certain professions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common inherited kidney disease",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Autosomal dominant polycystic kidney disease (ADPKD) is characterized by progressive development of kidney cysts and is the most common inherited kidney disorder worldwide."
+        }
+      ],
+      "value": "Most common inherited kidney disease"
+    },
+    {
+      "text": "Hypertension affects 70% to 80% of patients with ADPKD",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Hypertension affects 70% to 80% of patients with ADPKD"
+        }
+      ],
+      "value": "70% to 80% have high blood pressure"
+    },
+    {
+      "text": "Liver cysts are present in more than 90% of patients over 35",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "More than 90% of patients older than 35 years have hepatic cysts"
+        }
+      ],
+      "value": "Over 90% over age 35 have liver cysts"
+    },
+    {
+      "text": "About 9% to 14% develop intracranial aneurysms",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "approximately 9% to 14% develop intracranial aneurysms"
+        }
+      ],
+      "value": "9% to 14% develop brain aneurysms"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes, most often PKD1 or PKD2, is passed from a parent or appears for the first time.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "ADPKD is typically diagnosed in individuals aged 27 to 42 years and is primarily caused by pathogenic variants in the PKD1 (78%) or PKD2 (15%) genes."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S12",
+          "quote": "Most persons with ADPKD have an affected parent, but de novo disease is suggested in 10% to 25% of families."
+        }
+      ]
+    },
+    {
+      "text": "Cysts begin to form in both kidneys, often from early life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cyst development starts early in life, and macroscopic cysts can become detectable in childhood."
+        },
+        {
+          "src": "S5",
+          "quote": "Autosomal-dominant polycystic kidney disease (ADPKD) is a systemic disease, marked by progressive increase of bilateral renal cysts"
+        }
+      ]
+    },
+    {
+      "text": "Over time the cysts multiply and grow, causing the kidneys to enlarge. This gradually reduces the kidneys' ability to filter waste from the blood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Multiple clinical manifestations, such as enlarged kidneys filled with growing cysts, hypertension, and multiple extrarenal complications, including liver cysts, intracranial aneurysms, and cardiac valvular disease, show that ADPKD is a systemic disorder."
+        },
+        {
+          "src": "S5",
+          "quote": "Autosomal-dominant polycystic kidney disease (ADPKD) is a systemic disease, marked by progressive increase of bilateral renal cysts, resulting in chronic kidney disease (CKD) and often leading to end-stage renal disease (ESRD)."
+        }
+      ]
+    },
+    {
+      "text": "High blood pressure is very common. Cysts can also form in the liver.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Hypertension affects 70% to 80% of patients with ADPKD"
+        },
+        {
+          "src": "S12",
+          "quote": "More than 90% of patients older than 35 years have hepatic cysts"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cysts start to form early in life and can sometimes be seen on a scan in childhood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cyst development starts early in life, and macroscopic cysts can become detectable in childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "About 20% of children with the condition have high blood pressure, and some have protein in their urine.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "From 928 children with clinically confirmed ADPKD, 20% (95% CI 15% to 27%) were hypertensive."
+        },
+        {
+          "src": "S14",
+          "quote": "The estimated prevalence of proteinuria in children with ADPKD is 20% (8 studies; 95% CI 9% to 40%)"
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "Liver cysts become very common after age 35. Some people will need dialysis or a kidney transplant, with about half needing kidney replacement therapy by age 62.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Approximately 50% of individuals with ADPKD require kidney replacement therapy by 62 years of age."
+        },
+        {
+          "src": "S12",
+          "quote": "More than 90% of patients older than 35 years have hepatic cysts"
+        }
+      ],
+      "age": "Middle age and beyond",
+      "title": "Middle age and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cysts grow in both kidneys, causing them to enlarge. This can lead to kidney failure in some people.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Multiple clinical manifestations, such as enlarged kidneys filled with growing cysts, hypertension, and multiple extrarenal complications, including liver cysts, intracranial aneurysms, and cardiac valvular disease, show that ADPKD is a systemic disorder."
+        },
+        {
+          "src": "S5",
+          "quote": "Autosomal-dominant polycystic kidney disease (ADPKD) is a systemic disease, marked by progressive increase of bilateral renal cysts, resulting in chronic kidney disease (CKD) and often leading to end-stage renal disease (ESRD)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Cysts can also form in the liver. These are very common in adults over 35. They can cause abdominal discomfort and, rarely, need treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "More than 90% of patients older than 35 years have hepatic cysts, which may cause abdominal discomfort and occasionally require medical or surgical intervention."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Blood vessels can be affected. Some people develop intracranial aneurysms, which are weak spots in the blood vessels of the brain. These can burst. High blood pressure is also very common.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "approximately 9% to 14% develop intracranial aneurysms, which have a rupture rate of 0.57 per 1000 patient-years."
+        },
+        {
+          "src": "S12",
+          "quote": "Hypertension affects 70% to 80% of patients with ADPKD"
+        }
+      ],
+      "part": "Blood vessels and brain",
+      "name": "Blood vessels and brain"
+    },
+    {
+      "text": "The heart can be affected through high blood pressure, which can cause the heart muscle to thicken. Mitral valve prolapse, where one of the heart valves does not close properly, is also seen in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Occasional (29-5%)."
+        },
+        {
+          "src": "S26",
+          "quote": "left ventricular hypertrophy, a major cardiovascular risk factor, was decreased to a significantly greater extent by rigorous than standard BP control."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood pressure should be checked at least once a year in children at risk of or diagnosed with the condition, using the same interval as for healthy children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All children at risk of or diagnosed with autosomal dominant polycystic kidney disease (ADPKD) should have their blood pressure measured at least once a year (that is, at the same interval as healthy children)"
+        }
+      ],
+      "organ": "Blood pressure",
+      "test": "Blood pressure measurement",
+      "who": "Children at risk of or diagnosed with ADPKD",
+      "start": "From childhood",
+      "repeat": "At least once a year"
+    },
+    {
+      "text": "Children with ADPKD, and children at risk of it, should be checked for protein in the urine.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children with autosomal dominant polycystic kidney disease (ADPKD) and those at risk of ADPKD should be monitored for albuminuria"
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Urine test for albumin",
+      "who": "Children with ADPKD and those at risk",
+      "start": "From childhood",
+      "repeat": "Regularly, as part of standard care"
+    },
+    {
+      "text": "In asymptomatic children, repeated ultrasound scans are not needed more often than every 3 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "in routine clinical care of classical ADPKD, we suggest that monitoring intervals shorter than 3 years are unnecessary"
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Kidney ultrasound",
+      "who": "Asymptomatic children with ADPKD",
+      "start": "From childhood",
+      "repeat": "Not more often than every 3 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "An ultrasound scan of the kidneys is the main way to diagnose the condition. In children, a normal scan does not rule it out.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ultrasonography is the current radiological method of choice for screening. Sonographic detection of one or more cysts in an at-risk child is highly suggestive of ADPKD, but a negative scan cannot rule out ADPKD in childhood."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis, especially in children with early disease, or when there is no family history and the disease is progressing. A panel of genes is usually tested rather than just PKD1 or PKD2, because other genes can cause similar conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Genetic testing is recommended for infants with very-early-onset symptomatic disease and for children with a negative family history and progressive disease."
+        },
+        {
+          "src": "S6",
+          "quote": "We currently recommend next-generation sequencing panel examination rather than testing single ADPKD genes because of the large phenotypic overlap between different cystic kidney diseases and large genetic heterogeneity."
+        }
+      ]
+    },
+    {
+      "text": "The Mayo Imaging Classification, based on kidney size, helps quantify the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The severity of kidney disease can be quantified using the Mayo Imaging Classification (MIC), which stratifies patients based on total kidney volume adjusted for height and age and ranges from 1A to 1E."
+        }
+      ]
+    },
+    {
+      "text": "Some conditions can look like this disease, including other cystic kidney diseases and changes in the genes HNF1B or PKHD1. These can have different outcomes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "HNF1B mutations can mimic ADPKD with important consequences for prognosis, the likelihood of comorbidities (for example, congenital hepatic fibrosis in PKHD1 or maturity onset diabetes of the young type 5 (MODY5) in HNF1B) and the risk of disease in siblings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Autosomal recessive polycystic kidney disease is a different condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the absolute incidence of symptomatic ADPKD in childhood is thought to be higher than that of other severe paediatric kidney diseases such as autosomal recessive polycystic kidney disease (~1 in 20,000)"
+        }
+      ],
+      "name": "Autosomal recessive polycystic kidney disease"
+    },
+    {
+      "text": "Changes in the HNF1B gene can cause a condition that looks like this disease but has different features, such as diabetes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "HNF1B mutations can mimic ADPKD with important consequences for prognosis, the likelihood of comorbidities (for example, congenital hepatic fibrosis in PKHD1 or maturity onset diabetes of the young type 5 (MODY5) in HNF1B) and the risk of disease in siblings."
+        }
+      ],
+      "name": "HNF1B-related kidney disease"
+    },
+    {
+      "text": "Other cystic kidney diseases, such as cystic dysplasia or multicystic-dysplastic kidney, can also show multiple cysts on a scan.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Multiple kidney cysts in childhood are therefore highly suggestive of ADPKD or another cystic nephropathy (such as cystic dysplasia or multicystic-dysplastic kidney) and should be investigated."
+        }
+      ],
+      "name": "Other cystic kidney diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tolvaptan is a medicine that blocks a hormone called vasopressin. It is approved to slow the loss of kidney function in adults whose disease is progressing quickly. In trials, it slowed the growth of kidney cysts and the decline in kidney function compared with a placebo. It must be used carefully because it can cause liver damage and makes people urinate very frequently, which can disrupt sleep and daily life.",
+      "evidence": [
+        {
+          "src": "S50",
+          "quote": "JYNARQUE is indicated to slow kidney function decline in adults at risk of rapidly progressing autosomal dominant polycystic kidney disease (ADPKD)."
+        },
+        {
+          "src": "S15",
+          "quote": "Tolvaptan, as compared with placebo, slowed the increase in total kidney volume and the decline in kidney function over a 3-year period in patients with ADPKD but was associated with a higher discontinuation rate, owing to adverse events."
+        },
+        {
+          "src": "S50",
+          "quote": "JYNARQUE can cause serious and potentially fatal liver injury."
+        },
+        {
+          "src": "S6",
+          "quote": "treatment with vasopressin antagonists causes substantial polyuria, which is likely to affect sleep and daily activities and thus may influence quality of life."
+        },
+        {
+          "src": "S3",
+          "quote": "Recently, the European Medicines Agency approved the use of the vasopressin V2 receptor antagonist tolvaptan to slow the progression of cyst development and renal insufficiency of autosomal dominant polycystic kidney disease (ADPKD) in adult patients with chronic kidney disease stages 1-3 at initiation of treatment with evidence of rapidly progressing disease."
+        }
+      ],
+      "name": "Tolvaptan",
+      "use": "To slow the loss of kidney function in adults with rapidly progressing disease",
+      "watch": "Liver damage, very frequent urination",
+      "standing": "Approved"
+    },
+    {
+      "text": "Medicines to lower blood pressure, such as ACE inhibitors or angiotensin receptor blockers, are the first-line treatment for high blood pressure in children with this condition who also have protein in their urine. Controlling blood pressure well is important to protect the kidneys and the heart. In one trial, a lower blood pressure target was associated with slower growth of the kidneys.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We recommend using angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers as first-line antihypertensive treatment in children with ADPKD who have hypertension and albuminuria"
+        },
+        {
+          "src": "S19",
+          "quote": "As compared with standard blood-pressure control, rigorous blood-pressure control was associated with a slower increase in total kidney volume, no overall change in the estimated GFR, a greater decline in the left-ventricular-mass index, and greater reduction in urinary albumin excretion."
+        }
+      ],
+      "name": "ACE inhibitors and angiotensin receptor blockers",
+      "use": "To control high blood pressure and protect the kidneys",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "mTOR inhibitors, such as everolimus, were studied to see if they could slow cyst growth. They did not protect kidney function, so they are not recommended for this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "mTOR inhibitors and somatostatin analogues are not recommended."
+        },
+        {
+          "src": "S17",
+          "quote": "everolimus slowed the increase in total kidney volume of patients with ADPKD but did not slow the progression of renal impairment"
+        }
+      ],
+      "name": "mTOR inhibitors (everolimus)",
+      "use": "Were studied to slow cyst growth",
+      "watch": "Did not protect kidney function",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Farabursen is a medicine being tested in a phase 3 trial to see if it can slow the progression of the disease in people at risk of it getting worse. It is not yet approved.",
+      "evidence": [
+        {
+          "src": "S49",
+          "quote": "The study is designed to evaluate the efficacy and safety of two fixed doses of farabursen compared to placebo in patients with Autosomal Dominant Polycystic Kidney Disease (ADPKD) at risk for disease progression, in a global, multicenter, double-blind, randomized, phase 3 trial"
+        }
+      ],
+      "name": "Farabursen",
+      "use": "Being tested to slow disease progression",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Bempedoic acid is being tested in a phase 2 trial to see if it can help treat the condition. It is not yet approved for this use.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Bempedoic Acid Therapy for Polycystic Kidney Disease. Status: RECRUITING. Phase: PHASE2."
+        },
+        {
+          "src": "S36",
+          "quote": "The investigators' goal, therefore, is to develop new strategies to treat ADPKD that are safe and tolerable."
+        }
+      ],
+      "name": "Bempedoic acid",
+      "use": "Being tested as a new treatment",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "AZD1613 is a medicine being tested in a phase 1 trial to check its safety and how the body handles it in adults with the condition. It is not yet approved.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Safety, Tolerability and Pharmacokinetics of AZD1613 in Adults With Autosomal Dominant Polycystic Kidney Disease. Status: RECRUITING. Phase: PHASE1."
+        },
+        {
+          "src": "S31",
+          "quote": "A study to investigate safety, tolerability, and pharmacokinetics of AZD1613 following subcutaneous or intravenous administration in participants with autosomal dominant polycystic kidney disease (ADPKD)."
+        }
+      ],
+      "name": "AZD1613",
+      "use": "Being tested for safety in adults with the condition",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "PYC-003 is a medicine being tested in a phase 1 trial to check its safety and tolerability in healthy adults and in adults with a confirmed gene change causing the condition. It is not yet approved.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "This is a Phase 1, First-in-Human study to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD) and immunogenicity of PYC-003 in healthy adult participants and adult participants with confirmed PKD1 mutation-associated Autosomal Dominant Polycystic Kidney Disease (ADPKD)"
+        }
+      ],
+      "name": "PYC-003",
+      "use": "Being tested for safety in adults with the condition",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A specific diet, including low salt, limited caffeine, high potassium, low phosphate, limited protein, and limited carbohydrate intake, is being tested in a pilot trial to see if it can slow the growth of cysts. It is not yet proven to help.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The goal of this interventional study is to evaluate the impact of a specific diet (low salt, limited caffeine, high potassium, low phosphate, limited protein, limited carbohydrate intake, adequate water intake) on changes in serum and urinary biomarkers, total kidney volume (TKV), and cyst progression in subjects with autosomal dominant polycystic kidney disease (ADPKD)."
+        }
+      ],
+      "name": "Specific dietary intervention",
+      "use": "Being tested to see if it can slow cyst growth",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A ketogenic diet, led by a nutritionist and supplemented with a medical food, is being tested in a 16-week pilot study to see if it has any effect on the condition. It is not yet proven to help.",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "This is a 16 week pilot study of the impact of a nutritionist led ketogenic diet (Ren-Nu) supplemented with the medical food KetoCitra on autosomal dominant polycystic kidney disease."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Being tested to see if it has any effect on the condition",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Renal denervation is being tested to see if it can help control high blood pressure in people with the condition. It is not yet proven to help.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "The purpose of the RDN-ADPKD study is to demonstrate efficacy and document safety of renal denervation (RDN) with the Paradise System in hypertensive patients with ADPKD."
+        }
+      ],
+      "name": "Renal denervation",
+      "use": "Being tested to help control high blood pressure",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Pravastatin, a cholesterol medicine, is being tested in a phase 4 study to see if it can slow the progression of kidney disease in adults with the condition. It is not yet approved for this use.",
+      "evidence": [
+        {
+          "src": "S45",
+          "quote": "Statin Therapy in Patients With Early Stage ADPKD. Status: ACTIVE_NOT_RECRUITING. Phase: PHASE4."
+        },
+        {
+          "src": "S45",
+          "quote": "This study plans to learn if pravastatin is helpful in slowing down the progression of kidney disease in adults with autosomal dominant polycystic kidney disease (ADPKD)."
+        }
+      ],
+      "name": "Pravastatin",
+      "use": "Being tested to see if it can slow kidney disease progression",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "In Europe, the prevalence of renal replacement therapy for autosomal dominant polycystic kidney disease increased from 56.8 to 91.1 per million population between 1991 and 2010. Two-year survival of patients on renal replacement therapy increased from 89.0% to 92.8% over the same period.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "From the first to the last study period, the prevalence of RRT for ADPKD increased from 56.8 to 91.1 per million population (pmp). The percentage of prevalent RRT patients with ADPKD remained fairly stable at 9.8%. Two-year survival of ADPKD patients on RRT (adjusted for age, sex and country) increased significantly from 89.0 to 92.8%, and was higher than for non-ADPKD subjects."
+        },
+        {
+          "src": "S24",
+          "quote": "We studied four 5-year periods (1991-2010)."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "Kidney replacement therapy for autosomal dominant polycystic kidney disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. Most people with the condition have an affected parent, but in 10% to 25% of families the change appears for the first time, with no affected parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S12",
+          "quote": "Most persons with ADPKD have an affected parent, but de novo disease is suggested in 10% to 25% of families."
+        }
+      ],
+      "q": "What is the chance my child will inherit the condition?"
+    },
+    {
+      "text": "A diagnosis in childhood can affect insurance and future choices. Children should be involved in decisions where possible.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Establishing a clinical or genetic diagnosis may have a substantial impact on the future ability of the child to secure insurance policies or to gain access to certain professions."
+        },
+        {
+          "src": "S6",
+          "quote": "Teenagers and competent younger children should be involved in the decision-making process as much as possible"
+        }
+      ],
+      "q": "Should my child be tested for the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A healthy lifestyle, including regular physical activity and maintaining a normal weight, is recommended for everyone with the condition. Obesity is linked to faster loss of kidney function in adults with early disease, so keeping a healthy weight is important.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A healthy lifestyle including physical activity and maintenance of normal weight should be promoted in all patients with autosomal dominant polycystic kidney disease (ADPKD)"
+        },
+        {
+          "src": "S6",
+          "quote": "obesity is an independent predictor of faster loss of renal function in adults with early ADPKD"
+        }
+      ],
+      "title": "Lifestyle and weight"
+    },
+    {
+      "text": "A low salt diet is recommended for children with the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children with ADPKD should be strongly encouraged to achieve the low dietary salt intake that is recommended for all children."
+        }
+      ],
+      "title": "Diet and hydration"
+    },
+    {
+      "text": "Families are encouraged to talk openly about the risk of inheritance. Support groups can also be helpful.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We recommend that families of children with ADPKD should be encouraged to discuss the risk of disease transmission with their children"
+        },
+        {
+          "src": "S6",
+          "quote": "Reliable external information, such as patient support groups, can also help in decision-making."
+        }
+      ],
+      "title": "Mental health and family"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should children be tested for the condition?",
+      "a": {
+        "text": "The American and European Society of Human Genetics consider presymptomatic testing of minors acceptable if preventive actions can be started before adulthood.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "both the American and the European Society of Human Genetics consider presymptomatic testing of minors for conditions with adult-onset acceptable if preventive actions can be initiated before adulthood"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts argue that testing children should be delayed until they are old enough to make their own decision, because a diagnosis in childhood does not always change treatment.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "An important argument against diagnostic testing for ADPKD in childhood is respecting the autonomy of the children or young adults to decide whether to undergo testing for a genetic disease for which a diagnosis might not have therapeutic consequences until adulthood."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How low should blood pressure be controlled?",
+      "a": {
+        "text": "One view, based on a trial in adults, is that a lower blood pressure target is better because it was associated with slower growth of the kidneys and less thickening of the heart muscle.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "As compared with standard blood-pressure control, rigorous blood-pressure control was associated with a slower increase in total kidney volume, no overall change in the estimated GFR, a greater decline in the left-ventricular-mass index, and greater reduction in urinary albumin excretion."
+          }
+        ]
+      },
+      "b": {
+        "text": "A smaller trial in children found that a very low blood pressure target did not reach statistical significance for its main outcome.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "a smaller randomized trial of intensive blood pressure control in children with ADPKD did not reach statistical significance"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and prognosis",
+      "qs": [
+        "What is my child's or my Mayo Imaging Classification, and what does it mean for how quickly the disease might progress?",
+        "Do I need genetic testing, and what would it tell us that a scan cannot?",
+        "How often should I have my kidney function and blood pressure checked?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Am I a candidate for tolvaptan, and what are the risks and benefits for me?",
+        "What blood pressure target should I aim for, and which medicine is best for me?",
+        "Are there any lifestyle changes, such as diet or exercise, that could help slow the disease?"
+      ]
+    },
+    {
+      "when": "About family and the future",
+      "qs": [
+        "What is the chance my children will inherit the condition, and should they be tested?",
+        "How might the condition affect pregnancy or the use of contraception?",
+        "What support is available for me and my family, such as counselling or support groups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether testing children for the condition improves their long-term health outcomes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "no clear evidence exists to suggest that presymptomatic detection improves outcomes"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether drinking very high amounts of water slows the progression of the disease. A trial to test this is still ongoing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "evidence from interventional and observational studies does not confirm a benefit of this intervention, and a randomized trial is still ongoing"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether statins, such as pravastatin, can slow the progression of the disease in adults. A controlled trial in adults is ongoing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A controlled trial in adults is ongoing."
+        },
+        {
+          "src": "S45",
+          "quote": "This study plans to learn if pravastatin is helpful in slowing down the progression of kidney disease in adults with autosomal dominant polycystic kidney disease (ADPKD)."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how tolvaptan affects liver enzymes in children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the impact of this agent on liver enzymes in children is not yet known."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether measuring kidney size in children can predict who will go on to lose kidney function quickly. No studies have examined this in children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "no studies have examined whether the prediction of 'rapid progressors' by repeated imaging in children is feasible and clinically helpful."
+        }
+      ]
+    }
+  ]
+}

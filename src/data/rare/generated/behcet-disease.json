@@ -1,0 +1,827 @@
+{
+  "orpha": "117",
+  "slug": "behcet-disease",
+  "name": "Behçet disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:117",
+      "url": "https://www.orpha.net/en/disease/detail/117",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Hatemi 2009: Management of Behçet disease: a systematic literature review for the European League Against Rheumatism evidence-based recommendations for the management of Behçet disease",
+      "url": "https://doi.org/10.1136/ard.2008.087957",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tabbara 2008: Infliximab effects compared to conventional therapy in the management of retinal vasculitis in Behçet disease",
+      "url": "https://doi.org/10.1016/j.ajo.2008.09.010",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Tuzun 2012: Management and prognosis of nonpulmonary large arterial disease in patients with Behçet disease",
+      "url": "https://doi.org/10.1016/j.jvs.2011.07.049",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Lin 2006: Behçet disease: recommendation for clinical management of mucocutaneous lesions",
+      "url": "https://doi.org/10.1097/01.rhu.0000249894.03016.de",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Yin 2017: The value of endografts in the surgical management of arterial lesions secondary to Behçet disease",
+      "url": "https://doi.org/10.1016/j.jvs.2016.08.109",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Nelson 2018: Neutrophilic dermatoses: Pathogenesis, Sweet syndrome, neutrophilic eccrine hidradenitis, and Behçet disease",
+      "url": "https://doi.org/10.1016/j.jaad.2017.11.064",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Bulur 2017: Behçet disease: New aspects",
+      "url": "https://doi.org/10.1016/j.clindermatol.2017.06.004",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Berteau 2018: Autosomic dominant familial Behçet disease and haploinsufficiency A20: A review of the literature",
+      "url": "https://doi.org/10.1016/j.autrev.2018.02.012",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hatemi 2018: Gastrointestinal Involvement in Behçet Disease",
+      "url": "https://doi.org/10.1016/j.rdc.2017.09.007",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Alpsoy 2021: Behçet Disease: An Update for Dermatologists",
+      "url": "https://doi.org/10.1007/s40257-021-00609-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Perazzio 2020: Behçet disease (BD) and BD-like clinical phenotypes: NF-κB pathway in mucosal ulcerating diseases",
+      "url": "https://doi.org/10.1111/sji.12973",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Rodríguez-Carrio 2021: Behçet disease: From pathogenesis to novel therapeutic options",
+      "url": "https://doi.org/10.1016/j.phrs.2021.105593",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Tazi 2021: Vascular complications of Behçet disease",
+      "url": "https://doi.org/10.23736/s0026-4806.21.07490-5",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Alpsoy 2002: Interferon alfa-2a in the treatment of Behçet disease: a randomized placebo-controlled and double-blind study",
+      "url": "https://doi.org/10.1001/archderm.138.4.467",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Hibi 2016: Infliximab therapy for intestinal, neurological, and vascular involvement in Behcet disease: Efficacy, safety, and pharmacokinetics in a multicenter, prospective, open-label, single-arm phase 3 study",
+      "url": "https://doi.org/10.1097/md.0000000000003863",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Alpsoy 1999: The use of sucralfate suspension in the treatment of oral and genital ulceration of Behçet disease: a randomized, placebo-controlled, double-blind study",
+      "url": "https://doi.org/10.1001/archderm.135.5.529",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Matsuo 1999: Choroidal abnormalities in Behçet disease observed by simultaneous indocyanine green and fluorescein angiography with scanning laser ophthalmoscopy",
+      "url": "https://doi.org/10.1016/s0161-6420(99)90069-6",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Na 2018: Cancer risk in patients with Behçet disease: A nationwide population-based dynamic cohort study from Korea",
+      "url": "https://doi.org/10.1016/j.jaad.2017.09.035",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Simsek 1991: Treatment of Behçet disease with indomethacin",
+      "url": "https://doi.org/10.1111/j.1365-4362.1991.tb05883.x",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Khabbazi 2021: Quality of Life in Patients With Behçet Disease and Its Relation With Clinical Symptoms and Disease Activity",
+      "url": "https://doi.org/10.1016/j.reuma.2019.03.002",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Hamzaoui 2014: Comparison of clinical features of Behcet disease according to age in a Tunisian cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25369008/",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Lee 2017: Association of sleep quality in Behcet disease with disease activity, depression, and quality of life in Korean population",
+      "url": "https://doi.org/10.3904/kjim.2016.367",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Ohguro 2006: Repeated intravitreal triamcinolone injections in Behçet disease that is resistant to conventional therapy: one-year results",
+      "url": "https://doi.org/10.1016/j.ajo.2005.08.013",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Behçet disease is a chronic inflammatory condition that attacks blood vessels throughout the body. It most often causes painful mouth and private-area ulcers, but it can also inflame the eyes, joints, skin, gut, and nerves.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Behçet disease (BD) is a chronic, relapsing, systemic vasculitis of unknown etiology with the clinical features of oral and genital ulcers, cutaneous vasculitic lesions, ocular, articular, vascular, gastrointestinal, neurologic, urogenital and cardiac involvement."
+      },
+      {
+        "src": "S10",
+        "quote": "Although the disease is characterized by recurrent oral and genital aphthous ulcers and ocular involvement, it can affect multiple organ systems."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Behçet disease (BD) is a chronic, relapsing, systemic vasculitis. The exact cause is unknown, but it is believed that infections or environmental factors can trigger an abnormal immune response in genetically susceptible people. The hallmark features are recurrent oral and genital ulcers, but the disease is highly variable and can involve many organ systems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Behçet disease (BD) is a chronic, relapsing, systemic vasculitis of unknown etiology with the clinical features of oral and genital ulcers, cutaneous vasculitic lesions, ocular, articular, vascular, gastrointestinal, neurologic, urogenital and cardiac involvement."
+        },
+        {
+          "src": "S10",
+          "quote": "Behçet disease is currently considered an \"autoinflammatory disease\" triggered by infection and environmental factors in genetically predisposed individuals."
+        },
+        {
+          "src": "S13",
+          "quote": "BD has a variable clinical course with unpredictable exacerbations and remissions."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on which parts of the body are affected and how severely. The main goal is to prevent permanent organ damage, especially early in the disease. Mild skin and mouth problems can sometimes be handled with local creams or simple pills, but when the eyes are threatened, doctors typically use strong immune-suppressing drugs.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The principal aim of treatment should be to prevent irreversible organ damage, especially during the disease's early, active phase."
+        },
+        {
+          "src": "S7",
+          "quote": "Topical or intralesional corticosteroids, oral pentoxifylline, sucralfate, dapsone, colchicine, and systemic low-dose corticosteroids, used either alone or in combination, are safe and having varying evidence for effect in mild to moderate mucocutaneous disease."
+        },
+        {
+          "src": "S3",
+          "quote": "There was good evidence supporting the use of azathioprine and cyclosporin A in eye involvement and interferon (IFN)alpha in mucocutaneous involvement."
+        }
+      ]
+    },
+    {
+      "text": "People with BD face a higher risk of certain cancers, particularly leukaemia and lymphoma. Because of this, regular monitoring for other health issues is important alongside treating the flare-ups of the disease itself.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Patients with BD showed a significantly higher risk for cancer compared with the controls (hazard ratio [HR], 1.134; 95% confidence interval [CI], 1.029-1.25), leukemia (HR, 5.801; 95% CI, 3.24-10.385), lymphoma (HR, 2.584; 95% CI, 1.559-4.283)"
+        },
+        {
+          "src": "S24",
+          "quote": "Physicians should carefully monitor patients with BD for the potential development of malignancies."
+        }
+      ]
+    },
+    {
+      "text": "A very rare, severe form of the disease is passed down in families through a single faulty gene called TNFAIP3. Unlike typical BD, this autosomal dominant form starts in early childhood, affects girls more than boys, and does not always respond to standard treatments like colchicine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In rare and severe early onset cases, dominant Mendelian transmission has been linked to mutations in the TNFAIP3 gene encoding A20."
+        },
+        {
+          "src": "S11",
+          "quote": "However, HA20 differs from classical BD because its geographical distribution is ubiquitous, sex ratio is inversed (one man for two women), first symptoms occur in early childhood (median age = 5.5 years; interquartile range: 1-10) instead of adulthood"
+        },
+        {
+          "src": "S11",
+          "quote": "In addition, response to colchicine in HA20 is inconstant (24%) unlike classical BD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-5 / 10 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Turkey: &gt;1 / 1000."
+        }
+      ],
+      "value": "Varies by region"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "BD usually appears around the third or fourth decade of life."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Third or fourth decade"
+    },
+    {
+      "text": "Main genetic marker",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Genetic factors are the key driver of BD pathogenesis, and HLA-B51 antigen is the strongest genetic susceptibility factor."
+        }
+      ],
+      "value": "HLA-B51"
+    },
+    {
+      "text": "Most frequent symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oral ulcer: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Mouth ulcers and joint pain"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits a mix of genes that makes their immune system overly sensitive to triggers, such as minor infections or environmental factors.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Behçet disease is currently considered an \"autoinflammatory disease\" triggered by infection and environmental factors in genetically predisposed individuals."
+        }
+      ]
+    },
+    {
+      "text": "The immune system sends out too many white blood cells, specifically neutrophils, which build up in tissues.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Thus, neutrophil activation and intense neutrophil infiltration of the affected organs develop in the early stage of inflammation."
+        }
+      ]
+    },
+    {
+      "text": "The disease is characterized by painful sores in the mouth and private parts, and can affect the eyes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although the disease is characterized by recurrent oral and genital aphthous ulcers and ocular involvement, it can affect multiple organ systems."
+        }
+      ]
+    },
+    {
+      "text": "If the swelling happens in the gut, it can cause large and deep ulcers, leading to perforation and massive bleeding.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "These ulcers can be large and deep, causing perforation and massive bleeding."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Early childhood (usually under 10): A specific severe genetic form of the disease can begin here, often with high fevers and stomach problems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "first symptoms occur in early childhood (median age = 5.5 years; interquartile range: 1-10) instead of adulthood"
+        },
+        {
+          "src": "S11",
+          "quote": "High fever flares and digestive involvement starting in early childhood seem to be hallmarks of HA20 clinical features."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "This is the most common time for the general disease to show up.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "BD usually appears around the third or fourth decade of life."
+        },
+        {
+          "src": "S27",
+          "quote": "Behcet's disease (BD) is a multisystemic inflammatory disease that occurs most often between the second and fourth decade of life."
+        }
+      ],
+      "age": "Third or fourth decade",
+      "title": "Third or fourth decade"
+    }
+  ],
+  "body": [
+    {
+      "text": "Painful, recurring sores are the most common feature. They keep coming back.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "the disease is characterized by recurrent oral and genital aphthous ulcers"
+        },
+        {
+          "src": "S1",
+          "quote": "Oral ulcer: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Mouth and genitals",
+      "name": "Mouth and genitals"
+    },
+    {
+      "text": "Red, tender lumps (erythema nodosum) and abnormal blistering can appear on the skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Erythema nodosum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Light sensitivity is very frequent. Blindness is an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Photophobia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Swollen, sore joints are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The disease can cause blood clots (more often in the legs) or weak spots in artery walls that bulge out like balloons (aneurysms).",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Venous involvement is significantly more common than arterial disease, and lower extremity deep vein thrombosis is its most frequent manifestation."
+        },
+        {
+          "src": "S18",
+          "quote": "Arterial disease involves mostly pulmonary arteries and aorta and manifests mainly in the form of aneurysms."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Deep sores can form in the intestines, most often near where the small and large bowel meet. These sores can bleed heavily or burst open.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Gastrointestinal (GI) involvement has an acute exacerbating course with ulcers, most commonly in the ileocolonic area."
+        },
+        {
+          "src": "S12",
+          "quote": "These ulcers can be large and deep, causing perforation and massive bleeding."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    },
+    {
+      "text": "Balance problems and seizures are occasional features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually make the diagnosis by looking at the pattern of symptoms, especially recurring mouth and private-part sores.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The diagnostic criteria widely used in the disease's diagnosis are based on mucocutaneous manifestations because of their high sensitivity and/or specificity."
+        }
+      ]
+    },
+    {
+      "text": "Genes are the main cause of Behçet's disease. The HLA-B51 marker is the strongest known gene link.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Genetic factors are the key driver of BD pathogenesis, and HLA-B51 antigen is the strongest genetic susceptibility factor."
+        }
+      ]
+    },
+    {
+      "text": "Eye specialists use special camera scans (angiography) to look for hidden swelling in the back of the eye that cannot be seen with a normal exam.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The patients with Behçet disease showed choroidal abnormalities, which could be revealed only by ICG angiography, but not with funduscopy or fluorescein angiography."
+        }
+      ]
+    },
+    {
+      "text": "Scans like CT or MRI are used to find weak spots in the blood vessels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aneurysms were demonstrated with contrast-enhanced computed tomography (CT) or magnetic resonance angiography (MRA) after first-line ultrasonography."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A full check is needed to rule out other conditions that look like these and to find any linked infections, inflammation, or cancers.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Moreover, a thorough evaluation is required to exclude diseases that mimic these disorders and to diagnose potential associated infectious, inflammatory, and neoplastic processes."
+        }
+      ],
+      "name": "Other inflammatory skin conditions"
+    },
+    {
+      "text": "The recurring fevers and unexplained inflammation can resemble hereditary autoinflammatory diseases, sharing similar patterns of immune activation.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Many of the BD manifestations, such as unprovoked recurrent episodes of inflammation and increased expression of IL-1, IL-6 and TNFα, overlap with those of the hereditary monogenic autoinflammatory syndromes, positioning BD at the crossroads between autoimmune and autoinflammatory syndromes."
+        }
+      ],
+      "name": "Autoinflammatory syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "New medicines can help treat this condition. Some of these medicines stop a protein called TNF-alpha. Infliximab is one example. In one study, 11 out of 18 people had a full response. This was 61%. The result stayed the same from week 14 to week 54. In people with Behçet disease, infliximab reduced inflammation. It also improved eyesight and lowered the risk of eye problems. This was better than standard treatment.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "New drugs, especially apremilast and anti-TNF-α agents are effective in the management of BD"
+        },
+        {
+          "src": "S20",
+          "quote": "The percentage of complete responders was 61% (11/18) at both weeks 14 and 30 and remained the same until week 54."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with Behçet disease had significant decrease in inflammation, improvement of visual acuity, and reduced ocular complications following infliximab when compared to conventional therapy."
+        }
+      ],
+      "name": "Anti-TNF drugs (e.g., infliximab)",
+      "use": "Treating serious problems in the eyes, gut, nerves, and blood vessels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Interferon alfa has been shown to reduce the duration and pain of mouth sores, and the frequency of private-part sores and skin bumps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was good evidence supporting the use of azathioprine and cyclosporin A in eye involvement and interferon (IFN)alpha in mucocutaneous involvement."
+        },
+        {
+          "src": "S19",
+          "quote": "Interferon alfa-2a treatment significantly decreased the duration (P=.02) and pain (P=.01) of oral ulcers and the frequency of genital ulcers (P=.03) and papulopustular lesions (P=.01)."
+        }
+      ],
+      "name": "Interferon alfa",
+      "use": "Reducing the frequency of mouth sores, private-part sores, and skin bumps",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine has been shown to help protect the eyes and treat stubborn skin and mouth sores.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was good evidence supporting the use of azathioprine and cyclosporin A in eye involvement"
+        },
+        {
+          "src": "S7",
+          "quote": "Azathioprine or methotrexate can be used if the lesions are refractory to the previously mentioned therapies."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Protecting the eyes and treating stubborn skin and mouth sores",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine has been shown to help calm inflammation in the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was good evidence supporting the use of azathioprine and cyclosporin A in eye involvement"
+        },
+        {
+          "src": "S6",
+          "quote": "All patients received immunosuppression with cyclophosphamide and corticosteroids before the operation and were continued in the postoperative period."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Calming inflammation in the eyes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Colchicine has been shown to help manage mild skin and mouth symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Topical or intralesional corticosteroids, oral pentoxifylline, sucralfate, dapsone, colchicine, and systemic low-dose corticosteroids, used either alone or in combination, are safe and having varying evidence for effect in mild to moderate mucocutaneous disease."
+        },
+        {
+          "src": "S11",
+          "quote": "response to colchicine in HA20 is inconstant (24%) unlike classical BD."
+        }
+      ],
+      "name": "Colchicine",
+      "use": "Managing mild skin and mouth symptoms",
+      "watch": "May not work for the rare, severe genetic form of the disease",
+      "standing": "In use"
+    },
+    {
+      "text": "Sucralfate has been shown to be an effective treatment for mouth and private-part sores.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our results showed that topical sucralfate suspension is an easy, safe, inexpensive, and effective treatment for oral and genital ulceration in patients with Behçet disease."
+        },
+        {
+          "src": "S7",
+          "quote": "Topical or intralesional corticosteroids, oral pentoxifylline, sucralfate, dapsone, colchicine, and systemic low-dose corticosteroids, used either alone or in combination, are safe and having varying evidence for effect in mild to moderate mucocutaneous disease."
+        }
+      ],
+      "name": "Sucralfate",
+      "use": "Coating mouth and private-part sores",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dapsone has been shown to help with mild skin and mouth symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Topical or intralesional corticosteroids, oral pentoxifylline, sucralfate, dapsone, colchicine, and systemic low-dose corticosteroids, used either alone or in combination, are safe and having varying evidence for effect in mild to moderate mucocutaneous disease."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "Helping with mild skin and mouth symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Indomethacin has been shown to be an effective therapy particularly in patients with joint involvement.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "This study indicates that indomethacin can be used as effective therapy particularly in patients with joint involvement."
+        }
+      ],
+      "name": "Indomethacin",
+      "use": "Treating joint involvement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids have been shown to be a recommended first-line treatment for blood vessel involvement, and are given before and after surgery.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Glucocorticoids and immunosuppressants are the recommended first-line treatments in vasculo-Behçet."
+        },
+        {
+          "src": "S6",
+          "quote": "All patients received immunosuppression with cyclophosphamide and corticosteroids before the operation and were continued in the postoperative period."
+        }
+      ],
+      "name": "Steroids (corticosteroids)",
+      "use": "Treating blood vessel involvement and before surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravitreal triamcinolone has been shown to help stop eye inflammation in people whose eyes do not respond to other treatments.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Repeated IVTA completely prevented the recurrence of uveitis in eight eyes, and the one eye that had an attack experienced the uveitis when the TA particles disappeared quicker than expected."
+        }
+      ],
+      "name": "Intravitreal triamcinolone",
+      "use": "Stopping eye inflammation in people whose eyes do not respond to other treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is used with corticosteroids before and after surgery for large artery aneurysms in Behçet disease, to avoid disease activation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All patients received immunosuppression with cyclophosphamide and corticosteroids before the operation and were continued in the postoperative period."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients must be prescribed immunosuppressive therapy with cyclophosphamide and corticosteroids before and after the surgical intervention in order to avoid Behçet disease activation."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "with corticosteroids before and after surgery for large artery aneurysms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "For most people, the disease is not passed down simply from one parent to the next. Instead, it is a mix of many different genes and outside triggers working together.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        },
+        {
+          "src": "S10",
+          "quote": "triggered by infection and environmental factors in genetically predisposed individuals."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Having the HLA-B51 gene raises the chance of developing the disease. But having the gene does not mean a person will definitely become ill.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "HLA-B51 antigen is the strongest genetic susceptibility factor."
+        }
+      ],
+      "q": "Does being a carrier matter?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a study of Korean patients, poor sleep was directly associated with disease activity, depression, and quality of life.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Low sleep quality is directly associated with disease activity, depression, and quality of life in Korean patients with Behcet disease."
+        },
+        {
+          "src": "S26",
+          "quote": "Quality of life is impaired in BD patients, and this impairment is related with disease severity."
+        }
+      ],
+      "title": "Mental health and sleep"
+    },
+    {
+      "text": "Because the disease can affect energy levels and cause muscle pain, people may need to manage fatigue and pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "The main goal of treatment is to stop lasting organ damage, especially in the early, active stage of the disease.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The principal aim of treatment should be to prevent irreversible organ damage, especially during the disease's early, active phase."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which surgery is best for large arteries?",
+      "a": {
+        "text": "In one study, doctors used traditional open surgery with synthetic tubes or bypasses to fix large weak spots in the aorta and other arteries.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Standard surgical procedures were carried out in 22 patients. One patient with a nonruptured saccular aortic aneurysm and 2 patients with carotid aneurysms were managed only medically. For the patients with aneurysms located in the aortic bifurcation, we preferred aorto-bi-iliac bypasses; for the six extremity aneurysms, we were able to ligate the arteries; and for the other 10 extremity aneurysms we used polytetrafluoroethylene (PTFE) grafts for bypass procedures."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other teams argue that placing metal mesh tubes (stent-grafts) inside the artery is better at reducing the specific problem of new weak spots forming at the stitch lines.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In the surgical management of arterial lesions secondary to BD, endografts were superior to GSV and synthetic grafts in decreasing anastomotic pseudoaneurysm."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "Do my symptoms fit the official criteria for Behçet disease?",
+        "Should I be tested for the HLA-B51 gene to help with my diagnosis?",
+        "What other conditions could cause these same mouth and skin sores?"
+      ]
+    },
+    {
+      "when": "About the treatment plan",
+      "qs": [
+        "Which parts of my body are at highest risk from the disease right now?",
+        "What are the main side effects of the medicines you are suggesting?",
+        "How will we know if the current treatment is actually working?"
+      ]
+    },
+    {
+      "when": "About daily life and future",
+      "qs": [
+        "Are there specific foods or activities I should avoid to stop flare-ups?",
+        "How often should I have my eyes checked, and what should I look for?",
+        "Will this disease affect my ability to have children or go to work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Scientists still do not know the exact causes of the disease's symptoms. This may limit how well treatments can work.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "However, the precise disease mechanisms that underlie BD symptoms are not fully deciphered, which may limit their therapeutic potential"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear how to safely combine blood thinners with the standard immune treatments for the disease, as more testing is needed.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Furthermore, controlled trials are still needed to assess the role of adding anticoagulation to the treatment regimen, with an accent on new oral anticoagulants."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand exactly when to look for the rare genetic form of the disease and how best to treat those specific patients.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Prospective description of larger cohort of HA20 cases is needed to understand better when this disease must be looked for and how to treat these patients."
+        }
+      ]
+    }
+  ]
+}

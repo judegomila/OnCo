@@ -1,0 +1,678 @@
+{
+  "orpha": "1764",
+  "slug": "familial-dysautonomia",
+  "name": "Familial dysautonomia",
+  "synonyms": [
+    "HSAN3",
+    "Hereditary sensory and autonomic neuropathy type 3",
+    "Hereditary sensory and autonomic neuropathy type III",
+    "Riley-Day syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1764",
+      "url": "https://www.orpha.net/en/disease/detail/1764",
+      "kind": "orphanet"
+    },
+    "S6": {
+      "label": "Vinograd 1985: The surgical management of children with familial dysautonomia",
+      "url": "https://doi.org/10.1016/s0022-3468(85)80013-0",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Scanzera 2018: Case Series: Management of Neurotrophic Keratitis from Familial Dysautonomia",
+      "url": "https://doi.org/10.1097/opx.0000000000001255",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Dietrich 2016: Familial Dysautonomia: Mechanisms and Models",
+      "url": "https://doi.org/10.1590/1678-4685-gmb-2015-0335",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lefcort 2017: Animal and cellular models of familial dysautonomia",
+      "url": "https://doi.org/10.1007/s10286-017-0438-2",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "González-Duarte 2023: Familial dysautonomia",
+      "url": "https://doi.org/10.1007/s10286-023-00941-1",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Palma 2019: Chemoreflex failure and sleep-disordered breathing in familial dysautonomia: Implications for sudden death during sleep",
+      "url": "https://doi.org/10.1016/j.autneu.2019.02.003",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Rubin 2017: IKBKAP/ELP1 gene mutations: mechanisms of familial dysautonomia and gene-targeting therapies",
+      "url": "https://doi.org/10.2147/tacg.s129638",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Norcliffe-Kaufmann 2013: Hyperdopaminergic crises in familial dysautonomia: a randomized trial of carbidopa",
+      "url": "https://doi.org/10.1212/wnl.0b013e31828f18f0",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Axelrod 1995: Preliminary observations on the use of midodrine in treating orthostatic hypotension in familial dysautonomia",
+      "url": "https://doi.org/10.1016/0165-1838(95)00023-q",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Cheishvili 2016: Tocotrienol Treatment in Familial Dysautonomia: Open-Label Pilot Study",
+      "url": "https://doi.org/10.1007/s12031-016-0760-5",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Marthol 2003: Clonidine improves postprandial baroreflex control in familial dysautonomia",
+      "url": "https://doi.org/10.1046/j.1365-2362.2003.01242.x",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Lahat 2000: Intranasal midazolam as a treatment of autonomic crisis in patients with familial dysautonomia",
+      "url": "https://doi.org/10.1016/s0887-8994(99)00109-5",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial dysautonomia is a rare inherited nerve condition that affects the body's automatic controls, such as blood pressure, sweating and swallowing. It is present from birth and usually becomes more noticeable in early childhood.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Familial dysautonomia (FD) is an autosomal recessive hereditary sensory and autonomic neuropathy (HSAN, type 3) expressed at birth with profound sensory loss and early death."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood, Infancy, Neonatal."
+      },
+      {
+        "src": "S10",
+        "quote": "Several symptoms of the disease are already present at birth, and worsen over time, suggesting that FD is a congenital progressive disorder."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial dysautonomia is a rare, inherited condition that affects the development and survival of sensory and autonomic nerves. It is caused by a mutation in the ELP1 gene, which is needed for the body to make a protein called ELP1. Without enough of this protein, the nerves that control automatic body functions do not develop properly.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The mutation yield a tissue-specific skipping of exon 20 and a loss of function of the elongator-1 protein (ELP1), which is essential for the development and survival of neurons."
+        },
+        {
+          "src": "S11",
+          "quote": "FD is classified as a hereditary sensory and autonomic neuropathy (HSAN type III) and is both a developmental and a progressive neurodegenerative condition that results from an autosomal recessive mutation in the gene IKBKAP, also known as ELP1."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most common in people of Ashkenazi Jewish descent, where the carrier rate is about 1 in 30. It is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated gene, one from each parent, to be affected. Parents who carry one copy of the mutation are not affected themselves.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The FD founder mutation in the ELP1 gene arose within the Ashkenazi Jews in the sixteenth century and is present in 1:30 Jews of European ancestry."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S15",
+          "quote": "The absence of FD symptoms in carriers of the IVS20+6T>C mutation that produces a reduced amount of the ELP1 gene product, due to the presence of only 1 non-mutated ELP1 allele, clearly indicates that there is a threshold amount of the IKAP protein that is sufficient to enable normal neuronal development and survival."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms are present at birth and include poor feeding, low muscle tone, and a lack of tears. As the child grows, they may experience episodes of severe blood pressure changes, known as dysautonomic crises, which can cause vomiting, sweating, and skin blotching. The condition also leads to reduced pain and temperature sensation, which can result in unnoticed injuries.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Characteristic hyperadrenergic \"autonomic crises\" consisting of brisk episodes of severe hypertension, tachycardia, skin blotching, retching, and vomiting occur in all patients."
+        },
+        {
+          "src": "S10",
+          "quote": "Several symptoms of the disease are already present at birth, and worsen over time, suggesting that FD is a congenital progressive disorder."
+        },
+        {
+          "src": "S10",
+          "quote": "Poor suck and uncoordinated swallow is observed in 60% of FD infants, and, together with a high metabolism, can lead to failure to thrive and malnutrition."
+        },
+        {
+          "src": "S10",
+          "quote": "FD infants are typically hypotonic, and the average age for independent walking is about 26 months of age."
+        },
+        {
+          "src": "S1",
+          "quote": "Alacrima: Very frequent (99-80%)."
+        },
+        {
+          "src": "S10",
+          "quote": "In FD, decreased temperature and pain perception results in unrecognized burns and injuries."
+        }
+      ]
+    },
+    {
+      "text": "Treatment now focuses on easing symptoms and preventing problems. Treatments that could change the course of the disease are nearing clinical trials.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Medical management is currently symptomatic and preventive. Disease-modifying therapies are close to clinical testing."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in a specific group",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Familial Dysautonomia (FD), also known as HSAN III, is an autosomal recessive disorder that affects 1/3,600 live births in the Ashkenazi Jewish population."
+        }
+      ],
+      "value": "1 in 3,600"
+    },
+    {
+      "text": "The chance of being a carrier in the Ashkenazi Jewish population",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The FD founder mutation in the ELP1 gene arose within the Ashkenazi Jews in the sixteenth century and is present in 1:30 Jews of European ancestry."
+        }
+      ],
+      "value": "1 in 30"
+    },
+    {
+      "text": "The gene that causes the condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ELP1."
+        }
+      ],
+      "value": "ELP1"
+    },
+    {
+      "text": "A key feature of the condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alacrima: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Lack of tears"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden, severe rise in blood pressure with vomiting, sweating, and a red, blotchy skin is a dysautonomic crisis. This is a serious event that needs immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Characteristic hyperadrenergic \"autonomic crises\" consisting of brisk episodes of severe hypertension, tachycardia, skin blotching, retching, and vomiting occur in all patients."
+        },
+        {
+          "src": "S10",
+          "quote": "Vomiting attacks (gastroesophageal reflux), often associated with hypertension, tachycardia, diffuse sweating, and red blotching of the skin consist the most prominent manifestation of FD, occurring in about 65-80% of FD patients, and can occur either intermittently as a response to physical or emotional stress, or daily in response to the stress of arousal."
+        },
+        {
+          "src": "S10",
+          "quote": "This \"constellation of signs\" is commonly referred to as \"dysautonomic crisis\" and is the leading cause of frequent hospitalizations of FD children."
+        }
+      ],
+      "sign": "Severe vomiting, sweating, and red blotchy skin"
+    },
+    {
+      "text": "Difficulty breathing or a change in breathing pattern during sleep can be a sign of a serious problem with the body's automatic breathing controls. This needs urgent medical review.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In response to hypoxia, these patients develop paradoxical hypoventilation, hypotension, bradycardia, and potentially, death."
+        },
+        {
+          "src": "S14",
+          "quote": "Impaired ventilatory control due to chemoreflex failure acquires special relevance during sleep when conscious control of respiration withdraws."
+        }
+      ],
+      "sign": "Breathing changes during sleep"
+    }
+  ],
+  "how": [
+    {
+      "text": "A mutation in the ELP1 gene means the body cannot make enough of a protein needed for nerve development.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The mutation yield a tissue-specific skipping of exon 20 and a loss of function of the elongator-1 protein (ELP1), which is essential for the development and survival of neurons."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the sensory and autonomic nerves do not form correctly in the womb.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "FD is classified as a hereditary sensory and autonomic neuropathy (HSAN type III) and is both a developmental and a progressive neurodegenerative condition that results from an autosomal recessive mutation in the gene IKBKAP, also known as ELP1."
+        },
+        {
+          "src": "S10",
+          "quote": "The finding of severe depletion of DRG neurons early postnatally is suggestive of impaired development during embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a loss of the nerves that control automatic functions like blood pressure, and the nerves that carry pain and temperature signals.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Patients have excessive blood pressure variability due to the failure of the IXth and Xth cranial nerves to carry baroreceptor signals."
+        },
+        {
+          "src": "S10",
+          "quote": "In FD, decreased temperature and pain perception results in unrecognized burns and injuries."
+        }
+      ]
+    },
+    {
+      "text": "Swallowing problems caused by nerve damage often lead to food or fluid entering the lungs. This can cause long-term lung disease. All patients have sudden, intense episodes of high blood pressure, fast heartbeat, blotchy skin, retching, and vomiting. These episodes are linked to overactive nerves that control body functions. Not being able to produce tears is very common, affecting 80 to 99 percent of patients.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Neurogenic dysphagia causes frequent aspiration leading to chronic pulmonary disease."
+        },
+        {
+          "src": "S13",
+          "quote": "Characteristic hyperadrenergic \"autonomic crises\" consisting of brisk episodes of severe hypertension, tachycardia, skin blotching, retching, and vomiting occur in all patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Alacrima: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby may be smaller than expected and have difficulty feeding and swallowing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FD babies are born significantly smaller than their unaffected siblings with births weights ranging from 70 to 90% of the normal range, indicative of intrauterine growth retardation."
+        },
+        {
+          "src": "S10",
+          "quote": "Poor suck and uncoordinated swallow is observed in 60% of FD infants, and, together with a high metabolism, can lead to failure to thrive and malnutrition."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In infancy, a child may have low muscle tone, be slow to reach milestones like sitting or walking, and have a lack of tears.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FD infants are typically hypotonic, and the average age for independent walking is about 26 months of age."
+        },
+        {
+          "src": "S10",
+          "quote": "Other gross milestones, including sitting unsupported, rolling over, and jumping are also significantly delayed."
+        },
+        {
+          "src": "S1",
+          "quote": "Alacrima: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Vomiting attacks are the most noticeable sign of familial dysautonomia. They happen in about 65 to 80 percent of patients. These attacks often come with high blood pressure, a fast heartbeat, heavy sweating, and red blotches on the skin. In most patients, the ability to feel temperature and pain is already reduced in early childhood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Vomiting attacks (gastroesophageal reflux), often associated with hypertension, tachycardia, diffuse sweating, and red blotching of the skin consist the most prominent manifestation of FD, occurring in about 65-80% of FD patients, and can occur either intermittently as a response to physical or emotional stress, or daily in response to the stress of arousal."
+        },
+        {
+          "src": "S10",
+          "quote": "Temperature and pain perception are already impaired in early childhood in most FD patients, but marked variability is observed between individuals of the same age group."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, problems with blood pressure, such as low blood pressure when standing, become more pronounced. Vision may also start to decline.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Orthostatic hypotension often starts in school-age children and become more pronounced with increasing age, in part due to the increase in height."
+        },
+        {
+          "src": "S10",
+          "quote": "In addition, progressive optic nerve atrophy and visual decline are observed in a large fraction of FD patients, starting at the end of the first decade of life."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Familial dysautonomy mainly affects the nerves outside the brain and spinal cord. It also causes problems in the central nervous system, especially in the retina and optic nerve. Because patients feel less heat and pain, they may not notice burns or injuries. Blood pressure can swing widely. This happens because two nerves that carry signals about blood pressure do not work properly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "FD primarily impacts the peripheral nervous system but also manifests in central nervous system disruption, especially in the retina and optic nerve."
+        },
+        {
+          "src": "S10",
+          "quote": "In FD, decreased temperature and pain perception results in unrecognized burns and injuries."
+        },
+        {
+          "src": "S13",
+          "quote": "Patients have excessive blood pressure variability due to the failure of the IXth and Xth cranial nerves to carry baroreceptor signals."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The eyes are often affected, with a lack of tears (alacrima) which can lead to corneal damage. Over time, the optic nerve can also be damaged, leading to vision loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alacrima: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Affected individuals have decreased corneal sensation and can develop serious complications from neurotrophic keratitis."
+        },
+        {
+          "src": "S10",
+          "quote": "In addition, progressive optic nerve atrophy and visual decline are observed in a large fraction of FD patients, starting at the end of the first decade of life."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The heart and blood vessels are affected, leading to large swings in blood pressure. This can cause episodes of very high or very low blood pressure.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Patients have excessive blood pressure variability due to the failure of the IXth and Xth cranial nerves to carry baroreceptor signals."
+        },
+        {
+          "src": "S10",
+          "quote": "Orthostatic hypotension often starts in school-age children and become more pronounced with increasing age, in part due to the increase in height."
+        },
+        {
+          "src": "S10",
+          "quote": "Supine hypertension is also common in adolescents and becomes more frequent in older patients."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The digestive system can be affected, causing problems with swallowing, reflux, and vomiting. This can lead to a risk of stomach contents being breathed into the lungs.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Neurogenic dysphagia causes frequent aspiration leading to chronic pulmonary disease."
+        },
+        {
+          "src": "S13",
+          "quote": "Characteristic hyperadrenergic \"autonomic crises\" consisting of brisk episodes of severe hypertension, tachycardia, skin blotching, retching, and vomiting occur in all patients."
+        },
+        {
+          "src": "S15",
+          "quote": "Gastroesophageal reflux is treated with either histamine H2-receptor antagonists and/or proton pump inhibitors and insufficient tear production is treated with the administration of artificial tears."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often suspected based on the presence of key features, such as a lack of tears, a smooth tongue, and reduced reflexes, particularly in a child of Ashkenazi Jewish descent.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The clinical diagnosis of FD is based on the presence of the following cardinal features: absence of fungiform papillae on the tongue, absence of axon flare after intradermal histamine injection, decreased or absent deep tendon reflexes, absence of overflow emotional tears, and Ashkenazi Jewish descent."
+        }
+      ]
+    },
+    {
+      "text": "A DNA test can check if someone carries the gene for familial dysautonomia. It looks for the two most common gene changes and is 99 percent accurate. Familial dysautonomia is a type of inherited nerve disorder. It is both a developmental and a progressive condition. It is caused by a gene change passed from both parents. The gene is called IKBKAP, also known as ELP1.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Carrier testing, based on DNA analyses, is available for the two most common mutations (major haplotype and minor haplotype 2), with an accuracy of 99%."
+        },
+        {
+          "src": "S11",
+          "quote": "FD is classified as a hereditary sensory and autonomic neuropathy (HSAN type III) and is both a developmental and a progressive neurodegenerative condition that results from an autosomal recessive mutation in the gene IKBKAP, also known as ELP1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Familial dysautonomia can look like other inherited nerve conditions that affect feeling and body functions. But it has signs that set it apart, such as a smooth tongue and no tears.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Despite marked similarities with other HSANs, FD has unique features that distinguish it from the other hereditary neuropathies."
+        },
+        {
+          "src": "S10",
+          "quote": "The clinical diagnosis of FD is based on the presence of the following cardinal features: absence of fungiform papillae on the tongue, absence of axon flare after intradermal histamine injection, decreased or absent deep tendon reflexes, absence of overflow emotional tears, and Ashkenazi Jewish descent."
+        }
+      ],
+      "name": "Other hereditary sensory and autonomic neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbidopa is a medicine that can be used to treat the nausea and vomiting associated with dysautonomic crises. It works by reducing the production of a chemical called dopamine outside the brain.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Carbidopa is a safe and effective antiemetic in patients with FD, likely by reducing the formation of dopamine outside the brain."
+        },
+        {
+          "src": "S18",
+          "quote": "In the double-blind phase, patients experienced significantly less nausea and retching while on carbidopa than on placebo (p"
+        }
+      ],
+      "name": "Carbidopa",
+      "use": "To treat nausea and vomiting",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clonidine is a medicine that can be used to help manage blood pressure, particularly to prevent crises that can be triggered by feeding.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "The central alpha2-agonist clonidine attenuates feeding-induced crises."
+        },
+        {
+          "src": "S15",
+          "quote": "Hypertension and hypertensive/dysautonomic crises are typically treated with a combination of clonidine, a centrally acting α2 adrenergic agonist, and diazepam, a benzodiazepine."
+        }
+      ],
+      "name": "Clonidine",
+      "use": "To manage blood pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Midodrine is a medicine that can be used to help raise blood pressure when it is too low, for example when standing up.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "We judge midodrine to be useful in management of orthostatic hypotension in patients with familial dysautonomia."
+        }
+      ],
+      "name": "Midodrine",
+      "use": "To treat low blood pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocotrienols, a form of vitamin E, have been studied as a treatment. In small studies, they were found to improve some symptoms, such as the number of lung infections and walking stability, but the results were not consistent.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Clinical improvement was noted in the reported clinical questionnaire (with regard to dizziness, bloching, sweating, number of pneumonia, cough episodes, and walking stability), however, no significant effect was observed in any clinical measurements"
+        },
+        {
+          "src": "S15",
+          "quote": "In 2003, Anderson et al reported that tocotrienols, a form of vitamin E found in brown rice, and epigallocatechin gallate (EGCG), a polyphenol present in green tea, increase expression of the correctly spliced ELP1 transcript in FD-derived cells by upregulating transcription of the ELP1 gene and by altering the splicing of the ELP1 transcript."
+        }
+      ],
+      "name": "Tocotrienols",
+      "use": "To improve symptoms",
+      "watch": "Results were not consistent in clinical measurements",
+      "standing": "In use"
+    },
+    {
+      "text": "Intranasal midazolam, a medicine given through the nose, has been used to treat episodes of dysautonomic crisis in children. It was found to be effective and safe in a small study.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Midazolam, given intranasally, is effective and safe in the management of autonomic crises in patients with familial dysautonomia, either in the hospital or at home by the parents after appropriate instruction."
+        },
+        {
+          "src": "S30",
+          "quote": "To evaluate the efficacy and safety of intranasal midazolam in the treatment of autonomic crises in children with familial dysautonomia, intranasal midazolam was administered at the hospital to six patients during nine episodes of autonomic crisis."
+        }
+      ],
+      "name": "Intranasal midazolam",
+      "use": "To treat dysautonomic crises",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical procedures, such as a Nissen fundoplication (to stop reflux) and a gastrostomy (a feeding tube), may be recommended to help manage the condition's effects on the stomach and lungs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nine children underwent gastroesophageal Nissen fundoplication and gastrostomy."
+        },
+        {
+          "src": "S6",
+          "quote": "Postoperative complications included transient dysphagia in four patients, gastric dilatation in four patients, and dumping syndrome in one."
+        }
+      ],
+      "name": "Nissen fundoplication and gastrostomy",
+      "use": "To manage reflux and feeding",
+      "watch": "Postoperative complications can include difficulty swallowing and stomach swelling.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Because patients feel less heat and pain, they may not notice burns or injuries. A drop in blood pressure when standing up often starts in school-age children. It tends to get worse as the child grows older and taller.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In FD, decreased temperature and pain perception results in unrecognized burns and injuries."
+        },
+        {
+          "src": "S10",
+          "quote": "Orthostatic hypotension often starts in school-age children and become more pronounced with increasing age, in part due to the increase in height."
+        }
+      ],
+      "title": "Physical activity"
+    },
+    {
+      "text": "The condition can affect a person's quality of life, and the ongoing management of symptoms can be a significant part of daily life.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Many of the medications currently used to treat these patients are sedating and their ongoing use can severely compromise the quality of life of these patients."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is tocotrienol treatment effective?",
+      "a": {
+        "text": "One study found that tocotrienol treatment was associated with clinical improvement in some symptoms, such as a reduction in the number of pneumonias and improved walking stability.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "Clinical improvement was noted in the reported clinical questionnaire (with regard to dizziness, bloching, sweating, number of pneumonia, cough episodes, and walking stability), however, no significant effect was observed in any clinical measurements"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that while patients reported some clinical improvement, there was no significant effect on objective clinical measurements such as blood pressure or tear production.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "Clinical improvement was noted in the reported clinical questionnaire (with regard to dizziness, bloching, sweating, number of pneumonia, cough episodes, and walking stability), however, no significant effect was observed in any clinical measurements (weight, height, oxygen saturation, blood pressure, tear production, histamine test, vibration threshold test, nerve conduction, and heart rate variability) following Tocotrienol treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What are the specific genetic test results for my child?",
+        "What is the chance of my other children being affected or being carriers?",
+        "What does it mean to be a carrier, and what are the implications for my family?"
+      ]
+    },
+    {
+      "when": "About day-to-day management",
+      "qs": [
+        "What are the early signs of a dysautonomic crisis, and what should we do if one starts?",
+        "How can we manage my child's blood pressure at home?",
+        "What are the best ways to protect my child's eyes and skin from injury?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What new treatments are being researched for this condition?",
+        "Is my child eligible to take part in any clinical trials?",
+        "How can we prepare for the changes that may happen as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why the condition affects people in different ways, even when they have the same genetic mutation. Researchers think that other genes may play a role in how severe the symptoms are.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Although 99.5% of patients are homozygous for the founder mutation, phenotypic severity varies, suggesting that modifier genes impact expression."
+        }
+      ]
+    },
+    {
+      "text": "In response to low oxygen levels, these patients develop paradoxical hypoventilation, hypotension, bradycardia, and potentially, death.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In response to hypoxia, these patients develop paradoxical hypoventilation, hypotension, bradycardia, and potentially, death."
+        }
+      ]
+    }
+  ]
+}

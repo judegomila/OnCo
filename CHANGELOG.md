@@ -6,10 +6,13 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 22 December 2026
+- Rare disease pages: 664 more from the open model, each treatment list read, 21 held back
+- chore: draft change proposals that need review (#598)
+
 ### 21 December 2026
-- Rare disease pages: seven more from the open model, a misspelt brand corrected in the text too, and two pages held for a missing main treatment
-- Rare disease pages: six more from the open model, an X-ray dye no longer listed as a treatment, a misspelt brand corrected, and empty warnings cleared
-- Rare disease pages written on the open model go to the site, labelled as such: 23 new pages, one held
+- Rare disease pages: 664 more from the open model, each treatment list read, 21 held back
+- chore: list this week's landmark oncology papers for the record-writing run (#596)
 - chore: draft change proposals that need review (#595)
 
 ### 20 December 2026

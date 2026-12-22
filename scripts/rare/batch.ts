@@ -30,22 +30,33 @@ const GEN = process.env.RARE_OUT ? join(ROOT, process.env.RARE_OUT) : join(ROOT,
 const BOXED = !!process.env.RARE_OUT;
 /** RARE_DRAFT_URLS, comma-separated, spreads the pipelines across several copies of the model (one per GPU) in turn. */
 const DRAFT_URLS = (process.env.RARE_DRAFT_URLS ?? process.env.RARE_DRAFT_URL ?? "").split(",").map((u) => u.trim()).filter(Boolean);
-const DRAFT_URL = DRAFT_URLS[0];
 let turn = 0;
 const arg = (k: string, d: number) => { const i = process.argv.indexOf(k); return i > 0 ? Number(process.argv[i + 1]) : d; };
 const budget = arg("--budget", 0), parallel = arg("--parallel", 3), restArg = arg("--rest", 0);
 const REST = join(ROOT, ".cache", "rare", "rest");
 const rest = () => { const n = existsSync(REST) ? Number(readFileSync(REST, "utf8").trim()) : NaN; return Number.isFinite(n) && n >= 0 ? n : restArg; };
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
-/** Waits until the drafting model answers, so a dropped tunnel costs time, not diseases. */
-async function drafterUp() {
-  if (!DRAFT_URL) return;
+const PAUSE = join(ROOT, ".cache", "rare", "pause");
+/**
+ * Waits until at least one copy of the drafting model answers, and returns the copies that do, so a dropped tunnel or
+ * a model taken off its GPU costs time, not diseases (owner, 22 December 2026: "if i did other work that fully took up
+ * the machine would removing the model be a problem for continuing the work?"). Checked before each disease, so a copy
+ * that comes back is used again. While .cache/rare/pause exists nothing new starts.
+ */
+async function drafterUp(): Promise<string[]> {
+  if (!DRAFT_URLS.length) return [];
   for (let i = 0; ; i++) {
-    try { if ((await fetch(`${DRAFT_URL}/models`, { signal: AbortSignal.timeout(15000) })).ok) return; } catch { /* down */ }
-    if (i % 10 === 0) console.log(`waiting for the drafting model at ${DRAFT_URL}`);
+    const paused = existsSync(PAUSE);
+    const up = paused ? [] : (await Promise.all(DRAFT_URLS.map(async (u) => {
+      try { return (await fetch(`${u}/models`, { signal: AbortSignal.timeout(15000) })).ok ? u : ""; } catch { return ""; }
+    }))).filter(Boolean);
+    if (up.length) return up;
+    if (i % 10 === 0) console.log(paused ? "paused: .cache/rare/pause exists" : `waiting for the drafting model at ${DRAFT_URLS.join(", ")}`);
     await sleep(60000);
   }
 }
+/** The model could not be reached at all (curl 7, 52, 56), as against an answer that was wrong: never the disease's fault. */
+const MODEL_GONE = /local model: curl: \((7|52|56)\)|Failed to connect|Connection refused|Empty reply from server|Recv failure/;
 /** Europe PMC answered 503 for an hour and the diseases next in line were marked failed (19 December 2026): wait for it. */
 let sourceDown = false;
 async function sourceUp() {
@@ -92,9 +103,9 @@ function writeIndex() {
 
 const revising = (d: { orpha: string }) => state[d.orpha]?.status === "revise";
 
-function run(d: { orpha: string; name: string }): Promise<void> {
+function run(d: { orpha: string; name: string }, up: string[]): Promise<void> {
   return new Promise<void>((done) => {
-    const url = DRAFT_URLS.length ? DRAFT_URLS[turn++ % DRAFT_URLS.length] : undefined;
+    const url = up.length ? up[turn++ % up.length] : undefined;
     const child = spawn("npx", ["tsx", "scripts/rare/pipeline.ts", d.orpha, ...(revising(d) ? ["--revise"] : [])], { cwd: ROOT, env: url ? { ...process.env, RARE_DRAFT_URL: url } : process.env });
     let out = "";
     child.stdout.on("data", (b) => { out += b; });
@@ -105,7 +116,8 @@ function run(d: { orpha: string; name: string }): Promise<void> {
       // The draft never reached the box, or a public source timed out (Achondroplasia, 19 December 2026): what was spent
       // still counts, and the disease is tried again (six times at most).
       if (code !== 0 && /source unreachable: www\.ebi\.ac\.uk/.test(out)) sourceDown = true;
-      if (code !== 0 && /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 6) {
+      // A model that was not there at all is waited for (drafterUp) and does not count as a try.
+      if (code !== 0 && (MODEL_GONE.test(out) || /local model:|source unreachable|aborted due to timeout|fetch failed|ECONNRESET/.test(out) && (tries[d.orpha] = (tries[d.orpha] ?? 0) + 1) < 6)) {
         retried += cost;
         console.log(`again later ${d.name} (ORPHA:${d.orpha}) $${cost.toFixed(2)}: ${out.trim().split("\n").slice(-2).join(" ").slice(0, 200)}`);
         retry.push(d);
@@ -139,12 +151,12 @@ async function main() {
     const again = retry.shift(), d = again ?? queue[i];
     if (again) i--;
     if (!d) { if (running.size) await Promise.race(running); continue; }
-    await drafterUp();
+    const up = await drafterUp();
     // A revision needs no source fetched, so it need not wait.
     if (!revising(d)) await sourceUp();
     // Every page in flight could cost as much as the dearest so far.
     if (total() + margin() * (running.size + 1) > budget) { console.log(`stopping: $${total().toFixed(2)} spent of $${budget}`); break; }
-    const p = run(d).finally(() => running.delete(p));
+    const p = run(d, up).finally(() => running.delete(p));
     running.add(p);
   }
   await Promise.all(running);

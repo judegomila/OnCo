@@ -8,6 +8,9 @@ Regenerated from the commit log each time the site ships (`scripts/changelog-syn
 
 ### 22 December 2026
 - Rare disease pages: 664 more from the open model, each treatment list read, 21 held back
+- Rare disease pages: 172 more from the open model, each treatment list read, 5 held back
+- Rare batch: wait for a missing model instead of failing diseases, and a pause file
+- chore: list new AI models for the record-writing run (#599)
 - chore: draft change proposals that need review (#598)
 
 ### 21 December 2026

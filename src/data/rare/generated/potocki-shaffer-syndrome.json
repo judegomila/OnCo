@@ -1,0 +1,388 @@
+{
+  "orpha": "52022",
+  "slug": "potocki-shaffer-syndrome",
+  "name": "Potocki-Shaffer syndrome",
+  "synonyms": [
+    "11p11.2 deletion",
+    "Proximal 11p deletion syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:52022",
+      "url": "https://www.orpha.net/en/disease/detail/52022",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Swarr 2010: Potocki-Shaffer syndrome: comprehensive clinical assessment, review of the literature, and proposals for medical management",
+      "url": "https://doi.org/10.1002/ajmg.a.33245",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Trajkova 2020: New Insights into Potocki-Shaffer Syndrome: Report of Two Novel Cases and Literature Review",
+      "url": "https://doi.org/10.3390/brainsci10110788",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Potocki-Shaffer syndrome is a rare genetic condition caused by a missing piece of chromosome 11. It affects the skull, bones, and development, often causing open spots on the top of the head, extra bone growths, and learning difficulties.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Potocki-Shaffer syndrome is a rare contiguous gene deletion syndrome due to haploinsufficiency of the 11p11.2p12 region and is characterized by craniofacial abnormalities, developmental delay, intellectual disability, multiple exostoses, and biparietal foramina."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Potocki-Shaffer syndrome is a rare genetic disorder caused by a deletion on the short arm of chromosome 11. This deletion removes one copy of several genes, including ALX4, EXT2, and PHF21A, which are critical for normal development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Potocki-Shaffer syndrome (PSS) is a rare non-recurrent contiguous gene deletion syndrome involving chromosome 11p11.2. Current literature implies a minimal region with haploinsufficiency of three genes, ALX4 (parietal foramina), EXT2 (multiple exostoses), and PHF21A (craniofacial anomalies, and intellectual disability)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a specific set of physical features, most notably open spots on the top of the head called biparietal foramina and multiple extra bone growths known as exostoses. Facial features can include a broad forehead, downturned mouth, and a prominent nasal bridge.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our data highlight the characteristic facial features, biparietal foramina, moderate-to-severe developmental delay and intellectual disability, myopia and strabismus, and multiple exostoses seen with this disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "Among 28 patients with dysmorphic features, brachycephaly was commonly reported in 17 patients (61%), followed by broad forehead and epicanthus present in 12 (43%), followed by downturned mouth, prominent nasal bridge, high forehead, sparse lateral eyebrows, and short philtrum."
+        }
+      ]
+    },
+    {
+      "text": "Care is managed by a team of specialists who address the specific needs of each person, such as eye care, hearing tests, and monitoring for bone growths.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this study, six patients with the Potocki-Shaffer syndrome were identified and evaluated using a multidisciplinary protocol that included assessments by a geneticist, ophthalmologist, otolaryngologist, orthopedist, nephrologist, audiologist, and neuropsychologist."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Open spots on the skull",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Parietal foramina: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Extra bone growths",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exostoses: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Developmental delay",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A piece of chromosome 11 is missing before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Potocki-Shaffer syndrome is a rare contiguous gene deletion syndrome due to haploinsufficiency of the 11p11.2p12 region"
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "This missing piece means the body has only one working copy of genes like ALX4, EXT2, and PHF21A.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current literature implies a minimal region with haploinsufficiency of three genes, ALX4 (parietal foramina), EXT2 (multiple exostoses), and PHF21A (craniofacial anomalies, and intellectual disability)."
+        }
+      ]
+    },
+    {
+      "text": "Without enough of these genes, the skull, bones, and brain do not develop in the usual way.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The histone methyl reader protein (BHC80) encoded by PHF21A is best known for its role in regulation of a huge number of neuronal genes during embryogenesis, and it is particularly important in the development of nerve cells and bone structures of the face."
+        },
+        {
+          "src": "S3",
+          "quote": "Current literature implies a minimal region with haploinsufficiency of three genes, ALX4 (parietal foramina), EXT2 (multiple exostoses), and PHF21A (craniofacial anomalies, and intellectual disability)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the physical signs, such as open spots on the head and extra bone growths, as well as delays in learning and movement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "is characterized by craniofacial abnormalities, developmental delay, intellectual disability, multiple exostoses, and biparietal foramina."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby may have a small head, low muscle tone, or a thin part of the brain called the corpus callosum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At birth, neonatal hypotonia was noticed and a cerebral CT-scan revealed a thin corpus callosum."
+        },
+        {
+          "src": "S3",
+          "quote": "Microcephaly 8 29 8 0 0"
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "In the first year, some babies may have subtle seizures called infantile spasms, which can be hard to spot.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We noted that West syndrome was also diagnosed in patient 1 (Decipher code 415213), at the initial stage of disease (10 months of age), suggesting this feature is present in early phases of PSS."
+        },
+        {
+          "src": "S3",
+          "quote": "The infantile spasms of WS are subtle and short, they disappear by the age of 2 years and are often overlooked if not recognized by trained and experienced eyes."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull may have open spots on the top, known as biparietal foramina, and the bones may have extra growths called exostoses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "is characterized by craniofacial abnormalities, developmental delay, intellectual disability, multiple exostoses, and biparietal foramina."
+        }
+      ],
+      "part": "Bones and skull",
+      "name": "Bones and skull"
+    },
+    {
+      "text": "The face often has a broad forehead, a prominent nasal bridge, and downturned corners of the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "She has a high and broad forehead, sparse lateral eyebrows, long nose with prominent nasal bridge, short and smooth philtrum, thin lips, prominent chin with horizontal crease, quite large mouth, and a short neck."
+        },
+        {
+          "src": "S3",
+          "quote": "Among 28 patients with dysmorphic features, brachycephaly was commonly reported in 17 patients (61%), followed by broad forehead and epicanthus present in 12 (43%), followed by downturned mouth, prominent nasal bridge, high forehead, sparse lateral eyebrows, and short philtrum."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The eyes may have crossed eyes, called strabismus, or rapid eye movements called nystagmus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The brain may have a thin or absent part called the corpus callosum, and some people develop seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Various brain anomalies were seen on MRIs such as thin (n = 5), absent (n = 2), or hypoplastic corpus callosum (n = 1)."
+        },
+        {
+          "src": "S3",
+          "quote": "We found epilepsy in 14 cases, clinically very heterogeneous by etiology and definition."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Boys may have a smaller penis or undescended testicles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genitourinary anomalies such as micropenis (9/28) and cryptorchidism (8/28) were frequent findings in males."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by looking at the person's physical features and then confirming it with a genetic test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Using array comparative genomic hybridization, we further characterized the deletion in five of these patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Our data highlight the characteristic facial features, biparietal foramina, moderate-to-severe developmental delay and intellectual disability, myopia and strabismus, and multiple exostoses seen with this disorder."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test called array comparative genomic hybridization can show that a piece of chromosome 11 is missing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We performed array-CGH with a 60 K whole-genome oligonucleotide microarray following the manufacturer’s protocol."
+        },
+        {
+          "src": "S3",
+          "quote": "Potocki-Shaffer syndrome (PSS) is a rare non-recurrent contiguous gene deletion syndrome involving chromosome 11p11.2."
+        }
+      ]
+    },
+    {
+      "text": "Sometimes the diagnosis is delayed because the features can be subtle, especially in the early months of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Given their subtle presentation these may be overlooked and if left untreated could lead to a severe type or deterioration in the developmental plateau."
+        },
+        {
+          "src": "S3",
+          "quote": "We noted that West syndrome was also diagnosed in patient 1 (Decipher code 415213), at the initial stage of disease (10 months of age), suggesting this feature is present in early phases of PSS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In rare cases, the missing part of chromosome 11 can be larger and reach towards the centromere. This can overlap with WAGR syndrome. WAGR is a name for a group of features: Wilms’ tumor, aniridia, genitourinary anomalies or gonadoblastoma, and mental retardation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In rare cases, the deletion extends centromerically causing overlap with the WAGR syndrome (Wilms’ tumor, aniridia, genitourinary anomalies/gonadoblastoma and mental retardation)."
+        },
+        {
+          "src": "S3",
+          "quote": "Potocki-Shaffer syndrome (PSS) is a rare non-recurrent contiguous gene deletion syndrome involving chromosome 11p11.2."
+        }
+      ],
+      "name": "WAGR syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines can be used to control seizures if they occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epilepsy started at the age of 8 years, and it was initially treated with lamotrigine."
+        },
+        {
+          "src": "S3",
+          "quote": "On the last visit (patient is now in her twenties) the epilepsy was under control with a cocktail of anti-epileptic drugs."
+        }
+      ],
+      "name": "Anti-epileptic drugs",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be caused by a new genetic change, meaning it is not inherited from a parent. In some cases, it can be passed down in a family.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We detected a de novo 323–472 kb microdeletion, partially overlapping the PSS critical region"
+        },
+        {
+          "src": "S3",
+          "quote": "Interstitial Deletion 11(P11.12p11.2) and Analphoid Marker Formation Results in Inherited Potocki-Shaffer Syndrome."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact size of the deletion on chromosome 11?",
+        "Which genes are missing, and what does that mean for my child's development?",
+        "What kind of specialist team should we see, and how often?"
+      ]
+    },
+    {
+      "when": "When managing symptoms",
+      "qs": [
+        "What are the signs of infantile spasms, and how can we watch for them at home?",
+        "What are the side effects of the seizure medicine, and how do we know if it is working?",
+        "How often should we have scans of the bones and brain?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support is available for my child at school?",
+        "How can we prepare for the changes that may happen as my child gets older?",
+        "Who can we talk to about the risks for other children in our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The role of some of the other genes in the deleted area is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rest of the PSS phenotype is still not associated with a specific gene."
+        }
+      ]
+    }
+  ]
+}

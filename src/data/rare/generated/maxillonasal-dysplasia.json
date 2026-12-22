@@ -1,0 +1,521 @@
+{
+  "orpha": "1248",
+  "slug": "maxillonasal-dysplasia",
+  "name": "Maxillonasal dysplasia",
+  "synonyms": [
+    "Binder syndrome",
+    "Maxillonasal dysostosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1248",
+      "url": "https://www.orpha.net/en/disease/detail/1248",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Barbera 2021: Secondary Rhinoplasty in Binder Syndrome: Considerations and Management of Complex Problem With Heterologous Bone Graft",
+      "url": "https://doi.org/10.1097/scs.0000000000006789",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hao 2024: Stepwise surgical management of binder syndrome with skeletal class III malocclusion in adults",
+      "url": "https://doi.org/10.1016/j.jcms.2024.03.029",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Afifi 2021: Our Strategy in Management of Maxillonasal Dysplasia in Pediatric Patients",
+      "url": "https://doi.org/10.1097/scs.0000000000007188",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kerbrat 2022: Surgical Treatment for Patients With Binder Syndrome, Clinical Features and Associated Symptoms: A Systematic Review",
+      "url": "https://doi.org/10.1097/scs.0000000000008325",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Jaillet 2005: Biliary lithiasis in early pregnancy and abnormal development of facial and distal limb bones (Binder syndrome): a possible role for vitamin K deficiency",
+      "url": "https://doi.org/10.1002/bdra.20123",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Maxillonasal dysplasia, also called Binder syndrome, is a rare condition present from birth. It affects the bones of the central face. It is characterised by undergrowth of the central face and may include the nose and upper jaw.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Maxillonasal dysplasia or Binder syndrome is an uncommon condition. It is a congenital disease characterized by undergrowth of the central face and may include elements of the nose and upper jaw."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Maxillonasal dysplasia is a rare congenital malformation of the midface. The hallmark features are a retruded mid-face and an extremely flat nose, resulting from undergrowth of the central face, including the nose and upper jaw.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Maxillonasal dysplasia or Binder syndrome is an uncommon condition. It is a congenital disease characterized by undergrowth of the central face and may include elements of the nose and upper jaw. The hallmark of the deformity is a retruded mid-face and an extremely flat nose."
+        },
+        {
+          "src": "S5",
+          "quote": "Binder syndrome is a rare congenital malformation of the midface."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with a range of other features, including cleft palate, scoliosis, and abnormalities of the teeth and fingers. The exact cause is still uncertain, though vitamin K deficiency during early pregnancy has been linked to the condition in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Cleft palate: Frequent (79-30%). Mandibular prognathia: Occasional (29-5%). Hypoplasia of the maxilla: Very frequent (99-80%). Depressed nasal ridge: Very frequent (99-80%). Microdontia: Frequent (79-30%). Striae distensae: Frequent (79-30%). Short columella: Very frequent (99-80%). Scoliosis: Frequent (79-30%). Short nose: Very frequent (99-80%). Patchy distortion of vertebrae: Frequent (79-30%). Depressed nasal bridge: Very frequent (99-80%). Abnormality of the nares: Frequent (79-30%). Vertebral clefting: Frequent (79-30%). Tooth agenesis: Frequent (79-30%). Short distal phalanx of finger: Frequent (79-30%). Aplasia/Hypoplasia of the distal phalanges of the toes: Occasional (29-5%). Open bite: Frequent (79-30%). Midface retrusion: Very frequent (99-80%). Low levels of vitamin K: Very frequent (99-80%). Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Etiology is still uncertain."
+        },
+        {
+          "src": "S6",
+          "quote": "Warfarin- or phenytoin-induced vitamin K deficiency during early pregnancy is a well-established etiology for this syndrome, which occurs nevertheless sporadically in most cases."
+        }
+      ]
+    },
+    {
+      "text": "Management is primarily surgical, but the timing and approach remain controversial. A stepwise approach involving orthodontics, orthognathic surgery, and rhinoplasty has been used in adults, while early surgical intervention is recommended for children to correct nasal deformities and alleviate psychological upset.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No optimal surgical treatment plan has been developed, even if numerous surgical options are available."
+        },
+        {
+          "src": "S3",
+          "quote": "Our study aimed to evaluate a stepwise treatment of class III malocclusion accompanied with flat nasal deformity, using orthodontics, orthognathic surgery, and rhinoplasty, as well as stability during long-term follow-up."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, we recommend that children with Binder syndrome should be managed at an early age at least for correction of their nasal deformities. Maxillary augmentation can also be done simultaneously or delayed for a second stage. During the second stage, further nasal augmentation can be accomplished. Definitive orthognathic surgeries have to be postponed to adolescence. This strategy can dramatically improve the patient aesthetic and alleviate the psychological upset without much disturbance of the facial growth."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Binder Syndrome occurs in less than 1 per 10,000 live births."
+        }
+      ],
+      "value": "Less than 1 in 10,000 live births"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive, Multigenic/multifactorial"
+    },
+    {
+      "text": "Very frequent feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the maxilla: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Hypoplasia of the maxilla (99-80%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is a congenital malformation, meaning it is present from birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is a congenital disease characterized by undergrowth of the central face and may include elements of the nose and upper jaw."
+        }
+      ]
+    },
+    {
+      "text": "The central face, including the nose and upper jaw, does not grow as expected during development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is a congenital disease characterized by undergrowth of the central face and may include elements of the nose and upper jaw."
+        }
+      ]
+    },
+    {
+      "text": "This undergrowth leads to a retruded mid-face and an extremely flat nose.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hallmark of the deformity is a retruded mid-face and an extremely flat nose."
+        }
+      ]
+    },
+    {
+      "text": "Other features, such as cleft palate, scoliosis, and tooth abnormalities, may also develop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Cleft palate: Frequent (79-30%). Mandibular prognathia: Occasional (29-5%). Hypoplasia of the maxilla: Very frequent (99-80%). Depressed nasal ridge: Very frequent (99-80%). Microdontia: Frequent (79-30%). Striae distensae: Frequent (79-30%). Short columella: Very frequent (99-80%). Scoliosis: Frequent (79-30%). Short nose: Very frequent (99-80%). Patchy distortion of vertebrae: Frequent (79-30%). Depressed nasal bridge: Very frequent (99-80%). Abnormality of the nares: Frequent (79-30%). Vertebral clefting: Frequent (79-30%). Tooth agenesis: Frequent (79-30%). Short distal phalanx of finger: Frequent (79-30%). Aplasia/Hypoplasia of the distal phalanges of the toes: Occasional (29-5%). Open bite: Frequent (79-30%). Midface retrusion: Very frequent (99-80%). Low levels of vitamin K: Very frequent (99-80%). Flat face: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth (neonatal period).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "In children, early surgical management is recommended to correct nasal deformities and alleviate psychological upset without disturbing facial growth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, we recommend that children with Binder syndrome should be managed at an early age at least for correction of their nasal deformities. Maxillary augmentation can also be done simultaneously or delayed for a second stage. During the second stage, further nasal augmentation can be accomplished. Definitive orthognathic surgeries have to be postponed to adolescence. This strategy can dramatically improve the patient aesthetic and alleviate the psychological upset without much disturbance of the facial growth."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Definitive orthognathic surgeries are typically postponed until adolescence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Definitive orthognathic surgeries have to be postponed to adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In adults, a stepwise treatment involving orthodontics, orthognathic surgery, and rhinoplasty can be used to manage class III malocclusion and flat nasal deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our study aimed to evaluate a stepwise treatment of class III malocclusion accompanied with flat nasal deformity, using orthodontics, orthognathic surgery, and rhinoplasty, as well as stability during long-term follow-up."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The midface is underdeveloped, leading to a flat facial appearance, a short nose, and a depressed nasal bridge.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the maxilla: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal ridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Midface and Nose"
+    },
+    {
+      "text": "Cleft palate, open bite, and missing or small teeth are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microdontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tooth agenesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Open bite: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and Teeth",
+      "name": "Oral and Dental"
+    },
+    {
+      "text": "Scoliosis and patchy distortion of the vertebrae can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Patchy distortion of vertebrae: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vertebral clefting: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The distal phalanges (the bones at the tips of the fingers and toes) may be short or underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short distal phalanx of finger: Frequent (79-30%). Aplasia/Hypoplasia of the distal phalanges of the toes: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hands and Feet",
+      "name": "Extremities"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is identified by its characteristic physical features, such as a flat nose and a midface that is set back.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hallmark of the deformity is a retruded mid-face and an extremely flat nose."
+        }
+      ]
+    },
+    {
+      "text": "Vitamin K deficiency during early pregnancy has been linked to the condition, so checking for this in pregnant women with certain conditions may be relevant.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This observation should prompt physicians to carefully check for vitamin K deficiency in pregnant women presenting with biliary lithiasis, in order to prevent Binder syndrome in the fetus by providing intravenous vitamin K supplementation as soon as possible."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Rhinoplasty is a common surgical option to treat nasomaxillary dysplasia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most of the studies (12/14 studies) performed rhinoplasties to treat nasomaxillary dysplasia."
+        }
+      ],
+      "name": "Rhinoplasty",
+      "use": "To treat nasomaxillary dysplasia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthognathic surgery is used to correct the position of the jaws and improve the bite.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients had accepted orthodontic and orthognathic surgery, followed by rhinoplasty with costal cartilage as the second surgical procedure."
+        }
+      ],
+      "name": "Orthognathic surgery",
+      "use": "To correct jaw position and malocclusion",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A stepwise approach involving orthodontics, orthognathic surgery, and rhinoplasty has been used in adults to manage class III malocclusion and flat nasal deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our study aimed to evaluate a stepwise treatment of class III malocclusion accompanied with flat nasal deformity, using orthodontics, orthognathic surgery, and rhinoplasty, as well as stability during long-term follow-up."
+        }
+      ],
+      "name": "Stepwise orthodontic-orthognathic surgery and rhinoplasty",
+      "use": "To manage class III malocclusion and flat nasal deformity in adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Early surgical management in children can include nasal dorsum augmentation, maxillary augmentation, and columellar reconstruction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The surgical approach was done at an early age and included 3 main components; nasal dorsum augmentation by costal cartilage graft, maxillary augmentation by rib grafts and columellar reconstruction by VY-plasty and strut grafts."
+        }
+      ],
+      "name": "Early surgical management in children",
+      "use": "To correct nasal and maxillary deformities in children",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern can be autosomal dominant, autosomal recessive, or multigenic/multifactorial.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In most cases, the condition occurs sporadically, meaning it is not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Warfarin- or phenytoin-induced vitamin K deficiency during early pregnancy is a well-established etiology for this syndrome, which occurs nevertheless sporadically in most cases."
+        }
+      ],
+      "q": "Is it usually inherited?"
+    },
+    {
+      "text": "Genetic counseling is recommended for parents to discuss the risk for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Finally, reassuring genetic counseling regarding the genetic risk for future pregnancies is to be provided to the parents."
+        }
+      ],
+      "q": "What is the risk for future pregnancies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The management strategy can improve the aesthetic appearance and alleviate psychological upset.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This strategy can dramatically improve the patient aesthetic and alleviate the psychological upset without much disturbance of the facial growth."
+        }
+      ],
+      "title": "Psychological well-being"
+    },
+    {
+      "text": "The condition can affect the face, which may impact a person's appearance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hallmark of the deformity is a retruded mid-face and an extremely flat nose."
+        }
+      ],
+      "title": "Appearance"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best surgical approach?",
+      "a": {
+        "text": "Some sources recommend early surgical management in children to correct nasal deformities and alleviate psychological upset.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Therefore, we recommend that children with Binder syndrome should be managed at an early age at least for correction of their nasal deformities. Maxillary augmentation can also be done simultaneously or delayed for a second stage. During the second stage, further nasal augmentation can be accomplished. Definitive orthognathic surgeries have to be postponed to adolescence. This strategy can dramatically improve the patient aesthetic and alleviate the psychological upset without much disturbance of the facial growth."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that the timing and surgical approaches for management are still controversial, and no optimal surgical treatment plan has been developed.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "No optimal surgical treatment plan has been developed, even if numerous surgical options are available."
+          },
+          {
+            "src": "S4",
+            "quote": "The timing and the surgical approaches for management of such deformity are still controversial."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific features of my child's condition?",
+        "Are there any tests needed to confirm the diagnosis?",
+        "Could vitamin K deficiency during pregnancy have played a role?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What surgical options are available for my child?",
+        "When is the best time to have surgery?",
+        "What are the risks and benefits of early surgery?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Is this condition inherited in our family?",
+        "What is the risk of having another child with this condition?",
+        "Should we see a genetic counselor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause (etiology) of the condition is still uncertain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Etiology is still uncertain."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

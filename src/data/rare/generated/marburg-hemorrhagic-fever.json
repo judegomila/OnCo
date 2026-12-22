@@ -1,0 +1,387 @@
+{
+  "orpha": "99826",
+  "slug": "marburg-hemorrhagic-fever",
+  "name": "Marburg hemorrhagic fever",
+  "synonyms": [
+    "Green monkey disease",
+    "MHF",
+    "Marburg virus disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99826",
+      "url": "https://www.orpha.net/en/disease/detail/99826",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bulimbe 2023: Marburg virus disease outbreak in Tanzania: current efforts and recommendations - a short communication",
+      "url": "https://doi.org/10.1097/ms9.0000000000001063",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Musafiri 2025: Emerging Strategies and Progress in the Medical Management of Marburg Virus Disease",
+      "url": "https://doi.org/10.3390/pathogens14040322",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Andrijich 1981: Marburg virus disease. The diagnosis and management of suspected cases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7029731/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Asmare 2026: Marburg Virus Disease (MVD): a rapid systematic review with narrative synthesis of epidemiology, clinical presentation, diagnostics, management, and public-health response",
+      "url": "https://doi.org/10.1186/s12879-026-13959-3",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kortepeter 2020: Marburg virus disease: A summary for clinicians",
+      "url": "https://doi.org/10.1016/j.ijid.2020.07.042",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Cuomo-Dannenburg 2024: Marburg virus disease outbreaks, mathematical models, and disease parameters: a systematic review",
+      "url": "https://doi.org/10.1016/s1473-3099(23)00515-7",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Marburg virus disease is a rare, severe viral infection that causes high fever and bleeding. It is caused by the Marburg virus, which is found in fruit bats and spreads to people through direct contact with infected body fluids.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "MVD is a filoviral infection with an estimated incubation of 3-21 days and causes severe hemorrhagic fever in humans. Fruit bats are significant reservoir host leading to animal-to-human transmission and human-to-human transmission by direct contact of body fluids from an infected person."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosing Marburg virus disease is hard early on. Symptoms are vague and look like malaria, typhoid fever, or other viral bleeding fevers. Doctors need lab tests to confirm it. The best test is a type of genetic test called Nucleic Acid Amplification Testing. Specifically, they use Reverse Transcriptase Polymerase Chain Reaction. This finds the virus early. Two other tests, called Antigen-capture ELISA and IgM-capture ELISA, can also confirm the disease within days of symptoms starting. A test called IgG-capture ELISA is used later. It checks for recovery or past infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosing MVD based purely on clinical presentation is challenging due to the non-specific nature of early symptoms, which mimic numerous other endemic infectious diseases. These differential diagnoses include malaria, typhoid fever, shigellosis, meningitis, and other viral hemorrhagic fevers."
+        },
+        {
+          "src": "S5",
+          "quote": "The preferred method for confirmation, which can detect the virus early in the disease course and distinguish between different virus variants, is Nucleic Acid Amplification Testing (NAAT), specifically Reverse Transcriptase Polymerase Chain Reaction (RT-PCR) assay."
+        },
+        {
+          "src": "S5",
+          "quote": "Alternative diagnostic methods include: Antigen-capture ELISA and IgM-capture ELISA : These can also be used to confirm diagnosis within a few days of symptom onset. IgG-capture ELISA : This method is employed later in the disease course or to confirm recovery and past infection."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The incubation period for MVD ranges from 2 to 21 days following infection."
+        }
+      ],
+      "value": "2-21 days"
+    },
+    {
+      "text": "Reservoir host",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Animal hosts: Presumed to be the Egyptian fruit bat ( Rousettus aegyptiacus ), based on epidemiologic linkage to outbreaks in caves or among miners in sub-Saharan Africa."
+        }
+      ],
+      "value": "Presumed to be the Egyptian fruit bat"
+    },
+    {
+      "text": "Licensed treatments",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No licensed vaccine or antiviral existed as of November 2025, but several candidates and monoclonal antibody therapies are in development and clinical testing."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe bleeding, such as vomiting or coughing up blood, or black, tarry stools, indicates internal bleeding and is a sign of severe, late-stage disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The hallmark of severe, late-stage MVD is hemorrhagic diathesis, or coagulopathy. This manifest as signs of severe blood loss, ranging from frequent nosebleeds or bleeding gums to spitting, vomiting, or coughing up blood (which may resemble coffee grounds). Internal bleeding is indicated by black, tarry stool, extensive bruising, and joint swelling."
+        }
+      ],
+      "sign": "Vomiting or coughing up blood, or black, tarry stools"
+    },
+    {
+      "text": "Confusion, severe headaches, or vision loss may signify a brain bleed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neurological symptoms such as confusion, severe headaches, or vision loss may signify a brain bleed."
+        }
+      ],
+      "sign": "Confusion, severe headaches, or vision loss"
+    },
+    {
+      "text": "Profound hypotension and shock are signs of the early organ phase of the disease, which also includes liver failure and multi-organ failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Phase 2: Early Organ Phase (Days 5–13) : Disease progression accelerates dramatically in this phase. The symptoms become progressively more severe, advancing to liver failure, multi-organ failure, profound hypotension, and shock."
+        }
+      ],
+      "sign": "Profound hypotension and shock"
+    }
+  ],
+  "how": [
+    {
+      "text": "The Marburg virus enters a person's body through mucous membranes, broken skin, or a needle-stick injury.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Following exposure of mucosa or abraded skin, or through a needle-stick or other penetrating injury, the virus gains entry to the blood or lymphatic system and infects monocytes, macrophages and dendritic cells."
+        }
+      ]
+    },
+    {
+      "text": "The virus then replicates in immune cells and spreads to other organs, including the liver and blood vessels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Early replication occurs in these cells, which are likely responsible for further dissemination to hepatocytes, endothelial cells, fibroblasts, and epithelial cells."
+        }
+      ]
+    },
+    {
+      "text": "This uncontrolled viral replication triggers a massive immune response, known as a 'cytokine storm', which damages organs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The uncontrolled viral replication, a consequence of dysregulation of the innate and adaptive immune responses, also leads to cytokine storm and impaired humoral response, ultimately resulting in multiorgan failure and death."
+        }
+      ]
+    },
+    {
+      "text": "Immune dysfunction leads to increased permeability of blood vessels, tissue damage, and a failure of the blood clotting system.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Through different pathways, immune dysfunction results in: (1) increased vascular permeability, influenced by TNF-alpha, NO and other vasoactive compounds; (2) tissue damage, mediated through MCP-1 and IL-8; and (3) disseminated intravascular coagulation influenced by abundant tissue factor expressed by macrophages."
+        }
+      ]
+    },
+    {
+      "text": "In the early organ phase, which is days 5 to 13, the disease gets much worse quickly. The symptoms become more and more severe. They can lead to liver failure, failure of multiple organs, very low blood pressure, and shock.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Phase 2: Early Organ Phase (Days 5–13) : Disease progression accelerates dramatically in this phase. The symptoms become progressively more severe, advancing to liver failure, multi-organ failure, profound hypotension, and shock."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can affect people of all ages. In the Rwanda outbreak, the most affected age group was 30-39 years, followed by 20-29 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "The demographic breakdown reveals that the majority of cases involve males (68.18%) compared to females (31.82%), with the most impacted age group being 30–39 years (30 cases), followed by 20–29 years (20 cases), 40–49 years (11 cases), and 50–59 years (3 cases), and the least affected group being individuals under 20 years (2 cases)."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus affects multiple organ systems. The liver is often damaged, leading to liver failure. The kidneys may also be impaired, sometimes requiring dialysis. The blood system is severely affected, with a failure of the clotting mechanism leading to widespread bleeding. The brain can be affected, causing confusion, seizures, and delirium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Phase 2: Early Organ Phase (Days 5–13) : Disease progression accelerates dramatically in this phase. The symptoms become progressively more severe, advancing to liver failure, multi-organ failure, profound hypotension, and shock. Severe cases exhibit neurological symptoms, including agitation, confusion, seizures, and delirium."
+        },
+        {
+          "src": "S6",
+          "quote": "Renal function may be initially normal, although renal function is often impaired and dialysis may be required by the end of the first week of illness."
+        },
+        {
+          "src": "S6",
+          "quote": "As illness progresses, elevations in prothrombin time and partial thromboplastin time, as well as clinical bleeding, may occur."
+        }
+      ],
+      "part": "Multiple organs (liver, kidneys, blood, brain)",
+      "name": "Multi-organ involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect the disease based on symptoms and history. They check for recent travel to outbreak areas or contact with sick people. Lab tests confirm the diagnosis. The best test is a genetic test called Nucleic Acid Amplification Testing. Specifically, they use Reverse Transcriptase Polymerase Chain Reaction. Two other tests, Antigen-capture ELISA and IgM-capture ELISA, can confirm the disease within days of symptoms. A test called IgG-capture ELISA is used later. It checks for recovery or past infection. Doctors can also grow the virus in a lab. This requires a high-security laboratory.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical suspicion must be elevated and guided by a thorough epidemiological assessment, focusing on known risk factors such as contact with confirmed cases, recent travel to outbreak zones, or prolonged exposure to potential zoonotic habitats like mines or caves."
+        },
+        {
+          "src": "S5",
+          "quote": "The preferred method for confirmation, which can detect the virus early in the disease course and distinguish between different virus variants, is Nucleic Acid Amplification Testing (NAAT), specifically Reverse Transcriptase Polymerase Chain Reaction (RT-PCR) assay."
+        },
+        {
+          "src": "S5",
+          "quote": "Alternative diagnostic methods include: Antigen-capture ELISA and IgM-capture ELISA : These can also be used to confirm diagnosis within a few days of symptom onset. IgG-capture ELISA : This method is employed later in the disease course or to confirm recovery and past infection. Virus isolation : This technique is performed by cell culture, requiring maximum containment laboratories due to the high biosafety risk."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Marburg virus disease can be hard to tell apart from malaria, typhoid fever, shigellosis, meningitis, and other viral haemorrhagic fevers. This is because the early symptoms are not specific. It is difficult to make a diagnosis based on symptoms alone. Laboratory tests are needed to confirm the diagnosis. Coagulation studies can help confirm a viral haemorrhagic fever. Electron microscopy and serology are needed to identify the specific virus. This is because Lassa and Ebola viruses can cause similar symptoms, and Ebola virus looks the same as Marburg virus under a microscope.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosing MVD based purely on clinical presentation is challenging due to the non-specific nature of early symptoms, which mimic numerous other endemic infectious diseases. These differential diagnoses include malaria, typhoid fever, shigellosis, meningitis, and other viral hemorrhagic fevers."
+        },
+        {
+          "src": "S4",
+          "quote": "Viral haemorrhagic fever is diagnosed clinically and confirmed by coagulation studies. Electron microscopy and serology are necessary for the identification of the virus, as Lassa and Ebola viruses (among other organisms) give similar symptoms, and Ebola virus is morphologically indistinguishable from Marburg virus."
+        }
+      ],
+      "name": "Malaria, typhoid fever, shigellosis, meningitis, other viral haemorrhagic fevers"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There are no approved vaccines or specific antiviral treatments for Marburg virus disease. The standard care is early and intensive supportive management. This means giving a lot of fluids, both through a drip into a vein and by mouth, and treating the symptoms. This approach has been shown to clearly improve survival rates.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MVD is characterized by the absence of currently approved vaccines or specific antiviral treatments. Therefore, the current standard of care is early and intensive supportive management. This regimen is critical, as early supportive care, including aggressive rehydration (intravenous fluids and oral solutions) and symptomatic treatment, demonstrably improves survival rates."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Standard of care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "MBP091 is a newly made monoclonal antibody. It comes from a person who survived Marburg virus disease, specifically from the MR191-N clone. It is an IgG1 lambda type antibody. Mapp Biopharmaceutical Company developed and tested it. It is made to attach to the glycoprotein of the Marburg virus. It stops the virus by taking up a key spot where the virus binds to cells. It has worked well in animal tests, including in guinea pigs and rhesus macaques. It is now being tested in people in Rwanda.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MBP091 is a newly developed monoclonal antibody derived from a survivor of MVD, specifically from the MR191-N clone. This antibody belongs to the IgG1 lambda subclass and has been developed and tested by Mapp Biopharmaceutical Company. MBP091 is designed to bind to the GP of MARV, neutralizing the virus by occupying a conserved receptor-binding site. Its effectiveness has been demonstrated in various animal models, including guinea pigs and rhesus macaques, where it has shown promising results against MARV infections. Currently, MBP091 is undergoing clinical trials in Rwanda, reflecting its potential as a therapeutic option for combating MVD."
+        }
+      ],
+      "name": "MBP091",
+      "use": "Experimental treatment",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Galidesivir is a nucleoside analog that targets the RNA-dependent RNA polymerase of RNA viruses. It has shown significant antiviral activity against Marburg virus. A phase 1 safety study in humans was concluded in 2016, but results have not been published.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BCX4430, also known as galidesivir, is a promising nucleoside analog that specifically targets the RNA-dependent RNA polymerase (RdRp) of RNA viruses. It has shown significant antiviral activity against MARV"
+        },
+        {
+          "src": "S6",
+          "quote": "A phase 1 safety study was concluded in 2016, but results have not been published."
+        }
+      ],
+      "name": "Galidesivir",
+      "use": "Experimental treatment",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Several vaccines are being developed. These include adenovirus-vectored vaccines, DNA vaccines, and a recombinant vesicular stomatitis virus vaccine. They are not yet approved for human use. Clinical trials are ongoing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, substantial progress is being made in vaccine development, with promising candidates including adenovirus-vectored vaccines, DNA vaccines, and the recombinant vesicular stomatitis virus (rVSV) vaccine."
+        },
+        {
+          "src": "S5",
+          "quote": "No MVD vaccines are currently approved by regulatory agencies. However, several candidates are actively progressing through the clinical pipeline."
+        }
+      ],
+      "name": "Vaccines (rVSV, cAd3, DNA)",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Survivors of Marburg virus disease often have a long recovery. They may suffer from many after-effects. These include muscle pain, extreme tiredness, heavy sweating, peeling skin, memory loss, shrinking of the testicles, low sex drive, and hair loss. Doctors found live virus in semen and eye fluid up to 3 months after illness. The virus also stayed in the testicles of surviving nonhuman primates. One survivor passed the virus to his wife through sex more than 2 months after his illness. Male survivors should use safe sex practices. They should do this for 1 year from when symptoms started. Or, they should wait until two tests on their semen are negative.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Survivors have experienced prolonged convalescence and numerous sequelae, including myalgia, exhaustion, hyperhidrosis, skin desquamation, amnesia, testicular atrophy, decreased libido, and hair loss. Live virus has been recovered from samples of semen and aqueous humor for up to 3 months after illness, and Marburg virus has also been found to persist in the testes of nonhuman primates that have survived. One survivor transmitted infection to his wife through sexual intercourse >2 months after illness."
+        },
+        {
+          "src": "S2",
+          "quote": "Safe sex practice to male survivors of MVD for a duration of 1-year from clinical manifestation or required to receive two MVD tests performed on their semen, with the results of both tests having to be negative."
+        }
+      ],
+      "title": "Life after MVD"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm or rule out Marburg virus disease?",
+        "How long does it take to get the results of these tests?",
+        "What should we do while we are waiting for the results?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the plan for supportive care, such as fluids and monitoring?",
+        "Are there any experimental treatments available, and what are the risks and benefits?",
+        "How will you monitor for complications like organ failure or severe bleeding?"
+      ]
+    },
+    {
+      "when": "Prevention and Family",
+      "qs": [
+        "What precautions should we take to prevent the spread of the virus to other family members?",
+        "How long should we be monitored for symptoms after being in contact with a sick person?",
+        "What are the safe sex recommendations for survivors, and for how long?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact route and specific body fluid involved in the initial transmission from bats to humans is unknown. It is also unclear whether asymptomatic transmission can occur, although analysis of historical outbreaks and seroprevalence estimates suggests the possibility.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Transmission: Initial transmission to humans likely occurs from bats or another intermediate host (e.g. NHP, bush meat), but route and specific body fluid involved (saliva from bat, guano, urine) is unknown."
+        },
+        {
+          "src": "S9",
+          "quote": "Analysis of historical outbreaks and seroprevalence estimates suggests the possibility of undetected Marburg virus disease outbreaks, asymptomatic transmission, or cross-reactivity with other pathogens, or a combination of these."
+        }
+      ]
+    }
+  ]
+}

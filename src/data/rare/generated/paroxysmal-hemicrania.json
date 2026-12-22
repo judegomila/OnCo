@@ -1,0 +1,801 @@
+{
+  "orpha": "157835",
+  "slug": "paroxysmal-hemicrania",
+  "name": "Paroxysmal hemicrania",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:157835",
+      "url": "https://www.orpha.net/en/disease/detail/157835",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Ertem 2019: Are repetitive pericranial nerve blocks effective in the management of chronic paroxysmal hemicrania?: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000016484",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baraldi 2017: Therapeutical approaches to paroxysmal hemicrania, hemicrania continua and short lasting unilateral neuralgiform headache attacks: a critical appraisal",
+      "url": "https://doi.org/10.1186/s10194-017-0777-3",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Henningsen 2024: Epidemiology and clinical features of paroxysmal hemicrania: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/head.14658",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Osman 2018: Paroxysmal Hemicrania",
+      "url": "https://doi.org/10.4103/aian.aian_317_17",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bahra 2023: Paroxysmal hemicrania and hemicrania continua: Review on pathophysiology, clinical features and treatment",
+      "url": "https://doi.org/10.1177/03331024231214239",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Bemanalizadeh 2022: Paroxysmal hemicrania in children and adolescents: A systematic review",
+      "url": "https://doi.org/10.1111/head.14354",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Paliwal 2021: Paroxysmal Hemicrania: An Update",
+      "url": "https://doi.org/10.4103/0028-3886.315982",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Matharu 2006: Posterior hypothalamic activation in paroxysmal hemicrania",
+      "url": "https://doi.org/10.1002/ana.20763",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Sjaastad 1995: A piroxicam derivative partly effective in chronic paroxysmal hemicrania and hemicrania continua",
+      "url": "https://doi.org/10.1111/j.1526-4610.1995.hed3509549.x",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Hagen 2024: One-year prevalence of cluster headache, hemicrania continua, paroxysmal hemicrania and SUNCT in Norway: a population-based nationwide registry study",
+      "url": "https://doi.org/10.1186/s10194-024-01738-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Paroxysmal hemicrania is a rare trigeminal autonomic cephalalgia causing one-sided attacks with eye and nose symptoms. It is recognised by a complete response to indomethacin.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Paroxysmal hemicrania (PH) is a chronic headache disorder characterized by unilateral pain attacks accompanied by cranial autonomic symptoms and responds to indomethacin completely."
+      },
+      {
+        "src": "S5",
+        "quote": "Paroxysmal hemicrania is a rare trigeminal autonomic cephalalgia with characteristic attacks of headache, associated cranial autonomic symptoms and signs, and an absolute response to indomethacin."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Paroxysmal hemicrania is a trigeminal autonomic cephalalgia. Attacks are severe, strictly unilateral, and last 2 to 30 minutes, with ipsilateral cranial autonomic features such as tearing, red eye, nasal congestion, and eyelid droop. The hallmark is an absolute response to indomethacin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to the International Classification for Headache Disorders (ICHD-3), the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        },
+        {
+          "src": "S10",
+          "quote": "Paroxysmal hemicrania (PH) is a severe, strictly unilateral headache that lasts 2 to 30 minutes, occurs more than five times daily, is associated with trigeminal autonomic symptoms, and is exquisitely responsive to indomethacin."
+        },
+        {
+          "src": "S5",
+          "quote": "Paroxysmal hemicrania is a rare trigeminal autonomic cephalalgia with characteristic attacks of headache, associated cranial autonomic symptoms and signs, and an absolute response to indomethacin."
+        }
+      ]
+    },
+    {
+      "text": "It is rare. A Norwegian registry found a 1-year prevalence of 1.4 per 100,000 adults. A systematic review found no cases in a population sample of 1,838 people, and estimated a relative frequency of 0.3% among adults seen in tertiary headache clinics.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Among 4,316,747 individuals aged ≥ 18 years, the 1-year prevalence per 100,000 was 14.6 (95% CI 13.5-15.8) for cluster headache, 2.2 (95% CI 1.8-2.7) for hemicrania continua, 1.4 (95% CI 1.0-1.8) for paroxysmal hemicrania, and 1.2 (95% CI 0.8-1.4) for short-lasting unilateral neuralgiform headache attacks."
+        },
+        {
+          "src": "S5",
+          "quote": "The relative frequency of paroxysmal hemicrania was estimated to be 0.3% (95% CI, 0.2%-0.5%) among adult patients evaluated for headache in tertiary care with considerable heterogeneity (I 2 = 76.4%). No cases with paroxysmal hemicrania were identified among 1,838 participants in a population-based sample."
+        }
+      ]
+    },
+    {
+      "text": "The mean age of onset is usually in the fourth or fifth decade, but childhood onset and onset as late as 81 years have been documented. A systematic review of 35 children and adolescents found a mean age of onset of 6.5 years and a mean age of diagnosis of 8.2 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of onset is usually between the fourth and fifth decade although cases with childhood onset and as old as 81 years have been documented."
+        },
+        {
+          "src": "S8",
+          "quote": "Overall, the studies represented 35 children or adolescents with PH."
+        },
+        {
+          "src": "S8",
+          "quote": "The mean age of onset among reported cases in children and adolescents was 6.5 years, while the mean age of diagnosis was 8.2 years."
+        }
+      ]
+    },
+    {
+      "text": "The chronic form is four times more common than the episodic form. In chronic paroxysmal hemicrania, attacks occur over a year without remission or with remissions of less than a month. In the episodic form, attacks occur at least twice a year in bouts lasting 1 week to 1 year, separated by remissions of at least 1 month.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The temporal pattern PH is classified into episodic and chronic forms with the chronic form being four times more common. In chronic PH, patients suffer from attacks over the course of a year either without remission or with a remission period of less than a month. Patients with episodic PH experience attacks at least twice a year lasting from anywhere between 1 week and 1 year with remission periods of least 1 month separating them."
+        }
+      ]
+    },
+    {
+      "text": "Functional imaging shows activation of the posterior hypothalamus during attacks and in the pain-free state off indomethacin, which is deactivated by the drug.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The study showed no significant activations during state 1 compared with state 2, but there was relative activation of the pain neuromatrix in both states 1 and 2 compared with state 3. This suggests that there is persistent activation of the pain neuromatrix during acute PH attacks and during interictal pain-free states off indomethacin that is deactivated by the administration of indomethacin."
+        },
+        {
+          "src": "S6",
+          "quote": "As in the rest of the TACs, there is signature activation of the posterior hypothalamus. This activation was shown to be present during spontaneous attacks and the interictal pain-free state but not in the treated pain-free state after Indomethacin."
+        }
+      ]
+    },
+    {
+      "text": "Indomethacin is the best treatment. Piroxicam is the best drug besides indomethacin for both acute and long-term treatment. In one case report, nerve blocks did not provide pain relief.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Indomethacin is the best treatment both for HC and PH."
+        },
+        {
+          "src": "S4",
+          "quote": "For PH the best drug besides indomethacin is piroxicam, both for acute and prolonged treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "A follow-up of 3 months showed that there was no pain relief following the injections and patient was needed to be maintained on indomethacin."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Among 4,316,747 individuals aged ≥ 18 years, the 1-year prevalence per 100,000 was 14.6 (95% CI 13.5-15.8) for cluster headache, 2.2 (95% CI 1.8-2.7) for hemicrania continua, 1.4 (95% CI 1.0-1.8) for paroxysmal hemicrania, and 1.2 (95% CI 0.8-1.4) for short-lasting unilateral neuralgiform headache attacks."
+        }
+      ],
+      "value": "1.4 per 100,000 adults (1-year prevalence, Norway)"
+    },
+    {
+      "text": "What makes it stand out",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Paroxysmal hemicrania is a rare trigeminal autonomic cephalalgia with characteristic attacks of headache, associated cranial autonomic symptoms and signs, and an absolute response to indomethacin."
+        }
+      ],
+      "value": "Complete response to indomethacin"
+    },
+    {
+      "text": "How long attacks last",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to the International Classification for Headache Disorders (ICHD-3), the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        }
+      ],
+      "value": "2 to 30 minutes"
+    },
+    {
+      "text": "How often attacks happen",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The frequency of attacks is reported between 0 and 50 a day. The mean lies between seven and 13 attacks per day."
+        }
+      ],
+      "value": "Mean 7 to 13 attacks per day"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A central brain area, the posterior hypothalamus, becomes active during attacks and in the pain-free state off indomethacin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As in the rest of the TACs, there is signature activation of the posterior hypothalamus. This activation was shown to be present during spontaneous attacks and the interictal pain-free state but not in the treated pain-free state after Indomethacin."
+        }
+      ]
+    },
+    {
+      "text": "In one study of 31 patients, the pain was mainly in the area served by the ophthalmic division of the trigeminal nerve and the C2 nerve. It was also in the maxillary-mandibular and C3 areas.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In Cittadini's study of 31 patients, the pain was reported primarily in the distribution of the ophthalmic division of the trigeminal nerve and C2, followed by the maxillary-mandibular and C3 distributions."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, autonomic nerves on the same side cause tearing, red eye, nasal congestion, and eyelid droop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to the International Classification for Headache Disorders (ICHD-3), the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        }
+      ]
+    },
+    {
+      "text": "Attacks come and go, lasting 2 to 30 minutes, and can happen many times a day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features"
+        },
+        {
+          "src": "S6",
+          "quote": "The frequency of attacks is reported between 0 and 50 a day. The mean lies between seven and 13 attacks per day."
+        }
+      ]
+    },
+    {
+      "text": "The pattern can be chronic or episodic, with the chronic form being four times more common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The temporal pattern PH is classified into episodic and chronic forms with the chronic form being four times more common."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset can occur as early as 1 year. A review of 35 children and adolescents found a mean age of onset of 6.5 years and a mean age of diagnosis of 8.2 years. Features are similar to adults, but diagnosis can be harder in younger children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Onset occurred at a broad range of 1 to 14 years old. The mean age of onset among reported cases in children and adolescents was 6.5 years, while the mean age of diagnosis was 8.2 years."
+        },
+        {
+          "src": "S8",
+          "quote": "Overall, the studies represented 35 children or adolescents with PH."
+        },
+        {
+          "src": "S8",
+          "quote": "Although pediatric-onset PH has similar features to adult-onset PH, there are some challenges with ICHD criteria for younger children that limit the ability to confidently assign a diagnosis."
+        }
+      ],
+      "age": "Childhood (1 to 14 years)",
+      "title": "Childhood"
+    },
+    {
+      "text": "The mean age of onset is usually in the fourth or fifth decade.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of onset is usually between the fourth and fifth decade although cases with childhood onset and as old as 81 years have been documented."
+        }
+      ],
+      "age": "Adulthood (fourth or fifth decade)",
+      "title": "Adulthood"
+    },
+    {
+      "text": "Onset as late as 81 years has been documented.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of onset is usually between the fourth and fifth decade although cases with childhood onset and as old as 81 years have been documented."
+        }
+      ],
+      "age": "Older age (up to 81 years)",
+      "title": "Older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pain is severe and on one side. It is usually in the area served by the ophthalmic division of the trigeminal nerve and the C2 nerve. It can be sharp, stabbing, throbbing, shooting, burning, or boring. It usually starts and stops suddenly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The character of the pain in PH is usually severe in intensity and has been described by patients as sharp, stabbing, throbbing, shooting, burning, or boring. The pain usually has an abrupt onset and cessation."
+        },
+        {
+          "src": "S6",
+          "quote": "In Cittadini's study of 31 patients, the pain was reported primarily in the distribution of the ophthalmic division of the trigeminal nerve and C2, followed by the maxillary-mandibular and C3 distributions."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "Tearing, red eye, and eyelid droop are common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the most prevalent cranial autonomic symptoms were lacrimation (77.3% [95% Cl, 62.7%-87.3%]), conjunctival injection (75.0% [95% Cl, 60.3%-85.6%]), and nasal congestion (47.7% [95% Cl, 33.6%-62.3%])."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epiphora: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conjunctival hyperemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    },
+    {
+      "text": "Nasal congestion, runny nose, and nasal discharge are common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the most prevalent cranial autonomic symptoms were lacrimation (77.3% [95% Cl, 62.7%-87.3%]), conjunctival injection (75.0% [95% Cl, 60.3%-85.6%]), and nasal congestion (47.7% [95% Cl, 33.6%-62.3%])."
+        },
+        {
+          "src": "S1",
+          "quote": "Rhinitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rhinorrhea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nose",
+      "name": "Nose"
+    },
+    {
+      "text": "Sweating and flushing can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flushing: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Functional imaging shows activation of the posterior hypothalamus and pain neuromatrix during attacks and in the pain-free state off indomethacin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The study showed no significant activations during state 1 compared with state 2, but there was relative activation of the pain neuromatrix in both states 1 and 2 compared with state 3. This suggests that there is persistent activation of the pain neuromatrix during acute PH attacks and during interictal pain-free states off indomethacin that is deactivated by the administration of indomethacin."
+        },
+        {
+          "src": "S6",
+          "quote": "As in the rest of the TACs, there is signature activation of the posterior hypothalamus. This activation was shown to be present during spontaneous attacks and the interictal pain-free state but not in the treated pain-free state after Indomethacin."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Renal function should be monitored every 6 months for people taking indomethacin long-term, because long-term use of non-steroidal anti-inflammatory drugs is associated with a risk of kidney problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Long-term use of NSAIDs is additionally associated with a risk of renal impairment which may limit their use; it is therefore advisable that patients who are maintained on indomethacin have their renal function monitored every 6 months."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal function",
+      "who": "People taking indomethacin long-term",
+      "start": "At start of indomethacin",
+      "repeat": "Every 6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on the pattern of attacks: severe, one-sided, short-lasting (2 to 30 minutes), with same-side eye and nose symptoms, and a complete response to indomethacin. The International Classification of Headache Disorders (ICHD-3) criteria require a complete response to indomethacin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to the International Classification for Headache Disorders (ICHD-3), the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        },
+        {
+          "src": "S9",
+          "quote": "Pain should completely respond to indomethacin to fulfil the diagnostic criteria of PH."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In paroxysmal hemicrania, attacks are shorter and more frequent than in cluster headache. Indomethacin does not work for cluster headache, but it does for paroxysmal hemicrania.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean attack duration in PH is shorter and the mean attack frequency greater that in patients with cluster headache."
+        },
+        {
+          "src": "S6",
+          "quote": "Indomethacin is ineffective at treating CH; however, there are anecdotal reports of patients who phenotypically have attacks with duration and frequency typical for cluster headache but who responded to indomethacin."
+        },
+        {
+          "src": "S3",
+          "quote": "the clinical features of paroxysmal hemicrania (PH) include recurrent severe and unilateral headache attacks, lasting 2 to 30 minutes with ipsilateral autonomic features such as conjunctival injection, lacrimation, nasal congestion, rhinorrhea, sweating, miosis, and/or ptosis."
+        },
+        {
+          "src": "S3",
+          "quote": "This type of trigeminal autonomic headache responds absolutely to indomethacin treatment."
+        }
+      ],
+      "name": "Cluster headache"
+    },
+    {
+      "text": "Hemicrania continua usually has less pronounced autonomic features than paroxysmal hemicrania, and the background pain in hemicrania continua is more severe than the interictal pain experienced by patients with paroxysmal hemicrania.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It may be challenging to differentiate between PH and HC particularly in patients with PH and interictal pain. A careful history, in conjunction with a headache diary, can be helpful in discriminating between the two."
+        },
+        {
+          "src": "S6",
+          "quote": "It is thought that HC usually has less pronounced autonomic features when compared to PH and that the background pain in HC is more severe than the interictal pain experienced by patients with PH."
+        }
+      ],
+      "name": "Hemicrania continua"
+    },
+    {
+      "text": "In children and adolescents, paroxysmal hemicrania may be confused with migraine because of overlapping features such as photophobia and phonophobia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Moreover, owing to concomitant migrainous features, PH may be confused with migraine in children and adolescents."
+        },
+        {
+          "src": "S7",
+          "quote": "features which may confound the diagnosis, such as lack of cranial autonomic symptoms and those which are typically associated with migraine such as nausea, photophobia, phonophobia and aura."
+        }
+      ],
+      "name": "Migraine"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Indomethacin is the first-line treatment. In a review of 168 patients, 97% had a response and 89% were completely pain-free. The goal is to use the lowest effective dose. Some people can taper off after 3 to 6 months of control, but attacks usually return within a day if the drug is stopped during an active period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Indomethacin 168 Adult: 97 ± 39 Pediatric: 35 ± 27 OS 95% IM 0.6% RECTAL 4.4% 163/168 97 [94–100] 150/168 89 [85–94] 42/78 54 [43–64] 21/78 27 [17–37]"
+        },
+        {
+          "src": "S6",
+          "quote": "The goal is always to maintain the lowest effective dose throughout. Thus, once symptom control has been achieved for 3–6 months (the actual time-frame is arbitrary) a slow taper can be trialed to achieve the lowest effective dose. Some patients may be able to withdraw completely. If the symptoms recur, the treatment can be reintroduced to manage the associated disability."
+        },
+        {
+          "src": "S6",
+          "quote": "Discontinuation or missed doses during active periods usually results in symptom recurrence within a day."
+        }
+      ],
+      "name": "Indomethacin",
+      "use": "First-line treatment for acute attacks and long-term prevention",
+      "watch": "About 54% of 78 patients in one review had side effects, and 27% had to stop or reduce the drug.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review, piroxicam was the best drug besides indomethacin for both acute and long-term treatment of paroxysmal hemicrania. In 5 patients, 60% had a response and 40% were completely pain-free. It has a similar risk of gastrointestinal side effects to indomethacin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For PH the best drug besides indomethacin is piroxicam, both for acute and prolonged treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Piroxicam 5 36 ± 9 OS 100% 3/5 60 [17–100] 2/5 40 [0–80] - -"
+        },
+        {
+          "src": "S4",
+          "quote": "Piroxicam seems to be the most effective treatment other than indomethacin, even if the possibility of having GI AEs remains and, like indomethacin, its use should be avoided for long periods of time."
+        }
+      ],
+      "name": "Piroxicam",
+      "use": "Alternative for acute attacks and long-term prevention when indomethacin is not tolerated",
+      "watch": "Gastrointestinal side effects. Use should be avoided for long periods.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 12 patients with paroxysmal hemicrania, 75% had a response and 42% were completely pain-free. It has been tried in patients who could not tolerate indomethacin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Topiramate 12 Adult: 172 ± 75 Pediatric: 48 ± 3 OS 100% 9/12 75 [50–99] 5/12 42 [14–70] 2/2 100 2/2 100"
+        },
+        {
+          "src": "S3",
+          "quote": "Topiramate, verapamil, lithium, carbamazepine, gabapentin, or transcutaneous vagus nerve stimulation may be used in treatment where indomethacin side effects are seen or contraindicated."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Alternative for long-term prevention when indomethacin is not tolerated",
+      "watch": "Side effects were reported in 2 out of 2 patients in the review, and both had to stop or reduce the drug.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 30 patients with paroxysmal hemicrania, 47% had a response and 17% were completely pain-free. In a small open trial of 10 patients, half reported a good response to high-dose verapamil.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Verapamil 30 Adult: 248 ± 87 Pediatric: 200 ± 70 OS 100% 14/30 47 [26–64] 5/30 17 [3–31] 2/3 66 1/3 33"
+        },
+        {
+          "src": "S6",
+          "quote": "In 10 patient case series, half of the patients reported a good response to high-dose Verapamil (up to 320 mg/day) in an open trial."
+        }
+      ],
+      "name": "Verapamil",
+      "use": "Alternative for long-term prevention",
+      "watch": "Side effects were reported in 2 out of 3 patients in the review, and 1 had to stop or reduce the drug.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 15 patients with paroxysmal hemicrania, 20% had a response and 0% were completely pain-free. Its usefulness seems to be low, and the lack of complete responders should discourage its use.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Carbamazepine 15 803 ± 275 OS 100% 3/15 20 [0–40] 0/15 0 - -"
+        },
+        {
+          "src": "S4",
+          "quote": "CBZ usefulness seems to be low and the null number of complete responders should discourage its use for PH management."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "Alternative for long-term prevention",
+      "watch": "Low effectiveness. No complete responders in the review.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 24 patients with paroxysmal hemicrania, only 21% had a response and 4% were completely pain-free. It is largely ineffective for paroxysmal hemicrania.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sumatriptan 24 6 SC 100% 5/24 21 [5–37] 1/24 4 [0–8] 1/1 100 1/1 100"
+        },
+        {
+          "src": "S6",
+          "quote": "Although there are occasional reports of partial acute response to sumatriptan in PH, largely sumatriptan remains ineffective."
+        }
+      ],
+      "name": "Sumatriptan",
+      "use": "Acute treatment (largely ineffective)",
+      "watch": "Low effectiveness. One patient in the review had a side effect that caused them to stop the drug.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxygen is used for acute cluster headache. In a review of 18 patients with paroxysmal hemicrania, 33% had a response and 0% were completely pain-free. It is typically ineffective for paroxysmal hemicrania.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oxygen 11 7 ± 4 a INAL 100% 6/18 33 [11–55] 0/18 0 -. -"
+        },
+        {
+          "src": "S6",
+          "quote": "Oxygen, which is effective in CH, is typically ineffective in PH."
+        }
+      ],
+      "name": "Oxygen",
+      "use": "Acute treatment (typically ineffective)",
+      "watch": "Low effectiveness.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 5 patients with paroxysmal hemicrania, 40% had a response and 0% were completely pain-free.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amitriptyline 5 32 ± 17 OS 100% 2/5 40 [0–80] 0/5 0 - -"
+        }
+      ],
+      "name": "Amitriptyline",
+      "use": "Alternative for long-term prevention",
+      "watch": "Low effectiveness. No complete responders in the review.",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation of the posterior hypothalamus has been used for cases that do not respond to other treatments. Only one patient with paroxysmal hemicrania is recorded in medical literature. This person had a complete resolution of symptoms after the procedure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is a single case in the literature of a patient with PH who experienced a completed resolution in symptoms following deep brain stimulation of the ipsilateral posterior hypothalamus."
+        },
+        {
+          "src": "S9",
+          "quote": "Hypothalamic deep brain stimulation has been used in treatment-refractory cases."
+        }
+      ],
+      "name": "Deep brain stimulation of the posterior hypothalamus",
+      "use": "For treatment-refractory cases",
+      "watch": "Only one case reported.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Paroxysmal hemicrania has been seen in one family. Genetic research is limited because the groups studied are small. In a prospective study of 31 patients, 58% had a family history of migraine, a headache not otherwise specified, or both.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "PH has been reported in one family. Genetic studies on PH are hampered by small sample size."
+        },
+        {
+          "src": "S6",
+          "quote": "In Cittadini's prospective study, 51% (16/31) had a personal history of migraine and 58% of patients (18/31) had a family history of migraine or a headache not otherwise specified or both."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The US Food and Drug Administration classifies indomethacin as category C in pregnancy. This means animal studies show harm to the fetus, but there are no adequate studies in humans. It is considered advisable to taper off the drug if patients are trying to conceive. In one case report, a patient with paroxysmal hemicrania stopped indomethacin while trying to conceive. She had persistent headaches in the first trimester but was headache-free in the second and third trimesters.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Indomethacin is labeled as category C in pregnancy by the US Food and Drug Administration (FDA), and there are animal studies which show an adverse effect on the fetus and there are no adequate and well-controlled studies in humans."
+        },
+        {
+          "src": "S6",
+          "quote": "It is considered advisable to taper off if patients are trying to conceive although one large cohort study showed no increased risk of spontaneous abortions in patients taking nonsteroidal anti-inflammatory medications during pregnancy."
+        },
+        {
+          "src": "S6",
+          "quote": "In one case report, a patient with PH stopped indomethacin as she was trying to conceive and became pregnant in her 2 nd month of trying to conceive. While, she had persistent headaches in the first trimester, she was then headache free in her second and third trimester."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Attacks can happen many times a day. The average is 7 to 13 attacks per day. This can be very disabling. Restlessness and agitation are often felt during attacks. In one study, 80% of patients were restless, agitated, or both, and 25% became aggressive. There is no clear link between menstruation or menopause and paroxysmal hemicrania.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The frequency of attacks is reported between 0 and 50 a day. The mean lies between seven and 13 attacks per day."
+        },
+        {
+          "src": "S6",
+          "quote": "Similarly to cluster headache, restlessness and agitation are frequently experienced during attacks. In one retrospective study of PH, half of patients were agitated during the attacks. In Cittadini's cohort, 80% of patients were restless, agitated or both, while 25% became aggressive."
+        },
+        {
+          "src": "S6",
+          "quote": "There is no clear relationship between menstruation or the menopause and PH. The oral contraceptive pill and hormonal replacement therapy do not have any clear effect on symptoms."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "These attacks usually start without a clear cause. This is different from a condition called SUNA, where skin triggers are more common. About 10% of people have mechanical triggers, like bending or turning the head. Other things that may start an attack include stress, or feeling relaxed after stress, alcohol, exercise, and cold or warm weather. In one study of 22 people, 5 had an injury before the attacks started.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "PH attacks are usually spontaneous and unlike in SUNA cutaneous triggers are uncommon. Approximately 10% of patients experience mechanical triggers such as bending or turning the head. Preceding trauma was observed in 5 of 22 patients."
+        },
+        {
+          "src": "S6",
+          "quote": "When identified, other triggers have included stress or relaxation after stress, alcohol, exercise, and cold or warm environments."
+        }
+      ],
+      "title": "Triggers"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is piroxicam beta-cyclodextrin as effective as indomethacin?",
+      "a": {
+        "text": "In a single case of hemicrania continua, piroxicam beta-cyclodextrin was observed to be equal to, or possibly superior to, indomethacin, mainly with regard to side effects.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Piroxicam beta-cyclodextrin has recently been observed to be equal to, or even possibly to be superior to, indomethacin (mainly with regard to side effects) in a single case of hemicrania continue."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a small study, piroxicam beta-cyclodextrin was given to 6 people with chronic paroxysmal hemicrania and 6 with hemicrania continua. It appeared less effective than indomethacin, especially in chronic paroxysmal hemicrania.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Piroxicam beta-cyclodextrin, 20 to 40 mg per day, was, accordingly, tried in six patients with chronic paroxysmal hemicrania and six patients with hemicrania continua with a previously proven response to indomethacin."
+          },
+          {
+            "src": "S14",
+            "quote": "In such a comparison, piroxicam beta-cyclodextrin seemed inferior to indomethacin, in particular in chronic paroxysmal hemicrania."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance this is paroxysmal hemicrania and not another type of headache?",
+        "How will we test whether indomethacin works for me?",
+        "What side effects should I watch for with indomethacin, and how often will I need blood tests?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the lowest dose of indomethacin that will keep my attacks under control?",
+        "After how many months of good control can we try to reduce the dose?",
+        "What should I do if an attack breaks through while I am on treatment?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "If I am trying to conceive, what should I do about indomethacin?",
+        "Are there any triggers I can identify and avoid to reduce my attacks?",
+        "What should I do if indomethacin stops working or I develop side effects?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Understanding the pathophysiology is limited, and the response to indomethacin is obscure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Understanding the latter is limited, both by low prevalence and the intricacies of studying brain function, requiring multimodal techniques to glean insights into such disorders. Similarly obscure is the curious response to indometacin."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether paroxysmal hemicrania in children follows the same patterns as in adults.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, it is still unknown whether children's PH follows the same patterns as adults."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of paroxysmal hemicrania in the general adult population remains unknown. A systematic review found no cases in a population sample of 1,838 people.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Our findings suggest that paroxysmal hemicrania is a rare disorder among adults evaluated for headache in tertiary care, while its prevalence in the general population remains unknown."
+        },
+        {
+          "src": "S5",
+          "quote": "No cases with paroxysmal hemicrania were identified among 1,838 participants in a population-based sample."
+        }
+      ]
+    },
+    {
+      "text": "There are few well-prepared randomised clinical trials for new drugs because the condition is rarely diagnosed. Further studies are needed to better define the treatment of choice.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Only a few therapeutic tools are available for these conditions and this is firstly due to their infrequent diagnosis, which makes the conduction of well-prepared randomized clinical placebo-controlled trials (RCPCTs) almost impossible."
+        },
+        {
+          "src": "S4",
+          "quote": "Further studies are needed to better define the treatment of choice for these conditions."
+        }
+      ]
+    }
+  ]
+}

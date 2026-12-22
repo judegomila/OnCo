@@ -1,0 +1,456 @@
+{
+  "orpha": "2801",
+  "slug": "juvenile-paget-disease",
+  "name": "Juvenile Paget disease",
+  "synonyms": [
+    "Familial osteoectasia",
+    "Hereditary hyperphosphatasia",
+    "Hyperostosis corticalis deformans juvenilis",
+    "JPG"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2801",
+      "url": "https://www.orpha.net/en/disease/detail/2801",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Polyzos 2018: Juvenile Paget disease",
+      "url": "https://doi.org/10.1016/j.metabol.2017.10.007",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Gottesman 2016: Auricular ossification: A newly recognized feature of osteoprotegerin-deficiency juvenile Paget disease",
+      "url": "https://doi.org/10.1002/ajmg.a.37536",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Höppner 2021: Rhizomelia and Impaired Linear Growth in a Girl with Juvenile Paget Disease: The Natural History of the Condition",
+      "url": "https://doi.org/10.1159/000517164",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Juvenile Paget disease is a rare inherited bone condition that causes bones to break down and rebuild too quickly. This leads to bone deformities from childhood, along with high levels of a bone enzyme in the blood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Juvenile Paget disease (JPD) is a rare disorder, mainly caused by mutations in the gene TNFRSF11B that encodes osteoprotegerin (OPG). Loss of OPG action causes generalized, extremely rapid bone turnover."
+      },
+      {
+        "src": "S2",
+        "quote": "The clinical manifestations are both skeletal - progressive skeletal deformity that develops in childhood - and extra-skeletal, including hearing loss, retinopathy, vascular calcification and internal carotid artery aneurysm formation."
+      },
+      {
+        "src": "S2",
+        "quote": "JPD is characterized biochemically by very high alkaline phosphatase activity, as well as other bone turnover markers."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Juvenile Paget disease is a rare genetic disorder primarily caused by loss-of-function mutations in the TNFRSF11B gene, which encodes the protein osteoprotegerin. Without functional osteoprotegerin, the body's bone-breaking cells (osteoclasts) become overactive, leading to extremely rapid bone turnover. A less common form, JPD2, is caused by activating mutations in the TNFRSF11A gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Juvenile Paget disease (JPD) is a rare disorder, mainly caused by mutations in the gene TNFRSF11B that encodes osteoprotegerin (OPG). Loss of OPG action causes generalized, extremely rapid bone turnover."
+        },
+        {
+          "src": "S3",
+          "quote": "Autosomal recessive transmission of loss-of-function mutations within TNFRSF11B encoding OPG accounts for most JPD (JPD1). JPD2 results from heterozygous constitutive activation of TNFRSF11A encoding RANK."
+        },
+        {
+          "src": "S4",
+          "quote": "In JPD, overactive osteoclasts result in inflammatory-like bone disease due to grossly elevated bone resorption."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with both skeletal and extra-skeletal features. Skeletal manifestations include progressive deformities, bowing of long bones, and recurrent fractures that develop in childhood. Extra-skeletal features can include hearing loss, eye problems, and vascular issues such as calcification and aneurysm formation. Biochemically, the disease is marked by very high alkaline phosphatase activity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical manifestations are both skeletal - progressive skeletal deformity that develops in childhood - and extra-skeletal, including hearing loss, retinopathy, vascular calcification and internal carotid artery aneurysm formation."
+        },
+        {
+          "src": "S2",
+          "quote": "JPD is characterized biochemically by very high alkaline phosphatase activity, as well as other bone turnover markers."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment typically involves long-term anti-resorptive therapy, most commonly with bisphosphonates, to slow down the rapid bone breakdown. These treatments can improve the skeletal condition if started early in childhood and continued until growth is complete. There is also limited evidence supporting the use of denosumab. Because the disease can reactivate after treatment stops, lifelong management is generally required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bisphosphonates are commonly used to reduce the greatly accelerated bone turnover and can ameliorate the skeletal phenotype, if started early enough in childhood and continued at least until growth is complete."
+        },
+        {
+          "src": "S2",
+          "quote": "Limited evidence from patients treated with recombinant OPG or denosumab also provided favorable results."
+        },
+        {
+          "src": "S2",
+          "quote": "It seems that life-long treatment with anti-resorptives is required, since the disease is reactivated after treatment discontinuation."
+        }
+      ]
+    },
+    {
+      "text": "A newly recognized feature of the most common form of the disease is the hardening of the ear cartilage, known as auricular ossification. This has been observed in some patients, and may be made worse by bisphosphonate treatment. There is also concern that other cartilage in the body might be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report auricular ossification (AO) affecting the elastic cartilage of the ear as a newly recognized feature of osteoprotegerin (OPG)-deficiency juvenile Paget disease (JPD)."
+        },
+        {
+          "src": "S3",
+          "quote": "Thus, AO is a newly recognized feature of JPD1, possibly exacerbated by BP treatment. Elastic cartilage at other sites in JPD1 might also ossify, and warrants investigation."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of treatment on a child's growth are not fully understood. In one reported case, a girl treated with bisphosphonates and denosumab from a young age showed a decline in her height score and a reduced growth spurt during puberty. It is unclear whether this is a natural part of the disease or a side effect of the medications used to treat it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the following years, a sustainable decline in a height z-score and a stunted pubertal growth spurt; despite appropriate maturation of the epiphyseal plates of the left hand, the proximal right humerus and both femora were observed."
+        },
+        {
+          "src": "S4",
+          "quote": "Whether this reflects the growth pattern in JPD or might be associated to the antiresorptive treatments is unclear, since there is very limited information available on the effect of bisphosphonates and denosumab on growth and the growth plate in pediatric patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Juvenile Paget disease (JPD) is a rare disorder, mainly caused by mutations in the gene TNFRSF11B that encodes osteoprotegerin (OPG)."
+        }
+      ],
+      "value": "TNFRSF11B gene mutation"
+    },
+    {
+      "text": "Blood test marker",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "JPD is characterized biochemically by very high alkaline phosphatase activity, as well as other bone turnover markers."
+        }
+      ],
+      "value": "Very high alkaline phosphatase"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child is born with a change in a gene, usually TNFRSF11B, which means their body cannot make a working version of a protein called osteoprotegerin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Juvenile Paget disease (JPD) is a rare disorder, mainly caused by mutations in the gene TNFRSF11B that encodes osteoprotegerin (OPG)."
+        },
+        {
+          "src": "S3",
+          "quote": "Autosomal recessive transmission of loss-of-function mutations within TNFRSF11B encoding OPG accounts for most JPD (JPD1)."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the cells that break down old bone (osteoclasts) become too active and are not properly controlled.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "OPG inhibits osteoclast activation via the receptor activator of nuclear factor-κB (RANK) pathway. In JPD, overactive osteoclasts result in inflammatory-like bone disease due to grossly elevated bone resorption."
+        }
+      ]
+    },
+    {
+      "text": "This leads to bone being broken down and rebuilt at an extremely fast rate, which weakens the bones and makes them more likely to break or bend.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of OPG action causes generalized, extremely rapid bone turnover."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "As the child grows, the bones can become deformed, and the fast bone activity can also affect other parts of the body, such as the ears and eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical manifestations are both skeletal - progressive skeletal deformity that develops in childhood - and extra-skeletal, including hearing loss, retinopathy, vascular calcification and internal carotid artery aneurysm formation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in childhood, with bone deformities and fractures becoming apparent as the child grows.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "The clinical manifestations are both skeletal - progressive skeletal deformity that develops in childhood - and extra-skeletal, including hearing loss, retinopathy, vascular calcification and internal carotid artery aneurysm formation."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some features, such as the hardening of the ear cartilage, have been reported in teenagers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subsequently, we noted rigid pinnae in a 17-year-old boy and 14-year-old girl, yet pliable pinnae in a 12-year-old boy, each with JPD1 and several years of BP treatment."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In one reported case, a man first noticed his ears hardening at age 45, after 4 years of treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In 2007, we reported a 60-year-old man with JPD1 who described hardening of his external ears at age 45 years, after 4 years of treatment with bisphosphonates (BPs)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones are affected by rapid turnover, leading to deformities, bowing, and frequent fractures. The skull bones can also become thickened.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of OPG action causes generalized, extremely rapid bone turnover."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cranial hyperostosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The cartilage in the ears can harden or turn to bone, making the ears stiff. This is a newly recognized feature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report auricular ossification (AO) affecting the elastic cartilage of the ear as a newly recognized feature of osteoprotegerin (OPG)-deficiency juvenile Paget disease (JPD)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The condition can cause problems with the eyes, including optic atrophy (damage to the nerve that carries vision) and changes in the pigment of the retina.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of retinal pigmentation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The blood vessels can become calcified (hardened by calcium deposits), and there is a risk of aneurysm formation in the internal carotid artery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical manifestations are both skeletal - progressive skeletal deformity that develops in childhood - and extra-skeletal, including hearing loss, retinopathy, vascular calcification and internal carotid artery aneurysm formation."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often identified by a combination of physical signs, such as bone deformities and fractures, and blood tests showing very high levels of alkaline phosphatase. The genes involved are TNFRSF11B and TNFRSF11A.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "JPD is characterized biochemically by very high alkaline phosphatase activity, as well as other bone turnover markers."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: TNFRSF11A, TNFRSF11B."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Bisphosphonates are a type of medicine used to slow down the breakdown of bone. They are commonly used to treat this condition and can improve bone health if started early in childhood and continued until growth is complete.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bisphosphonates are commonly used to reduce the greatly accelerated bone turnover and can ameliorate the skeletal phenotype, if started early enough in childhood and continued at least until growth is complete."
+        },
+        {
+          "src": "S2",
+          "quote": "It seems that life-long treatment with anti-resorptives is required, since the disease is reactivated after treatment discontinuation."
+        },
+        {
+          "src": "S3",
+          "quote": "Thus, AO is a newly recognized feature of JPD1, possibly exacerbated by BP treatment."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "To reduce rapid bone turnover and improve skeletal deformities",
+      "watch": "The disease can reactivate if treatment is stopped, so long-term use is usually needed. There is also a newly recognized risk of the ear cartilage hardening.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In two patients with this condition, placing a breathing tube was difficult, which raised concern that the cartilage in the airway may have hardened.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two of our JPD1 patients had experienced difficult tracheal intubation, raising concern for mineralization of laryngeal elastic cartilage."
+        }
+      ],
+      "title": "Medical procedures"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genes",
+      "qs": [
+        "Which specific gene change caused this condition in my child?",
+        "What does this mean for the rest of our family?",
+        "Are there any other tests we should have to check for other effects of the disease?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the benefits and risks of the treatment my child is on?",
+        "How will we know if the treatment is working?",
+        "What should we do if the treatment needs to be stopped?"
+      ]
+    },
+    {
+      "when": "About day-to-day life",
+      "qs": [
+        "Are there any activities my child should avoid to protect their bones?",
+        "How often should we see an eye or hearing specialist?",
+        "What should we tell other doctors or dentists about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether the reduced growth seen in some children is a natural part of the disease or a side effect of the medicines used to treat it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whether this reflects the growth pattern in JPD or might be associated to the antiresorptive treatments is unclear, since there is very limited information available on the effect of bisphosphonates and denosumab on growth and the growth plate in pediatric patients."
+        }
+      ]
+    },
+    {
+      "text": "The full range of other cartilage in the body that might be affected by the disease is not yet known, and more research is needed to understand this.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Elastic cartilage at other sites in JPD1 might also ossify, and warrants investigation."
+        }
+      ]
+    }
+  ]
+}

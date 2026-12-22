@@ -1,0 +1,563 @@
+{
+  "orpha": "79443",
+  "slug": "pseudohypoparathyroidism-type-1a",
+  "name": "Pseudohypoparathyroidism type 1A",
+  "synonyms": [
+    "AHO-PHP syndrome Ia",
+    "Albright hereditary osteodystrophy-PHP syndrome Ia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79443",
+      "url": "https://www.orpha.net/en/disease/detail/79443",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Singh 2012: Management of Pseudohypoparathyroidism Type 1a during Pregnancy and Labor: A Case Report",
+      "url": "https://doi.org/10.1155/2012/629583",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shoemaker 2017: Nonclassic features of pseudohypoparathyroidism type 1A",
+      "url": "https://doi.org/10.1097/med.0000000000000306",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Jiang 2023: Genotype-phenotype correlations in pseudohypoparathyroidism type 1a patients: a systemic review",
+      "url": "https://doi.org/10.1093/ejendo/lvad142",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sakran 2023: Infant With Pseudohypoparathyroidism Type 1a, Misdiagnosed as Congenital Hypothyroidism",
+      "url": "https://doi.org/10.5455/medarh.2023.77.70-73",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Landreth 2015: Increased Prevalence of Sleep Apnea in Children with Pseudohypoparathyroidism Type 1a",
+      "url": "https://doi.org/10.1159/000381452",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Roztoczyńska 2026: Early-onset obesity and growth failure in children with pseudohypoparathyroidism type 1A: reference growth and weight curves from a Polish cohort",
+      "url": "https://doi.org/10.1515/jpem-2026-0417",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "NCT04551170: Theophylline Treatment for Pseudohypoparathyroidism - Children 2-12 Years Old",
+      "url": "https://clinicaltrials.gov/study/NCT04551170",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Pseudohypoparathyroidism type 1A is a rare genetic condition where the body does not respond properly to several hormones, especially parathyroid hormone. This causes low calcium in the blood and a set of physical features, including short stature and a round face.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Pseudohypoparathyroidism type 1a (PHP1a) is a rare endocrine disease caused by partial defects of the α subunit of the stimulatory Guanosin triphosphate (GTP) binding protein (Gsα) resulting from maternal GNAS gene variation. The clinical manifestations are related to PTH resistance (hypocalcemia, hyperphosphatemia, and elevated serum intact PTH) in the presence or absence of multihormone resistance, and Albright's hereditary osteodystrophy (AHO)."
+      },
+      {
+        "src": "S3",
+        "quote": "The classic features of PHP1A include multihormone resistance and the Albright Hereditary Osteodystrophy phenotype (round facies, short stature, subcutaneous ossifications, brachydactyly, and early-onset obesity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudohypoparathyroidism type 1A (PHP1A) is a rare endocrine disorder caused by a defect in the GNAS gene, which leads to resistance to parathyroid hormone (PTH) and often other hormones. The hallmark of the condition is the Albright Hereditary Osteodystrophy (AHO) phenotype, which includes a round face, short stature, and shortening of the bones in the hands and feet.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pseudohypoparathyroidism type 1a (PHP1a) is a rare endocrine disease caused by partial defects of the α subunit of the stimulatory Guanosin triphosphate (GTP) binding protein (Gsα) resulting from maternal GNAS gene variation. The clinical manifestations are related to PTH resistance (hypocalcemia, hyperphosphatemia, and elevated serum intact PTH) in the presence or absence of multihormone resistance, and Albright's hereditary osteodystrophy (AHO)."
+        },
+        {
+          "src": "S3",
+          "quote": "The classic features of PHP1A include multihormone resistance and the Albright Hereditary Osteodystrophy phenotype (round facies, short stature, subcutaneous ossifications, brachydactyly, and early-onset obesity."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review of 527 patients found that 86.7% had elevated parathyroid hormone (PTH) levels and 87.5% had the Albright hereditary osteodystrophy (AHO) phenotype. Resistance to thyroid-stimulating hormone (TSH) was the most frequent additional hormone resistance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common clinical manifestations were elevation of PTH (86.7%) and AHO (87.5%). Thyroid stimulating hormone resistance was the most common hormone resistance (75.5%) other than PTH resistance."
+        },
+        {
+          "src": "S4",
+          "quote": "Articles pertaining to PHP1a until May, 31, 2021 were reviewed and 527 patients with genetic diagnosis were included in the data analysis."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the classic features, people with PHP1A may experience a range of nonclassic complications. These can include orthopedic issues like spinal stenosis and carpal tunnel syndrome, hearing loss, and a significantly higher risk of sleep apnea compared to other children with obesity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to brachydactyly and short stature, orthopedic complications can include spinal stenosis and carpal tunnel syndrome. Hearing loss, both sensorineural and conductive, has been reported in PHP1A."
+        },
+        {
+          "src": "S6",
+          "quote": "Children with PHP1a have a 4.4-fold greater relative risk of sleep apnea than similarly obese children."
+        }
+      ]
+    },
+    {
+      "text": "Growth patterns in children with PHP1A are characterized by early-onset obesity and growth deceleration, typically becoming evident after age 8. A Polish cohort study found that median final height was 147.7 cm for girls and 156 cm for boys, with body weight often above the 97th percentile until age 10.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Growth deceleration became evident after age 8, with a median final height of 147.7 cm (-2.5 SDS) for girls and 156 cm (-2.9 SDS) for boys. Body weight was above the 97th percentile until age 10, with partial normalization during adolescence."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be reached by finding low calcium, high phosphate, and elevated parathyroid hormone (PTH) levels in the blood, with normal kidney function and vitamin D levels. The condition can be misdiagnosed as other diseases, such as hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of PHP can be reached by the presence of hypocalcemia, hyperphosphatemia, and elevated serum concentration of PTH with normal renal function and vitamin D levels."
+        },
+        {
+          "src": "S5",
+          "quote": "Pseudohypoparathyroidism is a rare endocrine heterogeneous disorder that is characterized by resistance to parathyroid hormone with normal renal function, which can be missed diagnosed with other diseases such as hypothyroidism as in our case."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Japan",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The prevalence of PHP type 1a and type 1b is 1 per 295,000 in Japan."
+        }
+      ],
+      "value": "1 in 295,000"
+    },
+    {
+      "text": "Most common hormone resistance",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thyroid stimulating hormone resistance was the most common hormone resistance (75.5%) other than PTH resistance."
+        }
+      ],
+      "value": "TSH resistance (75.5%)"
+    },
+    {
+      "text": "Risk of sleep apnea",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children with PHP1a have a 4.4-fold greater relative risk of sleep apnea than similarly obese children."
+        }
+      ],
+      "value": "4.4-fold higher"
+    },
+    {
+      "text": "Median age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The median age of onset was 5.0 years old."
+        }
+      ],
+      "value": "5.0 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the GNAS gene can cause a problem with a protein called Gsα.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pseudohypoparathyroidism type 1a (PHP1a) is a rare endocrine disease caused by partial defects of the α subunit of the stimulatory Guanosin triphosphate (GTP) binding protein (Gsα) resulting from maternal GNAS gene variation."
+        }
+      ]
+    },
+    {
+      "text": "This protein problem means the body's cells do not respond properly to hormones like parathyroid hormone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pseudohypoparathyroidism (PHP) is a rare endocrine heterogeneous disorder that is characterized by resistance to parathyroid hormone (PTH) with normal renal function."
+        }
+      ]
+    },
+    {
+      "text": "Because the body cannot use parathyroid hormone, calcium levels in the blood drop and phosphate levels rise.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PHP manifest with hypocalcemia, hyperphosphatemia, and increased level of PTH."
+        }
+      ]
+    },
+    {
+      "text": "The low calcium can cause symptoms like muscle cramps, spasms, or seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients may develop symptoms of hypocalcemia like paresthesias, muscle cramps, tetany, carpopedal spasm, or seizure."
+        }
+      ]
+    },
+    {
+      "text": "The condition also causes a set of physical features known as Albright Hereditary Osteodystrophy, such as a round face and short stature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classic features of PHP1A include multihormone resistance and the Albright Hereditary Osteodystrophy phenotype (round facies, short stature, subcutaneous ossifications, brachydactyly, and early-onset obesity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may have high levels of a thyroid hormone called TSH. This can sometimes be the first sign of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All newborns with PHP Ia typically have elevated TSH concentration at birth (-) and may then normalize for 9–20 months before elevating again."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "The median age for the first signs of the condition to appear is 5 years old.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The median age of onset was 5.0 years old."
+        }
+      ],
+      "age": "5 years",
+      "title": "5 years"
+    },
+    {
+      "text": "Growth slowing often becomes noticeable after the age of 8.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Growth deceleration became evident after age 8, with a median final height of 147.7 cm (-2.5 SDS) for girls and 156 cm (-2.9 SDS) for boys."
+        }
+      ],
+      "age": "After 8 years",
+      "title": "After 8 years"
+    },
+    {
+      "text": "In childhood, weight is often above the 97th percentile, but this may start to normalize during the teenage years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Body weight was above the 97th percentile until age 10, with partial normalization during adolescence."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Childhood to adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones can be affected, leading to short stature, shortening of the bones in the hands and feet, and sometimes thickening of the skull bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thickened calvaria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The face often has a round shape with full cheeks and a short neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Round face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Full cheeks: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The brain can show areas of calcium buildup, which is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Basal ganglia calcification: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Choroid plexus calcification: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes can be affected, with cataracts and problems with eye movement being common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The teeth may be slow to come in and can have problems with the enamel.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enamel hypoplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Calcium levels in the blood need to be checked often during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In pregnancy with PsHP, serum calcium needs frequent monitoring."
+        }
+      ],
+      "organ": "Blood calcium",
+      "test": "Blood calcium",
+      "who": "Pregnant women",
+      "start": "During pregnancy",
+      "repeat": "Frequent"
+    },
+    {
+      "text": "Thyroid function should be checked regularly during pregnancy to maintain a normal thyroid state and avoid side effects of hypothyroidism on the fetus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thyroxin supplementation and frequent monitoring of thyroid function are needed to maintain euthyroid status during pregnancy so as to avoid side effects of hypothyroidism on fetus."
+        }
+      ],
+      "organ": "Thyroid",
+      "test": "Thyroid function",
+      "who": "Pregnant women",
+      "start": "During pregnancy",
+      "repeat": "Frequent"
+    },
+    {
+      "text": "Children with this condition have a much higher risk of sleep apnea, so they may need to be checked for it.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Screening for sleep apnea in this population may be warranted to prevent adverse health outcomes."
+        }
+      ],
+      "organ": "Sleep",
+      "test": "Sleep apnea screening",
+      "who": "Children",
+      "start": "Childhood",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be reached by finding low calcium, high phosphate, and elevated parathyroid hormone (PTH) levels in the blood, with normal kidney function and vitamin D levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of PHP can be reached by the presence of hypocalcemia, hyperphosphatemia, and elevated serum concentration of PTH with normal renal function and vitamin D levels."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for a change in the GNAS gene can be used to confirm the diagnosis and identify the specific type.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For confirmation and identifying the subtype genetic testing for mutation in the GNAS1 gene can be used."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be misdiagnosed as other diseases, such as hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pseudohypoparathyroidism is a rare endocrine heterogeneous disorder that is characterized by resistance to parathyroid hormone with normal renal function, which can be missed diagnosed with other diseases such as hypothyroidism as in our case."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In one reported case, an infant was first diagnosed with congenital hypothyroidism before the correct diagnosis of pseudohypoparathyroidism type 1a was made.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We describe a 9 months old male diagnosed with congenital hypothyroidism at age 1.5 month, who developed later (at age 5 months) cyanotic attack associated with hypocalcaemia, hyperphosphatemia, and hyperparathyroidism, patient had typical characters of AHO, so the diagnosis of Pseudohypoparathyroidism 1a associated with resistance (TSH) was established."
+        }
+      ],
+      "name": "Congenital hypothyroidism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral calcium is given to raise the level of calcium in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The mainstay of treatment is administering oral calcium and 1 alpha-hydroxylated vitamin D to normalize the levels of calcium and prevent hypercalciuria and suppress PTH levels."
+        }
+      ],
+      "name": "Oral calcium",
+      "use": "To normalize calcium levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral calcium and 1 alpha-hydroxylated vitamin D are given to normalize calcium levels, prevent hypercalciuria, and suppress parathyroid hormone (PTH) levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The mainstay of treatment is administering oral calcium and 1 alpha-hydroxylated vitamin D to normalize the levels of calcium and prevent hypercalciuria and suppress PTH levels."
+        }
+      ],
+      "name": "1 alpha-hydroxylated vitamin D",
+      "use": "To normalize calcium levels, prevent hypercalciuria, and suppress PTH levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Theophylline is being tested in a clinical trial to see if it can help with weight loss and other symptoms in children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This phase 2 clinical trial and open-label extension study will test the efficacy of theophylline, a phosphodiesterase inhibitor, in pseudohypoparathyroidism. We hypothesize that theophylline will cause weight loss, slow the rate of growth plate closure and decrease hormone resistance in children."
+        }
+      ],
+      "name": "Theophylline",
+      "use": "To test for weight loss and other benefits",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "During pregnancy, the mother's calcium levels need to be watched closely.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In pregnancy with PsHP, serum calcium needs frequent monitoring."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Children with PHP1a are 4.4 times more likely to have sleep apnea than other children of the same weight.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children with PHP1a have a 4.4-fold greater relative risk of sleep apnea than similarly obese children."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "Children with this condition show early-onset obesity and growth deceleration after age 8.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Children with PHP1A show early-onset obesity and growth deceleration after age 8."
+        }
+      ],
+      "title": "Growth and weight"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "What does the genetic test result mean for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "How often do we need to check calcium levels?",
+        "What are the signs that the calcium level is too low?",
+        "How do we manage the thyroid medication?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What should we watch for with sleep and breathing?",
+        "How can we support our child's growth and weight?",
+        "What should we tell the school about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of intermittent normocalcemia is unknown, though it is possibly due to parathyroid hormone (PTH)-mediated bone resorption.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intermittent normocalcemia may occur spontaneously in patients with PsHP. Although the exact mechanism is unknown, this is possibly due to PTH-mediated bone resorption."
+        }
+      ]
+    },
+    {
+      "text": "The full reasons behind the nonclassic features of pseudohypoparathyroidism type 1A are not yet clear and need more research.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These new findings are likely multifactorial and further research is needed to better understand these nonclassic features of PHP1A."
+        }
+      ]
+    }
+  ]
+}

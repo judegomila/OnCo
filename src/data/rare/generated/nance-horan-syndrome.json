@@ -1,0 +1,416 @@
+{
+  "orpha": "627",
+  "slug": "nance-horan-syndrome",
+  "name": "Nance-Horan syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:627",
+      "url": "https://www.orpha.net/en/disease/detail/627",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gjørup 2017: Nance-Horan syndrome-The oral perspective on a rare disease",
+      "url": "https://doi.org/10.1002/ajmg.a.37963",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Gómez-Laguna 2018: Nance-Horan syndrome in females due to a balanced X;1 translocation that disrupts the NHS gene: Familial case report and review of the literature",
+      "url": "https://doi.org/10.1080/13816810.2017.1363245",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Delas 2025: Genetic Landscape of Congenital Cataracts in a Swiss Cohort: Addressing Diagnostic Oversights in Nance-Horan Syndrome",
+      "url": "https://doi.org/10.3390/biomedicines13081883",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Nance-Horan syndrome is an X-linked condition that affects the eyes, teeth and face. It is present from birth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "The Nance-Horan syndrome is an X-linked disorder characterized by congenital cataract, facial features, microcornea, microphthalmia, and dental anomalies"
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nance-Horan syndrome is an X-linked dominant disorder. Most cases are due to changes in the NHS gene on the X chromosome. The condition affects the eyes, teeth and face.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The Nance-Horan syndrome is an X-linked disorder characterized by congenital cataract, facial features, microcornea, microphthalmia, and dental anomalies; most of the cases are due to NHS gene mutations on Xp22.13."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is present from birth. The most common features are clouding of the eye lens (cataract), small corneas, and changes to the shape of the teeth. The face may have a long shape with a prominent nose and jaw.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Very frequent (99-80%). Long face: Very frequent (99-80%). Mandibular prognathia: Very frequent (99-80%). Prominent nasal bridge: Very frequent (99-80%). Prominent nose: Very frequent (99-80%). Microcornea: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Cataract: Very frequent (99-80%). Visual loss: Very frequent (99-80%). Nystagmus: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Girls who carry the change may have milder features, or features that appear later. This can make the condition harder to spot in girls.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heterozygous carrier females generally present less severe features, and up to 30% of the affected males have intellectual disability."
+        },
+        {
+          "src": "S4",
+          "quote": "NHS remains underdiagnosed due to its variable expressivity and the late manifestation of systemic features, often leading to misclassification as isolated CC."
+        }
+      ]
+    },
+    {
+      "text": "The teeth often have a very specific shape. The front teeth may look like screwdrivers, and the back teeth may look like small buds. These tooth shapes, along with cataracts, are a strong sign of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only consistent and very clear dental aberration was alterations in the tooth morphology that is screwdriver-shaped incisors and bud molars being most pronounced in the permanent dentition, but were also present in the primary dentition."
+        },
+        {
+          "src": "S2",
+          "quote": "The combination of congenital cataract, screwdriwer-shaped incisors and bud-shaped molars is a strong clinical indication of Nance-Horan syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in the NHS gene. In most cases, this is a change in the gene itself. In rare cases, it can be caused by a change in how the X chromosome is switched on or off, or by a change in the position of the gene on the chromosome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "most of the cases are due to NHS gene mutations on Xp22.13."
+        },
+        {
+          "src": "S3",
+          "quote": "This is the first report of Nance-Horan syndrome due to a skewed X chromosome inactivation resulting from a balanced translocation t(X;1) that disrupts the NHS gene expression"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "A strong sign",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The combination of congenital cataract, screwdriwer-shaped incisors and bud-shaped molars is a strong clinical indication of Nance-Horan syndrome."
+        }
+      ],
+      "value": "Cataracts and specific tooth shapes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This change affects the development of the eyes, teeth and face before birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The Nance-Horan syndrome is an X-linked disorder characterized by congenital cataract, facial features, microcornea, microphthalmia, and dental anomalies"
+        }
+      ]
+    },
+    {
+      "text": "The eyes may develop a clouding of the lens (cataract) and a small cornea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcornea: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Cataract: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The teeth grow with an unusual shape, such as screwdriver-shaped front teeth and bud-shaped back teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only consistent and very clear dental aberration was alterations in the tooth morphology that is screwdriver-shaped incisors and bud molars being most pronounced in the permanent dentition, but were also present in the primary dentition."
+        }
+      ]
+    },
+    {
+      "text": "The face may develop a long shape with a prominent nose and jaw.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Long face: Very frequent (99-80%). Mandibular prognathia: Very frequent (99-80%). Prominent nasal bridge: Very frequent (99-80%). Prominent nose: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the condition is present. The eyes may already have a cataract.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "The Nance-Horan syndrome is an X-linked disorder characterized by congenital cataract"
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In early childhood, the baby's teeth may show the unusual shapes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only consistent and very clear dental aberration was alterations in the tooth morphology that is screwdriver-shaped incisors and bud molars being most pronounced in the permanent dentition, but were also present in the primary dentition."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In later childhood, the adult teeth come in. The unusual tooth shapes are often most clear in these teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only consistent and very clear dental aberration was alterations in the tooth morphology that is screwdriver-shaped incisors and bud molars being most pronounced in the permanent dentition"
+        }
+      ],
+      "age": "Later childhood",
+      "title": "Later childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes can be affected in many ways. The lens can become cloudy (cataract), the clear front part can be small (microcornea), and the eye itself can be small (microphthalmia). This can lead to poor vision or loss of vision. The eyes may also move quickly back and forth (nystagmus).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcornea: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Cataract: Very frequent (99-80%). Visual loss: Very frequent (99-80%). Nystagmus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%). Retinal detachment: Occasional (29-5%). Microphthalmia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The teeth often have a very specific shape. The front teeth may look like screwdrivers, and the back teeth may look like small buds. There may also be extra teeth, or some teeth may be missing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only consistent and very clear dental aberration was alterations in the tooth morphology that is screwdriver-shaped incisors and bud molars being most pronounced in the permanent dentition, but were also present in the primary dentition."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, three patients had supernumerary teeth, and three had dental agenesis."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "The face may have a long shape. The nose and the bridge of the nose may be prominent. The lower jaw may stick out.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Long face: Very frequent (99-80%). Mandibular prognathia: Very frequent (99-80%). Prominent nasal bridge: Very frequent (99-80%). Prominent nose: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The bones in the hands (metacarpals) may be shorter than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short metacarpal: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "Some people, especially boys, may have learning difficulties. Some may also have changes in behaviour or autism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "up to 30% of the affected males have intellectual disability."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Occasional (29-5%). Autism: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and learning",
+      "name": "Brain and learning"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A dental check can help, as the teeth have a very specific shape.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In conclusion, a dental examination as a part of the diagnostic process may reveal distinct characteristics of the dental morphology, which could be of diagnostic value and facilitate an early diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be hard to diagnose. This is because the features can be mild or appear later. It can be mistaken for a cataract that is not part of a syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NHS remains underdiagnosed due to its variable expressivity and the late manifestation of systemic features, often leading to misclassification as isolated CC."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can help find the cause of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This study highlights the importance of genetic testing in unexplained CC cases to improve early detection of syndromic forms."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for a cataract that is not part of a syndrome (isolated congenital cataract).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NHS remains underdiagnosed due to its variable expressivity and the late manifestation of systemic features, often leading to misclassification as isolated CC."
+        }
+      ],
+      "name": "Isolated congenital cataract"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is passed on in an X-linked dominant way. This means the change is on the X chromosome. Boys have one X chromosome, so they are usually more affected. Girls have two X chromosomes, so they may be less affected or have milder features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Heterozygous carrier females generally present less severe features"
+        }
+      ],
+      "q": "How is it passed on?"
+    },
+    {
+      "text": "A mother with the condition can pass it on to her children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We describe two patients, mother and daughter, manifesting Nance-Horan syndrome."
+        }
+      ],
+      "q": "Can it be passed from parent to child?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific features of my child's condition?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "For the eyes",
+      "qs": [
+        "What is the plan for treating the cataract?",
+        "How often will the eyes need to be checked?",
+        "What are the signs of other eye problems we should watch for?"
+      ]
+    },
+    {
+      "when": "For the teeth and face",
+      "qs": [
+        "What dental care does my child need?",
+        "Will the shape of the teeth affect eating or speaking?",
+        "Do we need to see a specialist for the face or jaw?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how common the condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect people differently, especially in girls, possibly because of how the X chromosome is switched off.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NHS variants displayed significant phenotypic variability, suggesting dose-dependent effects and X-chromosome inactivation in female carriers."
+        }
+      ]
+    }
+  ]
+}

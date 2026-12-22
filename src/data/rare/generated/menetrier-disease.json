@@ -1,0 +1,511 @@
+{
+  "orpha": "2494",
+  "slug": "menetrier-disease",
+  "name": "Ménétrier disease",
+  "synonyms": [
+    "Giant hypertrophic gastritis",
+    "Hypoproteinemic hypertrophic gastropathy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2494",
+      "url": "https://www.orpha.net/en/disease/detail/2494",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Krikilion 2021: Diagnosis and Management of Ménétrier Disease in Children: A Case Series Review",
+      "url": "https://doi.org/10.5223/pghn.2021.24.1.109",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Barros 2025: Ménétrier disease: A clinical review",
+      "url": "https://doi.org/10.3748/wjg.v31.i32.108401",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ménétrier disease is a rare stomach condition where the lining thickens and loses protein into the gut. In children it usually settles on its own, but in adults it can be long-lasting.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Ménétrier disease (MD) is a rare gastric disorder characterized by hypertrophy of the gastric mucosa, resulting in giant gastric folds, excessive mucus secretion, and significant protein loss."
+      },
+      {
+        "src": "S2",
+        "quote": "In children, the disease is self-limiting and only requires supportive treatment."
+      },
+      {
+        "src": "S4",
+        "quote": "In adults, the condition is considered a premalignant disorder with a progressive clinical course."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Treatment depends on the age of the patient. In children, the disease is usually self-limiting and resolves with supportive care, such as protein-rich food and albumin infusions. In adults, the disease can be more persistent and may require medication to block the growth signals in the stomach, or surgery in severe cases. Adults also have a higher risk of developing stomach cancer over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In children, the disease is self-limiting and only requires supportive treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "In adults, the condition is considered a premalignant disorder with a progressive clinical course."
+        },
+        {
+          "src": "S4",
+          "quote": "In severe cases of MD that are refractory to medical therapy, with persistent and debilitating symptoms, such as refractory hypoalbuminemia or refractory gastrointestinal symptoms or suspected malignant transformation, a total or subtotal gastrectomy may be required."
+        },
+        {
+          "src": "S2",
+          "quote": "Supportive treatment of MD includes albumin infusion to correct hypo-albuminemia, as well as diuretics, fluid restriction, and a high-protein diet."
+        },
+        {
+          "src": "S4",
+          "quote": "Cetuximab, an EGFR inhibitor, is a recombinant chimeric IgG1 monoclonal antibody that specifically binds to the extracellular domain of the EGF receptor, thereby blocking the binding of ligands such as TGF-α."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, fewer than 1000 cases have been reported."
+        }
+      ],
+      "value": "Fewer than 1,000 cases"
+    },
+    {
+      "text": "Who it affects most",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease predominantly affects adults, with most cases diagnosed in the fourth to sixth decades of life. Males are affected more than females."
+        }
+      ],
+      "value": "Middle-aged men"
+    },
+    {
+      "text": "Main cause of swelling",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic protein loss may lead to hypoalbuminemia, resulting in peripheral edema and ascites."
+        }
+      ],
+      "value": "Protein loss"
+    },
+    {
+      "text": "Risk in adults",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In adults, the condition is considered a premalignant disorder with a progressive clinical course."
+        }
+      ],
+      "value": "Premalignant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A trigger, such as a virus or bacteria, causes the stomach lining to produce too much of a growth signal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One proposed pathogenic mechanism in MD involves the abnormal accumulation of local TGF-α secondary to infection-related injury of the gastric mucosa."
+        }
+      ]
+    },
+    {
+      "text": "This growth signal makes the mucus cells in the stomach grow and thicken the lining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Through enhanced signaling to the EGFR, the overexpressed TGF-α stimulates foveolar mucus cell proliferation, enhances mucin secretion, and inhibits acid secretion."
+        }
+      ]
+    },
+    {
+      "text": "The thickened lining becomes leaky, allowing protein from the blood to escape into the stomach.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "TGF-α also contributes to the disruption of tight junctions between gastric epithelial cells, resulting in the leakage of serum proteins into the gastrointestinal lumen - a process known as PLE."
+        }
+      ]
+    },
+    {
+      "text": "The loss of protein leads to low levels in the blood, causing swelling in the legs and belly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic protein loss may lead to hypoalbuminemia, resulting in peripheral edema and ascites."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, the disease often starts after a viral illness and usually goes away on its own within a few weeks or months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In children, the disease is self-limiting and only requires supportive treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Children with MD often demonstrate a prodromal phase caused by a transient viral infection, followed by edema and gastro-intestinal symptoms, including emesis, epigastric pain, anorexia, diarrhea, vomiting, and abdominal pain."
+        },
+        {
+          "src": "S2",
+          "quote": "As infection resolves spontaneously, MD usually resolves within several weeks to months."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adults, the disease is often long-lasting and can lead to weight loss, malnutrition, and an increased risk of stomach cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In adults, the condition is considered a premalignant disorder with a progressive clinical course."
+        },
+        {
+          "src": "S4",
+          "quote": "One study reported 5- and 10-year survival rates of 72.7% and 65%, respectively, with 8.9% of patients developing gastric cancer over a 10-year follow-up period."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Malnutrition: Frequent (79-30%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The stomach lining becomes very thick, especially in the upper part, which can cause pain, nausea, and a feeling of fullness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MD is characterized by the presence of enlarged gastric mucosal folds predominantly in the proximal stomach, reduced gastric acid secretion, and a protein-losing enteropathy (PLE) leading to hypoalbuminemia."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with MD commonly present with nonspecific gastrointestinal symptoms such as epigastric pain, nausea, vomiting, and early satiety."
+        }
+      ],
+      "part": "Stomach",
+      "name": "Stomach"
+    },
+    {
+      "text": "Loss of protein from the blood can cause swelling in the legs, hands, and around the eyes, as well as fluid in the belly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic protein loss may lead to hypoalbuminemia, resulting in peripheral edema and ascites."
+        },
+        {
+          "src": "S2",
+          "quote": "Two-week history of vomiting and periorbital edema"
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Adults with the condition should have a camera test of the stomach every year to check for any changes that could lead to cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "annual esophagogastroduodenoscopy should be considered in all patients as part of routine gastric cancer surveillance."
+        }
+      ],
+      "organ": "Stomach",
+      "test": "Endoscopy",
+      "who": "Adults",
+      "start": "Diagnosis",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The main way to diagnose the condition is with a camera test of the stomach (endoscopy) and a tissue sample (biopsy). The biopsy shows a specific pattern of thickened cells and a loss of acid-producing glands.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A gastroscopy with biopsy is the gold standard for the diagnosis of MD."
+        },
+        {
+          "src": "S4",
+          "quote": "Gastric biopsies in MD characteristically reveal foveolar hyperplasia (Figure ) along with a marked reduction or complete absence of oxyntic glands, typically with sparing of the antrum."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests are used to check for low protein levels and to look for infections like cytomegalovirus (CMV) and Helicobacter pylori.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laboratory evaluation should include a complete blood count, metabolic panel, serum gastrin, and serology for H. pylori and CMV."
+        },
+        {
+          "src": "S4",
+          "quote": "Hypoalbuminemia is a hallmark feature due to protein-losing gastropathy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other stomach problems, such as Zollinger-Ellison syndrome or lymphocytic gastritis, which also cause thickened stomach folds.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MD should be distinguished from other hypertrophic gastropathies such as Zollinger-Ellison syndrome (ZES) and lymphocytic gastritis, all of which exhibit generalized rugal hypertrophy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Zollinger-Ellison syndrome can look similar, but it is caused by too much stomach acid, whereas Ménétrier disease has low acid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ZES is characterized by hypergastrinemia and increased acid secretion, unlike MD which presents with hypochlorhydria and normal serum gastrin levels."
+        }
+      ],
+      "name": "Zollinger-Ellison syndrome"
+    },
+    {
+      "text": "Lymphocytic gastritis can also cause thickened stomach folds, but it is distinguished by a high number of immune cells in the stomach lining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypertrophic lymphocytic gastritis can present with giant mucosal folds in the fundus, resembling MD, and similarly demonstrates relative antral sparing. However, it is distinguished histologically by diffuse, severe inflammation and a marked increase in intraepithelial lymphocytes."
+        }
+      ],
+      "name": "Lymphocytic gastritis"
+    },
+    {
+      "text": "Gastric lymphoma can cause thickened folds, but it does not cause the same type of protein loss seen in Ménétrier disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gastric lymphoma can present with thickened gastric folds; however, there is no PLE as seen in MD;"
+        }
+      ],
+      "name": "Gastric lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care is the main treatment for children, as the disease usually goes away on its own. This includes a high-protein diet and giving albumin (a blood protein) through a drip to reduce swelling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatment of MD includes albumin infusion to correct hypo-albuminemia, as well as diuretics, fluid restriction, and a high-protein diet."
+        },
+        {
+          "src": "S2",
+          "quote": "In children, the disease is self-limiting and only requires supportive treatment."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and low protein levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If an infection like Helicobacter pylori or cytomegalovirus (CMV) is found, treating it with antibiotics or antivirals can sometimes help the disease resolve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with MD should be treated for H. pylori and CMV if the tests for these infections are positive."
+        },
+        {
+          "src": "S4",
+          "quote": "This is because it has been shown that eradicating H. pylori improves the disease conditions in some patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Similarly, treatment with ganciclovir is effective in certain CMV-related cases."
+        }
+      ],
+      "name": "Infection treatment",
+      "use": "To treat the underlying trigger",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cetuximab is a medicine that blocks the growth signals in the stomach. A small study in adults showed it could quickly improve symptoms and reduce the thickening of the stomach lining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cetuximab, an EGFR inhibitor, is a recombinant chimeric IgG1 monoclonal antibody that specifically binds to the extracellular domain of the EGF receptor, thereby blocking the binding of ligands such as TGF-α."
+        },
+        {
+          "src": "S4",
+          "quote": "This phase I, single-arm, open-label study assessed the efficacy of cetuximab. Nine adult patients with symptomatic MD received weekly infusions of cetuximab over four weeks. The trial demonstrated rapid and sustained clinical improvement, including resolution of hypoalbuminemia, reduction in peripheral edema, and weight gain."
+        },
+        {
+          "src": "S4",
+          "quote": "Endoscopic and histological assessments showed decreased rugal hypertrophy, reduced foveolar hyperplasia, lower epithelial proliferation (Ki-67), and partial restoration of gastric gland architecture."
+        }
+      ],
+      "name": "Cetuximab",
+      "use": "To block growth signals in the stomach",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Octreotide is a medicine that has been used in some cases to help improve symptoms and the appearance of the stomach lining, but the evidence is limited to small case reports.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Octreotide is a somatostatin analog that has shown significant benefits in case reports on MD."
+        },
+        {
+          "src": "S4",
+          "quote": "Case reports have demonstrated clinical, endoscopic, and histological improvement after a few months of therapy."
+        }
+      ],
+      "name": "Octreotide",
+      "use": "To improve symptoms and stomach lining",
+      "watch": "Limited evidence",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease is usually not inherited. However, there are rare reports of it running in families, which suggests a genetic factor may play a small role in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although most cases are sporadic, rare familial occurrences have been reported, suggesting a possible but limited genetic contribution."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A high-protein diet is recommended as part of supportive treatment to help correct low protein levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatment of MD includes albumin infusion to correct hypo-albuminemia, as well as diuretics, fluid restriction, and a high-protein diet."
+        }
+      ],
+      "title": "Diet"
+    },
+    {
+      "text": "People with the condition may need to limit their fluid and salt intake to help manage swelling, especially if they have fluid in their belly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatment of MD includes albumin infusion to correct hypo-albuminemia, as well as diuretics, fluid restriction, and a high-protein diet."
+        },
+        {
+          "src": "S2",
+          "quote": "Diuretics, fluid and salt restriction, albumin infusion, high-protein diet, ranitidine, trimethoprimsulfamethoxazole"
+        }
+      ],
+      "title": "Fluid and salt"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is Helicobacter pylori a cause?",
+      "a": {
+        "text": "Some sources suggest Helicobacter pylori is a potential cause, especially in adults, and that treating it can help.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Helicobacter pylori ( H. pylori ) infection has also been proposed as a potential trigger in MD, particularly in adults."
+          },
+          {
+            "src": "S4",
+            "quote": "This is because it has been shown that eradicating H. pylori improves the disease conditions in some patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources think the link may be a coincidence, as the infection is very common.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "As H. pylori is the only known causative organism that is not a transient infection, we believe that the association between MD and H. pylori is a coincidence."
+          },
+          {
+            "src": "S2",
+            "quote": "However, given the high incidence of H. pylori infection, these associations may be coincidental."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's symptoms?",
+        "Do we need to test for infections like CMV or Helicobacter pylori?",
+        "How will we know if the disease is getting better?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What changes should we make to the diet?",
+        "How often will we need blood tests to check protein levels?",
+        "What are the signs that the treatment is not working?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will we need a camera test of the stomach?",
+        "What are the long-term risks of this condition?",
+        "When can we expect the disease to go away?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not fully understood, and more research is needed to understand the role of genetics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of MD is still uncertain."
+        },
+        {
+          "src": "S2",
+          "quote": "New possible mechanisms and the involvement of genetics in the pathophysiology of MD have been suggested but require further investigation."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if current treatments can reduce the long-term risk of stomach cancer in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given the lack of data on whether current medical therapies reduce the long-term risk of malignancy, and in light of high relapse rates reported after treatment discontinuation - even in asymptomatic individuals - annual esophagogastroduodenoscopy should be considered in all patients as part of routine gastric cancer surveillance."
+        }
+      ]
+    }
+  ]
+}

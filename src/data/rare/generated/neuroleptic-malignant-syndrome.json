@@ -1,0 +1,973 @@
+{
+  "orpha": "94093",
+  "slug": "neuroleptic-malignant-syndrome",
+  "name": "Neuroleptic malignant syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:94093",
+      "url": "https://www.orpha.net/en/disease/detail/94093",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gurrera 2011: An international consensus study of neuroleptic malignant syndrome diagnostic criteria using the Delphi method",
+      "url": "https://doi.org/10.4088/jcp.10m06438",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Velamoor 1998: Neuroleptic malignant syndrome. Recognition, prevention and management",
+      "url": "https://doi.org/10.2165/00002018-199819010-00006",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Velamoor 2017: Neuroleptic malignant syndrome: A neuro-psychiatric emergency: Recognition, prevention, and management",
+      "url": "https://doi.org/10.1016/j.ajp.2017.05.004",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Zubenko 1983: Management of a case of neuroleptic malignant syndrome with bromocriptine",
+      "url": "https://doi.org/10.1176/ajp.140.12.1619",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Susman 2001: Clinical management of neuroleptic malignant syndrome",
+      "url": "https://doi.org/10.1023/a:1010389215197",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Pileggi 2016: Neuroleptic Malignant Syndrome",
+      "url": "https://doi.org/10.1177/1060028016657553",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Oruch 2017: Neuroleptic malignant syndrome: an easily overlooked neurologic emergency",
+      "url": "https://doi.org/10.2147/ndt.s118438",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Guinart 2021: A systematic review and pooled, patient-level analysis of predictors of mortality in neuroleptic malignant syndrome",
+      "url": "https://doi.org/10.1111/acps.13359",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Ghaziuddin 2017: Neuroleptic Malignant Syndrome/Malignant Catatonia in Child Psychiatry: Literature Review and a Case Series",
+      "url": "https://doi.org/10.1089/cap.2016.0180",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Kuhlwilm 2020: The neuroleptic malignant syndrome-a systematic case series analysis focusing on therapy regimes and outcome",
+      "url": "https://doi.org/10.1111/acps.13215",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Guinart 2021: Risk Factors, Incidence, and Outcomes of Neuroleptic Malignant Syndrome on Long-Acting Injectable vs Oral Antipsychotics in a Nationwide Schizophrenia Cohort",
+      "url": "https://doi.org/10.1093/schbul/sbab062",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Sato 2003: Efficacy of methylprednisolone pulse therapy on neuroleptic malignant syndrome in Parkinson's disease",
+      "url": "https://doi.org/10.1136/jnnp.74.5.574",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Lao 2020: Antipsychotics and Risk of Neuroleptic Malignant Syndrome: A Population-Based Cohort and Case-Crossover Study",
+      "url": "https://doi.org/10.1007/s40263-020-00767-9",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Iwahashi 1999: CYP2D6 HhaI genotype and the neuroleptic malignant syndrome",
+      "url": "https://doi.org/10.1159/000026557",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Ray 2024: Incidence of Neuroleptic Malignant Syndrome During Antipsychotic Treatment in Children and Youth: A National Cohort Study",
+      "url": "https://doi.org/10.1089/cap.2024.0047",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Escobar-Vidarte 2019: Neuroleptic malignant syndrome in pregnancy: case report and literature review",
+      "url": "https://doi.org/10.1080/14767058.2018.1432591",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neuroleptic malignant syndrome is a rare, serious reaction to antipsychotic medicines. It causes high fever, very stiff muscles, and changes in thinking or awareness.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "It is a rare but potentially fatal disorder characterized by four principal symptoms. These are mental status changes, muscle rigidity, hyperthermia, and autonomic dysfunction."
+      },
+      {
+        "src": "S6",
+        "quote": "Neuroleptic Malignant Syndrome (NMS) is a life threatening complication of antipsychotic therapy."
+      },
+      {
+        "src": "S3",
+        "quote": "Neuroleptic malignant syndrome (NMS) is a rare but potentially lethal form of drug-induced hyperthermia characterised by mental status changes, muscle rigidity, hyperthermia and autonomic dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neuroleptic malignant syndrome is a rare but potentially fatal reaction to antipsychotic medicines. It can also follow withdrawal of dopamine-boosting medicines such as levodopa. The core features are a change in mental status, severe muscle stiffness, high fever, and unstable automatic body functions such as blood pressure and heart rate.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is a rare but potentially fatal disorder characterized by four principal symptoms. These are mental status changes, muscle rigidity, hyperthermia, and autonomic dysfunction."
+        },
+        {
+          "src": "S6",
+          "quote": "Neuroleptic Malignant Syndrome (NMS) is a life threatening complication of antipsychotic therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "Dopaminergic drugs, for example, levodopa, used in Parkinson’s disease, especially when abruptly discontinued may induce NMS as a side effect."
+        }
+      ]
+    },
+    {
+      "text": "An international expert panel agreed on diagnostic criteria: recent exposure to a dopamine-blocking medicine, or withdrawal of a dopamine-boosting medicine; fever above 38.0°C on at least two occasions; muscle stiffness; a change in mental state; a creatine kinase level at least four times the upper limit of normal; and unstable automatic body functions. The panel also set cut-off values for blood pressure and heart rate changes. These criteria still need validation before routine use.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consensus was reached on the fifth round regarding the following criteria: recent dopamine antagonist exposure, or dopamine agonist withdrawal; hyperthermia; rigidity; mental status alteration; creatine kinase elevation; sympathetic nervous system lability; tachycardia plus tachypnea; and a negative work-up for other causes."
+        },
+        {
+          "src": "S2",
+          "quote": "The panel also reached a consensus on the relative importance of these criteria and on the following critical values for quantitative criteria: hyperthermia, > 100.4°F or > 38.0°C on at least 2 occasions; creatine kinase elevation, at least 4 times the upper limit of normal; blood pressure elevation, ≥ 25% above baseline; blood pressure fluctuation, ≥ 20 mm Hg (diastolic) or ≥ 25 mm Hg (systolic) change within 24 hours; tachycardia, ≥ 25% above baseline; and tachypnea, ≥ 50% above baseline."
+        },
+        {
+          "src": "S2",
+          "quote": "They require validation before being applied in clinical settings."
+        }
+      ]
+    },
+    {
+      "text": "There is no single blood test that proves the diagnosis. Blood tests help to rule out other causes and to judge how severe the reaction is. A raised creatine kinase level is a useful indicator and reflects the severity of the condition. A low serum iron level is frequent but not specific. Doctors must also look for infections and other conditions that can look similar.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "As mentioned, there is no diagnostic laboratory test for NMS. Laboratory data only strengthen diagnosis or at least reduce the number of other possibilities."
+        },
+        {
+          "src": "S11",
+          "quote": "A CK level that exceeds 1,000 IU/L is a useful indicator for NMS, – moreover, the degree of elevation reflects the severity of the condition, giving a clue regarding prognosis."
+        },
+        {
+          "src": "S11",
+          "quote": "A low serum iron concentration of 5.71 μmol/L (normal value: 11–32 μmol/L) is frequent in NMS. Although sensitive in 92%–100% of cases it is not a pathognomonic biochemical marker for NMS."
+        },
+        {
+          "src": "S11",
+          "quote": "Clinicians need to investigate other possibilities behind hyperpyrexia, depending on the dimensions of the manifested clinical picture. Other reasons causing fever have to be ruled out, for example, infections of the urinary tract, respiratory system, and CNS (encephalitis and meningitis)."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors include a rapid increase in dose and use of long-acting injectable forms. A nationwide cohort found that changes in antipsychotic treatment, higher doses, and co-treatment with other medicines were associated with higher risk. A study of children and young adults found that first-generation antipsychotics, higher doses, and certain diagnoses were linked to higher incidence. The condition can occur at any age and is more common in men.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In most cases, the syndrome occurs as a result of a rapid increase in a dose of neuroleptic, especially one of the long-acting ones."
+        },
+        {
+          "src": "S19",
+          "quote": "NMS risk factors included antipsychotic treatment change: increased number (odds ratios [OR]: 5.00, 95% CI: 2.56-9.73); decreased number/switch (OR: 2.43, 95% CI: 1.19-4.96); higher antipsychotic dose (>2DDDs-OR: 3.15, 95% CI: 1.61-6.18); co-treatment with anticholinergics (OR: 2.26, 95% CI: 1.57-3.24), lithium (OR: 2.16, 95% CI: 1.30-3.58), benzodiazepines (OR: 2.02, 95% CI: 1.44-3.58); and comorbid cardiovascular disease (OR: 1.73, 95% CI: 1.22-2.45)."
+        },
+        {
+          "src": "S24",
+          "quote": "The following five factors independently predicted increased incidence: age 18-24 years (HR [95% CI] = 2.45 [1.65-3.63]), schizophrenia spectrum and other psychotic disorders (HR = 5.86 [3.16-10.88]), neurodevelopmental disorders (HR = 7.11 [4.02-12.56]), antipsychotic dose >200mg chlorpromazine-equivalents (HR = 1.71 [1.15-2.54]), and first-generation antipsychotics (HR = 4.32 [2.74-6.82])."
+        },
+        {
+          "src": "S11",
+          "quote": "The syndrome has been described in all age groups and occurs more in males than in females."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The reported incidence of NMS was 0.02% to 0.03%, with a mortality rate of 5.6%."
+        },
+        {
+          "src": "S19",
+          "quote": "Incidence of NMS was 1.99 (1.98-2.00) per 10 000 person-years."
+        }
+      ],
+      "value": "0.02% to 0.03% in one review; 1.99 per 10,000 person-years in a nationwide cohort"
+    },
+    {
+      "text": "Core symptoms",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is a rare but potentially fatal disorder characterized by four principal symptoms. These are mental status changes, muscle rigidity, hyperthermia, and autonomic dysfunction."
+        }
+      ],
+      "value": "Mental status changes, muscle rigidity, high fever, and autonomic dysfunction"
+    },
+    {
+      "text": "Most common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Very frequent (99-80%). Fever: Very frequent (99-80%). Mutism: Very frequent (99-80%). Reduced consciousness: Very frequent (99-80%). Extrapyramidal muscular rigidity: Very frequent (99-80%). Abnormal autonomic nervous system physiology: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Sweating, fever, reduced speech, reduced consciousness, muscle stiffness, and autonomic changes are very frequent"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A person on an antipsychotic or who has recently stopped a dopamine-boosting medicine develops a high fever, very stiff muscles, and a change in thinking or awareness. This is a medical emergency that needs immediate hospital care, usually in an intensive care unit.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "If NMS is not diagnosed early and vigorously treated in a fully equipped intensive care unit, , then the condition can be fatal or give rise to permanent morbid sequelae."
+        },
+        {
+          "src": "S6",
+          "quote": "Neuroleptic Malignant Syndrome (NMS) is a life threatening complication of antipsychotic therapy."
+        },
+        {
+          "src": "S6",
+          "quote": "It is a rare but potentially fatal disorder characterized by four principal symptoms. These are mental status changes, muscle rigidity, hyperthermia, and autonomic dysfunction."
+        }
+      ],
+      "sign": "High fever, very stiff muscles, and a change in thinking or awareness in someone taking or recently stopping a relevant medicine"
+    },
+    {
+      "text": "NMS is a rare reaction to some medicines. It can cause trouble breathing or a very fast or uneven heartbeat. These signs suggest the reaction is affecting the heart and lungs and need urgent help.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Electrolyte imbalances can cause serious cardiac arrhythmias that may end up in cardiac arrest if not treated promptly."
+        },
+        {
+          "src": "S12",
+          "quote": "these findings indicate that presence of respiratory alterations, severity of hyperthermia, and older age should alert clinicians to a higher NMS mortality risk"
+        }
+      ],
+      "sign": "Difficulty breathing, or a very fast or irregular heartbeat"
+    }
+  ],
+  "how": [
+    {
+      "text": "A medicine blocks dopamine receptors in the brain, or a dopamine-boosting medicine is stopped suddenly. This causes a sudden drop in dopamine activity.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The molecular basis of NMS is attributed to a sudden pronounced reduction of dopamine activity. This might be due to the withdrawal of dopaminergic agents or to the reduction in dose, or from the antagonism of dopamine receptors with antipsychotics or other dopamine-antagonizing preparations."
+        }
+      ]
+    },
+    {
+      "text": "The medicines used can cause muscle stiffness. The muscles can break down, a process called rhabdomyolysis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "These agents enhance calcium release from the sarcoplasmic reticulum of skeletal myocytes, ultimately causing muscle rigidity and eventually rhabdomyolysis."
+        }
+      ]
+    },
+    {
+      "text": "The stiff, overworked muscles can break down, releasing substances such as myoglobin into the blood. This can damage the kidneys.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Necrosis of skeletal myocytes progresses quickly to rhabdomyolysis, in turn leading to myoglobinemia, hyperkalemia, hyperphosphatemia, hypercalcemia, and hyperuricemia."
+        },
+        {
+          "src": "S11",
+          "quote": "Another problem is myoglobinemia that leads to myoglobinuria which can ultimately promote renal failure."
+        }
+      ]
+    },
+    {
+      "text": "The automatic body systems become unstable, causing changes in blood pressure, heart rate, and sweating.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dysautonomia may include diaphoresis, nausea, vomiting, unstable blood pressure, and cardiac arrhythmias."
+        }
+      ]
+    },
+    {
+      "text": "If not treated quickly, the condition can become life-threatening.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "If NMS is not diagnosed early and vigorously treated in a fully equipped intensive care unit, , then the condition can be fatal or give rise to permanent morbid sequelae."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age. It has been described in children, young adults, and older people. A study of children and young adults found an incidence of 8.9 per 100,000 person-years, with higher risk in those aged 18 to 24.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S24",
+          "quote": "The 1,032,084 patients had 131 NMS cases during 1,472,558 person-years of antipsychotic current use, or 8.9 per 100,000 person-years."
+        },
+        {
+          "src": "S24",
+          "quote": "age 18-24 years (HR [95% CI] = 2.45 [1.65-3.63])"
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In children and adolescents, the condition can present with severe agitation, behaviour changes, and motor or speech changes. It can be mistaken for another disorder, leading to delays in treatment. A case series found that prompt diagnosis allowed successful treatment with benzodiazepines and/or electroconvulsive therapy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The symptoms of NMS/MC include severe agitation, behavior disregulation, motor and speech changes, self-injury and aggression, autonomic instability, and a range of psychiatric symptoms (affective, anxiety, or psychotic symptoms)."
+        },
+        {
+          "src": "S13",
+          "quote": "Patients may be misdiagnosed with another disorder leading to extensive tests and a delay in treatment."
+        },
+        {
+          "src": "S13",
+          "quote": "MC and NMS are life-threatening medical emergencies, which if diagnosed promptly, can be successfully treated with known effective treatments (benzodiazepines and/or electroconvulsive therapy)."
+        }
+      ],
+      "age": "Children and adolescents",
+      "title": "Children and adolescents"
+    },
+    {
+      "text": "A review found that acute respiratory failure, acute kidney problems, infections, and heart failure are significant predictors of a worse outcome in older patients.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Among the elderly, acute respiratory failure, acute renal shutdown, infections (septic shock), and coexisting congestive heart failure are significant predictors of mortality in this rare syndrome."
+        }
+      ],
+      "age": "Older people",
+      "title": "Older people"
+    }
+  ],
+  "body": [
+    {
+      "text": "The person may become drowsy or unresponsive. In some cases, coma can occur. Some people develop a slow pattern on an electroencephalogram, a test that records brain activity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced consciousness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Occasional (29-5%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Almost 50% of patients show an unexplained slow pattern of electroencephalographic (EEG) changes."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Severe muscle stiffness is a core feature. The muscles can break down, a process called rhabdomyolysis, which releases substances into the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Extrapyramidal muscular rigidity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Necrosis of skeletal myocytes progresses quickly to rhabdomyolysis, in turn leading to myoglobinemia, hyperkalemia, hyperphosphatemia, hypercalcemia, and hyperuricemia."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The automatic body systems become unstable, causing a fast heart rate. In some cases, the heart rhythm can become irregular, which can be dangerous.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal autonomic nervous system physiology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Electrolyte imbalances can cause serious cardiac arrhythmias that may end up in cardiac arrest if not treated promptly."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The breakdown of muscle can release myoglobin into the blood, which can damage the kidneys. This can lead to acute kidney injury.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Another problem is myoglobinemia that leads to myoglobinuria which can ultimately promote renal failure."
+        },
+        {
+          "src": "S1",
+          "quote": "Acute kidney injury: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Excessive salivation can lead to aspiration pneumonia, where fluid or saliva enters the lungs. Difficulty breathing or respiratory failure can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aspiration pneumonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Sialorrhea in NMS can also cause aspiration pneumonia, as stated elsewhere."
+        },
+        {
+          "src": "S11",
+          "quote": "The acute respiratory insufficiency is the strongest independent mortality prognosticator."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with psychosis should be watched every day for dehydration and high temperature. Their vital signs should be checked, and any agitation should be noted. This is recommended as a preventive measure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients with psychosis should be monitored daily for dehydration and elevated temperature, have vital signs checked and agitation should be watched for."
+        }
+      ],
+      "organ": "General",
+      "test": "Daily monitoring for dehydration, elevated temperature, vital signs, and agitation",
+      "who": "People with psychosis",
+      "start": "During antipsychotic treatment",
+      "repeat": "Daily"
+    },
+    {
+      "text": "Regular checks of people with psychosis who have recently started antipsychotic medicines, especially long-acting injections, may help spot the syndrome early and start treatment sooner.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Periodic observation of psychotic patients recently started on antipsychotic medications, especially those being treated with depot preparations, may aid to an early diagnosis of the syndrome and lead to early treatment."
+        }
+      ],
+      "organ": "General",
+      "test": "Periodic clinical observation",
+      "who": "Psychotic patients recently started on antipsychotics, especially those on depot preparations",
+      "start": "After starting antipsychotic treatment",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made based on the clinical picture: a recent exposure to a dopamine-blocking medicine or withdrawal of a dopamine-boosting medicine, together with fever, muscle stiffness, a change in mental state, and unstable automatic body functions. There is no single blood test that proves the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consensus was reached on the fifth round regarding the following criteria: recent dopamine antagonist exposure, or dopamine agonist withdrawal; hyperthermia; rigidity; mental status alteration; creatine kinase elevation; sympathetic nervous system lability; tachycardia plus tachypnea; and a negative work-up for other causes."
+        },
+        {
+          "src": "S11",
+          "quote": "As mentioned, there is no diagnostic laboratory test for NMS. Laboratory data only strengthen diagnosis or at least reduce the number of other possibilities."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can judge severity. A raised creatine kinase level is a useful indicator and reflects the severity of the condition. A low serum iron level is frequent but not specific. Doctors must also look for infections and other conditions that can look similar.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A CK level that exceeds 1,000 IU/L is a useful indicator for NMS, – moreover, the degree of elevation reflects the severity of the condition, giving a clue regarding prognosis."
+        },
+        {
+          "src": "S11",
+          "quote": "A low serum iron concentration of 5.71 μmol/L (normal value: 11–32 μmol/L) is frequent in NMS. Although sensitive in 92%–100% of cases it is not a pathognomonic biochemical marker for NMS."
+        },
+        {
+          "src": "S11",
+          "quote": "Clinicians need to investigate other possibilities behind hyperpyrexia, depending on the dimensions of the manifested clinical picture. Other reasons causing fever have to be ruled out, for example, infections of the urinary tract, respiratory system, and CNS (encephalitis and meningitis)."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be easily overlooked, especially when it follows the use of newer atypical antipsychotics. Fever may be delayed by more than 24 hours after the first symptoms. This can lead to diagnostic confusion even among expert clinicians.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A danger is that NMS can be easily overlooked, especially after the prescription of nonconventional antipsychotic agents as first-line treatment to combat psychoses, especially schizophrenia."
+        },
+        {
+          "src": "S11",
+          "quote": "Importantly, hyperpyrexia can be delayed for >24 hours (after the appearance of the first symptoms). This might lead to diagnostic confusion even among expert clinicians."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Serotonin syndrome can look like NMS but is marked by shivering, overactive reflexes, muscle jerks, and unsteady movement. In NMS, the muscle stiffness is usually more severe and the fever is higher.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Milestones that characterize serotonin syndrome are shivering, hyperreflexia, myoclonus, and ataxia."
+        },
+        {
+          "src": "S11",
+          "quote": "If present, rigidity and hyperpyrexia are milder here than anticipated in NMS."
+        }
+      ],
+      "name": "Serotonin syndrome"
+    },
+    {
+      "text": "Malignant hyperthermia is a genetic condition usually triggered by certain anaesthetic medicines. It causes high fever, muscle stiffness, and unstable body functions, similar to NMS, but it happens during or after anaesthesia and is more sudden.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This is a genetic disorder, usually triggered by the inhalation of potent halogenated anesthetics (eg, halothane) or depolarizing neuromuscular junction blockers such as succinylcholine and during induction of general anesthesia. Symptoms are hyperthermia, muscle rigidity, and dysautonomia, identical to that in NMS, though in a more abrupt manner."
+        }
+      ],
+      "name": "Malignant hyperthermia"
+    },
+    {
+      "text": "Malignant catatonia shares high fever and muscle stiffness with NMS. It differs in that it has a longer period of behavioural symptoms, such as psychosis and agitation, before the physical signs appear. The movement problems in malignant catatonia include waxy flexibility and repetitive movements, which are different from the stiffness seen in NMS.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It shares hyperpyrexia and rigidity with NMS, but it differs in the existence of prodromal behavioral symptoms (of some weeks), such as psychosis, agitation, and catatonic excitement."
+        },
+        {
+          "src": "S11",
+          "quote": "The motor symptoms of malignant catatonia are dystonia, waxy flexibility, and repetitive stereotypic movements. These form a category distinct from that usually seen in NMS."
+        }
+      ],
+      "name": "Malignant catatonia"
+    },
+    {
+      "text": "Heat stroke is a condition that can look similar to NMS. A careful review of the person's medicine history is important in all suspected cases.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In all suspected NMS cases, a careful review of drug intake by the patient is mandatory, moreover, a broad list of differential diagnoses in all cases of hyperpyrexia and rigidity, should be drawn-up and evaluated."
+        },
+        {
+          "src": "S11",
+          "quote": "On a clinical basis NMS should be carefully distinguished from the following clinical categories: encephalitis, toxic encephalopathy, malignant hyperthermia, heat stroke, serotonin syndrome (selective serotonin reuptake inhibitors [SSRIs] toxicity), malignant catatonia (neurogenic motor immobility), and status epilepticus."
+        }
+      ],
+      "name": "Heat stroke"
+    },
+    {
+      "text": "Infections such as meningitis and encephalitis can cause fever, confusion, and changes in mental state, similar to NMS. Blood, urine, and cerebrospinal fluid tests can help to rule them out.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinicians need to investigate other possibilities behind hyperpyrexia, depending on the dimensions of the manifested clinical picture. Other reasons causing fever have to be ruled out, for example, infections of the urinary tract, respiratory system, and CNS (encephalitis and meningitis)."
+        },
+        {
+          "src": "S11",
+          "quote": "Blood, urine, and cerebrospinal fluid (CSF) culture and sensitivity tests should be requested. Examination of CSF can exclude meningitis as being causative of fever (pyrexia of an unknown origin) and disturbed mental status."
+        }
+      ],
+      "name": "Infections such as meningitis and encephalitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stopping the medicine that caused the reaction is the first and most important step. This should be done as soon as the condition is suspected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most important aspect of treatment is prevention. This includes reducing risk factors (e.g. dehydration, agitation and exhaustion), early recognition of suspected cases and prompt discontinuation of the offending agent."
+        },
+        {
+          "src": "S10",
+          "quote": "Timely diagnosis and discontinuation of antipsychotic therapy is the first-line treatment, followed by supportive care and pharmacotherapy."
+        }
+      ],
+      "name": "Stopping the causative medicine",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care in an intensive care unit is the mainstay of treatment. This includes cooling the person, giving fluids by vein, and monitoring heart and lung function. The goal is to prevent dehydration and kidney damage from muscle breakdown.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "He/she should be admitted to a well-equipped ICU with circulatory and ventilator support. Active treatment should commence immediately, generally including, first, the removal of the offending agent and effects of its active metabolites (whenever possible) and second, cooling down the patient using cooling blankets and applying ice-packs to the groin and axillae."
+        },
+        {
+          "src": "S11",
+          "quote": "The purpose of IV fluids is to avoid dehydration resulting from hyperpyrexia and to avoid acute renal failure because of highly elevated blood myoglobin that may induce renal damage."
+        }
+      ],
+      "name": "Supportive care in an intensive care unit",
+      "use": "Mainstay of treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dantrolene is a muscle relaxant that has been used to treat the muscle stiffness in NMS. The evidence for its benefit is limited and mostly comes from case reports. A systematic review found no overall difference in the length of treatment compared with supportive care alone, but in severe cases it was associated with lower mortality.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dantrolene has been recommended as a muscle relaxant for treating muscular rigidity, and dopamine-agonist drugs such as bromocriptine have proved to be beneficial."
+        },
+        {
+          "src": "S11",
+          "quote": "The evidence that supports the use of the above-mentioned agents actually is limited because 1) these agents are frequently used anecdotally, since they lack scientific evidence regarding efficiency, 2) absence of evidence-based optimal pharmacologic treatment, and 3) high morbidity and mortality rates in this syndrome."
+        },
+        {
+          "src": "S14",
+          "quote": "Overall, no statistically significant differences regarding mortality rate or duration of treatment were found between dantrolene, bromocriptine, or ECT compared to supportive care."
+        },
+        {
+          "src": "S14",
+          "quote": "A subgroup analysis regarding NMS severity showed that the mortality under specific NMS pharmacotherapy (dantrolene, bromocriptine) and under ECT was significantly lower than under purely symptomatic therapy in severe NMS (P = 0.018)."
+        }
+      ],
+      "name": "Dantrolene",
+      "use": "To treat muscle stiffness",
+      "watch": "Evidence is limited; mostly from case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Bromocriptine is a dopamine-boosting medicine that has been used to treat NMS. It has been reported to be beneficial in case reports, but the evidence is limited. A systematic review found no overall difference in mortality compared with supportive care alone, but in severe cases it was associated with lower mortality.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The authors report a dramatic response of this syndrome to the dopamine agonist bromocriptine mesylate in a patient receiving fluphenazine decanoate."
+        },
+        {
+          "src": "S11",
+          "quote": "Dantrolene has been recommended as a muscle relaxant for treating muscular rigidity, and dopamine-agonist drugs such as bromocriptine have proved to be beneficial."
+        },
+        {
+          "src": "S14",
+          "quote": "Overall, no statistically significant differences regarding mortality rate or duration of treatment were found between dantrolene, bromocriptine, or ECT compared to supportive care."
+        },
+        {
+          "src": "S14",
+          "quote": "A subgroup analysis regarding NMS severity showed that the mortality under specific NMS pharmacotherapy (dantrolene, bromocriptine) and under ECT was significantly lower than under purely symptomatic therapy in severe NMS (P = 0.018)."
+        }
+      ],
+      "name": "Bromocriptine",
+      "use": "To boost dopamine activity",
+      "watch": "Evidence is limited; mostly from case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Amantadine is another medicine that has been used to treat NMS. It has dopamine-boosting and anticholinergic effects. It is considered an alternative, but the evidence for its benefit is limited.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Due to its dopaminergic and anticholinergic pharmacologic effects, amantadine is another alternative."
+        },
+        {
+          "src": "S11",
+          "quote": "The evidence that supports the use of the above-mentioned agents actually is limited because 1) these agents are frequently used anecdotally, since they lack scientific evidence regarding efficiency, 2) absence of evidence-based optimal pharmacologic treatment, and 3) high morbidity and mortality rates in this syndrome."
+        }
+      ],
+      "name": "Amantadine",
+      "use": "Alternative treatment",
+      "watch": "Evidence is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Benzodiazepines are medicines that calm the person and can help with agitation and catatonia. They are considered a good choice for treating these symptoms in NMS.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Minor tranquilizers such as benzodiazepines are a good choice for treating agitation and catatonia."
+        },
+        {
+          "src": "S8",
+          "quote": "Pharmacologic interventions include immediate discontinuation of antipsychotics, judicious use of anticholinergics, and adjunctive benzodiazepines."
+        }
+      ],
+      "name": "Benzodiazepines",
+      "use": "To treat agitation and catatonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Electroconvulsive therapy is a procedure that uses electrical currents to trigger a brief seizure in the brain. It has been used as a second-line treatment for NMS, especially in severe cases that do not respond to other treatments. A systematic review found that in severe cases it was associated with lower mortality than supportive care alone, and it showed the lowest mortality rate among the specific treatments studied.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Electroconvulsive therapy, also somewhat controversial, is identified as a second line of treatment."
+        },
+        {
+          "src": "S14",
+          "quote": "A subgroup analysis regarding NMS severity showed that the mortality under specific NMS pharmacotherapy (dantrolene, bromocriptine) and under ECT was significantly lower than under purely symptomatic therapy in severe NMS (P = 0.018)."
+        },
+        {
+          "src": "S14",
+          "quote": "When regarding severity classification, specific therapies were superior but only in severe cases, and ECT showed the lowest mortality rate."
+        }
+      ],
+      "name": "Electroconvulsive therapy",
+      "use": "Second-line treatment, especially in severe cases",
+      "watch": "Controversial; evidence is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Methylprednisolone pulse therapy is a short course of high-dose steroid medicine. A small study in people with Parkinson's disease who developed NMS found that it reduced the duration of illness and improved symptoms compared with placebo. This study was small and specific to Parkinson's disease, so the results may not apply to all people with NMS.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "In a double blind, placebo controlled study, 20 PD patients with NMS received steroid pulse therapy for three days, and 20 PD patients received placebo."
+        },
+        {
+          "src": "S21",
+          "quote": "NMS in the steroid group healed within 10 days in 17 patients; median value of duration of illness of NMS in this group was 7 days (range 4-20)."
+        },
+        {
+          "src": "S21",
+          "quote": "Steroid pulse therapy is useful in NMS for reducing the illness duration and improving symptoms."
+        }
+      ],
+      "name": "Methylprednisolone pulse therapy",
+      "use": "To reduce illness duration and improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of NMS is unknown. However, some evidence suggests that a genetic factor may play a role. Identical twins and a mother with her two daughters were reported to have NMS, and recent studies indicate a genetic defect as a component in NMS. A study of a gene called CYP2D6 found no significant difference in the frequency of a certain variant between people with NMS and controls, suggesting it may not be a useful marker for predicting the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S11",
+          "quote": "Strong evidence shows that a genetic defect is a major risk factor. Identical twins and a mother with her two daughters were presented with NMS."
+        },
+        {
+          "src": "S11",
+          "quote": "Second, recent studies indicate a genetic defect as a component in NMS, and this actually supports sympathoadrenal hyperactivity as another etiologic model in NMS."
+        },
+        {
+          "src": "S23",
+          "quote": "There was no significant difference in the frequency of the poor metabolizer genotype of CYP2D6 between the cases with a history of NMS and controls (p > 0.05)."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "A person who has had NMS is at higher risk of having it again if they are given the same or a similar medicine. A nationwide cohort found that NMS recurred in 5 of 119 people (4.2%) after they were given an antipsychotic again. Guidelines recommend waiting at least two weeks after the symptoms have fully resolved before considering another antipsychotic, and using a different medicine at a low dose with close monitoring.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "NMS reoccurred in 5 of 119 subjects (4.2%), after a median = 795 (range = 77-839) days after rechallenge with antipsychotics."
+        },
+        {
+          "src": "S3",
+          "quote": "Following an episode of NMS, the patient should be reassessed for further treatment with antipsychotics and rechallenge should not be attempted at least 2 weeks following resolution of symptoms of NMS."
+        },
+        {
+          "src": "S10",
+          "quote": "Antipsychotic rechallenge is often required and should be attempted only after a drug-free period and with a different agent, slowly titrated with close monitoring."
+        }
+      ],
+      "q": "What is the risk of it happening again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After an episode of NMS, the person and their family should be educated about what happened and the risks of future treatment. Consent for further medicine use should be obtained after a clear explanation of the benefits and risks. The person should be advised to drink enough fluids to stay hydrated, which helps to control body temperature and protect the kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient and family should be educated about the episode and consent for further medication use obtained after a clear explanation of the risk-benefit analysis."
+        },
+        {
+          "src": "S11",
+          "quote": "The patient has to be advised to drink sufficient amounts of liquids (water and alcohol-free beverages) to keep the body hydrated, to control body temperature, and to ensure proper kidney function."
+        }
+      ],
+      "title": "After an episode"
+    },
+    {
+      "text": "If a person needs an antipsychotic again after getting better, wait at least 14 days before starting it. This wait is until all remaining symptoms are gone. This includes symptoms of extrapyramidal side effects. Choose a medicine with lower strength. Start with the smallest possible dose. Increase the dose slowly. The goal is to find the lowest dose that controls the psychosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Therapy should be postponed for at least 14 days or more, until all the residual symptoms have subsided (especially those of EPS)."
+        },
+        {
+          "src": "S11",
+          "quote": "An agent of lower potency should be chosen where the possibility of NMS relapse is minimal (or less likely)."
+        },
+        {
+          "src": "S11",
+          "quote": "The initial start dose should be the lowest possible (ie, lowest recommended), where the clinician can increase the dose gradually by titration in order to establish the lowest possible therapeutic level that clinically controls psychosis."
+        }
+      ],
+      "title": "Returning to antipsychotic treatment"
+    },
+    {
+      "text": "NMS can occur during pregnancy. A review of cases in pregnant or recently delivered women found that the condition usually resolved within 3 to 14 days, and the outcomes for the babies were generally good. However, it is considered a life-threatening emergency in pregnancy and needs prompt recognition and treatment.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The occurrence of NMS during pregnancy or gestation is considered a life-threatening obstetric emergency."
+        },
+        {
+          "src": "S27",
+          "quote": "In general, NMS resolves within 3-14 days; most NMS cases reported during pregnancy have involved the use of haloperidol (5 case reports) which is concordant with this report."
+        },
+        {
+          "src": "S27",
+          "quote": "The obstetric results were good in cases reported, only two women showed signs, among them: hyperemesis gravidarum and preterm delivery."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there an effective specific treatment for NMS?",
+      "a": {
+        "text": "Some sources say that specific medicines such as dantrolene and bromocriptine have been beneficial. A case report described a dramatic response to bromocriptine, and a review stated that dantrolene has been recommended and bromocriptine has proved to be beneficial.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The authors report a dramatic response of this syndrome to the dopamine agonist bromocriptine mesylate in a patient receiving fluphenazine decanoate."
+          },
+          {
+            "src": "S11",
+            "quote": "Dantrolene has been recommended as a muscle relaxant for treating muscular rigidity, and dopamine-agonist drugs such as bromocriptine have proved to be beneficial."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that the evidence for these specific treatments is limited and inconsistent. A systematic review found no overall difference in the length of treatment compared with supportive care alone, and noted that the evidence available is inconsistent.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Overall, no statistically significant differences regarding mortality rate or duration of treatment were found between dantrolene, bromocriptine, or ECT compared to supportive care."
+          },
+          {
+            "src": "S14",
+            "quote": "In previous case series, an effect on survival or the duration of the disease could only be observed in part for specific therapies, but the evidence available is inconsistent."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is NMS?",
+      "a": {
+        "text": "One review reported an incidence of 0.02% to 0.03%.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "The reported incidence of NMS was 0.02% to 0.03%, with a mortality rate of 5.6%."
+          }
+        ]
+      },
+      "b": {
+        "text": "A nationwide cohort study found an incidence of 1.99 per 10,000 person-years. A population-based study found an incidence risk of 0.11%.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "Incidence of NMS was 1.99 (1.98-2.00) per 10 000 person-years."
+          },
+          {
+            "src": "S22",
+            "quote": "the incidence risk of NMS was 0.11%."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "When the condition is first suspected",
+      "qs": [
+        "What are the signs that this could be neuroleptic malignant syndrome rather than another condition?",
+        "Which medicine is most likely to have caused this, and how soon should it be stopped?",
+        "What tests will be done to rule out other causes, and what will they show?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the plan for supportive care, and how will my loved one's condition be monitored?",
+        "Are specific medicines such as dantrolene or bromocriptine being considered, and what is the evidence for them?",
+        "What are the main risks during treatment, and how will they be managed?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How long should we wait before considering another antipsychotic, and which one would be safest?",
+        "What signs should we watch for that might suggest the condition is coming back?",
+        "How will my loved one be monitored in the weeks and months after this episode?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of NMS is still unknown. The pathophysiology is not fully understood, and current theories have limitations in explaining all the clinical features of the syndrome.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This illustrates the fact that we still know very little about the pathophysiology of this morbidity, and the exact cause of NMS is still unknown."
+        },
+        {
+          "src": "S11",
+          "quote": "Currently available theories (or hypotheses) have limitations in being able to explain all clinical manifestations of this syndrome and other complications that are precipitated, especially by antipsychotics in general."
+        }
+      ]
+    },
+    {
+      "text": "The optimal treatment for NMS has not been established. There is no general agreement among clinicians about the best medicines to use, and the evidence for the currently used drugs is limited. Most of the published work is based on case reports, meta-analyses, or expert opinions.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The optimal pharmacologic treatment is still to be elucidated, and there is no general agreement among clinicians (especially between internalists and doctors in an ICU) concerning the therapeutic significance of currently used drugs to treat NMS."
+        },
+        {
+          "src": "S11",
+          "quote": "Being a rare condition, most of the published work regarding the lines of treatment of NMS are based on case reports, meta-analysis, or opinions of experts in the field."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some people are more at risk than others. A study of the CYP2D6 gene found no significant difference in the frequency of a certain variant between people with NMS and controls, suggesting it may not be a useful marker for predicting the condition.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "These results suggest that the poor metabolizer and HhaI polymorphism of CYP2D6 may not be a useful molecular marker for predicting the onset of NMS and SMON."
+        },
+        {
+          "src": "S11",
+          "quote": "It is unclear why males <40 years of age are at a greater risk of developing NMS (male:female ratio is 2:1)."
+        }
+      ]
+    }
+  ]
+}

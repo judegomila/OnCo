@@ -1,0 +1,241 @@
+{
+  "orpha": "1724",
+  "slug": "mosaic-trisomy-20-syndrome",
+  "name": "Mosaic trisomy 20 syndrome",
+  "synonyms": [
+    "Mosaic trisomy chromosome 20",
+    "Trisomy 20 mosaicism"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1724",
+      "url": "https://www.orpha.net/en/disease/detail/1724",
+      "kind": "orphanet"
+    },
+    "S11": {
+      "label": "Montplaisir 2019: Mosaic trisomy 20 and mitigation in capital crimes sentencing: A review and case report",
+      "url": "https://doi.org/10.1002/bsl.2422",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Salafsky 2001: Maternal UPD 20 in an infant from a pregnancy with mosaic trisomy 20",
+      "url": "https://doi.org/10.1002/pd.158",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Chen 2020: Prenatal diagnosis of low-level mosaic trisomy 20 by amniocentesis in a pregnancy with a favorable outcome",
+      "url": "https://doi.org/10.1016/j.tjog.2020.01.026",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mosaic trisomy 20 is a genetic condition where some cells have an extra copy of chromosome 20. It can cause a range of features, from no visible signs to developmental delays and physical differences.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "A mosaic form of trisomy 20, in which only some cells or tissues contain the extra chromosome, is a relatively commonly encountered chromosomal abnormality found during prenatal testing, and c. 90% result in a normal phenotype."
+      },
+      {
+        "src": "S11",
+        "quote": "However, despite the absence of a consistent phenotype, certain findings have been reported across multiple cases of mosaic trisomy 20. These include an array of morphological findings, developmental delays, and learning disabilities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mosaic trisomy 20 is a chromosomal abnormality where only some cells contain an extra copy of chromosome 20. It is often found during prenatal testing, and about 90% of cases result in a normal phenotype. However, some individuals may present with a variety of morphological findings, developmental delays, and learning disabilities.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A mosaic form of trisomy 20, in which only some cells or tissues contain the extra chromosome, is a relatively commonly encountered chromosomal abnormality found during prenatal testing, and c. 90% result in a normal phenotype."
+        },
+        {
+          "src": "S11",
+          "quote": "However, despite the absence of a consistent phenotype, certain findings have been reported across multiple cases of mosaic trisomy 20. These include an array of morphological findings, developmental delays, and learning disabilities."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal testing, such as amniocentesis, can detect mosaic trisomy 20. The level of mosaicism may differ between tests, and molecular cytogenetic analysis on uncultured amniocytes is useful for confirmatory diagnosis.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Molecular cytogenetic analysis on uncultured amniocytes is useful for confirmatory diagnosis of the mosaic level in case of mosaic trisomy 20 at amniocentesis with different mosaic levels at different amniocenteses."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Normal Phenotype",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "c. 90% result in a normal phenotype."
+        }
+      ],
+      "value": "90%"
+    },
+    {
+      "text": "Age of Onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An extra copy of chromosome 20 is present in some cells of the body.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A mosaic form of trisomy 20, in which only some cells or tissues contain the extra chromosome, is a relatively commonly encountered chromosomal abnormality found during prenatal testing, and c. 90% result in a normal phenotype."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to a range of physical and developmental differences.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, despite the absence of a consistent phenotype, certain findings have been reported across multiple cases of mosaic trisomy 20. These include an array of morphological findings, developmental delays, and learning disabilities."
+        }
+      ]
+    },
+    {
+      "text": "Some individuals may have no visible signs, while others may experience developmental delays or physical abnormalities.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "c. 90% result in a normal phenotype."
+        },
+        {
+          "src": "S11",
+          "quote": "However, despite the absence of a consistent phenotype, certain findings have been reported across multiple cases of mosaic trisomy 20. These include an array of morphological findings, developmental delays, and learning disabilities."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Floppy infant syndrome, retrognathia, and spinal cord abnormalities are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Very frequent (99-80%). Retrognathia: Frequent (79-30%). Abnormality of the spinal cord: Frequent (79-30%)."
+        }
+      ],
+      "part": "Musculoskeletal",
+      "name": "Musculoskeletal"
+    },
+    {
+      "text": "Depigmentation or hyperpigmentation of the skin is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depigmentation/hyperpigmentation of skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Mild global developmental delay is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mild global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "part": "Developmental",
+      "name": "Developmental"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal testing, such as amniocentesis, can detect mosaic trisomy 20. Molecular cytogenetic analysis on uncultured amniocytes is useful for confirmatory diagnosis.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Molecular cytogenetic analysis on uncultured amniocytes is useful for confirmatory diagnosis of the mosaic level in case of mosaic trisomy 20 at amniocentesis with different mosaic levels at different amniocenteses."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "In one reported case, a child with mosaic trisomy 20 was also found to have maternal uniparental disomy 20, a condition where both copies of a chromosome come from one parent.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Maternal uniparental disomy (UPD) 20 was found in a 35-month-old girl, the product of a pregnancy complicated by a prenatal diagnosis of mosaic trisomy 20."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "How will the level of mosaicism affect my child's development?",
+        "Are there any specific risks associated with this condition?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What kind of support services are available for my child?",
+        "How often should we have follow-up appointments?",
+        "What should we watch for in terms of developmental milestones?"
+      ]
+    },
+    {
+      "when": "Family Planning",
+      "qs": [
+        "What are the chances of this happening again in future pregnancies?",
+        "Are there any genetic tests we can have done?",
+        "What support is available for us as parents?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of mosaic trisomy 20 is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mosaic trisomy 20 syndrome. ORPHA:1724. Also called: Mosaic trisomy chromosome 20; Trisomy 20 mosaicism."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

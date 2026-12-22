@@ -1,0 +1,696 @@
+{
+  "orpha": "2459",
+  "slug": "mansonelliasis",
+  "name": "Mansonelliasis",
+  "synonyms": [
+    "Mansonellosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2459",
+      "url": "https://www.orpha.net/en/disease/detail/2459",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ta-Tang 2021: An Overview of the Management of Mansonellosis",
+      "url": "https://doi.org/10.2147/rrtm.s274684",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ta-Tang 2018: Mansonellosis: current perspectives",
+      "url": "https://doi.org/10.2147/rrtm.s125750",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mediannikov 2018: Mansonellosis, the most neglected human filariasis",
+      "url": "https://doi.org/10.1016/j.nmni.2018.08.016",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mansonelliasis is a chronic infection caused by three types of threadworm-like parasites. It is usually passed by tiny biting insects and most people have no symptoms, though some develop joint pains, headaches or eye changes.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mansonellosis is caused by three filarial parasite species from the genus Mansonella that commonly produce chronic human microfilaraemias: M. ozzardi, M. perstans and M. streptocerca . The disease is widespread in Africa, the Caribbean and South and Central America, and although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+      },
+      {
+        "src": "S3",
+        "quote": "These parasites are transmitted from person to person by bloodsucking females from two families of flies (Diptera)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mansonelliasis is a chronic filarial infection caused by three parasite species: M. ozzardi, M. perstans and M. streptocerca. The adult worms live in body cavities or under the skin, and their tiny offspring, called microfilariae, circulate in the blood or skin. Infection is usually passed by biting midges, and in parts of Latin America by blackflies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mansonellosis is caused by three filarial parasite species from the genus Mansonella that commonly produce chronic human microfilaraemias: M. ozzardi, M. perstans and M. streptocerca ."
+        },
+        {
+          "src": "S2",
+          "quote": "The larvae develop into adult filariae, which commonly reside in the pleural cavity (1); the peritoneal cavity (2) or the subcutaneous dermal layer (3). The female worms produce microfilariae, which are found in peripheral blood ( M. perstans and M. ozzardi ) or found in the skin ( M. ozzardi and M. streptocerca )."
+        },
+        {
+          "src": "S3",
+          "quote": "Biting midges (Ceratopogonidae) transmit all three species of Mansonella , but blackflies (Simuliidae) are also known to play a role in the transmission of M. ozzardi in parts of Latin America."
+        }
+      ]
+    },
+    {
+      "text": "The infection is widespread in Africa and South and Central America. It is thought to affect tens or hundreds of millions of people, but there are no reliable estimates of how many are infected or how much it affects their health. It has received little attention from health agencies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease affects tens, if not hundreds, of millions of the poorest people in Africa and Central and South America, but it is almost completely ignored by both national and international health agencies."
+        },
+        {
+          "src": "S2",
+          "quote": "No robust mansonellosis disease burden estimates have yet been made and the impact the disease has on blood bank stocks and the monitoring of other filarial diseases is not thought to be of sufficient public health importance to justify dedicated disease management interventions."
+        }
+      ]
+    },
+    {
+      "text": "Most people with the infection have no symptoms. When symptoms do occur, they are mild and non-specific: leg chills, joint pains, headaches, fevers and, in some areas, corneal lesions. It is not yet known whether these eye changes cause sight loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+        },
+        {
+          "src": "S2",
+          "quote": "while it is known that M. ozzardi infections cause corneal lesions in endemic areas of the Amazon region, it is not known if these lesions cause visual impairment or, if they do, to what extent those that have these lesions are visual impaired."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made by finding the parasite in a blood sample or a small skin sample. The parasite can be mistaken for other filarial worms. DNA-based tests can tell the species apart more reliably.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is usually performed by detecting microfilariae in peripheral blood or skin without any periodicity."
+        },
+        {
+          "src": "S3",
+          "quote": "The species-diagnostic characters of microfilariae are sometimes difficult to see, and can vary greatly with sample preservation, mounting, and staining procedures,– and hence microfilariae are easily misidentified."
+        },
+        {
+          "src": "S3",
+          "quote": "DNA-based techniques for filarial parasite detection and identification have been proven to be both sensitive and specific, and have now begun to replace light-based microscopy in epidemiological surveys of mansonellosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no single standard treatment. Different drugs work better against different species. Ivermectin is effective against M. ozzardi and M. streptocerca, while diethylcarbamazine plus mebendazole is often used for M. perstans. Doxycycline, which targets bacteria living inside the worm, has shown good results for M. perstans but needs a long course. New shorter treatments are being developed for other worm diseases and may be useful for mansonelliasis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no standard treatment at present for mansonellosis. The combination therapy of diethylcarbamazine plus mebendazole for M. perstans microfilaremia is presently one of the most widely used, but the use of ivermectin has also been proven to be very effective against microfilariae."
+        },
+        {
+          "src": "S3",
+          "quote": "Recently, doxycycline has shown excellent efficacy and safety when used as an antimicrobial against endosymbiotic Wolbachia bacteria harbored by some strains of M. perstans and M. ozzardi ."
+        },
+        {
+          "src": "S2",
+          "quote": "a potentially far greater mansonellosis disease burden impact is likely to come from short-course curative anti- Wolbachia therapeutics, which are presently being developed for onchocerciasis and lymphatic filariasis treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "DEC and ivermectin have been used with good effect to treat M. streptocerca infection."
+        },
+        {
+          "src": "S3",
+          "quote": "The use of ivermectin for treating M. ozzardi has proven to be very effective against microfilariae in a number of studies."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the course of treatment over 6 weeks, which is necessary for this type of therapy, probably makes it impractical for control programs"
+        }
+      ]
+    },
+    {
+      "text": "The infection can interfere with blood donations. Microfilariae can survive in donated blood for over two years, though they do not cause a new infection in the person who receives the blood. Mansonelliasis is not currently part of any major control programme.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the microfilariae from mansonellosis are a major contaminant of blood stocks in the developing world."
+        },
+        {
+          "src": "S2",
+          "quote": "Although it is known that these transfusions cannot establish chronic infections, the microfilariae are known to be able to persist in the blood for over two years and could thus be contributing to transmission."
+        },
+        {
+          "src": "S4",
+          "quote": "Despite accumulating evidence of a high prevalence in endemic areas, there is currently no filariasis control programme targeting mansonellosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease affects tens, if not hundreds, of millions of the poorest people in Africa and Central and South America"
+        }
+      ],
+      "value": "Under 1 in a million in Europe; tens or hundreds of millions in Africa and the Americas"
+    },
+    {
+      "text": "Who is affected",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "How it is passed",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Biting midges (Ceratopogonidae) transmit all three species of Mansonella , but blackflies (Simuliidae) are also known to play a role in the transmission of M. ozzardi in parts of Latin America."
+        }
+      ],
+      "value": "Biting midges; blackflies in parts of Latin America"
+    },
+    {
+      "text": "Usual symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+        }
+      ],
+      "value": "Usually none; sometimes joint pains, headaches, fevers, or eye changes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A female biting midge or blackfly that has fed on an infected person picks up the parasite's tiny offspring.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Microfilariae are ingested by the vector when a female vector takes a blood meal from an infected host."
+        }
+      ]
+    },
+    {
+      "text": "Inside the insect, the parasite matures over 6 to 12 days and moves to the insect's mouthparts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The microfilariae penetrate the insect’s gut and go through several maturation stages in the thoracic flight muscles over 6–12 days before migrating to the head and proboscis, from where they can be transferred to a primate when the vector takes its next blood meal."
+        }
+      ]
+    },
+    {
+      "text": "When the insect bites another person, the infective larvae enter through the bite wound.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During the blood meal, the third-stage (infective) filarial larvae actively break out of the mouthparts and penetrate into skin via the bite wound before migrating and maturing into adult worms."
+        }
+      ]
+    },
+    {
+      "text": "The larvae grow into adult worms in body cavities or under the skin, where the female worms produce offspring that circulate in the blood or skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The larvae develop into adult filariae, which commonly reside in the pleural cavity (1); the peritoneal cavity (2) or the subcutaneous dermal layer (3). The female worms produce microfilariae, which are found in peripheral blood ( M. perstans and M. ozzardi ) or found in the skin ( M. ozzardi and M. streptocerca )."
+        }
+      ]
+    },
+    {
+      "text": "Most people feel nothing. Some develop mild symptoms such as joint pains, headaches, fevers or eye changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infection can happen at any age. In areas where the parasite is common, older people and men tend to have higher infection rates.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "they have shown that in endemic areas, prevalence of M. perstans infection is higher among older age-groups and that men are at more risk of infection than women."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "In endemic areas, infection rates are highest in the oldest age groups studied, and higher in men than women.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As with M. perstans and M. ozzardi and many other filarial infections, prevalence rates of M. streptocerca are highest in the oldest age-groups studied and higher among men than women in endemic areas."
+        }
+      ],
+      "age": "Older age groups",
+      "title": "Older people"
+    }
+  ],
+  "body": [
+    {
+      "text": "The adult worms live in the pleural cavity (around the lungs), the peritoneal cavity (around the abdomen) or under the skin. The offspring circulate in the blood or, for some species, in the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The larvae develop into adult filariae, which commonly reside in the pleural cavity (1); the peritoneal cavity (2) or the subcutaneous dermal layer (3). The female worms produce microfilariae, which are found in peripheral blood ( M. perstans and M. ozzardi ) or found in the skin ( M. ozzardi and M. streptocerca )."
+        }
+      ],
+      "part": "Body cavities and skin",
+      "name": "Body cavities and skin"
+    },
+    {
+      "text": "Some people develop joint pains, leg chills, headaches or fevers. Itching and skin swellings have also been reported, though these are not common and are not specific to this infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "Case reports from tourist-acquired infections have also suggested that M. ozzardi infections can cause fatigue, respiratory problems, dermal swellings, and itching; however, evidence that such symptoms occur regularly in endemic settings is still lacking."
+        }
+      ],
+      "part": "Joints and skin",
+      "name": "Joints and skin"
+    },
+    {
+      "text": "In the Amazon region, M. ozzardi infection has been linked to corneal lesions (changes in the clear front part of the eye). It is not known whether these cause sight loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "while it is known that M. ozzardi infections cause corneal lesions in endemic areas of the Amazon region, it is not known if these lesions cause visual impairment or, if they do, to what extent those that have these lesions are visual impaired."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "M. perstans has been reported to cause yellowish nodules in the conjunctiva (the membrane over the white of the eye), which can sometimes lead to eyelid swelling. It is not clear whether this is caused by M. perstans or by a related parasite.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There has also been ocular pathology ascribed to M. perstans in which yellowish nodules develop in the bulbar conjunctiva; it has been reported that this pathology can on occasion provoke edema of the eyelids and proptosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Whether, however, this pathology is caused by M. perstans or a zoonotic parasite from the Mansonella genus is not presently clear."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "M. streptocerca is found in the skin of the trunk and shoulders. It has been linked to a chronic papular rash (small raised spots) in some endemic areas, though studies have not shown it is more common in infected people than in uninfected people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it has been proposed that infections cause various types of dermatological symptoms in the shoulders and thorax, where the parasite is mostly encountered."
+        },
+        {
+          "src": "S3",
+          "quote": "Chronic papular dermatitis has been encountered in most M. streptocerca -endemic areas and has been reported to be cleared from patients successfully treated for M. streptocerca infections. However, in endemic areas where epidemiological studies have been performed, chronic papular dermatitis is no more common in those patients who have detectable M. streptocerca in their skin snips than in those that do not, and thus at present there is no statistically robust evidence to support the parasites causing any symptoms at all."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The usual way to diagnose mansonelliasis is to look for the parasite's offspring in a blood sample or a small skin sample. The samples can be taken at any time of day or night, because the parasite does not follow a daily pattern in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is usually performed by detecting microfilariae in peripheral blood or skin without any periodicity."
+        },
+        {
+          "src": "S3",
+          "quote": "Traditional parasitological diagnosis, which is based on direct observation of a causative parasite, is still the most common way mansonellosis infections are diagnosed. It is performed by the detection and identification of sheathless Mansonella microfilariae in the skin or blood at any time of day or night."
+        }
+      ]
+    },
+    {
+      "text": "The parasite can be mistaken for other filarial worms, especially Onchocerca volvulus (which causes river blindness). This can lead to false reports of that disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The species-diagnostic characters of microfilariae are sometimes difficult to see, and can vary greatly with sample preservation, mounting, and staining procedures,– and hence microfilariae are easily misidentified."
+        },
+        {
+          "src": "S3",
+          "quote": "difficulties have led to false reports of new onchocerciasis foci and continue to pose a problem for onchocerciasis epidemiological monitoring in the Amazonia focus"
+        }
+      ]
+    },
+    {
+      "text": "DNA-based tests (PCR) can tell the species apart more reliably and are increasingly used in research. They can detect the parasite in blood, skin and other tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DNA-based techniques for filarial parasite detection and identification have been proven to be both sensitive and specific, and have now begun to replace light-based microscopy in epidemiological surveys of mansonellosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Molecular diagnosis may be used to detect microfilariae in both peripheral blood and skin biopsies, and adult worms in other tissues."
+        }
+      ]
+    },
+    {
+      "text": "There is no reliable way to diagnose the infection from symptoms alone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is presently impossible to use the clinical presentation of mansonellosis to make a reliable diagnosis of the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mansonelliasis can be mistaken for onchocerciasis (river blindness) because the parasites look similar under a microscope. DNA tests can tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Their morphology is similar to the pathogenic O. volvulus , and it is especially important to distinguish these two species where they are sympatric, eg, in Amazonia onchocerciasis focus."
+        },
+        {
+          "src": "S3",
+          "quote": "DNA-based techniques for filarial parasite detection and identification have been proven to be both sensitive and specific, and have now begun to replace light-based microscopy in epidemiological surveys of mansonellosis."
+        }
+      ],
+      "name": "Onchocerciasis"
+    },
+    {
+      "text": "M. streptocerca can be mistaken for Onchocerca volvulus. M. streptocerca microfilariae are smaller and thinner, and have hook-shaped tails with nuclei that reach the end. O. volvulus microfilariae have no nuclei in the pointed tail area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "M. streptocerca microfilariae are smaller and thinner (180–240×3–5 μm) than Onchocerca volvulus , and have hook-shaped tails with nuclei that extend to the end (no nuclei are seen in the pointed tail region of O. volvulus microfilariae)."
+        },
+        {
+          "src": "S3",
+          "quote": "In the past, however, in some countries, such as Uganda, M. streptocerca and O. volvulus have been confused, despite the clear morphological differences between them."
+        }
+      ],
+      "name": "Onchocerciasis"
+    },
+    {
+      "text": "M. perstans microfilariae are smaller than Loa loa and Wuchereria bancrofti, have no sheath, and have terminal nuclei that are bigger than the other microfilariae.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "M. perstans is easily distinguishable from other blood-dwelling microfilariae, which have overlapping distributions ( Loa loa or Wuchereria bancrofti ), by their being smaller, their lack of an enveloping sheath, and their tail features (their terminal nuclei are bigger than the other microfilariae)."
+        }
+      ],
+      "name": "Loiasis and lymphatic filariasis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ivermectin is a medicine that kills the parasite's offspring. It has been shown to be very effective against M. ozzardi and M. streptocerca. A single dose can reduce the number of parasites in the blood or skin for a year or more. Some people may have adverse reactions, including a reaction similar to a Mazzotti reaction (an inflammatory response to dying parasites).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The use of ivermectin for treating M. ozzardi has proven to be very effective against microfilariae in a number of studies."
+        },
+        {
+          "src": "S3",
+          "quote": "A single dose of ivermectin given to infected adults was seen to reduce microfilariae densities and provide both short- and long-term reductions in M. ozzardi microfilaraemia."
+        },
+        {
+          "src": "S3",
+          "quote": "Adverse events, however, have been seen in some patients with M. ozzardi treated with ivermectin. Two elderly patients from Argentina developed serious adverse events that resembled a Mazzotti reaction following ivermectin administration, although the patients recovered without sequelae after 2–3 days."
+        },
+        {
+          "src": "S3",
+          "quote": "Fischer et al found that a single dose of 150 μg/kg body weight of ivermectin suppresses microfilaria for a year or more, with 46% of individuals displaying no detectable microfilaria on skin biopsy 1 year after treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "DEC and ivermectin have been used with good effect to treat M. streptocerca infection."
+        }
+      ],
+      "name": "Ivermectin",
+      "use": "M. ozzardi and M. streptocerca",
+      "watch": "Adverse reactions, including a Mazzotti-like reaction",
+      "standing": "In use"
+    },
+    {
+      "text": "Diethylcarbamazine (DEC) is a medicine that kills both the offspring and adult worms. It is used for M. streptocerca and, in combination with mebendazole, for M. perstans. It has been associated with significant adverse reactions in some people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DEC and ivermectin have been used with good effect to treat M. streptocerca infection."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common treatment for M. streptocerca infections is DEC given at 6 mg/kg/day orally in three doses for 12 days."
+        },
+        {
+          "src": "S3",
+          "quote": "The combination therapy of diethylcarbamazine plus mebendazole for M. perstans microfilaremia is presently one of the most widely used"
+        },
+        {
+          "src": "S4",
+          "quote": "Diethylcarbamazine treatment is effective against both microfilariae and adults of M. streptocerca; however, it has been commonly associated with significant adverse drug reactions."
+        }
+      ],
+      "name": "Diethylcarbamazine (DEC)",
+      "use": "M. streptocerca and M. perstans (with mebendazole)",
+      "watch": "Significant adverse drug reactions",
+      "standing": "In use"
+    },
+    {
+      "text": "Mebendazole is a medicine that is used in combination with diethylcarbamazine for M. perstans. It has also been used on its own and appeared to be more active than diethylcarbamazine alone in eliminating the infection in one study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The combination therapy of diethylcarbamazine plus mebendazole for M. perstans microfilaremia is presently one of the most widely used"
+        },
+        {
+          "src": "S3",
+          "quote": "Mebendazole alone was seen to be a good alternative treatment and appeared to be more active than DEC alone in eliminating the infection."
+        }
+      ],
+      "name": "Mebendazole",
+      "use": "M. perstans (with or without diethylcarbamazine)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline is an antibiotic that targets bacteria (Wolbachia) living inside the worm. It has shown excellent efficacy and safety for M. perstans and may be curative. However, it needs to be taken for 6 weeks, which makes it impractical for large-scale treatment programmes. It may not work on all strains of M. perstans, as some may not have the bacteria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently, doxycycline has shown excellent efficacy and safety when used as an antimicrobial against endosymbiotic Wolbachia bacteria harbored by some strains of M. perstans and M. ozzardi ."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the course of treatment over 6 weeks, which is necessary for this type of therapy, probably makes it impractical for control programs, although the fact that it appears to be curative makes it a very desirable therapeutic for travel medicine."
+        },
+        {
+          "src": "S3",
+          "quote": "However, doxycycline treatment may not work on all M. perstans infections, as there is evidence of subspecies genetic diversity among M. perstans parasites and it is presently unclear whether all M. perstans strains harbor the Wolbachia endosymbiont."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "M. perstans (and possibly M. ozzardi)",
+      "watch": "Long 6-week course; may not work on all strains",
+      "standing": "In use"
+    },
+    {
+      "text": "New medicines that target Wolbachia bacteria with shorter treatment courses (3 to 7 days) are being developed for other worm diseases. They may be useful for mansonelliasis in the future, but they are not yet available for this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "new anti- Wolbachia therapeutics with far shorter treatment courses (of 3–7 days) are in the pipeline and could make appealing treatment options throughout the whole Amazon region and beyond."
+        },
+        {
+          "src": "S2",
+          "quote": "a potentially far greater mansonellosis disease burden impact is likely to come from short-course curative anti- Wolbachia therapeutics, which are presently being developed for onchocerciasis and lymphatic filariasis treatment."
+        }
+      ],
+      "name": "New anti-Wolbachia medicines (in development)",
+      "use": "Mansonelliasis (potential future use)",
+      "watch": "Not yet available; need to confirm they interrupt transmission",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Mansonelliasis is not inherited. It is passed from person to person by insect bites.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "These parasites are transmitted from person to person by bloodsucking females from two families of flies (Diptera)."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the infection should be aware that their blood may contain the parasite's offspring, which can survive in donated blood for over two years. Although this does not cause a new infection in the person who receives the blood, it can contribute to transmission.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the microfilariae from mansonellosis are a major contaminant of blood stocks in the developing world."
+        },
+        {
+          "src": "S2",
+          "quote": "Although it is known that these transfusions cannot establish chronic infections, the microfilariae are known to be able to persist in the blood for over two years and could thus be contributing to transmission."
+        }
+      ],
+      "title": "Blood donation"
+    },
+    {
+      "text": "Doxycycline, one of the possible treatments, is not suitable for pregnant women or young children under 8, because they can be affected by neurological disorders.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the fact that doxycycline regimes used for filarial disease treatment also prevent the inclusion of pregnant women and young children under 8 (who can be affected by neurological disorders) from being included in treatment programmes"
+        }
+      ],
+      "title": "Pregnancy and children"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is mansonelliasis harmful?",
+      "a": {
+        "text": "Most experts think the parasites are mostly harmless and only rarely cause mild symptoms. Infection usually causes no symptoms.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "most health experts and policy makers viewing the parasites as largely innocuous and only rarely causing mild clinical symptoms."
+          },
+          {
+            "src": "S2",
+            "quote": "although it is typically asymptomatic it has been associated with mild pathologies including leg-chills, joint-pains, headaches, fevers, and corneal lesions."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some researchers question whether the disease's present perception as being largely benign is fully justified, pointing out that other similar worm diseases have hidden pathologies that were only discovered later.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "there is, thus, scope to question if the disease´s present perception as being largely benign is full justified or just a default position assumed in the absence of supporting data."
+          },
+          {
+            "src": "S2",
+            "quote": "It does, however, highlight that a chronic and really quite well-studied filarial disease, caused by a parasite with a very similar life-cycle to those which cause mansonellosis, can harbour a difficult to detect but not insignificant disease burden."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm which type of Mansonella parasite I have?",
+        "Could my symptoms be caused by something else?",
+        "Do I need any further tests to check for complications?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which treatment is best for my type of infection?",
+        "What side effects should I watch for?",
+        "How long will the treatment take, and how will I know it has worked?"
+      ]
+    },
+    {
+      "when": "Prevention and daily life",
+      "qs": [
+        "How can I protect myself from insect bites?",
+        "Can I donate blood if I have had this infection?",
+        "Do I need to tell my family or close contacts?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known how many people worldwide are infected with mansonelliasis, or how much the disease affects their health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No robust mansonellosis disease burden estimates have yet been made"
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the corneal lesions caused by M. ozzardi lead to sight loss, or to what extent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is not known if these lesions cause visual impairment or, if they do, to what extent those that have these lesions are visual impaired."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether all strains of M. perstans carry the Wolbachia bacteria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is presently unclear whether all M. perstans strains harbor the Wolbachia endosymbiont."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether M. streptocerca carries Wolbachia bacteria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, it is unclear whether M. streptocerca harbors a Wolbachia endosymbiont like M. ozzardi and M. perstans ."
+        }
+      ]
+    },
+    {
+      "text": "The exact vectors (insects) that transmit M. perstans in some areas are not fully identified, and the role of different insects in transmission is not well understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The range and transmission competency of the distinct possible Mansonella spp. vectors have not been identified."
+        },
+        {
+          "src": "S2",
+          "quote": "the behavioural ecology of the South American ceratopogonids involved in M. ozzardi transmission (and presumably M. perstans transmission) is not well understood."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "orpha": "268865",
+  "slug": "neurenteric-cyst",
+  "name": "Neurenteric cyst",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:268865",
+      "url": "https://www.orpha.net/en/disease/detail/268865",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gilchrist 1990: Neurenteric cyst: current management",
+      "url": "https://doi.org/10.1016/0022-3468(90)90512-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "MacMahon 2017: Neurosurgical management of a rare congenital supratentorial neurenteric cyst with associated nasal dermal sinus: case report",
+      "url": "https://doi.org/10.3171/2017.7.peds17123",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Esfahani 2017: Management of an unusual, recurrent neurenteric cyst in an infant: case report and review of the literature",
+      "url": "https://doi.org/10.1007/s00381-017-3487-x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Salehani 2021: Management of a cervical spine neurenteric cyst via an anterior surgical approach: illustrative case",
+      "url": "https://doi.org/10.3171/case20119",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Bejjani 2022: Antenatally diagnosed intraspinal-posterior mediastinal neurenteric cyst - what is the optimal management?",
+      "url": "https://doi.org/10.1016/j.clineuro.2021.107040",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Menéndez 2019: Neurenteric Cyst of the Ventral Craniocervical Junction: Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2019.01.090",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Yamamoto 2017: Intracranial Neurenteric Cyst with an Enhanced Mural Nodule and Melanin Pigmentation: Radiologic-Pathologic Correlation",
+      "url": "https://doi.org/10.1016/j.wneu.2016.09.126",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Wang 2018: Single-Center Clinical Characteristics and Treatment Experience of Foramen Magnum Neurenteric Cyst: Report of 6 Cases and Brief Review of the Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2018.01.097",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Park 2023: Neurenteric cyst of the craniovertebral junction treated to reduce recurrence using different strategies: Two case reports and a literature review",
+      "url": "https://doi.org/10.1097/md.0000000000033844",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Çay 2018: Prenatal diagnosis of mediastinal neurenteric cyst: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s10396-018-0869-y",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Oppenhuizen 2021: Pediatric intracranial neurenteric cyst of the oculomotor nerve: a case-based review",
+      "url": "https://doi.org/10.1007/s00381-021-05308-3",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Barretta 2024: A rare case of split notochord syndrome with neurenteric cyst: clinical challenges, surgical approach, and literature review",
+      "url": "https://doi.org/10.1007/s00381-024-06664-6",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Ramos-Zúñiga 2011: Long-term follow-up and pregnancy in a patient with neurenteric cyst: case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21951888/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "A neurenteric cyst is a rare, non-cancerous birth defect. It forms when the gut and nervous system fail to separate properly in the womb.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Neurenteric cysts are rare congenital remnants formed by a failure of separation between endoderm and ectoderm in utero."
+      },
+      {
+        "src": "S7",
+        "quote": "Neurenteric cysts (NCs) are rare, non-neoplastic lesions arising from a failure of dissolution of the transient neurenteric canal between the foregut and the notochord."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neurenteric cysts are rare congenital anomalies arising from a failure of separation between the endoderm and neuroectoderm during the third week of embryogenesis. They are most frequently located in the intradural extramedullary space of the lower cervical and upper thoracic spine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Central nervous system neurenteric cysts (NCs) represent a rare entity thought to arise from failure of the separation of endodermal and neuroectodermal elements during week 3 of embryogenesis."
+        },
+        {
+          "src": "S7",
+          "quote": "They are most frequently seen in the intradural extramedullary space in the lower cervical and upper thoracic spine."
+        }
+      ]
+    },
+    {
+      "text": "The cysts are usually lined by epithelium that secretes proteinaceous material. Most cases are associated with multisystem malformation disorders, although solitary cases do occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NCs are typically lined by nonciliated, simple, pseudostratified, and cuboidal or columnar epithelium with cells characteristically secreting large amounts of proteinaceous material."
+        },
+        {
+          "src": "S5",
+          "quote": "Most NCs are associated with multisystem malformation disorders, making a solitary extramedullary NC a rare entity."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation varies by location and age. In one infant, a cervical cyst presented with neck stiffness and irritability. In one adult, a cervical cyst presented with progressive leg weakness. In one group of patients with foramen magnum cysts, occipital headache and cranial nerve injury were the most common symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe a case of a 7-month-old male with a large cervical neurenteric cyst presenting with intermittent neck stiffness and irritability."
+        },
+        {
+          "src": "S5",
+          "quote": "A 45-year-old man presented with progressive right lower-extremity weakness and an inability to walk."
+        },
+        {
+          "src": "S9",
+          "quote": "Occipital headache along with cranial nerve injury were the most common symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) is used to find the cyst. Typical findings include a T2-hyperintense cystic lesion. Signal intensity on T1-weighted images can vary depending on the protein content of the cyst.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They are typically located in the lower cervical and upper thoracic spine and demonstrate hyperintensity on T2-weighted magnetic resonance imaging (MRI) sequences."
+        },
+        {
+          "src": "S10",
+          "quote": "Typical MRI findings of neurenteric cysts are isointense on T1-weighted images and hyperintense on T2-weighted images. However, they can appear differently on T1 weighted images, depending on protein content of the cysts."
+        }
+      ]
+    },
+    {
+      "text": "Surgical resection is the mainstay of treatment, with the goal of complete removal. In cases where complete removal is difficult, partial resection or cysto-subarachnoid shunting may be considered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Complete excision is the treatment of choice."
+        },
+        {
+          "src": "S10",
+          "quote": "If performing a complete surgical removal is difficult, partial surgical removal, using a cysto-subarachnoid shunt and stabilization, such as screw fixation, could be an alternative treatment option to reduce the risk of mortality and morbidity."
+        }
+      ]
+    },
+    {
+      "text": "Recurrence rates vary widely in the literature, ranging from 0% to 37%. In one case, the patient was scheduled for periodic follow-up with MRI to monitor for recurrence.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rates of recurrence for NCs, regardless of location, ranged from 0% to 37% in a recent case series and literature review."
+        },
+        {
+          "src": "S5",
+          "quote": "He will return to the clinic periodically for follow-up and surveillance MRI."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Percentage of spinal cord lesions that are neurenteric cysts",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They account for 0.7-1.3% of all spinal cord lesions and are typically intradural extramedullary lesions located near the cervicothoracic junction."
+        }
+      ],
+      "value": "0.7-1.3%"
+    },
+    {
+      "text": "Recurrence risk",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rates of recurrence for NCs, regardless of location, ranged from 0% to 37% in a recent case series and literature review."
+        }
+      ],
+      "value": "0-37%"
+    },
+    {
+      "text": "Gender prevalence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These tumors are 1.5–3 times more common in males than in females and are typically found in infancy or in the second to third decades of life."
+        }
+      ],
+      "value": "1.5-3x more common in males"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During the third week of pregnancy, the gut (endoderm) and nervous system (neuroectoderm) fail to separate completely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Central nervous system neurenteric cysts (NCs) represent a rare entity thought to arise from failure of the separation of endodermal and neuroectodermal elements during week 3 of embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This leaves a remnant of tissue that forms a cyst.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurenteric cysts are rare congenital remnants formed by a failure of separation between endoderm and ectoderm in utero."
+        }
+      ]
+    },
+    {
+      "text": "The cells lining the cyst include goblet cells, which secrete a thick, sticky fluid (mucin).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hematoxylin-eosin staining showed that the cysts were lined by cuboidal or simple columnar epithelium with or without cilia containing frequent goblet cells, which produce secretions such as mucin."
+        }
+      ]
+    },
+    {
+      "text": "As the cyst fills with this fluid, it grows larger.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "This secreted material, which it is thought to be the main cause of cyst growth, is mostly transparent and viscous or milky."
+        }
+      ]
+    },
+    {
+      "text": "This pressure causes symptoms such as pain, numbness, or weakness in the arms or legs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A patient with a neurenteric cyst in the craniovertebral junction may present with symptoms of myelopathy, radiculopathy due to spinal cord or nerve root compression, recurrent meningitis, or pain."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal/Infancy: Cysts may present in early life with neck stiffness or irritability.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "We describe a case of a 7-month-old male with a large cervical neurenteric cyst presenting with intermittent neck stiffness and irritability."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Childhood/Adolescence: Cysts are classically a disease of late childhood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is classically a disease of late childhood, with some rare reports of intrauterine and adult presentation."
+        }
+      ],
+      "age": "Late childhood",
+      "title": "Late childhood"
+    },
+    {
+      "text": "Adults: Cysts are typically found in the second or third decade of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These tumors are 1.5–3 times more common in males than in females and are typically found in infancy or in the second to third decades of life."
+        }
+      ],
+      "age": "Second to third decades",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Most cysts are found in the lower cervical (neck) and upper thoracic (upper back) spine. They can press on the spinal cord or nerve roots, causing symptoms of myelopathy, radiculopathy, or pain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "They are most frequently seen in the intradural extramedullary space in the lower cervical and upper thoracic spine."
+        },
+        {
+          "src": "S10",
+          "quote": "A patient with a neurenteric cyst in the craniovertebral junction may present with symptoms of myelopathy, radiculopathy due to spinal cord or nerve root compression, recurrent meningitis, or pain."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal cord and nerves"
+    },
+    {
+      "text": "In one report, a young man with an intracranial cyst had hearing disturbance and headache. In another, a boy with a cyst on an eye nerve had problems with eye movement.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A 20-year-old man presented with left-sided hearing disturbance and headache."
+        },
+        {
+          "src": "S13",
+          "quote": "We describe an 11-year-old boy who presented to neurosurgical attention with disconjugate gaze, anisocoria, and ptosis."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain and cranial nerves"
+    },
+    {
+      "text": "Chest/Mediastinum: One report describes a cyst in the chest area (mediastinum) that was linked with vertebral anomalies and found on a prenatal scan.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "We present a case of neurenteric cyst associated with vertebral anomalies diagnosed by prenatal ultrasonography at 31 weeks of gestation, which was treated successfully in the early neonatal period."
+        }
+      ],
+      "part": "Chest",
+      "name": "Mediastinum"
+    }
+  ],
+  "checks": [
+    {
+      "text": "MRI is used to monitor for recurrence after surgery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "He will return to the clinic periodically for follow-up and surveillance MRI."
+        }
+      ],
+      "organ": "Spine/Brain",
+      "test": "MRI",
+      "who": "Post-surgical patients",
+      "start": "After surgery",
+      "repeat": "Periodically"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "MRI is used to find the cyst. It usually shows a bright spot on T2-weighted images. The cysts usually do not light up with contrast dye, although the cyst wall sometimes shows slight enhancement.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Typical MRI findings of neurenteric cysts are isointense on T1-weighted images and hyperintense on T2-weighted images."
+        },
+        {
+          "src": "S10",
+          "quote": "The cysts exhibited no contrast enhancement after gadolinium administration, however the cystic wall sometimes exhibited slight contrast enhancement."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan can show enough detail to help remove the whole cyst in one operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging or computed tomography can provide the evaluations needed to facilitate removal of the entire cyst at one operation."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis is made by looking at the tissue under a microscope after surgery. The cyst wall is lined with cells that can include goblet cells, which make a thick fluid called mucin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In general, confirmation of cysts is based on pathological findings; however, we did not obtain any characteristic pathological tissues in case 1."
+        },
+        {
+          "src": "S10",
+          "quote": "Hematoxylin-eosin staining showed that the cysts were lined by cuboidal or simple columnar epithelium with or without cilia containing frequent goblet cells, which produce secretions such as mucin."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Arachnoid cysts: These are fluid-filled sacs that can look similar on scans. In one case, the cyst contained a sticky, gel-like fluid rather than clear spinal fluid, which helped rule out an arachnoid cyst.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinicians should consider neurenteric cyst in the differential diagnosis of arachnoid cyst or epidermoid cyst."
+        },
+        {
+          "src": "S10",
+          "quote": "other diseases, including arachnoid cysts, could be ruled out because the cyst contained sticky gelatin-like material and not cerebrospinal fluid, and the cyst contained inflammations."
+        }
+      ],
+      "name": "Arachnoid cyst"
+    },
+    {
+      "text": "Epidermoid or dermoid cysts: These are other types of cysts that can occur in the same areas. Histology (microscopic examination) is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "histopathology revealed that the intracranial cyst was neurenteric instead of the typical epidermoid or dermoid cyst."
+        }
+      ],
+      "name": "Epidermoid or dermoid cyst"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the cyst is the main treatment. The goal is to remove the whole cyst.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Complete excision is the treatment of choice."
+        },
+        {
+          "src": "S5",
+          "quote": "the ultimate goal of complete resection is largely agreed upon."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "To remove the cyst",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Draining the cyst with a needle is not recommended because, in one case, the cyst came back and the patient had repeated episodes of bacterial meningitis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We caution against image guided aspiration of neurenteric cysts, and suggest a management algorithm based on the available literature."
+        },
+        {
+          "src": "S6",
+          "quote": "However, the cyst recurred and the patient developed recurrent episodes of bacterial meningitis."
+        }
+      ],
+      "name": "Image-guided aspiration",
+      "use": "Not recommended",
+      "watch": "High risk of recurrence and infection (meningitis).",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "One case report describes a woman who had a successful pregnancy and gave birth to a healthy baby after having a neurenteric cyst.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "At age 22, she became pregnant and, after an uneventful gestation, gave birth to a healthy newborn."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "After surgery, one patient worked with physical and occupational therapists and was recommended inpatient rehabilitation because of continued gait instability.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient worked with physical and occupational therapists, who recommended inpatient rehabilitation after discharge because of continued gait instability."
+        }
+      ],
+      "title": "Rehabilitation"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is complete removal always necessary?",
+      "a": {
+        "text": "Some sources state that complete excision is the treatment of choice.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Complete excision is the treatment of choice."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest that partial removal and stabilisation through screw fixation can be a sufficient treatment to eliminate the cause of the cyst growth.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "we suggest that partial removal of a cyst and stabilization through screw fixation are sufficient treatments to eliminate the cause of the cyst growth."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the best surgical approach for my child's specific cyst location?",
+        "What are the risks of not removing the entire cyst wall?",
+        "How will we know if the cyst has come back after surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will we need to have MRI scans to check for recurrence?",
+        "What kind of physical therapy will help my child walk again?",
+        "Are there any signs of infection or meningitis we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Does my child need any special checks for their spine or bones?",
+        "Can my child have a normal life and go to school after recovery?",
+        "Is there a chance this could happen to another child in our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The secreted material is thought to be a main cause of cyst growth.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "This secreted material, which it is thought to be the main cause of cyst growth, is mostly transparent and viscous or milky."
+        }
+      ]
+    },
+    {
+      "text": "There are no established guidelines for managing some complex cases, such as those with split notochord syndrome, so treatment is based on individual judgment.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Given the lack of established guidelines, customized management based on clinical judgment is essential."
+        }
+      ]
+    }
+  ]
+}

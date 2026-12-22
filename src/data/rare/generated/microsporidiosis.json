@@ -1,0 +1,545 @@
+{
+  "orpha": "2552",
+  "slug": "microsporidiosis",
+  "name": "Microsporidiosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2552",
+      "url": "https://www.orpha.net/en/disease/detail/2552",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Han 2021: Microsporidiosis in Humans",
+      "url": "https://doi.org/10.1128/cmr.00010-20",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Han 2018: Therapeutic targets for the treatment of microsporidiosis in humans",
+      "url": "https://doi.org/10.1080/14728222.2018.1538360",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wei 2022: Current Therapy and Therapeutic Targets for Microsporidiosis",
+      "url": "https://doi.org/10.3389/fmicb.2022.835390",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Smith 2017: Three Cases of Neurologic Syndrome Caused by Donor-Derived Microsporidiosis",
+      "url": "https://doi.org/10.3201/eid2303.161580",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Leroy 2018: Case Report: Ocular Microsporidiosis: Case in a Patient Returning from India and Review of the Literature",
+      "url": "https://doi.org/10.4269/ajtmh.18-0015",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mohamed 2021: Disseminated microsporidiosis: An underdiagnosed and emerging opportunistic disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33903300/",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Angitha 2026: Microsporidiosis: An emerging opportunistic parasitic infection",
+      "url": "https://doi.org/10.4103/tp.tp_71_25",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Molina 2002: Fumagillin treatment of intestinal microsporidiosis",
+      "url": "https://doi.org/10.1056/nejmoa012924",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Molina 1993: Intestinal microsporidiosis in human immunodeficiency virus-infected patients with chronic unexplained diarrhea: prevalence and clinical and biologic features",
+      "url": "https://doi.org/10.1093/infdis/167.1.217",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Molina 1998: Albendazole for treatment and prophylaxis of microsporidiosis due to Encephalitozoon intestinalis in patients with AIDS: a randomized double-blind controlled trial",
+      "url": "https://doi.org/10.1086/515268",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Dumond 2021: Epidemiological and clinical study of microsporidiosis in French kidney transplant recipients from 2005 to 2019: TRANS-SPORE registry",
+      "url": "https://doi.org/10.1111/tid.13708",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Microsporidiosis is an infection caused by tiny spore-forming organisms related to fungi. It most often causes long-lasting diarrhoea and poor absorption of food, especially in people whose immune systems are weakened.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Microsporidia are obligate intracellular, spore-forming parasitic fungi which are grouped with the Cryptomycota."
+      },
+      {
+        "src": "S3",
+        "quote": "The most common presentation of microsporidiosis is chronic diarrhea, a significant mortality risk in immune-compromised patients."
+      },
+      {
+        "src": "S13",
+        "quote": "Intestinal microsporidiosis appears to be a frequent cause of unexplained chronic diarrhea in patients with AIDS and is associated with diminished D-xylose absorption."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Microsporidia are obligate intracellular organisms that are now classified as a basal branch of the fungi. About 17 species can infect humans, with Enterocytozoon bieneusi and Encephalitozoon intestinalis being the most common causes of gastrointestinal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phylogenetic analysis suggests that microsporidia are related to the fungi, being grouped with the Cryptomycota as a basal branch or sister group to the fungi."
+        },
+        {
+          "src": "S5",
+          "quote": "Among the approximately 1,500 microsporidian species, 17 species can infect humans. Enterocytozoon bieneusi is the most frequently reported species causing gastrointestinal disease in immune-deficient individuals, followed by Encephalitozoon intestinalis."
+        }
+      ]
+    },
+    {
+      "text": "Infection is usually acquired through the fecal-oral route. It is a significant opportunistic infection in people with advanced HIV, organ transplant recipients, and those on immunosuppressive therapy, though it can also occur in immunocompetent individuals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Horizontal transmission of these infectious spores primarily relies on the fecal-oral route."
+        },
+        {
+          "src": "S2",
+          "quote": "Infection in humans occurs in both immunocompetent and immunodeficient hosts, e.g., in patients with organ transplantation, patients with advanced human immunodeficiency virus (HIV) infection, and patients receiving immune modulatory therapy such as anti-tumor necrosis factor alpha antibody."
+        }
+      ]
+    },
+    {
+      "text": "Gastrointestinal infection is the most common manifestation, presenting as chronic diarrhea and poor absorption of food. However, the organisms can infect virtually any organ system, including the eyes, sinuses, muscles, and central nervous system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal infection is the most common manifestation; however, microsporidia can infect virtually any organ system, and infection has resulted in keratitis, myositis, cholecystitis, sinusitis, and encephalitis."
+        },
+        {
+          "src": "S13",
+          "quote": "Intestinal microsporidiosis appears to be a frequent cause of unexplained chronic diarrhea in patients with AIDS and is associated with diminished D-xylose absorption."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the organisms are not easily visible with routine stains and do not grow in standard culture. It relies on microscopic detection of spores in stool and body fluids, followed by advanced methods for species identification.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis of microsporidiosis is challenging; the organisms are not easily visible with routine Gram staining and do not grow in standard culture media."
+        },
+        {
+          "src": "S11",
+          "quote": "Diagnosis primarily relies on microscopic detection of spores in clinical specimens like stool and body fluids. Advanced methods such as molecular assays, immunofluorescence, and electron microscopy enable species-level identification."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options are limited. Albendazole is effective against various species of microsporidia but has limited efficacy against Enterocytozoon bieneusi. Fumagillin is effective against Enterocytozoon bieneusi but is associated with significant blood-related side effects. Restoring immune function can lead to resolution of the infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both albendazole and fumagillin have efficacy for the treatment of various species of microsporidia; however, albendazole has limited efficacy for the treatment of Enterocytozoon bieneusi."
+        },
+        {
+          "src": "S11",
+          "quote": "Fumagillin is the only proven effective drug against E. bieneusi, demonstrating clearance in 77%–90% of immunocompromised cases (HIV, transplants). However, toxicity – reversible thrombocytopenia (30%–50%), neutropenia, and rare aseptic meningoencephalitis – necessitates hematological monitoring and limits long-term use."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, immune restoration can lead to resolution of infection."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common presentation of microsporidiosis is chronic diarrhea, a significant mortality risk in immune-compromised patients."
+        }
+      ],
+      "value": "Chronic diarrhea"
+    },
+    {
+      "text": "Most common species",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Enterocytozoon bieneusi is the most common microsporidia in human infection."
+        }
+      ],
+      "value": "Enterocytozoon bieneusi"
+    },
+    {
+      "text": "Primary transmission route",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Horizontal transmission of these infectious spores primarily relies on the fecal-oral route."
+        }
+      ],
+      "value": "Fecal-oral"
+    },
+    {
+      "text": "Main treatment for E. bieneusi",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fumagillin is the only proven effective drug against E. bieneusi, demonstrating clearance in 77%–90% of immunocompromised cases (HIV, transplants)."
+        }
+      ],
+      "value": "Fumagillin"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person swallows the spores, usually through the fecal-oral route.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Horizontal transmission of these infectious spores primarily relies on the fecal-oral route."
+        }
+      ]
+    },
+    {
+      "text": "The spores germinate and use a specialized tube to inject their infectious material into host cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Upon appropriate environmental stimulation, the polar tube extrudes (germinates) allowing the microsporidia to inject the sporoplasm into host cells and start to proliferate intracellularly."
+        }
+      ]
+    },
+    {
+      "text": "In people with a weakened immune system, the infection can spread through the blood to other organs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Disseminated microsporidiosis is a life-threatening disease resulting from the haematogenous spread of microsporidia species."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Microsporidiosis can occur at any age, including in children and older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The gut is the most common site of infection, causing chronic diarrhea and poor absorption of food.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal infection is the most common manifestation; however, microsporidia can infect virtually any organ system, and infection has resulted in keratitis, myositis, cholecystitis, sinusitis, and encephalitis."
+        },
+        {
+          "src": "S13",
+          "quote": "Intestinal microsporidiosis appears to be a frequent cause of unexplained chronic diarrhea in patients with AIDS and is associated with diminished D-xylose absorption."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gut"
+    },
+    {
+      "text": "The eyes can be affected, causing keratoconjunctivitis (inflammation of the cornea and conjunctiva).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Here, we report a rare case of microsporidial keratoconjunctivitis in an immunocompetent French patient 3 weeks after returning from India."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The sinuses can become inflamed, leading to sinusitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal infection is the most common manifestation; however, microsporidia can infect virtually any organ system, and infection has resulted in keratitis, myositis, cholecystitis, sinusitis, and encephalitis."
+        }
+      ],
+      "part": "Sinuses",
+      "name": "Sinuses"
+    },
+    {
+      "text": "The muscles can be affected, causing myositis (muscle inflammation).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal infection is the most common manifestation; however, microsporidia can infect virtually any organ system, and infection has resulted in keratitis, myositis, cholecystitis, sinusitis, and encephalitis."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The brain and central nervous system can be involved, causing encephalitis (brain inflammation).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal infection is the most common manifestation; however, microsporidia can infect virtually any organ system, and infection has resulted in keratitis, myositis, cholecystitis, sinusitis, and encephalitis."
+        }
+      ],
+      "part": "Central nervous system",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often missed because the symptoms are non-specific. Doctors must have a high suspicion to order the right tests.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The diagnosis is challenging owing to its subtle nonspecific clinical presentation, which usually reflects the underlying organ involved. Therefore, a high index of suspicion is required for early diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Microscopy of stool and body fluids can detect the spores.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Diagnosis primarily relies on microscopic detection of spores in clinical specimens like stool and body fluids."
+        }
+      ]
+    },
+    {
+      "text": "Advanced methods such as molecular assays are used to identify the specific species of microsporidium.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Advanced methods such as molecular assays, immunofluorescence, and electron microscopy enable species-level identification."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Ocular microsporidiosis can be mistaken for viral keratoconjunctivitis or other causes of keratitis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Indicates ocular microsporidiosis is under-recognized and often misdiagnosed as viral keratoconjunctivitis."
+        }
+      ],
+      "name": "Viral keratoconjunctivitis"
+    },
+    {
+      "text": "Gastrointestinal microsporidiosis can be mistaken for other causes of chronic unexplained diarrhea in people with HIV.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Intestinal microsporidiosis appears to be a frequent cause of unexplained chronic diarrhea in patients with AIDS and is associated with diminished D-xylose absorption."
+        }
+      ],
+      "name": "Other causes of chronic diarrhea"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Albendazole is a medicine that has been shown to clear Encephalitozoon intestinalis from the gut and reduce the risk of the infection coming back.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In human immunodeficiency virus-infected patients with E. intestinalis infection, albendazole has parasitologic and clinical efficacy and reduces the risk of relapse."
+        },
+        {
+          "src": "S2",
+          "quote": "Both albendazole and fumagillin have efficacy for the treatment of various species of microsporidia; however, albendazole has limited efficacy for the treatment of Enterocytozoon bieneusi."
+        }
+      ],
+      "name": "Albendazole",
+      "use": "Treatment of Encephalitozoon intestinalis",
+      "watch": "It has limited effectiveness against Enterocytozoon bieneusi.",
+      "standing": "In use"
+    },
+    {
+      "text": "Fumagillin is a medicine that is effective against Enterocytozoon bieneusi. It has been shown to clear the parasite from the gut in most people with weakened immune systems, but it can cause serious drops in blood cell counts.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Fumagillin is an effective treatment for chronic E. bieneusi infection in immunocompromised patients."
+        },
+        {
+          "src": "S11",
+          "quote": "Fumagillin is the only proven effective drug against E. bieneusi, demonstrating clearance in 77%–90% of immunocompromised cases (HIV, transplants). However, toxicity – reversible thrombocytopenia (30%–50%), neutropenia, and rare aseptic meningoencephalitis – necessitates hematological monitoring and limits long-term use."
+        }
+      ],
+      "name": "Fumagillin",
+      "use": "Treatment of Enterocytozoon bieneusi",
+      "watch": "Can cause low platelet and white blood cell counts, and rarely brain inflammation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Restoring the immune system is a key part of managing the infection and can lead to the infection clearing on its own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition, immune restoration can lead to resolution of infection."
+        }
+      ],
+      "name": "Immune restoration",
+      "use": "Supportive care to help the body fight the infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For eye infections, treatment may involve removing damaged tissue from the cornea and using specific eye drops.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Treatment by corneal debridement combined with fluoroquinolone eye drops allowed complete resolution of the lesions."
+        }
+      ],
+      "name": "Corneal debridement and eye drops",
+      "use": "Treatment of ocular microsporidiosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Itraconazole is a medicine. It has been given with other drugs, such as fumagillin or albendazole, in a few reported cases. It has been used in people with strong and weak immune systems to treat keratoconjunctivitis (inflammation of the eye’s surface and lining), sinusitis (inflammation of the sinuses), and microsporidial stromal keratitis (a microsporidian infection in the clear front layer of the eye). In lab tests, it has slowed the growth of microsporidia a little. But on its own, it has not worked in people with microsporidiosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Itraconazole has demonstrated some microsporidian growth inhibition in vitro ; however it has not been effective as a solitary agent in clinical microsporidiosis. Itraconazole has been used in combination with other drugs (e.g., fumagillin or albendazole) in several clinical cases."
+        },
+        {
+          "src": "S11",
+          "quote": "In both immunocompetent and immunocompromised patients, itraconazole has been used to treat keratoconjunctivitis, sinusitis, and microsporidial stromal keratitis."
+        }
+      ],
+      "name": "Itraconazole",
+      "use": "keratoconjunctivitis, sinusitis, and microsporidial stromal keratitis",
+      "watch": "It has not been effective as a solitary agent in clinical microsporidiosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nitazoxanide has been used in combination with a reduction of the immunosuppressive regimen in kidney transplant recipients. It shows an inconsistent response with frequent relapses, and more trials are required to evaluate its possible role in treating microsporidiosis.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The therapeutic approaches were no treatment (N = 9), reduction of the immunosuppressive regimen (∆IS) (N = 22), fumagillin alone (N = 9), fumagillin and ∆IS (N = 19), and albendazole or nitazoxanide and ∆IS (N = 9)."
+        },
+        {
+          "src": "S11",
+          "quote": "No effective oral alternative exists: Albendazole fails against E. bieneusi (lacks β-tubulin target); nitazoxanide shows inconsistent 50%–70% response with frequent relapses."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, more trials are required to evaluate the possible role of nitazoxanide in treating microsporidiosis."
+        }
+      ],
+      "name": "Nitazoxanide",
+      "use": "microsporidiosis",
+      "watch": "It shows an inconsistent response with frequent relapses, and more trials are required to evaluate its possible role in treating microsporidiosis.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Microsporidiosis is an infection, not a genetic condition, so it is not inherited from parents. It is caught from the environment, usually through contaminated food or water.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "Horizontal transmission of these infectious spores primarily relies on the fecal-oral route."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the infection is spread through the fecal-oral route, good hygiene is important. This includes washing hands, eating properly cooked food, and washing fruits and vegetables carefully.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Adherence to commonly accepted hygiene practices, such as handwashing, eating only properly cooked food, and carefully washing fruits and vegetables, is important for mitigating infection risk."
+        }
+      ],
+      "title": "Prevention and hygiene"
+    },
+    {
+      "text": "Helping the immune system work well again is probably the best way to stop infections and their problems in people whose immune systems are weak.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Restoration of immune function in immunocompromised individuals is probably the most effective approach to prevent both infection acquisition and its complications."
+        }
+      ],
+      "title": "Managing immune health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm which type of microsporidium is causing the infection?",
+        "How likely is it that the symptoms are caused by something else?",
+        "What are the next steps if the initial tests are negative but symptoms continue?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medicine is most likely to work for the specific type of microsporidium we have?",
+        "What side effects should we watch for, and how often will blood tests be needed?",
+        "How long will the treatment last, and how will we know if it is working?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "What specific food and water precautions should we take to prevent getting it again?",
+        "How can we support the immune system to help fight the infection?",
+        "Are there any risks to other family members, and what should they do?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how long the infection lasts or how long a person can shed the spores.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Similarly, little data are available on incubation period, duration of illness/shedding, and likelihood of dissemination in immunocompetent or immunocompromised patients."
+        }
+      ]
+    },
+    {
+      "text": "The best length of treatment for transplant recipients is not well studied, and there is no standard protocol for treating eye infections caused by Enterocytozoon bieneusi.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, in transplant recipients for whom de-escalation of immunosuppression may not be immediately possible, the optimal length of treatment has not been well studied."
+        },
+        {
+          "src": "S11",
+          "quote": "There is also no standardized ocular therapy or an effective curative treatment for E. bieneusi."
+        }
+      ]
+    }
+  ]
+}

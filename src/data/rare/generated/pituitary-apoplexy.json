@@ -1,0 +1,543 @@
+{
+  "orpha": "95613",
+  "slug": "pituitary-apoplexy",
+  "name": "Pituitary apoplexy",
+  "synonyms": [
+    "Pituitary tumor apoplexy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:95613",
+      "url": "https://www.orpha.net/en/disease/detail/95613",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Randeva 1999: Classical pituitary apoplexy: clinical features, management and outcome",
+      "url": "https://doi.org/10.1046/j.1365-2265.1999.00754.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rajasekaran 2011: UK guidelines for the management of pituitary apoplexy",
+      "url": "https://doi.org/10.1111/j.1365-2265.2010.03913.x",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Singh 2015: Management and outcomes of pituitary apoplexy",
+      "url": "https://doi.org/10.3171/2014.10.jns141204",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Almeida 2019: Pituitary Apoplexy: Results of Surgical and Conservative Management Clinical Series and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2019.07.055",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tu 2016: Surgical versus non-surgical treatment for pituitary apoplexy: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.jns.2016.09.047",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Iglesias 2024: Pituitary Apoplexy: An Updated Review",
+      "url": "https://doi.org/10.3390/jcm13092508",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Donegan 2022: Revisiting Pituitary Apoplexy",
+      "url": "https://doi.org/10.1210/jendso/bvac113",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Albani 2016: Multidisciplinary Management of Pituitary Apoplexy",
+      "url": "https://doi.org/10.1155/2016/7951536",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pituitary apoplexy is a sudden, serious event where the pituitary gland bleeds or loses its blood supply. It causes a sudden headache, vomiting, vision problems, and a drop in consciousness.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "It is a clinical syndrome characterized by the sudden onset of headache, vomiting, visual impairment and decreased consciousness caused by haemorrhage and/or infarction of the pituitary gland."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pituitary apoplexy is a medical emergency caused by sudden bleeding or tissue death in the pituitary gland, usually within a tumour. It is most common in men aged 50 to 60 and often presents as the first sign of a previously unknown pituitary tumour.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classical pituitary apoplexy is a medical emergency and rapid replacement with hydrocortisone maybe life saving."
+        },
+        {
+          "src": "S14",
+          "quote": "PA occurs more frequently in men (67.5%, aged 50–60) than women, with a ratio of 2:1, being rare in children and adolescents."
+        },
+        {
+          "src": "S17",
+          "quote": "In more than 80% of the patients, pituitary apoplexy is often the first presentation of an underlying pituitary tumour (especially nonfunctioning adenomas)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with an MRI scan, which is the preferred option for showing the bleeding. Blood tests are taken urgently to check hormone levels and electrolytes. High-dose steroids are given to reduce swelling and replace missing hormones.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Magnetic resonance imaging (MRI) is the preferred option (sensitivity of approximately 90%) because it can visualize and detect hemorrhage, necrosis, and edema within the pituitary gland, the presence of a PitNET, and compression of the optic chiasm and other adjacent structures."
+        },
+        {
+          "src": "S14",
+          "quote": "Blood samples should be taken urgently for the measurement of electrolytes, renal function, liver function, coagulation, blood count, and pituitary function (cortisol, prolactin, free thyroxine, TSH, IGF-1, GH, LH, FSH, and estradiol in women of childbearing age or testosterone in men)."
+        },
+        {
+          "src": "S14",
+          "quote": "The main reason for the use of high doses of glucocorticoids is their anti-inflammatory and antiedematous effects. They are also used as replacement therapy because a high percentage (70%) of patients with PA develop central adrenal insufficiency, which is the hormonal deficiency most often associated with mortality in these patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is either surgery to relieve pressure on the nerves or careful monitoring with medication. Surgery is usually needed if vision or consciousness is worsening. Many patients need hormone replacement, and prolonged follow-up is essential to detect any recurrence.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients without neuro-ophthalmologic symptoms or with mild and stable symptoms and/or signs may be managed conservatively under close supervision. On the other hand, patients with worsening visual acuity, level of consciousness, or visual field defects should undergo urgent MRI to plan surgical decompression."
+        },
+        {
+          "src": "S14",
+          "quote": "Approximately 80% of patients require some form of hormone replacement therapy and around 50% of patients experience partial or complete recovery of pituitary function."
+        },
+        {
+          "src": "S14",
+          "quote": "Therefore, prolonged follow-up of all patients is essential to detect any recurrence regardless of the therapeutic modality used."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Its incidence is around 0.17 episodes per 100,000 person-years and its estimated prevalence is approximately 6.2 cases per 100,000 people."
+        }
+      ],
+      "value": "6.2 per 100,000"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The main symptoms associated with PA are headache (89%), ophthalmoplegia (78%) (mainly due to third cranial nerve palsy, followed by fourth and sixth cranial nerve palsies), vomiting (69%), campimetric defects (64%), and decreased visual acuity (52%)."
+        }
+      ],
+      "value": "89% have headache"
+    },
+    {
+      "text": "Hormone shortage",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Hypopituitarism is frequent, with gonadotropin deficiency being the most common hormone deficiency (75%), followed by corticotropin deficiency (70%) and thyrotropin (50%)."
+        }
+      ],
+      "value": "75% have low sex hormones"
+    },
+    {
+      "text": "Long-term hormone needs",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Approximately 80% of patients require some form of hormone replacement therapy and around 50% of patients experience partial or complete recovery of pituitary function."
+        }
+      ],
+      "value": "80% need replacement"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A pituitary tumour has high metabolic needs that its blood supply may not be able to meet.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Pituitary tumors demonstrate high metabolic needs based on increased [ 18 F]-fluorodeoxyglucose as well as [ 11 C]-L-methionine uptake on positron emission tomography imaging and therefore anything that threatens delivery of this demand can lead to PA."
+        }
+      ]
+    },
+    {
+      "text": "The tumour suddenly bleeds or parts of it die from a lack of oxygen.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pituitary apoplexy (PA) is an acute, life-threatening clinical syndrome caused by hemorrhage and/or infarction of the pituitary gland."
+        }
+      ]
+    },
+    {
+      "text": "The swelling puts pressure on the structures next to the pituitary gland.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Regardless of the underlying mechanism (hemorrhage or infarction), the extent of hemorrhage and/or necrosis causes an increase in intrasellar pressure, resulting in more or less pronounced compression of adjacent structures, which explains the diversity of clinical manifestations observed ( and )."
+        }
+      ]
+    },
+    {
+      "text": "This pressure can cause vision problems.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Superior compression on the optic chiasm is accompanied by alterations in visual acuity and campimetric defects, such as bitemporal hemianopsia, which may occur in up to 75% of patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, but it is rare in children and young people.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PA occurs more frequently in men (67.5%, aged 50–60) than women, with a ratio of 2:1, being rare in children and adolescents."
+        }
+      ],
+      "age": "Children and adolescents",
+      "title": "Rare in young people"
+    },
+    {
+      "text": "It is most common in men between the ages of 50 and 60.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PA occurs more frequently in men (67.5%, aged 50–60) than women, with a ratio of 2:1, being rare in children and adolescents."
+        }
+      ],
+      "age": "50 to 60 years",
+      "title": "Most common age"
+    },
+    {
+      "text": "It can happen during pregnancy or the immediate postpartum period.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PA may occur at any age and sometimes develops during pregnancy or the immediate postpartum period."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "During pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pituitary gland is damaged, leading to a shortage of hormones that control the thyroid, sex hormones, and stress response.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Hypopituitarism is frequent, with gonadotropin deficiency being the most common hormone deficiency (75%), followed by corticotropin deficiency (70%) and thyrotropin (50%)."
+        }
+      ],
+      "part": "Pituitary gland",
+      "name": "Hormone shortage"
+    },
+    {
+      "text": "Pressure on the optic nerve can cause loss of the outer parts of the vision or a drop in visual acuity.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Superior compression on the optic chiasm is accompanied by alterations in visual acuity and campimetric defects, such as bitemporal hemianopsia, which may occur in up to 75% of patients."
+        }
+      ],
+      "part": "Eyes and vision",
+      "name": "Vision loss"
+    },
+    {
+      "text": "Pressure on the nerves in the cavernous sinus can cause weakness of the eye muscles.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Lateral compression can affect the nerve structures of the cavernous sinus, causing oculomotor nerve palsy (ophthalmoplegia) in 50–70% of patients, most frequently affecting the third cranial nerve."
+        }
+      ],
+      "part": "Eye muscles",
+      "name": "Double vision"
+    },
+    {
+      "text": "A lack of cortisol can cause low sodium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Hyponatremia may occur in up to 40% of patients with PA secondary to adrenal insufficiency, central hypothyroidism, or the syndrome of inappropriate secretion of antidiuretic hormone (SIADH)."
+        }
+      ],
+      "part": "Blood and pressure",
+      "name": "Low blood pressure"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Imaging scans are needed to check for tumour regrowth after the initial event.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiotherapy is not indicated immediately as the risk of tumour recurrence is small, but careful follow-up initially with annual imaging is indicated in this group."
+        }
+      ],
+      "organ": "Pituitary gland",
+      "test": "Imaging scan",
+      "who": "Patients in this group",
+      "start": "After the acute episode",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Blood tests are needed to check hormone levels.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Finally, pituitary hormones should be measured to detect possible pituitary hormone deficiencies as well as endocrine conditions of hormone hypersecretion."
+        }
+      ],
+      "organ": "Pituitary gland",
+      "test": "Blood tests",
+      "who": "All patients",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "An MRI scan is the best way to see the bleeding and swelling in the pituitary gland.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Magnetic resonance imaging (MRI) is the preferred option (sensitivity of approximately 90%) because it can visualize and detect hemorrhage, necrosis, and edema within the pituitary gland, the presence of a PitNET, and compression of the optic chiasm and other adjacent structures."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan is less accurate and may miss the bleeding, though it can show a mass in the pituitary area.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A CT scan detects the presence of a sellar mass in more than 80% of cases, but only diagnoses less than 30% of PAs."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests are taken urgently to check hormone levels, especially cortisol, and to check for low sodium.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Blood samples should be taken urgently for the measurement of electrolytes, renal function, liver function, coagulation, blood count, and pituitary function (cortisol, prolactin, free thyroxine, TSH, IGF-1, GH, LH, FSH, and estradiol in women of childbearing age or testosterone in men)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for a subarachnoid haemorrhage, which is bleeding around the brain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is important to differentiate PA from other entities that may cause similar symptoms, such as internal carotid artery aneurysmal rupture, bacterial meningitis, subarachnoid hemorrhage, and adult optic neuritis."
+        }
+      ],
+      "name": "Subarachnoid haemorrhage"
+    },
+    {
+      "text": "It can be mistaken for bacterial meningitis, an infection of the lining of the brain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is important to differentiate PA from other entities that may cause similar symptoms, such as internal carotid artery aneurysmal rupture, bacterial meningitis, subarachnoid hemorrhage, and adult optic neuritis."
+        }
+      ],
+      "name": "Bacterial meningitis"
+    },
+    {
+      "text": "It can be mistaken for a ruptured aneurysm, which is a burst blood vessel in the brain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is important to differentiate PA from other entities that may cause similar symptoms, such as internal carotid artery aneurysmal rupture, bacterial meningitis, subarachnoid hemorrhage, and adult optic neuritis."
+        }
+      ],
+      "name": "Ruptured aneurysm"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hydrocortisone is a steroid given to replace the cortisol the pituitary can no longer make. It is life-saving and can reduce swelling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classical pituitary apoplexy is a medical emergency and rapid replacement with hydrocortisone maybe life saving."
+        },
+        {
+          "src": "S14",
+          "quote": "The main reason for the use of high doses of glucocorticoids is their anti-inflammatory and antiedematous effects. They are also used as replacement therapy because a high percentage (70%) of patients with PA develop central adrenal insufficiency, which is the hormonal deficiency most often associated with mortality in these patients."
+        }
+      ],
+      "name": "Hydrocortisone",
+      "use": "To replace missing cortisol and reduce swelling",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used to relieve pressure on the visual tracts and adjacent structures. It is usually done through the nose.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "If surgical decompression is chosen, the transsphenoidal approach is now preferred because it allows adequate decompression of the visual tracts and adjacent structures in contact with the PA tissue lesion, with lower morbidity and mortality."
+        }
+      ],
+      "name": "Transsphenoidal surgery",
+      "use": "To relieve pressure on the eyes and brain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative management involves close monitoring without surgery. It is suitable for people with mild and stable symptoms.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients without neuro-ophthalmologic symptoms or with mild and stable symptoms and/or signs may be managed conservatively under close supervision."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "For mild or stable cases",
+      "watch": "Requires close monitoring for any worsening of symptoms",
+      "standing": "In use"
+    },
+    {
+      "text": "Thyroid hormone is given if needed. It must only be started after steroid treatment has begun.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Thyroid hormone replacement, if needed, should be administered only after glucocorticoids have been given."
+        }
+      ],
+      "name": "Thyroid hormone",
+      "use": "To replace missing thyroid hormone",
+      "watch": "Must be given after steroids",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pituitary apoplexy itself is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many people need to take hormone replacement therapy.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Approximately 80% of patients require some form of hormone replacement therapy and around 50% of patients experience partial or complete recovery of pituitary function."
+        }
+      ],
+      "title": "Hormone replacement"
+    },
+    {
+      "text": "Vision problems may improve over time, but some people may have a permanent change in their vision.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Visual symptoms may improve with follow-up, although recovery is less likely in patients with unilateral or bilateral vision loss."
+        }
+      ],
+      "title": "Vision"
+    },
+    {
+      "text": "Pituitary apoplexy can happen during pregnancy or the immediate postpartum period.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PA may occur at any age and sometimes develops during pregnancy or the immediate postpartum period."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should surgery be done immediately for everyone?",
+      "a": {
+        "text": "Some experts believe surgery should be done for people with visual field defects or eye muscle weakness.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "The findings of our study suggest that surgical intervention should be advocated for pituitary apoplexy patients with visual field defects and ocular palsy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts believe that careful monitoring with medication is appropriate for selected patients who do not have visual deficits.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "A tailored approach to pituitary apoplexy, one that does not include an absolute need for surgery, is appropriate. Conservative management is appropriate in selected patients presenting without visual deficits."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first hospital visit",
+      "qs": [
+        "Is my condition severe enough to need surgery, or can it be managed with medication?",
+        "What are the risks of not having surgery if my vision is affected?",
+        "How quickly do I need to start steroid treatment?"
+      ]
+    },
+    {
+      "when": "Before leaving hospital",
+      "qs": [
+        "Which hormones will I need to replace, and for how long?",
+        "What symptoms should I watch for that mean I need to go back to hospital?",
+        "When will I have my next MRI scan?"
+      ]
+    },
+    {
+      "when": "At follow-up appointments",
+      "qs": [
+        "Is my vision improving as expected?",
+        "Do I need any changes to my hormone doses?",
+        "Is there any sign that the tumour is growing back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some pituitary tumours bleed or die while others do not.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "However, the underlying molecular pathways are not fully understood and there are currently no molecular markers that predict the development of PA."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear which treatment gives the best results for the majority of patients.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although urgent surgery is required for patients with worsening neurological symptoms, the optimal treatment (conservative or surgical) that will provide the best results for the majority of patients has not yet been clearly established."
+        }
+      ]
+    }
+  ]
+}

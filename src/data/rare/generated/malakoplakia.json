@@ -1,0 +1,517 @@
+{
+  "orpha": "556",
+  "slug": "malakoplakia",
+  "name": "Malakoplakia",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:556",
+      "url": "https://www.orpha.net/en/disease/detail/556",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Simpson 1992: Medical management of ocular malakoplakia",
+      "url": "https://doi.org/10.1016/s0161-6420(92)31993-1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Huang 2026: Malakoplakia mimicking a colonic tumour: imaging findings, non-surgical management and follow up",
+      "url": "https://doi.org/10.1136/bcr-2026-273798",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Thrishulamurthy 2024: Clinical Evaluation and Surgical Management of Ocular Malakoplakia of the Caruncle and Periorbital Region: A Report of Two Case and Literature Review",
+      "url": "https://doi.org/10.1097/iop.0000000000002643",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Mitchell 2019: Malakoplakia of the colon following renal transplantation in a 73 year old woman: report of a case presenting as intestinal perforation",
+      "url": "https://doi.org/10.1186/s13000-019-0799-z",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Nieto-Ríos 2017: Malakoplakia after kidney transplantation: Case report and literature review",
+      "url": "https://doi.org/10.1111/tid.12731",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Polisini 2022: Malakoplakia of the urinary bladder: A review of the literature",
+      "url": "https://doi.org/10.4081/aiua.2022.3.350",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Coates 2016: A Case of Cutaneous Malakoplakia in the Head and Neck Region and Review of the Literature",
+      "url": "https://doi.org/10.1007/s12105-016-0721-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Samian 2019: Malakoplakia of the parotid gland: a case report and review of localised malakoplakia of the head and neck",
+      "url": "https://doi.org/10.1308/rcsann.2019.0024",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Abbasi 2025: Malakoplakia among kidney transplant recipients: case series and literature review",
+      "url": "https://doi.org/10.3389/fimmu.2025.1605146",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Grewal 2022: Malakoplakia Presenting as a Lung Mass in a Lung Transplant Recipient: Case Report",
+      "url": "https://doi.org/10.1016/j.transproceed.2021.11.013",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Malakoplakia is a rare condition that forms granulomatous masses or plaques. It most commonly occurs in people with weakened immunity and is most commonly associated with urinary tract infections due to Escherichia coli.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Malakoplakia - “soft plaque” in Greek - is a rare condition that involves the development of granulomatous masses or plaques, which can affect any organ system."
+      },
+      {
+        "src": "S13",
+        "quote": "Malakoplakia most commonly occurs in patients who are immunocompromised in the setting of organ transplantation, HIV, or malignancy."
+      },
+      {
+        "src": "S13",
+        "quote": "While malakoplakia can affect any organ system, it is most commonly associated with urinary tract infections (UTIs) due to Escherichia coli ( E. coli ) ."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Malakoplakia is a rare granulomatous inflammatory disease characterized by large, granular macrophages that contain distinctive intracytoplasmic inclusions called Michaelis-Gutmann bodies. These bodies represent the calcified remains of incompletely digested bacteria.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Malakoplakia is a chronic inflammatory disease characterized by tissue infiltrates of large granular macrophages containing distinctive intracytoplasmic inclusions termed Michaelis-Gutmann (MG) bodies."
+        },
+        {
+          "src": "S6",
+          "quote": "MG bodies represent the calcified detritus of incompletely digested bacteria within phagolysosomes; although considered pathognomonic, they are not always present."
+        }
+      ]
+    },
+    {
+      "text": "The condition is strongly associated with immunosuppression, particularly in organ transplant recipients, and is frequently linked to Escherichia coli infections. In kidney transplant patients, it often presents as a mass lesion that can mimic malignancy on imaging, requiring histological confirmation for diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malakoplakia most commonly occurs in patients who are immunocompromised in the setting of organ transplantation, HIV, or malignancy."
+        },
+        {
+          "src": "S13",
+          "quote": "While malakoplakia can affect any organ system, it is most commonly associated with urinary tract infections (UTIs) due to Escherichia coli ( E. coli ) ."
+        },
+        {
+          "src": "S7",
+          "quote": "Macroscopically, it can form masses and sometimes it may be confused with neoplasia, which is why histological findings are fundamental for the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment includes antibiotics that can concentrate within macrophages, such as rifampicin, quinolones, or trimethoprim-sulfamethoxazole, the cholinergic agonist bethanechol chloride, tapering or withdrawal of immunosuppressive therapy, and surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapy of malakoplakia includes 1) antibiotic treatment using drugs able to concentrate within macrophages such as rifampicin, quinolone, and trimethoprim-sulfamethoxazole, 2) the cholinergic agonist bethanechol chloride to resolve the lysosomal defect, 3) tapering or withdrawal of immunosuppressive therapy, and 4) surgery."
+        }
+      ]
+    },
+    {
+      "text": "The prognosis is variable and depends on the location and extent of the disease as well as the patient's underlying health. In a review of kidney transplant recipients, malakoplakia improved or completely resolved in 85% of cases, though three patients died.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Prognosis is dependent on the location and extent of disease as well as the underlying health of the patient."
+        },
+        {
+          "src": "S13",
+          "quote": "Three patients died, and malakoplakia improved or completely resolved in 85% of cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common site",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The genitourinary system is the most commonly involved site (over 50% of cases), the bladder being most common, followed by the gastrointestinal tract."
+        }
+      ],
+      "value": "Genitourinary tract"
+    },
+    {
+      "text": "Most common bacteria",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The most common infectious organism was E. coli , present in 42 cases, followed by Klebsiella in five cases."
+        }
+      ],
+      "value": "Escherichia coli"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mean age (± standard deviation) at time of diagnosis was 49.8 ± 14.8 years; 27 (46%) of patients were male."
+        }
+      ],
+      "value": "49.8 years"
+    },
+    {
+      "text": "Key histological feature",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MG bodies represent the calcified detritus of incompletely digested bacteria within phagolysosomes; although considered pathognomonic, they are not always present."
+        }
+      ],
+      "value": "Michaelis-Gutmann bodies"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A defect in macrophage function is hypothesized to prevent the complete digestion of bacteria, leading to the accumulation of partially digested bacterial remains.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology remains incompletely understood but is hypothesized to be related to incomplete clearance of phagocytized bacterial residue by macrophages, which form enlarged phagolysosomes, known as the characteristic Michaelis-Gutmann bodies."
+        }
+      ]
+    },
+    {
+      "text": "These undigested remains calcify to form Michaelis-Gutmann bodies within phagolysosomes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MG bodies represent the calcified detritus of incompletely digested bacteria within phagolysosomes; although considered pathognomonic, they are not always present."
+        }
+      ]
+    },
+    {
+      "text": "Malakoplakia means “soft plaque” in Greek. It is a rare condition. It causes lumps or patches of inflamed tissue. These can form in any part of the body.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malakoplakia - “soft plaque” in Greek - is a rare condition that involves the development of granulomatous masses or plaques, which can affect any organ system."
+        }
+      ]
+    },
+    {
+      "text": "These masses may mimic cancer, which is why histological findings are fundamental for the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Macroscopically, it can form masses and sometimes it may be confused with neoplasia, which is why histological findings are fundamental for the diagnosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Malakoplakia can occur at any age, from infancy to old age, with an average age at presentation of 50 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the average age at presentation is 50 years, patients have ranged from 6 weeks to 85 years old."
+        }
+      ],
+      "age": "6 weeks to 85 years",
+      "title": "Age range"
+    },
+    {
+      "text": "In kidney transplant recipients, the condition most frequently develops within the first two years after the transplant.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Malakoplakia was diagnosed within 2 years of transplantation in 69.8% of cases where time after transplant was reported."
+        }
+      ],
+      "age": "Within 2 years post-transplant",
+      "title": "Post-transplant onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The genitourinary system is the most common site of involvement, with the bladder being the most frequent specific location.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The genitourinary system is the most commonly involved site (over 50% of cases), the bladder being most common, followed by the gastrointestinal tract."
+        }
+      ],
+      "part": "Genitourinary tract",
+      "name": "Genitourinary tract"
+    },
+    {
+      "text": "The gastrointestinal tract is the second most common site after the genitourinary system.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The genitourinary system is the most commonly involved site (over 50% of cases), the bladder being most common, followed by the gastrointestinal tract."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "The skin, particularly in the perianal or genital regions, can also be affected.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The cutaneous form is less prevalent, and most commonly occurs in the perianal or genital regions."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The condition can involve the lungs or the head and neck region, including the parotid gland and tongue.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In soft tissue, the tongue is the most common site."
+        },
+        {
+          "src": "S14",
+          "quote": "Here we describe the clinical course and management of a lung transplant recipient with pulmonary malakoplakia and provide a review of the literature."
+        }
+      ],
+      "part": "Lungs, head and neck",
+      "name": "Lungs, head and neck"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Definitive diagnosis requires pathologic examination of a biopsy or surgical resection specimen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Definitive diagnosis remains dependent on pathologic examination of a biopsy or surgical resection specimen."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, imaging raised clinical suspicion and guided biopsy, but the findings were nonspecific and could mimic malignancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case report demonstrates that imaging may raise clinical suspicion of the disease and guide biopsy and follow-up. However, histological diagnosis remains essential before a decision is made regarding non-surgical management."
+        }
+      ]
+    },
+    {
+      "text": "Urine cultures are often positive, with Escherichia coli being the most commonly isolated organism.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Urine culture was positive in 69.44% with E.coli being isolated in 92% of cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Malakoplakia can be mistaken for malignancy in the colon due to its mass-like appearance on imaging.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Its presentation in the colon as a mass lesion is exceptional and poses a significant diagnostic challenge as it closely mimics malignancy on imaging."
+        }
+      ],
+      "name": "Malignancy"
+    },
+    {
+      "text": "It can also be confused with diverticulitis or other inflammatory conditions, especially when presenting in the colorectal region.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A diagnosis of sub-acute perforated diverticulitis with two phlegmons was proposed."
+        }
+      ],
+      "name": "Diverticulitis"
+    },
+    {
+      "text": "In one reported case, a swelling below the lower lid was initially thought to be lymphoma.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The second case involves a painless swelling below the lower lid in a 23-year-old female, initially suggestive of lymphoma."
+        }
+      ],
+      "name": "Lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fluoroquinolone antibiotics, such as ciprofloxacin, have shown good results in treating malakoplakia in reported cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment with systemic ciprofloxacin, which has good intracellular penetration and activity, led to rapid resolution of the lesion."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient was successfully treated with fluoroquinolone antibiotics, which led to near-complete radiological and endoscopic resolution of the lesion after 2 years."
+        }
+      ],
+      "name": "Fluoroquinolones",
+      "use": "Antibiotic treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trimethoprim-sulfamethoxazole is another antibiotic option that can concentrate within macrophages and is used in the treatment of malakoplakia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapy of malakoplakia includes 1) antibiotic treatment using drugs able to concentrate within macrophages such as rifampicin, quinolone, and trimethoprim-sulfamethoxazole, 2) the cholinergic agonist bethanechol chloride to resolve the lysosomal defect, 3) tapering or withdrawal of immunosuppressive therapy, and 4) surgery."
+        }
+      ],
+      "name": "Trimethoprim-sulfamethoxazole",
+      "use": "Antibiotic treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampicin is an antibiotic that can concentrate within macrophages and is used as part of the treatment regimen for malakoplakia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapy of malakoplakia includes 1) antibiotic treatment using drugs able to concentrate within macrophages such as rifampicin, quinolone, and trimethoprim-sulfamethoxazole, 2) the cholinergic agonist bethanechol chloride to resolve the lysosomal defect, 3) tapering or withdrawal of immunosuppressive therapy, and 4) surgery."
+        }
+      ],
+      "name": "Rifampicin",
+      "use": "Antibiotic treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bethanechol chloride, a cholinergic agonist, is used to help resolve the underlying lysosomal defect in macrophages.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapy of malakoplakia includes 1) antibiotic treatment using drugs able to concentrate within macrophages such as rifampicin, quinolone, and trimethoprim-sulfamethoxazole, 2) the cholinergic agonist bethanechol chloride to resolve the lysosomal defect, 3) tapering or withdrawal of immunosuppressive therapy, and 4) surgery."
+        }
+      ],
+      "name": "Bethanechol chloride",
+      "use": "To resolve lysosomal defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Reducing or withdrawing immunosuppressive therapy is a key part of managing malakoplakia, especially in transplant recipients.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Most cases (83%) were treated by decreasing immunosuppression, 23% with surgical resection, 13% with percutaneous drainage, and 13% with superficial debridement."
+        }
+      ],
+      "name": "Reduction of immunosuppression",
+      "use": "To manage underlying immune dysfunction",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of malakoplakia is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, the patient had to visit the hospital more often for scans and to manage a tube placed in the ureter.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "She reports no symptoms related to malakoplakia at this time but has needed to make extra trips to the hospital for imaging and management of the ureteric stent."
+        }
+      ],
+      "title": "Hospital visits"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is malakoplakia more common in women or men?",
+      "a": {
+        "text": "Some sources suggest a female predominance, particularly in urinary tract involvement.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "There is a 4:1 female to male predominance for urinary tract involvement, but for other body sites there is no predisposition imparted by age, race and gender."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, particularly those focusing on transplant recipients, find a more even split between men and women.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "While a previous review that was not limited to transplant patients suggested a female predominance of malakoplakia, in our study 46% of case reports were in male patients, suggesting that the effect of sex on the likelihood of malakoplakia is unlikely to be large."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of malakoplakia?",
+        "How will we know if the condition is affecting other parts of the body?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "How long will I need to take antibiotics?",
+        "What are the side effects of the medications I am prescribed?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will I need to have scans or tests?",
+        "What should I do if I have a new infection?",
+        "How will my immunosuppression be managed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of malakoplakia is not fully understood, though it is thought to be related to a defect in how macrophages digest bacteria.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology remains incompletely understood but is hypothesized to be related to incomplete clearance of phagocytized bacterial residue by macrophages, which form enlarged phagolysosomes, known as the characteristic Michaelis-Gutmann bodies."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear whether infection and inadequate source control causes malakoplakia, or if the inability to clear infections is an early symptom of the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It remains unclear whether infection and inadequate source control induces malakoplakia, or whether the inability to clear infections is an early symptom of malakoplakia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "orpha": "404463",
+  "slug": "multisystemic-smooth-muscle-dysfunction-syndrome",
+  "name": "Multisystemic smooth muscle dysfunction syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:404463",
+      "url": "https://www.orpha.net/en/disease/detail/404463",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhou 2017: [Multisystemic smooth muscle dysfunction syndrome in children: a case report and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.issn.0578-1310.2017.08.014",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "NCT07574034: A Single Patient Study of Sapropterin for Multisystem Smooth Muscle Dysfunction Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07574034",
+      "kind": "trial"
+    },
+    "S4": {
+      "label": "NCT06552052: A Retrospective and Prospective Natural History of Genetic Vasculopathies",
+      "url": "https://clinicaltrials.gov/study/NCT06552052",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Multisystemic smooth muscle dysfunction syndrome starts in infancy and can cause problems with the eyes, blood vessels, heart and lungs.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy."
+      },
+      {
+        "src": "S2",
+        "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multisystemic smooth muscle dysfunction syndrome (MSMDS) is a very rare condition caused by changes in the ACTA2 gene. The gene makes a protein that is a key part of the tiny fibres that help smooth muscle cells contract. When this protein does not work properly, the smooth muscle in several organs can be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disease is caused by a genetic variant in the ACTA2 gene. This variant prevents the small units of actin fibers, which are the molecular motors of the smooth muscle cell, from assembling correctly."
+        }
+      ]
+    },
+    {
+      "text": "The most common features are congenital fixed dilated pupils, a patent ductus arteriosus, problems with the blood vessels in the brain, high blood pressure in the lungs, and chronic lung disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+        }
+      ]
+    },
+    {
+      "text": "Doctors should consider genetic testing for changes in the ACTA2 gene in infants who have both fixed dilated pupils and a patent ductus arteriosus. In one reported case, the child had a change in the ACTA2 gene but both parents were normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing for ACTA2 gene mutations should be considered in infants presenting with congenital fixed dilated pupils and patent ductus arteriosus."
+        },
+        {
+          "src": "S2",
+          "quote": "We had done gene analysis for the patient and found ACTA2 c. 536C>T(p.R179H) heterozygous mutations, but her parents were normal."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved treatment for MSMDS. A single-patient study is looking at sapropterin, a medicine already approved for other conditions, to see if it can help. A study is also following people with ACTA2 changes over time to learn more about how the condition develops.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is currently no approved treatment for multisystem smooth muscle dysfunction syndrome (MSMDS)."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecule that will be used, sapropterin (Kuvan), is already approved and available for other indications."
+        },
+        {
+          "src": "S4",
+          "quote": "This study will combine retrospective review of medical records from patients with ACTA2 and ongoing collection of clinical data using standardized instruments and intervals on an observational basis from patients with ACTA2."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "What gene is involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ACTA2."
+        }
+      ],
+      "value": "ACTA2"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ACTA2 gene prevents the small units of actin fibers from assembling correctly. These units are the molecular motors of the smooth muscle cell.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This variant prevents the small units of actin fibers, which are the molecular motors of the smooth muscle cell, from assembling correctly."
+        }
+      ]
+    },
+    {
+      "text": "The condition starts in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: The condition usually starts in infancy. In reported cases, the youngest child was 11 months old.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "The minimum age was 11 months, 17 cases were female, 8 were male."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pupils may be fixed and dilated from birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "A patent ductus arteriosus is a common feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Cerebrovascular disease can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "High blood pressure in the lungs and chronic lung disease can develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical common characteristic is congenital fixed dilated pupils, patent ductus arteriosus, cerebrovascular disease, pulmonary hypertension, chronic lung disease, and so on."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can test a baby's genes to look for changes in the ACTA2 gene. This test may be useful for babies who are born with fixed, wide pupils and a patent ductus arteriosus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing for ACTA2 gene mutations should be considered in infants presenting with congenital fixed dilated pupils and patent ductus arteriosus."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no approved treatment for multisystem smooth muscle dysfunction syndrome (MSMDS) yet. A drug called sapropterin (brand name Kuvan) is being tested in a single-patient trial to see if it helps. This drug is already approved for other conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is currently no approved treatment for multisystem smooth muscle dysfunction syndrome (MSMDS)."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecule that will be used, sapropterin (Kuvan), is already approved and available for other indications."
+        }
+      ],
+      "name": "Sapropterin (Kuvan)",
+      "use": "To treat multisystem smooth muscle dysfunction syndrome",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not yet known how MSMDS is passed on in families. In one reported case, a child had a change in the ACTA2 gene, but both parents were normal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "We had done gene analysis for the patient and found ACTA2 c. 536C>T(p.R179H) heterozygous mutations, but her parents were normal."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which parts of my child's body should we check regularly?",
+        "Who should we contact if new symptoms appear?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What are the main risks we should watch for?",
+        "Are there any treatments or therapies that might help?",
+        "How often should we see a specialist?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Could other family members be affected?",
+        "What support is available for us as a family?",
+        "How can we keep my child as comfortable as possible?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how MSMDS is passed on in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no approved treatment for multisystem smooth muscle dysfunction syndrome (MSMDS) yet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is currently no approved treatment for multisystem smooth muscle dysfunction syndrome (MSMDS)."
+        }
+      ]
+    }
+  ]
+}

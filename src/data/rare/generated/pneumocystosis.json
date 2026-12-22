@@ -1,0 +1,489 @@
+{
+  "orpha": "723",
+  "slug": "pneumocystosis",
+  "name": "Pneumocystosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:723",
+      "url": "https://www.orpha.net/en/disease/detail/723",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wintenberger 2017: Grouped Cases of Pulmonary Pneumocystosis After Solid Organ Transplantation: Advantages of Coordination by an Infectious Diseases Unit for Overall Management and Epidemiological Monitoring",
+      "url": "https://doi.org/10.1017/ice.2016.274",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Fillâtre 2016: [Pneumocystosis in non-HIV-infected immunocompromised patients]",
+      "url": "https://doi.org/10.1016/j.revmed.2015.10.002",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Weissenbacher-Lang 2018: Pneumocystosis in dogs: meta-analysis of 43 published cases including clinical signs, diagnostic procedures, and treatment",
+      "url": "https://doi.org/10.1177/1040638717742429",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ahmadpour 2024: Global prevalence, mortality, and main characteristics of HIV-associated pneumocystosis: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0297619",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "El 2016: [Pneumocystosis during HIV infection]",
+      "url": "https://doi.org/10.1016/j.pneumo.2016.04.004",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Chouaieb 2026: Concurrent pulmonary, hepatic and cerebral pneumocystosis: case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12879-026-13363-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "NCT04851015: Low Dose Trimethoprim-Sulfamethoxazole for the Treatment of Pneumocystis Jirovecii Pneumonia",
+      "url": "https://clinicaltrials.gov/study/NCT04851015",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Pneumocystosis is a lung infection caused by the fungus Pneumocystis jirovecii. It mainly affects people whose immune systems are weakened. It is not inherited and can happen at any age.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pneumocystis jiroveci (formerly P. carinii) is an opportunistic fungus responsible for pneumonia in immunocompromised patients."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages. Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pneumocystosis is a fungal infection of the lungs caused by Pneumocystis jirovecii. It is extremely rare in healthy people, but can cause pneumonia in those with weakened immune systems, such as people with HIV, those on long-term corticosteroids, or organ transplant recipients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PCP is extremely rare in healthy people, and P . jirovecii can live in the lungs without causing symptoms."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, other immunocompromising statuses include cancer chemotherapy, organ transplantation, long-term corticosteroid therapy, chronic lung diseases, and inflammatory or autoimmune diseases (for example, lupus or rheumatoid arthritis) from PCP leading factors."
+        },
+        {
+          "src": "S5",
+          "quote": "PCP is almost exclusively seen in individuals with compromised immune systems by HIV/(Acquired Immunodeficiency Syndrome) AIDS."
+        }
+      ]
+    },
+    {
+      "text": "In people without HIV, diagnosis is often more difficult and the prognosis is worse than in those with HIV. The infection can sometimes spread to other organs, such as the liver or brain, though this is very rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pneumocystosis in non-HIV-infected patients differs from AIDS-associated pneumocystosis in mostly two aspects: diagnosis is more difficult, and prognosis is worse."
+        },
+        {
+          "src": "S8",
+          "quote": "While pulmonary involvement represents the most frequent presentation, extra pulmonary dissemination remains rare."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is a combination of the antibiotics trimethoprim and sulfamethoxazole. For people with low oxygen levels, adding corticosteroids is often recommended. Preventative treatment with low doses of this antibiotic is used for people at high risk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High-doses trimethoprim-sulfamethoxazole is, by far, the treatment of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "adjuvant corticosteroid is recommended in hypoxic, non-HIV-infected patients with pneumocystosis by many experts and scientific societies."
+        },
+        {
+          "src": "S3",
+          "quote": "efforts should be made to target immunocompromised patients at higher risk of pneumocystosis, so that they are prescribed long-term, low-dose, trimethoprime-sulfamethoxazole, highly effective for pneumocystosis prophylaxis."
+        }
+      ]
+    },
+    {
+      "text": "Many people carry the fungus in their lungs without getting sick. It can cause disease when the immune system is weakened. In hospital settings, it can sometimes spread from person to person among vulnerable patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Up to 20% of adults might carry this fungus at any given time, although the immune system removes the fungus after several months."
+        },
+        {
+          "src": "S5",
+          "quote": "PCP is almost exclusively seen in individuals with compromised immune systems by HIV/(Acquired Immunodeficiency Syndrome) AIDS."
+        },
+        {
+          "src": "S2",
+          "quote": "Genotyping and epidemiological surveying results suggested interhuman contamination, which was quickly eliminated thanks to multidisciplinary coordination."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PCP is almost exclusively seen in individuals with compromised immune systems by HIV/(Acquired Immunodeficiency Syndrome) AIDS."
+        }
+      ],
+      "value": "Weakened immune system"
+    },
+    {
+      "text": "Common symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Dyspnea: Very frequent (99-80%). Acute infectious pneumonia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Fever and shortness of breath"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High-doses trimethoprim-sulfamethoxazole is, by far, the treatment of choice."
+        }
+      ],
+      "value": "Trimethoprim-sulfamethoxazole"
+    },
+    {
+      "text": "Prevention",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "efforts should be made to target immunocompromised patients at higher risk of pneumocystosis, so that they are prescribed long-term, low-dose, trimethoprime-sulfamethoxazole, highly effective for pneumocystosis prophylaxis."
+        }
+      ],
+      "value": "Preventative antibiotics"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The fungus is breathed in and can live in the lungs without causing symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "inhalation of air-borne particles is the main transmission route."
+        },
+        {
+          "src": "S5",
+          "quote": "PCP is extremely rare in healthy people, and P . jirovecii can live in the lungs without causing symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Pneumocystosis is almost exclusively seen in people with weakened immune systems, such as those with HIV or AIDS, cancer chemotherapy, organ transplantation, long-term corticosteroid therapy, chronic lung diseases, or inflammatory or autoimmune diseases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PCP is almost exclusively seen in individuals with compromised immune systems by HIV/(Acquired Immunodeficiency Syndrome) AIDS."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, other immunocompromising statuses include cancer chemotherapy, organ transplantation, long-term corticosteroid therapy, chronic lung diseases, and inflammatory or autoimmune diseases (for example, lupus or rheumatoid arthritis) from PCP leading factors."
+        }
+      ]
+    },
+    {
+      "text": "The infection causes inflammation in the lungs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Interstitial pneumonitis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The infection can cause low oxygen levels in the blood, fever, and shortness of breath.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, from newborns to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main place the fungus attacks. It causes pneumonia, fluid around the lungs, and can lead to breathing failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute infectious pneumonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The infection can spread to the liver, spleen, brain, or other parts of the body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These cases have been identified in multiple tissues including liver, spleen, bile duct, intestine, lymph nodes, paravertebral soft-tissue, bones, bone marrow, central nervous system, adrenal glands and middle ear."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for the fungus in respiratory samples. Genetic tests (PCR) are used, but they do not reliably tell infection from colonisation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis relies on the detection of P. jiroveci cyst on respiratory samples, while PCR does not reliably discriminate infection from colonization, in 2015."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can show high levels of beta-D-glucan, which support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "radiological examination and specific polymerase chain reaction (PCR) assay in sputum, bronchoalveolar lavage (BAL), tissue biopsies, and serum β-D-glucan levels (a part of the cell wall of many different types of fungi)should support the diagnosis of PCP."
+        }
+      ]
+    },
+    {
+      "text": "In people without HIV, the infection is harder to diagnose.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pneumocystosis in non-HIV-infected patients differs from AIDS-associated pneumocystosis in mostly two aspects: diagnosis is more difficult, and prognosis is worse."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be masked by other respiratory infections. The specific tests for Pneumocystis help find it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pneumocystosis can be masked by coinfections with other respiratory pathogens, and the successful detection of Pneumocystis organisms is of major relevance."
+        }
+      ],
+      "name": "Other pneumonias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These are sometimes added to the main treatment for people who have low oxygen levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "adjuvant corticosteroid is recommended in hypoxic, non-HIV-infected patients with pneumocystosis by many experts and scientific societies."
+        },
+        {
+          "src": "S3",
+          "quote": "The benefit of adjuvant corticosteroid therapy for hypoxic patients, well documented in AIDS patients, has a much lower level of evidence in non-HIV-infected patients, most of them being already on corticosteroid by the time of pneumocystosis diagnosis anyway."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Added to treatment for low oxygen",
+      "watch": "The evidence is weaker for people without HIV, and many of these patients are already taking them.",
+      "standing": "In use"
+    },
+    {
+      "text": "This medicine is used as an alternative if the main treatment cannot be used. It is given through a drip into a vein.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Intravenous pentamidine is the standard second-line option, though its use is limited by nephrotoxicity and hypoglycemia."
+        }
+      ],
+      "name": "Pentamidine",
+      "use": "Alternative treatment",
+      "watch": "Can damage the kidneys and cause low blood sugar.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is another combination of medicines used if the main treatment is not possible.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clindamycin-primaquine is another alternative, but primaquine may cause hemolysis in G6PD-deficient patients."
+        }
+      ],
+      "name": "Clindamycin-primaquine",
+      "use": "Alternative treatment",
+      "watch": "One of the medicines can break down red blood cells in people with a specific genetic condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "This medicine is another option, but it is not as strong for serious cases because it is taken by mouth and works slowly.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Atovaquone is less effective for severe cases due to its oral route and slower action."
+        }
+      ],
+      "name": "Atovaquone",
+      "use": "Alternative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trimethoprim-sulfamethoxazole is the main treatment for pneumocystosis and is also used to prevent it in people at higher risk. It is given at high doses to treat the infection and at low doses for long-term prevention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High-doses trimethoprim-sulfamethoxazole is, by far, the treatment of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "efforts should be made to target immunocompromised patients at higher risk of pneumocystosis, so that they are prescribed long-term, low-dose, trimethoprime-sulfamethoxazole, highly effective for pneumocystosis prophylaxis."
+        },
+        {
+          "src": "S5",
+          "quote": "Trimethoprim/sulfamethoxazole(TMP/SMX), also known as co-trimoxazole, is used for PCP treatment and prophylaxis in HIV and non-HIV populations."
+        },
+        {
+          "src": "S13",
+          "quote": "The current standard of care, trimethoprim-sulfamethoxazole (TMP-SMX) at a dose of 15-20 mg/kg/day of TMP, is associated with serious adverse events, including hypersensitivity reactions, drug-induced liver injury, cytopenia, and renal failure occurring among 20-60% of patients."
+        }
+      ],
+      "name": "Trimethoprim-sulfamethoxazole",
+      "use": "Treatment and prevention of pneumocystosis",
+      "watch": "A trial is testing a lower dose because the standard dose can cause serious side effects, including hypersensitivity reactions, drug-induced liver injury, low blood cell counts, and kidney failure in 20 to 60 percent of patients.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This is not an inherited condition. It is not passed from parent to child in the way genetic diseases are.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who are at high risk of getting the infection may need to take a preventative medicine regularly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "efforts should be made to target immunocompromised patients at higher risk of pneumocystosis, so that they are prescribed long-term, low-dose, trimethoprime-sulfamethoxazole, highly effective for pneumocystosis prophylaxis."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is PCR a reliable test?",
+      "a": {
+        "text": "One source says PCR does not reliably tell the difference between a harmless presence of the fungus and an active infection.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "while PCR does not reliably discriminate infection from colonization, in 2015."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says PCR allows for a more rapid and accurate diagnosis.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The use of polymerase chain reaction in the BAL samples in conjunction with standard immunofluorescent or colorimetric tests have allowed for more has allowed for more rapid and accurate diagnosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests are needed to confirm this infection?",
+        "Could this be another type of pneumonia?",
+        "How do we know the treatment is working?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the main side effects of the medicine we are taking?",
+        "Do I need to take a preventative medicine in the future?",
+        "What should I do if I have an allergic reaction to the treatment?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any foods or activities I should avoid?",
+        "When can I go back to work or school?",
+        "How can I protect other people in my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Some cases suggest the infection can spread from person to person in hospital settings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genotyping and epidemiological surveying results suggested interhuman contamination, which was quickly eliminated thanks to multidisciplinary coordination."
+        }
+      ]
+    },
+    {
+      "text": "The exact number of cases worldwide is hard to estimate because there is no single system for tracking them in all countries.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The exact number of HAP cases is challenging to estimate because there is no national surveillance program in different countries."
+        }
+      ]
+    }
+  ]
+}

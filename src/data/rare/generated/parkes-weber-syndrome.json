@@ -1,0 +1,486 @@
+{
+  "orpha": "90307",
+  "slug": "parkes-weber-syndrome",
+  "name": "Parkes Weber syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90307",
+      "url": "https://www.orpha.net/en/disease/detail/90307",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Banzic 2017: Parkes Weber syndrome-Diagnostic and management paradigms: A systematic review",
+      "url": "https://doi.org/10.1177/0268355516664212",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fuchizawa 2026: Staged Surgical and Endovascular Management of Parkes-Weber Syndrome to Preserve Limb Function: A Case Report",
+      "url": "https://doi.org/10.70352/scrj.cr.26-0049",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Li 2017: Spinal Arteriovenous Malformation Associated with Parkes Weber Syndrome: Report of Two Cases and Literature Review",
+      "url": "https://doi.org/10.1016/j.wneu.2017.06.080",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tao 2025: Multisegmental spinal arteriovenous malformation associated with the Parkes-Weber syndrome: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000042832",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Schaal 2013: [Parkes-Weber syndrome and pregnancy: anaesthetic implications]",
+      "url": "https://doi.org/10.1016/j.annfar.2013.03.002",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Parkes Weber syndrome is a congenital vascular condition. It causes a tangle of high-flow blood vessels in one limb, and can strain the heart.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Parkes Weber syndrome is a congenital vascular malformation which consists of capillary malformation, venous malformation, lymphatic malformation, and arteriovenous malformation."
+      },
+      {
+        "src": "S4",
+        "quote": "PWS is characterized by high-flow AVMs."
+      },
+      {
+        "src": "S2",
+        "quote": "15 (31.3%) patients developed high-output heart failure"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Parkes Weber syndrome (PWS) is a congenital vascular anomaly defined by the presence of capillary, venous, and lymphatic malformations alongside a high-flow arteriovenous malformation (AVM). It is clinically distinct from Klippel-Trenaunay syndrome, which lacks the high-flow AVM component. The condition is frequently misdiagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Parkes Weber syndrome is a congenital vascular malformation which consists of capillary malformation, venous malformation, lymphatic malformation, and arteriovenous malformation."
+        },
+        {
+          "src": "S2",
+          "quote": "Although Parkes Weber syndrome is a clinically distinctive entity with serious complications, it is still frequently misdiagnosed as Klippel-Trenaunay syndrome that consists of the triad capillary malformation, venous malformation, and lymphatic malformation."
+        }
+      ]
+    },
+    {
+      "text": "The high-flow nature of the AVMs in PWS creates significant hemodynamic consequences. This can lead to high-output heart failure, ischemic pain, refractory skin ulceration, and in severe cases, the need for major limb amputation. A systematic review of 48 patients found that 15 (31.3%) developed high-output heart failure and 12 (25.0%) had chronic venous ulcerations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of high-flow AVMs in PWS carries profound hemodynamic consequences, predisposing patients to high-output cardiac failure, ischemic pain, refractory ulceration, and, in severe cases, major limb amputation."
+        },
+        {
+          "src": "S2",
+          "quote": "Thirty-six publications (48 patients) fulfilled the eligibility criteria. Results The median age of patients was 23 years (IQR, 8-32), and 24 (50.0%) were males. Lower extremity was affected in 42 (87.5%) and upper extremity in 6 (12.5%) patients; 15 (31.3%) patients developed high-output heart failure; 12 (25.0%) patients had chronic venous ulcerations"
+        }
+      ]
+    },
+    {
+      "text": "Genetic research points to changes in the RASA1 gene that stop it from working properly. This gene makes a protein called p120-Ras GTPase-activating protein. These changes can be passed down from a parent or appear after the egg is fertilised.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "loss-of-function mutations in the RASA1 gene, which encodes the p120-Ras GTPase-activating protein, implicated in its etiology."
+        },
+        {
+          "src": "S4",
+          "quote": "These mutations may be inherited in an autosomal dominant fashion or arise as postzygotic mosaic variants."
+        }
+      ]
+    },
+    {
+      "text": "The primary goals are to improve quality of life and reduce complications. Treatment often involves a combination of endovascular embolization to reduce blood flow and surgical resection of the AVM nidus. No established curative treatment currently exists.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parkes-Weber Syndrome (PWS) is a rare congenital vascular disorder of unknown etiology for which no established curative treatments currently exist."
+        },
+        {
+          "src": "S2",
+          "quote": "The primary management goal should be patient's quality of life improvement and complication reduction."
+        },
+        {
+          "src": "S2",
+          "quote": "Embolization alone/combined with surgical resection targeting occlusion or removal of arteriovenous malformation \"nidus\" reliably leads to clinical improvement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "High-flow arteriovenous malformation (AVM)",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PWS is characterized by high-flow AVMs."
+        }
+      ],
+      "value": "High-flow AVM"
+    },
+    {
+      "text": "High-output heart failure",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "15 (31.3%) patients developed high-output heart failure"
+        }
+      ],
+      "value": "31.3%"
+    },
+    {
+      "text": "Chronic venous ulceration",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "12 (25.0%) patients had chronic venous ulcerations"
+        }
+      ],
+      "value": "25.0%"
+    },
+    {
+      "text": "Limb amputation",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "reported amputation rates in PWS range from 10% to 16.7%"
+        }
+      ],
+      "value": "10-16.7%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to a tangle of high-flow connections between arteries and veins (an arteriovenous malformation).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PWS is characterized by high-flow AVMs."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the high-flow arteriovenous malformations can cause skin ulcers, and strain on the heart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of high-flow AVMs in PWS carries profound hemodynamic consequences, predisposing patients to high-output cardiac failure, ischemic pain, refractory ulceration, and, in severe cases, major limb amputation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Infancy/Neonatal"
+    },
+    {
+      "text": "Diagnosis is often made in childhood or early adolescence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PWS is usually diagnosed in childhood or early adolescence."
+        }
+      ],
+      "age": "Childhood/Adolescence",
+      "title": "Childhood/Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "A frequent feature is overgrowth (hypertrophy) of one limb, usually the lower leg.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the lower limb: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemihypertrophy of lower limb: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "High-output congestive heart failure is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High-output congestive heart failure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "In some cases, the vascular malformation can extend to the spine (spinal arteriovenous malformation), which can cause weakness in the legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spinal arteriovenous malformation: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The first patient presented with limb weakness and urinary dysfunction and the second with repetitive subarachnoid hemorrhage followed by paraplegia."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Cardiovascular assessment is recommended, particularly before pregnancy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We also describe other aspects of the management, including prepartum cardiovascular assessment"
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiovascular assessment",
+      "who": "People with PWS, especially before pregnancy",
+      "start": "Before pregnancy",
+      "repeat": "As recommended by the care team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical presence of capillary, venous, and lymphatic malformations alongside a high-flow arteriovenous malformation in an overgrown limb. The AVM is the key feature that distinguishes it from Klippel-Trenaunay syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A diagnosis of Parkes Weber syndrome should be made on the presence of capillary malformation, venous malformation, lymphatic malformation, and arteriovenous malformation (as main defect) in overgrowth extremity."
+        },
+        {
+          "src": "S2",
+          "quote": "Arteriovenous malformation presents the criterion for distinguishing Parkes Weber syndrome from Klippel-Trenaunay syndrome"
+        }
+      ]
+    },
+    {
+      "text": "Imaging is used for planning. Contrast-enhanced CT and MRI are used to map the lesion, while catheter-based angiography is the gold standard for detailing the vascular architecture.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Advanced imaging modalities, including contrast-enhanced CT and MRI, are instrumental in delineating lesion flow characteristics, while catheter-based angiography remains the gold standard for mapping vascular architecture and guiding interventional strategies."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently misdiagnosed as Klippel-Trenaunay syndrome. High-flow indicators like pulsatile varices, palpable thrills, and localized warmth help make the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is still frequently misdiagnosed as Klippel-Trenaunay syndrome"
+        },
+        {
+          "src": "S4",
+          "quote": "PWS is uniquely characterized by high-flow indicators such as pulsatile varices, palpable thrills, and localized hyperthermia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PWS is often mistaken for Klippel-Trenaunay syndrome (KTS). KTS is a condition with three main features: capillary malformations, venous malformations, and lymphatic malformations. The main difference is that PWS has high-flow arteriovenous malformations (AVMs), while KTS has only low-flow malformations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is still frequently misdiagnosed as Klippel-Trenaunay syndrome that consists of the triad capillary malformation, venous malformation, and lymphatic malformation."
+        },
+        {
+          "src": "S4",
+          "quote": "KTS involves low-flow malformations of veins, capillaries, and lymphatics, while PWS is characterized by high-flow AVMs."
+        }
+      ],
+      "name": "Klippel-Trenaunay syndrome"
+    },
+    {
+      "text": "Spinal arteriovenous malformations (SAVM) associated with PWS can be mistaken for degenerative spinal lesions, spinal cord tumors, spinal cord cavities (syringomyelia), or myelitis (spinal cord inflammation).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "SAVM is easily confused with degenerative spinal lesions, spinal cord tumors, spinal cord cavities, and myelitis, leading to mis- and underdiagnosis"
+        }
+      ],
+      "name": "Spinal conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical resection involves removing the core of the malformation (the nidus). It is often combined with embolization to improve outcomes and reduce the risk of massive bleeding during the operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Embolization alone/combined with surgical resection targeting occlusion or removal of arteriovenous malformation \"nidus\" reliably leads to clinical improvement."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical resection of AVMs is useful for clinical improvement but carries a risk of massive intraoperative bleeding."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "To remove the core of the malformation",
+      "watch": "Carries a risk of massive intraoperative bleeding.",
+      "standing": "In use"
+    },
+    {
+      "text": "Compression garments are worn for daily care. They help lower pain and swelling. They also shield the limb from hits and scrapes that might lead to bleeding.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the patient used a compression garment for daily care to help reduce pain and swelling and to protect the limb from impacts and scrapes, which could cause bleeding."
+        }
+      ],
+      "name": "Compression garments",
+      "use": "To reduce pain and swelling and protect the limb",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser therapy can be used to reduce the appearance of port-wine stains (capillary malformations).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "laser therapy to reduce port-wine stains"
+        }
+      ],
+      "name": "Laser therapy",
+      "use": "To reduce the appearance of port-wine stains",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PWS can be caused by changes in the RASA1 gene. This gene makes a protein called p120-Ras GTPase-activating protein. These changes can be passed from a parent to their children. They can also appear after the egg is fertilised.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "loss-of-function mutations in the RASA1 gene, which encodes the p120-Ras GTPase-activating protein, implicated in its etiology."
+        },
+        {
+          "src": "S4",
+          "quote": "These mutations may be inherited in an autosomal dominant fashion or arise as postzygotic mosaic variants."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Genetic testing can be considered for counseling purposes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "genetic evaluation may still be considered for counseling purposes in selected cases."
+        }
+      ],
+      "q": "Should we have a genetic test?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with PWS need careful planning for birth. This includes checking the heart and blood vessels before birth, and careful care for pain and bleeding.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We also describe other aspects of the management, including prepartum cardiovascular assessment, mode of delivery, the use of epidural analgesia and the prevention of haemorrhagia and thromboembolism."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Using compression garments can help manage pain and swelling and protect the limb from injury.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the patient used a compression garment for daily care to help reduce pain and swelling and to protect the limb from impacts and scrapes, which could cause bleeding."
+        }
+      ],
+      "title": "Daily care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the etiology of PWS fully understood?",
+      "a": {
+        "text": "Some sources state the etiology is unknown.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Parkes-Weber Syndrome (PWS) is a rare congenital vascular disorder of unknown etiology"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources implicate RASA1 gene mutations.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "loss-of-function mutations in the RASA1 gene, which encodes the p120-Ras GTPase-activating protein, implicated in its etiology."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact type and extent of the vascular malformation in my child's limb?",
+        "How will this condition be monitored over time?",
+        "What are the early signs of complications we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the goals of the proposed treatment (embolization or surgery)?",
+        "What are the main risks and benefits of this specific procedure?",
+        "How will the treatment affect my child's daily life and activities?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What is the plan for managing pain and swelling on a day-to-day basis?",
+        "How often will we need to see a cardiologist to check the heart?",
+        "What are the options if the condition progresses or complications arise?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of PWS is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parkes-Weber Syndrome (PWS) is a rare congenital vascular disorder of unknown etiology"
+        }
+      ]
+    },
+    {
+      "text": "The long-term follow-up and outcomes of various treatments remain unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, long follow-up and outcome remained unclear."
+        }
+      ]
+    }
+  ]
+}

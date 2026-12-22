@@ -1,0 +1,452 @@
+{
+  "orpha": "71517",
+  "slug": "rapid-onset-dystonia-parkinsonism",
+  "name": "Rapid-onset dystonia-parkinsonism",
+  "synonyms": [
+    "DYT12",
+    "Dystonia 12"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:71517",
+      "url": "https://www.orpha.net/en/disease/detail/71517",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hardy 2021: Anesthetic Management of a Child With Rapid-Onset Dystonia-Parkinsonism (DYT12-ATP1A3): A Case Report",
+      "url": "https://doi.org/10.1213/xaa.0000000000001440",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zhang 2017: [A childhood-onset rapid-onset dystonia parkinsonism family with ATP1A3 gene mutation and literatures review]",
+      "url": "https://doi.org/10.3760/cma.j.issn.0578-1310.2017.04.011",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cook 2014: Cognitive impairment in rapid-onset dystonia-parkinsonism",
+      "url": "https://doi.org/10.1002/mds.25790",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Rapid-onset dystonia-parkinsonism is a rare neurological movement disorder that causes sudden stiffness, slow movement, and trouble speaking or swallowing. It is associated with the ATP1A3 gene and can begin in childhood, adolescence, or adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Rapid-onset dystonia-parkinsonism also known as DYT12-ATP1A3 is an extremely rare neurological disease. Patients develop dystonia, bradykinesia, postural instability, dysarthria, and dysphagia."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: ATP1A3. Age of onset: Adolescent, Adult, Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rapid-onset dystonia-parkinsonism (RDP) is an extremely rare neurological condition caused by mutations in the ATP1A3 gene. It is characterized by the sudden onset of movement problems, including dystonia (involuntary muscle contractions), bradykinesia (slowness of movement), and postural instability. The condition often affects the face, mouth, and arms more than the legs, and can include difficulty speaking and swallowing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rapid-onset dystonia-parkinsonism also known as DYT12-ATP1A3 is an extremely rare neurological disease. Patients develop dystonia, bradykinesia, postural instability, dysarthria, and dysphagia."
+        },
+        {
+          "src": "S3",
+          "quote": "The sporadic cases all had the typical clinical phenotypes of RDP, such as the abrupt onset of dysarthria, dysphagia, limb dystonia with bradykinesia, and postural instability. The symptoms of bulbar and arms were much more obvious."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the disorder. However, not everyone with the gene change will show symptoms, a feature known as incomplete penetrance. This can make diagnosis difficult within families, as some members may have typical symptoms while others have mild or no signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "It was hard to diagnose RDP in a family because some patients had typical symptoms of RDP, while the others might experience from mild symptoms to no symptoms, which might be related to incomplete penetrance of RDP."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms often begin abruptly, sometimes after a fever or infection. A study of a family with childhood-onset RDP found that the proband boy had his first attack at age three, developing acute speech loss and limb movement problems after a fever. Symptoms can progress rapidly, with one case reaching a critical condition within 24 hours. While some symptoms may improve with treatment, full recovery is not typical.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The proband boy was three years and four months old (April 2015) when he had the first attack of the disease. After a febricity, he suddenly acquired acute aphasia and limb movement disorder. Rehabilitation therapy and supportive treatment made his speech gradually recovered but still slurred. However, his abnormal walking posture still existed."
+        },
+        {
+          "src": "S3",
+          "quote": "Nine months later (January 2016, 4 years and one months old), symptoms including aphasia, dysphagia, and weakness with rostrocaudal gradient reoccured after fever. The disease progressed to the critical condition within 24 hours."
+        }
+      ]
+    },
+    {
+      "text": "Cognitive impairment may be a feature of RDP. An observational study of 22 familial RDP patients found that they performed more poorly than mutation-negative controls on tests of memory, learning, psychomotor speed, attention, and executive function. These differences remained even after accounting for movement slowness and depression, suggesting that cognitive changes may be a direct manifestation of the ATP1A3 mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We studied 22 familial RDP patients, 3 non-motor-manifesting mutation-positive family members, 29 mutation-negative family member controls in 9 families, and 4 unrelated RDP patients, totaling 58 individuals."
+        },
+        {
+          "src": "S4",
+          "quote": "The affected RDP patients performed more poorly, on average, than mutation-negative controls for all memory and learning, psychomotor speed, attention, and executive function scores (all P ≤ 0.01). These differences persisted after controlling for psychomotor speed and severity of depressive symptoms. Impaired cognitive function may be a manifestation of ATP1A3 mutation and RDP."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is currently supportive and focuses on managing specific symptoms. Botulinum toxin injections are considered the first-choice treatment for focal dystonia. Benzodiazepines have been used in some cases, with variable results. Rehabilitation therapy and supportive care are also important parts of management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Injection of botulinum toxin is the first-choice treatment for focal dystonia."
+        },
+        {
+          "src": "S3",
+          "quote": "Benzodiazepine was used for the proband and his brother, with the proband being improved better although not completely. Meanwhile, benzodiazepine had no significant effect on his mother because of poor compliance."
+        },
+        {
+          "src": "S3",
+          "quote": "Rehabilitation therapy and supportive treatment made his speech gradually recovered but still slurred."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATP1A3."
+        }
+      ],
+      "value": "ATP1A3"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to adulthood"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to problems with movement control, causing muscles to contract involuntarily or move slowly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients develop dystonia, bradykinesia, postural instability, dysarthria, and dysphagia."
+        }
+      ]
+    },
+    {
+      "text": "In one case, symptoms started suddenly after a fever, with the patient developing acute speech loss and limb movement disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After a febricity, he suddenly acquired acute aphasia and limb movement disorder."
+        }
+      ]
+    },
+    {
+      "text": "In one case, symptoms of the face, mouth, and arms were much more obvious than other areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The symptoms of bulbar and arms were much more obvious."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Symptoms can begin in early childhood, as seen in a case where a boy had his first attack at age three.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The proband boy was three years and four months old (April 2015) when he had the first attack of the disease."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early childhood onset"
+    },
+    {
+      "text": "A 14-year-old patient was reported to be undergoing treatment for RDP, showing that the condition can be diagnosed and managed in the teenage years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the case of a 14-year-old patient diagnosed with rapid-onset dystonia-parkinsonism who was scheduled for injection of botulinum toxin in his upper limbs under general anesthesia."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescent diagnosis"
+    },
+    {
+      "text": "Young adulthood: A majority of patients in one study had onset of motor symptoms by age 25.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A majority of RDP patients had onset of motor symptoms by age 25 and had initial symptom presentation in the upper body (face, mouth, or arm)."
+        }
+      ],
+      "age": "Young adulthood",
+      "title": "Onset by age 25"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is a neurological disorder. Cerebellar atrophy (shrinkage of part of the brain) is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rapid-onset dystonia-parkinsonism also known as DYT12-ATP1A3 is an extremely rare neurological disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebellar atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "A reduced facial expression (hypomimic face), trouble speaking (dysarthria), and drooling are frequent symptoms. Craniofacial dystonia (involuntary movements of the face and head) is also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypomimic face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Drooling: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Craniofacial dystonia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and mouth",
+      "name": "Face and mouth"
+    },
+    {
+      "text": "Limb dystonia (involuntary muscle contractions in the arms and legs) and gait ataxia (unsteady walking) are frequent. In one case, the arms were more affected than other areas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limb dystonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The symptoms of bulbar and arms were much more obvious."
+        }
+      ],
+      "part": "Arms and legs",
+      "name": "Arms and legs"
+    },
+    {
+      "text": "Difficulty swallowing (dysphagia) is a frequent symptom that can affect eating and drinking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Swallowing",
+      "name": "Swallowing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one family, next-generation sequencing and Sanger sequencing were used to confirm a specific mutation in the ATP1A3 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DNA samples were analyzed by the next-generation sequencing and confirmed by Sanger sequencing."
+        },
+        {
+          "src": "S3",
+          "quote": "Heterozygous missense mutation p. R756H in ATP1A3 gene was detected in this proband, his mother and his brother."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult in families because not everyone with the gene change will have symptoms. Some family members may have typical symptoms while others have mild or no signs, which can be related to incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It was hard to diagnose RDP in a family because some patients had typical symptoms of RDP, while the others might experience from mild symptoms to no symptoms, which might be related to incomplete penetrance of RDP."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Rehabilitation therapy and supportive treatment are used to help manage symptoms. In one case, these helped the patient's speech gradually recover, though it remained slurred, and the abnormal walking posture persisted.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rehabilitation therapy and supportive treatment made his speech gradually recovered but still slurred. However, his abnormal walking posture still existed."
+        }
+      ],
+      "name": "Rehabilitation therapy and supportive treatment",
+      "use": "Symptom management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "RDP is passed from parent to child in an autosomal dominant way. This means one changed copy of the gene is enough to cause the condition. However, not everyone who has the gene change will show symptoms. This is called incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "It was hard to diagnose RDP in a family because some patients had typical symptoms of RDP, while the others might experience from mild symptoms to no symptoms, which might be related to incomplete penetrance of RDP."
+        }
+      ],
+      "q": "How is RDP passed down in families?"
+    },
+    {
+      "text": "In one reported family, the proband boy, his mother, and his brother all had the same ATP1A3 mutation. The mother and brother developed symptoms after an infection before primary school age, and their symptoms improved gradually but did not recover entirely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heterozygous missense mutation p. R756H in ATP1A3 gene was detected in this proband, his mother and his brother."
+        },
+        {
+          "src": "S3",
+          "quote": "His mother and brother also developed abnormal gait and dysarthria after an infection before primary school age. Their symptoms improved gradually without relapsing. However, they did not recover entirely with mild intellectual disability."
+        }
+      ],
+      "q": "Can family members have different symptoms with the same gene change?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Trouble speaking (dysarthria) and even mutism (inability to speak) can occur. In one case, speech gradually recovered with treatment but remained slurred.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mutism: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Rehabilitation therapy and supportive treatment made his speech gradually recovered but still slurred."
+        }
+      ],
+      "title": "Speech and communication"
+    },
+    {
+      "text": "Emotional lability (mood swings), depression, and anxiety are occasional symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Emotional lability: Occasional (29-5%). Depression: Occasional (29-5%). Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "title": "Emotional health"
+    },
+    {
+      "text": "Some people with RDP may have changes in memory, attention, and thinking speed. In one study, people with RDP scored lower on average than people without the gene change for memory, learning, thinking speed, attention, and planning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The affected RDP patients performed more poorly, on average, than mutation-negative controls for all memory and learning, psychomotor speed, attention, and executive function scores (all P ≤ 0.01)."
+        }
+      ],
+      "title": "Cognitive function"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change was found, and what does it mean for my child's symptoms?",
+        "How likely is it that other family members have the gene change, even if they have no symptoms?",
+        "What tests can we do to check for cognitive changes, and how often should they be repeated?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which symptoms can be helped with botulinum toxin injections, and how often would they be needed?",
+        "Are there any medicines that might help with the slowness of movement or trouble swallowing?",
+        "What kind of rehabilitation therapy is most helpful for someone with RDP?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What should we watch for that might mean symptoms are getting worse?",
+        "How can we support my child's speech and communication at school?",
+        "Is there a specialist team or support group that can help us manage this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some people with the ATP1A3 gene change have typical symptoms while others have mild or no symptoms. This may be related to incomplete penetrance, but the exact reasons are not clear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It was hard to diagnose RDP in a family because some patients had typical symptoms of RDP, while the others might experience from mild symptoms to no symptoms, which might be related to incomplete penetrance of RDP."
+        }
+      ]
+    },
+    {
+      "text": "In one family, symptoms improved gradually but did not recover entirely, leaving mild intellectual disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Their symptoms improved gradually without relapsing. However, they did not recover entirely with mild intellectual disability."
+        }
+      ]
+    }
+  ]
+}

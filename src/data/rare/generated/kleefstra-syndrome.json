@@ -1,0 +1,668 @@
+{
+  "orpha": "261494",
+  "slug": "kleefstra-syndrome",
+  "name": "Kleefstra syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:261494",
+      "url": "https://www.orpha.net/en/disease/detail/261494",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bouman 2024: Growth, body composition, and endocrine-metabolic profiles of individuals with Kleefstra syndrome provide directions for clinical management and translational studies",
+      "url": "https://doi.org/10.1002/ajmg.a.63472",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bouman 2026: International clinical evidence-based guideline for Kleefstra syndrome",
+      "url": "https://doi.org/10.1016/j.gim.2026.102070",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ciaccio 2018: New Insights into Kleefstra Syndrome: Report of Two Novel Cases with Previously Unreported Features and Literature Review",
+      "url": "https://doi.org/10.1159/000494532",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Colijn 2023: Psychosis and autism without functional regression in a patient with Kleefstra syndrome",
+      "url": "https://doi.org/10.1097/ypg.0000000000000330",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Tzimourta 2025: Machine Learning Algorithms in EEG Analysis of Kleefstra Syndrome: Current Evidence and Future Directions",
+      "url": "https://doi.org/10.3390/s25113420",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Tzetis 2025: A Novel Frameshift Variant and a Partial <i>EHMT1</i> Microdeletion in Kleefstra Syndrome 1 Patients Resulting in Variable Phenotypic Severity and Literature Review",
+      "url": "https://doi.org/10.3390/genes16050521",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Xie 2025: Highlighting cardiovascular manifestations of kleefstra syndrome: literature review and clinical insights",
+      "url": "https://doi.org/10.1186/s12872-025-04610-1",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tai 2024: Prenatal diagnosis of 9q34.3 microdeletion-associated Kleefstra syndrome in a pregnancy complicated by polyhydramnios: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.tjog.2024.06.013",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Frazier 2025: Novel Phenotypes and Genotype-Phenotype Correlations in a Large Clinical Cohort of Patients With Kleefstra Syndrome",
+      "url": "https://doi.org/10.1111/cge.14697",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kleefstra syndrome is a rare genetic condition that affects brain development, causing learning difficulties, low muscle tone, and a distinctive facial appearance. It is caused by a change in the EHMT1 gene and affects multiple body systems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kleefstra syndrome (KLEFS1) is a rare monogenic neurodevelopmental disorder with multisystem involvement, caused by disruption of EHMT1 function, resulting in significant burden on affected individuals and their families."
+      },
+      {
+        "src": "S5",
+        "quote": "the core phenotype of KS to be defined as developmental delay/intellectual disability, generalized hypotonia, neuropsychiatric anomalies, and a distinctive facial appearance"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kleefstra syndrome is a rare, autosomal dominant neurodevelopmental disorder caused by a change in the EHMT1 gene or a small missing piece of chromosome 9. It affects many body systems. The condition is usually new in the child, meaning it is not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Kleefstra syndrome 1(KLEFS1, OMIM#610253) is a rare neurodevelopmental disorder (NDD) instigated by heterozygous variants or microdeletions occurring in the 9q34.4 genomic region of the euchromatic histone methyltransferase-1 ( EHMT1 ) gene and is inherited in an autosomal dominant (AD) manner."
+        },
+        {
+          "src": "S9",
+          "quote": "The majority of KLEFS1 cases are sporadic due to de novo heterozygous mutations (frameshift, nonsense, splice-site mutations) in the Euchromatin Histone Methyl Transferase 1 ( EHMT1) gene, or microdeletions involving the 9q34.3 region (OMIM #607001)."
+        },
+        {
+          "src": "S9",
+          "quote": "The clinical phenotype of KLEFS1 includes moderate to severe intellectual disability (ID), hypotonia, and distinctive facial features and additionally involves other organ systems (heart, renal, genitourinary, sensory) albeit with phenotypic heterogeneity between patients."
+        }
+      ]
+    },
+    {
+      "text": "The main features are learning difficulties, low muscle tone, and a distinctive facial look. Some people with the condition also have sleep problems and seizures. Some may lose skills they had before, especially during the teenage years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The syndrome is characterized by intellectual disability (ID), global developmental delay (GDD), hypotonia, attention deficit hyperactivity disorder (ADHD), and distinctive facial features, with epilepsy/seizures, cardiac defects, genital anomalies, hearing loss, and behavioral and sleep disorders being present as less common clinical characteristics"
+        },
+        {
+          "src": "S9",
+          "quote": "KLEFS1 probands are at risk of developing severe psychiatric disorders, as well as regression of previous motor, language, and communication skills in adolescence (on average >18 yrs), with early sleep disturbances being a precursor for severe regression."
+        }
+      ]
+    },
+    {
+      "text": "Heart problems are a major part of the condition. About 40% of people have a cardiovascular abnormality, and some have irregular heartbeats. These can be simple or complex, and complex ones are more common in people with a larger missing piece of chromosome 9.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In a recent study, Vasireddi SK et al. evaluated two of the largest known KLEFS1 registries and found that the prevalence of cardiovascular abnormalities among KLEFS1 patients was 40%, with the majority being CHD."
+        },
+        {
+          "src": "S10",
+          "quote": "our study found that patients with 9q34.3 deletions larger than 1 Mb tend to exhibit more severe and complex congenital cardiac structural defects"
+        },
+        {
+          "src": "S10",
+          "quote": "The main cardiovascular manifestations that have been reported are diverse through literature review. Among them, cardiac structural abnormalities are the most common (69.2%), followed by cardiac function abnormalities (11.7%), valve abnormalities (10.0%), and arrhythmia (5.8%)"
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for Kleefstra syndrome. Care is supportive. A new international guideline has been created to help doctors give consistent care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary goal of the consortium was to develop a comprehensive and high-quality guideline for KLEFS1, aiming to enhance patient care, establish a uniform minimum international standard of care, and support decision making."
+        },
+        {
+          "src": "S8",
+          "quote": "For KS, which currently has no specific treatments beyond supportive care, such analyses might in the future stratify patients by severity or monitor changes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Kleefstra syndrome (KLEFS1, OMIM #610253) is a rare, autosomal dominant neurodevelopmental disorder with a recently re-calculated prevalence of 1:36,000."
+        }
+      ],
+      "value": "1 in 36,000"
+    },
+    {
+      "text": "Heart problems",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In a recent study, Vasireddi SK et al. evaluated two of the largest known KLEFS1 registries and found that the prevalence of cardiovascular abnormalities among KLEFS1 patients was 40%, with the majority being CHD."
+        }
+      ],
+      "value": "40%"
+    },
+    {
+      "text": "Global developmental delay or intellectual disability",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Global developmental delay (GDD) or intellectual disability (ID) was present in 77%."
+        }
+      ],
+      "value": "77%"
+    },
+    {
+      "text": "Seizures",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "There were 65 individuals (40 females, 25 males, mean age 9.3 years). 17% had large 9q34 deletions (≥ 1 Mb), 29% had small 9q34 deletions (< 1 Mb), and 54% had sequence variants. Global developmental delay (GDD) or intellectual disability (ID) was present in 77%. Behavioral disorders, such as autism spectrum disorder (38%), were common. Epilepsy affected 15%."
+        }
+      ],
+      "value": "15%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the EHMT1 gene, or a small missing piece of chromosome 9, means the body does not make enough of a protein needed for normal development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kleefstra syndrome (KLFS; OMIM #610253) is among the MDEMs and is caused by haploinsufficiency of the gene euchromatin histone methyltransferase 1 ( EHMT1 ), resulting from either 9q34.3 microdeletions or intragenic variants."
+        }
+      ]
+    },
+    {
+      "text": "This protein is important for controlling which genes are switched on and off, especially in the brain. Without enough of it, brain development is affected.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Loss of EHMT1 function leads to reduced levels of H3K9 demethylation (H3K9me2), resulting in impaired synaptic function and neurodevelopment dysregulation of gene expression, especially those crucial for neuronal connectivity and function."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the main signs: learning difficulties, low muscle tone, problems with behaviour, and a distinctive facial appearance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the core phenotype of KS to be defined as developmental delay/intellectual disability, generalized hypotonia, neuropsychiatric anomalies, and a distinctive facial appearance"
+        }
+      ]
+    },
+    {
+      "text": "Over time, some people may develop behaviour changes or lose skills they had before, especially during the teenage years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "KLEFS1 probands are at risk of developing severe psychiatric disorders, as well as regression of previous motor, language, and communication skills in adolescence (on average >18 yrs), with early sleep disturbances being a precursor for severe regression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the condition can sometimes be seen on an ultrasound, for example as too much fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We present the first prenatal diagnosis and chromosomal microarray analysis (CMA) of a case of 9q34.3 microdeletion in a fetus with increased amniotic fluid, supported by abnormal prenatal ultrasound findings, and confirmed via autopsy."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "In the first few months of life, a baby may have a heart defect. Some babies with a complex heart problem are very unwell.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "a significant number of reported cases have complex and severe structural heart disease, which tends to occur in neonates and infants."
+        }
+      ],
+      "age": "Newborn to infant",
+      "title": "Newborn to infant"
+    },
+    {
+      "text": "In early childhood, some children start to have seizures.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These seizures often manifest in early childhood (sometimes in infancy) and can be diverse in presentation."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "During childhood, weight can start to increase, and some children become overweight or obese.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our results showed a high prevalence of individuals who were overweight or obese (overall 59%), consistent with previous reports on KLFS and other MDEMs. Interestingly, we found gradual increase in BMI during childhood and adolescence"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In the teenage years and into adulthood, some people may lose skills they had before, such as speech or movement. Mental health problems, such as psychosis, can also appear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "KLEFS1 probands are at risk of developing severe psychiatric disorders, as well as regression of previous motor, language, and communication skills in adolescence (on average >18 yrs), with early sleep disturbances being a precursor for severe regression."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The core signs include learning difficulties, low muscle tone, and problems with behaviour.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the core phenotype of KS to be defined as developmental delay/intellectual disability, generalized hypotonia, neuropsychiatric anomalies, and a distinctive facial appearance"
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The heart can have a structural defect, or an irregular heartbeat.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The main cardiovascular manifestations that have been reported are diverse through literature review. Among them, cardiac structural abnormalities are the most common (69.2%), followed by cardiac function abnormalities (11.7%), valve abnormalities (10.0%), and arrhythmia (5.8%)"
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The face has a distinctive look, with a lower lip that turns outward.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Everted lower lip vermilion: Very frequent (99-80%). Malar flattening: Very frequent (99-80%). Coarse facial features: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and ears",
+      "name": "Face and ears"
+    },
+    {
+      "text": "Some people have short stature and become overweight or obese in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our results revealed a high prevalence of childhood-onset overweight/obesity (60%; 28/47) with disproportionately high body fat percentage, which aligns perfectly with previous preclinical studies. Short stature was common (33%), likely due to advanced skeletal maturation."
+        }
+      ],
+      "part": "Body and muscles",
+      "name": "Body and muscles"
+    },
+    {
+      "text": "The ears can have problems with hearing. The gut can be slow, leading to constipation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Systemic health issues included structural cardiac defects (40%), hearing loss (32%), and constipation (31%)."
+        }
+      ],
+      "part": "Ears and gut",
+      "name": "Ears and gut"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Check the heart with an electrocardiogram and an echocardiogram, especially when first diagnosed. This is to look for a heart defect or an irregular heartbeat.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "we recommend that all KLEFS1 patients undergoing genetic testing for diagnosis, regardless of their predominant clinical features, undergo routine cardiovascular screening, including electrocardiography and echocardiography."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Electrocardiogram and echocardiogram",
+      "who": "All people with the condition",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Check weight and waist size regularly, and support a healthy lifestyle. This is because many people become overweight or obese, which can lead to other health problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend lifelong surveillance of weight and waist circumference and the support of a healthy lifestyle."
+        }
+      ],
+      "organ": "Body",
+      "test": "Weight and waist circumference",
+      "who": "All people with the condition",
+      "start": "Lifelong",
+      "repeat": "Lifelong"
+    },
+    {
+      "text": "Check thyroid function at the start of puberty. This is because some people have an underactive thyroid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend screening of thyroid function at puberty onset and awareness of the potential central origin of hypothyroidism."
+        }
+      ],
+      "organ": "Thyroid",
+      "test": "Thyroid function",
+      "who": "All people with the condition",
+      "start": "At puberty",
+      "repeat": "At puberty"
+    },
+    {
+      "text": "Check blood sugar, fats in the blood, and vitamin levels at the start of puberty. For people with obesity, this should be repeated every 1 to 3 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we advise screening for glucose metabolism (glucose, insulin), lipid spectrum, and vitamin status (vitamin D, B12, and folic acid) at the onset of puberty. For individuals with obesity starting from age 8 to 10 years, regular monitoring of glucose metabolism (glucose, insulin), lipid spectrum, and vitamin status (vitamin D, B12, and folic acid) is advised, with a frequency set at once every 1–3 years."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Glucose, insulin, lipids, and vitamins",
+      "who": "All people with the condition, and more often if they have obesity",
+      "start": "At puberty",
+      "repeat": "Every 1-3 years if they have obesity"
+    },
+    {
+      "text": "Check bone health with a hand X-ray or a DEXA scan at the start of puberty, or if there are multiple or unexpected fractures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest to evaluate bone mineralization through hand radiograph or DEXA scan at the onset of puberty and when multiple or unexpected fractures occur, with follow-up according to local protocols."
+        }
+      ],
+      "organ": "Bones",
+      "test": "Hand X-ray or DEXA scan",
+      "who": "All people with the condition",
+      "start": "At puberty or after fractures",
+      "repeat": "According to local protocols"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is suspected because of the distinctive facial features, learning difficulties, and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the core phenotype of KS to be defined as developmental delay/intellectual disability, generalized hypotonia, neuropsychiatric anomalies, and a distinctive facial appearance"
+        }
+      ]
+    },
+    {
+      "text": "A genetic test, such as a chromosomal microarray or exome sequencing, can find the missing piece of chromosome 9 or the change in the EHMT1 gene. This confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Exome sequencing (ES), chromosomal microarray analysis (CMA), as well as sanger sequencing, for confirmation of the de novo status of the frameshift variant, were used."
+        },
+        {
+          "src": "S9",
+          "quote": "Kleefstra syndrome 1(KLEFS1, OMIM#610253) is a rare neurodevelopmental disorder (NDD) instigated by heterozygous variants or microdeletions occurring in the 9q34.4 genomic region of the euchromatic histone methyltransferase-1 ( EHMT1 ) gene and is inherited in an autosomal dominant (AD) manner."
+        }
+      ]
+    },
+    {
+      "text": "It can be found before birth if an ultrasound shows problems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "When a fetus with normal karyotype presents with polyhydramnios or abnormalities noted during second-trimester prenatal ultrasound screening, CMA analysis can be considered as the next step to rule out or confirm the diagnosis of chromosomal or other genetic aberrations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other genetic conditions, such as Kabuki syndrome or Wiedemann-Steiner syndrome, also cause short stature and obesity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short stature and obesity are commonly observed in KLFS as well as in other MDEMs, such as Kabuki syndrome and Wiedemann-Steiner syndrome."
+        }
+      ],
+      "name": "Other genetic conditions"
+    },
+    {
+      "text": "It can be mistaken for a condition caused by a change in a different gene, KMT2C, which causes a similar set of symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Rare cases may involve pathogenic variants in other genes that interact with EHMT1 or disrupt the same pathway, for example, KLEFS2 (OMIM#61768), caused by variants in the lysine-specific methyltransferase 2C gene ( KMT2C , 606833) resulting in a phenotype overlapping with that of KLEFS1."
+        }
+      ],
+      "name": "KLEFS2"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no medicine that treats the cause of Kleefstra syndrome. Care is supportive.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For KS, which currently has no specific treatments beyond supportive care, such analyses might in the future stratify patients by severity or monitor changes."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines can be used to treat seizures if a person has epilepsy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Two-thirds of those with epilepsy required continuous anti-seizure medication; valproate, levetiracetam and lamotrigine were the most frequently named agents, and 88% of caregivers rated treatment efficacy as “good” or “very good”."
+        }
+      ],
+      "name": "Anti-seizure medicines",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called levothyroxine can be used if a person has an underactive thyroid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Subclinical hypothyroidism Six individuals had (sub)normal fT4 levels (10.5–16.2 pmol/L) and elevated TSH levels (4.29–7.46 mIU/L). Four of the six individuals had a normal BMI, while two had obesity. Levothyroxine treatment was initiated in two individuals at ages 2.5 and 32.7 years."
+        }
+      ],
+      "name": "Levothyroxine",
+      "use": "To treat an underactive thyroid",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Heart problems may need treatment, which can include medicines, a pacemaker, or a procedure to fix the heart. This depends on the type of heart problem.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "If necessary, specialized treatment options, such as medication, pacemaker implantation, or radiofrequency ablation, should be considered and implemented based on the individual patient’s needs."
+        }
+      ],
+      "name": "Heart treatments",
+      "use": "To treat heart defects or irregular heartbeats",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually new in the child, meaning it is not inherited from a parent. This is called a de novo change.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The majority of KLEFS1 cases are sporadic due to de novo heterozygous mutations (frameshift, nonsense, splice-site mutations) in the Euchromatin Histone Methyl Transferase 1 ( EHMT1) gene, or microdeletions involving the 9q34.3 region (OMIM #607001)."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The condition is autosomal dominant, which means only one copy of the changed gene is needed to cause it. However, most cases are new.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S9",
+          "quote": "The majority of KLEFS1 cases are sporadic due to de novo heterozygous mutations (frameshift, nonsense, splice-site mutations) in the Euchromatin Histone Methyl Transferase 1 ( EHMT1) gene, or microdeletions involving the 9q34.3 region (OMIM #607001)."
+        }
+      ],
+      "q": "What are the chances for a future child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Sleep problems can be a sign that a person is at risk of losing skills.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "KLEFS1 probands are at risk of developing severe psychiatric disorders, as well as regression of previous motor, language, and communication skills in adolescence (on average >18 yrs), with early sleep disturbances being a precursor for severe regression."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "It is important to support a healthy lifestyle to help manage weight.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend lifelong surveillance of weight and waist circumference and the support of a healthy lifestyle."
+        }
+      ],
+      "title": "Weight and bones"
+    },
+    {
+      "text": "Mental health problems, such as psychosis, can appear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neuropsychiatric symptoms may also occur, including autistic features and psychosis, and are often accompanied by functional regression."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are heart problems?",
+      "a": {
+        "text": "One study of 180 reported cases found that 37.2% had a heart defect.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Our study demonstrates consistent findings through literature review of previously reported KLEFS1 cases, revealing an overall heart defect prevalence of 37.2% (67/180)"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study of two large registries found that 40% had a cardiovascular abnormality.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In a recent study, Vasireddi SK et al. evaluated two of the largest known KLEFS1 registries and found that the prevalence of cardiovascular abnormalities among KLEFS1 patients was 40%, with the majority being CHD."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common are seizures?",
+      "a": {
+        "text": "One study of 65 people found that 15% had epilepsy.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "There were 65 individuals (40 females, 25 males, mean age 9.3 years). 17% had large 9q34 deletions (≥ 1 Mb), 29% had small 9q34 deletions (< 1 Mb), and 54% had sequence variants. Global developmental delay (GDD) or intellectual disability (ID) was present in 77%. Behavioral disorders, such as autism spectrum disorder (38%), were common. Epilepsy affected 15%."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of the literature suggests that 20-30% of people have seizures.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Approximately 20–30% of individuals with KS have seizures."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact genetic change that causes my child's condition?",
+        "What are the main health problems we should watch for?",
+        "Who should we see for regular check-ups, and how often?"
+      ]
+    },
+    {
+      "when": "When managing symptoms",
+      "qs": [
+        "How can we help with my child's learning and speech?",
+        "What should we do if my child has a seizure?",
+        "How can we help with sleep and behaviour problems?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my other children having this condition?",
+        "What should we look out for as my child gets older?",
+        "Are there any support groups or research studies we can join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the EHMT1 gene affects the heart, or why some people have complex heart problems and others do not.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "there is currently no conclusive evidence identifying EHMT1 as a causative gene for CHD."
+        }
+      ]
+    },
+    {
+      "text": "Sleep problems may be a sign that a person is at risk of losing skills.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "KLEFS1 probands are at risk of developing severe psychiatric disorders, as well as regression of previous motor, language, and communication skills in adolescence (on average >18 yrs), with early sleep disturbances being a precursor for severe regression."
+        }
+      ]
+    },
+    {
+      "text": "It is not known what the low blood ammonia levels mean for people with the condition, or if they cause any problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical relevance of hypoammonia in general and in KLFS specific remains unknown, and we do not expect a different dietary protein intake in these individuals."
+        }
+      ]
+    }
+  ]
+}

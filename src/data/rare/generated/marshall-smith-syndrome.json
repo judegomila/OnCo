@@ -1,0 +1,433 @@
+{
+  "orpha": "561",
+  "slug": "marshall-smith-syndrome",
+  "name": "Marshall-Smith syndrome",
+  "synonyms": [
+    "Accelerated skeletal maturation-facial dysmorphism-failure to thrive syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:561",
+      "url": "https://www.orpha.net/en/disease/detail/561",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dernedde 1998: Anaesthetic management of a child with Marshall-Smith syndrome",
+      "url": "https://doi.org/10.1007/bf03012097",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Noguchi 2020: Successful respiratory management of a Marshall-Smith syndrome patient with a tracheo-innominate artery fistula",
+      "url": "https://doi.org/10.1186/s40981-020-00343-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Khurana 2024: Management of an older Marshall-Smith syndrome patient: a review of literature of MSS and craniosynostosis",
+      "url": "https://doi.org/10.1007/s00381-024-06415-7",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Knie 2021: Fronto-orbital advancement in a patient with Marshall-Smith syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s00381-020-04741-0",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Lin 2024: [ NFIX gene mutation causes Marshall-Smith syndrome in a pair of identical twins and literature review]",
+      "url": "https://doi.org/10.7499/j.issn.1008-8830.2401047",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Shaw 2010: Phenotype and natural history in Marshall-Smith syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.33709",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Adam 2005: Marshall-Smith syndrome: natural history and evidence of an osteochondrodysplasia with connective tissue abnormalities",
+      "url": "https://doi.org/10.1002/ajmg.a.30580",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Marshall-Smith syndrome is a rare genetic condition that affects bone growth and development. It causes bones to mature too quickly, leading to breathing problems, slow growth, and learning difficulties.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Marshall-Smith syndrome. ORPHA:561. Also called: Accelerated skeletal maturation-facial dysmorphism-failure to thrive syndrome."
+      },
+      {
+        "src": "S7",
+        "quote": "Main clinical features are moderate to severe developmental delay with absent or limited speech, unusual behavior, dysharmonic bone maturation, respiratory compromise secondary to upper airway obstruction, short stature, and kyphoscoliosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Marshall-Smith syndrome (MSS) is a genetic disorder caused by mutations in the NFIX gene. It is characterized by accelerated skeletal maturation, failure to thrive, and intellectual disability. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NFIX. Age of onset: Infancy, Neonatal. Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Accelerated skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The only known cause for MSS is a mutation in the nuclear factor 1 X (NFIX) gene."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include a prominent forehead, proptosis (bulging eyes), and retrognathia (receding jaw). Skeletal abnormalities include accelerated skeletal maturation, bowing of long bones, reduced bone mineral density, and increased susceptibility to fractures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent forehead: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Accelerated skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased susceptibility to fractures: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Respiratory compromise is a major concern. This can lead to severe clinical courses in the neonatal period. Long-term survival is possible with airway support, including tracheostomy and positive pressure ventilation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mortality from respiratory complications is high, but airway support increasingly allows survival into adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, severe respiratory dysfunction that may be present in a patient with MSS can lead to a severe clinical course in the neonatal or early infant periods. Long-term MSS survivors have recently been reported, due to early diagnosis and successful interventions such as tracheostomy and positive pressure ventilation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be confirmed by genetic testing for NFIX mutations or by radiological findings of accelerated skeletal maturation, which are pathognomonic.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Genetic testing results are crucial for the diagnosis of this condition."
+        },
+        {
+          "src": "S2",
+          "quote": "The morphological diagnosis of MSS was confirmed by the pathognomonic radiological appearance of the bones (bone age was eight months at the age of four days)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic Cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NFIX."
+        }
+      ],
+      "value": "NFIX gene"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of Onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NFIX gene can affect how brain cells grow and how the body makes proteins.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The only known cause for MSS is a mutation in the nuclear factor 1 X (NFIX) gene. This mutation affects neuronal development and protein transcription."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with bony and connective tissue abnormalities, supporting the hypothesis that it is an osteochondrodysplasia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our study demonstrates an increased rate of nontraumatic fractures and other bony and connective tissue abnormalities that support the hypothesis that MSS should be considered an osteochondrodysplasia."
+        }
+      ]
+    },
+    {
+      "text": "Upper airway obstruction can cause respiratory compromise in this condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Main clinical features are moderate to severe developmental delay with absent or limited speech, unusual behavior, dysharmonic bone maturation, respiratory compromise secondary to upper airway obstruction, short stature, and kyphoscoliosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has an age of onset in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Age of onset"
+    },
+    {
+      "text": "Accelerated skeletal maturation can be apparent on X-rays in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The morphological diagnosis of MSS was confirmed by the pathognomonic radiological appearance of the bones (bone age was eight months at the age of four days)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Bone age advancement"
+    }
+  ],
+  "body": [
+    {
+      "text": "Accelerated skeletal maturation, bowing of long bones, and reduced bone mineral density.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Accelerated skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal abnormalities"
+    },
+    {
+      "text": "Prominent forehead, proptosis, retrognathia, and anteverted nares.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteverted nares: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent forehead: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial dysmorphism"
+    },
+    {
+      "text": "Upper airway obstruction.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "respiratory compromise secondary to upper airway obstruction"
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Airway issues"
+    },
+    {
+      "text": "Intellectual disability and minor brain morphology abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Minor abnormalities of brain morphology such as hypoplasia of the corpus callosum are common."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological features"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A DNA test is very important to find out if a child has this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Genetic testing results are crucial for the diagnosis of this condition."
+        }
+      ]
+    },
+    {
+      "text": "Radiological findings of accelerated skeletal maturation are pathognomonic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The morphological diagnosis of MSS was confirmed by the pathognomonic radiological appearance of the bones (bone age was eight months at the age of four days)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Tracheostomy and positive pressure ventilation are used as interventions for long-term survival.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long-term MSS survivors have recently been reported, due to early diagnosis and successful interventions such as tracheostomy and positive pressure ventilation."
+        }
+      ],
+      "name": "Tracheostomy and positive pressure ventilation",
+      "use": "Long-term survival",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical procedures can correct dysplastic features and limit neurological impairment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical procedures to correct dysplastic features and limit neurological impairment are a worthwhile supportive treatment for improving the quality of life and general condition of patients with MSS."
+        }
+      ],
+      "name": "Surgical procedures",
+      "use": "Dysplastic features and neurological impairment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal dominant pattern. In some cases, it starts as a new change in the child's DNA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "Genetic testing revealed a heterozygous splicing site mutation c.697+1G>A in both children, with parents showing wild-type at this locus."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-term survival is possible with aggressive management of respiratory issues.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In addition, long-term survival beyond infancy is possible if respiratory problems are expectantly and aggressively managed."
+        }
+      ],
+      "title": "Long-term survival"
+    },
+    {
+      "text": "Surgical interventions can improve quality of life and general condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical procedures to correct dysplastic features and limit neurological impairment are a worthwhile supportive treatment for improving the quality of life and general condition of patients with MSS."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific NFIX mutation does my child have?",
+        "How will this mutation affect my child's development?",
+        "What genetic counseling options are available for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the risks and benefits of tracheostomy for my child?",
+        "How will we manage my child's respiratory issues at home?",
+        "What surgical options are available for my child's facial features?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What kind of developmental support will my child need?",
+        "How will we monitor my child's bone health?",
+        "What should we watch for in terms of respiratory complications?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

@@ -1,0 +1,593 @@
+{
+  "orpha": "576074",
+  "slug": "middle-east-respiratory-syndrome",
+  "name": "Middle East respiratory syndrome",
+  "synonyms": [
+    "MERS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:576074",
+      "url": "https://www.orpha.net/en/disease/detail/576074",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Kim 2015: Middle East Respiratory Syndrome Infection Control and Prevention Guideline for Healthcare Facilities",
+      "url": "https://doi.org/10.3947/ic.2015.47.4.278",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chong 2015: Antiviral Treatment Guidelines for Middle East Respiratory Syndrome",
+      "url": "https://doi.org/10.3947/ic.2015.47.3.212",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Koenig 2015: Identify-Isolate-Inform: A Modified Tool for Initial Detection and Management of Middle East Respiratory Syndrome Patients in the Emergency Department",
+      "url": "https://doi.org/10.5811/westjem.2015.7.27915",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Badawi 2016: Prevalence of comorbidities in the Middle East respiratory syndrome coronavirus (MERS-CoV): a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.ijid.2016.06.015",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ahmed 2020: Long-term clinical outcomes in survivors of severe acute respiratory syndrome and Middle East respiratory syndrome coronavirus outbreaks after hospitalisation or ICU admission: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.2340/16501977-2694",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Memish 2020: Middle East respiratory syndrome",
+      "url": "https://doi.org/10.1016/s0140-6736(19)33221-0",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hui 2018: Middle East respiratory syndrome coronavirus: risk factors and determinants of primary, household, and nosocomial transmission",
+      "url": "https://doi.org/10.1016/s1473-3099(18)30127-0",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Mohd 2016: Middle East Respiratory Syndrome Coronavirus (MERS-CoV) origin and animal reservoir",
+      "url": "https://doi.org/10.1186/s12985-016-0544-0",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Yong 2019: Recent Advances in the Vaccine Development Against Middle East Respiratory Syndrome-Coronavirus",
+      "url": "https://doi.org/10.3389/fmicb.2019.01781",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Omrani 2014: Ribavirin and interferon alfa-2a for severe Middle East respiratory syndrome coronavirus infection: a retrospective cohort study",
+      "url": "https://doi.org/10.1016/s1473-3099(14)70920-x",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Modjarrad 2019: Safety and immunogenicity of an anti-Middle East respiratory syndrome coronavirus DNA vaccine: a phase 1, open-label, single-arm, dose-escalation trial",
+      "url": "https://doi.org/10.1016/s1473-3099(19)30266-x",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Folegatti 2020: Safety and immunogenicity of a candidate Middle East respiratory syndrome coronavirus viral-vectored vaccine: a dose-escalation, open-label, non-randomised, uncontrolled, phase 1 trial",
+      "url": "https://doi.org/10.1016/s1473-3099(20)30160-2",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Assiri 2016: Middle East Respiratory Syndrome Coronavirus Infection During Pregnancy: A Report of 5 Cases From Saudi Arabia",
+      "url": "https://doi.org/10.1093/cid/ciw412",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Batawi 2019: Quality of life reported by survivors after hospitalization for Middle East respiratory syndrome (MERS)",
+      "url": "https://doi.org/10.1186/s12955-019-1165-2",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Arabi 2020: Interferon Beta-1b and Lopinavir-Ritonavir for Middle East Respiratory Syndrome",
+      "url": "https://doi.org/10.1056/nejmoa2015294",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Middle East respiratory syndrome (MERS) is a viral infection that causes severe acute respiratory illness. It is caused by a coronavirus that is linked to exposure to dromedary camels and can spread between humans, with hospital outbreaks being a hallmark of the infection.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "The Middle East respiratory syndrome coronavirus (MERS-CoV) is a lethal zoonotic pathogen that was first identified in humans in Saudi Arabia and Jordan in 2012."
+      },
+      {
+        "src": "S12",
+        "quote": "Although primary transmission of MERS-CoV to human beings is linked to exposure to dromedary camels (Camelus dromedarius), the exact mode by which MERS-CoV infection is acquired remains undefined."
+      },
+      {
+        "src": "S12",
+        "quote": "Hospital outbreaks of MERS-CoV are a hallmark of MERS-CoV infection."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MERS is a sudden breathing illness caused by the MERS-CoV virus. It usually brings fever, cough and trouble breathing, and often causes pneumonia. It can range from no symptoms at all to pneumonia with severe breathing failure and failure of several organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The typical symptoms of MERS are fever, cough, and shortness of breath, and it is often accompanied by pneumonia."
+        },
+        {
+          "src": "S4",
+          "quote": "The clinical manifestations of MERS-CoV infection range from asymptomatic infection to pneumonia with acute respiratory distress syndrome and even multi-organ failure resulting in death."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors for severe disease include old age, underlying conditions such as diabetes, chronic lung disease, and kidney disease, and bilateral pneumonia. In a systematic review of 637 cases, diabetes and hypertension were present in about 50% of patients, while cardiac disease was found in 30% and obesity in 16%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Important risk factors predicting the progression to severe disease and death include old age, underlying diseases (cardiac disease, chronic pulmonary disease, diabetes, chronic renal disease, etc.), breathing difficulties, and bilateral pneumonia (II)."
+        },
+        {
+          "src": "S9",
+          "quote": "A systematic analysis of 637 MERS-CoV cases suggests that diabetes and hypertension are equally prevalent in approximately 50% of the patients. Cardiac diseases are present in 30% and obesity in 16% of the cases."
+        }
+      ]
+    },
+    {
+      "text": "The virus is zoonotic, with dromedary camels serving as the primary animal reservoir. Human-to-human transmission is not common but is a significant risk in healthcare facilities, where outbreaks have occurred. The incubation period is typically 5 to 7 days, with a range of 2 to 14 days.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The MERS-CoV is a zoonotic virus transmitted from animals to humans, and the major reservoir host is thought to be dromedary camels; human-to-human transmission is known not to commonly occur."
+        },
+        {
+          "src": "S3",
+          "quote": "The average incubation period, i.e. the period from exposure to symptom onset, is 5-7 days (range: 2-14 days)."
+        },
+        {
+          "src": "S12",
+          "quote": "Hospital outbreaks of MERS-CoV are a hallmark of MERS-CoV infection."
+        }
+      ]
+    },
+    {
+      "text": "Care is mainly supportive. In a trial, interferon beta-1b plus lopinavir-ritonavir led to fewer deaths than a dummy treatment, especially when started within 7 days of symptoms starting.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "A combination of recombinant interferon beta-1b and lopinavir-ritonavir led to lower mortality than placebo among patients who had been hospitalized with laboratory-confirmed MERS."
+        },
+        {
+          "src": "S30",
+          "quote": "In a prespecified subgroup analysis, treatment within 7 days after symptom onset led to lower 90-day mortality than use of placebo (relative risk, 0.19; 95% CI, 0.05 to 0.75), whereas later treatment did not."
+        },
+        {
+          "src": "S7",
+          "quote": "Treatment for MERS is primarily supportive care."
+        }
+      ]
+    },
+    {
+      "text": "Preventing spread in hospitals is a major concern. Guidelines recommend full infection control measures, including contact control, hand washing, personal protective equipment, disinfection and cleaning of the environment. Before seeing a suspected or confirmed patient, healthcare workers should wear gloves, a gown, a highly efficient mask and goggles or a face shield.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To ensure efficient MERS-CoV infection prevention and control, care should be taken to provide comprehensive infection control measures including contact control, hand hygiene, personal protective equipment, disinfection, and environmental cleaning."
+        },
+        {
+          "src": "S3",
+          "quote": "Before contacting each suspected or confirmed patient, HCWs should wear gloves, a gown, highly efficient mask, and goggles or a face shield in the proper sequence and manner (AII)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average incubation period, i.e. the period from exposure to symptom onset, is 5-7 days (range: 2-14 days)."
+        }
+      ],
+      "value": "Average 5-7 days (range 2-14 days)"
+    },
+    {
+      "text": "Primary animal reservoir",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Though bats and alpacas can serve as potential reservoirs for MERS-CoV, dromedary camels seem to be the only animal host responsible for the spill over human infections."
+        }
+      ],
+      "value": "Dromedary camels"
+    },
+    {
+      "text": "Common comorbidities",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A systematic analysis of 637 MERS-CoV cases suggests that diabetes and hypertension are equally prevalent in approximately 50% of the patients."
+        }
+      ],
+      "value": "Diabetes and hypertension (~50%)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapid worsening of breathing or signs of severe pneumonia",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the majority of patients, the disease progresses rapidly to pneumonia within 1 week of symptom onset, for which mechanical ventilation or intensive care treatment is often required."
+        }
+      ],
+      "sign": "Difficulty breathing, rapid deterioration, or need for oxygen support"
+    }
+  ],
+  "how": [
+    {
+      "text": "Although bats and alpacas may be possible reservoirs for MERS-CoV, dromedary camels appear to be the only animal host responsible for passing the virus to humans.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Though bats and alpacas can serve as potential reservoirs for MERS-CoV, dromedary camels seem to be the only animal host responsible for the spill over human infections."
+        }
+      ]
+    },
+    {
+      "text": "The virus causes inflammation of the upper respiratory tract and spreads down to the lower respiratory tract in most cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike other known coronaviruses, both MERS- and SARS-CoV cause inflammation of the upper respiratory tract and spread down to the lower respiratory tract in most cases, resulting in deadly lung damage and death."
+        }
+      ]
+    },
+    {
+      "text": "MERS-CoV infection can range from no symptoms at all to pneumonia with severe breathing failure and failure of several organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical manifestations of MERS-CoV infection range from asymptomatic infection to pneumonia with acute respiratory distress syndrome and even multi-organ failure resulting in death."
+        }
+      ]
+    },
+    {
+      "text": "If the lungs are affected, a machine to help breathing may be needed because of acute breathing failure. Depending on how severe the infection is, a machine that oxygenates blood outside the body, or a blood-cleaning procedure, may also be needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If the lungs are affected, mechanical ventilation becomes necessary due to acute respiratory failure, and extracorporeal membrane oxygenation (ECMO) or a hemodialysis procedure may be required, depending on the severity of the infection."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "MERS can affect people of all ages. Older adults and people with other health problems are more likely to have severe disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S4",
+          "quote": "Important risk factors predicting the progression to severe disease and death include old age, underlying diseases (cardiac disease, chronic pulmonary disease, diabetes, chronic renal disease, etc.), breathing difficulties, and bilateral pneumonia (II)."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "In most cases, the virus causes inflammation of the upper respiratory tract and spreads down to the lower respiratory tract, resulting in lung damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike other known coronaviruses, both MERS- and SARS-CoV cause inflammation of the upper respiratory tract and spread down to the lower respiratory tract in most cases, resulting in deadly lung damage and death."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "A blood-cleaning procedure may be needed, depending on how severe the infection is.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If the lungs are affected, mechanical ventilation becomes necessary due to acute respiratory failure, and extracorporeal membrane oxygenation (ECMO) or a hemodialysis procedure may be required, depending on the severity of the infection."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The infection is sometimes accompanied by digestive symptoms such as diarrhea.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is also sometimes accompanied by digestive symptoms such as diarrhea."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Staff who have been exposed to confirmed patients should be watched closely for fever and breathing symptoms for 14 days after the last exposure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Employees exposed to confirmed patients should be closely monitored for fever and respiratory symptom onset for 14 days after the last exposure (AII)."
+        }
+      ],
+      "organ": "General",
+      "test": "Symptom monitoring",
+      "who": "Employees exposed to confirmed cases",
+      "start": "After last exposure",
+      "repeat": "For 14 days"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "MERS can be confirmed at a state or CDC laboratory using polymerase chain reaction tests on breathing samples.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MERS can be confirmed at a state or CDC laboratory via polymerase chain reaction (PCR) assays performed on respiratory samples."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can easily be missed because the symptoms are similar to other breathing infections. Doctors and healthcare workers need to be alert, and patients need specific testing for MERS-CoV.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The clinical features associated with MERS-CoV infection are not MERS-specific and are similar to other respiratory tract infections. Thus, the diagnosis of MERS can easily be missed, unless the doctor or health-care worker has a high degree of clinical awareness and the patient undergoes specific testing for MERS-CoV."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MERS can be mistaken for other respiratory infections such as influenza, pneumonia, or other viral illnesses because the symptoms are non-specific. The key to distinguishing MERS is identifying a potential exposure within 14 days prior to symptom onset.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As MERS presents initially with a non-specific influenza like illness, the differential diagnosis can include many other respiratory and gastrointestinal infections."
+        },
+        {
+          "src": "S7",
+          "quote": "The key action is to identify a potential exposure within 14 days prior to symptom onset at initial patient presentation so that MERS can be considered."
+        }
+      ],
+      "name": "Influenza, pneumonia, other viral infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ribavirin and interferon alfa-2a have been used in retrospective studies and are associated with improved 14-day survival in severe cases, but the effect on 28-day survival is not statistically significant. A combination regimen of type 1 interferon, ribavirin, and lopinavir/ritonavir is recommended for antiviral therapy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In patients with severe MERS-CoV infection, ribavirin and interferon alfa-2a therapy is associated with significantly improved survival at 14 days, but not at 28 days."
+        },
+        {
+          "src": "S4",
+          "quote": "A combination regimen of type 1 interferon + ribavirin + lopinavir/ritonavir is recommended for antiviral therapy (BIII)."
+        }
+      ],
+      "name": "Ribavirin and interferon alfa-2a",
+      "use": "Treatment of severe MERS-CoV infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is the mainstay of treatment, including hydration and antipyretics. Antibiotics are used if a secondary bacterial infection such as pneumonia develops.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Treatment for MERS is primarily supportive care. Hydration and antipyretics, such as in other viral illnesses, are the mainstays of therapy."
+        },
+        {
+          "src": "S7",
+          "quote": "If a secondary bacterial infection such as pneumonia develops, appropriate antibiotics are indicated."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "General management of MERS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Several vaccine candidates are in development, including DNA vaccines and viral-vector vaccines. Phase 1 trials have shown that these vaccines are safe and well tolerated, but none are yet licensed for use.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The GLS-5300 MERS coronavirus vaccine was well tolerated with no vaccine-associated serious adverse events."
+        },
+        {
+          "src": "S20",
+          "quote": "ChAdOx1 MERS was safe and well tolerated at all tested doses."
+        },
+        {
+          "src": "S17",
+          "quote": "To date, there is no specific treatment proven effective against this viral disease. In addition, no vaccine has been licensed to prevent MERS-CoV infection thus far."
+        }
+      ],
+      "name": "MERS vaccines (e.g., GLS-5300, ChAdOx1 MERS)",
+      "use": "Prevention of MERS-CoV infection",
+      "watch": "No vaccine is currently licensed; further trials are needed to test efficacy.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Convalescent plasma therapy could be given experimentally to people with severe MERS who do not respond to antiviral drugs, ideally within two weeks of the illness starting. A review of studies of the similar SARS virus found lower death rates when it was given, but the evidence for MERS is not enough to be sure it is safe or effective.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Convalescent plasma therapy could be administered experimentally for patients with severe MERS-CoV infection that is refractory to antiviral drugs (BIII)."
+        },
+        {
+          "src": "S4",
+          "quote": "The appropriate time for convalescent plasma therapy in patients with MERS-CoV infection is within 2 weeks after disease onset (BIII)."
+        },
+        {
+          "src": "S4",
+          "quote": "There is insufficient evidence to ascertain the safety and efficacy of convalescent plasma therapy in patients with MERSCoV infection, but SARS-CoV treatment experiences would be helpful."
+        },
+        {
+          "src": "S4",
+          "quote": "According to the results of a meta-analysis examining eight observational studies of convalescent plasma therapy in patients with SARS-CoV infection, mortality rates were lower when patients were given the treatment and no major adverse effects were reported."
+        }
+      ],
+      "name": "Convalescent plasma",
+      "use": "Severe MERS that does not respond to antiviral drugs",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Routine use of steroids is not recommended for MERS because their benefit is not clearly proven and long-term high-dose use can cause problems such as infections and persistent virus. Low-dose steroids may be considered in people in severe shock who need drugs to support their blood pressure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The long-term use of high-dose steroids can cause adverse effects such as the development of opportunistic infections, avascular necrosis, secondary bacterial infections, and persistent viral replication, and since its efficacy is has not been clearly proven for SARS, its routine use in MERS patients should be avoided."
+        },
+        {
+          "src": "S4",
+          "quote": "However, in a state of severe shock requiring vasopressors, the administration of low-dose steroids may be considered."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Severe shock requiring blood pressure support",
+      "watch": "Long-term high-dose use can cause infections and persistent virus, and benefit is not clearly proven",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MERS is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is MERS inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors of MERS may experience long-term effects, including reduced lung function, decreased exercise capacity, and psychological issues such as post-traumatic stress disorder (PTSD), depression, and anxiety. These effects can persist for months or years after recovery.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pooled analysis revealed that common complications up to 6 months after discharge were: impaired diffusing capacity for carbon monoxide (prevalence 27%, 95% confidence interval (CI) 15–45%); and reduced exercise capacity (mean 6-min walking distance 461 m, CI 450–473 m)."
+        },
+        {
+          "src": "S10",
+          "quote": "The prevalences of post-traumatic stress disorder (39%, 95% CI 31–47%), depression (33%, 95% CI 20–50%) and anxiety (30%, 95% CI 10–61) beyond 6 months after discharge were considerable."
+        }
+      ],
+      "title": "Long-term health"
+    },
+    {
+      "text": "Pregnant women with MERS are at high risk of severe disease. In Saudi Arabia, 5 cases of MERS-CoV infection in pregnant women were reviewed, and all had bad outcomes. One case of stillbirth in the second trimester was reported in a woman infected with MERS-CoV.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "In Saudi Arabia, 5 cases of MERS-CoV infection among pregnant women were reviewed, and all cases resulted in adverse outcomes."
+        },
+        {
+          "src": "S4",
+          "quote": "Pregnant women are conventionally considered a high-risk group for the progression to severe disease or death, and a case was reported of stillbirth in the second trimester of pregnancy for a woman infected with MERS-CoV."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there an effective antiviral treatment for MERS?",
+      "a": {
+        "text": "In a trial, people in hospital with a confirmed MERS infection had fewer deaths when given interferon beta-1b plus lopinavir-ritonavir than when given a dummy treatment.",
+        "evidence": [
+          {
+            "src": "S30",
+            "quote": "A combination of recombinant interferon beta-1b and lopinavir-ritonavir led to lower mortality than placebo among patients who had been hospitalized with laboratory-confirmed MERS."
+          }
+        ]
+      },
+      "b": {
+        "text": "No, there are no approved specific treatments, and the evidence for other antivirals like ribavirin is based on retrospective studies with conflicting results.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "While drugs for treatment of severe acute respiratory syndrome such as beta interferons and protease inhibitors are reported to be under investigation, there are currently no approved specific treatments or vaccines for MERS."
+          },
+          {
+            "src": "S18",
+            "quote": "In patients with severe MERS-CoV infection, ribavirin and interferon alfa-2a therapy is associated with significantly improved survival at 14 days, but not at 28 days."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likelihood that my symptoms are caused by MERS, and what tests will confirm the diagnosis?",
+        "What are the specific risk factors in my case that could make the disease more severe?",
+        "What precautions should I take to prevent spreading the virus to my family and others?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What antiviral medications are being considered for my treatment, and what are the potential benefits and risks?",
+        "How will my kidney function be monitored if I am receiving ribavirin?",
+        "What signs of worsening condition should I watch for that would require immediate medical attention?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term effects on my lung function or mental health should I expect, and how can they be managed?",
+        "When can I safely return to work or normal activities without risking transmission to others?",
+        "Are there any follow-up tests or check-ups I should have to monitor for any lingering effects of the infection?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know exactly how MERS-CoV moves from animals to people. But the first spread to humans is linked to contact with dromedary camels.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although primary transmission of MERS-CoV to human beings is linked to exposure to dromedary camels (Camelus dromedarius), the exact mode by which MERS-CoV infection is acquired remains undefined."
+        }
+      ]
+    },
+    {
+      "text": "The optimal duration of antiviral treatment for MERS is not clearly established, as the virus can remain detectable in respiratory secretions for weeks after starting therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, even after approximately 10 days of antiviral therapy, MERS-CoV remained detectable in the respiratory secretions of some patients for up to 2-3 weeks. Since the clinical significance of this finding is unclear, further studies are required for the appropriate duration of antiviral treatment."
+        }
+      ]
+    },
+    {
+      "text": "Efforts are needed to meet the long-term medical and psychological needs of MERS survivors.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Efforts are needed to address the long-term medical and psychological needs of MERS survivors."
+        }
+      ]
+    }
+  ]
+}

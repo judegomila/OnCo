@@ -1,0 +1,312 @@
+{
+  "orpha": "354",
+  "slug": "gm1-gangliosidosis",
+  "name": "GM1 gangliosidosis",
+  "synonyms": [
+    "Beta-galactosidase-1 deficiency",
+    "GLB1 deficiency",
+    "Landing disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:354",
+      "url": "https://www.orpha.net/en/disease/detail/354",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rha 2021: GM1 Gangliosidosis: Mechanisms and Management",
+      "url": "https://doi.org/10.2147/tacg.s206076",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nicoli 2021: GM1 Gangliosidosis-A Mini-Review",
+      "url": "https://doi.org/10.3389/fgene.2021.734878",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "GM1 gangliosidosis is a rare inherited disorder where a missing enzyme causes GM1 ganglioside to build up in the lysosome. This damages the nervous system. It is passed from parents in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The lysosomal storage disorder, GM1 gangliosidosis (GM1), is a neurodegenerative condition resulting from deficiency of the enzyme β-galactosidase (β-gal)."
+      },
+      {
+        "src": "S2",
+        "quote": "GM1 gangliosidosis (GM1) is an inherited autosomal recessive lysosomal storage disorder (LSD) affecting one in every 100,000 to 200,000 live births within the general population."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Currently, there are no treatments approved by the US Food and Drug Administration (FDA) that can cure or stop GM1 gangliosidosis. Care is focused on managing symptoms, such as using medicines to control seizures and feeding tubes to help with nutrition. Researchers are actively testing new treatments, including gene therapy, enzyme replacement, and medicines that reduce the build-up of fatty material.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Beyond palliative and supportive care, no FDA-approved treatments exist for GM1 patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Researchers are critically evaluating the efficacy of substrate reduction therapy, pharmacological chaperones, enzyme replacement therapy, stem cell transplantation, and gene therapy for GM1."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with GM1 often receive anti-convulsants to control seizures, gastrostomy tubes to ensure proper nutrition and hydration, and procedures to maintain an open airway."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GM1 gangliosidosis (GM1) is an inherited autosomal recessive lysosomal storage disorder (LSD) affecting one in every 100,000 to 200,000 live births within the general population."
+        }
+      ],
+      "value": "1 in 100,000 to 200,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "What it is caused by",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutation of the GLB1 gene, which codes for β-gal, prevents cleavage of the terminal β-1,4-linked galactose residue from GM1 ganglioside."
+        }
+      ],
+      "value": "GLB1 gene mutation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child is born with two copies of a changed GLB1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the late infantile form, symptoms start between 7 months and 5 years of age. Children may lose skills they have already learned, such as crawling or walking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type 2: Late infantile/Juvenile GM1 patients present with developmental regression as early as 7 months and as late as 5 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Skills that may have been gained, such as crawling or walking, are eventually lost."
+        }
+      ],
+      "age": "7 months to 5 years",
+      "title": "Late infantile/juvenile onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver and spleen can become enlarged. This is called hepatosplenomegaly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "The eyes can be affected, with some children having a cherry red spot on the back of the eye or clouding of the clear front part of the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "About 50% of affected children have a cherry red spot on the macula of their retina, which is identified through ophthalmological examination and can lead to a faster diagnosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can also be used to look for changes in the GLB1 gene. However, because there are so many different changes, the results are not always clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing through whole-genome sequencing or sequencing of the GLB1 gene is also a route for diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "With more than 200 pathogenic GLB1 mutations, and more than 40,000 allele combinations, the data from genetic testing are not clear-cut."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible for families who have a history of the condition or where both parents are known to carry a gene change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further, prenatal diagnosis is possible via amniocentesis for families with a history of GM1 or if genetic testing reveals both parents are carriers of a pathogenic allele."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Medicines to control seizures are often given to children with GM1 gangliosidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with GM1 often receive anti-convulsants to control seizures, gastrostomy tubes to ensure proper nutrition and hydration, and procedures to maintain an open airway."
+        }
+      ],
+      "name": "Anti-convulsants",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene therapy is a new treatment that aims to give the body a working copy of the GLB1 gene. A clinical trial is currently testing this in children with the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A Phase I/II clinical trial for GM1 children is ongoing to evaluate the safety and efficacy of adeno-associated virus-mediated GLB1 delivery by intravenous injection, providing patients and families with hope for the future."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To provide a working copy of the GLB1 gene",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Enzyme replacement therapy has been studied for GM1 gangliosidosis, but it is not an approved treatment for this disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Beyond palliative and supportive care, no FDA-approved treatments exist for GM1 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Enzyme replacement therapy (ERT) as potential treatment for GM1 gangliosidosis was first tested using either a purified or a recombinant feline β-gal enzyme in vitro ."
+        }
+      ],
+      "name": "Enzyme replacement therapy",
+      "use": "GM1 gangliosidosis",
+      "watch": "No FDA-approved treatments exist for GM1 patients.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hematopoietic stem cell transplantation has been used for GM1 gangliosidosis, but it has not been shown to change the course of the disease in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stem cell transplantation (SCT) early in the course of disease may ameliorate symptoms in GM1 gangliosidosis, although for optimal benefit, like Krabbe disease, the transplant would need to be undertaken in the first few weeks of life; a strong argument for universal newborn screening for GM1 disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Although it could be successfully utilized in GM1 gangliosidosis and may reduce visceral features, the long-term correction of neurological symptoms is less likely."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "GM1 gangliosidosis",
+      "watch": "The long-term correction of neurological symptoms is less likely.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic testing can be done before a baby is born, or before an embryo is placed in the womb, for families who are at risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, preimplantation genetic diagnosis of GM1 to detect known pathogenic alleles from parents is possible during in vitro fertilization procedures, maximizing positive pregnancy outcomes."
+        },
+        {
+          "src": "S2",
+          "quote": "Further, prenatal diagnosis is possible via amniocentesis for families with a history of GM1 or if genetic testing reveals both parents are carriers of a pathogenic allele."
+        }
+      ],
+      "q": "What testing is available for future pregnancies?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of GM1 gangliosidosis does my child have?",
+        "What tests do we need to confirm the diagnosis?",
+        "What should we expect in the coming months?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the goals of the treatment plan?",
+        "Are there any clinical trials my child could be eligible for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "What kind of support services are available for my family?",
+        "Who can we talk to for emotional support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood exactly how the build-up of GM1 ganglioside leads to the death of nerve cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The unquestionable cause of GM1 gangliosidosis is attenuation or absence of β-gal activity. However, how accumulation of GM1 ganglioside and other GSLs leads to neurodegeneration is not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether miglustat is effective for all patients with the milder forms of GM1 gangliosidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therefore, whether Miglustat is effective for all patients with attenuated forms of GM1 remains an area of active investigation."
+        }
+      ]
+    }
+  ]
+}

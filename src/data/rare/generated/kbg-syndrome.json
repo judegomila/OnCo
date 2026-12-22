@@ -1,0 +1,581 @@
+{
+  "orpha": "2332",
+  "slug": "kbg-syndrome",
+  "name": "KBG syndrome",
+  "synonyms": [
+    "ANKRD11-related disorder",
+    "Short stature-facial and skeletal anomalies-intellectual disability-macrodontia syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Aukema 2025: Growth Hormone Treatment in Patients With KBG Syndrome: Novel Insights, Challenges and Recommendations From Six New Patients and Literature Review",
+      "url": "https://doi.org/10.1002/ajmg.a.64168",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Li 2026: Clinical features and management of 16q24.3 microdeletion KBG syndrome: literature review",
+      "url": "https://doi.org/10.3389/fped.2026.1742479",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "van 2026: Expanding the Evaluation of Skeletal Anomalies in Patients With KBG Syndrome: Recommendations for Clinical Practice",
+      "url": "https://doi.org/10.1002/ajmga.70080",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Morel 2017: KBG syndrome",
+      "url": "https://doi.org/10.1186/s13023-017-0736-8",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "NCT06465641: Methylphenidate in KBG Syndrome: N-of-1 Series",
+      "url": "https://clinicaltrials.gov/study/NCT06465641",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "KBG syndrome is a rare condition that follows an autosomal dominant pattern. It affects how a person grows, develops, and builds their bones. A change in one gene, called ANKRD11, causes it. People with the condition are often short, may have learning difficulties, and have a face that looks different from usual.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "KBG syndrome is a rare condition that follows an autosomal dominant pattern. It affects brain and body development. It is caused by a change in the ANKRD11 gene. People with this condition are often short. They have specific facial features. They may have intellectual disability or developmental delay. They may have birth defects. They may have bone problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Skeletal anomalies are reported in about 75% of cases. A study of 38 individuals found that 92% showed skeletal anomalies on radiographic imaging.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although skeletal anomalies are reported in about 75% of cases, their nature and extent in relation to growth are largely unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "In our cohort of 38 persons with KBG syndrome, 92% show skeletal anomalies on radiographic imaging."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal short stature is observed in about half of patients. Recombinant human growth hormone (rhGH) has shown benefits for some patients. In a study of six new patients and 22 from the literature, median height increased from -2.9 to -1.8 standard deviation scores.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatal short stature is observed in ~50% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "In this study, we include six unpublished patients with KBG syndrome treated with rhGH and 22 patients from the literature."
+        },
+        {
+          "src": "S2",
+          "quote": "Median height before treatment was -2.9 standard deviation score (SDS) which increased to -1.8 SDS at the latest measurement."
+        }
+      ]
+    },
+    {
+      "text": "KBG syndrome can be hard to diagnose because its signs can be mild or look like other conditions. A firm diagnosis needs a genetic test to find a harmful change in the ANKRD11 gene or a missing piece of chromosome 16 at a spot called 16q24.3.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KBGS presents certain complexities in clinical diagnosis due to its phenotypic overlap with conditions such as DiGeorge syndrom (OMIM#188400), Sotos syndrome (OMIM#117550), Noonan syndrome (OMIM#601321) (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "definitive diagnosis of KBGS relies on molecular genetic testing, specifically confirming the presence of pathogenic variants in the ANKRD11 gene or deletions of the 16q24.3 region containing this gene."
+        }
+      ]
+    },
+    {
+      "text": "Clinical management primarily involves comprehensive supportive strategies through a multidisciplinary team. This includes addressing intellectual/developmental delays, behavioral issues, epilepsy, skeletal abnormalities, cardiac defects, and vision/hearing problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical management of this condition primarily involves comprehensive supportive strategies, with the core focus on establishing and relying on the close collaboration of a multidisciplinary team (MDT)."
+        },
+        {
+          "src": "S3",
+          "quote": "the team identifies specific challenges the individual faces in areas such as intellectual/developmental delays, behavioral issues (e.g., ADHD, autism), epilepsy, skeletal abnormalities (e.g., scoliosis), cardiac defects, feeding difficulties, and vision/hearing problems."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Short stature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatal short stature is observed in ~50% of patients."
+        }
+      ],
+      "value": "~50%"
+    },
+    {
+      "text": "Skeletal anomalies",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although skeletal anomalies are reported in about 75% of cases, their nature and extent in relation to growth are largely unknown."
+        }
+      ],
+      "value": "~75%"
+    },
+    {
+      "text": "Intellectual disability or developmental delay",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ],
+      "value": "Characteristic"
+    },
+    {
+      "text": "Distinctive facial features",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ],
+      "value": "Characteristic"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ANKRD11 gene occurs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency"
+        }
+      ]
+    },
+    {
+      "text": "This affects how the body grows and develops.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "This leads to short stature and skeletal problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "It also causes learning difficulties and distinctive facial features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The signs are usually there from birth. But they can be hard to spot until a child is slow to develop or their adult teeth come in.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Features are typically present at birth but may be difficult to recognize until developmental delays are apparent, or permanent teeth erupt."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In children younger than 6 years who have not yet developed permanent teeth, signs of a specific facial phenotype, skeletal abnormalities, or neurologic abnormalities help in diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, in children younger than 6 years of age who have not yet developed permanent teeth, any of the signs of a specific facial phenotype, skeletal abnormalities, or neurologic abnormalities will help in the diagnosis."
+        }
+      ],
+      "age": "Under 6 years",
+      "title": "Under 6 years"
+    },
+    {
+      "text": "Many patients have remission of symptoms after adolescence.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Many patients have remission of symptoms after adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Short stature is common, with postnatal short stature observed in about 50% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatal short stature is observed in ~50% of patients."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "Skeletal anomalies are reported in about 75% of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although skeletal anomalies are reported in about 75% of cases, their nature and extent in relation to growth are largely unknown."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "Distinctive facial features are a characteristic of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Intellectual disability or developmental delay is a key feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KBG syndrome is a rare autosomal dominant neurodevelopmental disorder caused by ANKRD11 haploinsufficiency and is characterized by short stature, distinctive facial features, intellectual disability or developmental delay, congenital anomalies and skeletal anomalies."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Referral to cardiology for echocardiogram.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiology: referral to cardiology for echocardiogram"
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "Not specified",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Palatal assessment and regular hearing tests.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Otolaryngology: palatal assessment and regular hearing tests"
+        }
+      ],
+      "organ": "Ear, Nose, Throat",
+      "test": "Palatal assessment and hearing tests",
+      "who": "Not specified",
+      "start": "Not specified",
+      "repeat": "Regular"
+    },
+    {
+      "text": "Evaluation for myopia, strabismus, and other ocular abnormalities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ophthalmology: evaluation for myopia, strabismus, and other ocular abnormalities"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology evaluation",
+      "who": "Not specified",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Evaluation for macrodontia, oligodontia and enamel hypoplasia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dentistry: evaluation for macrodontia, oligodontia and enamel hypoplasia"
+        }
+      ],
+      "organ": "Teeth",
+      "test": "Dentistry evaluation",
+      "who": "Not specified",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor should consider KBG syndrome if a person has two or more of the main signs. Or, they should consider it if the person has one main sign plus at least two other signs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A clinical diagnosis of KBG syndrome should be suspected in an individual with two or more of the findings highlighted by an asterisk OR one finding highlighted by an asterisk with at least two more findings:"
+        }
+      ]
+    },
+    {
+      "text": "The main signs include very large adult upper front teeth, developmental delay, a typical facial look, short height after birth, and a parent, sibling, or child who also has KBG syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "▪ *Macrodontia of permanent upper central incisors ▪ *Developmental delay or mild/moderate intellectual disability or learning difficulty associated with behavioral issues ▪ *Characteristic facial appearance ▪ *Post-natal short stature ▪ *1st degree relative with KBG syndrome"
+        }
+      ]
+    },
+    {
+      "text": "A DNA test that finds a harmful or likely harmful change in the ANKRD11 gene confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A pathogenic or likely pathogenic DNA variant involving the ANKRD11 gene confirms the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "If a DNA test does not find a change in the ANKRD11 gene, it does not rule out KBG syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Absence of an ANKRD11 mutation does not exclude the diagnosis of KBG syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A mild form of Cornelia de Lange syndrome has many similar signs. These include facial features, developmental delay, slow growth, hearing loss, and undescended testicles in boys. However, people with Cornelia de Lange syndrome tend to have a smaller head size and more severe learning difficulties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mild Cornelia de Lange syndrome (CdLS) has many similar findings including the facial features, developmental delay, growth retardation, hearing loss, and cryptorchidism. However, individuals with CdLS tend to have smaller head circumference and greater degrees of intellectual disability."
+        }
+      ],
+      "name": "Cornelia de Lange syndrome"
+    },
+    {
+      "text": "Russell Silver syndrome also shares some signs with KBG syndrome. These include similar facial features, developmental delay, slow growth, and undescended testicles in boys. However, people with Russell Silver syndrome usually have slow growth that starts before birth and one arm or leg that is smaller than the other.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Russell Silver syndrome (RSS) also has overlap with KBG syndrome, exhibiting similar facial features, developmental delay, growth retardation, and cryptorchidism. However, individuals with RSS typically have prenatal onset growth retardation and limb asymmetry."
+        }
+      ],
+      "name": "Russell Silver syndrome"
+    },
+    {
+      "text": "Aarskog syndrome has similar features, but individuals with Aarskog syndrome typically have a normal IQ and a characteristic shawl scrotum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aarskog syndrome has similar features to KBG syndrome including short stature, facial features, macrodontia, brachydactyly, vertebral anomalies, and cryptorchidism. However these individuals typically have a normal IQ and a characteristic shawl scrotum."
+        }
+      ],
+      "name": "Aarskog syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Recombinant human growth hormone (rhGH) has been shown to improve patient height. In a study of six new patients and 22 from the literature, median height increased from -2.9 to -1.8 standard deviation scores.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this study, we include six unpublished patients with KBG syndrome treated with rhGH and 22 patients from the literature."
+        },
+        {
+          "src": "S2",
+          "quote": "Median height before treatment was -2.9 standard deviation score (SDS) which increased to -1.8 SDS at the latest measurement."
+        },
+        {
+          "src": "S2",
+          "quote": "This study represents the largest group of patients with KBG syndrome treated with rhGH so far and suggests that rhGH treatment has a positive impact on height, as indicated by ∆HSDS, in a subset of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "However, given that the ANKRD11 gene interacts with the p53 protein and may have potential tumor-suppressing effects, special attention should be paid to the safety of growth hormone therapy, particularly regarding carcinogenic risks."
+        }
+      ],
+      "name": "Recombinant human growth hormone (rhGH)",
+      "use": "Short stature",
+      "watch": "Given that the ANKRD11 gene interacts with the p53 protein and may have potential tumor-suppressing effects, special attention should be paid to the safety of growth hormone therapy, particularly regarding carcinogenic risks.",
+      "standing": "In use"
+    },
+    {
+      "text": "A clinical trial is studying a medicine called methylphenidate. It is looking at how it affects attention problems and ADHD-related symptoms in children and teenagers with KBG syndrome.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The main question it aims to answer is: • What is the effectiveness of methylphenidate on attention deficit and ADHD-related symptoms in children and adolescents with KBG syndrome?"
+        }
+      ],
+      "name": "Methylphenidate",
+      "use": "Attention deficit and ADHD-related symptoms",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Transmission follows an autosomal dominant pattern. Causative de novo variants occur approximately one third of the time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission follows an autosomal dominant pattern."
+        },
+        {
+          "src": "S5",
+          "quote": "Causative de novo variants occur approximately one third of the time."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The syndrome displays inter- and intra-familial variability.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The syndrome displays inter- and intra-familial variability."
+        }
+      ],
+      "q": "Why do family members have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some children attend mainstream classes while others require special education.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some children attend mainstream classes while others require special education."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "More than half had jobs and were self-sufficient.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than half had jobs and were self-sufficient."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Some women with the condition have had children. They have raised them with extra help from a partner or other family members.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some affected women have had children and raised them with additional help from a spouse or other family members ."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Milder issues may involve trouble focusing and fidgeting. More serious problems can include obsessions, and worsening behavior when daily routines change.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Milder problems can include poor concentration and restless movement. More severe problems can include obsessions, and deteriorating behavior when routines are changed."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is rhGH effective for all patients with short stature?",
+      "a": {
+        "text": "There is not much proof yet that treatments help some people with KBG syndrome. Also, there has not been enough careful study or detailed checking of the signs and symptoms.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Limited evidence suggests benefits for some patients with KBG syndrome, but systematic analysis and detailed phenotyping are lacking."
+          }
+        ]
+      },
+      "b": {
+        "text": "This study looks at the biggest group of people with KBG syndrome who have been treated with a growth hormone called rhGH so far. It suggests that this treatment may help some people grow taller. This is shown by a change in a height score called HSDS.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "This study represents the largest group of patients with KBG syndrome treated with rhGH so far and suggests that rhGH treatment has a positive impact on height, as indicated by ∆HSDS, in a subset of patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis?",
+        "Are there any other conditions that could explain these symptoms?",
+        "What does the genetic result mean for other family members?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is growth hormone therapy suitable for my child?",
+        "What are the potential risks of growth hormone therapy?",
+        "How often will we need to monitor my child's growth?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What support services are available for my child's learning needs?",
+        "How can we manage behavioral challenges at home?",
+        "What should we watch for as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It remains still unknown why females are less severely affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It remains still unknown why females are less severely affected."
+        }
+      ]
+    },
+    {
+      "text": "The specific pathogenic molecular mechanisms remain incompletely understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although pathogenic variants of the ANKRD11 gene (including inactivating mutations and deletions) have been identified as the cause of KBGS syndrome, the specific pathogenic molecular mechanisms remain incompletely understood."
+        }
+      ]
+    }
+  ]
+}

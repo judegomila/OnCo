@@ -1,0 +1,588 @@
+{
+  "orpha": "2737",
+  "slug": "onchocerciasis",
+  "name": "Onchocerciasis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2737",
+      "url": "https://www.orpha.net/en/disease/detail/2737",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gebrezgabiher 2019: Reaching the last mile: main challenges relating to and recommendations to accelerate onchocerciasis elimination in Africa",
+      "url": "https://doi.org/10.1186/s40249-019-0567-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Babalola 2011: Ocular onchocerciasis: current management and future prospects",
+      "url": "https://doi.org/10.2147/opth.s8372",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "O'Neill 2019: Stigma and epilepsy in onchocerciasis-endemic regions in Africa: a review and recommendations from the onchocerciasis-associated epilepsy working group",
+      "url": "https://doi.org/10.1186/s40249-019-0544-6",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Siewe 2019: Comprehensive management of epilepsy in onchocerciasis-endemic areas: lessons learnt from community-based surveys",
+      "url": "https://doi.org/10.1186/s40249-019-0523-y",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Colebunders 2018: Onchocerciasis-Associated Epilepsy, an Additional Reason for Strengthening Onchocerciasis Elimination Programs",
+      "url": "https://doi.org/10.1016/j.pt.2017.11.009",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Brattig 2021: Onchocerciasis (river blindness) - more than a century of research and control",
+      "url": "https://doi.org/10.1016/j.actatropica.2020.105677",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Milton 2020: Moxidectin: an oral treatment for human onchocerciasis",
+      "url": "https://doi.org/10.1080/14787210.2020.1792772",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Chesnais 2018: The temporal relationship between onchocerciasis and epilepsy: a population-based cohort study",
+      "url": "https://doi.org/10.1016/s1473-3099(18)30425-0",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Ali 2002: Immunocompetence may be important in the effectiveness of Mectizan (ivermectin) in the treatment of human onchocerciasis",
+      "url": "https://doi.org/10.1016/s0001-706x(02)00117-1",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Abiose 1993: Reduction in incidence of optic nerve disease with annual ivermectin to control onchocerciasis",
+      "url": "https://doi.org/10.1016/0140-6736(93)90002-x",
+      "kind": "study"
+    },
+    "S40": {
+      "label": "FDA label: Ivermectin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014e33e7-c07d-4feb-a2cf-7cd160b1facd",
+      "kind": "label"
+    },
+    "S41": {
+      "label": "FDA label: Moxidectin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eb02ae9-9065-176f-e053-2991aa0ac891",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Onchocerciasis is a parasitic infection of the skin and eyes caused by the worm Onchocerca volvulus, spread by blackfly bites. It can cause skin changes and sometimes blindness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Onchocerciasis (river blindness), caused by the filarial worm species Onchocerca volvulus, is a serious vector-borne neglected tropical disease (NTD) of public health and socioeconomic concern. It is transmitted through the bite of black flies of the genus Simulium, and manifested in dermal and ocular lesions."
+      },
+      {
+        "src": "S13",
+        "quote": "River blindness is an infection caused by the tissue filaria Onchocerca volvulus affecting the skin, subcutaneous tissue and eyes and leading to blindness in a minority of infected persons."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Onchocerciasis is a vector-borne parasitic disease caused by the filarial nematode Onchocerca volvulus, transmitted by the bite of black flies (Simulium species) that breed in fast-flowing water. Ninety-nine percent of the global burden is in Africa, though it also occurs in parts of South America, Central America, and Yemen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is transmitted through the bite of black flies of the genus Simulium that breed in fast-flowing water bodies. It is estimated that nearly 37 million people are infected with onchocerciasis, and 200 million people are at risk of contracting the onchocerciasis infection. Ninety-nine percent of the total global risk and burden is in Africa."
+        },
+        {
+          "src": "S3",
+          "quote": "Onchocerciasis is a disease affecting millions of people in Africa, South and Central America, and Yemen. It is spread by the blackfly as a vector and caused by the filarial nematode, Onchocerca volvulus."
+        }
+      ]
+    },
+    {
+      "text": "Control and elimination efforts have shifted from simply controlling the disease to aiming for complete elimination of transmission. This involves mass drug administration (MDA). The World Health Organization has published guidelines for stopping MDA and verifying that transmission has been interrupted. Moxidectin has been approved by the US FDA as an alternative treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently, there has been a policy shift from control to complete disease elimination by 2020 in selected countries and by 2025 in the majority of endemic African countries. The WHO has published guidelines for stopping mass drug administration (MDA) and verifying the interruption of transmission and elimination of human onchocerciasis."
+        },
+        {
+          "src": "S2",
+          "quote": "After decades of clinical trials, the United States Food and Drug Administration (US FDA) has approved moxidectin for the treatment of onchocerciasis."
+        }
+      ]
+    },
+    {
+      "text": "In onchocerciasis-endemic areas, particularly those with sub-optimal control, there is a high prevalence of epilepsy. Recent studies suggest a causal link between childhood infection with Onchocerca volvulus and the later development of epilepsy, including conditions like nodding syndrome. This has added a new dimension to the public health importance of onchocerciasis elimination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In onchocerciasis-endemic areas, particularly in those with a sub-optimal onchocerciasis control programme, a high prevalence of epilepsy is observed."
+        },
+        {
+          "src": "S4",
+          "quote": "onchocerciasis-associated epilepsy (oae), including nodding syndrome (ns-head nodding seizures, stunting, and cognitive decline that have been associated with onchocerciasis), is characterized by seizures that start during childhood and adolescence"
+        },
+        {
+          "src": "S23",
+          "quote": "Individual O volvulus MFD in childhood was associated with the risk of either seizures or epilepsy in an onchocerciasis focus in Cameroon. This temporal relationship suggests a potential causal link between onchocerciasis and epilepsy."
+        }
+      ]
+    },
+    {
+      "text": "Co-endemicity with loiasis (another parasitic disease) poses a significant challenge to control efforts. Ivermectin can cause serious, potentially fatal neurological reactions in people with high levels of Loa loa infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The issue is that in areas co-endemic with onchocerciasis, ivermectin treatment of individuals harbouring high L. loa microfilariemia causes serious neurological adverse events that might lead to death. The risk of severe adverse events is high when the microfilaria load exceed 8000 microfilaria/ml"
+        }
+      ]
+    },
+    {
+      "text": "There are concerns about the possible emergence of ivermectin resistance, particularly in Ghana and Cameroon, where some worms have shown poor response to the drug's anti-fertility effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "despite several rounds of treatment, there are reports of O. volvulus responding poorly to the anti-fecundity effect of ivermectin in Ghana and Cameroon. These observations raise the possibility that ivermectin resistance is emerging."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global Burden",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is estimated that nearly 37 million people are infected with onchocerciasis, and 200 million people are at risk of contracting the onchocerciasis infection."
+        }
+      ],
+      "value": "37 million"
+    },
+    {
+      "text": "Geographic Concentration",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ninety-nine percent of the total global risk and burden is in Africa."
+        }
+      ],
+      "value": "99% in Africa"
+    },
+    {
+      "text": "Leading Cause of Blindness",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is the world’s second leading infectious cause of blindness after trachoma."
+        }
+      ],
+      "value": "Second leading infectious cause"
+    },
+    {
+      "text": "Treatment Duration",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thus will need to be continued for the life span of the adult worm, which may last up to 15 years."
+        }
+      ],
+      "value": "Up to 15 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Onchocerciasis is transmitted through the bite of black flies (Simulium species).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is transmitted through the bite of black flies of the genus Simulium"
+        }
+      ]
+    },
+    {
+      "text": "The adult worms form nodules under the skin where they live for up to 15 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the adult worms, often found coiled up in subcutaneous nodules, sometimes adjacent to deep muscular tendons, have a life span of about 10–15 years"
+        }
+      ]
+    },
+    {
+      "text": "Adult worms continue to produce microfilariae (baby worms).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "continue to produce microfilaria"
+        }
+      ]
+    },
+    {
+      "text": "In some individuals, particularly children, the infection is associated with the development of epilepsy and related neurological problems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Recent epidemiological studies suggest that Onchocerca volvulus infection is the trigger causing the seizures, which appear in previously healthy children between the ages of 3 and 18 years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children aged 3 to 18 years are at peak risk for developing onchocerciasis-associated epilepsy, including seizures and conditions like nodding syndrome.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "seizures, which appear in previously healthy children between the ages of 3 and 18 years"
+        },
+        {
+          "src": "S6",
+          "quote": "As the peak ages of onset of OAE lie between 3 and 18 years"
+        }
+      ],
+      "age": "3-18 years old (Childhood and Adolescence)",
+      "title": "Risk of Epilepsy"
+    },
+    {
+      "text": "Skin and eye symptoms can develop at any age after infection. Blindness can develop in a minority of infected persons.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S13",
+          "quote": "leading to blindness in a minority of infected persons"
+        }
+      ],
+      "age": "All ages",
+      "title": "Skin and Eye Symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "Itching, rashes, thinning of the skin, and changes in skin pigmentation (sometimes called 'leopard skin').",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These include acute and chronic papular onchodermatitis, scratch marks, lichenification, and typical pigmentary skin changes known as leopard skin."
+        },
+        {
+          "src": "S4",
+          "quote": "The clinical features of onchocercal skin disease (OSD) include itching, papular and papulo-macular rash, skin atrophy and depigmentation."
+        }
+      ],
+      "part": "Skin",
+      "name": "Onchodermatitis"
+    },
+    {
+      "text": "Inflammation of the cornea (sclerosing keratitis), cloudy spots on the cornea (snowflake opacities), inflammation of the iris, changes to the retina, and damage to the optic nerve.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major ocular findings in onchocerciasis include corneal changes, such as sclerosing keratitis and snowflake opacities, torpid iritis characterized by typical pear-shaped deformity of the iris, secondary cataracts, choroidoretinopathy, and optic neuritis"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ocular Onchocerciasis"
+    },
+    {
+      "text": "Seizures (including generalized tonic-clonic, absence, atonic, and myoclonic neck seizures), cognitive decline, behavioral problems, and in some cases, stunted growth and developmental delays (as seen in nodding syndrome and Nakalanga syndrome).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Persons with onchocerciasis-associated epilepsy present with a wide spectrum of seizures, including atonic and myoclonic neck seizures; but also absences and most frequently generalized tonic-clonic seizures. Often individuals present with intellectual disabilities and psychiatric disorders and occasionally with 'Nakalanga' features such as severe stunting with delayed or absent external signs of sexual development."
+        },
+        {
+          "src": "S6",
+          "quote": "OAE also includes two clinical entities namely the nodding syndrome (involuntary, brief head nodding movements of sudden onset with reduced consciousness, possibly associated with declining cognitive function) and the Nakalanga syndrome (stunting, delayed or absent secondary sexual characteristics, deformities and/or epilepsy)."
+        }
+      ],
+      "part": "Brain and Nervous System",
+      "name": "Onchocerciasis-Associated Epilepsy (OAE)"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often based on clinical symptoms (skin and eye changes). Confirming infection can be done by examining a small skin snip, or by detecting antibodies to the parasite in the blood (serology, such as the Ov-16 test).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Local health personnel working in onchocerciasis-endemic settings are encouraged to check for exposure to O. volvulus in PWE either clinically (presence of characteristic skin lesions such as leopard skin, onchodermatitis and/or nodules) and/or biologically (skin snips, Ov16 antibody testing using rapid diagnostic tests)."
+        }
+      ]
+    },
+    {
+      "text": "For epilepsy in endemic areas, a history of living in an onchocerciasis-endemic area for at least three years, onset of seizures between ages 3 and 18, and no other obvious cause for the seizures supports a diagnosis of onchocerciasis-associated epilepsy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "(i) history of at least two unprovoked epileptic seizures 24 h apart; (ii) person living for at least three years in an onchocerciasis-endemic region; (iii) a high prevalence of epilepsy in the village and families having more than one child with epilepsy; (iv) no other obvious cause for the epilepsy (mainly by good history taking to exclude common etiologies such as perinatal, infectious or traumatic causes); (v) onset of epilepsy between the ages of 3 and 18 years"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Epilepsy from other causes (febrile seizures, focal brain lesions, or psychiatric disorders) must be distinguished from onchocerciasis-associated epilepsy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is important to train the local health personnel on how to distinguish epilepsy from the following differential diagnoses: acute seizures (due to fever or an ongoing intracranial insult), temporary loss of awareness (due to syncope or transient ischaemic attack), focal brain lesions (due to an abscess, hematoma or ischaemia), and psychiatric disorders including psychogenic non-epileptic seizures (PNES)"
+        }
+      ],
+      "name": "Other causes of epilepsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Moxidectin is a newer drug approved by the US FDA for the treatment of onchocerciasis in adults and children aged 4 and older. Like ivermectin, it is a microfilaricide and does not kill adult worms. Clinical trials have shown it may suppress microfilariae for a longer period than ivermectin, which could help speed up elimination.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "Moxidectin Tablets are indicated for the treatment of onchocerciasis due to Onchocerca volvulus in adult and pediatric patients aged 4 years and older and weighing at least 13 kg"
+        },
+        {
+          "src": "S41",
+          "quote": "Limitations of Use: Moxidectin Tablets does not kill adult Onchocerca volvulus (O. volvulus) parasites ."
+        },
+        {
+          "src": "S14",
+          "quote": "Moxidectin's stronger and longer microfilarial suppression compared to ivermectin in both phase II and III clinical trials indicates its potential as a novel powerful drug for onchocerciasis elimination."
+        },
+        {
+          "src": "S41",
+          "quote": "Treatment with Moxidectin Tablets may cause cutaneous, ophthalmological and/or systemic reactions of varying severity (Mazzotti reaction)."
+        },
+        {
+          "src": "S41",
+          "quote": "Patients with onchocerciasis who are also infected with Loa loa may develop a serious or even fatal encephalopathy following treatment with Moxidectin Tablets."
+        },
+        {
+          "src": "S41",
+          "quote": "An increased number of patients who received Moxidectin Tablets developed symptomatic orthostatic hypotension with inability to stand without support after lying down for 5 minutes (in an orthostatic hypotension provocation test); 47/978 (5%) compared with 8/494 (2%) who received ivermectin."
+        }
+      ],
+      "name": "Moxidectin",
+      "use": "Alternative treatment to kill microfilariae, potentially offering longer-lasting suppression than ivermectin",
+      "watch": "Similar Mazzotti reactions to ivermectin. Risk of serious or fatal encephalopathy in patients co-infected with Loa loa. Can cause symptomatic orthostatic hypotension (dizziness/fainting when standing).",
+      "standing": "Approved"
+    },
+    {
+      "text": "Albendazole is an anti-parasitic drug that is not a direct microfilaricide for Onchocerca, but it has some effect on reducing the fertility of adult worms. It is sometimes used in combination with ivermectin to enhance the overall treatment effect.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is not strictly speaking a microfilaricidal for O. volvulus , but does have significant chemosterilant properties. It is believed to potentiate the effect of the microfilaricidal properties of ivemectin"
+        }
+      ],
+      "name": "Albendazole",
+      "use": "Adjunctive therapy to enhance the effect of ivermectin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nodulectomy is the surgical removal of the nodules that contain the adult worms. This procedure eliminates the microfilariae-producing adult parasites.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "Surgical excision of these nodules (nodulectomy) may be considered in the management of patients with onchocerciasis, since this procedure will eliminate the microfilariae-producing adult parasites."
+        }
+      ],
+      "name": "Nodulectomy",
+      "use": "Surgical removal of adult worm nodules",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-epileptic drugs (AEDs) such as phenobarbital, carbamazepine, phenytoin, and valproate are used to treat the seizures in people with onchocerciasis-associated epilepsy. Valproate is often preferred for nodding syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "AED that are routinely used in onchocerciasis-endemic regions include phenobarbital, carbamazepine, phenytoin, and valproate."
+        },
+        {
+          "src": "S6",
+          "quote": "Specifically indicated for absence, atonic and myoclonic seizures. Preferred drug for nodding seizures."
+        },
+        {
+          "src": "S6",
+          "quote": "Possible side effects: Drowsiness, skin rash, lethargy and hyperactivity in children, hepatic failure, Stevens Johnson syndrome"
+        },
+        {
+          "src": "S6",
+          "quote": "There is a risk of foetal malformations with all the above mentioned AED, particularly during the first three months of gestation."
+        },
+        {
+          "src": "S6",
+          "quote": "Importantly, PWE must be educated that good seizure control can only be achieved by consistently taking AED every day and not just after a seizure."
+        }
+      ],
+      "name": "Anti-epileptic drugs (AEDs)",
+      "use": "To control seizures in people with onchocerciasis-associated epilepsy",
+      "watch": "Various side effects depending on the drug (e.g., drowsiness, liver problems, risk of birth defects with valproate). Must be taken consistently to be effective.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ivermectin is a medicine that reduces the tiny worms, and it has been shown to lower the chance of new optic nerve disease in people with a high worm load. It does not kill the adult worms, so it must be given for many years, and it can cause itching, fever and swollen glands, which are more likely when the worm load is high.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "Ivermectin is indicated for the treatment of onchocerciasis due to the nematode parasite Onchocerca volvulus . This indication is based on randomized, double-blind, placebo-controlled and comparative studies conducted in 1427 patients in onchocerciasis-endemic areas of West Africa. The comparative studies used diethylcarbamazine citrate (DEC-C). NOTE: Ivermectin has no activity against adult Onchocerca volvulus parasites."
+        },
+        {
+          "src": "S27",
+          "quote": "There was evidence that ivermectin reduced the incidence of OND in subjects with microfilarial loads above 10 mf/mg but had little effect in those with lower loads. Sustained annual delivery of ivermectin could prevent a substantial proportion of onchocercal blindness in mesoendemic communities."
+        },
+        {
+          "src": "S3",
+          "quote": "The problem with ivermectin is that it is a monotherapy microfilaricide which has limited effect on the adult worm, and thus will need to be continued for the life span of the adult worm, which may last up to 15 years."
+        },
+        {
+          "src": "S40",
+          "quote": "In clinical trials involving 963 adult patients treated with 100 to 200 mcg/kg ivermectin, worsening of the following Mazzotti reactions during the first 4 days post-treatment were reported: arthralgia/synovitis (9.3%), axillary lymph node enlargement and tenderness (11.0% and 4.4%, respectively), cervical lymph node enlargement and tenderness (5.3% and 1.2%, respectively), inguinal lymph node enlargement and tenderness (12.6% and 13.9%, respectively), other lymph node enlargement and tenderness (3.0% and 1.9%, respectively), pruritus (27.5%), skin involvement including edema, papular and pustular or frank urticarial rash (22.7%), and fever (22.6%) (See WARNINGS )."
+        },
+        {
+          "src": "S3",
+          "quote": "A significant relationship was found between the frequency and severity of side effects and the degree of parasite infestation."
+        }
+      ],
+      "name": "Ivermectin",
+      "use": "Treatment of onchocerciasis",
+      "watch": "It does not kill the adult worms, so it must be continued for up to 15 years; it can cause itching, fever and swollen glands, which are more likely with a high worm load.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Onchocerciasis is not an inherited condition. It is an infection that is passed from person to person via the bite of an infected black fly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "It is transmitted through the bite of black flies of the genus Simulium"
+        }
+      ],
+      "q": "Is onchocerciasis hereditary?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The skin changes and blindness associated with onchocerciasis can lead to significant social stigma. People with the condition, and sometimes their families, may be shunned or considered 'unclean'. This can affect their ability to find work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the past, people with OSD were considered unclean and stigmatized because of fear of OSD transmission and the shame associated with the condition."
+        },
+        {
+          "src": "S2",
+          "quote": "It results in social stigma of infected persons and their families, disturbed sleep and reduced earnings among infected adults"
+        }
+      ],
+      "title": "Social Stigma"
+    },
+    {
+      "text": "Many children with onchocerciasis-associated epilepsy drop out of school due to their seizures, cognitive difficulties, and stigma. Teachers may not be trained to manage seizures in the classroom.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many children with epilepsy drop out of school at an early age because of poorly controlled epileptic seizures, cognitive impairments and stigma."
+        },
+        {
+          "src": "S4",
+          "quote": "As most schools are not prepared to receive children with epilepsy and teachers are rarely trained on how to deal with seizures, children often have to discontinue their education"
+        }
+      ],
+      "title": "Education"
+    },
+    {
+      "text": "Care for a child with epilepsy can place a heavy physical and financial burden on the family. The child may require supervision, and the family may spend significant resources on treatment and care, pushing them into poverty.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "With each child affected, there is a direct added cost in terms of treatment and medical care that includes transportation, caretaker’s time away from subsistence activities"
+        },
+        {
+          "src": "S4",
+          "quote": "Children with epilepsy often cannot participate in income-generating activities and as a consequence, affected households with a poor support network spiral deeper into poverty."
+        }
+      ],
+      "title": "Burden on Families"
+    },
+    {
+      "text": "Pregnant women are generally excluded from mass ivermectin treatment. For women with epilepsy who are pregnant or of childbearing age, the choice of anti-epileptic drug is critical, as some (like valproate) pose a high risk of birth defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The following are not eligible to receive ivermectin: children five years or younger, pregnant women, and the obviously sick."
+        },
+        {
+          "src": "S6",
+          "quote": "Several studies have clearly demonstrated the teratogenicity of valproate and it should therefore be avoided in women of childbearing age and during pregnancy."
+        }
+      ],
+      "title": "Pregnancy and Childbearing"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About Diagnosis and Prognosis",
+      "qs": [
+        "What tests can confirm my child has onchocerciasis?",
+        "How severe is the damage to the skin or eyes, and can it get worse?",
+        "Is there a link between my child's seizures and onchocerciasis?"
+      ]
+    },
+    {
+      "when": "About Treatment",
+      "qs": [
+        "Which treatment is best for my child's specific symptoms?",
+        "What side effects should I watch for after taking ivermectin or moxidectin?",
+        "How long will my child need to take anti-seizure medication?"
+      ]
+    },
+    {
+      "when": "About Daily Life and Future",
+      "qs": [
+        "How can we protect my child from getting bitten by black flies?",
+        "What support is available for my child to stay in school?",
+        "Who can help me manage the stress and challenges of caring for my child?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which Onchocerca volvulus infection causes epilepsy is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Besides causing skin lesions and eye disease resulting in blindness if not treated, onchocerciasis can also cause epilepsy, although the exact physiopathology of the latter is not yet known."
+        },
+        {
+          "src": "S6",
+          "quote": "however the exact pathophysiological mechanism by which onchocerciasis may cause epilepsy is yet to be determined"
+        }
+      ]
+    },
+    {
+      "text": "There are reports of poor response to ivermectin in some areas, which raises the possibility that resistance is emerging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These observations raise the possibility that ivermectin resistance is emerging."
+        },
+        {
+          "src": "S26",
+          "quote": "The possibility of parasitological unresponsiveness to this treatment or selection for drug resistance has emerged recently in many occasions."
+        }
+      ]
+    }
+  ]
+}

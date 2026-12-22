@@ -1,0 +1,807 @@
+{
+  "orpha": "172",
+  "slug": "progressive-familial-intrahepatic-cholestasis",
+  "name": "Progressive familial intrahepatic cholestasis",
+  "synonyms": [
+    "PFIC"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:172",
+      "url": "https://www.orpha.net/en/disease/detail/172",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Emond 1995: Selective surgical management of progressive familial intrahepatic cholestasis (Byler's disease)",
+      "url": "https://doi.org/10.1016/0022-3468(95)90440-9",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gunaydin 2018: Progressive familial intrahepatic cholestasis: diagnosis, management, and treatment",
+      "url": "https://doi.org/10.2147/hmer.s137209",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mehl 2016: Liver transplantation and the management of progressive familial intrahepatic cholestasis in children",
+      "url": "https://doi.org/10.5500/wjt.v6.i2.278",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kavallar 2023: Management and outcomes after liver transplantation for progressive familial intrahepatic cholestasis: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1097/hc9.0000000000000286",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Cheng 2023: Diagnosis and management of Alagille and progressive familial intrahepatic cholestasis",
+      "url": "https://doi.org/10.1097/hc9.0000000000000314",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Hüpper 2023: Surgical versus Medical Management of Progressive Familial Intrahepatic Cholestasis-Case Compilation and Review of the Literature",
+      "url": "https://doi.org/10.3390/children10060949",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Amirneni 2020: Molecular overview of progressive familial intrahepatic cholestasis",
+      "url": "https://doi.org/10.3748/wjg.v26.i47.7470",
+      "kind": "review"
+    },
+    "S26": {
+      "label": "Mahle 2021: Severe vitamin deficiencies in pregnancy complicated by progressive familial intrahepatic cholestasis",
+      "url": "https://doi.org/10.1136/bcr-2020-240248",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Ruiz-Casas 2021: Burden of illness of progressive familial intrahepatic cholestasis in the US, UK, France, and Germany: study rationale and protocol of the PICTURE study",
+      "url": "https://doi.org/10.1080/14737167.2021.1859371",
+      "kind": "study"
+    },
+    "S42": {
+      "label": "FDA label: Bylvay",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0935cd31-3251-4a0a-ac23-25ca4be12be9",
+      "kind": "label"
+    },
+    "S43": {
+      "label": "FDA label: Livmarli",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64000394-1ef6-4e76-8ba8-11f25ba1b167",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Progressive familial intrahepatic cholestasis (PFIC) is a group of inherited liver conditions that stop bile from flowing out of the liver. Bile builds up, causing itching, yellow skin, and liver damage that can lead to liver failure.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Progressive familial intrahepatic cholestasis (PFIC) is a group of autosomal recessive cholestatic liver diseases which are subgrouped according to the genetic defect, clinical presentation, laboratory findings and liver histology."
+      },
+      {
+        "src": "S4",
+        "quote": "The accumulation of bile results in progressive liver damage, and if left untreated leads to end stage liver disease and death."
+      },
+      {
+        "src": "S3",
+        "quote": "Pruritus is the most obvious and the most unbearable symptom in cholestasis."
+      },
+      {
+        "src": "S3",
+        "quote": "This results in the deposition of bilirubin pigments in the tissues as skin, sclerae, mucous membranes and so on, which overall is called jaundice."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "PFIC can progress to liver fibrosis, cirrhosis, and end-stage liver disease. PFIC2 can progress rapidly, with some patients developing liver cancer in the first year of life. PFIC3 tends to progress more slowly, with cirrhosis developing in late childhood or young adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive liver fibrosis, cirrhosis, and end stage liver disease (ESLD) may eventually develop."
+        },
+        {
+          "src": "S8",
+          "quote": "However, patients with PFIC2 are at risk of developing HCC and cholangiocarcinoma and this can occur as early as 10 months of age."
+        },
+        {
+          "src": "S3",
+          "quote": "PFIC-3 patients are likely to present with cirrhosis in late childhood and young adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Treatment includes medications to relieve itching and support nutrition, surgical procedures to divert bile flow, and liver transplantation for advanced disease. Newer medications called ileal bile acid transporter inhibitors (IBAT inhibitors) have shown promise in reducing itching.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment includes medical and surgical approaches. Diets, medications, and vitamins are used for medical treatment and external or internal biliary diversions are applied for surgical treatment."
+        },
+        {
+          "src": "S8",
+          "quote": "recent medical advancements in the use of ileal bile acid transport inhibitors have shown great efficacy for the treatment of pruritus in both Alagille syndrome and progressive familial intrahepatic cholestasis."
+        },
+        {
+          "src": "S3",
+          "quote": "When medical treatment or biliary diversions fail to enable relief of symptoms or end-stage liver disease (ESLD) develops, liver transplantation is considered."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves blood tests, liver biopsy, and genetic testing. The GGT level helps distinguish between subtypes: normal GGT suggests PFIC1 or PFIC2, while elevated GGT suggests PFIC3. Genetic testing is now the gold standard for confirming the diagnosis and identifying the specific subtype.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic testing can further confirm the diagnosis of PFIC in the vast of patients."
+        },
+        {
+          "src": "S9",
+          "quote": "Recently, genetic testing has become the gold standard in determining the disease as well as the genetic subtype."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with PFIC-1 and PFIC-2 have normal GGT levels, while patients with PFIC-3 have increased GGT levels."
+        },
+        {
+          "src": "S3",
+          "quote": "A liver biopsy may help in the diagnosis of PFIC."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver function tests, serum bile acids and imaging studies help to rule out the cause of liver disease."
+        }
+      ]
+    },
+    {
+      "text": "PFIC is inherited in an autosomal recessive pattern. The condition appears equally in boys and girls.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "PFIC appears equally in both genders."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "PFIC is a group of inherited liver diseases. They cause bile to build up in the liver. This can lead to itching, yellow skin, and progressive liver damage. It mainly affects children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Progressive familial intrahepatic cholestasis (PFIC) is a constellation of inherited disorders that result in the impairment of bile flow through the liver that predominantly affects children."
+        },
+        {
+          "src": "S4",
+          "quote": "The accumulation of bile results in progressive liver damage, and if left untreated leads to end stage liver disease and death."
+        },
+        {
+          "src": "S3",
+          "quote": "Pruritus is the most obvious and the most unbearable symptom in cholestasis."
+        },
+        {
+          "src": "S3",
+          "quote": "This results in the deposition of bilirubin pigments in the tissues as skin, sclerae, mucous membranes and so on, which overall is called jaundice."
+        }
+      ],
+      "value": "Inherited liver disease"
+    },
+    {
+      "text": "The main types are PFIC1, PFIC2, and PFIC3, caused by mutations in the ATP8B1, ABCB11, and ABCB4 genes respectively. Newer subtypes include PFIC4, PFIC5, and a type associated with the MYO5B gene.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "PFIC 1, also known as Byler's disease, is caused by mutations of the ATP8B1 gene, which encodes the familial intrahepatic cholestasis 1 protein. PFIC 2 is characterized by the downregulation or absence of functional bile salt export pump (BSEP) expression via variations in the ABCB11 gene. Mutations of the ABCB4 gene result in lower expression of the multidrug resistance class 3 glycoprotein, leading to the third type of PFIC."
+        },
+        {
+          "src": "S12",
+          "quote": "Newer variations of this disease have been described. Loss of function of the tight junction protein 2 protein results in PFIC 4, while mutations of the NR1H4 gene, which encodes farnesoid X receptor, an important transcription factor for bile formation, cause PFIC 5. A recently described type of PFIC is associated with a mutation in the MYO5B gene, important for the trafficking of BSEP and hepatocyte membrane polarization."
+        }
+      ],
+      "value": "Multiple genetic subtypes"
+    },
+    {
+      "text": "Without treatment, PFIC can progress to liver failure. Liver transplantation is often needed. Newer medications and surgical procedures can help manage symptoms and delay the need for transplant.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many of these patients will progress to end stage liver disease and require liver transplantation."
+        },
+        {
+          "src": "S8",
+          "quote": "new medical therapy such as ileal bile acid transport inhibitors may help alleviate many of the symptoms and potentially avoid liver transplant."
+        }
+      ],
+      "value": "Progressive liver disease"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe bleeding, especially in a baby, can be a sign of vitamin K deficiency due to poor absorption of fats. This can lead to dangerous bleeding inside the skull and needs immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Secondary vitamin K deficiency related with fat malabsorption and inadequate dietary intake, may predispose to hemorrhagic disease of the newborn (HDN) and late HDN (seen in infants aged 1 week to 6 months) may be associated with serious and life-threatening intracranial hemorrhage."
+        }
+      ],
+      "sign": "Unusual bleeding or bruising in a baby"
+    }
+  ],
+  "how": [
+    {
+      "text": "A mutation in one of the PFIC genes means the liver cells cannot move bile acids out of the liver properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All the three types of PFIC are caused by defects in bile secretion from hepatocyte to canaliculi."
+        }
+      ]
+    },
+    {
+      "text": "Bile acids build up in the liver and spill into the bloodstream.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired production and excretion of bile results in cholestatic liver disease, where biliary substances cannot be eliminated from the liver and thus reenter the circulation."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of bile acids causes itching, while the buildup of bilirubin causes yellow skin, and the accumulation of bile causes damage to liver cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus is probably induced by the stimulation of nonmyelinated subepidermal free nerve ends because of increased serum bile acids."
+        },
+        {
+          "src": "S3",
+          "quote": "This results in the deposition of bilirubin pigments in the tissues as skin, sclerae, mucous membranes and so on, which overall is called jaundice."
+        },
+        {
+          "src": "S4",
+          "quote": "The accumulation of bile results in progressive liver damage, and if left untreated leads to end stage liver disease and death."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the liver becomes scarred (fibrosis) and can develop cirrhosis, which is permanent scarring that impairs liver function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive liver fibrosis, cirrhosis, and end stage liver disease (ESLD) may eventually develop."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the liver damage becomes so severe that the liver can no longer function, leading to liver failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The accumulation of bile results in progressive liver damage, and if left untreated leads to end stage liver disease and death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "PFIC1 and PFIC2 usually start in infancy, with itching and malabsorption. PFIC3 can present later, in childhood or even young adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PFIC-1 and 2 are rare diseases with an estimated incidence of 1:50–100,000."
+        },
+        {
+          "src": "S3",
+          "quote": "PFIC-3 patients are likely to present with cirrhosis in late childhood and young adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressive familial intrahepatic cholestasis (PFIC) is a heterogeneous group of liver disorders of autosomal recessive inheritance, characterized by an early onset of cholestasis (usually during infancy) with pruritus and malabsorption, which rapidly progresses and ends up as liver failure."
+        }
+      ],
+      "age": "Infancy to childhood (PFIC1, PFIC2); Childhood to young adulthood (PFIC3)",
+      "title": "Onset"
+    },
+    {
+      "text": "Babies with PFIC2 are at risk of developing liver cancer, which can occur as early as 10 months of age, so screening with blood tests and ultrasound is important right after diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, patients with PFIC2 are at risk of developing HCC and cholangiocarcinoma and this can occur as early as 10 months of age."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore right after diagnosis, prompt screening for malignancies is very important. This patients must follow with alpha-fetoprotein levels and hepatic ultrasound."
+        }
+      ],
+      "age": "First year of life (PFIC2)",
+      "title": "Cancer risk"
+    },
+    {
+      "text": "As the disease progresses, children may develop cirrhosis. This can lead to complications like swelling in the belly and bleeding from the stomach.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive liver fibrosis, cirrhosis, and end stage liver disease (ESLD) may eventually develop."
+        },
+        {
+          "src": "S3",
+          "quote": "Drug treatment aims to relieve pruritus which is the most distressing symptom in PFIC, to slow the disease progression, to improve the nutritional status, to correct vitamin deficiencies and to treat the complications of advanced liver disease like ascites and variceal bleeding."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Liver scarring"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the main organ affected. Bile builds up, causing itching, yellow skin, and progressive liver damage. In PFIC2, there is a risk of liver cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The accumulation of bile results in progressive liver damage, and if left untreated leads to end stage liver disease and death."
+        },
+        {
+          "src": "S8",
+          "quote": "However, patients with PFIC2 are at risk of developing HCC and cholangiocarcinoma and this can occur as early as 10 months of age."
+        },
+        {
+          "src": "S3",
+          "quote": "Pruritus is the most obvious and the most unbearable symptom in cholestasis."
+        },
+        {
+          "src": "S3",
+          "quote": "This results in the deposition of bilirubin pigments in the tissues as skin, sclerae, mucous membranes and so on, which overall is called jaundice."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver damage and cancer risk"
+    },
+    {
+      "text": "The skin becomes yellow (jaundice) and very itchy. The itching can be so severe that it affects sleep and daily activities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus is the most obvious and the most unbearable symptom in cholestasis."
+        },
+        {
+          "src": "S3",
+          "quote": "This results in the deposition of bilirubin pigments in the tissues as skin, sclerae, mucous membranes and so on, which overall is called jaundice."
+        },
+        {
+          "src": "S8",
+          "quote": "Pruritus remains the most significant clinical manifestation of these disorders and can affect school, sleep, and overall quality of life."
+        }
+      ],
+      "part": "Skin",
+      "name": "Itching and yellow skin"
+    },
+    {
+      "text": "PFIC1 can affect other organs because the FIC1 protein is found in the pancreas, ears, and intestines. This can cause diarrhea, hearing loss, and pancreatitis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "FIC1 is also expressed in the pancreas, ears, small intestine, and bladder, which leads to patients having extrahepatic manifestations such as recurrent pancreatitis, diarrhea, and sensorineural hearing loss."
+        }
+      ],
+      "part": "Pancreas, ears, intestines",
+      "name": "Other organs (PFIC1)"
+    },
+    {
+      "text": "Children with PFIC often have trouble absorbing fats and vitamins. This can lead to poor growth, weak bones, and bleeding problems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Fat-soluble vitamin malabsorption can lead to catastrophic bleeding (vitamin K deficiency), rickets (vitamin D deficiency), and neuromuscular dysfunction (vitamin E deficiency)."
+        },
+        {
+          "src": "S8",
+          "quote": "Diarrhea, malabsorption, and failure to thrive are common in early childhood."
+        }
+      ],
+      "part": "Growth and bones",
+      "name": "Growth and bone problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children with PFIC2 need regular screening for liver cancer with blood tests (alpha-fetoprotein) and ultrasound, starting soon after diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Due to the risk of HCC in those with PFIC2, it is important to consider screening for hepatic malignancy with tumor markers (including alpha-fetoprotein) and imaging."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore right after diagnosis, prompt screening for malignancies is very important. This patients must follow with alpha-fetoprotein levels and hepatic ultrasound."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Alpha-fetoprotein blood test and ultrasound",
+      "who": "Children with PFIC2",
+      "start": "Soon after diagnosis",
+      "repeat": "Regularly (frequency not specified in sources)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis starts with blood tests that show high bile acids and abnormal liver enzymes. The GGT level helps distinguish between subtypes: normal or low GGT suggests PFIC1, PFIC2, or PFIC4, while elevated GGT suggests PFIC3.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with PFIC-1 and PFIC-2 have normal GGT levels, while patients with PFIC-3 have increased GGT levels. All 3 subtypes of PFIC have increased serum bile acid levels."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinically, PFIC can be classified in low gamma-glutamyl-transferase (GGT) (eg, PFIC1,2,4) and high GGT (PFIC3) cholestasis."
+        }
+      ]
+    },
+    {
+      "text": "A liver biopsy can show the pattern of damage and help confirm the diagnosis. In PFIC1 and PFIC2, the biopsy shows cholestasis, while PFIC3 shows bile duct proliferation and fibrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At a liver biopsy, canalicular cholestasis can be seen in PFIC-1 and PFIC-2 with more fibrosis and a giant cell hepatitis in PFIC-2 subtype. PFIC-3 specimens usually show proliferation of the bile ducts and fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is now the gold standard for confirming the diagnosis and identifying the specific subtype.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Recently, genetic testing has become the gold standard in determining the disease as well as the genetic subtype."
+        }
+      ]
+    },
+    {
+      "text": "PFIC can be mistaken for other causes of jaundice in babies, such as biliary atresia, Alagille syndrome, or metabolic disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Biliary atresia, infections, hormones, drugs, parenteral nutrition, extrahepatic obstruction due to common bile duct stones or choledochal cysts, sclerosing cholangitis, hypothyroidism and panhypopituitarism, metabolic disorders as tyrosinemia type I, galactosemia, inborn errors of bile acid metabolism, alpha-1-antitrypsin deficiency, cystic fibrosis, benign recurrent intrahepatic cholestasis (BRIC), intrahepatic cholestasis of pregnancy (ICP), Alagille syndrome, and Neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) may also cause neonatal cholestasis and should be included in differential diagnosis of PFICs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Alagille syndrome is another inherited liver condition that causes jaundice and itching. It is caused by a different gene (JAG1) and often has other features like heart problems, bone abnormalities, and eye changes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Alagille syndrome is an autosomal dominant disease with variable phenotypic penetrance that was first described in 1969 by Daniel Alagille as a constellation of clinical features in various organ systems. It is caused by various mutations in jagged canonical Notch ligand 1 ( JAG1 ), which is a ligand in the Notch signaling pathway."
+        },
+        {
+          "src": "S8",
+          "quote": "Cardiac disease is a common feature of Alagille syndrome and found in up to 94% of patients."
+        },
+        {
+          "src": "S8",
+          "quote": "The most characteristic skeletal abnormalities seen in Alagille syndrome remain the sagittal cleft, or butterfly vertebrae."
+        },
+        {
+          "src": "S8",
+          "quote": "the ocular abnormalities seen in patients with alagille syndrome do not typically affect vision and include a wide range of findings including posterior embryotoxon, iris abnormalities, diffuse fundic hypopigmentation, and optic disc abnormalities."
+        },
+        {
+          "src": "S8",
+          "quote": "Pruritus often develops early and is disproportionately more severe than the degree of hyperbilirubinemia."
+        }
+      ],
+      "name": "Alagille syndrome"
+    },
+    {
+      "text": "Benign recurrent intrahepatic cholestasis type 1 (BRIC-1) is a milder form of PFIC1 where the jaundice and itching come and go in episodes, with symptom-free intervals between them. It is caused by the same gene as PFIC1 but does not necessarily progress to liver cirrhosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Benign recurrent intrahepatic cholestasis (BRIC-1, also known as Summerskill syndrome ) is a milder form of PFIC-1 which is also related with FIC1 gene mutation, where recurrent episodes of cholestasis occur but not necessarily leading to liver cirrhosis."
+        },
+        {
+          "src": "S8",
+          "quote": "BRIC can be seen with defects in FIC1 and BSEP. These patients have attacks of jaundice and pruritus separated by symptom-free intervals."
+        }
+      ],
+      "name": "Benign recurrent intrahepatic cholestasis (BRIC)"
+    },
+    {
+      "text": "Metabolic disorders like tyrosinemia type I, galactosemia, and alpha-1-antitrypsin deficiency can also cause jaundice in babies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "metabolic disorders as tyrosinemia type I, galactosemia, inborn errors of bile acid metabolism, alpha-1-antitrypsin deficiency, cystic fibrosis, benign recurrent intrahepatic cholestasis (BRIC), intrahepatic cholestasis of pregnancy (ICP), Alagille syndrome, and Neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) may also cause neonatal cholestasis and should be included in differential diagnosis of PFICs."
+        }
+      ],
+      "name": "Metabolic disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Odevixibat, sold as Bylvay, is a medicine that stops the gut from taking bile acids back into the body, reducing the amount of bile acids in the blood. It is approved to treat itching in children aged 3 months and older who have PFIC.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "BYLVAY is an ileal bile acid transporter (IBAT) inhibitor indicated for: Progressive Familial Intrahepatic Cholestasis (PFIC) the treatment of pruritus in patients 3 months of age and older with progressive familial intrahepatic cholestasis (PFIC). ( 1.1 ) Limitation of Use : BYLVAY is not recommended in a subgroup of PFIC type 2 patients with specific ABCB11 variants resulting in non-functional or complete absence of the bile salt export pump protein. ( 12.5 , 14.1 )"
+        },
+        {
+          "src": "S42",
+          "quote": "Hepatoxicity : Obtain baseline liver tests and monitor patients frequently for the first 6 to 8 months after starting therapy, and as clinically indicated thereafter during treatment. If liver test abnormalities or signs of clinical hepatitis occur, consider dose reduction or treatment interruption. For persistent or recurrent liver test abnormalities relative to baseline, discontinue BYLVAY. Monitor patients with compensated cirrhosis or portal hypertension more frequently. Permanently discontinue BYLVAY if hepatic decompensation occurs. ( 2.3 , 5.1 ) Diarrhea : Treat dehydration. Treatment interruption or discontinuation may be required for persistent diarrhea. ( 5.2 ) Fat-Soluble Vitamin (FSV) Deficiency : Obtain baseline levels and monitor during treatment. Supplement with FSV if deficiency is observed. If FSV deficiency persists or worsens despite FSV supplementation, consider discontinuing BYLVAY treatment. Fracture: Consider interrupting BYLVAY treatment. Supplement with FSV if indicated. Bleeding: Interrupt treatment with BYLVAY. Optimize treatment of FSV deficiency and consider restarting BYLVAY once the patient is clinically stable. ( 5.3 )"
+        }
+      ],
+      "name": "Odevixibat (Bylvay)",
+      "use": "Treating itching in PFIC",
+      "watch": "Diarrhea, liver test abnormalities, and fat-soluble vitamin deficiency. Not recommended for some PFIC2 patients with specific gene mutations.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Maralixibat, sold as Livmarli, is a medicine that stops the gut from taking bile acids back into the body. It is approved to treat itching in children aged 12 months and older who have progressive familial intrahepatic cholestasis (PFIC).",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "LIVMARLI is an ileal bile acid transporter (IBAT) inhibitor indicated for: • the treatment of cholestatic pruritus in patients 3 months of age and older with Alagille syndrome (ALGS). ( 1.1 ) • the treatment of cholestatic pruritus in patients 12 months of age and older with progressive familial intrahepatic cholestasis (PFIC). ( 1.2 ) o Limitations of Use: LIVMARLI is not recommended in a subgroup of PFIC type 2 patients with specific ABCB11 variants resulting in non-functional or complete absence of bile salt export pump (BSEP) protein. ( 14.2 )"
+        },
+        {
+          "src": "S43",
+          "quote": "• Hepatotoxicity: Obtain baseline liver tests and monitor patients frequently for the first 6 to 8 months after starting therapy, and as clinically indicated thereafter during treatment. If liver test abnormalities or signs of clinical hepatitis occur, consider dose reduction or treatment interruption. For persistent or recurrent liver test abnormalities relative to baseline, discontinue LIVMARLI. Monitor patients with compensated cirrhosis frequently. Permanently discontinue LIVMARLI if hepatic decompensation event occurs. ( 5.1 ) • Gastrointestinal Adverse Reactions: Consider reducing the dosage or interrupting LIVMARLI treatment if a patient experiences persistent diarrhea or abdominal pain, or has diarrhea with bloody stool, vomiting, dehydration requiring treatment, or fever. Consider stopping LIVMARLI treatment if diarrhea or abdominal pain persists and no alternate etiology is identified. ( 5.2 ) • Fat-Soluble Vitamin (FSV) Deficiency: Obtain baseline levels and monitor during treatment. Supplement if deficiency is observed. If FSV deficiency persists or worsens despite FSV supplementation, consider discontinuing LIVMARLI treatment. ( 5.3 ) o Fracture: Consider interrupting LIVMARLI treatment and supplement with FSV. LIVMARLI can be restarted once FSV deficiency is corrected and maintained at corrected levels. o Bleeding: Interrupt treatment with LIVMARLI. Treatment can be restarted if the FSV deficiency is corrected and bleeding has resolved. • Risk of Propylene Glycol Toxicity (Pediatric Patients Less Than 5 years of Age): Total daily intake of propylene glycol should be considered for managing the risk of propylene glycol toxicity. Monitor patients for signs of propylene glycol toxicity. Discontinue if toxicity is suspected. ( 5.4 )"
+        }
+      ],
+      "name": "Maralixibat (Livmarli)",
+      "use": "Treating itching in PFIC",
+      "watch": "Diarrhea, liver test abnormalities, fat-soluble vitamin deficiency, and a risk of propylene glycol toxicity in children under 5. Not recommended for some PFIC2 patients with specific gene mutations.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Ursodeoxycholic acid (UDCA) is a medicine that helps improve bile flow. It is often used as a first-line treatment for all types of PFIC.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "UDCA is the initial treatment for all PFIC subtypes. Some reports suppose, at a dose of 10–30 mg/kg per day, it dissolves cholestasis and is successful in the treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "It is a nontoxic hydrophilic bile acid and thought to reverse the potential hepatotoxicity of the accumulating endogenous bile acids. It regulates bile acid distribution, reduces the amount of cholesterol in the bile, and provides mitochondrial integrity. It has choleretic, immunomodulatory, antioxidant, antiapoptotic and cytoprotective effects."
+        }
+      ],
+      "name": "Ursodeoxycholic acid (UDCA)",
+      "use": "Improving bile flow",
+      "watch": "May not work for all patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cholestyramine is a medication that binds to bile acids in the intestine, preventing them from being reabsorbed. It can help reduce itching.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cholestyramine is an oral bile acid binding resin used to resolve pruritus. It forms nonabsorbable micelles with the bile acids in the intestines and prevents bile acids from entering the enterohepatic cycle."
+        },
+        {
+          "src": "S8",
+          "quote": "Bile acid–binding resins such as cholestyramine may be helpful, but this can affect other medication absorption and must be given separately for at least 2 hours. It also increases the risk of fat-soluble vitamin deficiencies and needs to be monitored closely."
+        }
+      ],
+      "name": "Cholestyramine",
+      "use": "Reducing itching by binding bile acids",
+      "watch": "Can interfere with absorption of other medications and vitamins. Must be taken separately from other drugs.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampicin is a medication that helps the liver process and remove bile acids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rifampicin acts by upregulating detoxification enzymes and export pumps through farnesoid X receptor (FXR) dependent mechanisms."
+        },
+        {
+          "src": "S8",
+          "quote": "Rifampin has been shown to be useful to treat pruritus when others have failed."
+        }
+      ],
+      "name": "Rifampicin",
+      "use": "Helping the liver process and remove bile acids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Partial external biliary diversion (PEBD) is a surgery that creates a small opening (stoma) on the abdomen to drain bile outside the body. This reduces the amount of bile acids in the blood and can relieve itching and slow liver damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The PEBD procedure, once described by Whitington et al, involves use of a 10–15 cm jejunal conduit between the fundus of the gallbladder and abdominal skin where a permanent stoma is created."
+        },
+        {
+          "src": "S3",
+          "quote": "Diversion of bile interrupts the enterohepatic circulation of bile salts, diminishes subsequent reuptake and decreases the pool of bile salts.– PEBD has gained popularity over the last few years."
+        },
+        {
+          "src": "S3",
+          "quote": "Many retrospective review reports of individual centers state that pruritus has been relieved, liver chemistry and liver function tests, serum lipid levels and growth are improved in most patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Many studies have outlined regression of histological abnormalities in the liver after PEBD and Arnell et al made a further outcome analysis of pre- and postoperative histological findings showing that improvements in clinical condition and biochemical indices of hepatobiliary injury after PEBD are followed by improvements in histological cholestasis and fibrosis."
+        }
+      ],
+      "name": "Partial external biliary diversion (PEBD)",
+      "use": "Reducing bile acids in the blood and relieving itching",
+      "watch": "Requires a permanent stoma.",
+      "standing": "In use"
+    },
+    {
+      "text": "A liver transplant is a major operation that replaces a damaged liver with a healthy one from a donor. It is considered when other treatments have not worked or when the liver damage is severe. It improves bile flow and related symptoms in most patients, regardless of the PFIC type, and patients generally have a good outlook.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When medical treatment or biliary diversions fail to enable relief of symptoms or end-stage liver disease (ESLD) develops, liver transplantation is considered. LT improves cholestasis and related symptoms in most patients, irrespective of the PFIC subtype and patients generally have good prognosis."
+        },
+        {
+          "src": "S3",
+          "quote": "But although it has an increasing success rate, LT still carries significant morbidity and mortality risks besides the complications as graft rejection, graft steatosis and disease recurrence and there is still need for lifelong immunosuppression."
+        },
+        {
+          "src": "S3",
+          "quote": "Since PFIC type 1 is a multiorgan disease, extrahepatic manifestations such as diarrhea may persist despite LT and recurrent graft steatosis may occur in PFIC-1 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Post transplantation recurrence has been observed in up to 8% of patients with PFIC-2, due to formation of autoantibodies against BSEP."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "Replacing a damaged liver when other treatments have failed",
+      "watch": "Requires lifelong immunosuppression. PFIC1 can have complications like diarrhea and liver fat buildup after transplant. PFIC2 can have disease recurrence due to antibodies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support with medium-chain triglyceride (MCT) formulas and fat-soluble vitamin supplements (A, D, E, K) is important to prevent complications like bleeding and weak bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dietary fat is mainly provided as medium chain triglycerides. The fat-soluble vitamin supplements (A, D, E and K) are administered to ensure proper absorption."
+        },
+        {
+          "src": "S8",
+          "quote": "Fat-soluble vitamin malabsorption can lead to catastrophic bleeding (vitamin K deficiency), rickets (vitamin D deficiency), and neuromuscular dysfunction (vitamin E deficiency)."
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "Preventing vitamin deficiencies",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PFIC is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is PFIC inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The severe itching can affect sleep, school, and daily activities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pruritus remains the most significant clinical manifestation of these disorders and can affect school, sleep, and overall quality of life."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Children with PFIC may need to take vitamins. They may also need a special diet that uses medium-chain triglycerides.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dietary fat is mainly provided as medium chain triglycerides. The fat-soluble vitamin supplements (A, D, E and K) are administered to ensure proper absorption."
+        }
+      ],
+      "title": "Daily management"
+    },
+    {
+      "text": "Pregnancy in women with PFIC can be complicated by vitamin deficiencies.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Vitamin deficiencies during pregnancy can result in adverse maternal and fetal outcomes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "PFIC can have a considerable burden on children and their caregivers, impacting quality of life.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Progressive familial intrahepatic cholestasis (PFIC) is an ultra-rare disease with a considerable burden on pediatric patients and their caregivers, impacting quality of life (QoL)."
+        }
+      ],
+      "title": "Emotional support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is liver transplantation the best first-line treatment for PFIC?",
+      "a": {
+        "text": "Some centers advocate liver transplantation as the first treatment option, even in children without severe liver scarring.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "LT is advocated as the first therapeutic option for children with PFIC in some centers even in children without severe fibrosis or cirrhosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other centers prefer to try medical treatments and surgical bile diversion first, reserving liver transplantation for children with advanced liver disease or those who do not respond to other treatments.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "we have used partial biliary diversion (PBD) as primary therapy in PFIC, reserving orthotopic liver transplantation (OLT) for children who have progressive disease or established cirrhosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of PFIC does my child have, and how does that affect treatment choices?",
+        "What are the signs of worsening liver disease that we should watch for at home?",
+        "How often will my child need blood tests and liver ultrasounds?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How well is the treatment working, and how do we measure that?",
+        "What side effects should we watch for, and when should we call the doctor?",
+        "Are there any new treatments or clinical trials that might be right for my child?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of my child needing a liver transplant, and how do we prepare for that?",
+        "How can we support my child's growth and development while managing PFIC?",
+        "What should we ask the genetic counselor about the risks for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some patients with BSEP deficiency develop antibodies against the bile salt export pump after liver transplant, leading to disease recurrence.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Yet, why antibody-mediated disease recurrence after LT in patients with loss of protein expression only occurs for BSEP and not for the extracellular presented proteins FIC1 and MDR3 alike remains to be elucidated."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of ileal bile acid transporter inhibitors on liver disease progression and quality of life are still being studied.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The long-term use of ileal bile acid transport inhibitors and their effect on quality of life, liver disease progression, and reversal of pruritus and cholestasis will be anxiously awaited."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which specific types of PFIC will benefit most from a combination of surgery to redirect bile and medicines that block the ileal bile acid transporter.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "So far, there are no published data on specifying subsets of patients who would benefit from a combination of surgical biliary diversion and IBAT."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "orpha": "49",
+  "slug": "penile-agenesis",
+  "name": "Penile agenesis",
+  "synonyms": [
+    "Aphallia",
+    "Penis agenesis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S6": {
+      "label": "Nahid 2026: Congenital aphallia: From embryology to management - a focused minireview",
+      "url": "https://doi.org/10.5409/wjcp.121760",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Kerpiniotis 2026: Aphallia Associated With Infrarenal Inferior Vena Cava Duplication and Complex Urogenital Malformations: Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1002/cga.70092",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Penile agenesis is a rare birth condition in which the penis does not form. It is usually found in boys and often comes with other problems, especially in the urinary system.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Aphallia, or penile agenesis, is an extremely rare congenital anomaly with fewer than 100 cases reported worldwide. It results from failed development of the genital tubercle during early embryogenesis, leading to complete absence of penile structures and abnormal urethral opening."
+      },
+      {
+        "src": "S6",
+        "quote": "The condition is predominantly described in males, while reports in females (clitoral agenesis) are exceedingly rare."
+      },
+      {
+        "src": "S6",
+        "quote": "This defect is often part of a broader caudal developmental disturbance and is frequently associated with genitourinary anomalies such as urethrorectal fistula, renal agenesis, renal dysplasia, hydronephrosis, and cryptorchidism, all of which significantly influence prognosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Penile agenesis is an extremely rare congenital condition, with fewer than 100 cases reported worldwide. It results from the failure of the genital tubercle to develop during early embryogenesis, leading to the complete absence of the penis and an abnormal urethral opening. The condition is predominantly described in males with a 46,XY karyotype, while reports in females are exceedingly rare.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aphallia, or penile agenesis, is an extremely rare congenital anomaly with fewer than 100 cases reported worldwide. It results from failed development of the genital tubercle during early embryogenesis, leading to complete absence of penile structures and abnormal urethral opening."
+        },
+        {
+          "src": "S6",
+          "quote": "The condition is predominantly described in males, while reports in females (clitoral agenesis) are exceedingly rare."
+        },
+        {
+          "src": "S6",
+          "quote": "The majority of patients have a 46 XY karyotype with normal testicular development and testosterone production, resulting in typical male secondary genital features, including a well-formed scrotum."
+        }
+      ]
+    },
+    {
+      "text": "This condition often comes with other birth faults, especially in the urinary and reproductive system. In one study of 41 people, every person had a urinary or reproductive fault. Abnormal passages were the most common finding. Kidney faults were seen in 63% of cases, and anorectal faults in 21%. The size and seriousness of these extra faults largely decide the outlook and long-term results.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In a study by Yuri et al, involving 41 patients with aphallia, genitourinary anomalies were present in all cases, with fistulous communications being the most common finding. Fistulas were identified in 80% ( n = 29) of patients, with urethrorectal fistula being the most frequent (46%, n = 19), followed by urethroperineal fistula (17%, n = 7)."
+        },
+        {
+          "src": "S6",
+          "quote": "Renal abnormalities were observed in 63% ( n = 26) of cases, most commonly hydronephrosis (34%, n = 14)."
+        },
+        {
+          "src": "S6",
+          "quote": "Gastrointestinal involvement included anorectal malformations in 21% ( n = 9) patients, with additional gastrointestinal abnormalities reported in three cases."
+        },
+        {
+          "src": "S11",
+          "quote": "The presence and severity of associated anomalies largely determine prognosis and long‐term outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Treatment has long been debated, especially about which gender to assign. Earlier advice favored making the genitals look female in infancy. But more understanding of male hormone effects before birth and the risk of later gender dysphoria has moved current practice toward male gender assignment and staged new penis construction. Repair plans include temporary non-microsurgical flaps in childhood and final microsurgical phalloplasty in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Management has historically been controversial. Earlier recommendations favored feminizing genitoplasty in infancy; however, growing recognition of prenatal androgen imprinting and the risk of later gender dysphoria has shifted current practice toward male gender assignment and staged neophalloplasty."
+        },
+        {
+          "src": "S6",
+          "quote": "Reconstructive strategies include temporary non-microsurgical flaps in childhood and definitive microsurgical phalloplasty in adolescence or adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Good care needs a group of many specialists. This group usually has children's surgeons, children's bladder and kidney doctors, plastic and repair surgeons, hormone doctors, general children's doctors, psychologists, and social health workers. Seeing this team early helps doctors make the right diagnosis, find other health problems, and plan care in steps. Staying with this team for a long time is vital. It helps improve how the body works, fixes problems, and supports the child's overall life quality.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The management of aphallia presents significant clinical, psychosocial and ethical challenges in both the immediate and long-term setting. Given the rarity of the condition and the complexity of reconstruction, a coordinated multidisciplinary team is essential and typically includes pediatric surgeons, pediatric urologists, plastic and reconstructive surgeons, endocrinologists, pediatricians, psychologists and social health workers."
+        },
+        {
+          "src": "S6",
+          "quote": "Early multidisciplinary evaluation enables accurate diagnosis, identification of associated anomalies and planning of staged management."
+        },
+        {
+          "src": "S6",
+          "quote": "Long term multidisciplinary follow-up is crucial to optimize functional outcomes, address complications, and ensure overall quality of life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Congenital aphallia is an exceptionally rare urogenital anomaly, with an estimated incidence ranging from 1 in 10 million to 1 in 30 million live births."
+        }
+      ],
+      "value": "1 in 10-30 million"
+    },
+    {
+      "text": "Associated anomalies",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While aphallia may occur as an isolated anomaly, it is more commonly associated with other congenital malformations, reported in over 50% of cases."
+        }
+      ],
+      "value": "Over 50%"
+    },
+    {
+      "text": "Most common associated finding",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fistulas were identified in 80% ( n = 29) of patients, with urethrorectal fistula being the most frequent (46%, n = 19), followed by urethroperineal fistula (17%, n = 7)."
+        }
+      ],
+      "value": "Fistulas (80%)"
+    },
+    {
+      "text": "Most people with this condition have a 46,XY karyotype.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The majority of patients have a 46 XY karyotype with normal testicular development and testosterone production, resulting in typical male secondary genital features, including a well-formed scrotum."
+        }
+      ],
+      "value": "46,XY"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy (4th to 7th week), the genital tubercle fails to develop properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Development of the external genitalia begins during the 4 th to 7 th weeks of gestation with the formation of the genital tubercle, which arises from mesenchymal proliferation at the cranial aspect of the cloacal membrane."
+        },
+        {
+          "src": "S6",
+          "quote": "Thus, aphallia results from complete failure of development or absence of the genital tubercle, occurring early in embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This problem is often blamed on a break in the normal development of the cloaca, or on poor growth of the lower supporting tissue.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This defect is often attributed to disruption in cloacal maturation or inadequate development of caudal mesenchyme."
+        }
+      ]
+    },
+    {
+      "text": "Because of this, the urogenital sinus does not lengthen and stays in an early position.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As a consequence, the urogenital sinus fails to elongate and remains in a primitive position, leading to an ectopic urethral opening, typically in the perineum or near the anal verge."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a urethral opening in the wrong place, usually in the perineum or near the anal verge.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "leading to an ectopic urethral opening, typically in the perineum or near the anal verge."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Suspicion may arise in fetuses presenting with oligohydramnios or anhydramnios on ultrasonography.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antenatal suspicion of aphallia may arise in fetuses presenting with oligohydramnios or anhydramnios on ultrasonography (USG)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Antenatal"
+    },
+    {
+      "text": "Newborn stage: Aphallia often shows up in the newborn period, and the diagnosis is usually clear at birth. First care focuses on stabilizing the baby and treating life-threatening problems, especially those from linked faults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aphallia commonly presents in the neonatal period, with diagnosis usually evident at birth."
+        },
+        {
+          "src": "S6",
+          "quote": "Initial management focuses on stabilization and treatment of life-threatening conditions, particularly those related to associated anomalies."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    },
+    {
+      "text": "In some chosen cases, a temporary phallic structure, called a pseudophallus, may be made from nearby tissue in early childhood. This helps with male gender identification and supports social and emotional development before final repair.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In selected cases, construction of a temporary phallic structure (pseudophallus) using local tissue may be undertaken during early childhood. This facilitates male gender identification and supports psychosocial development prior to definitive reconstruction."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Adolescence or adulthood: Final care involves making a working and acceptable-looking new penis. This is usually delayed until adolescence or early adulthood. The delay allows the patient to take part in decisions, gives enough donor tissue, and improves surgical results.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Definitive management involves creation of a functional and aesthetically acceptable neophallus, typically deferred until adolescence or early adulthood. This delay allows for patient participation in decision-making, availability of adequate donor tissue, and improved surgical outcomes."
+        }
+      ],
+      "age": "Adolescence/Adulthood",
+      "title": "Adolescence/Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The genitourinary system is most frequently involved. Fistulas are the most common finding, with urethrorectal fistula being the most frequent type. Renal abnormalities are also common, most often hydronephrosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The genitourinary system is most frequently involved, although anomalies of the gastrointestinal, cardiovascular, respiratory and musculoskeletal systems have also been described."
+        },
+        {
+          "src": "S6",
+          "quote": "Fistulas were identified in 80% ( n = 29) of patients, with urethrorectal fistula being the most frequent (46%, n = 19), followed by urethroperineal fistula (17%, n = 7)."
+        },
+        {
+          "src": "S6",
+          "quote": "Renal abnormalities were observed in 63% ( n = 26) of cases, most commonly hydronephrosis (34%, n = 14)."
+        }
+      ],
+      "part": "Genitourinary",
+      "name": "Genitourinary"
+    },
+    {
+      "text": "The anus is usually in the right place. But some children have problems with the lower bowel and anus. These can include the anus being too far forward, the anus not opening, or the anus being narrow and funnel-shaped.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The position of the anus is frequently normal; however, associated anorectal anomalies such as anteriorly displaced anus, imperforate anus, or funnel anus may also occur."
+        }
+      ],
+      "part": "Gastrointestinal",
+      "name": "Gastrointestinal"
+    },
+    {
+      "text": "Anomalies of the cardiovascular system have been described in 12% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Involvement of other systems was less frequent, with respiratory anomalies observed in 9% ( n = 4) and cardiovascular anomalies in 12% ( n = 5) of cases."
+        }
+      ],
+      "part": "Cardiovascular",
+      "name": "Cardiovascular"
+    },
+    {
+      "text": "Respiratory anomalies have been described in 9% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Involvement of other systems was less frequent, with respiratory anomalies observed in 9% ( n = 4) and cardiovascular anomalies in 12% ( n = 5) of cases."
+        }
+      ],
+      "part": "Respiratory",
+      "name": "Respiratory"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis of aphallia is mainly clinical and is usually made at birth by the complete absence of the phallus. But a full check is essential to find linked faults, judge the outlook, and guide later care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of aphallia is primarily clinical and is usually established at birth by the complete absence of the phallus. However, a systematic evaluation is essential to identify associated anomalies, determine prognosis and guide subsequent management."
+        }
+      ]
+    },
+    {
+      "text": "You must tell true congenital aphallia apart from other conditions that look like the penis is missing. These look-alikes include a very small penis, a hidden penis, differences in sex development (DSD), and the penis being cut off inside the womb. Getting the right diagnosis is vital. This is because the treatment plans and the future outlook are very different for each of these conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Congenital aphallia must be differentiated from conditions that may clinically simulate absence of the penis which include micropenis, buried penis, DSD and intrauterine penile amputation. Accurate diagnosis is essential, as management strategies and prognosis differ significantly among these entities."
+        }
+      ]
+    },
+    {
+      "text": "Imaging plays a central role in finding linked faults and showing anatomical details. A multi-method approach is often needed. This includes ultrasound of the kidney, ureter and bladder, chest X-ray, two-dimensional echocardiography, ultrasound of the abdomen and pelvis, voiding cystourethrogram, and magnetic resonance imaging of the abdomen and pelvis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Imaging plays a central role in identifying associated anomalies and delineating anatomical details. A multimodal approach is often required."
+        },
+        {
+          "src": "S6",
+          "quote": "USG kidney, ureter and bladder: First-line investigation to evaluate renal morphology, ureteric anatomy, bladder presence and associated genitourinary anomalies."
+        },
+        {
+          "src": "S6",
+          "quote": "Chest X-ray: To assess pulmonary anomalies such as pulmonary hypoplasia."
+        },
+        {
+          "src": "S6",
+          "quote": "Two-dimensional echocardiography: Recommended to screen for associated congenital cardiac defects."
+        },
+        {
+          "src": "S6",
+          "quote": "USG abdomen and pelvis: Useful for evaluating intra-abdominal and pelvic structures and identifying associated anomalies."
+        },
+        {
+          "src": "S6",
+          "quote": "Voiding cystourethrogram: To assess bladder anatomy, detects vesicoureteral reflux or posterior urethral valves and helps delineate fistulous communications."
+        },
+        {
+          "src": "S6",
+          "quote": "Magnetic resonance imaging abdomen/pelvis: Provides detailed visualization of pelvic anatomy, genitourinary structures and complex associated anomalies, particularly in selected cases."
+        }
+      ]
+    },
+    {
+      "text": "Karyotype analysis is recommended in all cases to confirm chromosomal sex. Hormone tests, including blood testosterone, luteinizing hormone, and follicle-stimulating hormone, may be done to check gonadal function and to rule out DSD.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Karyotype analysis is recommended in all cases to confirm chromosomal sex."
+        },
+        {
+          "src": "S6",
+          "quote": "Hormonal evaluation, including serum testosterone, luteinizing hormone, and follicle-stimulating hormone, may be performed to assess gonadal function and to exclude DSD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Micropenis means the penis is built normally but is shorter than expected for the child’s age. It is measured by stretching the penis and comparing its length with what is normal for that age. The penis is at least 2.5 standard deviations below the average. The shaft, the two erectile chambers, and the opening of the urethra are all there. This is different from aphallia, where the penis is missing. Micropenis is often linked with hormone problems, such as low sex hormone production from the brain or low growth hormone. Careful measuring and hormone tests help tell micropenis apart from a truly missing penis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Micropenis It is defined as a structurally normal penis with a stretched penile length less than 2.5 standard deviations below the mean for age. Unlike aphallia, the penile shaft, corpora cavernosa and urethral meatus are present. It is often associated with endocrine abnormalities such as hypogonadotropic hypogonadism or growth hormone deficiency. Careful measurement and hormonal evaluation help distinguish micropenis from true penile agenesis."
+        }
+      ],
+      "name": "Micropenis"
+    },
+    {
+      "text": "Concealed or buried penis means the penis has grown normally but is hidden under fat, skin, or abnormal tissue attachments above the pubic area. This is usually seen in children who are overweight. On examination, the penis can usually be felt and gently pulled out, which shows it is present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Concealed or buried penis The penile shaft is normally developed but is hidden beneath suprapubic fat, skin or abnormal fascial attachments, usually seen in obese children. On examination, the penis can usually be palpated and exteriorized with gentle traction, confirming its presence."
+        }
+      ],
+      "name": "Concealed or buried penis"
+    },
+    {
+      "text": "Disorders of sex development (DSD) may present with ambiguous genitalia, making it hard to tell them apart from aphallia. In DSD, there is usually some genital formation rather than complete absence. Chromosome testing, hormone tests, and imaging of the internal reproductive organs are essential for an accurate diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "DSD They may present with ambiguous genitalia, making differentiation from aphallia challenging. In DSD, there is typically some degree of genital formation rather than complete absence. Karyotyping, hormonal assays and imaging of internal reproductive organs are essential for accurate diagnosis."
+        }
+      ],
+      "name": "Disorders of sex development (DSD)"
+    },
+    {
+      "text": "Intrauterine penile amputation is a rare condition where the penis is lost before birth. This can happen because of a problem with blood supply in the womb or amniotic band syndrome. Unlike aphallia, there may be remnants of penile tissue, scarring, or signs that the penis had started to develop. A detailed history of the pregnancy and a careful physical examination may help with diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intrauterine penile amputation This rare condition results from antenatal vascular compromise or amniotic band syndrome leading to loss of a previously formed penis. Unlike aphallia, remnants of penile tissue, scarring or evidence of prior development may be present. A detailed antenatal history and careful physical examination may aid in diagnosis."
+        }
+      ],
+      "name": "Intrauterine penile amputation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This operation closes the abnormal connection between the urethra and the rectum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Procedures such as perineal urethrostomy or catheterizable vesicostomy are performed, often in conjunction with division of urethrorectal fistulas."
+        }
+      ],
+      "name": "Urethrorectal fistula division",
+      "use": "Address associated fistulous communications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A temporary phallic structure made from local tissue can be built in early childhood to support male gender identification and psychosocial development.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In selected cases, construction of a temporary phallic structure (pseudophallus) using local tissue may be undertaken during early childhood. This facilitates male gender identification and supports psychosocial development prior to definitive reconstruction."
+        }
+      ],
+      "name": "Pseudophallus construction",
+      "use": "Facilitate male gender identification and support psychosocial development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These less complex flap operations are used in early childhood as interim procedures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Non-microsurgical techniques (temporary reconstruction) These techniques are technically less complex and are primarily used in early childhood as interim procedures. Commonly utilized flaps include scrotal, abdominal and groin flaps."
+        }
+      ],
+      "name": "Neophalloplasty (non-microsurgical)",
+      "use": "Temporary reconstruction in early childhood",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is the most technically demanding part of reconstruction, rebuilding the urethra.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Urethroplasty represents the most technically demanding component of reconstruction and is associated with a high rate of complications, including strictures and fistula formation."
+        }
+      ],
+      "name": "Urethroplasty",
+      "use": "Reconstruction of the urethra",
+      "watch": "High rate of complications, including strictures and fistula formation.",
+      "standing": "In use"
+    },
+    {
+      "text": "This procedure creates a catheterizable channel to ensure effective bladder emptying and preserve upper urinary tract function.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Despite these efforts, some patients ultimately require a continent catheterizable channel (Mitrofanoff procedure) to ensure effective bladder emptying and preservation of upper urinary tract function."
+        }
+      ],
+      "name": "Mitrofanoff procedure",
+      "use": "Ensure effective bladder emptying and preservation of upper urinary tract function",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact cause is still not known, but most cases appear to happen by chance. No consistent genetic, environmental, or family risk factors have been found, and the condition is generally considered to occur sporadically.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the precise etiology remains uncertain, most cases appear sporadic."
+        },
+        {
+          "src": "S6",
+          "quote": "No consistent genetic, environmental or familial risk factors have been identified and the condition is generally considered sporadic in occurrence."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Social and ethical issues are a big part of team care. Patients face risks of long-term problems with sex and feelings. Choices about gender and when to have surgery must be made for each person. These choices look at how the body works, the chance of having children, and the person's future freedom. Psychologists are key. They help families talk through feelings and give long-term mental support.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Psychosocial and ethical considerations are integral to the multidisciplinary framework. Patients are at risk of long-term psychosexual challenges and decisions regarding gender assignment and timing of reconstruction must be individualized, considering functional outcomes, reproductive potential and future autonomy. Psychologists play a key role in family counseling and long-term psychological support."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Long-term results for survivors depend on fixing the urine system, keeping the kidneys working, and adjusting socially. Many patients need several operations. Problems like narrow urine channels and abnormal connections may hurt life quality. With the right team care, good results are possible in some cases. These results include holding urine well and adjusting well to life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Long-term outcomes in survivors depend on successful urinary reconstruction, preservation of renal function and psychosocial adaptation. Many patients require multiple surgical procedures and complications such as urethral strictures and fistulas may impact quality of life. With appropriate multidisciplinary care, acceptable functional outcomes - including urinary continence and satisfactory psychosocial adjustment - can be achieved in selected cases."
+        }
+      ],
+      "title": "Long-term outcomes"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Gender assignment",
+      "a": {
+        "text": "Earlier recommendations favored feminizing genitoplasty in infancy.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Earlier recommendations favored feminizing genitoplasty in infancy"
+          }
+        ]
+      },
+      "b": {
+        "text": "Doctors now often choose to raise a child with a 46 XY chromosome pattern as a boy. They keep the testicles and wait before any major surgery. They wait until the person is old enough to take part in choices about their gender identity.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Current consensus increasingly favors male gender assignment in patients with a 46 XY karyotype, with preservation of the testes and deferral of definitive reconstructive procedures until the individual is old enough to participate in decision-making regarding gender identity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other conditions could this be, and how do we know it is penile agenesis?",
+        "What tests are needed to check for problems in the kidneys, bowel, heart and lungs?",
+        "What is the plan for managing the urinary tract in the first few weeks?"
+      ]
+    },
+    {
+      "when": "Planning surgery",
+      "qs": [
+        "What are the options for gender assignment, and what are the long-term implications of each?",
+        "What are the risks and benefits of temporary versus definitive reconstruction?",
+        "How many surgeries are likely to be needed, and what is the timeline for each?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What kind of psychological support is available for my child and our family?",
+        "How will we monitor kidney function and urinary health over time?",
+        "What should we expect in terms of sexual function and fertility in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact cause yet, but most cases seem to happen by chance. Lab studies suggest that breaking key growth signals may stop the genital bud from forming. These signals include Sonic hedgehog, fibroblast growth factors, and retinoic acid. They also affect the lower body's development. Also, environmental factors like uncontrolled diabetes in the mother have been suggested as possible causes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the precise etiology remains uncertain, most cases appear sporadic."
+        },
+        {
+          "src": "S6",
+          "quote": "Experimental studies suggest that disruption of key developmental signaling pathways, including Sonic hedgehog, fibroblast growth factors and retinoic acid signaling, may impair genital tubercle formation and caudal morphogenesis."
+        },
+        {
+          "src": "S6",
+          "quote": "Additionally, environmental influences such as poorly controlled maternal diabetes have been proposed as potential contributing factors."
+        }
+      ]
+    },
+    {
+      "text": "We do not know much about long-term results in aphallia. This is because the condition is rare and there is little data. This shows we need lifelong team follow-up. This is especially true after puberty. The team needs to check how the body works, social well-being, and life quality.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Long-term outcomes in aphallia remain inadequately defined due to the rarity of the condition and limited available data, underscoring the need for lifelong multidisciplinary follow-up, particularly after puberty to evaluate functional, psychosocial and quality-of-life outcomes."
+        }
+      ]
+    }
+  ]
+}

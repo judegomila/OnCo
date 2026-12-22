@@ -1,0 +1,648 @@
+{
+  "orpha": "357154",
+  "slug": "oral-submucous-fibrosis",
+  "name": "Oral submucous fibrosis",
+  "synonyms": [
+    "OSMF"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:357154",
+      "url": "https://www.orpha.net/en/disease/detail/357154",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Rao 2020: Oral submucous fibrosis: a contemporary narrative review with a proposed inter-professional approach for an early diagnosis and clinical management",
+      "url": "https://doi.org/10.1186/s40463-020-0399-7",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Passi 2017: Oral submucous fibrosis: Newer proposed classification with critical updates in pathogenesis and management strategies",
+      "url": "https://doi.org/10.4103/njms.njms_32_17",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ray 2019: Oral submucous fibrosis: A global challenge. Rising incidence, risk factors, management, and research priorities",
+      "url": "https://doi.org/10.1111/prd.12277",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Shih 2019: Oral Submucous Fibrosis: A Review on Etiopathogenesis, Diagnosis, and Therapy",
+      "url": "https://doi.org/10.3390/ijms20122940",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ekanayaka 2016: Oral submucous fibrosis: review on mechanisms of malignant transformation",
+      "url": "https://doi.org/10.1016/j.oooo.2015.12.018",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kujan 2021: Malignant transformation of oral submucous fibrosis: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/odi.13727",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Arakeri 2017: Oral submucous fibrosis: An update on current theories of pathogenesis",
+      "url": "https://doi.org/10.1111/jop.12581",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Piyush 2019: Comparison of therapeutic response of lycopene and curcumin in oral submucous fibrosis: A randomized controlled trial",
+      "url": "https://doi.org/10.1111/odi.12947",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Haque 2001: Interferon gamma (IFN-gamma) may reverse oral submucous fibrosis",
+      "url": "https://doi.org/10.1034/j.1600-0714.2001.300103.x",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Borle 2009: Extended nasolabial flaps in the management of oral submucous fibrosis",
+      "url": "https://doi.org/10.1016/j.bjoms.2008.08.019",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Cox 2009: Physiotherapeutic treatment improves oral opening in oral submucous fibrosis",
+      "url": "https://doi.org/10.1111/j.1600-0714.2008.00696.x",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Sudarshan 2012: Aloe vera in the treatment for oral submucous fibrosis - a preliminary study",
+      "url": "https://doi.org/10.1111/j.1600-0714.2012.01168.x",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Anuradha 2017: Evaluation of efficacy of aloe vera in the treatment of oral submucous fibrosis - a clinical study",
+      "url": "https://doi.org/10.1111/jop.12463",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Jiang 2015: Allicin as a possible adjunctive therapeutic drug for stage II oral submucous fibrosis: a preliminary clinical trial in a Chinese cohort",
+      "url": "https://doi.org/10.1016/j.ijom.2015.06.015",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "NCT07277998: Alternating Triamcinolone and Platelet-Rich Plasma Therapy for Oral Submucous Fibrosis",
+      "url": "https://clinicaltrials.gov/study/NCT07277998",
+      "kind": "trial"
+    },
+    "S30": {
+      "label": "NCT07914504: Autologous PRP Versus Triamcinolone Acetate in Patients With Oral Submucous Fibrosis",
+      "url": "https://clinicaltrials.gov/study/NCT07914504",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "NCT06639009: Effect of Laser Photobiomodulation in Improving Mouth Opening in Oral Submucous Fibrosis",
+      "url": "https://clinicaltrials.gov/study/NCT06639009",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Oral submucous fibrosis is a chronic, scarring condition of the mouth and throat, most often linked to chewing areca nut. It causes the tissues to stiffen, which can make it hard to open the mouth. It is also a potentially malignant disorder, meaning it can turn into cancer.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Oral Submucous fibrosis (OSMF) has traditionally been described as \"a chronic, insidious, scarring disease of the oral cavity, often with involvement of the pharynx and the upper esophagus\"."
+      },
+      {
+        "src": "S3",
+        "quote": "The main risk factor is areca nut chewing."
+      },
+      {
+        "src": "S3",
+        "quote": "OSMF is also characterized by reduced movement and depapillation of the tongue, blanching and leathery texture of the oral mucosa, progressive reduction of mouth opening, and shrunken uvula."
+      },
+      {
+        "src": "S3",
+        "quote": "OSMF is classified as an oral potentially malignant disorder (OPMD)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oral submucous fibrosis (OSMF) is a chronic condition that causes scarring of the tissues lining the mouth, throat, and sometimes the upper oesophagus. It is most common in South and South East Asia, particularly among people who chew areca nut. The condition is considered a potentially malignant disorder, meaning there is a risk it can develop into cancer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral Submucous fibrosis (OSMF) has traditionally been described as \"a chronic, insidious, scarring disease of the oral cavity, often with involvement of the pharynx and the upper esophagus\"."
+        },
+        {
+          "src": "S3",
+          "quote": "Millions of individuals are affected, especially in South and South East Asian countries."
+        },
+        {
+          "src": "S3",
+          "quote": "The main risk factor is areca nut chewing."
+        },
+        {
+          "src": "S3",
+          "quote": "OSMF is classified as an oral potentially malignant disorder (OPMD)."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but chewing areca nut is the main driver. The chemicals in areca nut, particularly arecoline, stimulate cells to produce too much collagen. This leads to a build-up of stiff scar tissue. Other factors that may contribute include chewing smokeless tobacco, high intake of chilies, toxic levels of copper, vitamin deficiencies, and genetic susceptibility.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the etiopathogenesis of this disease is multifactorial, areca nut-chewing in any formulation is considered the main causative agent."
+        },
+        {
+          "src": "S3",
+          "quote": "Arecoline and Arecaidine nitrosation causes DNA alkylation with proliferation of fibroblasts and elevated collagen synthesis."
+        },
+        {
+          "src": "S3",
+          "quote": "Contributory risk factors suggested includes chewing of smokeless tobacco, high intake of chilies, toxic levels of copper in foodstuffs and masticatories, vitamin deficiencies, and malnutrition resulting in low levels of serum proteins, anemia and genetic predisposition."
+        }
+      ]
+    },
+    {
+      "text": "Early signs include a burning sensation in the mouth and a whitish, pale appearance of the mouth lining. As the condition progresses, thick, hard bands of scar tissue form under the skin, making the mouth feel tight. In advanced cases, the mouth opening becomes severely restricted, the tongue loses its normal texture and movement, and the uvula may shrink and change shape. People may also experience difficulty swallowing, a nasal-sounding voice, and weight loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of OSMF is based on clinical signs and symptoms that include burning sensation, pain, and ulceration (Table ). Progressive restriction in mouth opening, blanching of the mucosa, depapillation of the tongue, and loss of pigmentation are other classic features (Fig. )."
+        },
+        {
+          "src": "S3",
+          "quote": "OSMF is also characterized by reduced movement and depapillation of the tongue, blanching and leathery texture of the oral mucosa, progressive reduction of mouth opening, and shrunken uvula."
+        },
+        {
+          "src": "S3",
+          "quote": "Presence of thick palpable fibrous bands, shrunken uvula with altered shape (inverted, hockey stick, bud like, deviated)."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypertrophic and stiff masseter muscle, nasal intonation of voice, sunken cheeks, multiple folds on cheeks when attempting wide opening of mouth, thinning of lips, difficulty in deglutition, loss of naso-labial fold, prominent antegonial notch, hoarseness of voice, severe hearing impairment, severe weight loss, hoarseness of voice, difficulty in deglutition, atrophy of facial musculature."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main risk factor is areca nut chewing."
+        }
+      ],
+      "value": "Areca nut chewing"
+    },
+    {
+      "text": "Risk of turning into cancer",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pooled proportion of the MT was 4.2% (95% CI: 2.7%-5.6%) with an annual transformation rate of 0.73%."
+        }
+      ],
+      "value": "4.2% (pooled estimate)"
+    },
+    {
+      "text": "Very frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Narrow mouth (80-99%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person regularly chews areca nut.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main risk factor is areca nut chewing."
+        }
+      ]
+    },
+    {
+      "text": "Chemicals in the areca nut, especially arecoline, stimulate cells to make extra collagen (a protein that forms scar tissue).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Arecoline and Arecaidine nitrosation causes DNA alkylation with proliferation of fibroblasts and elevated collagen synthesis."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, the areca nut prevents the body from breaking down this collagen normally, so it builds up in the tissues under the mouth lining.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Arecoline promotes the formation of cross-links between collagen peptide chains which renders the collagen resistant to degradation by collagenases."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, but it is most commonly seen in young and middle-aged adults, typically between 25 and 35 years old. In India, it has been reported in people aged 11 to 60.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It occurs at any age but most commonly seen in young and adults between 25 and 35 years (2 nd –4 th decade)."
+        },
+        {
+          "src": "S3",
+          "quote": "The prevalence of OSMF in India has been estimated to range from 0.2–2.3% in males and 1.2–4.6% in females, with a broad age range from 11 to 60 years."
+        }
+      ],
+      "age": "Any age, most common 25-35",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The mouth lining (mucosa) becomes pale or white, feels leathery and stiff. The tongue can lose its normal bumpy texture (depapillation) and become harder to move.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "OSMF is also characterized by reduced movement and depapillation of the tongue, blanching and leathery texture of the oral mucosa, progressive reduction of mouth opening, and shrunken uvula."
+        }
+      ],
+      "part": "Mouth and tongue",
+      "name": "Mouth and tongue"
+    },
+    {
+      "text": "The throat (pharynx) and sometimes the upper oesophagus can also become scarred and stiff, which can make swallowing difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral Submucous fibrosis (OSMF) has traditionally been described as \"a chronic, insidious, scarring disease of the oral cavity, often with involvement of the pharynx and the upper esophagus\"."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypertrophic and stiff masseter muscle, nasal intonation of voice, sunken cheeks, multiple folds on cheeks when attempting wide opening of mouth, thinning of lips, difficulty in deglutition, loss of naso-labial fold, prominent antegonial notch, hoarseness of voice, severe hearing impairment, severe weight loss, hoarseness of voice, difficulty in deglutition, atrophy of facial musculature."
+        }
+      ],
+      "part": "Throat and oesophagus",
+      "name": "Throat and oesophagus"
+    },
+    {
+      "text": "The muscles and joints of the jaw can become affected. The masseter muscle (the main chewing muscle) can become enlarged and stiff, and in severe cases the jaw joint itself can become stiff or fused, making it very hard to open the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypertrophic and stiff masseter muscle, nasal intonation of voice, sunken cheeks, multiple folds on cheeks when attempting wide opening of mouth, thinning of lips, difficulty in deglutition, loss of naso-labial fold, prominent antegonial notch, hoarseness of voice, severe hearing impairment, severe weight loss, hoarseness of voice, difficulty in deglutition, atrophy of facial musculature."
+        },
+        {
+          "src": "S3",
+          "quote": "In severe cases, radiographically, there is alteration in condylar form and fibrous ankylosis of the temporomandibular joints."
+        }
+      ],
+      "part": "Jaw and face",
+      "name": "Jaw and face"
+    },
+    {
+      "text": "The voice can become hoarse. In advanced cases, hearing can be impaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dysphonia and hearing impairment is also observed in advanced cases."
+        }
+      ],
+      "part": "Voice and hearing",
+      "name": "Voice and hearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A dentist or doctor can usually suspect OSMF by looking at the mouth. They will look for the pale, leathery look of the mouth lining. They will also measure how wide the person can open their mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of OSMF is based on clinical signs and symptoms that include burning sensation, pain, and ulceration (Table ). Progressive restriction in mouth opening, blanching of the mucosa, depapillation of the tongue, and loss of pigmentation are other classic features (Fig. )."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy, where a small piece of tissue is taken and looked at under a microscope, is necessary to assist with the diagnosis. This is especially important because OSMF can turn into cancer.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As OSF may transform to OSCC, solid biopsies are necessary to assist with clinical diagnoses and therapeutic planning."
+        }
+      ]
+    },
+    {
+      "text": "Early OSMF can be missed. The condition is also not well-recognised outside of South and South East Asia, so a doctor in another country might not think to look for it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although studied intensively over many decades, one might say centuries, especially in South Asia, OSMF is hardly recognized and is poorly understood across the globe."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite efforts to improve the management of OSMF, many come so late to diagnosis that cure is impossible, and interventions are of limited efficacy."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Stopping the habit of chewing areca nut, tobacco, and other irritants is a key part of management.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The stoppage of habit such as betel quid, areca nut and other local irritants, spicy and hot food, alcohol, and smoking through education and patient motivation."
+        }
+      ],
+      "name": "Cessation of areca nut and tobacco",
+      "use": "To stop the condition progressing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy, which involves exercises to stretch the jaw and keep the mouth opening as wide as possible, is a key part of management. Studies show it is effective at increasing mouth opening.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "We conclude OSF in the Nepali population progresses in a predictable pattern, and that physiotherapy is effective for increasing the oral opening."
+        },
+        {
+          "src": "S7",
+          "quote": "Muscle stretching exercises for the mouth are helpful in preventing further reduction in mouth opening."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To maintain or improve mouth opening",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Small studies have found curcumin can improve mouth opening and reduce burning sensation, with results similar to lycopene.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Statistically significant improvement in clinical findings was observed in both curcumin and lycopene treatment groups in comparison with placebo. However, the therapeutic efficacy of curcumin and lycopene was found to be almost equal in OSMF patients."
+        },
+        {
+          "src": "S9",
+          "quote": "Curcumin effectively ameliorates the burning sensation and improves mouth opening in OSF patients."
+        }
+      ],
+      "name": "Curcumin",
+      "use": "To reduce burning and improve mouth opening",
+      "watch": "Evidence comes from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Aloe vera gel can be applied directly to the mouth lining. Small preliminary studies suggest it is an effective treatment for OSMF, and it is considered a safe and inexpensive option.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "It proves to be a relatively safe, can be applied topically, easily available, economical, noninvasive, and efficacious in the treatment for OSMF."
+        },
+        {
+          "src": "S24",
+          "quote": "The study concludes that aloe vera can be an alternative, safe, and effective treatment regime in the management of oral submucous fibrosis."
+        }
+      ],
+      "name": "Aloe vera",
+      "use": "To treat OSMF",
+      "watch": "Evidence comes from small preliminary studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "For advanced OSMF where the mouth opening is severely restricted, surgery may be needed. This involves cutting the hard scar bands and rebuilding the tissue using flaps of skin or fat from elsewhere in the body, sometimes combined with cutting the jaw bone to allow more movement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In patients with severe trismus, surgical intervention is done which includes simple excision of fibrotic bands with reconstruction using buccal fat pad and split thickness graft along with temporalis myotomy and coronoidectomy."
+        },
+        {
+          "src": "S21",
+          "quote": "The procedure was effective in the management of patients with oral submucous fibrosis, the main disadvantage being the extraoral scars."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To release scar bands and improve mouth opening in advanced cases",
+      "watch": "The main disadvantage is scarring on the outside of the face.",
+      "standing": "In use"
+    },
+    {
+      "text": "A small, uncontrolled study found that injecting interferon-gamma into the affected tissue improved mouth opening.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In an open uncontrolled study intra-lesional IFN-gamma treatment showed improvement in the patients mouth opening from an inter-incisal distance before treatment of 21 +/- 7 mm, to 30 +/- 7 mm immediately after treatment and 30 +/- 8 mm 6-months later, giving a net gain of 8 +/- 4 mm (42%) (range 4-15 mm)."
+        }
+      ],
+      "name": "Interferon-gamma",
+      "use": "To improve mouth opening",
+      "watch": "Evidence comes from a small, uncontrolled study.",
+      "standing": "In use"
+    },
+    {
+      "text": "A small preliminary trial in China found that injecting allicin into the tissue improved mouth opening and burning sensation in people with stage II OSMF.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Allicin intralesional injections improved mouth opening, burning sensation, and oral health-related quality of life in these stage II OSF patients. Allicin appears to be a potential adjunctive therapeutic drug."
+        }
+      ],
+      "name": "Allicin",
+      "use": "To improve mouth opening and burning sensation in stage II OSMF",
+      "watch": "Evidence comes from a small preliminary trial.",
+      "standing": "In use"
+    },
+    {
+      "text": "Two clinical trials are currently being set up to see if injecting platelet-rich plasma (PRP), either on its own or alternating with a steroid, is better than a steroid alone.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "This interventional clinical trial evaluates the therapeutic effectiveness of alternating weekly intralesional Triamcinolone Acetonide (TA) and Platelet-Rich Plasma (PRP) injections compared to standard Triamcinolone therapy alone."
+        },
+        {
+          "src": "S30",
+          "quote": "This randomized controlled clinical trial will compare the effects of intralesional autologous platelet-rich plasma (PRP) and triamcinolone acetate in patients with OSF."
+        }
+      ],
+      "name": "Platelet-rich plasma (PRP)",
+      "use": "To potentially improve OSMF symptoms",
+      "watch": "Still being studied in clinical trials.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A clinical trial is currently recruiting to see if laser photobiomodulation can help improve mouth opening in people with moderate OSMF.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The goal of the study is to study the adjunctive effect of 940nm laser photobiomodulation therapy (PBMT) in precancerous condition like moderate Oral submucous Fibrosis in increasing the mouth opening."
+        }
+      ],
+      "name": "Laser photobiomodulation",
+      "use": "To potentially improve mouth opening in moderate OSMF",
+      "watch": "Still being studied in a clinical trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Injections of corticosteroids into the affected tissue have been shown to improve mouth opening and reduce the burning sensation in people with oral submucous fibrosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Intralesional injection of synthetic corticosteroids significantly improves mouth opening and alleviates the burning sensation in OSF."
+        },
+        {
+          "src": "S3",
+          "quote": "4 mg/ml/biweekly injections of betamethasone diluted in 1.0 ml of 2% xylocaine for 6 months given on buccal mucosa, bilaterally, using an insulin syringe, with a half dose on each side, was showed significant improvement of mouth opening and reduction in burning sensation in a stage II and stage III OSMF group ( p < 0.0001), in comparison to a control group which received no treatment over two years."
+        }
+      ],
+      "name": "Intralesional corticosteroids",
+      "use": "to improve mouth opening and reduce burning sensation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Oral submucous fibrosis is not considered a genetic disease that is passed from parent to child. However, some research suggests that certain genetic factors may make a person more susceptible to developing the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic predisposition HLA-A10, HLA-B7, HLA-DR3, haplotypes A10/DR3, B3/DR3 and A10/B8 are found in increased frequency in OSMF patients."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can significantly affect quality of life. Difficulty opening the mouth makes eating and speaking hard. The burning sensation, especially with spicy food, can make mealtimes painful. Weight loss can occur in advanced cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Quality of life (QoL) is severely affected, worsening with increasing stage of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "OSF patients experience a severe burning sensation in the mouth after ingesting spicy foods."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypertrophic and stiff masseter muscle, nasal intonation of voice, sunken cheeks, multiple folds on cheeks when attempting wide opening of mouth, thinning of lips, difficulty in deglutition, loss of naso-labial fold, prominent antegonial notch, hoarseness of voice, severe hearing impairment, severe weight loss, hoarseness of voice, difficulty in deglutition, atrophy of facial musculature."
+        }
+      ],
+      "title": "Daily life and eating"
+    },
+    {
+      "text": "Because OSMF is a potentially malignant disorder, people with the condition should be warned about the possible risk of cancer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "OSMF is classified as an oral potentially malignant disorder (OPMD). Patients with OSMF have been reported with higher risk of developing oral squamous cell carcinoma (OSCC), compared to other OPMD’s."
+        },
+        {
+          "src": "S7",
+          "quote": "All affected patients should be educated and warned about the possible malignant transformation."
+        }
+      ],
+      "title": "Long-term monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the cancer that arises from OSMF more or less aggressive than other oral cancers?",
+      "a": {
+        "text": "One study from China found that oral cancer starting from OSMF is more invasive and spreads and comes back more often than usual oral cancer.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "A retrospective study conducted in China reported that oral cancer originating from OSMF is clinically more invasive and exhibits higher metastasis and recurrence rates compared to \"conventional\" OSCC."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study from India found that oral cancer starting from OSMF is a different type. It is less aggressive than usual tobacco-related oral cancer.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In contrast, Chaturvedi et al. found that OC arising in a background of OSMF represented a clinico-pathologically distinct entity, less aggressive than the \"conventional\" tobacco-related OC’s seen in India."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What stage is my oral submucous fibrosis, and what does that mean for my day-to-day life?",
+        "How often will I need to come in for check-ups to monitor for cancer?",
+        "What are the signs I should watch for at home that would mean I need to contact you urgently?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Which treatment options do you recommend for my stage of the condition, and why?",
+        "What are the realistic goals of treatment, can it reverse the stiffness, or only slow it down?",
+        "What side effects should I expect from the injections or medications, and how long will the treatment course last?"
+      ]
+    },
+    {
+      "when": "For long-term planning",
+      "qs": [
+        "How can I best support my mouth opening at home between appointments?",
+        "What dietary changes can help with the burning sensation and prevent weight loss?",
+        "Who should I contact if I notice a new sore, lump, or change in the colour of my mouth that doesn't heal?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of OSMF is not fully known. Areca nut chewing is a major risk factor, but the precise mechanisms by which it causes the disease, and why some people develop it and others do not, are still being investigated.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "However, the precise aetiology of OSMF is still unknown, and no conclusive evidence has been found despite many extensive investigations on implicated factors."
+        },
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of oral submucous fibrosis is not well established, but it is believed to be a disease of multifactorial origin, including areca nut chewing, ingestion of chilies, genetic factors, immunologic processes and nutritional deficiencies."
+        }
+      ]
+    },
+    {
+      "text": "There are no effective treatments that can cure OSMF. There has been no significant improvement in the overall prognosis for decades.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Unfortunately, there are no effective treatments for OSF available for clinical use."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite this, there have been no significant improvements in prognosis for decades."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing to find biomarkers that could be helpful for early diagnosis of OSMF and its malignant transformation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Research studies focusing on various aspects of carcinogenesis in the background of fibrosis have advanced significantly in the recent past, allowing us to understand the mechanisms involved in malignant transformation of oral submucous fibrosis (OSF), the most prevalent potentially malignant oral disorder in South Asia."
+        },
+        {
+          "src": "S3",
+          "quote": "A wide array of studies was implemented recently to determine the possible mechanisms involved in malignant transformation, and many have focused their attention on molecular markers which could be helpful for early diagnosis and have possible, helpful therapeutic implications."
+        }
+      ]
+    }
+  ]
+}

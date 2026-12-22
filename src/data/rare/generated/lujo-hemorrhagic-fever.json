@@ -1,0 +1,552 @@
+{
+  "orpha": "319213",
+  "slug": "lujo-hemorrhagic-fever",
+  "name": "Lujo hemorrhagic fever",
+  "synonyms": [
+    "Zambian hemorrhagic fever"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:319213",
+      "url": "https://www.orpha.net/en/disease/detail/319213",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sewlall 2014: Clinical features and patient management of Lujo hemorrhagic fever",
+      "url": "https://doi.org/10.1371/journal.pntd.0003233",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sizikova 2017: [Lujo hemorrhagic fever]",
+      "url": "https://doi.org/10.18821/0507-4088-2017-62-4-149-153",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Simulundu 2016: Lujo viral hemorrhagic fever: considering diagnostic capacity and preparedness in the wake of recent Ebola and Zika virus outbreaks",
+      "url": "https://doi.org/10.1002/rmv.1903",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Lujo hemorrhagic fever is a rare viral disease that causes fever, headache, vomiting, diarrhea, body aches, and signs of bleeding. It is very rare, with fewer than one case per million people worldwide.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Lujo hemorrhagic fever (LHF) is a viral disease accompanied with fever, headache, vomiting, diarrhea, arthralgia, myalgia and numerous signs of hemorrhagic syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lujo hemorrhagic fever is caused by Lujo virus, a novel Old World arenavirus. It was first identified in 2008 in Southern Africa, during a nosocomial outbreak. The virus is the second pathogenic arenavirus recognized in Africa after Lassa virus. The clinical syndrome is remarkably similar to Lassa fever, but with a more abrupt onset and the presence of disseminated intravascular coagulopathy (DIC).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lujo virus is a novel Old World arenavirus identified in Southern Africa in 2008 as the cause of a viral hemorrhagic fever (VHF) characterized by nosocomial transmission with a high case fatality rate of 80% (4/5 cases)."
+        },
+        {
+          "src": "S2",
+          "quote": "Lujo virus is only the second pathogenic arenavirus, after Lassa virus, to be recognized in Africa and the first in over 40 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Based on the five cases of LHF recognized to date, the clinical disease associated with LHF is remarkably similar to Lassa fever ."
+        },
+        {
+          "src": "S2",
+          "quote": "Some distinctive features of LHF relative to typical Lassa fever were the abrupt disease onset (typically indolent in Lassa fever) and the presence of DIC, which is generally not considered to be part of the pathogenesis of Lassa fever, although the matter has not been extensively studied ."
+        }
+      ]
+    },
+    {
+      "text": "The 2008 outbreak involved five patients: one primary case from Zambia and four other cases. Illness typically began with abrupt fever, malaise, headache, and myalgias, followed by sore throat, chest pain, gastrointestinal symptoms, rash, and minor hemorrhage. Shock and multi-organ system failure often occurred in the second week.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2008 a nosocomial outbreak of five cases of viral hemorrhagic fever due to a novel arenavirus, Lujo virus, occurred in Johannesburg, South Africa."
+        },
+        {
+          "src": "S2",
+          "quote": "The primary patient was a tour operator who was evacuated from Lusaka, Zambia."
+        },
+        {
+          "src": "S2",
+          "quote": "Illness typically began with the abrupt onset of fever, malaise, headache, and myalgias followed successively by sore throat, chest pain, gastrointestinal symptoms, rash, minor hemorrhage, subconjunctival injection, and neck and facial swelling over the first week of illness."
+        },
+        {
+          "src": "S2",
+          "quote": "Shock and multi-organ system failure, often with evidence of disseminated intravascular coagulopathy, ensued in the second week, with death in four of the five cases."
+        }
+      ]
+    },
+    {
+      "text": "Laboratory findings typically include early leucopenia and lymphocytopenia, followed by leukocytosis, thrombocytopenia, and elevated liver enzymes (AST and ALT, with AST generally 2-3 times greater than ALT). Elevated D-dimer and prolonged partial thromboplastin time (PTT) consistent with DIC were noted in three patients. Microscopic hematuria was documented in three of five patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical findings included early leucopenia and lymphocytopenia followed later by leukocytosis, thrombocytopenia, and elevated LDH and transaminases, with AST generally 2–3 times greater than ALT."
+        },
+        {
+          "src": "S2",
+          "quote": "Elevated D-dimer levels and prolonged PTT consistent with disseminated intravascular coagulopathy (DIC) were noted in three patients."
+        },
+        {
+          "src": "S2",
+          "quote": "No red cell fragmentation was seen but microscopic hematuria was documented in 3/5 patients."
+        }
+      ]
+    },
+    {
+      "text": "The only surviving patient received rapid commencement of the antiviral drug ribavirin, along with HMG-CoA reductase inhibitors (statins), N-acetylcysteine, and recombinant factor VIIa. However, the patient's clinical status deteriorated despite receiving ribavirin at disease onset, and the illness was severe and prolonged. The role of these treatments in her survival is difficult to assess.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Distinctive treatment components of the one surviving patient included rapid commencement of the antiviral drug ribavirin and administration of HMG-CoA reductase inhibitors (statins), N-acetylcysteine, and recombinant factor VIIa."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite receiving ribavirin at disease onset, Patient 5's clinical status deteriorated and her illness was severe and prolonged."
+        },
+        {
+          "src": "S2",
+          "quote": "It is difficult to assess the contribution of the various therapies to the patient outcomes."
+        }
+      ]
+    },
+    {
+      "text": "The virus spreads when blood or body fluids from a sick person touch another person. This happened in four hospital cases, showing the danger to staff, especially if careful protective steps are missed. All cases need the full set of precautions used for viral bleeding fevers. Extra care is needed for air-borne spread during high-risk tasks, such as putting a tube into the windpipe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transmission of hemorrhagic fever viruses is through direct contact with blood and bodily fluids during the acute illness."
+        },
+        {
+          "src": "S2",
+          "quote": "The four nosocomial infections of Lujo virus illustrate the risk to healthcare workers."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the risk of secondary transmission, viral hemorrhagic fever precautions should be implemented for all cases of Lujo virus infection, with specialized precautions to protect against aerosols when performing enhanced-risk procedures such as endotracheal intubation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Number of known cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We describe the clinical features of five cases of Lujo hemorrhagic fever and summarize their clinical management, as well as providing additional epidemiologic detail regarding the 2008 outbreak."
+        }
+      ],
+      "value": "5"
+    },
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The incubation periods of the 3 secondary and 1 tertiary cases ranged from 9-13 days."
+        }
+      ],
+      "value": "9-13 days"
+    },
+    {
+      "text": "Rarity",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is infected with Lujo virus, likely from a rodent, the assumed source of infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The source of the patient's infection is unknown, but assumed to be a rodent, as with all other pathogenic arenaviruses."
+        }
+      ]
+    },
+    {
+      "text": "After an incubation period of 9-13 days, the illness begins abruptly with fever, malaise, headache, and body aches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The incubation periods of the 3 secondary and 1 tertiary cases ranged from 9-13 days."
+        },
+        {
+          "src": "S2",
+          "quote": "In all cases, the clinical illness began with the abrupt onset of common and nonspecific symptoms, including fever, malaise, headache, and myalgias, that would not particularly raise suspicion of VHF."
+        }
+      ]
+    },
+    {
+      "text": "Over the first week, symptoms progress to include sore throat, chest pain, gastrointestinal problems, and a rash. Minor bleeding was common in the later stages of disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sore throat (in one case accompanied by pharyngeal exudates), non-bloody diarrhea, and nausea and vomiting readily ensued, sometimes accompanied by retrosternal or epigastric pain."
+        },
+        {
+          "src": "S2",
+          "quote": "A blanching erythematous maculopapular rash on the torso extending to the limbs, but sparing the palms and soles, appeared toward the end of the first week of illness in 4/5 patients and seemed to coalesce before fading and disappearing in the sole survivor by ID-14."
+        },
+        {
+          "src": "S2",
+          "quote": "No episodes of major hemorrhage were noted, although minor hemorrhage was common in the later stages of disease, including the aforementioned sub-conjunctival hemorrhage, palatal ecchymoses, and bleeding at injection sites."
+        }
+      ]
+    },
+    {
+      "text": "In the second week, the illness can get worse. It may lead to shock and failure of several organs. Blood clotting problems are often seen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Shock and multi-organ system failure, often with evidence of disseminated intravascular coagulopathy, ensued in the second week, with death in four of the five cases."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The five known cases occurred in adults aged 33 to 47 years. Orphanet notes that the condition can affect all ages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The five patients' ages ranged from 33 to 47 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "Adults (33-47 years in known cases)",
+      "title": "Known cases in adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is often affected. Blood tests show high levels of liver enzymes, called AST and ALT. In some cases, the liver becomes very badly inflamed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical findings included early leucopenia and lymphocytopenia followed later by leukocytosis, thrombocytopenia, and elevated LDH and transaminases, with AST generally 2–3 times greater than ALT."
+        },
+        {
+          "src": "S1",
+          "quote": "Fulminant hepatitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The kidneys can be affected, with renal insufficiency, oliguria (low urine output), and microscopic hematuria (blood in urine).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oliguria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microscopic hematuria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The nervous system can be affected, with coma, seizures, and cerebral edema (swelling of the brain).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral edema: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The skin can show a rash, facial swelling, and minor bleeding such as subconjunctival hemorrhage (bleeding in the eye) and ecchymoses (bruising).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Facial edema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Subconjunctival hemorrhage: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ecchymosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin and eyes",
+      "name": "Skin and eyes"
+    },
+    {
+      "text": "The heart can be affected, with myocarditis (inflammation of the heart muscle) and bradycardia (slow heart rate).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myocarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bradycardia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis of arenavirus infection was not made until late in the outbreak.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although epidemiological links were made between many of the patients as the outbreak progressed, the diagnosis of arenavirus infection was not made until October 13 (ID-3 of Patient 5's illness)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Lujo hemorrhagic fever can be mistaken for Lassa fever, as the clinical syndrome is remarkably similar. However, Lassa fever typically has a more indolent (slower) onset, and disseminated intravascular coagulopathy is generally not considered part of Lassa fever pathogenesis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Based on the five cases of LHF recognized to date, the clinical disease associated with LHF is remarkably similar to Lassa fever ."
+        },
+        {
+          "src": "S2",
+          "quote": "Some distinctive features of LHF relative to typical Lassa fever were the abrupt disease onset (typically indolent in Lassa fever) and the presence of DIC, which is generally not considered to be part of the pathogenesis of Lassa fever, although the matter has not been extensively studied ."
+        }
+      ],
+      "name": "Lassa fever"
+    },
+    {
+      "text": "In the outbreak, patients were initially misdiagnosed with other conditions, including tick bite fever, thrombotic thrombocytopenic purpura, tuberculosis, and tuberculous meningitis, before the correct diagnosis was made.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient received a tentative diagnosis of tick bite fever ( Rickettsia africae ) and was started on intravenous (IV) cefepime, clarithromycin, and linezolid, along with lactated Ringers solution and dobutamine."
+        },
+        {
+          "src": "S2",
+          "quote": "A presumptive diagnosis of thrombotic thrombocytopenic purpura was made and plasmapheresis initiated on ID-8."
+        },
+        {
+          "src": "S2",
+          "quote": "On the basis of fevers, sweating and an abnormal chest radiograph, outpatient therapy for tuberculosis was started."
+        },
+        {
+          "src": "S2",
+          "quote": "Lumbar puncture and cerebrospinal fluid analysis showed five neutrophils and no lymphocytes, markedly elevated protein (>5 g/dl) and elevated glucose (7 mmol/L), which were considered consistent with a diagnosis of tuberculous meningitis."
+        }
+      ],
+      "name": "Other conditions (tick bite fever, thrombotic thrombocytopenic purpura, tuberculosis)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ribavirin is an antiviral drug used to treat arenavirus infections. In the outbreak, the surviving patient received rapid commencement of ribavirin, although her clinical status still deteriorated. The role of ribavirin in her survival is difficult to assess.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Distinctive treatment components of the one surviving patient included rapid commencement of the antiviral drug ribavirin and administration of HMG-CoA reductase inhibitors (statins), N-acetylcysteine, and recombinant factor VIIa."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite receiving ribavirin at disease onset, Patient 5's clinical status deteriorated and her illness was severe and prolonged."
+        },
+        {
+          "src": "S2",
+          "quote": "It is difficult to assess the contribution of the various therapies to the patient outcomes."
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "Antiviral treatment",
+      "watch": "Efficacy in Lujo hemorrhagic fever is not proven; the surviving patient's condition still deteriorated.",
+      "standing": "In use"
+    },
+    {
+      "text": "N-acetylcysteine is a medicine that protects cells from damage. It was given to the surviving patient. In people with sepsis, it lowered two inflammatory markers, nuclear factor-κB and interleukin-8. This suggests it may calm the body's inflammatory response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Distinctive treatment components of the one surviving patient included rapid commencement of the antiviral drug ribavirin and administration of HMG-CoA reductase inhibitors (statins), N-acetylcysteine, and recombinant factor VIIa."
+        },
+        {
+          "src": "S2",
+          "quote": "N-acetylcysteine is an antioxidant and free radical scavenger that resulted in decreased nuclear factor-κB and interleukin-8 in patients with sepsis, suggesting a blunting of the inflammatory response ."
+        }
+      ],
+      "name": "N-acetylcysteine",
+      "use": "Antioxidant and anti-inflammatory treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Recombinant factor VIIa is a medicine that helps blood clot. The only person who survived was given this treatment. It is thought to work where tissue is injured and blood vessel walls are torn. It attaches to a protein called tissue factor to help make thrombin and stimulate platelets.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Distinctive treatment components of the one surviving patient included rapid commencement of the antiviral drug ribavirin and administration of HMG-CoA reductase inhibitors (statins), N-acetylcysteine, and recombinant factor VIIa."
+        },
+        {
+          "src": "S2",
+          "quote": "Recombinant factor VIIa is a prohaemostatic agent thought to act at the local site of tissue injury and vascular wall disruption by binding to exposed tissue factor to promote generation of thrombin and platelet activation."
+        }
+      ],
+      "name": "Recombinant factor VIIa",
+      "use": "Prohaemostatic treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive therapy is the mainstay of treatment for Lujo hemorrhagic fever. This includes IV fluids, broad spectrum antibiotics, transfusion of blood products, hemodialysis, mechanical ventilation, and plasmapheresis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive therapy is the mainstay ."
+        },
+        {
+          "src": "S2",
+          "quote": "Management of the non-survivors included IV fluids (4/4); broad spectrum antibiotics (4/4); transfusion of packed red blood cells, platelets, and fresh frozen plasma (2/4); hemodialysis (2/4); mechanical ventilation (2/4); plasmapheresis (1/4); and oral ribavirin (1/4, but the patient received only three doses before death)."
+        }
+      ],
+      "name": "Supportive therapy",
+      "use": "Mainstay of treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "We do not know where the first patient caught the infection. It is thought to be a rodent, like other harmful arenaviruses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The source of the patient's infection is unknown, but assumed to be a rodent, as with all other pathogenic arenaviruses."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The surviving patient took a long time to recover. Nerve and mood problems were common during recovery. These included anxiety, mood changes, and confusion. Doctors thought these were consistent with post-traumatic stress disorder. Nerve and muscle problems in the hands and feet, tremors, and weakness lasted at least 6 months after leaving hospital. All the hair on the head fell out, but it grew back slowly over four months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Convalescence was protracted for the survivor."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurologic features were prominent during the patient's recovery. Anxiety, mood fluctuation, and confusion were considered consistent with post-traumatic stress disorder for which she was treated with antidepressants and anxiolytics, which were slowly weaned after one year."
+        },
+        {
+          "src": "S2",
+          "quote": "Distal critical illness peripheral neuropathy and myopathy, tremors, and weakness persisted for at least 6 months after hospital discharge."
+        },
+        {
+          "src": "S2",
+          "quote": "Complete non-scarring alopecia developed from ID-83 and resolved slowly over a four month period."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm or rule out Lujo hemorrhagic fever?",
+        "How quickly can a diagnosis be made, and what are the implications of a delay?",
+        "What other conditions could explain these symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatments are available, and what is known about their effectiveness?",
+        "What are the risks and benefits of each treatment?",
+        "How will my condition be monitored during treatment?"
+      ]
+    },
+    {
+      "when": "Prevention and family",
+      "qs": [
+        "What precautions should my family and I take to prevent transmission?",
+        "Are there any long-term effects I should be aware of?",
+        "What support is available for recovery and mental health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know where the first patient caught the infection, though a rodent is suspected. No blood tests have been done on people who had contact with the case or on people in the area of Zambia where the first case came from. This would show if mild or silent infection with Lujo virus happens.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The source of the patient's infection is unknown, but assumed to be a rodent, as with all other pathogenic arenaviruses."
+        },
+        {
+          "src": "S2",
+          "quote": "No antibody survey of case contacts or community members in the region of origin of the index case in Zambia has been conducted to determine if mild or asymptomatic infection with Lujo virus occurs."
+        }
+      ]
+    },
+    {
+      "text": "It is hard to say how much each treatment helped the patients. There have been very few controlled studies on treating viral bleeding fevers. Most advice comes from the informal agreement of experienced doctors and researchers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is difficult to assess the contribution of the various therapies to the patient outcomes."
+        },
+        {
+          "src": "S2",
+          "quote": "There have been very few controlled studies on the management of VHF. Most recommendations represent the informal consensus of experienced clinicians and investigators."
+        }
+      ]
+    }
+  ]
+}

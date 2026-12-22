@@ -1,0 +1,572 @@
+{
+  "orpha": "352745",
+  "slug": "oculocutaneous-albinism-type-7",
+  "name": "Oculocutaneous albinism type 7",
+  "synonyms": [
+    "OCA7"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:352745",
+      "url": "https://www.orpha.net/en/disease/detail/352745",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Marshood 2022: Management of complicated proliferative diabetic retinopathy in a patient with oculocutaneous albinism",
+      "url": "https://doi.org/10.1016/j.ajoc.2022.101681",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kromberg 2023: Determining a Worldwide Prevalence of Oculocutaneous Albinism: A Systematic Review",
+      "url": "https://doi.org/10.1167/iovs.64.10.14",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Neveu 2022: Ophthalmological Manifestations of Oculocutaneous and Ocular Albinism: Current Perspectives",
+      "url": "https://doi.org/10.2147/opth.s329282",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ma 2023: Oculocutaneous albinism: epidemiology, genetics, skin manifestation, and psychosocial issues",
+      "url": "https://doi.org/10.1007/s00403-022-02335-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Teramae 2019: The Molecular Basis of Chemical Chaperone Therapy for Oculocutaneous Albinism Type 1A",
+      "url": "https://doi.org/10.1016/j.jid.2018.10.033",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kubasch 2017: [Oculocutaneous and ocular albinism]",
+      "url": "https://doi.org/10.1007/s00105-017-4061-x",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ruiz-Sanchez 2020: Amelanotic melanoma in a patient with oculocutaneous albinism",
+      "url": "https://doi.org/10.5070/d3265048785",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Maia 2015: Quality of life in patients with oculocutaneous albinism",
+      "url": "https://doi.org/10.1590/abd1806-4841.20153498",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Schidlowski 2020: Non-syndromic Oculocutaneous Albinism: Novel Genetic Variants and Clinical Follow Up of a Brazilian Pediatric Cohort",
+      "url": "https://doi.org/10.3389/fgene.2020.00397",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Oculocutaneous albinism type 7 is an inherited condition that reduces or removes melanin, the pigment in the skin, hair, and eyes. It causes light-coloured skin and hair, and eye changes that can lower vision and make bright light uncomfortable. It is caused by changes in the LRMDA gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Oculocutaneous albinism type 7. ORPHA:352745. Also called: OCA7.\nGenes: LRMDA.\nAge of onset: Neonatal.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S8",
+        "quote": "OCA7 (OMIM #615179), reported in a Faroese cohort and associated with LRMDA or c10orf11"
+      },
+      {
+        "src": "S2",
+        "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oculocutaneous albinism type 7 (OCA7) is an autosomal recessive condition caused by variants in the LRMDA gene. It is one of several types of oculocutaneous albinism, a group of disorders where the body makes too little or no melanin. The condition affects the skin, hair, and eyes, and is present from birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oculocutaneous albinism type 7. ORPHA:352745. Also called: OCA7.\nGenes: LRMDA.\nAge of onset: Neonatal.\nInheritance: Autosomal recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "OCA7 (OMIM #615179), reported in a Faroese cohort and associated with LRMDA or c10orf11"
+        },
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        }
+      ]
+    },
+    {
+      "text": "The eye features of OCA7 are similar to other types of oculocutaneous albinism. These include reduced vision, sensitivity to light, refractive errors, nystagmus (involuntary eye movements), light-coloured irises, a light-coloured back of the eye, and underdevelopment of the fovea (the centre of the retina).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ophthalmic features are similar among the different disease variants and include decreased vision, photophobia, refractive errors, nystagmus, iris transillumination, hypopigmented fundi, and foveal hypoplasia."
+        },
+        {
+          "src": "S8",
+          "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies."
+        }
+      ]
+    },
+    {
+      "text": "Because there is little or no melanin to protect the skin, people with OCA7 are at higher risk of sun damage and skin cancer. The most common skin cancers are squamous cell carcinoma and basal cell carcinoma, mostly on the head and neck. Melanoma is less common but can be very hard to diagnose because it may not have pigment. Regular skin checks are important.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Squamous and basal cell carcinomas occur, mostly on the head and neck areas, and are the cause of mortality in some individuals with OCA."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas. Melanoma can be one of the most challenging cancers to diagnose in patients with albinism."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made by a combination of clinical examination and genetic testing. Because the eye and skin features can vary and may be mild, genetic testing is often needed to confirm the type. Visual electrophysiology tests, such as visual evoked potentials, can help detect a specific pattern of nerve fibre crossing in the brain that is characteristic of albinism, especially when the physical signs are not clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm,,, typically revealed using visual electrophysiology (see below) and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children."
+        },
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for OCA7. Management focuses on protecting the skin from the sun, regular eye and skin check-ups, and supporting vision. In cases where other eye conditions develop, such as retinal problems, treatment can be more challenging because the lack of pigment makes it harder to see the back of the eye and to use standard medical and surgical treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "No effective treatment for OCA is available at present."
+        },
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations. The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the difficulty of using standard medical and surgical treatment strategies when caring for patients with oculocutaneous albinism and complicated proliferative diabetic retinopathy. If medical treatments fail in these patients, surgical approaches should be planned with extreme care due to the risks and challenges posed by hypopigmented fundi."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LRMDA."
+        }
+      ],
+      "value": "LRMDA"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a changed LRMDA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The changed gene means the body makes too little or no melanin, the pigment that gives colour to the skin, hair, and eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        }
+      ]
+    },
+    {
+      "text": "The lack of melanin in the eyes affects how the retina and the connections between the eyes and the brain develop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In the eye cup, this results in a cascade of ocular abnormalities and intracranial visual pathway misrouting, common to both oculocutaneous albinism (OCA) and ocular albinism (OA)."
+        }
+      ]
+    },
+    {
+      "text": "The main signs include reduced vision, sensitivity to light, and involuntary eye movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ophthalmic features are similar among the different disease variants and include decreased vision, photophobia, refractive errors, nystagmus, iris transillumination, hypopigmented fundi, and foveal hypoplasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby with OCA7 will have very light skin, hair, and eyes. The condition is present from the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S8",
+          "quote": "Hypopigmentation of the skin, hair and eyes are common features from birth that may lessen during adolescence."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "In infancy, eye signs such as nystagmus (involuntary eye movements) usually appear within the first few weeks of life. The eyes may move with a large amplitude, which can get smaller as the child grows.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Nystagmus in albinism is conjugate pendular or jerk type and develops within the first few weeks of life. Presentation in infancy is usually with large amplitude nystagmus that diminishes with age."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infant"
+    },
+    {
+      "text": "Vision problems are present. The skin is also more vulnerable to sun damage, so protection is important.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
+        },
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Child"
+    },
+    {
+      "text": "Regular skin checks are recommended. Eye conditions that may develop later in life, such as those related to diabetes, can be harder to treat.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the difficulty of using standard medical and surgical treatment strategies when caring for patients with oculocutaneous albinism and complicated proliferative diabetic retinopathy."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin and hair are light-coloured due to reduced or absent melanin. The skin is more sensitive to the sun and at higher risk of sun damage and skin cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "The eyes are affected in several ways. The irises (the coloured part of the eye) are light and may be see-through. The back of the eye is light-coloured. The fovea, the part of the retina that gives sharp central vision, may not develop fully. The main signs include reduced vision, sensitivity to light, and involuntary eye movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ophthalmic features are similar among the different disease variants and include decreased vision, photophobia, refractive errors, nystagmus, iris transillumination, hypopigmented fundi, and foveal hypoplasia."
+        },
+        {
+          "src": "S8",
+          "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting, but clinical signs vary and there is phenotypic overlap with other pathologies."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular skin checks by a dermatologist are recommended to look for signs of skin cancer.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Dermatology examination",
+      "who": "People with OCA",
+      "start": "",
+      "repeat": "At least once a year"
+    },
+    {
+      "text": "Eye check-ups are needed for timely diagnostics and care by ophthalmology specialists.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology examination",
+      "who": "People with OCA",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A clinical diagnosis alone may not be enough because the features can be mild or vary between people, and subtypes are not always clinically distinguishable.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "On clinical examination, the typical characteristics can be absent or equivocal and it may be difficult to detect foveal hypoplasia or iris transillumination, particularly in patients with nystagmus or in young children."
+        },
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is an important tool to confirm the diagnosis and identify the specific type. This involves looking for changes in the LRMDA gene.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: LRMDA."
+        }
+      ]
+    },
+    {
+      "text": "Visual electrophysiology can help detect a specific pattern of nerve fibre crossing that is characteristic of albinism. This is especially useful when the physical signs are not clear or when examining a young child is difficult.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm,,, typically revealed using visual electrophysiology (see below) and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children."
+        },
+        {
+          "src": "S8",
+          "quote": "Visual electrophysiology can play an important role in the detection of visual pathway misrouting, helping to determine the diagnosis, particularly if the phenotype is mild or “sub-clinical”."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The main way to tell albinism apart from other conditions is the pattern of nerve fibre crossing in the brain, which can be detected with visual electrophysiology. In albinism, the test shows a specific 'crossed' pattern.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm,,, typically revealed using visual electrophysiology (see below) and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children."
+        },
+        {
+          "src": "S8",
+          "quote": "In albinism monocular VEPs show bilateral contralateral predominance ( and ). The dominant response is elicited in the cortical hemisphere opposite to the eye being stimulated and when the other eye is stimulated, the dominant response is elicited in the other hemisphere (a “crossed” asymmetry)."
+        }
+      ],
+      "name": "Visual electrophysiology"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no medicine that cures OCA or restores normal pigment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "No effective treatment for OCA is available at present."
+        }
+      ],
+      "name": "No specific treatment",
+      "use": "Management of OCA",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Protecting the skin from the sun is a treatment priority. This helps prevent sun damage and lowers the risk of skin cancer.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        },
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        }
+      ],
+      "name": "Sun protection",
+      "use": "To prevent sun damage and skin cancer",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular check-ups with a skin specialist (dermatologist) are recommended to look for any changes in the skin that could be a sign of cancer. Because melanoma in people with albinism is often not pigmented, it can be very hard to see, so a high level of suspicion is needed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        },
+        {
+          "src": "S14",
+          "quote": "Melanoma in oculocutaneous albinism patients are often amelanotic, which makes their clinical diagnosis very difficult."
+        }
+      ],
+      "name": "Regular skin checks",
+      "use": "To detect skin cancer early",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye check-ups with an ophthalmologist are needed for timely diagnostics and care. The light-coloured back of the eye can make surgical approaches more difficult if they are ever needed.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        },
+        {
+          "src": "S2",
+          "quote": "If medical treatments fail in these patients, surgical approaches should be planned with extreme care due to the risks and challenges posed by hypopigmented fundi."
+        }
+      ],
+      "name": "Eye check-ups",
+      "use": "To monitor vision and eye health",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is autosomal recessive. Molecular analysis facilitates genetic counseling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        }
+      ],
+      "q": "Can my siblings or other relatives be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Living with OCA7 means being careful about sun exposure every day, as consistent protection from UV light is a treatment priority.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        }
+      ],
+      "title": "Daily life and sun protection"
+    },
+    {
+      "text": "Vision problems include reduced visual acuity and color vision impairment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Symptoms include reduced visual acuity (range 20/60 to 20/400) and color vision impairment."
+        }
+      ],
+      "title": "School and vision support"
+    },
+    {
+      "text": "The condition can have an impact on a person's emotional well-being and social life. Some people may face stigma.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of oculocutaneous albinos."
+        },
+        {
+          "src": "S9",
+          "quote": "For many African albino individuals, there are significant challenges in seeking treatment for skin cancer and preventing sun damage due to psychosocial factors and poor education."
+        }
+      ],
+      "title": "Emotional and social well-being"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of albinism does my child have, and how do we know for sure?",
+        "What does this mean for my child's vision in the long term?",
+        "What kind of sun protection do we need to use, and how often should we reapply it?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "How often should we see a dermatologist for skin checks?",
+        "What signs of a skin problem should we watch for at home?",
+        "How often should we have eye tests, and what should we expect at those appointments?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my partner and I be tested to see if we are carriers?",
+        "What are the chances of having another child with this condition?",
+        "Is there a support group or other families we could talk to?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The developmental process linking melanin synthesis with the formation of the naso-temporal division is not fully understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The developmental process linking melanin synthesis with formation of the naso-temporal division is not fully understood and misrouting of the visual pathways can occur in the presence of normal pigmentation."
+        }
+      ]
+    }
+  ]
+}

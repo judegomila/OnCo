@@ -1,0 +1,436 @@
+{
+  "orpha": "3347",
+  "slug": "mounier-kuhn-syndrome",
+  "name": "Mounier-Kühn syndrome",
+  "synonyms": [
+    "Congenital tracheobronchomegaly",
+    "Idiopathic tracheobronchomegaly",
+    "Tracheobronchomegaly"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Dutau 2011: Endoscopic successful management of tracheobronchomalacia with laser: apropos of a Mounier-Kuhn syndrome",
+      "url": "https://doi.org/10.1016/j.ejcts.2011.01.074",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Min 2011: Anesthetic management of a patient with Mounier-Kuhn syndrome undergoing off-pump coronary artery bypass graft surgery -A case report-",
+      "url": "https://doi.org/10.4097/kjae.2011.61.1.83",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cheon 2024: Airway management of a patient with Mounier-Kuhn syndrome during general anesthesia - A case report",
+      "url": "https://doi.org/10.17085/apm.23172",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "No 2019: Airway management of a patient incidentally diagnosed with Mounier-Kuhn syndrome during general anesthesia",
+      "url": "https://doi.org/10.17245/jdapm.2019.19.5.301",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Maule 2026: Mounier-Kuhn Syndrome Flare With Pleuritic Chest Pain: A Discussion of Complications and Management",
+      "url": "https://doi.org/10.1155/crpu/7654438",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Krustins 2016: Mounier-Kuhn syndrome: a systematic analysis of 128 cases published within last 25 years",
+      "url": "https://doi.org/10.1111/crj.12192",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sharma 2025: State-of-the-art narrative review: Mounier-Kuhn syndrome and tracheobronchomegaly",
+      "url": "https://doi.org/10.1016/j.rmed.2024.107914",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Wang 2025: Mounier-Kuhn syndrome: a tripartite analysis bridging clinical epidemiology, imaging evolution, and global research landscapes",
+      "url": "https://doi.org/10.1186/s13023-025-03745-w",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yuan 2025: A case of tracheobronchomegaly misdiagnosed as COPD: case report and literature review",
+      "url": "https://doi.org/10.1186/s12890-025-03866-9",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mounier-Kühn syndrome is a rare condition where the windpipe and main airways become abnormally wide and floppy. This weakens the cough and traps mucus, leading to repeated chest infections.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Mounier-Kuhn syndrome (MKS) or tracheobronchomegaly is an uncommon disease of the central airways. It is characterized by pathological dilatation of the trachea and main bronchi and inevitably leads to recurrent respiratory infections, bronchiectasis, hospitalizations, and results in considerable morbidity and mortality."
+      },
+      {
+        "src": "S3",
+        "quote": "Grossly enlarged but weakened airways and inefficient coughing block mucociliary clearance leading to mucous retention with subsequent recurrent pneumonia, bronchiectasis, and fibrosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mounier-Kühn syndrome is a rare disorder of the central airways, defined by the abnormal widening of the trachea and main bronchi. The underlying cause is a loss of elastic fibers and thinning of the smooth muscle in the airway walls, which makes the tubes flaccid and prone to collapse during breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mounier-Kuhn-syndrome patients have markedly dilated trachea and main bronchi due to an atrophy or absence of elastic fibers and thinning of smooth muscle layers in the tracheobronchial tree."
+        },
+        {
+          "src": "S4",
+          "quote": "MKS, or congenital tracheobronchomegaly, is characterized by dilation of the trachea and main and/or proximal bronchi, with thinning of the muscular mucosa, atrophy of the longitudinal muscles, and elastic fibers being universal hallmarks of MKS."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to atrophy or absence of elastic fibers and thinning of smooth muscle layers in the trachea and main bronchi, airways in these patients are flaccid and susceptible to marked dilatation during inspiration and airway collapse or obstruction upon expiration."
+        }
+      ]
+    },
+    {
+      "text": "Management is currently non-specific and focuses on supportive care, including chest physiotherapy and antibiotics for infections. Because the airways are fragile and dilated, general anesthesia poses a significant risk of air leaks and respiratory failure, requiring specialized airway management plans such as using larger endotracheal tubes or subglottic cuff placement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapeutic management is non-specific and limited to chest physiotherapy and antibiotics during infectious exacerbations."
+        },
+        {
+          "src": "S5",
+          "quote": "A standard-sized tracheal tube may allow peri-tubal air leakage in the dilated trachea, which can lead to inappropriate tidal volumes and/or pulmonary aspiration."
+        },
+        {
+          "src": "S4",
+          "quote": "We planned to use an endotracheal tube larger than usual and place the cuff just below the vocal cords to prevent air leakage."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Male predominance",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "An 8:1 male predominance was found in 89 identified reports (128 cases)."
+        }
+      ],
+      "value": "8:1"
+    },
+    {
+      "text": "Average tracheal diameter",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mean age was 53.9 years, and average tracheal diameter was 36.1 mm."
+        }
+      ],
+      "value": "36.1 mm"
+    },
+    {
+      "text": "Diagnostic delay",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Systematic analysis of 147 publications encompassing 169 radiologically confirmed cases revealed significant male predominance (male-to-female ratio: 5.5:1), a mean tracheal diameter of 34.3 ± 6.1 mm, a median diagnostic delay of 3.0 years (IQR: 0.25-20.0 years), and high comorbidity prevalence including bronchiectasis (71.6%) and tracheal diverticulosis (67.5%)."
+        }
+      ],
+      "value": "3.0 years"
+    },
+    {
+      "text": "Common comorbidity",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Systematic analysis of 147 publications encompassing 169 radiologically confirmed cases revealed significant male predominance (male-to-female ratio: 5.5:1), a mean tracheal diameter of 34.3 ± 6.1 mm, a median diagnostic delay of 3.0 years (IQR: 0.25-20.0 years), and high comorbidity prevalence including bronchiectasis (71.6%) and tracheal diverticulosis (67.5%)."
+        }
+      ],
+      "value": "71.6%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe respiratory failure can occur as the lungs become progressively damaged, alongside excessive sputum production and occasional hemoptysis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Excessive sputum production with occasional hemoptysis occurs and patients may develop dyspnea and respiratory failure as the lungs become progressively damaged."
+        }
+      ],
+      "sign": "Severe shortness of breath or respiratory failure"
+    },
+    {
+      "text": "General anesthesia can be fatal if the airway is not managed correctly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, although patients with Mounier-Kuhn syndrome could have only few non-specific preoperatively symptoms, general anesthesia could be fatal without appropriate management."
+        }
+      ],
+      "sign": "Surgery or anesthesia without a specialized airway plan"
+    }
+  ],
+  "how": [
+    {
+      "text": "The elastic fibers and smooth muscle in the airway walls are missing or thin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mounier-Kuhn-syndrome patients have markedly dilated trachea and main bronchi due to an atrophy or absence of elastic fibers and thinning of smooth muscle layers in the tracheobronchial tree."
+        }
+      ]
+    },
+    {
+      "text": "The windpipe and main bronchi become abnormally wide and floppy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to atrophy or absence of elastic fibers and thinning of smooth muscle layers in the trachea and main bronchi, airways in these patients are flaccid and susceptible to marked dilatation during inspiration and airway collapse or obstruction upon expiration."
+        }
+      ]
+    },
+    {
+      "text": "The weakened airways and weak cough prevent mucus from being cleared.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Grossly enlarged but weakened airways and inefficient coughing block mucociliary clearance leading to mucous retention with subsequent recurrent pneumonia, bronchiectasis, and fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "Trapped mucus leads to repeated chest infections and lung damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Grossly enlarged but weakened airways and inefficient coughing block mucociliary clearance leading to mucous retention with subsequent recurrent pneumonia, bronchiectasis, and fibrosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cases have been reported in patients as young as 18 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This syndrome is slightly more common in males usually in their 30s or 40s although some cases have been reported in patients 18 months to 81 years old."
+        }
+      ],
+      "age": "18 months",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The syndrome is most commonly diagnosed in men in their 30s or 40s.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This syndrome is slightly more common in males usually in their 30s or 40s although some cases have been reported in patients 18 months to 81 years old."
+        }
+      ],
+      "age": "30s-40s",
+      "title": "Middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The trachea and main bronchi are abnormally dilated and flaccid, and the condition is sometimes associated with small pouches (diverticula) in the walls.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mounier-Kuhn syndrome is a rare disorder characterized by marked dilatation of the trachea and main bronchi, and is sometimes associated with tracheal diverticulosis or bronchiectasis."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to atrophy or absence of elastic fibers and thinning of smooth muscle layers in the trachea and main bronchi, airways in these patients are flaccid and susceptible to marked dilatation during inspiration and airway collapse or obstruction upon expiration."
+        }
+      ],
+      "part": "Airways",
+      "name": "Tracheobronchomegaly"
+    },
+    {
+      "text": "Mucus retention can lead to recurrent pneumonia, permanent widening of the smaller airways (bronchiectasis), and scarring (fibrosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Grossly enlarged but weakened airways and inefficient coughing block mucociliary clearance leading to mucous retention with subsequent recurrent pneumonia, bronchiectasis, and fibrosis."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Bronchiectasis and fibrosis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on measuring the diameter of the trachea and main bronchi using chest X-rays or CT scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of MKS is based on measuring the diameters of the trachea and main bronchi. These measurements can be done via chest X-ray, but chest computed tomographic scans offer more precise measurements."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often missed on standard chest X-rays or misdiagnosed as chronic obstructive pulmonary disease (COPD).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MKS often goes undiagnosed preoperatively due to patients’ lack of symptoms or clinician oversight, leading to unanticipated risks and difficulties in airway management for anesthesiologists."
+        },
+        {
+          "src": "S4",
+          "quote": "MKS can be easily missed on chest X-rays, making diagnosis difficult."
+        },
+        {
+          "src": "S12",
+          "quote": "She had been misdiagnosed with chronic obstructive pulmonary disease (COPD) at a local hospital for an extended period and was subsequently referred to our institution for fiberoptic bronchoscopy, which confirmed the diagnosis of MKS."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Chest physiotherapy is used as part of non-specific management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapeutic management is non-specific and limited to chest physiotherapy and antibiotics during infectious exacerbations."
+        }
+      ],
+      "name": "Chest physiotherapy",
+      "use": "Non-specific management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics are used to treat infectious exacerbations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapeutic management is non-specific and limited to chest physiotherapy and antibiotics during infectious exacerbations."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "Infectious exacerbations",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Airway stenting and tracheobronchoplasty are interventional options that offer promising outcomes for selected patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Advances in interventional pulmonology, including airway stenting and tracheobronchoplasty, offer promising outcomes in selected patients."
+        }
+      ],
+      "name": "Airway stenting and tracheobronchoplasty",
+      "use": "Interventional pulmonology",
+      "watch": "Selected patients",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "A familial form of the syndrome has been reported, with a possible recessive inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autopsy studies have suggested a congenital defect or atrophy of the elastic and smooth muscle tissues of the trachea and main bronchi, and a familial form has been reported with a possible recessive inheritance."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Patients may experience a range of symptoms from being asymptomatic to severe respiratory failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical manifestations vary widely, ranging from asymptomatic to recurrent respiratory tract infections, wheezing, dyspnea, bronchiectasis, pneumothorax, emphysema, pulmonary fibrosis, and even severe respiratory failure."
+        }
+      ],
+      "title": "Symptom variability"
+    },
+    {
+      "text": "General anesthesia requires a specialized plan.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Anesthesiologists must conduct a comprehensive evaluation of patients with MKS, including a review of chest radiographs, and establish a meticulous anesthesia plan prior to surgery."
+        }
+      ],
+      "title": "Surgery and anesthesia"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the male-to-female ratio?",
+      "a": {
+        "text": "A systematic review of 128 cases found an 8:1 male predominance.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "An 8:1 male predominance was found in 89 identified reports (128 cases)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A more recent analysis of 169 cases found a male-to-female ratio of 5.5:1.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Systematic analysis of 147 publications encompassing 169 radiologically confirmed cases revealed significant male predominance (male-to-female ratio: 5.5:1), a mean tracheal diameter of 34.3 ± 6.1 mm, a median diagnostic delay of 3.0 years (IQR: 0.25-20.0 years), and high comorbidity prevalence including bronchiectasis (71.6%) and tracheal diverticulosis (67.5%)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be caused by Mounier-Kühn syndrome rather than COPD?",
+        "What specific measurements on my CT scan confirm the diagnosis?",
+        "How often should I have my airway size monitored?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best way to help me clear mucus from my airways?",
+        "Are there any new treatments or clinical trials I should consider?",
+        "How should I prepare for surgery if I need general anesthesia?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Is there a genetic test for this condition?",
+        "Should my family members be screened for airway issues?",
+        "What are the chances of my children inheriting this?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the syndrome is uncertain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology of this syndrome is uncertain."
+        }
+      ]
+    },
+    {
+      "text": "We do not have enough proof about how this condition affects people. There is also little information about treatments. This leaves a big gap in what we know.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Despite numerous case reports, there is a shortage of evidence on clinical outcomes and limited data on interventions, thus presenting a significant gap in the literature."
+        }
+      ]
+    }
+  ]
+}

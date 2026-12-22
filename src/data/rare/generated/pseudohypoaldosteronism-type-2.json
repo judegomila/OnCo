@@ -1,0 +1,410 @@
+{
+  "orpha": "757",
+  "slug": "pseudohypoaldosteronism-type-2",
+  "name": "Pseudohypoaldosteronism type 2",
+  "synonyms": [
+    "Chloride shunt syndrome",
+    "Familial hyperkalemic hypertension",
+    "Gordon hyperkalemia-hypertension syndrome",
+    "Hyperkalemia-hypertension syndrome, Gordon type",
+    "Hypertensive hyperkalemia",
+    "Mineralocorticoid resistant hyperkalemia",
+    "PHA2",
+    "PHAII",
+    "Spitzer-Weinstein syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:757",
+      "url": "https://www.orpha.net/en/disease/detail/757",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ferdaus 2018: Mechanisms and controversies in mutant Cul3-mediated familial hyperkalemic hypertension",
+      "url": "https://doi.org/10.1152/ajprenal.00593.2017",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Maeoka 2023: Cullin 3 and Blood Pressure Regulation: Insights From Familial Hyperkalemic Hypertension",
+      "url": "https://doi.org/10.1161/hypertensionaha.123.20525",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sharma 2023: Insights into the diverse mechanisms and effects of variant CUL3-induced familial hyperkalemic hypertension",
+      "url": "https://doi.org/10.1186/s12964-023-01269-z",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Cornelius 2024: Familial Hyperkalemic Hypertension",
+      "url": "https://doi.org/10.1002/cphy.c240004",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pseudohypoaldosteronism type 2 is a rare inherited condition that causes high blood pressure and high potassium in the blood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Pseudohypoaldosteronism type 2. ORPHA:757. Also called: Chloride shunt syndrome; Familial hyperkalemic hypertension; Gordon hyperkalemia-hypertension syndrome; Hyperkalemia-hypertension syndrome, Gordon type; Hypertensive hyperkalemia; Mineralocorticoid resistant hyperkalemia; PHA2; PHAII; Spitzer-Weinstein syndrome."
+      },
+      {
+        "src": "S4",
+        "quote": "Familial hyperkalemic hypertension (FHHt), also known as Pseudohypoaldosteronism type II (PHAII) or Gordon syndrome is a rare Mendelian disease classically characterized by hyperkalemia, hyperchloremic metabolic acidosis, and high systolic blood pressure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudohypoaldosteronism type 2 is a rare genetic condition that affects how the kidneys handle salt and potassium. It is caused by changes in genes that control a protein called the sodium-chloride cotransporter (NCC) in the kidney. When this protein is overactive, the body keeps too much salt and water, which raises blood pressure, and it struggles to remove potassium, leading to high levels in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The rare disease Familial Hyperkalemic Hypertension (FHHt) is caused by mutations in the genes encoding Cullin 3 (CUL3), Kelch-Like 3 (KLHL3), and two members of the With-No-Lysine [K] (WNK) kinase family, WNK1 and WNK4. In the kidney, these mutations ultimately cause hyperactivation of NCC along the renal distal convoluted tubule. Hypertension results from increased NaCl retention, and hyperkalemia by impaired K + secretion by downstream nephron segments."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in different ways depending on the gene involved. Changes in the CUL3 gene are passed down in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. Changes in the KLHL3 gene can be inherited in either an autosomal dominant or autosomal recessive pattern. The CUL3-related form is often the most severe and can appear in early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "All known CUL3 variants causing FHHt are inherited in an autosomal dominant manner."
+        },
+        {
+          "src": "S4",
+          "quote": "FHHt variants exist in all three domains of KLHL3 and are inherited in both dominant and recessive fashions."
+        },
+        {
+          "src": "S4",
+          "quote": "Variants in CUL3 are often associated with growth impairment in addition to hypertension and electrolyte imbalances and are commonly manifested in infants and children, while variants in KLHL3 and WNKs are associated with hypertension and electrolyte imbalances in mostly adult FHHt patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Autosomal dominant mutations in cullin-3 ( Cul3) cause the most severe form of familial hyperkalemic hypertension (FHHt)."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often have high blood pressure and high potassium. Some people, especially those with CUL3 gene changes, may also have growth delays or short stature. The severity of symptoms can vary widely between individuals.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormality of the dentition: Occasional (29-5%). Abnormality of dental enamel: Occasional (29-5%). Hypertension: Very frequent (99-80%). Muscle weakness: Occasional (29-5%). Growth delay: Occasional (29-5%). Nausea and vomiting: Frequent (79-30%). Hyperkalemia: Very frequent (99-80%). Periodic paralysis: Occasional (29-5%). Short stature: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Growth disturbances and delays are most frequently seen, as many patients presented with low birth weights, failure to thrive, and short stature. In the cohort reported by Hureaux et al., 71% of CUL3 patients with exon 9 skipping displayed growth failure."
+        },
+        {
+          "src": "S4",
+          "quote": "The age of onset and the degree of disease severity is correlated with underlying genetic variants."
+        }
+      ]
+    },
+    {
+      "text": "The exact way the gene changes cause the condition is still being studied. Researchers believe the changes lead to overactivation of the NCC transporter in the kidney. There are also effects on blood vessels that can make blood pressure harder to control. The condition is the opposite of Gitelman syndrome, which is caused by a loss of the same NCC transporter.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture of FHHt is the mirror presentation of Gitelman syndrome (OMIM:263800), which includes metabolic alkalosis, hypokalemia, hypocalciuria, and arterial hypotension. Gitelman syndrome is associated with loss-of-function variants in the SLC12A3 gene encoding the NCC."
+        },
+        {
+          "src": "S4",
+          "quote": "The overactivation of the NCC in FHHt patients is caused by the biochemical dysregulation of the WNK-SPAK/OSR1 signaling cascade resulting in increased phosphorylation and overactivation of NCC."
+        },
+        {
+          "src": "S3",
+          "quote": "The hypertension seen in familial hyperkalemic hypertension also results from effects exerted by mutant CUL3 on several pathways in vascular smooth muscle and endothelium that modulate vascular tone."
+        },
+        {
+          "src": "S2",
+          "quote": "The precise mechanism by which this altered form of CUL3 causes FHHt is controversial."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "High blood pressure is a very common feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertension: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "High potassium levels are also very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperkalemia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "The condition can be inherited in different ways, including autosomal dominant and autosomal recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive"
+    },
+    {
+      "text": "Growth delays and short stature are seen in some people, particularly those with CUL3 gene changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Growth disturbances and delays are most frequently seen, as many patients presented with low birth weights, failure to thrive, and short stature."
+        }
+      ],
+      "value": "Occasional (29-5%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This makes WNK proteins build up. The extra WNK proteins then switch on the NCC transporter in the kidney too much.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The overactivation of the NCC in FHHt patients is caused by the biochemical dysregulation of the WNK-SPAK/OSR1 signaling cascade resulting in increased phosphorylation and overactivation of NCC."
+        },
+        {
+          "src": "S3",
+          "quote": "In the kidney, CUL3 mutations cause accumulation of the substrate WNK (with-no-lysine [K]) kinase and ultimately hyperactivation of the renal NaCl cotransporter-the target of the first-line antihypertensive thiazide diuretics."
+        }
+      ]
+    },
+    {
+      "text": "The overactive NCC transporter makes the kidney hold on to too much salt. This raises blood pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypertension results from increased NaCl retention, and hyperkalemia by impaired K + secretion by downstream nephron segments."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, the kidney has trouble removing potassium, leading to high levels in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypertension results from increased NaCl retention, and hyperkalemia by impaired K + secretion by downstream nephron segments."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause high blood pressure, high potassium, and acid buildup in the blood. It can also cause muscle weakness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The classical clinical phenotype of FHHt includes metabolic acidosis, hyperkalemia, hyperchloremia, and arterial hypertension."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infants and young children, especially those with CUL3 gene changes, the condition can cause growth delays, low birth weight, and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Variants in CUL3 are often associated with growth impairment in addition to hypertension and electrolyte imbalances and are commonly manifested in infants and children, while variants in KLHL3 and WNKs are associated with hypertension and electrolyte imbalances in mostly adult FHHt patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Growth disturbances and delays are most frequently seen, as many patients presented with low birth weights, failure to thrive, and short stature. In the cohort reported by Hureaux et al., 71% of CUL3 patients with exon 9 skipping displayed growth failure."
+        }
+      ],
+      "age": "Infants and young children",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In older children and adults, the main features are high blood pressure and electrolyte imbalances. Some people may also have short stature or muscle weakness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Variants in CUL3 are often associated with growth impairment in addition to hypertension and electrolyte imbalances and are commonly manifested in infants and children, while variants in KLHL3 and WNKs are associated with hypertension and electrolyte imbalances in mostly adult FHHt patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        }
+      ],
+      "age": "Older children and adults",
+      "title": "Later childhood and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys are the main organ affected. They keep too much salt and have trouble removing potassium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the kidney, these mutations ultimately cause hyperactivation of NCC along the renal distal convoluted tubule. Hypertension results from increased NaCl retention, and hyperkalemia by impaired K + secretion by downstream nephron segments."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The blood vessels can become stiffer, which makes blood pressure harder to control. This is especially true in people with CUL3 gene changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The hypertension seen in familial hyperkalemic hypertension also results from effects exerted by mutant CUL3 on several pathways in vascular smooth muscle and endothelium that modulate vascular tone."
+        },
+        {
+          "src": "S4",
+          "quote": "In the hypertension phenotype of CUL3-induced FHHt, CUL3-BACURD1-RhoA/ROCK and CUL3-RhoBTB1-PED5-cGMP signaling pathways are associated with increased vasoconstriction and decreased vasodilation, respectively. As such, targeting these pathways could conceivably result in decreased vascular stiffness, a major component in hypertension pathophysiology and cardiovascular disease."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Some people may have growth delays or short stature, which can affect overall body development.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth and development",
+      "name": "Growth and development"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for Gitelman syndrome, but Gitelman syndrome causes low potassium and low blood pressure, which is the opposite of what happens in pseudohypoaldosteronism type 2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture of FHHt is the mirror presentation of Gitelman syndrome (OMIM:263800), which includes metabolic alkalosis, hypokalemia, hypocalciuria, and arterial hypotension. Gitelman syndrome is associated with loss-of-function variants in the SLC12A3 gene encoding the NCC."
+        }
+      ],
+      "name": "Gitelman syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Thiazide diuretics are the main treatment. They lower blood pressure and fix high potassium levels. They do this by blocking the overactive NCC transporter in the kidney.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thiazide diuretics, which function by deactivating the NCC, directly resolve electrolyte abnormalities and lower high blood pressure in FHHt patients, providing further evidence of NCC’s role in FHHt."
+        }
+      ],
+      "name": "Thiazide diuretics",
+      "use": "To lower blood pressure and correct high potassium levels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "People with this condition may have growth delays or short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Occasional (29-5%)."
+        }
+      ],
+      "title": "Daily life and monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the main mechanism by which CUL3 changes cause the condition?",
+      "a": {
+        "text": "Some researchers believe the main mechanism is that the changed CUL3 protein is broken down too quickly, leading to a shortage of the normal protein.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Analysis of this model suggested that CUL3-∆9 is degraded in vivo, and thus Cul3 mutations cause FHHt by inducing haploinsufficiency."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some researchers think the changed CUL3 protein is broken down in the body, leaving too little normal protein. We tested this idea directly. We found that other effects of the CUL3 change must also help cause FHHt.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Analysis of this model suggested that CUL3-∆9 is degraded in vivo, and thus Cul3 mutations cause FHHt by inducing haploinsufficiency. We recently directly tested this model but found that other dominant effects of CUL3-∆9 must contribute to the development of FHHt."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What gene is causing this condition in our family?",
+        "How severe is the condition likely to be?",
+        "What tests do we need to monitor blood pressure and potassium?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the side effects of thiazide diuretics?",
+        "How often do we need to check blood pressure and potassium levels?",
+        "Are there other treatments we should consider?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the chances of passing this condition to our children?",
+        "What kind of support is available for growth delays?",
+        "How can we manage this condition in daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the gene changes cause growth delays and other developmental issues in some people with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moreover, given that CUL3 can bind many substrate adaptors, we do not know what molecular mechanisms cause growth impairment, a common clinical feature of many FHHt patients."
+        }
+      ]
+    }
+  ]
+}

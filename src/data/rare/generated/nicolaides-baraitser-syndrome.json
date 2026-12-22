@@ -1,0 +1,609 @@
+{
+  "orpha": "3051",
+  "slug": "nicolaides-baraitser-syndrome",
+  "name": "Nicolaides-Baraitser syndrome",
+  "synonyms": [
+    "Intellectual disability-sparse hair-brachydactyly syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3051",
+      "url": "https://www.orpha.net/en/disease/detail/3051",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Taharabaru 2021: Difficult Airway Management in a Patient With Nicolaides-Baraitser Syndrome Who Had a Small Jaw and Limited Mouth Opening",
+      "url": "https://doi.org/10.2344/anpr-67-04-05",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Goehring 2021: Anaesthesia and orphan disease: management of a case of Nicolaides-Baraitser syndrome undergoing cleft palate surgery",
+      "url": "https://doi.org/10.1186/s12871-021-01380-z",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hofmeister 2021: Epilepsy in Nicolaides-Baraitser Syndrome: Review of Literature and Report of 25 Patients Focusing on Treatment Aspects",
+      "url": "https://doi.org/10.1055/s-0041-1722878",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Simmers 2022: Ophthalmologic and facial abnormalities of Nicolaides-Baraitser syndrome",
+      "url": "https://doi.org/10.1080/13816810.2022.2089358",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Bramswig 2015: Exome sequencing unravels unexpected differential diagnoses in individuals with the tentative diagnosis of Coffin-Siris and Nicolaides-Baraitser syndromes",
+      "url": "https://doi.org/10.1007/s00439-015-1535-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Nicolaides-Baraitser syndrome is a rare genetic condition that affects the brain, face, and body. It causes learning difficulties, seizures, and distinctive facial features.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Nicolaides-Baraitser syndrome. ORPHA:3051. Also called: Intellectual disability-sparse hair-brachydactyly syndrome."
+      },
+      {
+        "src": "S5",
+        "quote": "NCBRS typically presents with dysmorphic facial features, seizures, intellectual disability, and developmental delays."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nicolaides-Baraitser syndrome (NCBRS) is a rare autosomal dominant genetic disorder caused by pathogenic variants in the SMARCA2 gene on chromosome 9p24.3. It is characterized by a wide range of symptoms including intellectual disability, developmental delay, seizures, and distinctive facial and physical features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS), first described in 1993, is a rare autosomal dominant disease caused by pathogenic variants in the SMARCA2 gene on chromosome 9p24.3."
+        },
+        {
+          "src": "S3",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS) is a rare disease caused by mutations in the SMRCA2 gene, which affects chromatin remodelling and leads to a wide range of symptoms including microcephaly, distinct facial features, recurrent seizures, and severe mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than 100 cases reported worldwide. It is inherited in an autosomal dominant pattern. The SMARCA2 gene is involved in chromatin remodelling, and mutations in it lead to the diverse symptoms seen in NCBRS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Until now, less than 100 cases have been reported."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS) is a rare disease caused by mutations in the SMRCA2 gene, which affects chromatin remodelling and leads to a wide range of symptoms including microcephaly, distinct facial features, recurrent seizures, and severe mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "A review of 25 people with NCBRS and epilepsy found that 85% of the 20 who reported seizure data had generalized seizures. The most frequently used anticonvulsive drugs were valproic acid, levetiracetam, phenobarbital, topiramate, and carbamazepine. Some drugs reduced seizure frequency by more than half, and temporary freedom from seizures for over six months was reached with levetiracetam, phenobarbital, topiramate, and valproic acid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS), caused by a mutation in the SMARCA2 gene, which goes along with intellectual disability, congenital malformations, especially of face and limbs, and often difficult-to-treat epilepsy, is surveyed focusing on epilepsy and its treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Inclusion of 25 NCBRS patients with epilepsy in 23 of 25."
+        },
+        {
+          "src": "S4",
+          "quote": "Overall, 85% of the participants (17/20) reported generalized seizures, the semiology varied widely."
+        },
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        },
+        {
+          "src": "S4",
+          "quote": "LEV (9/12), PB (6/8), TPM (4/5), and VPA (9/12) reduced the seizures' frequency in more than 50%."
+        },
+        {
+          "src": "S4",
+          "quote": "Temporary freedom of seizures (>6 months) was reached with LEV (4/12), PB (3/8), TPM (1/5, only combined with PB and nitrazepam [NZP]), and VPA (4/12)."
+        }
+      ]
+    },
+    {
+      "text": "People with NCBRS often have a high, narrow roof to the mouth, short palms, thin hair, and thick nostrils. These features are reported in 80 to 99 percent of cases. Their eyes can have long lashes, thick eyebrows, sagging skin around the eyes, slanting eye openings, and drooping eyelids. NCBRS can make it hard to manage the airway and to insert a breathing tube.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High, narrow palate: Very frequent (99-80%). Short palm: Very frequent (99-80%). Sparse hair: Very frequent (99-80%). Thick nasal alae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The most common abnormal eye and ocular adnexa features include prominent/long eyelashes, thick eyebrows, sagging periorbital skin, down slanting palpebral fissures, and ptosis."
+        },
+        {
+          "src": "S2",
+          "quote": "This report highlights that patients with NCBRS may present with difficult airways to manage and intubate."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because NCBRS can be mistaken for other conditions, such as Coffin-Siris syndrome, Wiedemann-Steiner syndrome, Kabuki syndrome, and Adams-Oliver syndrome. Genetic testing, particularly whole-exome sequencing, is important for confirming the diagnosis and identifying the specific mutation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Coffin-Siris syndrome (CSS) and Nicolaides-Baraitser syndrome (NCBRS) are rare intellectual disability/congenital malformation syndromes that represent distinct entities but show considerable clinical overlap."
+        },
+        {
+          "src": "S6",
+          "quote": "Interestingly, our WES analysis disclosed overlapping differential diagnoses including Wiedemann-Steiner, Kabuki, and Adams-Oliver syndromes."
+        },
+        {
+          "src": "S6",
+          "quote": "In summary, we discuss the phenotypic and diagnostic challenges in clinical genetics, establish important differential diagnoses, and emphasize the cardinal features and the broad clinical spectrum of BAF complex disorders and other disorders caused by mutations in epigenetic landscapers."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S3",
+          "quote": "Until now, less than 100 cases have been reported."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS), first described in 1993, is a rare autosomal dominant disease caused by pathogenic variants in the SMARCA2 gene on chromosome 9p24.3."
+        }
+      ],
+      "value": "SMARCA2 gene"
+    },
+    {
+      "text": "Common features",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NCBRS typically presents with dysmorphic facial features, seizures, intellectual disability, and developmental delays."
+        }
+      ],
+      "value": "Facial features, seizures, learning difficulties"
+    },
+    {
+      "text": "Epilepsy treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This first worldwide retrospective analysis of anticonvulsive therapy in NCBRS helps to treat epilepsy in NCBRS that mostly shows only initial response to anticonvulsive therapy, especially with LEV and VPA, but very rarely shows complete freedom of seizures in this, rather genetic than structural epilepsy."
+        }
+      ],
+      "value": "Often difficult to treat"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SMARCA2 gene affects how the body's cells read their DNA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS) is a rare disease caused by mutations in the SMRCA2 gene, which affects chromatin remodelling and leads to a wide range of symptoms including microcephaly, distinct facial features, recurrent seizures, and severe mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to distinctive facial features, learning difficulties, and seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NCBRS typically presents with dysmorphic facial features, seizures, intellectual disability, and developmental delays."
+        }
+      ]
+    },
+    {
+      "text": "The condition is present from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants may show signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Newborns and infants"
+    },
+    {
+      "text": "They may have seizures, which can be difficult to treat.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS), caused by a mutation in the SMARCA2 gene, which goes along with intellectual disability, congenital malformations, especially of face and limbs, and often difficult-to-treat epilepsy, is surveyed focusing on epilepsy and its treatment."
+        }
+      ],
+      "age": "",
+      "title": ""
+    }
+  ],
+  "body": [
+    {
+      "text": "People with Nicolaides-Baraitser syndrome usually have unusual facial features, seizures, learning difficulties, and delays in reaching milestones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NCBRS typically presents with dysmorphic facial features, seizures, intellectual disability, and developmental delays."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The face has distinctive features, including a high narrow palate and thick nostrils.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High, narrow palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thick nasal alae: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The eyes may have abnormalities such as long eyelashes, downslanted palpebral fissures, and ptosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common abnormal eye and ocular adnexa features include prominent/long eyelashes, thick eyebrows, sagging periorbital skin, down slanting palpebral fissures, and ptosis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The limbs may have short palms and fingers, a condition known as brachydactyly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short palm: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An eye check-up is recommended after diagnosis to look for eye problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prompt ophthalmologic evaluation following NCBRS diagnosis may be recommended to screen for several eye disorders."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic evaluation",
+      "who": "After diagnosis",
+      "start": "After diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be mistaken for other genetic conditions, such as Coffin-Siris syndrome, Wiedemann-Steiner syndrome, Kabuki syndrome, and Adams-Oliver syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Coffin-Siris syndrome (CSS) and Nicolaides-Baraitser syndrome (NCBRS) are rare intellectual disability/congenital malformation syndromes that represent distinct entities but show considerable clinical overlap."
+        },
+        {
+          "src": "S6",
+          "quote": "Interestingly, our WES analysis disclosed overlapping differential diagnoses including Wiedemann-Steiner, Kabuki, and Adams-Oliver syndromes."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, particularly whole-exome sequencing, can identify the specific mutation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In this study, we performed trio-based whole-exome sequencing (WES) in ten previously described but unsolved individuals with the tentative diagnosis of CSS or NCBRS and found causative mutations in nine out of ten individuals."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Coffin-Siris syndrome",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Coffin-Siris syndrome (CSS) and Nicolaides-Baraitser syndrome (NCBRS) are rare intellectual disability/congenital malformation syndromes that represent distinct entities but show considerable clinical overlap."
+        }
+      ],
+      "name": "Coffin-Siris syndrome"
+    },
+    {
+      "text": "Wiedemann-Steiner syndrome",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Interestingly, our WES analysis disclosed overlapping differential diagnoses including Wiedemann-Steiner, Kabuki, and Adams-Oliver syndromes."
+        }
+      ],
+      "name": "Wiedemann-Steiner syndrome"
+    },
+    {
+      "text": "Kabuki syndrome",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Interestingly, our WES analysis disclosed overlapping differential diagnoses including Wiedemann-Steiner, Kabuki, and Adams-Oliver syndromes."
+        }
+      ],
+      "name": "Kabuki syndrome"
+    },
+    {
+      "text": "Adams-Oliver syndrome",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Interestingly, our WES analysis disclosed overlapping differential diagnoses including Wiedemann-Steiner, Kabuki, and Adams-Oliver syndromes."
+        }
+      ],
+      "name": "Adams-Oliver syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproic acid is a medicine for seizures. In a small study of 12 people, it reduced seizure frequency in more than 50% of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        },
+        {
+          "src": "S4",
+          "quote": "LEV (9/12), PB (6/8), TPM (4/5), and VPA (9/12) reduced the seizures' frequency in more than 50%."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is a medicine for seizures. In a small study of 12 people, it reduced seizure frequency in more than 50% of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        },
+        {
+          "src": "S4",
+          "quote": "LEV (9/12), PB (6/8), TPM (4/5), and VPA (9/12) reduced the seizures' frequency in more than 50%."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Phenobarbital is a medicine for seizures. In a small study of 8 people, it reduced seizure frequency in more than 50% of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        },
+        {
+          "src": "S4",
+          "quote": "LEV (9/12), PB (6/8), TPM (4/5), and VPA (9/12) reduced the seizures' frequency in more than 50%."
+        }
+      ],
+      "name": "Phenobarbital",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate is a medicine for seizures. In a small study of 5 people, it reduced seizure frequency in more than 50% of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        },
+        {
+          "src": "S4",
+          "quote": "LEV (9/12), PB (6/8), TPM (4/5), and VPA (9/12) reduced the seizures' frequency in more than 50%."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Carbamazepine is a medicine for seizures. It was one of the most frequently used drugs in a small study of 20 people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The five most frequently used anticonvulsive drugs were valproic acid (VPA [12/20]), levetiracetam (LEV [12/20]), phenobarbital (PB [8/20]), topiramate (TPM [5/20]), and carbamazepine (CBZ [5/20])."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine was used in some patients, but it was associated with an increase in seizures in two out of four patients in a small study.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Seizures aggravation was observed under lamotrigine (LTG [2/4]), LEV (1/12), PB (1/8), and VPA (1/12)."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Seizures",
+      "watch": "May increase seizures",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet was used in two patients, and it reduced seizure frequency in one of them in a small study.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ketogenic diet (KD) and vagal nerve stimulation (VNS) reduced seizures' frequency in one of two each."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagal nerve stimulation was used in two patients, and it reduced seizure frequency in one of them in a small study.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ketogenic diet (KD) and vagal nerve stimulation (VNS) reduced seizures' frequency in one of two each."
+        }
+      ],
+      "name": "Vagal nerve stimulation",
+      "use": "Seizures",
+      "watch": "No specific risk mentioned",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What are the chances for my other children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with NCBRS may have learning difficulties and delays in development. The condition often includes unusual facial features, seizures, and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NCBRS typically presents with dysmorphic facial features, seizures, intellectual disability, and developmental delays."
+        }
+      ],
+      "title": "Learning and development"
+    },
+    {
+      "text": "Some children may need help with their eyes, such as surgery for ptosis (droopy eyelids).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical correction of ptosis may be indicated for NCBRS patients."
+        }
+      ],
+      "title": "Eye care"
+    },
+    {
+      "text": "Nicolaides-Baraitser syndrome is caused by a change in the SMARCA2 gene. It can cause learning difficulties, birth defects, especially of the face and limbs, and seizures that are often hard to control. A review looked at the seizures and how they are treated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nicolaides-Baraitser syndrome (NCBRS), caused by a mutation in the SMARCA2 gene, which goes along with intellectual disability, congenital malformations, especially of face and limbs, and often difficult-to-treat epilepsy, is surveyed focusing on epilepsy and its treatment."
+        }
+      ],
+      "title": "Seizure management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What are the main features of this condition?",
+        "How will this affect my child's development?"
+      ]
+    },
+    {
+      "when": "When managing seizures",
+      "qs": [
+        "What are the best anti-seizure medicines for my child?",
+        "What are the side effects of these medicines?",
+        "What should I do if my child has a seizure?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support will my child need at school?",
+        "Are there any genetic tests for my other children?",
+        "Who can help us with genetic counselling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is little information about how to treat these patients, particularly how to anaesthetize infants.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "NCBRS is a rare disease and information to treat these patients are missing, particularly to anesthetize infants."
+        }
+      ]
+    },
+    {
+      "text": "There is no information about how NCBRS interacts with anaesthesia medicines.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No information was existing about the interaction of NCBRS and anaesthesia pharmacology, our drugs chose has been made on our practical experience."
+        }
+      ]
+    }
+  ]
+}

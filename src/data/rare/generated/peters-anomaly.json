@@ -1,0 +1,575 @@
+{
+  "orpha": "708",
+  "slug": "peters-anomaly",
+  "name": "Peters anomaly",
+  "synonyms": [
+    "Peters congenital glaucoma"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:708",
+      "url": "https://www.orpha.net/en/disease/detail/708",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Yang 2001: Peters' anomaly. A synopsis of surgical management and visual outcome",
+      "url": "https://doi.org/10.1016/s0896-1549(05)70245-5",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Elbaz 2022: Phenotypic Spectrum of Peters Anomaly: Implications for Management",
+      "url": "https://doi.org/10.1097/ico.0000000000002768",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wowra 2024: General Treatment and Ophthalmic Management of Peters' Anomaly",
+      "url": "https://doi.org/10.3390/jcm13020532",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "M 2009: Peters' anomaly - anaesthetic management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20640218/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Imelda 2021: Clinical management of a rare Peters' anomaly-induced secondary childhood glaucoma: A case report",
+      "url": "https://doi.org/10.52225/narraj.v1i3.53",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Permatasari 2024: Encountering the clinical complexity of type II Peters anomaly management approaches: a case report",
+      "url": "https://doi.org/10.11604/pamj.2024.49.47.44754",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Soh 2018: Selective Endothelial Removal for Peters Anomaly",
+      "url": "https://doi.org/10.1097/ico.0000000000001472",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Khasnavis 2023: Peters anomaly: An overview",
+      "url": "https://doi.org/10.4103/tjo.tjo-d-23-00065",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Peters anomaly is a rare malformation of the front of the eye. It causes a cloudy area in the cornea and high pressure in the eye (glaucoma) is seen in 30-70% of patients.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Peters’ anomaly (PA), a subtype of anterior segment dysgenesis, causes corneal opacity during development"
+      },
+      {
+        "src": "S5",
+        "quote": "Being a rare malformation, PA is one of the most common congenital indications for corneal transplantation in infants."
+      },
+      {
+        "src": "S5",
+        "quote": "Glaucoma is observed in 30-70% of patients"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Peters anomaly is a rare condition where the front part of the eye does not develop correctly. The main feature is a cloudy area in the cornea, often with the iris stuck to it. It is one of the most common reasons babies need a cornea transplant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Peters’ anomaly (PA), a subtype of anterior segment dysgenesis, causes corneal opacity during development"
+        },
+        {
+          "src": "S5",
+          "quote": "The most recognizable feature of the disease is a doughnut-shaped central corneal opacity and adhesions between the opacity and underlying iris."
+        },
+        {
+          "src": "S5",
+          "quote": "Being a rare malformation, PA is one of the most common congenital indications for corneal transplantation in infants."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often linked to other health problems. Up to 60% of children may have systemic abnormalities or developmental delays. Doctors must check for these problems in every child, even if the eye problem looks mild.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Up to 60% of patients have systemic abnormalities or developmental delays."
+        },
+        {
+          "src": "S4",
+          "quote": "Systemic abnormalities should be ruled out, regardless of the severity of Peters anomaly."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is complex and challenging. Because the eyes are very small, surgery is difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical treatment of Peters' anomaly is a complex and challenging undertaking."
+        },
+        {
+          "src": "S5",
+          "quote": "The eyes of infants and small children are small, the palpebral fissure is narrow, and the anterior chamber is shallow, and thus, access and manipulation within the surgical field are limited"
+        }
+      ]
+    },
+    {
+      "text": "Vision results are guarded. A team of specialists, including a pediatrician and geneticist, is needed to manage the child's care.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "a team comprising pediatric cornea, glaucoma, and strabismus specialists in addition to a pediatrician and geneticist is necessary for the appropriate management of these children."
+        },
+        {
+          "src": "S3",
+          "quote": "The visual outcome is guarded in children with Peters' anomaly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "High pressure in the eye (glaucoma) is seen in 30-70% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Glaucoma is observed in 30-70% of patients"
+        }
+      ],
+      "value": "30-70%"
+    },
+    {
+      "text": "Many children have other health problems, such as systemic abnormalities or developmental delays.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Up to 60% of patients have systemic abnormalities or developmental delays."
+        }
+      ],
+      "value": "Up to 60%"
+    },
+    {
+      "text": "The condition can be passed down from parents, though most cases happen by chance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The majority of cases are sporadic; however, both dominant and recessive inheritance patterns have been found."
+        }
+      ],
+      "value": "Sporadic or inherited"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "After a cornea transplant, parents are asked to look at the eye every day for redness, cloudiness, mucus sticking to the graft, or the child not wanting to open the eye.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Parents must therefore be trained to monitor the child’s eye daily for conjunctival congestion, haziness, adherence of mucus to the graft, or any unwillingness of the child to open the eye."
+        }
+      ],
+      "sign": "Redness, cloudiness, mucus on the graft, or the child not wanting to open the eye"
+    }
+  ],
+  "how": [
+    {
+      "text": "The condition is a consequence of disorders between the fourth and seventh gestation week.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is therefore essential to understand PA as a consequence of disorders between the fourth and seventh gestation week."
+        }
+      ]
+    },
+    {
+      "text": "This causes a gap in the thin layers at the back of the cornea, which then becomes cloudy and swollen.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Its progression initiates with a defect in the central corneal endothelium and Descemet’s membrane with corneal edema."
+        }
+      ]
+    },
+    {
+      "text": "The iris can stick to this cloudy area.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most recognizable feature of the disease is a doughnut-shaped central corneal opacity and adhesions between the opacity and underlying iris."
+        }
+      ]
+    },
+    {
+      "text": "Higher pressure in the eye can make the clear front layer of the eye swell. It can also make this layer wider. This happens because it slowly stretches.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The increase on IOP leads to corneal edema and corneal diameter enlargement stemming from gradual stretching."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present at birth or in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In the first year, doctors may perform surgery to clear the cornea or control the pressure to help the brain learn to see.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The surgery is better to be performed within the ages of 2 to 12 months old to prevent amblyopia."
+        }
+      ],
+      "age": "2 to 12 months",
+      "title": "Infancy"
+    },
+    {
+      "text": "Glasses or contact lenses are used to correct the difference in vision between the eyes and any remaining astigmatism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Spectacles or contact lenses are used for the correction of anisometropia and residual astigmatism."
+        }
+      ],
+      "age": "",
+      "title": "Vision correction"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cornea becomes cloudy in the centre, and the iris may be stuck to it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most recognizable feature of the disease is a doughnut-shaped central corneal opacity and adhesions between the opacity and underlying iris."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    },
+    {
+      "text": "Children may have heart disease, most commonly acyanotic heart disease with left to right shunt.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most common heart disease is acyanotic heart disease with leftto right shunt."
+        }
+      ],
+      "part": "Heart and body",
+      "name": "Heart and body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After a cornea transplant, the child is usually seen weekly for the first month and then once a month for the first year.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Typically, the child is examined weekly for the first month and monthly thereafter for the first year."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Eye examination",
+      "who": "Ophthalmologist",
+      "start": "Post-surgery",
+      "repeat": "Weekly for the first month, then monthly for the first year"
+    },
+    {
+      "text": "Parents should check the eye every day for signs of redness or cloudiness after a transplant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Parents must therefore be trained to monitor the child’s eye daily for conjunctival congestion, haziness, adherence of mucus to the graft, or any unwillingness of the child to open the eye."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Visual check",
+      "who": "Parents",
+      "start": "Post-surgery",
+      "repeat": "Daily"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor looks at the eye with a slit lamp as part of a complex ophthalmic assessment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Complex ophthalmic assessment should include external examination, measurement of intraocular pressure, slit lamp examination, axial length measurement and posterior segment examination by A-scan and B-scan ultrasonography"
+        }
+      ]
+    },
+    {
+      "text": "When the cornea is very cloudy, doctors use special scans to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "severe corneal opacity makes the anterior chamber invisible and slit lamp examination can become very difficult. In such cases, anterior segment optical coherence tomography (AS-OCT) and ultrasound biomicroscopy (UBM) become crucial to the confirmation of the diagnosis"
+        }
+      ]
+    },
+    {
+      "text": "Blood tests may be done to check for infections that can cause cloudy corneas.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Corneal opacification is a feature of congenital rubella syndrome; serological tests for TORCH embryopathy are therefore performed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sclerocornea is a similar condition, but in Peters anomaly the edge of the cornea is usually clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Sclerocornea and Peters’ anomaly are dysgenesis of the anterior segment and share several common clinical characteristics; except in Peters’ anomaly, peripheral corneal region appears clearer."
+        }
+      ],
+      "name": "Sclerocornea"
+    },
+    {
+      "text": "Axenfeld-Rieger syndrome also affects the front of the eye, but the cornea is usually clearer and the opacity is found in the central cornea.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Its distinction with Peters’ anomaly is cornea that is relatively clearer and the opacity is found in central cornea."
+        }
+      ],
+      "name": "Axenfeld-Rieger syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is the main surgery used when the cloudiness is too thick to see through.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Penetrating keratoplasty is used as the primary method of treatment in cases with corneal opacification of a degree that forbids visual development in both eyes."
+        }
+      ],
+      "name": "Penetrating keratoplasty",
+      "use": "To clear a cloudy cornea",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are surgeries to treat glaucoma.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Surgical management, including trabeculotomy and trabeculectomy, could be performed to treat the glaucoma."
+        }
+      ],
+      "name": "Glaucoma surgery (trabeculectomy or trabeculotomy)",
+      "use": "To lower high pressure in the eye",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure that removes certain cells from the eye may be used to treat some cases of type 1 Peters anomaly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Selective endothelial removal can potentially be used to treat cases of type 1 Peters anomaly."
+        }
+      ],
+      "name": "Selective endothelial removal",
+      "use": "To treat some cases of type 1 Peters anomaly",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a special artificial cornea that has shown satisfying results in particular cases of Peters anomaly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Satisfying results of pediatric keratoprosthesis in particular cases of PA have been described."
+        }
+      ],
+      "name": "Keratoprosthesis",
+      "use": "To treat particular cases of Peters anomaly",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A tube shunt is a procedure to lower eye pressure. It has been used in Peters anomaly with glaucoma. A study of Ahmed glaucoma valve implantation, a type of tube shunt, found it promising as an alternative to trabeculectomy in selected cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Peters' anomaly accompanied with glaucoma could be managed through filtration surgery, angle surgery, cryoablation, and a tube shunt to reduce the eye pressure and to improve corneal transparency."
+        },
+        {
+          "src": "S9",
+          "quote": "According to a study conducted by Ramappa et al . the use of Ahmed glaucoma valve (AGV) implantation in the management of glaucoma in Peters anomaly has shown promising results. AGV implantation can be used as an alternative to trabeculectomy in selected cases."
+        }
+      ],
+      "name": "Tube shunt surgery",
+      "use": "to lower eye pressure in glaucoma associated with Peters anomaly",
+      "watch": "The evidence comes from a study cited in a case report rather than a large trial.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cycloablation is listed among the surgical options for glaucoma in Peters anomaly. One case report mentions laser cycloablation as part of the range of procedures for type II disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Peters' anomaly accompanied with glaucoma could be managed through filtration surgery, angle surgery, cryoablation, and a tube shunt to reduce the eye pressure and to improve corneal transparency."
+        },
+        {
+          "src": "S9",
+          "quote": "In contrast, patients with type II anomalies require a range of procedures such as adhesiolysis, lens aspiration, vitrectomy, and glaucoma surgery (trabeculectomy, glaucoma drainage device, laser cycloablation), which worsens the outcome of a corneal transplant."
+        }
+      ],
+      "name": "Cycloablation",
+      "use": "to lower eye pressure in glaucoma associated with Peters anomaly",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases happen by chance (sporadic), but it can be passed down in a dominant or recessive way.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The majority of cases are sporadic; however, both dominant and recessive inheritance patterns have been found."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "There is a related condition called Peters plus syndrome. In 60% of patients, it includes short height, delays in development, unusual facial features, and problems in other body systems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Peters plus syndrome, a variant, exhibits short stature, developmental delays, dysmorphic facial features, and systemic malformations in 60% of patients."
+        }
+      ],
+      "q": "What is Peters plus syndrome?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children may need to wear glasses or contact lenses, which can be tricky to fit in babies because their faces are still growing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Optical correction is difficult in infants as the nasal bridge is not fully developed."
+        }
+      ],
+      "title": "Vision aids"
+    },
+    {
+      "text": "Parents are taught to look for signs of trouble, such as the child holding their head in a strange way or having eye movements that don't match.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After surgery, parents need to look for any abnormal head posture and eye movements (strabismus, nystagmus)."
+        }
+      ],
+      "title": "Daily monitoring"
+    },
+    {
+      "text": "Up to 60% of patients have systemic abnormalities or developmental delays.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Up to 60% of patients have systemic abnormalities or developmental delays."
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does having the condition in both eyes mean there are more body problems?",
+      "a": {
+        "text": "Some doctors say yes, that bilateral cases are more often linked to other health issues.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Bilateral cases show a stronger association (71.8%) with systemic malformations than unilateral cases (36.8%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies have found no clear link between having it in one or both eyes and having body problems.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Chang et al. showed no significant association between laterality and systemic anomalies."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of Peters anomaly does my child have?",
+        "What other health checks do we need to do for my child's heart and brain?",
+        "What are the chances of my child developing glaucoma?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks of the surgery for my child's specific case?",
+        "How many operations might my child need in total?",
+        "What should I look for at home that would mean we need to call you?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Is my child's vision improving as expected?",
+        "Do we need to change their glasses or contact lenses?",
+        "What can we do to help prevent a lazy eye?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet know the exact genetic cause for most children with this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It has been found that the majority of PA cases lack an appropriate genetic diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no single 'best' time to do a cornea transplant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The timing for keratoplasty is not precise."
+        }
+      ]
+    }
+  ]
+}

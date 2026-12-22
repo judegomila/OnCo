@@ -1,0 +1,273 @@
+{
+  "orpha": "83312",
+  "slug": "rickettsialpox",
+  "name": "Rickettsialpox",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83312",
+      "url": "https://www.orpha.net/en/disease/detail/83312",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Vyas 2020: Investigating the histopathological findings and immunolocalization of rickettsialpox infection in skin biopsies: A case series and review of the literature",
+      "url": "https://doi.org/10.1111/cup.13649",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S4": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S5": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Rickettsialpox is an infection that doxycycline is indicated to treat.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Doxycycline is indicated for the treatment of the following infections: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox, and tick fevers caused by Rickettsiae."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rickettsialpox is a bacterial infection caused by Rickettsia species. It is a spotted fever group rickettsiosis. The condition can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "We searched for cases of \"rickettsialpox\" diagnosed between 2006 and 2018 with positive immunostaining for Spotted Fever Group Rickettsia species."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the skin biopsy findings are not specific. A study of six biopsies found that vacuolar changes and vasculitis were present in all samples. Granulomatous inflammation was seen in five of the six samples.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The histopathology is non-specific and inconsistently described."
+        },
+        {
+          "src": "S2",
+          "quote": "Vacuolar alterations and vasculitis were present in all specimens (6/6; 100%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Granulomatous inflammation was present in five specimens (5/6; 83.3%)."
+        }
+      ]
+    },
+    {
+      "text": "The infection is treated with antibiotics from the tetracycline family. Doxycycline, tetracycline, and minocycline are all approved for the treatment of rickettsialpox.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Doxycycline is indicated for the treatment of the following infections: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox, and tick fevers caused by Rickettsiae."
+        },
+        {
+          "src": "S4",
+          "quote": "Infections caused by rickettsia including Rocky Mountain spotted fever, typhus group infections, Q fever, rickettsialpox."
+        },
+        {
+          "src": "S5",
+          "quote": "Minocycline hydrochloride capsules are indicated in the treatment of the following infections due to susceptible strains of the designated microorganisms: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox and tick fevers caused by rickettsiae."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who gets it",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is infected with a Rickettsia bacterium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We searched for cases of \"rickettsialpox\" diagnosed between 2006 and 2018 with positive immunostaining for Spotted Fever Group Rickettsia species."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria cause inflammation in the small blood vessels of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The histopathology of rickettsialpox infection is septic lymphocytic and granulomatous vasculitis."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Skin",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Six biopsy specimens were compiled, three of which were sampled from vesiculopapules, one from a maculopapule, and two from eschars."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging because the skin biopsy findings are not specific. A study of six biopsies found that vacuolar changes and vasculitis were present in all samples. Granulomatous inflammation was seen in five of the six samples.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The histopathology is non-specific and inconsistently described."
+        },
+        {
+          "src": "S2",
+          "quote": "Vacuolar alterations and vasculitis were present in all specimens (6/6; 100%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Granulomatous inflammation was present in five specimens (5/6; 83.3%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Doxycycline is an antibiotic used to treat rickettsialpox. It is an FDA-approved treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Doxycycline is indicated for the treatment of the following infections: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox, and tick fevers caused by Rickettsiae."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Treatment of rickettsialpox",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Tetracycline is an antibiotic used to treat rickettsialpox. It is an FDA-approved treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infections caused by rickettsia including Rocky Mountain spotted fever, typhus group infections, Q fever, rickettsialpox."
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment of rickettsialpox",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is an antibiotic used to treat rickettsialpox. It is an FDA-approved treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Minocycline hydrochloride capsules are indicated in the treatment of the following infections due to susceptible strains of the designated microorganisms: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox and tick fevers caused by rickettsiae."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment of rickettsialpox",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Rickettsialpox is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How was the diagnosis confirmed?",
+        "What are the typical symptoms of rickettsialpox?",
+        "How long will the treatment take?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch for with the antibiotic?",
+        "How will I know if the treatment is working?",
+        "Are there any foods or activities I should avoid?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How can I prevent getting rickettsialpox again?",
+        "When can I return to normal activities?",
+        "Do I need any follow-up tests?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of cases worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

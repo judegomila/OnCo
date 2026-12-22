@@ -1,0 +1,370 @@
+{
+  "orpha": "641829",
+  "slug": "neonatal-compartment-syndrome",
+  "name": "Neonatal compartment syndrome",
+  "synonyms": [
+    "CVIC",
+    "Congenital Volkmann ischemic contracture syndrome",
+    "NCS",
+    "Neonatal Volkmann ischemic contracture syndrome",
+    "Syndrome de Volkmann congénital"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:641829",
+      "url": "https://www.orpha.net/en/disease/detail/641829",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Gunawardena 2026: Neonatal Upper Limb Compartment Syndrome Following Uterine Rupture: Conservative Management and 10-Year Outcomes",
+      "url": "https://doi.org/10.1177/15589447261483164",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cherry 2025: Neonatal Limb Compartment Syndrome: A Comprehensive Review",
+      "url": "https://doi.org/10.1016/j.jhsa.2023.08.013",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Neonatal compartment syndrome is a rare condition where pressure builds up inside a confined space in a baby's limb, usually the upper limb. It is potentially limb-threatening.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Neonatal limb compartment syndrome (NLCS) is a rare and potentially limb-threatening condition defined as an increased pressure within a confined limb compartment."
+      },
+      {
+        "src": "S4",
+        "quote": "Compartment syndrome was mainly located in the upper extremity (95.3%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neonatal compartment syndrome is a rare emergency in which pressure rises inside a muscle compartment, most often in the upper limb. The condition is difficult to diagnose because signs are subtle and it is frequently mistaken for birth trauma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neonatal limb compartment syndrome (NLCS) is a rare and potentially limb-threatening condition defined as an increased pressure within a confined limb compartment."
+        },
+        {
+          "src": "S3",
+          "quote": "Recognition is difficult as clinical signs are subtle, diagnostic pressure thresholds in newborns are not established, and the condition is frequently mistaken for birth trauma."
+        }
+      ]
+    },
+    {
+      "text": "A sentinel skin lesion is one of the most observed clinical features, seen in 94.2% of reported cases. Swelling and a blue or purple colour of the limb are also observed features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical features including swelling (41%), sentinel skin lesion (94.2%), extremity cyanosis (89.5%), and necrotic fingers (7%) were observed."
+        },
+        {
+          "src": "S4",
+          "quote": "Sentinel skin lesions and flaccid paralysis are the most observed clinical features and represent key clues for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment can involve surgery to release the pressure, called fasciotomy. The lowest rate of long-term aftereffects was observed when decompression was performed within the first 24 hours. In some cases, if the external compression has been definitively relieved and blood flow is confirmed, a closely monitored non-operative approach may be appropriate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite nonsurgical management and late fasciotomy (> 24 hours) being the most described treatments, the lowest rate of sequelae was observed when decompression was performed within the first 24 hours."
+        },
+        {
+          "src": "S3",
+          "quote": "Where extrinsic compression has been definitively relieved and perfusion confirmed, a closely monitored non-operative approach may be appropriate."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than 100 cases of upper limb involvement documented. In one case, a child had normal strength, full range of motion, and no limb length discrepancy at 10-year follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neonatal compartment syndrome of the upper limb is documented in fewer than 100 cases."
+        },
+        {
+          "src": "S3",
+          "quote": "At 10-year follow-up, the child has normal strength, full range of motion, and no limb length discrepancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Where it usually happens",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Compartment syndrome was mainly located in the upper extremity (95.3%)."
+        }
+      ],
+      "value": "Upper limb"
+    },
+    {
+      "text": "Best time for surgery",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the lowest rate of sequelae was observed when decompression was performed within the first 24 hours."
+        }
+      ],
+      "value": "Within 24 hours"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Pressure builds up inside a confined space in the limb.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neonatal limb compartment syndrome (NLCS) is a rare and potentially limb-threatening condition defined as an increased pressure within a confined limb compartment."
+        }
+      ]
+    },
+    {
+      "text": "A sentinel skin lesion may appear on the skin, and the limb may swell and turn blue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical features including swelling (41%), sentinel skin lesion (94.2%), extremity cyanosis (89.5%), and necrotic fingers (7%) were observed."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present at birth or appears in the first few days of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Newborn",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The upper limb is the most common site, accounting for 95.3% of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Compartment syndrome was mainly located in the upper extremity (95.3%)."
+        }
+      ],
+      "part": "Upper limb",
+      "name": "Arm"
+    },
+    {
+      "text": "The skin may show a sentinel skin lesion, and the limb may swell and turn blue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical features including swelling (41%), sentinel skin lesion (94.2%), extremity cyanosis (89.5%), and necrotic fingers (7%) were observed."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical signs, such as a sentinel skin lesion and flaccid paralysis. There are no specific pressure thresholds established for newborns.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recognition is difficult as clinical signs are subtle, diagnostic pressure thresholds in newborns are not established, and the condition is frequently mistaken for birth trauma."
+        },
+        {
+          "src": "S4",
+          "quote": "Sentinel skin lesions and flaccid paralysis are the most observed clinical features and represent key clues for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like X-rays, ultrasound, or MRI have not been shown to help guide treatment and may delay care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neither radiography, Doppler ultrasound, nor magnetic resonance imaging has demonstrated any advantage in guiding the appropriate management of NLCS and may delay appropriate treatment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It is often mistaken for birth trauma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the condition is frequently mistaken for birth trauma."
+        }
+      ],
+      "name": "Birth trauma"
+    },
+    {
+      "text": "Clinicians may also fail to distinguish it from other mimicking conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinicians may fail to distinguish NLCS from other mimicking conditions."
+        }
+      ],
+      "name": "Other limb conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fasciotomy is the standard treatment and works best when done within 24 hours.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fasciotomy within the first 24 hours is the standard of care, though whether this is always necessary remains debated."
+        },
+        {
+          "src": "S4",
+          "quote": "the lowest rate of sequelae was observed when decompression was performed within the first 24 hours."
+        }
+      ],
+      "name": "Fasciotomy",
+      "use": "To release pressure in the limb",
+      "watch": "Whether it is always necessary remains debated.",
+      "standing": "In use"
+    },
+    {
+      "text": "Careful monitoring of blood flow without surgery. This may be appropriate if the external compression has been definitively relieved and blood flow is confirmed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Where extrinsic compression has been definitively relieved and perfusion confirmed, a closely monitored non-operative approach may be appropriate."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "When external compression is relieved",
+      "watch": "Requires close monitoring of blood flow.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Can other children be affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-term follow-up remains underreported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long-term follow-up remains underreported."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery always necessary?",
+      "a": {
+        "text": "Fasciotomy within 24 hours is the standard of care.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Fasciotomy within the first 24 hours is the standard of care, though whether this is always necessary remains debated."
+          }
+        ]
+      },
+      "b": {
+        "text": "In some cases, a non-operative approach may be appropriate if the external compression has been definitively relieved and blood flow is confirmed.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Where extrinsic compression has been definitively relieved and perfusion confirmed, a closely monitored non-operative approach may be appropriate."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What signs should we watch for at home?",
+        "How often will we need to check the limb?",
+        "What tests are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Why is surgery recommended in this case?",
+        "What are the risks of not having surgery?",
+        "How will you monitor the limb after treatment?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What exercises will help the limb recover?",
+        "How often will we need follow-up appointments?",
+        "What long-term effects should we expect?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no established pressure thresholds for diagnosing the condition in newborns.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "diagnostic pressure thresholds in newborns are not established"
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes are not well reported in the literature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long-term follow-up remains underreported."
+        }
+      ]
+    }
+  ]
+}

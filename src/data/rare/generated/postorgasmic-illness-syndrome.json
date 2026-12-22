@@ -1,0 +1,424 @@
+{
+  "orpha": "279947",
+  "slug": "postorgasmic-illness-syndrome",
+  "name": "Postorgasmic illness syndrome",
+  "synonyms": [
+    "POIS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:279947",
+      "url": "https://www.orpha.net/en/disease/detail/279947",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ponce 2025: Treatments for postorgasmic illness syndrome: a systematic review",
+      "url": "https://doi.org/10.1093/jsxmed/qdaf112",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zizzo 2023: Postorgasmic Illness Syndrome: An Update",
+      "url": "https://doi.org/10.1016/j.euf.2022.09.016",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chea 2023: Postorgasmic illness syndrome: one or several entities? A retrospective cohort study",
+      "url": "https://doi.org/10.1093/jsxmed/qdad139",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Postorgasmic illness syndrome is a rare condition affecting men who feel unwell after ejaculation. It causes flu-like and allergic symptoms that can last for several days.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Postorgasmic illness syndrome (POIS) is a rare condition affecting men who experience a cluster of flu-like and allergic symptoms after ejaculation."
+      },
+      {
+        "src": "S3",
+        "quote": "POIS can occur after intercourse, masturbation, or spontaneous ejaculation, and may persist for up to 7 d."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Postorgasmic illness syndrome (POIS) is a rare condition characterized by a cluster of flu-like and allergic symptoms following ejaculation. It can occur after intercourse, masturbation, or spontaneous ejaculation, with symptoms lasting up to seven days.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postorgasmic illness syndrome (POIS) is a rare condition affecting men who experience a cluster of flu-like and allergic symptoms after ejaculation."
+        },
+        {
+          "src": "S3",
+          "quote": "POIS can occur after intercourse, masturbation, or spontaneous ejaculation, and may persist for up to 7 d."
+        }
+      ]
+    },
+    {
+      "text": "The condition is poorly understood, and its pathophysiology remains unknown. A retrospective cohort study of 37 men found that the mean age of symptom onset was 23.6 years, and the mean time from ejaculation to symptom onset was 1 hour and 22 minutes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postorgasmic illness syndrome (POIS) is a rare syndrome in which patients experience various physical and cognitive symptoms after ejaculation, and its pathophysiology remains unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Thirty-seven men were included in the study, with symptom onset occurring at a mean ± SD age of 23.6 ± 7.4 years."
+        },
+        {
+          "src": "S4",
+          "quote": "The mean time from ejaculation to symptom onset was 1 hour 22 minutes ± 3 hours 42 minutes."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms are often grouped into clusters. In a cohort study, the 'general' cluster (including asthenia and concentration difficulties) was present in all 37 patients, while the 'head' cluster (mostly headache and a foggy feeling) was present in 35 patients (95%).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common symptom clusters were \"general\" in all 37 patients (100%; eg, asthenia and concentration difficulties) and \"head\" in 35 patients (95%; mostly headache and a foggy feeling)."
+        }
+      ]
+    },
+    {
+      "text": "A review of studies found that only 18% of sexual medicine experts say their patients feel better in more than 30% of cases. Current treatments have been tried for flu-like illness, low mood, and inflammation, but no long-term plan has been proven to work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only 18% of sexual medicine experts report symptom improvement in more than 30% of the patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Current treatments have been used to address the various presentations such as flu-like state, mood disturbances and/or irritability, as well as congestion and inflammation."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, follow-up data are severely lacking, resulting in the absence of established long-term management options for men suffering from POIS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Symptom duration",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "POIS can occur after intercourse, masturbation, or spontaneous ejaculation, and may persist for up to 7 d."
+        }
+      ],
+      "value": "Up to 7 days"
+    },
+    {
+      "text": "Most common symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormality of higher mental function: Very frequent (99-80%). Fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Fatigue and mental changes"
+    },
+    {
+      "text": "Expert reporting of success",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only 18% of sexual medicine experts report symptom improvement in more than 30% of the patients."
+        }
+      ],
+      "value": "18% of experts"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person experiences ejaculation, which can happen during intercourse, masturbation, or spontaneously.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "POIS can occur after intercourse, masturbation, or spontaneous ejaculation, and may persist for up to 7 d."
+        }
+      ]
+    },
+    {
+      "text": "On average, a cluster of physical and cognitive symptoms begins to appear 1 hour and 22 minutes after ejaculation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mean time from ejaculation to symptom onset was 1 hour 22 minutes ± 3 hours 42 minutes."
+        }
+      ]
+    },
+    {
+      "text": "The symptoms, which can include flu-like and allergic features, may last for up to seven days.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postorgasmic illness syndrome (POIS) is a rare condition affecting men who experience a cluster of flu-like and allergic symptoms after ejaculation."
+        },
+        {
+          "src": "S3",
+          "quote": "POIS can occur after intercourse, masturbation, or spontaneous ejaculation, and may persist for up to 7 d."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in adolescence or adulthood, with a mean onset age of 23.6 years in one study of 37 men.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S4",
+          "quote": "Thirty-seven men were included in the study, with symptom onset occurring at a mean ± SD age of 23.6 ± 7.4 years."
+        }
+      ],
+      "age": "Adolescent to Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and mind are very frequently affected, with 99-80% of people experiencing abnormality of higher mental function and fatigue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormality of higher mental function: Very frequent (99-80%). Fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and mind",
+      "name": "Cognitive and mental symptoms"
+    },
+    {
+      "text": "The nose is frequently affected, with 79-30% of people experiencing nasal symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nose: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nose",
+      "name": "Nasal symptoms"
+    },
+    {
+      "text": "The head is frequently affected, with 79-30% of people experiencing headaches.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Headache: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Headache"
+    },
+    {
+      "text": "The eyes are occasionally affected, with 29-5% of people experiencing blurred vision and 29-5% experiencing sensitivity to light.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Photophobia: Occasional (29-5%). Blurred vision: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye symptoms"
+    },
+    {
+      "text": "The heart and blood vessels are occasionally affected, with 29-5% of people experiencing palpitations and 79-30% experiencing high blood pressure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Palpitations: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertension: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular symptoms"
+    },
+    {
+      "text": "The muscles are occasionally affected, with 29-5% of people experiencing muscle weakness and 29-5% experiencing muscle stiffness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle stiffness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is poorly understood and its pathophysiology is unknown. In a study, 51% of patients met all preliminary diagnostic criteria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postorgasmic illness syndrome (POIS) is a rare syndrome in which patients experience various physical and cognitive symptoms after ejaculation, and its pathophysiology remains unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "All preliminary criteria were met in 19 patients (51%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Antihistamines have been tried to address symptoms, with some patients reporting partial improvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In terms of treatments, antihistamines and nonsteroidal anti-inflammatory drugs were tried and partially improved symptoms for some patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Eleven papers discussed pharmacologic treatment modalities, including antihistamines, ibuprofen, NSAIDs, hormone replacement therapy, steroids, SSRIs, alpha-blockers, beta-blockers, calcium channel blockers, and triptans."
+        }
+      ],
+      "name": "Antihistamines",
+      "use": "To address symptoms",
+      "watch": "Partial improvement only for some patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen, have been tried to address symptoms, with some patients reporting partial improvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In terms of treatments, antihistamines and nonsteroidal anti-inflammatory drugs were tried and partially improved symptoms for some patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Eleven papers discussed pharmacologic treatment modalities, including antihistamines, ibuprofen, NSAIDs, hormone replacement therapy, steroids, SSRIs, alpha-blockers, beta-blockers, calcium channel blockers, and triptans."
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "To address symptoms",
+      "watch": "Partial improvement only for some patients",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Recurrent symptoms can negatively impact quality of life and sexual activity, leading to mental sequelae, diminished concentration, and mood changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recurrent symptoms often negatively impact quality of life and sexual activity, leaving those affected with mental sequelae, diminished concentration, and mood changes."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "People with POIS may experience depression, which is an occasional symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific diagnostic criteria for POIS?",
+        "How can we rule out other conditions with similar symptoms?",
+        "What tests can help confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which treatments have shown the most promise for POIS?",
+        "What are the potential side effects of the suggested treatments?",
+        "How can we track which treatments are working for us?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we manage the impact of symptoms on daily activities?",
+        "What support is available for the mental health effects of POIS?",
+        "Are there any lifestyle changes that might help reduce symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of POIS is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postorgasmic illness syndrome (POIS) is a rare syndrome in which patients experience various physical and cognitive symptoms after ejaculation, and its pathophysiology remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "Because there is little research, the causes, diagnosis, and best treatments for POIS are not well understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Little research has been on POIS, so its causes, diagnosis, and appropriate treatments are poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "Because follow-up data are very limited, there are no established long-term management options for POIS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, follow-up data are severely lacking, resulting in the absence of established long-term management options for men suffering from POIS."
+        }
+      ]
+    },
+    {
+      "text": "We still do not know which features of the condition can predict how a person will respond to treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, the determination of predictive factors for treatment response based on the typology of the disorders remains to be established."
+        }
+      ]
+    }
+  ]
+}

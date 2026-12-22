@@ -1,0 +1,491 @@
+{
+  "orpha": "238606",
+  "slug": "primary-orthostatic-tremor",
+  "name": "Primary orthostatic tremor",
+  "synonyms": [
+    "POT"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:238606",
+      "url": "https://www.orpha.net/en/disease/detail/238606",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lenka 2017: Pathogenesis of Primary Orthostatic Tremor: Current Concepts and Controversies",
+      "url": "https://doi.org/10.7916/d8w66zbh",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fung 2001: A dissociation between subjective and objective unsteadiness in primary orthostatic tremor",
+      "url": "https://doi.org/10.1093/brain/124.2.322",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Rodrigues 2006: Blinded placebo crossover study of gabapentin in primary orthostatic tremor",
+      "url": "https://doi.org/10.1002/mds.20830",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Hellriegel 2011: Levetiracetam in primary orthostatic tremor: a double-blind placebo-controlled crossover study",
+      "url": "https://doi.org/10.1002/mds.23881",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Maugest 2017: Health-Related Quality of Life Is Severely Affected in Primary Orthostatic Tremor",
+      "url": "https://doi.org/10.3389/fneur.2017.00747",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Bertram 2013: Safety and efficacy of botulinum toxin in primary orthostatic tremor",
+      "url": "https://doi.org/10.1016/j.jocn.2012.12.025",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Babeliowsky 2026: Treatment Continuation and Long-Term Outcomes of Perampanel in Primary Orthostatic Tremor; A Cohort Study",
+      "url": "https://doi.org/10.1002/mdc3.70605",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Primary orthostatic tremor is a rare and complex movement disorder that causes a rapid tremor in the legs and trunk while standing. The majority of studies have reported the onset in the sixth decade of life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Orthostatic tremor (OT), a rare and complex movement disorder, is characterized by rapid tremor of both legs and the trunk while standing."
+      },
+      {
+        "src": "S2",
+        "quote": "The majority of studies have reported the onset of OT in the sixth decade of life, with a preponderance for female gender."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary orthostatic tremor is a neurological condition where a fast tremor in the legs and trunk appears only when standing. The tremor is typically 13 to 18 Hz. A doctor can feel a vibration or hear a thumping sound. The tremor and the feeling of unsteadiness disappear when the person sits or lies down, and improve when they start walking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OT is defined as a rapid tremor that appears only while standing, and chiefly affecting the lower limbs and the trunk with a characteristic frequency of 13–18 Hz."
+        },
+        {
+          "src": "S2",
+          "quote": "On visual inspection, OT is characterized by rapid tremor of the legs, and palpation and auscultation reveal the presence of a thrill and a thumping sound (helicopter sign), respectively."
+        },
+        {
+          "src": "S2",
+          "quote": "The tremor is associated with a subjective sensation of unsteadiness, which improves markedly on leaning or touching sturdy objects such as walls and tables, and on starting to walk; the sensation disappears on sitting or lying down, along with resolution of the tremor."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of primary orthostatic tremor is not fully understood. Brain scans suggest that a network of brain areas, including the cerebellum and thalamus, may be sending abnormal signals that create the tremor. Some studies also suggest that the condition may involve a slow loss of nerve cells or a shortage of a brain chemical called dopamine, but more research is needed to confirm this.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural and functional neuroimaging studies of OT suggest possible alterations in the cerebello-thalamo-cortical network."
+        },
+        {
+          "src": "S2",
+          "quote": "Studies have speculated a possible dopaminergic deficit in the pathogenesis of primary OT; however, the evidence in favor of this concept is not particularly robust."
+        },
+        {
+          "src": "S2",
+          "quote": "There is also limited evidence favoring the concept that primary OT is a neurodegenerative disorder, as a magnetic resonance spectroscopic imaging study revealed significant reduction in cerebral and cerebellar N-acetyl aspartate (NAA) levels, a marker of neuronal compromise or loss."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually progressive, meaning the symptoms can get worse over time. Many people with the condition report a significant drop in their quality of life, often because of fear of falling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Longitudinal observations have indicated that OT is a progressive disorder, which may be associated with a number of non-motor symptoms such as depression and cognitive impairment."
+        },
+        {
+          "src": "S2",
+          "quote": "Moreover, patients with OT have a markedly reduced quality of life."
+        },
+        {
+          "src": "S8",
+          "quote": "Our results confirm that HQoL in POT is severely affected. Fear of falling was identified as the main predictor of HQoL."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options are limited and often only provide partial relief.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is a gradually progressive condition with limited treatment options."
+        },
+        {
+          "src": "S11",
+          "quote": "Primary orthostatic tremor (POT) is a rare hyperkinetic movement disorder with limited and largely ineffective treatment options."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Frequency of the tremor",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OT is defined as a rapid tremor that appears only while standing, and chiefly affecting the lower limbs and the trunk with a characteristic frequency of 13–18 Hz."
+        }
+      ],
+      "value": "13 to 18 Hz"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of studies have reported the onset of OT in the sixth decade of life, with a preponderance for female gender."
+        }
+      ],
+      "value": "Sixth decade"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In fact, the sensation of unsteadiness may be the predominant presenting symptom in the majority of patients with OT."
+        }
+      ],
+      "value": "Unsteadiness"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A network of brain areas, including the cerebellum, may be altered in a way that is linked to the tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural and functional neuroimaging studies of OT suggest possible alterations in the cerebello-thalamo-cortical network."
+        }
+      ]
+    },
+    {
+      "text": "When a person stands still, these signals cause the leg muscles to contract and relax very quickly, creating a tremor that is usually 13 to 18 times per second.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OT is defined as a rapid tremor that appears only while standing, and chiefly affecting the lower limbs and the trunk with a characteristic frequency of 13–18 Hz."
+        }
+      ]
+    },
+    {
+      "text": "The fast muscle movements send confusing signals back to the brain about the body's position, which leads to a strong feeling of unsteadiness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We postulate that the sensation of unsteadiness arises from a tremulous disruption of proprioceptive afferent activity from the legs."
+        }
+      ]
+    },
+    {
+      "text": "The tremor can cause a disturbance that leads to increased muscle activity in the legs to stiffen the joints and increase stability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disturbance gives rise to increased co-contracting drive to the leg muscles in order to stiffen the joints and increase stability."
+        }
+      ]
+    },
+    {
+      "text": "The feeling of unsteadiness improves when the person starts walking, and both the tremor and the feeling disappear when the person sits or lies down.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The tremor is associated with a subjective sensation of unsteadiness, which improves markedly on leaning or touching sturdy objects such as walls and tables, and on starting to walk; the sensation disappears on sitting or lying down, along with resolution of the tremor."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually begins in the sixth decade of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of studies have reported the onset of OT in the sixth decade of life, with a preponderance for female gender."
+        }
+      ],
+      "age": "Sixth decade",
+      "title": "Sixth decade"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected. The muscles in the legs tremor rapidly when standing still.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OT is defined as a rapid tremor that appears only while standing, and chiefly affecting the lower limbs and the trunk with a characteristic frequency of 13–18 Hz."
+        }
+      ],
+      "part": "Legs",
+      "name": "Legs"
+    },
+    {
+      "text": "The tremor can also affect the trunk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OT is defined as a rapid tremor that appears only while standing, and chiefly affecting the lower limbs and the trunk with a characteristic frequency of 13–18 Hz."
+        }
+      ],
+      "part": "Trunk",
+      "name": "Trunk"
+    },
+    {
+      "text": "Brain scans suggest possible changes in the cerebellum and other areas of the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural and functional neuroimaging studies of OT suggest possible alterations in the cerebello-thalamo-cortical network."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor may need to feel the legs or listen for a thumping sound to suspect the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "On visual inspection, OT is characterized by rapid tremor of the legs, and palpation and auscultation reveal the presence of a thrill and a thumping sound (helicopter sign), respectively."
+        }
+      ]
+    },
+    {
+      "text": "A surface electromyography (EMG) test is of additional importance for confirming the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thus, confirmation of the diagnosis by surface electromyography (EMG) is of additional importance."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be difficult to distinguish from other movement problems, such as orthostatic myoclonus, based on a physical exam alone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the aforementioned signs and symptoms may not be sensitive and it can be challenging to distinguish OT from orthostatic myoclonus (OM) by clinical evaluation alone."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Early reports thought orthostatic tremor was a type of essential tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial reports presumed OT to be a variant of essential tremor (ET), as there are reports of the presence of postural and kinetic tremor of the upper limbs in patients with OT, and a family history of ET in patients with OT has been reported in a number of published case series."
+        }
+      ],
+      "name": "Essential tremor"
+    },
+    {
+      "text": "This condition can look similar to orthostatic tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the aforementioned signs and symptoms may not be sensitive and it can be challenging to distinguish OT from orthostatic myoclonus (OM) by clinical evaluation alone."
+        }
+      ],
+      "name": "Orthostatic myoclonus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Gabapentin is a medication that has been shown to reduce tremor and improve balance in small studies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The findings confirm that gabapentin is an effective treatment for OT, reducing both tremor and postural instability and improving quality of life, and support its use as add-on or first-line therapy for OT."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "To reduce tremor and improve balance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam was tested in a small study but was found to be ineffective for treating the tremor.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conclusions Levetiracetam is ineffective in the treatment of orthostatic tremor."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "To reduce tremor",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Botulinum toxin was tested in a small study but did not improve the feeling of unsteadiness.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In conclusion, treatment with 200 mU of abobotulinumtoxinA in the tibialis anterior does not alter subjective experience of unsteadiness in POT."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "To reduce unsteadiness",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Perampanel is a medication that some people continue to take because it improves their daily functioning and mental health.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Seventeen patients continued taking perampanel, demonstrating improvements in social functioning, fewer emotional role limitations, better mental health, and reduced pain compared to those who discontinued."
+        }
+      ],
+      "name": "Perampanel",
+      "use": "To improve daily functioning and mental health",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one report, a type of brain operation called deep brain stimulation was used on a part of the brain called the VIM nucleus of the thalamus. It was safe, patients tolerated it well, and most patients kept getting better.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Merola et al. reported that DBS of the VIM nucleus of the thalamus is safe, well tolerated, and yields sustained benefit in a majority of the patients so treated."
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "To reduce tremor",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not known to be inherited in a specific pattern, and it is not considered a genetic disease in the traditional sense.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition often report a significant drop in their quality of life, largely because of a constant fear of falling.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our results confirm that HQoL in POT is severely affected. Fear of falling was identified as the main predictor of HQoL."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "The condition can be associated with other symptoms, such as depression and cognitive changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Longitudinal observations have indicated that OT is a progressive disorder, which may be associated with a number of non-motor symptoms such as depression and cognitive impairment."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a shortage of dopamine in the brain?",
+      "a": {
+        "text": "Some studies suggest that there is a shortage of dopamine, a brain chemical that helps control movement.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The study suggests a presynaptic dopaminergic deficit in primary OT."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies have not found any evidence of a dopamine shortage in people with the condition.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "subsequent studies based on molecular imaging did not find any evidence of a presynaptic dopaminergic deficit in patients with primary OT"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my symptoms?",
+        "What tests do I need to confirm the diagnosis?",
+        "How will this condition change over time?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the suggested treatment?",
+        "How long will it take to see if the treatment is working?",
+        "What should I do if the treatment does not work?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "Are there any safety measures I should take to prevent falls?",
+        "What kind of support or therapy can help with balance?",
+        "How can I manage the fear of falling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood, and it is not clear why some people develop it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary OT remains an enigmatic movement disorder and its pathogenesis and neural correlates are not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether the condition is a neurodegenerative disorder, meaning a condition that involves the slow loss of nerve cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "So far, only one study using MRS has provided evidence that OT could be a cerebellar neurodegenerative disorder and this notion needs to be confirmed by further studies."
+        }
+      ]
+    }
+  ]
+}

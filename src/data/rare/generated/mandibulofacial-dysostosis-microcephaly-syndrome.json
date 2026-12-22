@@ -1,0 +1,470 @@
+{
+  "orpha": "79113",
+  "slug": "mandibulofacial-dysostosis-microcephaly-syndrome",
+  "name": "Mandibulofacial dysostosis-microcephaly syndrome",
+  "synonyms": [
+    "MFDM syndrome",
+    "Mandibulofacial dysostosis, Guion-Almeida type"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79113",
+      "url": "https://www.orpha.net/en/disease/detail/79113",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wang 2026: Recurrent mandibulofacial dysostosis, Guion-Almeida type in consecutive pregnancies due to maternal mosaicism of a novel EFTUD2 variant: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-025-05741-x",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Huang 2016: Mandibulofacial Dysostosis with Microcephaly: Mutation and Database Update",
+      "url": "https://doi.org/10.1002/humu.22924",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Li 2022: [Clinical case analysis and literature review of mandibulofacial dysostosis with microcephaly syndrome]",
+      "url": "https://doi.org/10.13201/j.issn.2096-7993.2022.01.008",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mandibulofacial dysostosis-microcephaly syndrome is a rare genetic condition that affects the development of the face, ears, and brain. It is caused by a change in the EFTUD2 gene and is usually passed down in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Mandibulofacial dysostosis-microcephaly syndrome. ORPHA:79113. Also called: MFDM syndrome; Mandibulofacial dysostosis, Guion-Almeida type."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: EFTUD2."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mandibulofacial dysostosis-microcephaly syndrome (MFDM) is a rare autosomal dominant disorder caused by pathogenic variants in the EFTUD2 gene. The condition is characterized by craniofacial malformations, microcephaly, and intellectual disability. Over 170 cases have been documented in the literature, with the exact prevalence remaining unclear due to its rarity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        },
+        {
+          "src": "S2",
+          "quote": "The exact prevalence of MFDGA remains unclear due to its rarity and the variability in clinical presentation; however, over 170 cases have been documented in the literature."
+        }
+      ]
+    },
+    {
+      "text": "The EFTUD2 gene makes a protein called U5-116KD. This protein is a type of enzyme that helps the cell process genetic instructions. It is a key part of a structure called the U5 small nuclear ribonucleoprotein, which is involved in preparing messenger RNA. Having only one working copy of this gene, rather than two, is the main cause of the condition. This can happen because of different kinds of changes in the gene, such as missense, nonsense, frameshift, or splice site changes, or because part or all of the gene is missing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EFTUD2 gene encodes a 974-amino-acid protein, U5-116KD, that functions as a spliceosomal GTPase and serves as a core component of the U5 small nuclear ribonucleoprotein involved in pre-messenger RNA (mRNA) splicing."
+        },
+        {
+          "src": "S2",
+          "quote": "It has been established that haploinsufficiency of the EFTUD2 gene (OMIM 603892) caused by missense, nonsense, frameshift, splice site variants, as well as complete or partial gene deletions, is accountable for MFDGA."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing has identified 76 distinct mutations and seven microdeletions in the EFTUD2 gene. Among point mutations, missense substitutions are less common (18%) compared to stop-gain (38%) and splicing (43%) mutations. In most cases where the origin is known, the mutation is de novo (75%), though some are dominantly inherited (19%) or due to germline mosaicism (6%).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenic EFTUD2 variants comprise 76 distinct mutations and seven microdeletions."
+        },
+        {
+          "src": "S3",
+          "quote": "Among point mutations, missense substitutions are infrequent (14 out of 76; 18%) relative to stop-gain (29 out of 76; 38%), and splicing (33 out of 76; 43%) mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "Where known, mutation origin was de novo in 48 out of 64 individuals (75%), dominantly inherited in 12 out of 64 (19%), and due to proven germline mosaicism in four out of 64 (6%)."
+        }
+      ]
+    },
+    {
+      "text": "Finding the condition before birth can be hard, but it is possible. Ultrasound scans may show a small jaw, too much fluid around the baby, a small or missing stomach bubble, or a small head. A small jaw is the most common sign seen before birth, found in 66.7% of cases. These ultrasound signs are not unique to this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The literature review indicated isolated or nonisolated prenatal ultrasound abnormalities, such as micrognathia, polyhydramnios, a small or absent stomach bubble, and microcephaly, may serve as valuable indications for prenatal diagnosis of Mandibulofacial dysostosis, Guion-Almeida type."
+        },
+        {
+          "src": "S2",
+          "quote": "In nine cases of MFDGA with gestational age (including two fetuses in this study), micrognathia has the highest prevalence, reaching 66.7% (6/9) (Supplementary Table 1)."
+        },
+        {
+          "src": "S2",
+          "quote": "It is noteworthy that, although the EFTUD2 gene variant was detected through WES technology in this study, it must be emphasized that the ultrasound abnormalities mentioned above are not specific indications of MFDGA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: EFTUD2."
+        }
+      ],
+      "value": "EFTUD2 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the EFTUD2 gene occurs, which can be inherited from a parent or happen for the first time in a child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Where known, mutation origin was de novo in 48 out of 64 individuals (75%), dominantly inherited in 12 out of 64 (19%), and due to proven germline mosaicism in four out of 64 (6%)."
+        }
+      ]
+    },
+    {
+      "text": "The EFTUD2 gene normally makes a protein that helps with a process called RNA splicing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EFTUD2 gene encodes a 974-amino-acid protein, U5-116KD, that functions as a spliceosomal GTPase and serves as a core component of the U5 small nuclear ribonucleoprotein involved in pre-messenger RNA (mRNA) splicing."
+        }
+      ]
+    },
+    {
+      "text": "When the gene is not working properly, it affects the development of the face, ears, and brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the characteristic features of the syndrome, including a small head, underdeveloped jaw and cheeks, ear problems, and hearing loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, babies may show signs of the condition, including a small head, facial differences, and ear abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Secondary microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the outer ear: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "In childhood, microcephaly is virtually universal, meaning most children will have a smaller than average head size.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Microcephaly is virtually universal in childhood, with some adults exhibiting late \"catch-up\" growth and normocephaly at maturity."
+        }
+      ],
+      "age": "Childhood",
+      "title": "In childhood"
+    },
+    {
+      "text": "Some adults may experience late catch-up growth in head size, leading to a normal head size by maturity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Microcephaly is virtually universal in childhood, with some adults exhibiting late \"catch-up\" growth and normocephaly at maturity."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "In adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face and skull are significantly affected, with features including a small head (microcephaly), underdeveloped cheeks and jaw (malar and mandibular hypoplasia), and a small chin (micrognathia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and skull",
+      "name": "Craniofacial features"
+    },
+    {
+      "text": "The ears are often affected, with external ear malformations and hearing loss being common features of the syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ear abnormalities"
+    },
+    {
+      "text": "The brain is affected, with microcephaly being a highly penetrant feature. Some individuals may also have structural brain malformations or atrophy of cerebral white matter.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Highly penetrant clinical features include, microcephaly, first and second arch craniofacial malformations, and hearing loss; esophageal atresia is present in an estimated ∼27%."
+        },
+        {
+          "src": "S3",
+          "quote": "Occasionally reported anomalies, include vestibular and ossicular malformations, reduced mouth opening, atrophy of cerebral white matter, structural brain malformations, and epibulbar dermoid."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain development"
+    },
+    {
+      "text": "The esophagus may be affected, with esophageal atresia present in an estimated 27% of individuals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Highly penetrant clinical features include, microcephaly, first and second arch craniofacial malformations, and hearing loss; esophageal atresia is present in an estimated ∼27%."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophageal atresia"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "An ultrasound scan before birth may show signs like a small jaw, too much fluid, a small or missing stomach bubble, or a small head. These signs can mean that more genetic tests are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The literature review indicated isolated or nonisolated prenatal ultrasound abnormalities, such as micrognathia, polyhydramnios, a small or absent stomach bubble, and microcephaly, may serve as valuable indications for prenatal diagnosis of Mandibulofacial dysostosis, Guion-Almeida type."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests, such as whole exome sequencing, can find harmful changes in the EFTUD2 gene. It is important to remember that ultrasound signs are not unique to this condition and can be seen with other problems. Because of this, a test called chromosomal microarray analysis or copy number variation sequencing should be considered as a first step in diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is noteworthy that, although the EFTUD2 gene variant was detected through WES technology in this study, it must be emphasized that the ultrasound abnormalities mentioned above are not specific indications of MFDGA."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, chromosomal microarray analysis or CNV-seq should be considered as a first-tier diagnostic approach."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Cochlear implantation may be considered for individuals with hearing loss. The key challenge in this procedure is to avoid damaging the malformed facial nerve during the operation. The effectiveness of speech rehabilitation after the procedure depends on various factors, including the patient's intelligence development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In order to solve the problem of hearing loss, the patient was further performed bilateral cochlear implantation, and part of the electrodes responded well during and after operation."
+        },
+        {
+          "src": "S4",
+          "quote": "The key problem of cochlear implantation for this kind of patient is to avoid damaging the malformed facial nerve during the operation.The effect of speech rehabilitation after cochlear implant operation is related to many factors such as intelligence development of the patients."
+        }
+      ],
+      "name": "Cochlear implantation",
+      "use": "Hearing loss",
+      "watch": "Risk of damaging the malformed facial nerve during surgery; speech rehabilitation effectiveness depends on patient's intelligence development",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "In most cases where the origin is known, the mutation is de novo (75%). Some cases are dominantly inherited (19%) or due to germline mosaicism (6%).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Where known, mutation origin was de novo in 48 out of 64 individuals (75%), dominantly inherited in 12 out of 64 (19%), and due to proven germline mosaicism in four out of 64 (6%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    },
+    {
+      "text": "If the mutation is de novo, the recurrence risk for future pregnancies is generally low, though germline mosaicism in a parent can increase this risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This variant was not identified in the couples’ blood through Sanger sequencing, so the physician concluded that it occurred de novo , and its recurrence risk in future pregnancies would be rather low."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, we suggest that even if Sanger sequencing reveals an EFTUD2 variant as “ de novo ” in prenatal diagnosis, the risk of germline mosaicism cannot be ignored for genetic counseling and reproductive guidance."
+        }
+      ],
+      "q": "What is the chance of having another child with the condition?"
+    },
+    {
+      "text": "Genetic counseling is recommended for families. Prenatal testing may be considered for subsequent pregnancies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therefore, comprehensive genetic counseling and consideration of prenatal testing for subsequent pregnancies are advised."
+        }
+      ],
+      "q": "What genetic counseling and testing options are available?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may have learning difficulties. Their speech and language may also develop more slowly than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Learning and development"
+    },
+    {
+      "text": "Hearing loss is a typical feature of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibulofacial dysostosis, Guion-Almeida type (MFDGA, OMIM no. 610,536), also known as mandibulofacial dysostosis with microcephaly, is a rare autosomal dominant disorder, typically characterized by microcephaly, malar and mandibular hypoplasia, external ear malformations, hearing loss, and intellectual disability."
+        }
+      ],
+      "title": "Hearing and communication"
+    },
+    {
+      "text": "Feeding problems are very common in people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Feeding"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis, and what does the result mean for our family?",
+        "Are there any other conditions that could explain these symptoms, and how do we know this is the right diagnosis?",
+        "What support services are available to help with feeding, hearing, and developmental delays?"
+      ]
+    },
+    {
+      "when": "For the child's care",
+      "qs": [
+        "What is the best approach to managing feeding difficulties, and are there any special diets or techniques we should try?",
+        "How often should we have hearing checks, and what are the options if hearing loss worsens?",
+        "What kind of developmental support or therapy would be most helpful for our child?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of having another child with this condition, and what testing options are available for future pregnancies?",
+        "Should other family members be tested for the genetic mutation, and if so, how?",
+        "Are there any support groups or resources for families dealing with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly how many people have this condition. This is because it is rare and the signs can vary from person to person. However, more than 170 cases have been reported in medical records.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact prevalence of MFDGA remains unclear due to its rarity and the variability in clinical presentation; however, over 170 cases have been documented in the literature."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet certain that certain ultrasound signs before birth are directly linked to this condition. This is because the studies so far have looked at only small numbers of people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nevertheless, the small sample size precludes definitive confirmation of the direct correlation between these anomalies and MFDGA, underscoring the need for future research."
+        }
+      ]
+    }
+  ]
+}

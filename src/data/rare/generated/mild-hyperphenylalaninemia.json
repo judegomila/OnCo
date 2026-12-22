@@ -1,0 +1,396 @@
+{
+  "orpha": "79651",
+  "slug": "mild-hyperphenylalaninemia",
+  "name": "Mild hyperphenylalaninemia",
+  "synonyms": [
+    "Mild HPA",
+    "Non-PKU HPA",
+    "mHPA"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79651",
+      "url": "https://www.orpha.net/en/disease/detail/79651",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rostampour 2022: Cognitive function in untreated subjects with mild hyperphenylalaninemia: a systematic review",
+      "url": "https://doi.org/10.1007/s10072-022-06194-6",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Levy 2003: Pregnancy experiences in the woman with mild hyperphenylalaninemia",
+      "url": "https://doi.org/10.1542/peds.112.s4.1548",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Randell 2022: Outcomes in mild hyperphenylalaninemia: a comparison with PKU and healthy controls across cognition, behaviour, and quality of life",
+      "url": "https://doi.org/10.26635/6965.5949",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Cabalska 2000: [Serum tyrosine in children with phenylketonuria and mild hyperphenylalaninemia]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11013857/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mild hyperphenylalaninemia is a condition passed down from parents. It is also known as mild HPA, non-PKU HPA, or mHPA. It is inherited in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Mild hyperphenylalaninemia. ORPHA:79651. Also called: Mild HPA; Non-PKU HPA; mHPA."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mild hyperphenylalaninemia is an autosomal recessive condition that typically presents in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal. Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "A study comparing untreated individuals with mild hyperphenylalaninemia to those with phenylketonuria and healthy controls found normal ability, including executive function, in the mild hyperphenylalaninemia group. However, the authors noted that the small sample size meant there was insufficient evidence to safely exclude the presence of cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HPA participants showed normal ability, including executive ability. Power was limited by the small sample."
+        },
+        {
+          "src": "S4",
+          "quote": "While there was insufficient evidence to warrant treatment, there was also insufficient evidence to safely exclude the presence of cognitive impairment."
+        }
+      ]
+    },
+    {
+      "text": "Regarding pregnancy, a study found that maternal phenylalanine levels naturally decrease during pregnancy in untreated mothers with mild hyperphenylalaninemia. Birth measurements in offspring were within normal limits and only one child had a congenital heart defect.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maternal phenylalanine (Phe) levels in the untreated pregnancies decreased during pregnancy for average Phe exposure of 270 +/- 84 micromol/L, virtually identical to the level of 269 +/- 136 micromol/L in the 8 treated pregnancies."
+        },
+        {
+          "src": "S3",
+          "quote": "Birth measurements in the 50 offspring from untreated pregnancies were within normal limits with z scores of -0.25 for weight, 0.28 for length, and -0.63 for head circumference, although birth head circumference was negatively correlated with maternal APL (r = -0.30)."
+        },
+        {
+          "src": "S3",
+          "quote": "Only 1 offspring had congenital heart disease."
+        }
+      ]
+    },
+    {
+      "text": "Current evidence is insufficient to state that treatment is not required for all patients with mHPA to preserve cognitive status, particularly those with phenylalanine levels between 360 and 600 μmol/L. Further studies with larger sample sizes and standardized cognitive evaluation tools are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In conclusion, current knowledge is insufficient to state that treatment is not required for HPA patients to preserve their cognitive status, especially in patients with Phe levels of 360-600 μmol/L."
+        },
+        {
+          "src": "S2",
+          "quote": "Further studies with a larger sample size and standardized cognitive function evaluation tools are needed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Phenylalanine levels generally considered safe",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is suggested that Phe levels between 120 and 360 μmol/L are generally safe."
+        }
+      ],
+      "value": "120-360 μmol/L"
+    },
+    {
+      "text": "Pregnancy outcome in untreated mothers with mild hyperphenylalaninemia levels no more than 600 micromol/L",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maternal non-PKU MHP no more than 600 micromol/L does not require dietary therapy. The naturally lower Phe level during pregnancy seems to protect against teratogenesis."
+        }
+      ],
+      "value": "No dietary therapy required"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "For some individuals, there may be subtle effects on attention or working memory.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in one study, relative defects in attention and working memory were reported."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and Neonatal period: The condition typically presents or is detected during this time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Early Childhood"
+    },
+    {
+      "text": "Early childhood (3 to 6 years): In a study of children with mild hyperphenylalaninemia, tyrosine levels were higher than in children with phenylketonuria, but this did not affect their normal thinking development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Statistically significant differences between patient groups were found only in 3 and 6 years old children (lower tyrosine values in PKU patients)."
+        },
+        {
+          "src": "S5",
+          "quote": "The level of tyrosine deficiency in the analysed patient groups did not influence their normal intellectual development."
+        }
+      ],
+      "age": "3-6 years",
+      "title": "Childhood and Adolescence"
+    },
+    {
+      "text": "Childhood and Adolescence (6-15 years): A study of individuals in this age range with untreated mild hyperphenylalaninemia showed normal ability, including executive function, compared to healthy controls.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Six individuals (aged 6 to 15) with untreated HPA were compared with six age and gender matches with PKU, and six healthy controls on the Wechsler Intelligence Scale for Children, 5th edition; Wechsler Individual Achievement Test, 2nd edition; Trail-Making test; Contingency Naming Test; and Oral Fluency test."
+        },
+        {
+          "src": "S4",
+          "quote": "HPA participants showed normal ability, including executive ability."
+        }
+      ],
+      "age": "6-15 years",
+      "title": "Childhood and Adolescence"
+    },
+    {
+      "text": "Adulthood and Pregnancy: In women with mHPA, phenylalanine levels naturally decrease during pregnancy, which appears to protect the developing baby from harm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maternal phenylalanine (Phe) levels in the untreated pregnancies decreased during pregnancy for average Phe exposure of 270 +/- 84 micromol/L, virtually identical to the level of 269 +/- 136 micromol/L in the 8 treated pregnancies."
+        },
+        {
+          "src": "S3",
+          "quote": "The naturally lower Phe level during pregnancy seems to protect against teratogenesis."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "In children, mild hyperphenylalaninemia has been linked with normal thinking development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The level of tyrosine deficiency in the analysed patient groups did not influence their normal intellectual development."
+        }
+      ],
+      "part": "Development",
+      "name": "Intellectual Development"
+    },
+    {
+      "text": "In pregnant women with mHPA, the condition does not appear to cause birth defects, as phenylalanine levels naturally drop during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Birth measurements in the 50 offspring from untreated pregnancies were within normal limits with z scores of -0.25 for weight, 0.28 for length, and -0.63 for head circumference, although birth head circumference was negatively correlated with maternal APL (r = -0.30)."
+        },
+        {
+          "src": "S3",
+          "quote": "The naturally lower Phe level during pregnancy seems to protect against teratogenesis."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Pregnancy Outcomes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition typically presents in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mild hyperphenylalaninemia can be mistaken for phenylketonuria. A Phe/Tyr score may help differentiate between the two conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was observed that evaluation of Phe/Tyr score value might be usefull in differentiation between PKU and mild hyperphenylalaninaemia."
+        }
+      ],
+      "name": "Phenylketonuria (PKU)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A diet change is not needed for a mother with mild HPA of 600 micromoles per litre or less during pregnancy, because natural phenylalanine levels fall enough to protect the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maternal non-PKU MHP no more than 600 micromol/L does not require dietary therapy. The naturally lower Phe level during pregnancy seems to protect against teratogenesis."
+        }
+      ],
+      "name": "Dietary therapy",
+      "use": "Pregnancy management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the affected gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with mHPA do not require dietary therapy during pregnancy if their phenylalanine levels are no more than 600 μmol/L, as levels naturally decrease and protect the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maternal non-PKU MHP no more than 600 micromol/L does not require dietary therapy. The naturally lower Phe level during pregnancy seems to protect against teratogenesis."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is treatment necessary?",
+      "a": {
+        "text": "Some evidence suggests that phenylalanine levels between 120 and 360 micromol/L are generally safe.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "It is suggested that Phe levels between 120 and 360 μmol/L are generally safe."
+          }
+        ]
+      },
+      "b": {
+        "text": "We do not yet know enough to say that no treatment is needed for every person with this condition, to keep their thinking skills safe. This is especially true for people whose phenylalanine levels are between 360 and 600 micromoles per litre.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In conclusion, current knowledge is insufficient to state that treatment is not required for HPA patients to preserve their cognitive status, especially in patients with Phe levels of 360-600 μmol/L."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is my child's phenylalanine level and how does it compare to the safe range?",
+        "Does my child need any regular monitoring or check-ups?",
+        "Are there any specific signs we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Pregnancy",
+      "qs": [
+        "Do I need to change my diet before or during pregnancy?",
+        "How will my phenylalanine levels be monitored during pregnancy?",
+        "What are the risks to my baby if my levels are higher than 600 μmol/L?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Could this condition affect my child's learning or attention in school?",
+        "Are there any lifestyle changes or supplements that might help?",
+        "How often should we see a specialist for follow-up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether treatment is required for all patients with mHPA to preserve cognitive status, particularly those with phenylalanine levels between 360 and 600 μmol/L.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In conclusion, current knowledge is insufficient to state that treatment is not required for HPA patients to preserve their cognitive status, especially in patients with Phe levels of 360-600 μmol/L."
+        }
+      ]
+    },
+    {
+      "text": "Further studies with larger sample sizes and standardized cognitive function evaluation tools are needed to fully understand the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further studies with a larger sample size and standardized cognitive function evaluation tools are needed."
+        }
+      ]
+    }
+  ]
+}

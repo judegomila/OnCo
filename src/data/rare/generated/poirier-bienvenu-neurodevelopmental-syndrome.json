@@ -1,0 +1,366 @@
+{
+  "orpha": "689397",
+  "slug": "poirier-bienvenu-neurodevelopmental-syndrome",
+  "name": "Poirier-Bienvenu neurodevelopmental syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:689397",
+      "url": "https://www.orpha.net/en/disease/detail/689397",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ballardin 2022: Comparing Two Neurodevelopmental Disorders Linked to CK2: Okur-Chung Neurodevelopmental Syndrome and Poirier-Bienvenu Neurodevelopmental Syndrome-Two Sides of the Same Coin?",
+      "url": "https://doi.org/10.3389/fmolb.2022.850559",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Li 2024: Genetic analysis and literature review of a Poirier-Bienvenu neurodevelopmental syndrome family line caused by a de novo frameshift variant in CSNK2B",
+      "url": "https://doi.org/10.1002/mgg3.2327",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hu 2026: Genotype-informed clinical subtyping and treatment landscape of CSNK2B-related Poirier-Bienvenu neurodevelopmental syndrome",
+      "url": "https://doi.org/10.1186/s13023-026-04600-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "This is a very rare genetic condition that affects brain development and causes seizures, usually starting in infancy. It slows down learning and movement, and may also affect speech and thinking.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "The primary manifestations of CSNK2B -related diseases include early-onset seizures, developmental delays, and intellectual disabilities."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Poirier-Bienvenu neurodevelopmental syndrome (POBINDS) is a rare condition caused by changes in the CSNK2B gene. This gene makes a part of a protein called CK2. Most cases start in infancy, with seizures often appearing before the age of one.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Poirier-Bienvenu neurodevelopmental syndrome (POBINDS) is associated with a pathogenic variant in the CSNK2B gene, leading to rare autosomal dominant neurodevelopmental disorders. This gene encodes the beta regulatory subunit of casein kinase 2 (CK2β), which is integral to the CK2 holoenzyme."
+        },
+        {
+          "src": "S5",
+          "quote": "Among 108 patients with available age-at-onset data, 78 (72.2%) had seizure onset within the first year of life, and the median onset age was 6 months."
+        }
+      ]
+    },
+    {
+      "text": "The most common seizure type is generalized tonic-clonic seizures, where the whole body stiffens and jerks. Many children also have focal seizures, which start in one part of the brain. About 90% of people with this condition develop epilepsy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "90% of POBINDS patients present epilepsy and 42% of those suffer from generalized tonic-clonic seizures (GTCS)."
+        },
+        {
+          "src": "S5",
+          "quote": "Generalized tonic-clonic seizures (67/115) and focal seizures (32/115) were the most frequent classifiable seizure types."
+        }
+      ]
+    },
+    {
+      "text": "Development is slower than usual. Children may take until about two years old to walk and speak. Thinking and learning are often affected, with most people having some level of intellectual disability. Movement may feel weak or floppy, a state known as hypotonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "POBINDS patients achieve walking and talking on average around the second year of life (22.5 and 24.5 months, respectively)"
+        },
+        {
+          "src": "S2",
+          "quote": "intellectual disability seems to be more prominent in OCNDS compared to POBINDS patients, with 94 and 85% of patients affected, respectively"
+        },
+        {
+          "src": "S2",
+          "quote": "hypotonia (77% for both OCDNS and POBINDS)"
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing symptoms. Anti-seizure medicines are the most commonly used, with valproate and levetiracetam being the most frequently reported. Rehabilitation exercises can help with movement and language.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Valproate and levetiracetam were the most frequently reported antiseizure medications."
+        },
+        {
+          "src": "S4",
+          "quote": "Rehabilitation exercises can be performed to improve ID, LD, motor, and language impairments, which remains a challenge for the treatment of POBINDS disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1 million"
+    },
+    {
+      "text": "Most babies have their first seizure within the first year of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among 108 patients with available age-at-onset data, 78 (72.2%) had seizure onset within the first year of life, and the median onset age was 6 months."
+        }
+      ],
+      "value": "Median 6 months"
+    },
+    {
+      "text": "About nine in ten people with this condition have epilepsy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "90% of POBINDS patients present epilepsy"
+        }
+      ],
+      "value": "90%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the CSNK2B gene affects a protein called CK2, which may lead to epilepsy and neurodevelopmental changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Consequently, disruption of CK2β may biologically induce epilepsy and various neurodevelopmental phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "A change in the CSNK2B gene can lead to seizures, which often begin in early infancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Consequently, disruption of CK2β may biologically induce epilepsy and various neurodevelopmental phenotypes."
+        },
+        {
+          "src": "S5",
+          "quote": "Among 108 patients with available age-at-onset data, 78 (72.2%) had seizure onset within the first year of life, and the median onset age was 6 months."
+        }
+      ]
+    },
+    {
+      "text": "The same changes that cause seizures are also linked to delays in moving, speaking, and learning.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The primary manifestations of CSNK2B -related diseases include early-onset seizures, developmental delays, and intellectual disabilities."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the mix of seizures and slower brain development shapes the child's abilities, which is why each person's experience is different.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CSNK2B-related POBINDS is characterized by early-onset epilepsy, which presents with a broad spectrum of seizure types and developmental variability."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants: Seizures often start in the first few months of life. Babies may have weak muscles (hypotonia).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among 108 patients with available age-at-onset data, 78 (72.2%) had seizure onset within the first year of life, and the median onset age was 6 months."
+        },
+        {
+          "src": "S2",
+          "quote": "hypotonia (77% for both OCDNS and POBINDS)"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Toddlers: Walking and speaking tend to happen around the second year of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "POBINDS patients achieve walking and talking on average around the second year of life (22.5 and 24.5 months, respectively)"
+        }
+      ],
+      "age": "Toddlerhood",
+      "title": "Delayed milestones"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effects are on the brain, causing slower thinking, and weaker muscle tone throughout the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both conditions are predominantly caused by de novo missense or nonsense mono-allelic variants. They are characterized by a generalized developmental delay, intellectual disability, behavioral problems (hyperactivity, repetitive movements and social interaction deficits), hypotonia, motricity and verbalization deficits."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "Weak muscles (hypotonia) can contribute to feeding difficulties and delays in motor development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A majority of patients (OCNDS: 77%; POBINDS 75%, , ) suffers from hypotonia early in life, which contributes to feeding difficulties as well as delays in motor development."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Musculoskeletal"
+    },
+    {
+      "text": "Many people have differences in their physical appearance that doctors call \"dysmorphic features\".",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dysmorphic features were therefore reported in 51 of 55 evaluable patients (92.7%)"
+        }
+      ],
+      "part": "Face and body shape",
+      "name": "Physical appearance"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually suspect this condition based on clinical symptoms. It is mostly diagnosed through a genetic test that looks for changes in the CSNK2B gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, POBINDS is mostly diagnosed by genetic testing based on clinical symptoms and phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition looks very similar, but seizures are much less common in Okur-Chung syndrome than in Poirier-Bienvenu syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One of the main features of POBINDS is epilepsies, which are present with much lower prevalence in patients with OCNDS."
+        }
+      ],
+      "name": "Okur-Chung neurodevelopmental syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproate is a medicine used to stop seizures. It is one of the most common choices for people with this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Valproate and levetiracetam were the most frequently reported antiseizure medications."
+        }
+      ],
+      "name": "Valproate",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is another common anti-seizure medicine. Like valproate, it is one of the most frequently reported choices.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Valproate and levetiracetam were the most frequently reported antiseizure medications."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation exercises can help with movement and language.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rehabilitation exercises can be performed to improve ID, LD, motor, and language impairments, which remains a challenge for the treatment of POBINDS disease."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "To support movement, learning, and speech",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "Does the type of gene change predict how severe the condition will be?",
+      "a": {
+        "text": "Some researchers think changes in a specific area of the protein (the zinc-finger domain) might lead to a milder course and easier-to-control seizures.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Zhang et al. and Li et al. suggested that variants in zinc finger structural domain cause a milder POBINDS phenotype and that epilepsy is more easily controlled."
+          }
+        ]
+      },
+      "b": {
+        "text": "Others suggest that changes in the zinc-finger or C-terminal areas actually cause a more severe form of the condition.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In contrast, Ballardin et al. suggested that variants in the zinc finger and/or C‐terminal structural domains appear to have a more severe phenotype than variants in the N‐terminal region in patients with POBINDS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before starting a new medicine",
+      "qs": [
+        "What are the most common side effects of this anti-seizure medicine?",
+        "How will we know if the medicine is working well?",
+        "Are there any foods or other medicines we should avoid?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kinds of therapy (speech, physio) would be most helpful for our child right now?",
+        "Who can we contact for emotional support for our whole family?",
+        "What should we expect at our next clinic appointment?"
+      ]
+    },
+    {
+      "when": "Talking to relatives",
+      "qs": [
+        "Should siblings get a genetic test just to be safe?",
+        "Could this change be passed to our grandchildren?",
+        "Where can we find reliable information about this condition in our own language?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Scientists do not yet fully understand exactly how the gene change leads to seizures. More research is needed to see if certain types of changes always lead to the same result.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unfortunately, the relationship is still unclear and the specific mechanism of epilepsy in POBINDS due to CSNK2B variants is unknown (Orsini et al.,), but may be related to CK2‐mediated calmodulin phosphorylation enhancing the firing amplitude of KCNQ2 channel neurons (Kang et al.,), which needs to be confirmed and explored in further studies."
+        }
+      ]
+    }
+  ]
+}

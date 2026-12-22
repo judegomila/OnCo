@@ -1,0 +1,389 @@
+{
+  "orpha": "79319",
+  "slug": "mpi-cdg",
+  "name": "MPI-CDG",
+  "synonyms": [
+    "CDG syndrome type Ib",
+    "CDG-Ib",
+    "CDG1B",
+    "Carbohydrate deficient glycoprotein syndrome type Ib",
+    "Congenital disorder of glycosylation type 1b",
+    "Congenital disorder of glycosylation type Ib",
+    "Phosphomannose isomerase deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79319",
+      "url": "https://www.orpha.net/en/disease/detail/79319",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Martzolff 2025: Oral D-mannose therapy during pregnancy in a woman with MPI-CDG: A case report and management review",
+      "url": "https://doi.org/10.1016/j.ymgme.2025.109269",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Loh 2026: Management of pregnancy and outcomes in a woman with mannose-6-phosphate isomerase deficiency (MPI-CDG)",
+      "url": "https://doi.org/10.1016/j.ymgmr.2026.101329",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lebredonchel 2021: Variation of the serum N -glycosylation during the pregnancy of a MPI-CDG patient",
+      "url": "https://doi.org/10.1002/jmd2.12247",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MPI-CDG is a rare inherited condition that affects how the body adds sugar chains to proteins. It mainly causes liver problems, low blood sugar, and digestive issues, but it does not affect brain development.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital Disorder of Glycosylation type Ib (MPI-CDG) is a rare autosomal recessive metabolic disorder caused by deficiency of mannose-6-phosphate isomerase, resulting in impaired N-glycosylation. Unlike other CDG subtypes, MPI-CDG is not associated with neurodevelopmental impairment and is effectively treated with oral D-mannose supplementation."
+      },
+      {
+        "src": "S3",
+        "quote": "This condition is a multi-system disorder, with common features being hepatic fibrosis, protein-losing enteropathy, hyperinsulinemic hypoglycemia, and coagulopathy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MPI-CDG is a rare autosomal recessive metabolic disorder caused by a mutation in the MPI gene. The enzyme mannose-6-phosphate isomerase is needed to make mannose-6-phosphate, which is a key building block for adding sugar chains to proteins. Without enough of this building block, proteins are not built correctly, leading to problems in several body systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital Disorder of Glycosylation Type 1b (CDG Ib; OMIM 602579 ), or MPI-CDG, is a deficiency of the mannose-6-phosphate isomerase enzyme. This rare autosomal recessive inherited metabolic disease is caused by a mutation in the MPI gene (chromosomal location: 15q24.1). The mannose-6-phosphate isomerase enzyme converts fructose-6-phosphate to mannose-6-phosphate, a key component in N -glycosylation. The decreased supply of mannose-6-phosphate hence results in impaired N -glycosylation."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in infancy or early childhood. Unlike other types of congenital disorders of glycosylation, MPI-CDG does not cause intellectual disability or movement problems. The brain and nervous system are not affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike other CDGs, MPI-CDG does not present with any psychomotor or mental retardation. Clinical signs usually present in infancy and early childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Excluded (0%). Intellectual disability: Excluded (0%)."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is oral D-mannose, which provides the missing building block. This treatment is effective for most patients. Most people who do not receive D-mannose have a poor prognosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, the treatment for MPI-CDG is oral D-mannose supplementation to compensate for the decreased availability of mannose-6-phosphate. It is found to be an effective treatment, with good outcomes for most patients on D-mannose supplementation and poor prognosis in most patients who do not receive D-mannose."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy in women with MPI-CDG is possible but requires careful management. In one case, D-mannose was stopped early in pregnancy due to limited safety data, which led to a return of symptoms. Low-dose D-mannose was then restarted and symptoms resolved. Close monitoring of the liver and nutrition is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "D-mannose was discontinued at 6 weeks' gestation, due to the potential fetal toxicity observed particularly in animal models, but severe digestive symptoms and hypoglycemia relapsed. We decided to readminister D-mannose therapy at 10 weeks' gestation although data on teratogenecity in humans are lacking. Symptoms resolved rapidly when D-mannose was resumed."
+        },
+        {
+          "src": "S3",
+          "quote": "This case contributes to the limited literature on pregnancy in MPI-CDG and illustrates that successful pregnancies are possible despite advanced multisystem disease and cessation of D-mannose therapy. It highlights the importance of multidisciplinary care, close hepatic and nutritional monitoring, and the need for further studies to clarify the safety and role of D-mannose supplementation during pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Effect on the brain",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Excluded (0%). Intellectual disability: Excluded (0%)."
+        }
+      ],
+      "value": "None"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "D-mannose is the only available treatment."
+        }
+      ],
+      "value": "Oral D-mannose"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A gene called MPI does not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This rare autosomal recessive inherited metabolic disease is caused by a mutation in the MPI gene (chromosomal location: 15q24.1)."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough mannose-6-phosphate, a sugar needed for a process called N-glycosylation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mannose-6-phosphate isomerase enzyme converts fructose-6-phosphate to mannose-6-phosphate, a key component in N -glycosylation. The decreased supply of mannose-6-phosphate hence results in impaired N -glycosylation."
+        }
+      ]
+    },
+    {
+      "text": "The process of N-glycosylation is impaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The decreased supply of mannose-6-phosphate hence results in impaired N -glycosylation."
+        }
+      ]
+    },
+    {
+      "text": "This causes problems in the liver, gut, and blood clotting system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This condition is a multi-system disorder, with common features being hepatic fibrosis, protein-losing enteropathy, hyperinsulinemic hypoglycemia, and coagulopathy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Signs usually start in infancy or early childhood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical signs usually present in infancy and early childhood."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In one case, stopping treatment in adulthood led to low blood sugar and knee pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At 18 years, non-compliance with D-mannose therapy led to the brief suspension of treatment, yet her blood results remained normal. However, by age 20, she experienced hypoglycemia, leading to two hospital admissions, as well as persistent knee pain."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term effects"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver can become enlarged and scarred.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "By 9 months, she developed hepatomegaly, and a liver biopsy revealed congenital hepatic fibrosis."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver problems"
+    },
+    {
+      "text": "The gut can lose protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This condition is a multi-system disorder, with common features being hepatic fibrosis, protein-losing enteropathy, hyperinsulinemic hypoglycemia, and coagulopathy."
+        }
+      ],
+      "part": "Gut",
+      "name": "Digestive issues"
+    },
+    {
+      "text": "Blood clotting can be affected, increasing the risk of bleeding or clots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This condition is a multi-system disorder, with common features being hepatic fibrosis, protein-losing enteropathy, hyperinsulinemic hypoglycemia, and coagulopathy."
+        }
+      ],
+      "part": "Blood",
+      "name": "Clotting problems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by testing the blood for a specific pattern of transferrin or by genetic testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is by either gene analysis or isoelectric focusing of transferrin."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for coeliac disease because both cause gut problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite a small bowel biopsy showing partial villous atrophy and crypt hyperplasia, serological testing was negative for coeliac disease."
+        }
+      ],
+      "name": "Coeliac disease"
+    },
+    {
+      "text": "It can be mistaken for inflammatory bowel disease because of diarrhea and blood in the stool.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The symptoms of bloody diarrhea and protein losing enteropathy may mimic inflammatory colitis. Ulcerative colitis as a differential diagnosis was previously excluded."
+        }
+      ],
+      "name": "Inflammatory bowel disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral D-mannose is the main treatment. It provides the missing sugar and helps control symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, the treatment for MPI-CDG is oral D-mannose supplementation to compensate for the decreased availability of mannose-6-phosphate. It is found to be an effective treatment, with good outcomes for most patients on D-mannose supplementation and poor prognosis in most patients who do not receive D-mannose."
+        }
+      ],
+      "name": "Oral D-mannose",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child needs two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is possible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case contributes to the limited literature on pregnancy in MPI-CDG and illustrates that successful pregnancies are possible despite advanced multisystem disease and cessation of D-mannose therapy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In one case, growth and development were normal at age 4.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At age 4, she still had hepatomegaly, but her growth and development were normal."
+        }
+      ],
+      "title": "Growth and development"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should D-mannose be used in pregnancy?",
+      "a": {
+        "text": "Some experts say it should be avoided because of limited safety data.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "No adverse effects of D-mannose supplementation have been identified, but D-mannose supplementation is still not recommended in pregnancy as its effects in pregnancy have not been sufficiently studied."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one case, low-dose D-mannose from 10 weeks of pregnancy may be a safe option.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Low dose D-mannose treatment administered from 10 weeks' gestation could be a safe option for women with MPI-CDG."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How often will we need to check the liver and blood?",
+        "What are the signs of low blood sugar and what should we do?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How much D-mannose does my child need?",
+        "What should we do if we miss a dose?",
+        "Are there any side effects to watch for?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Can my child have a normal life?",
+        "What should we watch for as they grow older?",
+        "How will this affect pregnancy in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known why the glycosylation profile improves during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The molecular mechanism underlying this N -glycosylation rescue during MPI-CDG pregnancy further needs to be investigated."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if D-mannose is safe in pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No adverse effects of D-mannose supplementation have been identified, but D-mannose supplementation is still not recommended in pregnancy as its effects in pregnancy have not been sufficiently studied."
+        }
+      ]
+    }
+  ]
+}

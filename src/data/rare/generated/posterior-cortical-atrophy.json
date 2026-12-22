@@ -1,0 +1,864 @@
+{
+  "hub": "pca",
+  "orpha": "54247",
+  "slug": "posterior-cortical-atrophy",
+  "name": "Posterior cortical atrophy",
+  "synonyms": [
+    "Benson syndrome",
+    "Biparietal Alzheimer disease",
+    "PCA"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:54247",
+      "url": "https://www.orpha.net/en/disease/detail/54247",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Crutch 2017: Consensus classification of posterior cortical atrophy",
+      "url": "https://doi.org/10.1016/j.jalz.2017.01.014",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Yong 2023: Diagnosis and Management of Posterior Cortical Atrophy",
+      "url": "https://doi.org/10.1007/s11940-022-00745-0",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pelak 2023: Consensus recommendations for clinical assessment tools for the diagnosis of posterior cortical atrophy syndrome from the Atypical AD PIA of ISTAART",
+      "url": "https://doi.org/10.1002/dad2.12474",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Maia 2017: Visual Dysfunction in Posterior Cortical Atrophy",
+      "url": "https://doi.org/10.3389/fneur.2017.00389",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Holden 2020: Update on posterior cortical atrophy",
+      "url": "https://doi.org/10.1097/wco.0000000000000767",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Chapleau 2024: Demographic, clinical, biomarker, and neuropathological correlates of posterior cortical atrophy: an international cohort study and individual participant data meta-analysis",
+      "url": "https://doi.org/10.1016/s1474-4422(23)00414-3",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Olds 2020: Posterior Cortical Atrophy: Characteristics From a Clinical Data Registry",
+      "url": "https://doi.org/10.3389/fneur.2020.00358",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Ridha 2018: A double-blind placebo-controlled cross-over clinical trial of DONepezil In Posterior cortical atrophy due to underlying Alzheimer's Disease: DONIPAD study",
+      "url": "https://doi.org/10.1186/s13195-018-0363-1",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Suarez-Gonzalez 2019: ReadClear: An Assistive Reading Tool for People Living with Posterior Cortical Atrophy",
+      "url": "https://doi.org/10.3233/jad-190335",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT07191327: Testing Personalized High-Definition Transcranial Direct Current Stimulation (HD-tDCS) as a Treatment of Posterior Cortical Atrophy",
+      "url": "https://clinicaltrials.gov/study/NCT07191327",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Posterior cortical atrophy is a progressive brain condition that mainly affects the back of the brain, causing problems with seeing, reading and judging space. It is most often caused by Alzheimer's disease and usually starts in middle age.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Posterior cortical atrophy (PCA) is a clinico-radiological syndrome characterised by the progressive loss of higher order visuospatial, visuoperceptual and other posterior cortical functions consistent with occipito-parietal and occipito-temporal atrophy."
+      },
+      {
+        "src": "S3",
+        "quote": "retrospective and prospective neuropathological and biomarker studies have reported evidence of primary or co-existing AD pathology in > 75% of cases."
+      },
+      {
+        "src": "S3",
+        "quote": "Amongst neurodegenerative disorders, PCA tends to have a young onset presentation (83% with age at onset < 65 years) with patients affected as young as in their 40s or as old as in their 90s."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Posterior cortical atrophy is a clinico-radiological syndrome, meaning it is defined by both its symptoms and its brain scan findings. It involves progressive loss of higher visual and spatial functions, with shrinkage in the back of the brain, specifically the occipital, parietal and temporal regions. The consensus classification describes three levels: the core syndrome, whether other neurodegenerative features are present (PCA-pure or PCA-plus), and the underlying cause (such as Alzheimer's disease, Lewy body disease, corticobasal degeneration, or prion disease).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A three-level classification framework for PCA is described comprising both syndrome- and disease-level descriptions. Classification level 1 (PCA) defines the core clinical, cognitive, and neuroimaging features and exclusion criteria of the clinico-radiological syndrome. Classification level 2 (PCA-pure, PCA-plus) establishes whether, in addition to the core PCA syndrome, the core features of any other neurodegenerative syndromes are present. Classification level 3 (PCA attributable to AD [PCA-AD], Lewy body disease [PCA-LBD], corticobasal degeneration [PCA-CBD], prion disease [PCA-prion]) provides a more formal determination of the underlying cause of the PCA syndrome, based on available pathophysiological biomarker evidence."
+        },
+        {
+          "src": "S3",
+          "quote": "Posterior cortical atrophy (PCA) is a clinico-radiological syndrome characterised by the progressive loss of higher order visuospatial, visuoperceptual and other posterior cortical functions consistent with occipito-parietal and occipito-temporal atrophy."
+        }
+      ]
+    },
+    {
+      "text": "Alzheimer's disease is the most common underlying cause. In a large international study, 94% of the 145 people who had an autopsy had Alzheimer's disease, and 94% of the 299 people who had an amyloid PET scan were positive. Other causes include Lewy body disease, frontotemporal lobar degeneration, and rarely prion disease. The condition is nearly always sporadic, though rare cases have been linked to genetic mutations for familial Alzheimer's or frontotemporal dementia.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "At autopsy (145 participants from 13 centres), the most frequent neuropathological diagnosis was Alzheimer's disease (94%, 95% CI 90-97; I 2 =0%), with common co-pathologies of cerebral amyloid angiopathy (71%, 54-88; I 2 =89%), Lewy body disease (44%, 25-62; I 2 =77%), and cerebrovascular injury (42%, 24-60; I 2 =88%)."
+        },
+        {
+          "src": "S14",
+          "quote": "Amyloid-PET (299 participants from 24 centres) was positive in 94% (95% CI 90-97; I 2 =15%), whereas tau-PET (170 participants from 13 centres) was positive in 97% (93-100; I 2 =12%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Non-AD pathologies underlying PCA include Lewy body disease (LBD), frontotemporal lobar degeneration (FTLD) with tau or TDP-43 inclusions and (rarely) prion disease."
+        },
+        {
+          "src": "S3",
+          "quote": "The PCA syndrome is nearly always sporadic, though in rare cases the syndrome has been reported in patients carrying known pathogenic mutations associated with autosomal dominant AD ( PSEN1/PSEN2 ) or FTLD ( GRN , MAPT )."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is frequently delayed, often by years, because symptoms are mistaken for eye problems or psychological conditions. People commonly see eye specialists multiple times and may have their glasses changed or undergo surgery before a neurological cause is suspected. The condition is under-recognised because the visual symptoms are difficult to describe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "People with PCA often report a period of years between symptom onset and formal diagnosis. In most cases, patients will have had multiple appointments with ophthalmologists and/or optometrists before suspicion of a neurological condition is raised."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients may be told they have a psychiatric condition, symptoms related to menopause or be misdiagnosed with having a primary ocular condition or stroke. Many patients undergo repeated unsuccessful changes to glasses or surgery before discovering that their visual symptoms have a cortical basis"
+        },
+        {
+          "src": "S4",
+          "quote": "the clinical diagnosis of PCA is often delayed for months or years after initial presentation. Several factors contribute to the delay. First, the unique nature of visual symptoms is difficult for individuals to fully articulate to their health care providers, and ocular disease is usually suspected as the cause."
+        }
+      ]
+    },
+    {
+      "text": "Management is currently symptomatic. An interdisciplinary approach is recommended, tailored to the visual-spatial profile rather than a memory-led one. Early advanced care planning is advised, as is a discussion about driving safety, as most people will not be fit to drive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current treatment of PCA is symptomatic - pharmacological and non-pharmacological - and the use of most treatment options is based on small studies or expert opinion."
+        },
+        {
+          "src": "S3",
+          "quote": "Recommendations for non-pharmacological approaches include interdisciplinary management tailored to the PCA clinical profile - visual-spatial - rather than memory-led, predominantly young onset - and psychosocial implications."
+        },
+        {
+          "src": "S3",
+          "quote": "Establishing driving safety is critically important early on as most people with PCA will not be fit to drive"
+        },
+        {
+          "src": "S3",
+          "quote": "Advanced care planning should also be raised early, ideally when the patient has capacity to communicate their wishes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "At autopsy (145 participants from 13 centres), the most frequent neuropathological diagnosis was Alzheimer's disease (94%, 95% CI 90-97; I 2 =0%)"
+        }
+      ],
+      "value": "Alzheimer's disease"
+    },
+    {
+      "text": "Typical age at onset",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Mean age at symptom onset was 59·4 years (95% CI 58·9-59·8; I 2 =77%)"
+        }
+      ],
+      "value": "59.4 years"
+    },
+    {
+      "text": "A very common early symptom",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Difficulty reading was reported at presentation by 91% of patients"
+        }
+      ],
+      "value": "Difficulty reading"
+    },
+    {
+      "text": "Proportion with pure syndrome",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "80% (72-89; I 2 =98%) presented with posterior cortical atrophy pure syndrome"
+        }
+      ],
+      "value": "80%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is most often caused by Alzheimer's disease pathology.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "retrospective and prospective neuropathological and biomarker studies have reported evidence of primary or co-existing AD pathology in > 75% of cases."
+        }
+      ]
+    },
+    {
+      "text": "This causes progressive shrinkage in the occipital, parietal and temporal regions, which handle vision and spatial awareness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Posterior cortical atrophy (PCA) is a clinico-radiological syndrome characterised by the progressive loss of higher order visuospatial, visuoperceptual and other posterior cortical functions consistent with occipito-parietal and occipito-temporal atrophy."
+        }
+      ]
+    },
+    {
+      "text": "This leads to early problems with seeing objects, judging space, reading and calculating, while other cognitive domains are often preserved at first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Core features of PCA include space and object perception deficits, elements of Balint syndrome (simultanagnosia, oculomotor apraxia, optic ataxia), constructional dyspraxia, environmental agnosia, dressing apraxia, alexia, elements of Gerstmann syndrome (acalculia, agraphia, left–right disorientation, finger agnosia), alexia and apraxia, with relative sparing of other cognitive domains"
+        }
+      ]
+    },
+    {
+      "text": "Over time, language, executive function and memory begin to decline.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCA clinical progression includes early deterioration in space perception, object perception and calculation followed by decline in language, executive and episodic memory functions"
+        }
+      ]
+    },
+    {
+      "text": "In later stages, most people become functionally blind, and the condition can resemble advanced typical Alzheimer's disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At relatively early stages, PCA patients with good insight may be unable to independently read, dress or use a telephone or remote control, leading to feelings of disempowerment and depression. At later stages, most PCA patients become functionally blind carrying significant implications for care needs. Initial visual impairment accompanied by emerging cognitive and motor problems present a high risk for getting lost and falls. Late-stage PCA often resembles advanced typical AD."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most people develop symptoms before age 65, with a mean age at onset of 59.4 years. People can be affected as young as their 40s or as old as their 90s.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Mean age at symptom onset was 59·4 years (95% CI 58·9-59·8; I 2 =77%)"
+        },
+        {
+          "src": "S3",
+          "quote": "Amongst neurodegenerative disorders, PCA tends to have a young onset presentation (83% with age at onset < 65 years) with patients affected as young as in their 40s or as old as in their 90s."
+        }
+      ],
+      "age": "40s-90s",
+      "title": "Onset"
+    },
+    {
+      "text": "Early symptoms often involve difficulty with driving, reading, and missing objects that are in clear view, despite having normal visual acuity. People may become lost on a page or have trouble reading signs and clocks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early symptoms frequently relate to difficulties with driving, reading and missing objects presented in clear view despite relatively normal visual acuity"
+        },
+        {
+          "src": "S3",
+          "quote": "People may become lost on a page whilst reading [•, ] and experience problems reading signs and clocks, particularly those degrading or fragmenting visual information (e.g. through digital presentation)."
+        }
+      ],
+      "age": "Early",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "As the condition progresses, language, executive function and memory begin to decline. Most people eventually become functionally blind.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCA clinical progression includes early deterioration in space perception, object perception and calculation followed by decline in language, executive and episodic memory functions"
+        },
+        {
+          "src": "S3",
+          "quote": "At later stages, most PCA patients become functionally blind carrying significant implications for care needs."
+        }
+      ],
+      "age": "Later",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The back of the brain (occipital, parietal and temporal regions) shows shrinkage. This is the area responsible for processing vision and spatial awareness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Posterior cortical atrophy (PCA) is a clinico-radiological syndrome characterised by the progressive loss of higher order visuospatial, visuoperceptual and other posterior cortical functions consistent with occipito-parietal and occipito-temporal atrophy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Posterior cortical atrophy"
+    },
+    {
+      "text": "People have trouble seeing objects, judging space, reading, and calculating. They may become lost in familiar places or have difficulty dressing. Other cognitive domains are often preserved at first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Core features of PCA include space and object perception deficits, elements of Balint syndrome (simultanagnosia, oculomotor apraxia, optic ataxia), constructional dyspraxia, environmental agnosia, dressing apraxia, alexia, elements of Gerstmann syndrome (acalculia, agraphia, left–right disorientation, finger agnosia), alexia and apraxia, with relative sparing of other cognitive domains"
+        }
+      ],
+      "part": "Vision and cognition",
+      "name": "Visual and spatial difficulties"
+    },
+    {
+      "text": "Anxiety and depression are common, often related to the loss of independence and the unsettling nature of the cognitive decline, especially when insight is preserved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Depression and anxiety are common neuropsychiatric symptoms associated with PCA."
+        },
+        {
+          "src": "S3",
+          "quote": "Such symptoms often relate to diminished independence and unsettling cognitive decline especially in the context of relatively preserved insight"
+        }
+      ],
+      "part": "Mental health",
+      "name": "Anxiety and depression"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A doctor's examination of the nervous system and a set of brain tests are needed to diagnose the condition. Everyone should have a scan of the brain's structure, ideally using magnetic resonance imaging, which usually shows shrinkage at the back of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing the PCA clinico-radiological syndrome requires neurological and neuropsychological assessment (Table A). All individuals should have structural brain imaging, ideally with MRI, which typically reveals posterior atrophy."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI and neuropsychological assessment",
+      "who": "All individuals",
+      "start": "At diagnosis",
+      "repeat": ""
+    },
+    {
+      "text": "If the diagnosis is uncertain, scans such as FDG-PET, SPECT or repeated imaging over time may help show damage to nerve cells at the back of the brain. Tests of the fluid around the brain and blood tests may be used to rule out treatable causes or to provide evidence for underlying Alzheimer's disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In case of doubt, FDG-PET, SPECT or longitudinal imaging may help establish posterior-predominant neuronal injury."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients may undergo cerebrospinal fluid and blood tests, particularly to exclude reversible causes of dementia but also to provide evidence for underlying AD pathology or other rarer neurodegenerative diseases"
+        }
+      ],
+      "organ": "Brain",
+      "test": "FDG-PET, SPECT, CSF and blood tests",
+      "who": "When diagnosis is uncertain",
+      "start": "At diagnosis",
+      "repeat": "As recommended by the clinical team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis requires neurological and neuropsychological assessment, plus brain imaging (ideally MRI) showing atrophy in the back of the brain. The consensus criteria require insidious onset, gradual progression, prominent early disturbance of visual or other posterior cortical functions, and at least three specific cognitive features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing the PCA clinico-radiological syndrome requires neurological and neuropsychological assessment (Table A). All individuals should have structural brain imaging, ideally with MRI, which typically reveals posterior atrophy."
+        },
+        {
+          "src": "S4",
+          "quote": "Core PCA syndrome features (all 3 must be present) Insidious onset, gradual progression, prominent early disturbance of visual functions, other posterior cortical functions, or both Core PCA cognitive features (at least 3 must be present as an early or presenting feature)"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is frequently delayed because symptoms are mistaken for eye problems. People often see eye specialists multiple times and may have their glasses changed or undergo surgery before a neurological cause is suspected. The condition can also be misdiagnosed as a psychiatric condition or stroke.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "People with PCA often report a period of years between symptom onset and formal diagnosis. In most cases, patients will have had multiple appointments with ophthalmologists and/or optometrists before suspicion of a neurological condition is raised."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients may be told they have a psychiatric condition, symptoms related to menopause or be misdiagnosed with having a primary ocular condition or stroke. Many patients undergo repeated unsuccessful changes to glasses or surgery before discovering that their visual symptoms have a cortical basis"
+        }
+      ]
+    },
+    {
+      "text": "To find the underlying cause, tests such as amyloid and tau PET scans, and fluid and blood tests can be used. These can help tell Alzheimer's disease apart from other causes, such as Lewy body disease. Tau PET scans show high accuracy in telling the visual form of Alzheimer's disease apart from dementia with Lewy bodies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Amyloid/tau PET, CSF and soon plasma biomarkers can establish AD as the etiologic cause of PCA."
+        },
+        {
+          "src": "S3",
+          "quote": "tau PET shows high discriminative accuracy between PCA-AD and dementia with Lewy bodies (DLB)."
+        }
+      ]
+    },
+    {
+      "text": "Homonymous visual field defects (loss of vision in the same part of the visual field in both eyes) are increasingly recognised as an early sign. Difficulty with Ishihara colour plates, despite preserved colour perception, is a conspicuous feature that can raise suspicion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Homonymous visual field defects are increasingly recognized as an early sign in PCA, and their occurrence may, remarkably, precede the higher order visual disorder."
+        },
+        {
+          "src": "S6",
+          "quote": "Failure to read the Ishihara pseudoisochromatic plates despite preserved color perception is a conspicuous feature in many patients with simultanagnosia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Symptoms are often mistaken for a problem with the eyes themselves. People may have repeated changes to their glasses or even cataract surgery. The key difference is that in this condition, the eyes themselves are normal, and the problem is in the brain's processing of visual information.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients may be told they have a psychiatric condition, symptoms related to menopause or be misdiagnosed with having a primary ocular condition or stroke. Many patients undergo repeated unsuccessful changes to glasses or surgery before discovering that their visual symptoms have a cortical basis"
+        }
+      ],
+      "name": "Eye conditions"
+    },
+    {
+      "text": "A stroke can cause similar visual and spatial problems, but it usually starts suddenly, whereas this condition develops slowly and gets worse over time. Brain scans can help tell the two apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing PCA requires ruling out other causes of visual impairment (cortical and ocular), the most common of which is stroke, which can be distinguished from the insidious and progressive PCA course, lack of acute presentation and imaging appearances."
+        }
+      ],
+      "name": "Stroke"
+    },
+    {
+      "text": "Both conditions can show reduced activity at the back of the brain on a type of scan, which can make diagnosis uncertain. However, a different type of scan shows high accuracy in telling the visual form of Alzheimer's disease apart from dementia with Lewy bodies. Early visual hallucinations and a condition where people act out their dreams might point to dementia with Lewy bodies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDG-PET regional hypometabolism in PCA and LBD somewhat overlap, which can lead to diagnostic uncertainty, whilst tau PET shows high discriminative accuracy between PCA-AD and dementia with Lewy bodies (DLB)."
+        },
+        {
+          "src": "S3",
+          "quote": "Early visual hallucinations and rapid eye movement sleep behaviour disorder might be suggestive of PCA-LBD."
+        }
+      ],
+      "name": "Dementia with Lewy bodies"
+    },
+    {
+      "text": "Movement problems such as stiffness in the limbs, jerking and shaking might reflect this underlying condition. Unusual movement problems on one side of the body and difficulty with learned movements can help tell this form apart from the Alzheimer's form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Motor features, including limb rigidity, myoclonus and tremor, might reflect underlying non-Alzheimer’s disease pathology such as in PCA-CBD"
+        },
+        {
+          "src": "S6",
+          "quote": "Asymmetric parkinsonism and apraxia are suggested to distinguish PCA-CBD from PCA-AD"
+        }
+      ],
+      "name": "Corticobasal degeneration"
+    },
+    {
+      "text": "People may be told they have a mental health condition or that their symptoms are related to menopause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients may be told they have a psychiatric condition, symptoms related to menopause or be misdiagnosed with having a primary ocular condition or stroke."
+        }
+      ],
+      "name": "Psychiatric conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Donepezil is a type of medication. A small study involving 18 people found no clear benefit on the main test score. However, stomach and bowel side effects were common, affecting 72% of people, and nightmares or vivid dreams occurred in 44%.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, acetylcholinesterase-inhibitor medications are indicated. Limited studies of young onset AD suggest a comparable treatment response to late onset AD."
+        },
+        {
+          "src": "S18",
+          "quote": "Eighteen patients (13 females) were recruited (mean age 61.6 years). There was a protocol violation in one patient, who subsequently withdrew from the study due to gastrointestinal side effects."
+        },
+        {
+          "src": "S18",
+          "quote": "In this small study, there was no statistically significant treatment effect of donepezil on the primary outcome measure (MMSE score at 12 weeks) in PCA patients, who appear to be particularly susceptible to the development of nightmares and vivid dreams when treated."
+        },
+        {
+          "src": "S18",
+          "quote": "Gastrointestinal side effects occurred most frequently, affecting 13/18 subjects (72%), and were the cause of study discontinuation in one subject. Nightmares and vivid dreams occurred in 8/18 subjects (44%), and were statistically more frequent during treatment with donepezil."
+        }
+      ],
+      "name": "Donepezil",
+      "use": "Symptomatic treatment",
+      "watch": "Gastrointestinal side effects (72%) and nightmares/vivid dreams (44%) in a small trial. No significant benefit on primary outcome in that trial.",
+      "standing": "In use"
+    },
+    {
+      "text": "Memantine is a medication used in moderate to severe typical Alzheimer's disease. It has not been specifically studied in this condition, but its use is considered reasonable when people with this condition reach the moderate to severe stage of dementia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Memantine has not been specifically studied in PCA but it has modest benefits on cognitive and activities of daily living measures in patients with moderate to severe typical AD. Therefore, when PCA patients reach the moderate to severe stage of dementia use of memantine is reasonable."
+        }
+      ],
+      "name": "Memantine",
+      "use": "Symptomatic treatment for moderate to severe dementia",
+      "watch": "Not specifically studied in PCA.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antidepressant medications can be used to treat depression and anxiety, which are common in this condition. When choosing an antidepressant, it is important to avoid those with a certain type of effect on the brain's chemistry.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Depression and anxiety are common neuropsychiatric symptoms associated with PCA. When present these symptoms can be treated with antidepressant medications similar to other forms of dementia. When selecting an antidepressant, avoiding those with anticholinergic activity should be prioritised."
+        }
+      ],
+      "name": "Antidepressants",
+      "use": "Treatment for depression and anxiety",
+      "watch": "Avoid those with anticholinergic activity.",
+      "standing": "In use"
+    },
+    {
+      "text": "Melatonin or trazodone can be used to treat sleep disturbances, along with non-pharmacological approaches such as cognitive behavioural therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sleep disturbances may be treated with melatonin or trazodone or non-pharmacological approaches (e.g. cognitive behavioural therapy)."
+        }
+      ],
+      "name": "Melatonin or trazodone",
+      "use": "Treatment for sleep disturbances",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Aducanumab is an amyloid-β targeting monoclonal antibody that received accelerated approval from the US Food and Drug Administration. An expert panel recommended that people with atypical Alzheimer's disease, including PCA, who meet all appropriate use criteria may be considered as candidates, but cautioned that limited information is available on these phenotypes. The Centers for Medicare and Medicaid Services proposed that coverage would require further randomised controlled trials.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The recent accelerated approval of aducanumab, an amyloid-β targeting monoclonal antibody, by the US Food and Drug Administration was accompanied by appropriate use recommendations from an expert panel."
+        },
+        {
+          "src": "S3",
+          "quote": "The panel recommended that patients with atypical AD, including PCA, meeting all appropriate use criteria may be considered as candidates for aducanumab treatment whilst cautioning that limited information regarding aducanumab use is available on patients with these phenotypes."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the Centers for Medicare and Medicaid Services (CMS) proposed that clinical coverage of aducanumab would require further randomised controlled trials providing evidence of a clinically meaningful benefit in cognition and function."
+        }
+      ],
+      "name": "Aducanumab",
+      "use": "Disease-modifying treatment for Alzheimer's disease",
+      "watch": "Limited information on use in PCA. CMS requires further trials for coverage.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Non-pharmacological management includes strategies to aid reading (e.g., reducing visual clutter) and improving mobility (e.g., using visual cues and contrast, minimizing lighting variability and shadows). Referral to an occupational therapist with experience in cortical visual loss is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals may benefit from referral to an occupational therapist, ideally with experience in supporting individuals with cortical visual loss, to develop compensatory strategies to support functional status and promote participation in meaningful activities"
+        },
+        {
+          "src": "S3",
+          "quote": "There is evidence that reading aids reducing visual clutter (by minimising adjacent text) may promote reading function"
+        },
+        {
+          "src": "S3",
+          "quote": "There is evidence that strategic use of visual cues and contrast, minimizing lighting variability and shadows may facilitate visually guided navigation and walking."
+        }
+      ],
+      "name": "Non-pharmacological management",
+      "use": "Support for daily living, reading and mobility",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "One randomised study found that people with a mix of PCA and typical Alzheimer’s disease moved slightly faster when using high-contrast clues to find objects. This supports using contrast to mark light switches, drawers, and appliances. Another study at home found that the ReadClear app cut down reading mistakes and made reading feel better for 20 people with PCA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A randomised and counterbalanced study provided evidence of modest increases in speed navigating to objects presented with contrast-based cues in a combined PCA and typical AD group, corroborating use of contrast to demarcate light switches, drawers and appliances."
+        },
+        {
+          "src": "S20",
+          "quote": "Twenty subjects with PCA were included in a cross-over design home-based study aimed at determining whether ReadClear could 1) enhance the subjective reading experience (reading pleasantness) and 2) improve reading accuracy (reducing the number of reading errors) compared with a sham condition (a standard e-reader)."
+        },
+        {
+          "src": "S20",
+          "quote": "Reading using ReadClear provided a better subjective reading experience than sham (p = 0.018, d = 0.5) and significantly reduced the percentage of reading errors"
+        }
+      ],
+      "name": "Reading aids and environmental modifications",
+      "use": "To improve reading accuracy and navigation",
+      "watch": "Evidence is from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "A trial is currently recruiting to test if high-definition transcranial direct current stimulation affects vision and thinking in people with PCA. Participants are randomly assigned to receive either the real treatment or a fake version.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "This study is being completed to learn if high-definition transcranial direct current stimulation (HD-tDCS) has an effect on visual and thinking abilities in persons with posterior cortical atrophy (PCA). Participants will be randomized to receive real or sham HD-tDCS (8 sessions over 4 days)."
+        }
+      ],
+      "name": "HD-tDCS",
+      "use": "To investigate effect on visual and thinking abilities",
+      "watch": "Currently in trials.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is almost always sporadic, meaning it is not usually passed down in families. However, in rare cases, it has been seen in people with specific gene changes linked to inherited Alzheimer’s disease or frontotemporal dementia. Genetic testing is not usually needed unless there is a strong family history.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The PCA syndrome is nearly always sporadic, though in rare cases the syndrome has been reported in patients carrying known pathogenic mutations associated with autosomal dominant AD ( PSEN1/PSEN2 ) or FTLD ( GRN , MAPT )."
+        },
+        {
+          "src": "S3",
+          "quote": "PCA is essentially sporadic, and clinical genetic testing is not usually indicated without a compelling family history."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Testing for the APOE gene is not recommended when diagnosing Alzheimer’s disease. It may be particularly unhelpful for people with PCA, as they may be less likely to carry the APOE ε4 gene variant than people with typical Alzheimer’s disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "APOE genotype testing is not recommended as part of the diagnostic workup for AD, and may be especially inadvisable for PCA patients in whom possession of an APOE ε4 allele may be less frequent than in typical AD."
+        }
+      ],
+      "q": "Should we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Checking driving safety is very important early on, as most people with PCA will not be safe to drive. However, because many people keep a good sense of their own abilities, they often stop driving before they even see a doctor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Establishing driving safety is critically important early on as most people with PCA will not be fit to drive [••, •, ], though preserved insight leads many individuals to stop driving prior to presentation."
+        }
+      ],
+      "title": "Driving"
+    },
+    {
+      "text": "Work and family roles: Many people with PCA are of working age and have parental or caregiving responsibilities. Support specialists should have an expert understanding of the particular challenges associated with young onset dementia. Changing employment, finances and family roles can be a significant stressor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Given that many PCA patients are of working age and have parental or caregiving responsibilities for children living at home or other family members, support specialists preferably have an expert understanding of particular challenges associated with young onset dementia."
+        },
+        {
+          "src": "S3",
+          "quote": "Challenges consistent with other young onset and atypical dementias may exacerbate stressors associated with an often uncertain and convoluted diagnostic journey (Table B): from limited public and professional awareness to changing employment, finances and family roles."
+        }
+      ],
+      "title": "Work and family"
+    },
+    {
+      "text": "A diagnosis can cause feelings of grief, frustration, low confidence, loss of purpose, and worry about the future. Talking to others who live with or care for someone with PCA can provide valuable connection and understanding. Talking therapies may also help both carers and people with PCA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The psychological impact of a diagnosis of PCA can include feelings of grief, frustration, loss of confidence, loss of purpose/role(s) and anxieties about the future."
+        },
+        {
+          "src": "S3",
+          "quote": "Peer support from others living with or caring for someone with PCA can offer valued opportunities for connection, understanding and the sharing of strategies, potentially reducing feelings of isolation and stigma and instilling a sense of hope and fostering confidence"
+        },
+        {
+          "src": "S3",
+          "quote": "Engagement with talking therapies (e.g. cognitive behavioural therapies) may be beneficial for both carers and people with PCA, particularly given relatively well preserved language, memory and insight."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Practical steps can help with reading, moving around, and daily tasks. These include simplifying the environment and using a white cane. Registering as partially sighted or blind can help access care, support services, and financial or legal benefits.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Registration as partially sighted or blind may facilitate access to care and support services and financial and legal benefits"
+        },
+        {
+          "src": "S3",
+          "quote": "Professional recommendations include simplifying the environment (e.g. removing clutter and unused objects). Approaches require sensitivity to the potential emotional impact of inadvertently removing objects relating to an individual’s identity and personhood"
+        },
+        {
+          "src": "S3",
+          "quote": "Use of a white cane or sunflower lanyard may be helpful, particularly to encourage awareness of the individual’s support needs amongst others in public places."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "Planning for future care should be considered early. A team of different health professionals may help manage care, plan ahead, and maintain function and quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Advanced care planning should be considered early along with in-home needs. An interdisciplinary model of care may facilitate management, planning and maximizing functional status and quality of life."
+        }
+      ],
+      "title": "Care planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is APOE ε4 a risk factor for PCA?",
+      "a": {
+        "text": "Some studies suggest that changes in the APOE gene may raise the risk of the visual form of Alzheimer's disease. Other studies found no such link.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Previous investigations of the commonest genetic risk factor to late onset AD, the allele ε4 of the APOE yielded conflicting results in PCA, with some studies suggesting that variation in this gene confers an increased risk to the visual variant of AD, while no association was found by others."
+          }
+        ]
+      },
+      "b": {
+        "text": "A large group study reported a strong link between changes in or near the APOE and TOMM40 genes and the risk of the visual form of Alzheimer's disease. However, this link was weaker than the one seen in the memory form of Alzheimer's disease.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "A recently published consortium study, which included the largest number of PCA patients to date, reported a robust association between variation in/near APOE / TOMM40 and risk for PCA, but with a smaller effect than that for amnestic AD."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of donepezil in PCA?",
+      "a": {
+        "text": "Given the strong pathological association with Alzheimer's disease, most clinicians find it appropriate to offer a trial of acetylcholinesterase inhibitors.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Therefore, acetylcholinesterase-inhibitor medications are indicated. Limited studies of young onset AD suggest a comparable treatment response to late onset AD."
+          },
+          {
+            "src": "S6",
+            "quote": "Nonetheless, given the strong pathological association with AD, most clinicians dealing with PCA patients find it appropriate to offer them a trial of these drugs."
+          }
+        ]
+      },
+      "b": {
+        "text": "A small study at one hospital involving 18 people found no clear benefit from donepezil on the main test score at 12 weeks. The study also noted that people with this condition may be more likely to have nightmares and vivid dreams when taking the drug.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Eighteen patients (13 females) were recruited (mean age 61.6 years). There was a protocol violation in one patient, who subsequently withdrew from the study due to gastrointestinal side effects."
+          },
+          {
+            "src": "S18",
+            "quote": "In this small study, there was no statistically significant treatment effect of donepezil on the primary outcome measure (MMSE score at 12 weeks) in PCA patients, who appear to be particularly susceptible to the development of nightmares and vivid dreams when treated."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely underlying cause of my condition, and what tests can confirm this?",
+        "How will my condition likely progress over the next few years?",
+        "What support services are available to me and my family?",
+        "Who should I contact if my symptoms change or worsen?"
+      ]
+    },
+    {
+      "when": "For daily living",
+      "qs": [
+        "What practical strategies can help me with reading, dressing and getting around?",
+        "Should I stop driving, and how can I plan for transport?",
+        "Can I be registered as partially sighted or blind, and what benefits would that bring?",
+        "What changes can I make to my home to make it safer and easier to use?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What should I include in my advanced care plan?",
+        "Are there any clinical trials I might be eligible for?",
+        "How can I access peer support from others with similar experiences?",
+        "What should I discuss with my employer or family about my changing role?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is unknown how common PCA is. Limited estimates from specialist dementia clinics suggest that 8 to 13% of patients may have symptoms focused on vision or movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "Limited estimates of the prevalence of PCA or visual-led AD based on specialist dementia clinics suggest that 8–13% of patients may present with visual- or praxis-predominant presentations."
+        },
+        {
+          "src": "S6",
+          "quote": "The prevalence of PCA is unknown."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no adequate treatments for PCA. Most treatment choices are based on small studies or expert opinion. New treatments that aim to change the disease course have not been tested in PCA.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There are currently no adequate treatment options for PCA."
+        },
+        {
+          "src": "S3",
+          "quote": "Current treatment of PCA is symptomatic - pharmacological and non-pharmacological - and the use of most treatment options is based on small studies or expert opinion."
+        },
+        {
+          "src": "S3",
+          "quote": "Whilst emerging disease-modifying treatments have not been tested in PCA, an accurate and timely diagnosis of PCA and determining underlying pathology is of increasing importance in the advent of disease-modifying therapies for AD and other albeit rare causes of PCA."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand what causes cognitive vulnerability and how fast the condition progresses. This includes looking at the role of sex, genetics, previous cognitive strengths and weaknesses, and the health of brain networks.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Further work is needed to understand what drives cognitive vulnerability and progression rates by investigating the contribution of sex, genetics, premorbid cognitive strengths and weaknesses, and brain network integrity."
+        }
+      ]
+    },
+    {
+      "text": "The inheritance pattern is unknown. The condition is nearly always sporadic, but rare cases have been linked to genetic mutations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "The PCA syndrome is nearly always sporadic, though in rare cases the syndrome has been reported in patients carrying known pathogenic mutations associated with autosomal dominant AD ( PSEN1/PSEN2 ) or FTLD ( GRN , MAPT )."
+        }
+      ]
+    }
+  ]
+}

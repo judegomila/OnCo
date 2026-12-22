@@ -1,0 +1,489 @@
+{
+  "orpha": "689422",
+  "slug": "okur-chung-neurodevelopmental-syndrome",
+  "name": "Okur-Chung neurodevelopmental syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:689422",
+      "url": "https://www.orpha.net/en/disease/detail/689422",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wu 2021: Identification of novel CSNK2A1 variants and the genotype-phenotype relationship in patients with Okur-Chung neurodevelopmental syndrome: a case report and systematic literature review",
+      "url": "https://doi.org/10.1177/03000605211017063",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ballardin 2022: Comparing Two Neurodevelopmental Disorders Linked to CK2: Okur-Chung Neurodevelopmental Syndrome and Poirier-Bienvenu Neurodevelopmental Syndrome-Two Sides of the Same Coin?",
+      "url": "https://doi.org/10.3389/fmolb.2022.850559",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Nan 2024: Okur-Chung neurodevelopmental syndrome: Implications for phenotype and genotype expansion",
+      "url": "https://doi.org/10.1002/mgg3.2398",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Rushing 2024: Patient organization perspective: a research roadmap for Okur-Chung Neurodevelopmental Syndrome",
+      "url": "https://doi.org/10.1177/26330040241249763",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Okur-Chung neurodevelopmental syndrome is a rare, inherited condition caused by a change in the CSNK2A1 gene. It is characterized by intellectual disability, developmental delay, and multisystemic abnormalities.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Okur-Chung neurodevelopmental syndrome (OCNDS) is a rare autosomal dominant disorder caused by pathogenic variants in CSNK2A1. It is characterized by intellectual disability, developmental delay, and multisystemic abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Okur-Chung neurodevelopmental syndrome (OCNDS) is an ultra-rare autosomal dominant neurodevelopmental disorder caused by variants in the CSNK2A1 gene, which encodes the alpha subunit of casein kinase 2 (CK2). CK2 is a serine/threonine kinase critical in neural development. The condition was first described in 2016. Most mutations are de novo, though a few cases of familial inheritance have been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Okur-Chung neurodevelopmental syndrome (OCNDS) is an ultra-rare disorder caused by variants in the CSNK2A1 gene. CSNK2A1 encodes for the alpha subunit of casein kinase 2 (CK2), a serine/threonine kinase critical in neural development."
+        },
+        {
+          "src": "S5",
+          "quote": "Most mutations in CSNK2A1 are de novo ; however, there have been a few cases of familial inheritance. Through these cases, we now know that OCNDS follows an autosomal dominant inheritance pattern."
+        },
+        {
+          "src": "S5",
+          "quote": "Okur-Chung neurodevelopmental syndrome (OCNDS; OMIM #617062) was discovered in 2016 by Dr. Volkan Okur and Dr. Wendy Chung via whole exome sequencing with the first paper highlighting five cases published in Human Genetics on April 5, which is the date now designated as International OCNDS Awareness Day each year."
+        }
+      ]
+    },
+    {
+      "text": "Core features include generalized developmental delay, intellectual disability, hypotonia, motricity and verbalization deficits, and behavioral problems such as hyperactivity, repetitive movements, and social interaction deficits. Epilepsy occurs in a subset of patients, with seizure types often being absence or febrile. Growth deficits, including short stature and microcephaly, are common, as are dysmorphic facial features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both conditions are predominantly caused by de novo missense or nonsense mono-allelic variants. They are characterized by a generalized developmental delay, intellectual disability, behavioral problems (hyperactivity, repetitive movements and social interaction deficits), hypotonia, motricity and verbalization deficits."
+        },
+        {
+          "src": "S3",
+          "quote": "While only 38% of OCNDS patients suffer from seizures, mainly absences or febrile types, 90% of POBINDS patients present epilepsy and 42% of those suffer from generalized tonic-clonic seizures (GTCS)."
+        },
+        {
+          "src": "S3",
+          "quote": "Indeed, around 80% of OCNDS and POBINDS patients present growth deficits, in terms of microcephaly, stature and weight, and a high prevalence of dysmorphic features."
+        }
+      ]
+    },
+    {
+      "text": "Multisystem involvement is a hallmark of OCNDS. Brain abnormalities are frequently observed. Gastrointestinal issues, particularly gastroesophageal reflux disorder, are prevalent. Immunological abnormalities, such as hypogammaglobulinemia, have also been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most commonly reported phenotypes of congenital anomalies were facial dysmorphism (19/35, 54.29%), gastroesophageal reflux disorder (17/35, 48.57%), short stature (17/35, 48.57%), and brain abnormalities (16/35, 45.71%), and the most frequently reported NPDs were GDD/ID (28/35, 80.00%) and dystonia (21/35, 60.00%)."
+        },
+        {
+          "src": "S2",
+          "quote": "These findings suggest that pituitary gland abnormalities are common in patients with OCNS, and that they may occur more often than previously thought."
+        },
+        {
+          "src": "S2",
+          "quote": "Routine immunological and biochemical testing of peripheral blood revealed mild-to-moderate hypogammaglobulinemia (serum IgG: 4.271 g/L) and severe IgA deficiency (serum IgA: 0.159 g/L)."
+        }
+      ]
+    },
+    {
+      "text": "Genotype-phenotype correlations suggest that mutations altering the ATP/GTP-binding loop of the CK2α protein were more likely to cause the widest range of phenotypes. Conversely, individuals with null variants, such as frameshifts or deletions, may present with a milder phenotype, with a diminished frequency of language deficits, dysmorphic features, and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations altering the ATP/GTP-binding loop were more likely to cause the widest range of phenotypes."
+        },
+        {
+          "src": "S4",
+          "quote": "We reviewed 47 previously reported OCNDS cases and discovered that individuals carrying CSNK2A1 null variants may exhibit a diminished frequency of symptoms linked to language deficits, dysmorphic facial features, or intellectual disability, consequently presenting an overall milder phenotype when compared to those with missense variants."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no approved treatments for OCNDS. Management is focused on symptom management. The mechanism of action for CSNK2A1 variants is not fully understood, with studies suggesting a loss of function or altered substrate specificity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are no approved treatments for OCNDS, and current treatments focus on symptom management."
+        },
+        {
+          "src": "S5",
+          "quote": "However, the mechanism of action for the CSNK2A1 variants observed in OCNDS is not fully understood, although studies suggest a loss of function or altered substrate specificity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Gene",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Okur-Chung neurodevelopmental syndrome (OCNDS) is an ultra-rare disorder caused by variants in the CSNK2A1 gene."
+        }
+      ],
+      "value": "CSNK2A1"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are no approved treatments for OCNDS, and current treatments focus on symptom management."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A pathogenic variant occurs in the CSNK2A1 gene, which provides instructions for making the CK2α protein.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Okur-Chung neurodevelopmental syndrome (OCNDS) is an ultra-rare disorder caused by variants in the CSNK2A1 gene. CSNK2A1 encodes for the alpha subunit of casein kinase 2 (CK2), a serine/threonine kinase critical in neural development."
+        }
+      ]
+    },
+    {
+      "text": "A harmful change in any part of the CK2 protein that still lets the body make the protein is most likely to change how well the enzyme works. It may make the enzyme work better, but it is more likely to make it work less well.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most obvious result of any pathogenic variant in all CK2 subunits that does not abolish protein expression/translation, is to alter the activity of an enzyme, either by enhancing or, more probably, reducing it."
+        }
+      ]
+    },
+    {
+      "text": "CK2 is a protein that helps control many body processes. It is found in many cells. It helps with DNA repair, cell growth and division, cell development, and cell communication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CK2 is a pleiotropic ubiquitous serine/threonine kinase that participates in a variety of cellular processes such as DNA repair, cell cycle regulation, cell differentiation, and cell signaling."
+        }
+      ]
+    },
+    {
+      "text": "OCNDS can cause slow overall development, learning difficulties, autism spectrum disorder, attention deficit hyperactivity disorder, movement problems, behaviour problems, and different facial features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical features of OCNS include GDD/ID, ASD, ADHD, MD, behavioral problems, and various dysmorphic facial features."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy and early childhood, children may show hypotonia (low muscle tone), delays in reaching motor milestones such as sitting and walking, and feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A majority of patients (OCNDS: 77%; POBINDS 75%, , ) suffers from hypotonia early in life, which contributes to feeding difficulties as well as delays in motor development."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early development"
+    },
+    {
+      "text": "In OCNDS, children start walking on average at 27.6 months and talking at 42.9 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "while POBINDS patients achieve walking and talking on average around the second year of life (22.5 and 24.5 months, respectively), these milestones are more delayed in OCNDS patients, with walking achieved on average at 27.6 months and talking at 42.9 months."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Speech and behaviour"
+    },
+    {
+      "text": "About 25% of people with OCNDS have seizures. Parent reports and brain wave test (EEG) notes suggest that some other people with OCNDS have abnormal brain wave activity, but only during sleep.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although current clinical overviews indicate that approximately 25% of OCNDS patients experience seizures, parent reports and electroencephalogram (EEG) notes suggest that other OCNDS patients experience epileptiform activity, but only while sleeping."
+        }
+      ],
+      "age": "Later childhood and beyond",
+      "title": "Ongoing management"
+    }
+  ],
+  "body": [
+    {
+      "text": "OCNDS can cause slow overall development, learning difficulties, autism spectrum disorder, attention deficit hyperactivity disorder, movement problems, behaviour problems, and different facial features. A brain scan (MRI) may show a Rathke’s cleft cyst and a slightly smaller front part of the pituitary gland.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical features of OCNS include GDD/ID, ASD, ADHD, MD, behavioral problems, and various dysmorphic facial features."
+        },
+        {
+          "src": "S2",
+          "quote": "Cranial magnetic resonance imaging (MRI) showed a Rathke’s cleft cyst and a mildly reduced anterior pituitary gland."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "Short stature, microcephaly (small head size), and underweight are common. Growth hormone deficiency has been reported in some individuals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Indeed, around 80% of OCNDS and POBINDS patients present growth deficits, in terms of microcephaly, stature and weight, and a high prevalence of dysmorphic features."
+        },
+        {
+          "src": "S2",
+          "quote": "Administering levodopa (10 mg/kg) plus pyridostigmine (1 mg/kg) in a growth hormone (GH) secretion test revealed that the peak GH level was only 7.8 µg/L, indicating partial GH deficiency."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "Dysmorphic facial features are frequent, which can include a prominent forehead, almond-shaped eyes, and low-set ears.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most commonly reported phenotypes of congenital anomalies were facial dysmorphism (19/35, 54.29%), gastroesophageal reflux disorder (17/35, 48.57%), short stature (17/35, 48.57%), and brain abnormalities (16/35, 45.71%)"
+        },
+        {
+          "src": "S2",
+          "quote": "distinct facial features including a prominent forehead, almond-shaped eyes, and low-set ears."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Facial features"
+    },
+    {
+      "text": "Stomach and bowel problems, such as feeding difficulties and constipation, are common in OCNDS. One person was reported to need a feeding tube (G-tube) and to have severe acid reflux (GERD).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, 77 and 58% of OCNDS patients were reported having sleeping and gastrointestinal problems (i.e., feeding difficulties, constipation), respectively, which were not reported by parents of POBINDS patients."
+        },
+        {
+          "src": "S3",
+          "quote": "one sleep apnea and one needed a G-tube and had severe gastroesophageal reflux disease (GERD)."
+        }
+      ],
+      "part": "Gastrointestinal system",
+      "name": "Gastrointestinal"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "At present, the only way to diagnose OCNDS is through molecular genetic testing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, the only method of diagnosing OCNDS is via molecular genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Because the signs are not unique to OCNDS, it can be hard to link the condition to CSNK2A1 changes, especially missense changes, without genetic confirmation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the lack of clinical features specific to OCNS makes the attribution of OCNS to CSNK2A1 variants, especially missense variants, particularly challenging."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Poirier-Bienvenu neurodevelopmental syndrome (POBINDS) is a related condition. A main feature of POBINDS is epilepsy, which is much less common in OCNDS. Only 38% of people with OCNDS have seizures, mainly absence or febrile types. 90% of people with POBINDS have epilepsy, and 42% of those have generalized tonic-clonic seizures (GTCS).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One of the main features of POBINDS is epilepsies, which are present with much lower prevalence in patients with OCNDS."
+        },
+        {
+          "src": "S3",
+          "quote": "While only 38% of OCNDS patients suffer from seizures, mainly absences or febrile types, 90% of POBINDS patients present epilepsy and 42% of those suffer from generalized tonic-clonic seizures (GTCS)."
+        }
+      ],
+      "name": "Poirier-Bienvenu neurodevelopmental syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There are no approved treatments for OCNDS. Current treatments focus on managing symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are no approved treatments for OCNDS, and current treatments focus on symptom management."
+        }
+      ],
+      "name": "Symptom management",
+      "use": "To manage individual symptoms of OCNDS",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "OCNDS follows an autosomal dominant inheritance pattern. Most cases are caused by new changes that occur for the first time in the affected child and are not inherited from a parent. A few cases of family inheritance have been reported, where a parent carries the change and passes it on.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most mutations in CSNK2A1 are de novo ; however, there have been a few cases of familial inheritance. Through these cases, we now know that OCNDS follows an autosomal dominant inheritance pattern."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "Okur-Chung neurodevelopmental syndrome follows an autosomal dominant inheritance pattern. Most mutations are new (de novo), but a few cases of familial inheritance have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S5",
+          "quote": "Most mutations in CSNK2A1 are de novo ; however, there have been a few cases of familial inheritance. Through these cases, we now know that OCNDS follows an autosomal dominant inheritance pattern."
+        }
+      ],
+      "q": "Risk for future children"
+    }
+  ],
+  "living": [
+    {
+      "text": "Disrupted sleep is a significant issue for many families, with 77% reporting sleep-related disruptions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In an informal family survey performed by Simons Searchlight in 2022, the top three issues reported by OCNDS families were (1) intellectual disability/developmental delay, (2) language delay/inability to speak, and (3) sleep issues, with 77% of families reporting sleep-related disruptions."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "OCNDS has symptoms of different severity, including speech delays or not being able to speak.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "OCNDS presents with symptoms at varying severity, including developmental delay/intellectual disabilities, autism, disrupted sleep, speech delays/inability to speak, short stature, and, in ~25% of cases, epilepsy."
+        }
+      ],
+      "title": "Speech and language"
+    },
+    {
+      "text": "Behaviour problems, such as hyperactivity, repetitive movements, and difficulties with social interaction, are typical of OCNDS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They are characterized by a generalized developmental delay, intellectual disability, behavioral problems (hyperactivity, repetitive movements and social interaction deficits), hypotonia, motricity and verbalization deficits."
+        }
+      ],
+      "title": "Behaviour"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Seizure prevalence",
+      "a": {
+        "text": "Clinical overviews say that about 25% of people with OCNDS have seizures. But parent reports and EEG notes suggest that some other patients have epileptiform activity, but only while sleeping.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Although current clinical overviews indicate that approximately 25% of OCNDS patients experience seizures, parent reports and electroencephalogram (EEG) notes suggest that other OCNDS patients experience epileptiform activity, but only while sleeping."
+          }
+        ]
+      },
+      "b": {
+        "text": "We think seizure numbers may be underreported because extended EEG recordings are lacking. Seizures may happen more at night, as seen in other autism spectrum disorders.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "We estimate that seizure prevalence is underreported due to the lack of extended EEG recordings and that seizures may preferentially occur at night as has been observed in other autism spectrum disorders (ASDs)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What specific variant was found in the CSNK2A1 gene, and what does it mean for my child's health?",
+        "Is the variant de novo or inherited, and what does that mean for the rest of our family?",
+        "What other tests, such as brain imaging or blood tests, are recommended to check for other features of the condition?"
+      ]
+    },
+    {
+      "when": "About daily care and symptoms",
+      "qs": [
+        "What are the best ways to manage my child's sleep difficulties and behavioural challenges?",
+        "How can we support my child's speech and language development, and are there communication aids that might help?",
+        "What should we watch for regarding feeding difficulties or reflux, and when should we seek extra help?"
+      ]
+    },
+    {
+      "when": "About the future and research",
+      "qs": [
+        "Are there any clinical trials or research studies that my child might be eligible to join?",
+        "How often should we have follow-up appointments, and which specialists should we see?",
+        "What can we expect as my child grows older, and how can we prepare for their needs in school and beyond?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear whether changes in CK2 work by haploinsufficiency, dominant negative effect, or another mechanism. It is also not clear whether changes in different parts of the gene work by different mechanisms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "1. Do mutations in CK2 act via a haploinsufficiency, dominant negative, or other mechanism? Do mutations in different regions of the gene act via distinct mechanisms?"
+        }
+      ]
+    },
+    {
+      "text": "The full range of symptoms of OCNDS is currently unknown. Major questions about how the disease progresses remain unanswered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The full phenotypic range of OCNDS is currently unknown, and major questions regarding disease progression remain unanswered."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what adulthood is usually like for people with OCNDS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "6. What does adulthood typically look like for individuals with OCNDS?"
+        }
+      ]
+    }
+  ]
+}

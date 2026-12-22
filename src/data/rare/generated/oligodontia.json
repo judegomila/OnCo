@@ -1,0 +1,699 @@
+{
+  "orpha": "99798",
+  "slug": "oligodontia",
+  "name": "Oligodontia",
+  "synonyms": [
+    "Selective tooth agenesis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99798",
+      "url": "https://www.orpha.net/en/disease/detail/99798",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Li 2011: Review of ectodermal dysplasia: case report on treatment planning and surgical management of oligodontia with implant restorations",
+      "url": "https://doi.org/10.1097/id.0b013e31822f7b24",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Duggal 1990: Combined orthodontic and restorative management of oligodontia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2079156/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lauwers 2023: Pre-implant and implant management of oligodontia patients: A 10-year retrospective study",
+      "url": "https://doi.org/10.1016/j.jormas.2023.101425",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Laventure 2021: Staged autogenous calvarial bone grafting and dental implants placement in the management of oligodontia: a retrospective study of 20 patients over a 12-year period",
+      "url": "https://doi.org/10.1016/j.ijom.2021.01.014",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Aronovich 2022: Interdisciplinary dental management of patient with oligodontia and maxillary hypoplasia: a case report",
+      "url": "https://doi.org/10.1186/s12903-022-02117-1",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Castilho 2023: Oligodontia in the Clinical Spectrum of Syndromes: A Systematic Review",
+      "url": "https://doi.org/10.3390/dj11120279",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Thuaire 2023: Surgical bone augmentation procedures for oral rehabilitation of patients with oligodontia: A review with a systematic approach",
+      "url": "https://doi.org/10.1016/j.jormas.2022.101370",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Elise 2026: Molecular Basis and Clinical Spectrum of WNT10A-Related Oligodontia",
+      "url": "https://doi.org/10.1111/cge.70178",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Locker 2010: Oral health-related quality of life of children with oligodontia",
+      "url": "https://doi.org/10.1111/j.1365-263x.2009.01001.x",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Saltnes 2017: Associations between ectodermal dysplasia, psychological distress and quality of life in a group of adults with oligodontia",
+      "url": "https://doi.org/10.1080/00016357.2017.1357189",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Liu 2015: A Novel AXIN2 Missense Mutation Is Associated with Non-Syndromic Oligodontia",
+      "url": "https://doi.org/10.1371/journal.pone.0138221",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Geirdal 2015: Living with orofacial conditions: psychological distress and quality of life in adults affected with Treacher Collins syndrome, cherubism, or oligodontia/ectodermal dysplasia-a comparative study",
+      "url": "https://doi.org/10.1007/s11136-014-0826-1",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Dreesen 2014: Tooth agenesis patterns and phenotype variation in a cohort of Belgian patients with hypodontia and oligodontia clustered in 79 families with their pedigrees",
+      "url": "https://doi.org/10.1093/ejo/cjt021",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Filius 2018: Dental implants with fixed prosthodontics in oligodontia: A retrospective cohort study with a follow-up of up to 25 years",
+      "url": "https://doi.org/10.1016/j.prosdent.2017.12.009",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Aarts 2023: Oral health-related quality of life in patients with oligodontia: A FACE-Q assessment",
+      "url": "https://doi.org/10.1016/j.jdent.2023.104544",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Suri 2023: Association of Site-specific Tooth Absence with Severity of Oral Health-related Quality of Life Impacts in Girls Having Nonsyndromic Oligodontia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36879368/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Oligodontia is a developmental condition where six or more permanent teeth fail to form. It can occur on its own or as part of a syndrome, often affecting chewing, speech, and facial appearance.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Oligodontia refers to congenitally missing six or more teeth, excluding the third molars."
+      },
+      {
+        "src": "S7",
+        "quote": "Although oligodontia often presents as an isolated trait, called non-syndromic oligodontia, it can also be part of a syndrome, called syndromic oligodontia."
+      },
+      {
+        "src": "S14",
+        "quote": "Oligodontia may contribute to masticatory dysfunction, speech alteration, aesthetic problems and malocclusion."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oligodontia is defined as the congenital absence of six or more teeth, excluding the third molars. It can present as an isolated trait or as part of a broader syndrome, with ectodermal dysplasia being the most common associated group.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Oligodontia refers to congenitally missing six or more teeth, excluding the third molars."
+        },
+        {
+          "src": "S7",
+          "quote": "Although oligodontia often presents as an isolated trait, called non-syndromic oligodontia, it can also be part of a syndrome, called syndromic oligodontia."
+        },
+        {
+          "src": "S7",
+          "quote": "Ectodermal dysplasia is the most common group of syndromes that are associated with oligodontia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often associated with other dental and facial changes, including malocclusion, underdeveloped jaw bones, and abnormal tooth shapes. These features can complicate treatment and affect facial growth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The oral rehabilitation of patients with oligodontia is often very complex because oligodontia is commonly associated with other changes in the orofacial complex, such as the morphology and size of the teeth, malocclusion, growth disturbances of the maxillofacial skeleton and thus the facial appearance, and insufficient bone for implant treatment."
+        },
+        {
+          "src": "S5",
+          "quote": "Oligodontia demands multidisciplinary management due to its repercussions on dentofacial growth."
+        }
+      ]
+    },
+    {
+      "text": "Management typically requires a long-term, multidisciplinary approach involving pediatric dentists, orthodontists, oral surgeons, and prosthodontists.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Comprehensive oral care for those afflicted with oligodontia typically includes early diagnosis, ideally at the preschool age, long-term planning, and interdisciplinary collaboration between various dental and medical providers."
+        },
+        {
+          "src": "S7",
+          "quote": "Specialties involved may include pediatric dentists, orthodontists, oral surgeons, periodontists and prosthodontists."
+        }
+      ]
+    },
+    {
+      "text": "Removable prostheses are often used in younger patients to improve function and allow for adjustments as the jaw grows. As growth slows, more permanent solutions such as orthognathic surgery and bone grafting may be considered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For restorative strategies, removable prosthesis is usually the first prescribed prosthesis to improve oral function in patients with oligodontia because it could be easily adjusted and rapidly refabricated to accommodate the change of the oral environment with continuous growth of jawbone and remaining teeth in young oligodontia patients."
+        },
+        {
+          "src": "S7",
+          "quote": "As the growth slows or ceases, pre-prosthetic preparation such as orthodontic therapy, orthognathic surgery and osseous ridge augmentation surgery are commonly considered in order to achieve optimal function and esthetics for the permanent prostheses."
+        }
+      ]
+    },
+    {
+      "text": "Dental implants are a predictable option for people with oligodontia, but bone augmentation is often needed first because the alveolar bone is typically underdeveloped.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to lack of teeth eruption, alveolar bone is typically underdeveloped in patients with oligodontia."
+        },
+        {
+          "src": "S7",
+          "quote": "The need of bone augmentation in oligodontia patients’ implant therapy is more often than general population."
+        },
+        {
+          "src": "S20",
+          "quote": "Implant treatment is a predictable treatment option for patients with oligodontia with a favorable long-term outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Definition",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Oligodontia refers to congenitally missing six or more teeth, excluding the third molars."
+        }
+      ],
+      "value": "6 or more teeth"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The prevalence of oligodontia is reported 0.14–0.3% of the general population."
+        }
+      ],
+      "value": "0.14 to 0.3%"
+    },
+    {
+      "text": "Implant Success",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The implant success rate was 97.6%."
+        }
+      ],
+      "value": "97.6%"
+    },
+    {
+      "text": "Missing Teeth",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mean number of agenesis was 12 per patient."
+        }
+      ],
+      "value": "12 per patient"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic mutations or environmental factors disrupt the signaling pathways that guide tooth development in the jaw.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Tooth development is regulated by a series of signaling pathways, and genetic mutations in specific genes have been described as the causes of such defects."
+        },
+        {
+          "src": "S8",
+          "quote": "Moreover, environmental factors such as trauma, infections, toxins, and dietary deficiencies have been implicated and could interact with the genetic factors as a complex and multifactorial disease."
+        }
+      ]
+    },
+    {
+      "text": "The tooth buds fail to form or develop properly, leading to the congenital absence of six or more teeth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Tooth agenesis is defined as the absence of teeth from the normal series due to a failure to develop and encompasses hypodontia, oligodontia, and anodontia."
+        },
+        {
+          "src": "S7",
+          "quote": "Oligodontia refers to congenitally missing six or more teeth, excluding the third molars."
+        }
+      ]
+    },
+    {
+      "text": "The lack of teeth can lead to underdeveloped jawbones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to lack of teeth eruption, alveolar bone is typically underdeveloped in patients with oligodontia."
+        }
+      ]
+    },
+    {
+      "text": "The missing teeth and facial changes can cause difficulties with speaking, and affect the child's self-esteem and social interactions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to the adverse consequences on appearance and pronunciation, patients with oligodontia often suffer from psychosocial impact in their early childhood and adolescence, and thus, their oral health-related quality of life is significantly affected."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: The condition starts in childhood. Early diagnosis is ideally recommended at preschool age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S7",
+          "quote": "Comprehensive oral care for those afflicted with oligodontia typically includes early diagnosis, ideally at the preschool age, long-term planning, and interdisciplinary collaboration between various dental and medical providers."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early Diagnosis and Planning"
+    },
+    {
+      "text": "Adolescence: As the child grows, removable prostheses are often used to improve function.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For restorative strategies, removable prosthesis is usually the first prescribed prosthesis to improve oral function in patients with oligodontia because it could be easily adjusted and rapidly refabricated to accommodate the change of the oral environment with continuous growth of jawbone and remaining teeth in young oligodontia patients."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Removable Prostheses"
+    },
+    {
+      "text": "Young Adulthood: Once growth has slowed or stopped, more permanent treatments such as orthognathic surgery and bone grafting can be considered to restore full function and appearance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As the growth slows or ceases, pre-prosthetic preparation such as orthodontic therapy, orthognathic surgery and osseous ridge augmentation surgery are commonly considered in order to achieve optimal function and esthetics for the permanent prostheses."
+        },
+        {
+          "src": "S4",
+          "quote": "The mean age for this phase was 19.38."
+        }
+      ],
+      "age": "Young Adulthood",
+      "title": "Permanent Restorations"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary feature is the absence of six or more teeth. The teeth that are present may be small or have short roots.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oligodontia: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microdontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short dental roots: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Oligodontia refers to congenitally missing six or more teeth, excluding the third molars."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Missing and Abnormal Teeth"
+    },
+    {
+      "text": "The jawbones may be underdeveloped, and the face may have a shorter appearance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to lack of teeth eruption, alveolar bone is typically underdeveloped in patients with oligodontia."
+        },
+        {
+          "src": "S1",
+          "quote": "Short face: Occasional (29-5%)."
+        }
+      ],
+      "part": "Jaws and Face",
+      "name": "Underdeveloped Jaws"
+    },
+    {
+      "text": "In cases of syndromic oligodontia, such as ectodermal dysplasia, there may also be sparse hair, dry skin, and reduced sweating.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Skin, hair, sweat gland and teeth are the most vulnerable tissues in the affected subjects."
+        },
+        {
+          "src": "S7",
+          "quote": "Typical clinical manifestations are sparse hair, dry skin, lack of sweat gland, saddle nose, midface depression and absent of teeth."
+        }
+      ],
+      "part": "Skin, Hair, and Sweat Glands",
+      "name": "Ectodermal Features"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made by a dental examination and X-rays, which show the missing teeth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The analysis of dental radiographs is an important part of the diagnostic process in daily clinical practice, and interpretation by an expert includes teeth detection and numbering."
+        },
+        {
+          "src": "S7",
+          "quote": "A panoramic radiograph confirmed the absence of teeth #1, 2, 3, 6, 7, 10, 11, 14, 15, 16, 17, 18, 31, 32, and the presence of retained primary teeth D, E, G, H (Fig. f)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be done to identify the specific gene mutation, which can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In some situations, in the differential diagnosis process, sequencing analysis is useful, and further exploration of the identified mutations can assist in the interpretation of the phenotypes (genotype–phenotype correlation)."
+        },
+        {
+          "src": "S8",
+          "quote": "Molecular analysis in order to better understand the occurrence of oligodontia is imperative."
+        }
+      ]
+    },
+    {
+      "text": "It is important to check for other features of a syndrome, such as skin, hair, and sweat gland problems, to determine if the oligodontia is isolated or part of a broader condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A diagnosis of ectodermal dysplasia may be clinically suspected based on abnormalities and symptoms related to ectoderm-derived structures."
+        },
+        {
+          "src": "S8",
+          "quote": "The review describes the main syndromes that may have oligodontia as a clinical sign and reinforces the need for orodental-facial examining for adequate diagnosis and treatment of the affected patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is the absence of up to five teeth, which is fewer than the six or more teeth missing in oligodontia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The absence of up to five teeth is classified as hypodontia, the congenital absence of six or more teeth is defined as oligodontia, and anodontia refers to the complete absence of all teeth from the normal series."
+        }
+      ],
+      "name": "Hypodontia"
+    },
+    {
+      "text": "This is the complete absence of all teeth. It is a more severe form of tooth agenesis and is distinct from oligodontia, which involves the absence of six or more but not all teeth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The absence of up to five teeth is classified as hypodontia, the congenital absence of six or more teeth is defined as oligodontia, and anodontia refers to the complete absence of all teeth from the normal series."
+        }
+      ],
+      "name": "Anodontia"
+    },
+    {
+      "text": "Oligodontia can be a feature of many different syndromes, such as ectodermal dysplasia, Axenfeld-Rieger syndrome, and Ellis-van Creveld syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The association of oligodontia with over 60 different syndromes, including but not limited to hypohidrotic ectodermal dysplasia (HED), Rieger’s syndrome, Down’s syndrome, and Van der Woude’s syndrome, underscores its significance as a phenotypic marker and a consequence of intricate genetic interactions."
+        },
+        {
+          "src": "S8",
+          "quote": "Other common syndromes that reported oligodontia included Axenfeld-Rieger syndrome, Witkop's syndrome, Ellis-van Creveld syndrome, blepharocheilodontic syndrome, and oculofaciocardiodental syndrome."
+        }
+      ],
+      "name": "Syndromic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Removable dentures are often the first treatment for children and young people. They can be easily adjusted as the jaw grows and help with chewing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For restorative strategies, removable prosthesis is usually the first prescribed prosthesis to improve oral function in patients with oligodontia because it could be easily adjusted and rapidly refabricated to accommodate the change of the oral environment with continuous growth of jawbone and remaining teeth in young oligodontia patients."
+        }
+      ],
+      "name": "Removable dentures",
+      "use": "To improve chewing in growing children",
+      "watch": "They need to be adjusted or replaced as the child grows.",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic treatment is used as part of pre-prosthetic preparation to achieve optimal function and esthetics for permanent prostheses.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As the growth slows or ceases, pre-prosthetic preparation such as orthodontic therapy, orthognathic surgery and osseous ridge augmentation surgery are commonly considered in order to achieve optimal function and esthetics for the permanent prostheses."
+        },
+        {
+          "src": "S3",
+          "quote": "Management of the case required an integrated orthodontic and restorative approach."
+        }
+      ],
+      "name": "Orthodontic treatment",
+      "use": "To prepare for permanent prostheses",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bone grafting is often needed before implants can be placed. This is because the jawbone is usually thin and underdeveloped in people with oligodontia. Different types of bone grafts can be used, such as from the patient's own skull or hip.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to lack of teeth eruption, alveolar bone is typically underdeveloped in patients with oligodontia."
+        },
+        {
+          "src": "S9",
+          "quote": "Extensive edentulous areas should be grafted with parietal bone, as iliac grafts present a greater risk of resorption."
+        }
+      ],
+      "name": "Bone grafting",
+      "use": "To build up the jawbone before implant placement",
+      "watch": "Some types of grafts have a higher risk of being absorbed by the body.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental implants are a reliable modality for the rehabilitation of missing teeth and a predictable treatment option for people with oligodontia with a favorable long-term outcome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dental implants have proven to be a reliable modality for the rehabilitation of missing teeth."
+        },
+        {
+          "src": "S20",
+          "quote": "Implant treatment is a predictable treatment option for patients with oligodontia with a favorable long-term outcome."
+        }
+      ],
+      "name": "Dental implants",
+      "use": "To rehabilitate missing teeth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthognathic surgery is commonly considered as part of pre-prosthetic preparation to achieve optimal function and esthetics for permanent prostheses.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As the growth slows or ceases, pre-prosthetic preparation such as orthodontic therapy, orthognathic surgery and osseous ridge augmentation surgery are commonly considered in order to achieve optimal function and esthetics for the permanent prostheses."
+        },
+        {
+          "src": "S7",
+          "quote": "Next, at the age of 17, a high Le Fort I maxillary osteotomy was performed to advance the maxilla."
+        }
+      ],
+      "name": "Orthognathic surgery",
+      "use": "To achieve optimal function and esthetics for permanent prostheses",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Recombinant human bone morphogenetic protein-2 (rhBMP-2) is a medicine that can be used to help the body grow new bone. It is used in some cases as an alternative to bone grafting.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "BMP-2 is a potent bone inducer, originally identified through its ectopic bone formation abilities."
+        },
+        {
+          "src": "S7",
+          "quote": "It was approved by FDA as an alternative to autogenous bone grafts for sinus augmentations, and for localized alveolar ridge augmentations."
+        }
+      ],
+      "name": "rhBMP-2",
+      "use": "To help grow new bone",
+      "watch": "It is a powerful medicine and is used in specific situations.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Oligodontia can be inherited in different ways, including autosomal dominant, autosomal recessive, and X-linked recessive. This means it can be passed from one or both parents to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Oligodontia can occur in families, and the number of missing teeth and the pattern of missing teeth can vary between affected family members.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Despite familial aggregation and expected Mendelian segregation, the number of missing teeth in the familial hypo-/oligodontia phenotypes and the tooth agenesis patterns are highly variable between the affected family members."
+        }
+      ],
+      "q": "What is the risk for my children?"
+    },
+    {
+      "text": "Even in families where the condition is inherited, the number and pattern of missing teeth can be very different between family members.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Despite familial aggregation and expected Mendelian segregation, the number of missing teeth in the familial hypo-/oligodontia phenotypes and the tooth agenesis patterns are highly variable between the affected family members."
+        }
+      ],
+      "q": "Why is it different in each family member?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with oligodontia can experience psychosocial impact due to the condition's effects on appearance and pronunciation. Clinicians should remain attentive to the child's wellbeing and include the child in treatment planning.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to the adverse consequences on appearance and pronunciation, patients with oligodontia often suffer from psychosocial impact in their early childhood and adolescence, and thus, their oral health-related quality of life is significantly affected."
+        },
+        {
+          "src": "S23",
+          "quote": "Clinicians should remain attentive to the wellbeing of the child with SSTA, and include the affected child in the treatment planning."
+        }
+      ],
+      "title": "School and Social Life"
+    },
+    {
+      "text": "Adults with oligodontia may experience a significant psychological burden and higher levels of anxiety. A holistic approach by caregivers is important.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The psychological burden of oligodontia is significant, emphasizing the importance of a holistic approach by caregivers."
+        },
+        {
+          "src": "S15",
+          "quote": "The oligodontia/ED group had a significantly higher level of anxiety and worse mental health-related quality of life than both the TCS and cherubism groups."
+        }
+      ],
+      "title": "Work and Mental Health"
+    },
+    {
+      "text": "Treatment for oligodontia is a long process that can take many years. It is important to stay motivated and work closely with the dental team.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Given the long treatment duration, clinicians must be mindful to avoid patient burnout by actively involving the patient and parents in open discussion about treatment options and goals at different stages of treatment."
+        }
+      ],
+      "title": "Long-term Care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the impact on quality of life mainly due to the number of missing teeth?",
+      "a": {
+        "text": "Some studies suggest that the number of missing teeth is not the only factor. The location of the missing teeth, especially in the front of the mouth, can have a bigger impact on a child's oral health-related quality of life.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "Higher OHRQoL impact scores were associated significantly with having one or more SSTA in the maxillary anterior region."
+          },
+          {
+            "src": "S12",
+            "quote": "Correlations between scale and sub-scale scores and the number of missing teeth were weak and nonsignificant."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies find that the overall number of missing teeth does have a significant impact on a person's ability to eat and drink.",
+        "evidence": [
+          {
+            "src": "S21",
+            "quote": "The increased difficulty with eating and drinking associated with more agenetic teeth highlighted the importance of functional (re)habilitation."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Is my child's oligodontia isolated, or is it part of a syndrome?",
+        "What other tests do we need, like genetic testing or X-rays?",
+        "Who will be on the team to treat my child?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "What are the different options for replacing the missing teeth?",
+        "How long will the whole treatment take?",
+        "What are the risks and benefits of each option?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How can we help my child cope with the long treatment process?",
+        "What should we do if there are any problems with the dentures or implants?",
+        "How often will we need to come back for check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why some people with the same gene mutation have more or fewer missing teeth than others are not fully understood. There may be other genetic or environmental factors that play a role.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Therefore, we hypothesize that tooth agenesis is not (always) a simple monogenic condition, but additional genetic or environmental factors can modify the expression of the phenotype."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to fully define the molecular basis of variable expressivity and genotype-phenotype relationships in WNT10A-related oligodontia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Despite significant progress, critical gaps remain in defining the molecular basis of variable expressivity and genotype-phenotype relationships."
+        }
+      ]
+    }
+  ]
+}

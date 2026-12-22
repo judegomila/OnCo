@@ -1,0 +1,660 @@
+{
+  "orpha": "2856",
+  "slug": "persistent-mullerian-duct-syndrome",
+  "name": "Persistent Müllerian duct syndrome",
+  "synonyms": [
+    "PMDS",
+    "Persistent Müllerian derivatives"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2856",
+      "url": "https://www.orpha.net/en/disease/detail/2856",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Vandersteen 1997: Surgical management of persistent müllerian duct syndrome",
+      "url": "https://doi.org/10.1016/s0090-4295(97)00104-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shalaby 2014: The management of the persistent Müllerian duct syndrome",
+      "url": "https://doi.org/10.1016/j.aju.2014.04.001",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "El-Gohary 2003: Laparoscopic management of persistent müllerian duct syndrome",
+      "url": "https://doi.org/10.1007/s00383-003-0984-7",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Da 2016: Persistent Mullerian Duct Syndrome: a rare entity with a rare presentation in need of multidisciplinary management",
+      "url": "https://doi.org/10.1590/s1677-5538.ibju.2016.0225",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Sancar 2018: Management of the patients with persistent Müllerian duct syndrome: Is the ultimate goal testicular descent?",
+      "url": "https://doi.org/10.5152/tud.2018.33407",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Picard 2017: The Persistent Müllerian Duct Syndrome: An Update Based Upon a Personal Experience of 157 Cases",
+      "url": "https://doi.org/10.1159/000475516",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Picard 2019: Persistent Müllerian duct syndrome: an update",
+      "url": "https://doi.org/10.1071/rd17501",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Elias-Assad 2016: Persistent Müllerian Duct Syndrome Caused by a Novel Mutation of an Anti-MüIlerian Hormone Receptor Gene: Case Presentation and Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27464416/",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Niazi 2022: Lessons learned from five patients of persistent Mullerian duct syndrome: A case series",
+      "url": "https://doi.org/10.1016/j.ijscr.2022.107459",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "George 2026: Persistent Müllerian duct syndrome - a rare but important cause of male factor infertility",
+      "url": "https://doi.org/10.1038/s41585-025-01108-5",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Persistent Müllerian duct syndrome is a genetic condition in which a person with a male body keeps a uterus and fallopian tubes. It usually shows up as undescended testes or an inguinal hernia in childhood.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Mutations inactivating AMH or its receptor AMHRII lead to the persistent müllerian duct syndrome (PMDS) in otherwise normally virilized 46,XY males."
+      },
+      {
+        "src": "S16",
+        "quote": "PMDS typically presents during childhood with features of cryptorchidism, inguinal hernia or transverse testicular ectopia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Persistent Müllerian duct syndrome is a rare difference of sex development in which a genetically male person retains the uterus and fallopian tubes. The external genitalia are typically normal male, but the testes often fail to descend into the scrotum.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Persistent Müllerian duct syndrome (PMDS) is a rare difference of sex development, characterized by the presence of Müllerian duct derivatives in 46,XY individuals with male-typical development."
+        },
+        {
+          "src": "S12",
+          "quote": "Persistent Müllerian duct syndrome (PMDS) is a rare genetic disorder of male internal sexual development defined as lack of regression of Müllerian derivatives in the 46XY male with normally virilized external genitalia and unilateral or bilateral cryptorchidism."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. Most cases are linked to mutations in the AMH gene or the AMHR2 gene. In about 12% of cases, no mutation in these two genes is found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S11",
+          "quote": "Mutations inactivating AMH or AMH receptor type 2 (AMHR2) are responsible for persistent Müllerian duct syndrome (PMDS) in otherwise normally virilised 46,XY males."
+        },
+        {
+          "src": "S11",
+          "quote": "In 12% of cases, no mutation of AMH or AMHR2 has been detected, suggesting a disruption of other pathways involved in Müllerian regression."
+        }
+      ]
+    },
+    {
+      "text": "There are three main ways the condition appears: both testes undescended, one testis undescended with a hernia on the other side, or both testes on the same side (transverse testicular ectopia). The retained uterus and tubes can block the testes from descending, and the testes may sit in the abdomen or inside a hernia sac.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PMDS can present in one of three ways: bilateral cryptorchidism, unilateral cryptorchidism with contralateral hernia and transverse testicular ectopia."
+        },
+        {
+          "src": "S14",
+          "quote": "The persistent structures in the abdomen prevent normal descent of testes into the scrotum and result in the most common presentation of undescended testis (UDT) on one side and inguinal hernia on the contralateral side."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made by chance during surgery for a hernia or undescended testis. Ultrasound, MRI, and CT can sometimes show the uterus and tubes before surgery, but laparoscopy is considered the most accurate way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This condition is frequently diagnosed incidentally, during surgical repair of inguinal hernia or cryptorchidism."
+        },
+        {
+          "src": "S14",
+          "quote": "Diagnostic techniques of ultrasound, CT, and MRI can visualize the Mullerian structures and thus can help make a preoperative diagnosis; but only if the surgeon's suspicion prompts the use of these techniques."
+        },
+        {
+          "src": "S14",
+          "quote": "Thus, laparoscopy remains the gold standard for diagnosis of PMDS ."
+        }
+      ]
+    },
+    {
+      "text": "Management is complex and usually involves a team of specialists. The main goals are to bring the testes into the scrotum (orchiopexy) and to decide whether to remove the uterus and fallopian tubes. Removing the tubes and uterus carries a risk of damaging the blood supply to the testes or the tubes that carry sperm (vas deferens).",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "PMDS carries a risk of malignant transformation in the testes and Müllerian structures, warranting complex management with inclusion of a multi-disciplinary team and consideration of orchidopexy, orchidectomy, excision of Müllerian remnants and onward surveillance."
+        },
+        {
+          "src": "S12",
+          "quote": "removal of Müllerian structures can impair testicular and vas deferens blood supply, potentially causing infertility."
+        }
+      ]
+    },
+    {
+      "text": "Fertility is uncommon but possible, especially if at least one testis is in the scrotum and the tubes that carry sperm are intact. At the time of diagnosis, about one in five men with the condition have had a natural pregnancy. Infertility can result from the testes being in the abdomen, from underdeveloped sperm-carrying tubes, or from the uterus pressing on the tubes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fertility is rare but possible if at least one testis is scrotal and its excretory ducts are intact."
+        },
+        {
+          "src": "S16",
+          "quote": "At the time of diagnosis, just one in five men with PMDS are reported to have conceived naturally."
+        },
+        {
+          "src": "S16",
+          "quote": "Infertility is common, arising from cryptorchidism, anatomical malformations (such as epididymal aplasia) or extrinsic compression of the ejaculatory duct by Müllerian structures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Undescended testis"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: AMH, AMHR2."
+        }
+      ],
+      "value": "AMH and AMHR2"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In a developing male baby, the testes make a hormone called anti-Müllerian hormone (AMH). This hormone tells the body to remove the early structures that would become a uterus and fallopian tubes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Male sex differentiation is driven by two hormones, testosterone and anti-Müllerian hormone (AMH), responsible for regression of Müllerian ducts in male fetuses."
+        }
+      ]
+    },
+    {
+      "text": "If the AMH hormone does not work, or if the body’s AMH receptor type 2 is faulty, the womb and fallopian tubes do not disappear. They remain inside the body of a person who is otherwise male.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Mutations inactivating AMH or AMH receptor type 2 (AMHR2) are responsible for persistent Müllerian duct syndrome (PMDS) in otherwise normally virilised 46,XY males."
+        }
+      ]
+    },
+    {
+      "text": "The retained uterus and tubes take up space and can physically block the testes from moving down into the scrotum. This leads to undescended testes, often with a hernia on the other side.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The persistent structures in the abdomen prevent normal descent of testes into the scrotum and result in the most common presentation of undescended testis (UDT) on one side and inguinal hernia on the contralateral side."
+        }
+      ]
+    },
+    {
+      "text": "Because the testes are in the warmer abdomen instead of the cooler scrotum, they may not develop properly, which can affect their ability to make sperm later in life.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The undescended testes are exposed to an unfavorable temperature of the abdomen, which adversely affects the function of the temperature-sensitive Sertoli cells and results in infertility."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth. It often first shows up as an inguinal hernia or undescended testis in the first year of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        },
+        {
+          "src": "S16",
+          "quote": "PMDS typically presents during childhood with features of cryptorchidism, inguinal hernia or transverse testicular ectopia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Surgery to bring the testes into the scrotum is often recommended in the first one to two years of life.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The ideal time for orchiopexy is between the age of one to two years."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some people are not diagnosed until they are adults. In adults, the retained structures can sometimes grow larger and more blood vessels can form in them.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The condition exhibits a wide variation in the age of presentation, being reported in a man with 77 years of age."
+        },
+        {
+          "src": "S3",
+          "quote": "we noticed that they were larger and more vascular in older patients."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is the presence of a uterus and fallopian tubes in a person with a male body. The testes are often undescended. The tubes that carry sperm (vas deferens) can be unusually twisted.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Persistent Müllerian duct syndrome (PMDS) is a rare genetic disorder of male internal sexual development defined as lack of regression of Müllerian derivatives in the 46XY male with normally virilized external genitalia and unilateral or bilateral cryptorchidism."
+        },
+        {
+          "src": "S3",
+          "quote": "We noticed that the vas deferens was abnormally tortuous in all cases"
+        }
+      ],
+      "part": "Reproductive organs",
+      "name": "Reproductive organs"
+    },
+    {
+      "text": "The penis and scrotum usually look normal for a male.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "normally virilized external genitalia"
+        }
+      ],
+      "part": "External genitalia",
+      "name": "External genitalia"
+    },
+    {
+      "text": "The retained uterus and tubes can cause an inguinal hernia.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The persistent structures in the abdomen prevent normal descent of testes into the scrotum and result in the most common presentation of undescended testis (UDT) on one side and inguinal hernia on the contralateral side."
+        }
+      ],
+      "part": "Abdomen and groin",
+      "name": "Abdomen and groin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After surgery, follow-up usually includes a physical exam, an abdominal ultrasound, and a scrotal ultrasound with colour-Doppler at 3 and 6 months, and then every 6 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The follow-up was based on a clinical examination, abdominal ultrasonography (US) and scrotal colour-Doppler US at 3 and 6 months after surgery, and every 6 months thereafter."
+        }
+      ],
+      "organ": "Testes and abdomen",
+      "test": "Clinical examination, abdominal ultrasound, and scrotal colour-Doppler ultrasound",
+      "who": "Patients after surgery",
+      "start": "3 months after surgery",
+      "repeat": "At 3 and 6 months after surgery, and every 6 months thereafter"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often made by chance during surgery for an inguinal hernia or undescended testis. Before surgery, ultrasound, CT, or MRI can sometimes show the uterus and fallopian tubes, but these tests can be misleading and may miss the diagnosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This condition is frequently diagnosed incidentally, during surgical repair of inguinal hernia or cryptorchidism."
+        },
+        {
+          "src": "S14",
+          "quote": "Diagnostic techniques of ultrasound, CT, and MRI can visualize the Mullerian structures and thus can help make a preoperative diagnosis; but only if the surgeon's suspicion prompts the use of these techniques."
+        },
+        {
+          "src": "S14",
+          "quote": "It is worthwhile to note that radiological techniques are subjective and may result in false negatives."
+        }
+      ]
+    },
+    {
+      "text": "Laparoscopy, a keyhole operation to look inside the abdomen, is considered the most accurate way to confirm the diagnosis. It can also be used to treat the condition at the same time.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Thus, laparoscopy remains the gold standard for diagnosis of PMDS ."
+        },
+        {
+          "src": "S3",
+          "quote": "The association of cryptorchidism and PMDS makes laparoscopy the method of choice for both the diagnosis and treatment."
+        }
+      ]
+    },
+    {
+      "text": "A karyotype test, which looks at the chromosomes, confirms that the person is genetically male (46,XY). Hormone blood tests may also be done, though hormone levels are often normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients were karyotyped, and had a hormonal profile"
+        },
+        {
+          "src": "S3",
+          "quote": "All 19 patients had a normal 46 XY karyotype, 17 of them (90%) had normal hormone levels"
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if the surgeon is not aware of it. In one case, a testis was mistaken for an ovary, and in another, the diagnosis was missed during an open operation. A high level of suspicion is needed when a boy has a hernia on one side and an undescended testis on the other.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the pediatric surgeon had confused the undescended testes in the abdomen of the patient as ovarian tissue."
+        },
+        {
+          "src": "S5",
+          "quote": "The latter case had been managed previously in another hospital by an open technique, and the diagnosis was missed."
+        },
+        {
+          "src": "S14",
+          "quote": "A high level of suspicion is required in cases of unilateral hernia and contralateral undescended testes to diagnose this condition preoperatively."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for a simple inguinal hernia or undescended testis. The diagnosis is frequently made by chance during surgery for these conditions.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This condition is frequently diagnosed incidentally, during surgical repair of inguinal hernia or cryptorchidism."
+        }
+      ],
+      "name": "Inguinal hernia or undescended testis"
+    },
+    {
+      "text": "It can be confused with other differences of sex development, such as true hermaphroditism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "explain the difference from other DSD, especially true hermaphroditism which is a social myth in our community."
+        }
+      ],
+      "name": "Other differences of sex development"
+    },
+    {
+      "text": "In one case, an undescended testis was mistaken for an ovary by a surgeon.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the pediatric surgeon had confused the undescended testes in the abdomen of the patient as ovarian tissue."
+        }
+      ],
+      "name": "Ovarian tissue"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Orchiopexy is the key first step in managing the condition.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "With cryptorchidism, which is a common manifestation of PMDS, early orchidopexy is the key initial intervention."
+        },
+        {
+          "src": "S2",
+          "quote": "Optimal surgical management is orchiopexy leaving the uterus and fallopian tubes in situ."
+        }
+      ],
+      "name": "Orchiopexy",
+      "use": "To bring undescended testes into the scrotum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Removing the uterus and fallopian tubes (hysterectomy and salpingectomy) is done to reduce the risk of cancer in these structures. However, the surgery carries a risk of cutting the tubes that carry sperm or damaging the blood supply to the testes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Müllerian structures should be removed whenever possible to avoid the risk of malignant transformation."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical excision of the infantile uterus and fallopian tubes risks damage to vasa deferentia and the deferential blood supply to the testis."
+        }
+      ],
+      "name": "Hysterectomy and salpingectomy",
+      "use": "To remove the retained uterus and fallopian tubes and reduce cancer risk",
+      "watch": "Risk of damage to the vas deferens and blood supply to the testes.",
+      "standing": "In use"
+    },
+    {
+      "text": "If a testis cannot be brought into the scrotum, it may need to be removed (orchidectomy). In some cases, the person will then need testosterone replacement therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Orchiectomy is indicated for testes that cannot be mobilized to a palpable location."
+        },
+        {
+          "src": "S14",
+          "quote": "Postoperatively, the patient was started on testosterone replacement therapy."
+        }
+      ],
+      "name": "Orchidectomy",
+      "use": "To remove a testis that cannot be brought into the scrotum",
+      "watch": "The person may need testosterone replacement therapy.",
+      "standing": "In use"
+    },
+    {
+      "text": "A multidisciplinary team is recommended to manage the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Thus, a comprehensive multidisciplinary team management is the recommended method of managing similar cases with rare disorders of sexual differentiation of complicated nature in the future"
+        },
+        {
+          "src": "S16",
+          "quote": "warranting complex management with inclusion of a multi-disciplinary team"
+        }
+      ],
+      "name": "Multidisciplinary team management",
+      "use": "To provide comprehensive care",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of a faulty gene, one from each parent, to have the condition. Parents who carry one copy of the faulty gene are called carriers and usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S12",
+          "quote": "Approximately 85% of all cases are caused by mutations in genes encoding anti-Müllerian hormone (AMH) or its receptor (AMHR2) with autosomal recessive transmission."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can look for changes in the AMH or AMHR2 genes. In about 12% of cases, no change is found in these two genes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In 12% of cases, no mutation of AMH or AMHR2 has been detected, suggesting a disruption of other pathways involved in Müllerian regression."
+        }
+      ],
+      "q": "Can we have a genetic test?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Having children naturally is uncommon but possible. If at least one testis is in the scrotum and the sperm-carrying tubes are intact, fertility is more likely. Fertility specialists and assisted reproduction can help if natural conception is not possible.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fertility is rare but possible if at least one testis is scrotal and its excretory ducts are intact."
+        },
+        {
+          "src": "S16",
+          "quote": "The input of fertility specialists and assisted reproductive techniques can further support successful conception."
+        }
+      ],
+      "title": "Fertility and family planning"
+    },
+    {
+      "text": "Support from a psychiatrist is part of the care team.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It was crucial to involve a pediatric/adolescent psychiatrist for the evaluation of the psychological impact of being raised as a female"
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "People who have had the structures left in place will need long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A long-term follow-up is needed for patients with intact Müllerian structures"
+        }
+      ],
+      "title": "Long-term monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should the uterus and fallopian tubes be removed?",
+      "a": {
+        "text": "Some experts recommend removing the uterus and fallopian tubes to avoid the risk of cancer.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Müllerian structures should be removed whenever possible to avoid the risk of malignant transformation."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts recommend leaving the structures in place to avoid the risk of damaging the blood supply to the testes or the sperm-carrying tubes, which could affect fertility.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Optimal surgical management is orchiopexy leaving the uterus and fallopian tubes in situ."
+          },
+          {
+            "src": "S12",
+            "quote": "removal of Müllerian structures can impair testicular and vas deferens blood supply, potentially causing infertility."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact diagnosis, and what tests do we need to confirm it?",
+        "What are the chances that my child will be able to have children in the future?",
+        "What is the plan for surgery, and what are the risks?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Will the uterus and fallopian tubes be removed, or left in place? Why?",
+        "What are the chances of damaging the blood supply to the testes or the sperm-carrying tubes?",
+        "What will the follow-up look like after the operation?"
+      ]
+    },
+    {
+      "when": "After diagnosis",
+      "qs": [
+        "Can we have genetic testing to confirm the cause and check if other family members are at risk?",
+        "What support is available for my child's mental health and social adjustment?",
+        "Who should we contact if we notice any new symptoms or changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known in about 12% of cases, where no change is found in the AMH or AMHR2 genes. This suggests that other pathways may be involved in the development of the condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In 12% of cases, no mutation of AMH or AMHR2 has been detected, suggesting a disruption of other pathways involved in Müllerian regression."
+        }
+      ]
+    },
+    {
+      "text": "The long-term results of leaving the uterus and fallopian tubes in place are not yet known.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Leaving the MR in place is a suitable option for blood circulation of the testes but the long-term results are still unknown."
+        }
+      ]
+    },
+    {
+      "text": "The exact reason why the cord that holds the testis (gubernaculum) is abnormally long in this condition is not fully understood. It may be related to a lack of decrease in the size of the gubernaculum, which is normally controlled by male hormones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although the abnormal long gubernacular cord in cases of PMDS remains unexplained, it is possible that this feature relates to lack of decrease in gubernaculum size that coincides with the complete descent of the testicle-a phenomenon that is androgen-dependent."
+        }
+      ]
+    }
+  ]
+}

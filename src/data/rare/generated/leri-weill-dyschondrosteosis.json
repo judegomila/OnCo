@@ -1,0 +1,435 @@
+{
+  "orpha": "240",
+  "slug": "leri-weill-dyschondrosteosis",
+  "name": "Léri-Weill dyschondrosteosis",
+  "synonyms": [
+    "Léri-Weill syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:240",
+      "url": "https://www.orpha.net/en/disease/detail/240",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Vukić 2021: Beyond the guidelines management of juvenile idiopathic arthritis: a case report of a girl with polyarticular disease refractory to multiple treatment options and Leri Weill syndrome",
+      "url": "https://doi.org/10.1186/s12887-021-02494-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Benito-Sanz 2006: PAR1 deletions downstream of SHOX are the most frequent defect in a Spanish cohort of Léri-Weill dyschondrosteosis (LWD) probands",
+      "url": "https://doi.org/10.1002/humu.9456",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "E 2026: How does Léri-Weill Dyschondrosteosis Affect Adults' Health-Related Quality of Life? - A Norwegian Cross-Sectional Study Exploring the Physical and Mental Burden",
+      "url": "https://doi.org/10.1002/ajmg.a.70236",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Léri-Weill dyschondrosteosis is a skeletal dysplasia. It is inherited in an autosomal dominant pattern and can be found from before birth to adolescence.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Léri-Weill dyschondrosteosis. ORPHA:240. Also called: Léri-Weill syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Antenatal, Childhood, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S3",
+        "quote": "Léri-Weill dyschondrosteosis (LWD) is a skeletal dysplasia characterized by disproportionate short stature and Madelung deformity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Léri-Weill dyschondrosteosis is a skeletal dysplasia caused by changes in the SHOX gene. It leads to disproportionate short stature and a specific wrist deformity called Madelung deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Léri-Weill dyschondrosteosis (LWD) is a skeletal dysplasia characterized by disproportionate short stature and Madelung deformity."
+        },
+        {
+          "src": "S3",
+          "quote": "Mutations or deletions of the SHOX gene have been previously identified as the main cause of LWD."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 26 people with the condition, a genetic cause was found in 16. The most common cause was a deletion in a region near the SHOX gene, followed by deletions or mutations of the SHOX gene itself.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A molecular defect was identified in 16/26 LWD patients (61.5%): 10 PAR1 deletions downstream of SHOX, four SHOX encompassing deletions, and two SHOX mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other diseases that cause joint pain and swelling, such as juvenile idiopathic arthritis. In one case, the diagnosis was delayed because the arthritis took the focus from other possible causes of pain in the wrists.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the presented case, the diagnosis of the Madelung deformity and Leri Weill syndrome was delayed due to the concomitant active inflammation caused by JIA taking the focus from other possible causes of pain in the wrists."
+        }
+      ]
+    },
+    {
+      "text": "Adults with the condition often have pain and lower quality of life. A study in Norway found that almost all adults had pain, and some had symptoms of depression or anxiety.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Almost all participants reported current pain, most commonly back pain (69%) and pain in the upper extremities (62%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically significant symptoms of depression (PHQ-8 ≥ 10) and anxiety (GAD-7 ≥ 10) were reported by 27% and 15%, respectively."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Disproportionate short stature",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Léri-Weill dyschondrosteosis (LWD) is a skeletal dysplasia characterized by disproportionate short stature and Madelung deformity."
+        }
+      ],
+      "value": "Disproportionate short stature"
+    },
+    {
+      "text": "Madelung deformity",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Léri-Weill dyschondrosteosis (LWD) is a skeletal dysplasia characterized by disproportionate short stature and Madelung deformity."
+        }
+      ],
+      "value": "Madelung deformity"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations or deletions of the SHOX gene have been previously identified as the main cause of LWD."
+        }
+      ],
+      "value": "SHOX gene"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SHOX gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations or deletions of the SHOX gene have been previously identified as the main cause of LWD."
+        }
+      ]
+    },
+    {
+      "text": "This change affects how bones grow and develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the product of SHOX gene is implicated in bone development and regulation of chondrocyte differentiation"
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by disproportionate short stature and Madelung deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Léri-Weill dyschondrosteosis (LWD) is a skeletal dysplasia characterized by disproportionate short stature and Madelung deformity."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often go on to develop pain, loss of grip strength, and reduced mobility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the patients often went on to develop pain, loss of grip strength and reduced mobility"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from before birth or in early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Infancy, Childhood",
+      "title": "Early life"
+    },
+    {
+      "text": "The wrist deformity was first described in adolescents between the ages 8 and 14.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This painful deformity of the wrist was first described in 1878 by the German surgeon Otto Madelung in adolescents between the ages 8 and 14."
+        }
+      ],
+      "age": "Adolescence (8-14 years)",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In adulthood, people may have ongoing pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Almost all participants reported current pain, most commonly back pain (69%) and pain in the upper extremities (62%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The limbs are shorter than usual, and the tibia can be bent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate short-limb short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tibial bowing: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Short and bent limbs"
+    },
+    {
+      "text": "Madelung deformity is very common, affecting 80 to 99 percent of people. Patients often later developed pain, weaker grip strength, and less ability to move.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Madelung deformity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the patients often went on to develop pain, loss of grip strength and reduced mobility"
+        }
+      ],
+      "part": "Wrist",
+      "name": "Madelung deformity"
+    },
+    {
+      "text": "The fingers can be shorter than usual, and the nails may be small.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplastic fingernail: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Short fingers and small nails"
+    },
+    {
+      "text": "The face may have a wide or depressed nasal bridge.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Nasal bridge changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one case, genetic testing showed a lack of a specific gene. This confirmed the diagnosis of Leri Weill syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis revealed short-stature homeobox gene deficiency and confirmed the diagnosis of Leri Weill syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in the SHOX gene or nearby regions. In one study, a cause was found in 16 out of 26 people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A molecular defect was identified in 16/26 LWD patients (61.5%): 10 PAR1 deletions downstream of SHOX, four SHOX encompassing deletions, and two SHOX mutations."
+        }
+      ]
+    },
+    {
+      "text": "In one case, the diagnosis was delayed because active inflammation from juvenile idiopathic arthritis took the focus from other possible causes of wrist pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the presented case, the diagnosis of the Madelung deformity and Leri Weill syndrome was delayed due to the concomitant active inflammation caused by JIA taking the focus from other possible causes of pain in the wrists."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Juvenile idiopathic arthritis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the presented case, the diagnosis of the Madelung deformity and Leri Weill syndrome was delayed due to the concomitant active inflammation caused by JIA taking the focus from other possible causes of pain in the wrists."
+        }
+      ],
+      "name": "Juvenile idiopathic arthritis"
+    },
+    {
+      "text": "Mucopolysaccharidosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other diagnosis, such as mucopolysaccharidosis and systemic lupus erythematosus (SLE) were suspected, but metabolic and immunological screening were negative, respectively."
+        }
+      ],
+      "name": "Mucopolysaccharidosis"
+    },
+    {
+      "text": "Systemic lupus erythematosus",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other diagnosis, such as mucopolysaccharidosis and systemic lupus erythematosus (SLE) were suspected, but metabolic and immunological screening were negative, respectively."
+        }
+      ],
+      "name": "Systemic lupus erythematosus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In people with Léri-Weill syndrome, growth hormone therapy has been observed to have a positive effect on final height.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although positive effect on final height was observed with growth hormone therapy in patients with Leri Weill syndrome"
+        }
+      ],
+      "name": "Growth hormone therapy",
+      "use": "To help with short stature",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means a change in one copy of the gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Adults with the condition often have pain. A study in Norway found that almost all participants reported current pain, most commonly back pain and pain in the upper extremities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Almost all participants reported current pain, most commonly back pain (69%) and pain in the upper extremities (62%)."
+        }
+      ],
+      "title": "Pain and daily life"
+    },
+    {
+      "text": "Mental health can be affected. A study found that some adults had symptoms of depression or anxiety.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically significant symptoms of depression (PHQ-8 ≥ 10) and anxiety (GAD-7 ≥ 10) were reported by 27% and 15%, respectively."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "What does the genetic result mean for my family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options to manage pain?",
+        "Is growth hormone therapy suitable for my child?",
+        "How can we support my child's mental health?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What activities are safe for my child?",
+        "How can we help with school and social life?",
+        "What should we watch for as my child grows?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how common the condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

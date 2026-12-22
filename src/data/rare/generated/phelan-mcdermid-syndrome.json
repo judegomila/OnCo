@@ -1,0 +1,716 @@
+{
+  "orpha": "48652",
+  "slug": "phelan-mcdermid-syndrome",
+  "name": "Phelan-McDermid syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:48652",
+      "url": "https://www.orpha.net/en/disease/detail/48652",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Srivastava 2023: Updated consensus guidelines on the management of Phelan-McDermid syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.63312",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cammarata-Scalisi 2022: Clinical and Genetic Aspects of Phelan-McDermid Syndrome: An Interdisciplinary Approach to Management",
+      "url": "https://doi.org/10.3390/genes13030504",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Koza 2023: Consensus recommendations on counselling in Phelan-McDermid syndrome, with special attention to recurrence risk and to ring chromosome 22",
+      "url": "https://doi.org/10.1016/j.ejmg.2023.104773",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Burdeus-Olavarrieta 2023: Consensus recommendations on communication, language and speech in Phelan-McDermid syndrome",
+      "url": "https://doi.org/10.1016/j.ejmg.2023.104745",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "San 2023: Consensus recommendations on sleeping problems in Phelan-McDermid syndrome",
+      "url": "https://doi.org/10.1016/j.ejmg.2023.104750",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kolevzon 2019: Neuropsychiatric decompensation in adolescents and adults with Phelan-McDermid syndrome: a systematic review of the literature",
+      "url": "https://doi.org/10.1186/s13229-019-0291-3",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Mitz 2018: Identification of 22q13 genes most likely to contribute to Phelan McDermid syndrome",
+      "url": "https://doi.org/10.1038/s41431-017-0042-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Ricciardello 2021: Genotype-phenotype correlation in Phelan-McDermid syndrome: A comprehensive review of chromosome 22q13 deleted genes",
+      "url": "https://doi.org/10.1002/ajmg.a.62222",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Frank 2021: The Neurological Manifestations of Phelan-McDermid Syndrome",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2021.06.002",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Zwanenburg 2016: Is there an effect of intranasal insulin on development and behaviour in Phelan-McDermid syndrome? A randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.1038/ejhg.2016.109",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Sethuram 2022: A proof-of-concept study of growth hormone in children with Phelan-McDermid syndrome",
+      "url": "https://doi.org/10.1186/s13229-022-00485-7",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Moffitt 2022: Sleep and Phelan-McDermid Syndrome: Lessons from the International Registry and the scientific literature",
+      "url": "https://doi.org/10.1002/mgg3.2035",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "McCoy 2024: Genetics of kidney disorders in Phelan-McDermid syndrome: evidence from 357 registry participants",
+      "url": "https://doi.org/10.1007/s00467-023-06146-y",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Yin 2024: Phenome-wide profiling identifies genotype-phenotype associations in Phelan-McDermid syndrome using family-sourced data from an international registry",
+      "url": "https://doi.org/10.1186/s13229-024-00619-z",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT06662188: JAG201 Gene Therapy Study in Children & Adults With SHANK3 Haploinsufficiency",
+      "url": "https://clinicaltrials.gov/study/NCT06662188",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "NCT07281079: A Study of NNZ-2591 in Pediatric Participants With Phelan-McDermid Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07281079",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT07014020: RB001 Gene Therapy Study in Children With SHANK3-related Phelan-McDermid Syndrome (PMS)",
+      "url": "https://clinicaltrials.gov/study/NCT07014020",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Phelan-McDermid syndrome is a rare genetic condition that affects brain development, causing learning difficulties, speech problems, and low muscle tone. It is caused by a change in the SHANK3 gene or a missing piece of chromosome 22.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Phelan-McDermid syndrome (PMS) is a rare, heterogeneous, and complex neurodevelopmental disorder."
+      },
+      {
+        "src": "S3",
+        "quote": "It is generally caused by a heterozygous microdeletion of contiguous genes located in the distal portion of the long arm of chromosome 22, including the SHANK3 gene."
+      },
+      {
+        "src": "S3",
+        "quote": "Sequence variants of SHANK3 , including frameshift, nonsense mutations, small indels and splice site mutations also result in PMS."
+      },
+      {
+        "src": "S14",
+        "quote": "PMS is characterized by neurobehavioral symptoms and signs including intellectual disability, speech and language impairment, autism spectrum disorder (ASD), hypotonia, and other motor abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Phelan-McDermid syndrome (PMS) is a rare, complex neurodevelopmental disorder caused by a missing piece of chromosome 22 or a change in the SHANK3 gene. The SHANK3 gene makes a protein that helps brain cells talk to each other. When there is only one working copy of this gene, it affects how the brain develops and works.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phelan-McDermid syndrome (PMS) is a rare, heterogeneous, and complex neurodevelopmental disorder. It is generally caused by a heterozygous microdeletion of contiguous genes located in the distal portion of the long arm of chromosome 22, including the SHANK3 gene."
+        },
+        {
+          "src": "S3",
+          "quote": "Sequence variants of SHANK3 , including frameshift, nonsense mutations, small indels and splice site mutations also result in PMS."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, haploinsufficiency in SHANK3 has been suggested as the main cause of PMS."
+        },
+        {
+          "src": "S14",
+          "quote": "In the brain, SHANK3 is expressed in neurons, especially in the synapse, and encodes a master scaffolding protein that forms a key framework in the postsynaptic density of glutamatergic synapses."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing, usually a chromosome microarray or sequencing of the SHANK3 gene. Because the physical signs can be mild and vary, genetic testing is essential. A clinical geneticist can help interpret the results and discuss what they mean for the family.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PMS can only rarely be diagnosed based solely on clinical features and requires confirmation via genetic testing."
+        },
+        {
+          "src": "S3",
+          "quote": "The most reasonable sequence or diagnostic algorithm for deletions is CMA (chromosomal microarray)."
+        },
+        {
+          "src": "S3",
+          "quote": "In the case of variants in SHANK3 , either conventional Sanger or next-generation sequencing (NGS) through targeted capture, or whole-exome sequencing (WES), must be performed to sequence the SHANK3 gene."
+        },
+        {
+          "src": "S5",
+          "quote": "In most cases, the family will be referred to a clinical geneticist for counselling after the genetic diagnosis has been made."
+        }
+      ]
+    },
+    {
+      "text": "In most cases, PMS is a new change that happens in the egg or sperm, or early in pregnancy. If a parent carries a balanced chromosome change, the risk of it happening again can be different. Genetic counselling is important for families to understand their specific situation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most individuals with PMS have a de novo deletion or a pathogenic variant of SHANK3."
+        },
+        {
+          "src": "S5",
+          "quote": "The 22q13.3 deletion can be a simple deletion, a ring chromosome 22, or the result of a parental balanced chromosomal anomaly, influencing the risk of recurrence."
+        },
+        {
+          "src": "S5",
+          "quote": "We recommend referring all individuals with PMS and their parents to a clinical geneticist or a comparably experienced medical specialist for genetic counselling, further genetic testing, follow-up and discussion of prenatal diagnostic testing in subsequent pregnancies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence rate has been estimated in the range of 2.5–10 per million births, although this is likely to be underestimated"
+        }
+      ],
+      "value": "2.5 to 10 per million births"
+    },
+    {
+      "text": "Speech and language",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Absence of speech is frequent and affects 50%-80% of the individuals with PMS."
+        }
+      ],
+      "value": "50%-80% have no speech"
+    },
+    {
+      "text": "Autism spectrum disorder",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "autism spectrum disorder in 84%"
+        }
+      ],
+      "value": "84%"
+    },
+    {
+      "text": "Sleep problems",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "The registry shows that 284 out of 384 (73.4%) individuals with confirmed chromosome 22q13 deletions or SHANK3 pathogenic variants have a sleep disturbance."
+        }
+      ],
+      "value": "73.4%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SHANK3 gene or a missing piece of chromosome 22 happens.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is generally caused by a heterozygous microdeletion of contiguous genes located in the distal portion of the long arm of chromosome 22, including the SHANK3 gene."
+        },
+        {
+          "src": "S3",
+          "quote": "Sequence variants of SHANK3 , including frameshift, nonsense mutations, small indels and splice site mutations also result in PMS."
+        }
+      ]
+    },
+    {
+      "text": "The brain does not get enough of the SHANK3 protein, which is needed for brain cells to connect and talk to each other.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "SHANK3 is expressed in neurons, especially in the synapse, and encodes a master scaffolding protein that forms a key framework in the postsynaptic density of glutamatergic synapses."
+        },
+        {
+          "src": "S2",
+          "quote": "Phelan-McDermid syndrome (PMS) is a genetic condition caused by SHANK3 haploinsufficiency"
+        }
+      ]
+    },
+    {
+      "text": "This affects how the brain develops, leading to low muscle tone, delays in learning and speech, and other features.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PMS is characterized by neurobehavioral symptoms and signs including intellectual disability, speech and language impairment, autism spectrum disorder (ASD), hypotonia, and other motor abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "Phelan-McDermid syndrome (PMS) is a genetic condition caused by SHANK3 haploinsufficiency and characterized by a wide range of neurodevelopmental and systemic manifestations."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body can also be affected, such as the kidneys, heart, and immune system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additional features include endocrine, immune, ocular, cardiopulmonary, gastrointestinal, renal malformations, and lymphedema abnormalities"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns often have low muscle tone (hypotonia) and may have feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Frequent (79-30%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "In adolescence and adulthood, some people may develop mental health problems like bipolar disorder or lose skills they had before.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Emerging evidence indicates that there are changes over time in the phenotype observed in individuals with PMS, including severe neuropsychiatric symptoms and loss of skills occurring in adolescence and adulthood."
+        },
+        {
+          "src": "S10",
+          "quote": "Clinical presentations included features of bipolar disorder, catatonia, psychosis, and loss of skills, occurring at a mean age of 20 years."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Learning difficulties, speech problems, autism, seizures, and sleep issues are common. The brain may look different on scans.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "PMS is characterized by neurobehavioral symptoms and signs including intellectual disability, speech and language impairment, autism spectrum disorder (ASD), hypotonia, and other motor abnormalities."
+        },
+        {
+          "src": "S14",
+          "quote": "Sleep disturbances and increased pain tolerance are frequent parental complaints."
+        },
+        {
+          "src": "S14",
+          "quote": "Seizures and epilepsy are common, affecting more than 40% of individuals."
+        },
+        {
+          "src": "S14",
+          "quote": "Brain magnetic resonance imaging abnormalities include corpus callosum hypoplasia, delayed myelination and white matter abnormalities, dilated ventricles, and arachnoid cysts."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Some people have kidney problems, such as urine flowing back up the tubes from the bladder, or swollen kidneys.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Kidney disorders reported included vesicoureteral reflux (n = 37), hydronephrosis (n = 36), dysplastic kidneys (n = 19), increased kidney size (n = 19), polycystic kidneys (15 cases), and kidney stones (n = 4)."
+        }
+      ],
+      "part": "Kidneys and bladder",
+      "name": "Kidneys and bladder"
+    },
+    {
+      "text": "Some people are born with a hole in the heart or other heart problems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Heart defects, including tricuspid valve regurgitation, aortic regurgitation, patent ductus arteriosus, total anomalous venous return, atrial septal defect, and so on (3% to >25%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Some people have a weaker immune system and get infections more often, such as ear infections or chest infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with PMS can be prone to immune system dysfunction, resulting in recurrent ear and upper respiratory tract infections (complicated by low muscle tone, airway abnormalities, and sputum clearance), asthma, and seasonal and food allergies."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For children with a ring chromosome 22, regular checks for signs of a condition called NF2-related schwannomatosis are recommended. This includes eye, skin, and nerve checks, and scans of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with ring chromosome 22 should be monitored for NF2 signs, with baseline and annual ocular, dermal, and neurologic examinations between ages 2 and 10 years with annual audiology screening and brain MRI every two years after age 10 years."
+        }
+      ],
+      "organ": "Ring chromosome 22 monitoring",
+      "test": "Eye, skin, and nerve checks; brain MRI",
+      "who": "Children with ring chromosome 22",
+      "start": "Age 2",
+      "repeat": "Annual between ages 2 and 10; brain MRI every two years after age 10"
+    },
+    {
+      "text": "Eye checks are recommended to monitor vision and find problems like squint or short-sightedness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An ophthalmological evaluation must be performed to monitor visual development and identify any refractive error or strabismus."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye check",
+      "who": "All people with PMS",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "It can be missed if the genetic change is very small or if only a standard chromosome test (karyotype) is done. More detailed tests are needed to find small changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The karyotype is able to identify large deletions and other molecular techniques should be used for the genetic characterization of the deletion"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PMS can be mistaken for autism spectrum disorder, cerebral palsy, or other genetic conditions like Prader-Willi syndrome or Angelman syndrome. Genetic testing is the only way to tell them apart for sure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis of PMS can be challenging, given the clinical variability in phenotype, and includes: autism spectrum disorders, cerebral palsy, Prader-Willi syndrome (MIM #176270), Angelman syndrome (MIM #105830), velocardiofacial syndrome (MIM #192430), fragile X syndrome (MIM #300624), FG (MIM #305450), Williams–Beuren syndrome (MIM #194050), and Smith–Magenis syndrome (MIM #182290)."
+        },
+        {
+          "src": "S5",
+          "quote": "PMS can only rarely be diagnosed based solely on clinical features and requires confirmation via genetic testing."
+        }
+      ],
+      "name": "Autism spectrum disorder, cerebral palsy, and other genetic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Risperidone is a medicine that can be used to help with difficult behaviour, such as aggression or mood swings. It has been shown to improve behaviour in some people with PMS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The use of risperidone (1 mg/day) produced significant improvements in behavioral disturbances in PMS on the global clinical impression scale."
+        }
+      ],
+      "name": "Risperidone",
+      "use": "Difficult behaviour",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intranasal insulin is given into the nose. In a small trial, it helped with thinking and social skills in children over 3, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "We found a stronger effect of intranasal insulin, being significant for cognition and social skills, for children older than 3 years, who usually show a decrease of developmental growth."
+        },
+        {
+          "src": "S21",
+          "quote": "However, clinical trials in larger study populations are required to prove the therapeutic effect of intranasal insulin in PMS."
+        },
+        {
+          "src": "S21",
+          "quote": "From March 2013 to June 2015, 25 children aged 1-16 years with a molecularly confirmed 22q13.3 deletion including the SHANK3 gene participated in the clinical trial for a period of 18 months."
+        }
+      ],
+      "name": "Intranasal insulin",
+      "use": "Development and behaviour",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Growth hormone is a medicine that can raise levels of IGF-1. In a small study, it was safe and was associated with improvement in behaviour, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "rhGH administration increased levels of IGF-1 by at least 2 standard deviations and was well tolerated without serious adverse events."
+        },
+        {
+          "src": "S24",
+          "quote": "rhGH treatment was also associated with clinical improvement in social withdrawal, hyperactivity, and sensory symptoms."
+        },
+        {
+          "src": "S24",
+          "quote": "Results should be interpreted with caution given the small sample size and lack of a placebo control."
+        },
+        {
+          "src": "S24",
+          "quote": "Overall, findings are promising and indicate the need for larger studies with rhGH in PMS."
+        }
+      ],
+      "name": "Growth hormone",
+      "use": "To raise IGF-1 levels and improve symptoms",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Speech and language therapy helps people with PMS to communicate. This can include support via alternative and augmentative communication systems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Recommendations include regular medical check-ups of hearing and the assessment of other factors influencing communication, thorough evaluation of preverbal and verbal communicative skills, early intervention, and support via alternative/augmentative communication systems."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "Communication",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical and occupational therapy help with movement. Early therapy is recommended to help with motor skills deficits.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early intervention programs of intensive physical and occupational therapies are highly recommended for motor skills deficits."
+        }
+      ],
+      "name": "Physical and occupational therapy",
+      "use": "Movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "JAG201 is a gene therapy being tested in a trial. It is given into the brain for people with SHANK3 haploinsufficiency.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "This is a Phase 1/2, first in human, open-label, dose-escalation study to evaluate the safety, tolerability, and clinical activity of a single dose of JAG201 administered via intracerebroventricular (ICV) injection in pediatric and adult participants with SHANK3 haploinsufficiency"
+        }
+      ],
+      "name": "JAG201",
+      "use": "Gene therapy for SHANK3 haploinsufficiency",
+      "watch": "In early trials",
+      "standing": "In trials"
+    },
+    {
+      "text": "NNZ-2591 is a medicine being tested in trials for children with PMS.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "This Phase 3, randomized, double-blind, parallel-group (2-arm), placebo-controlled, multicenter study will evaluate the efficacy and safety of NNZ-2591 compared to placebo in pediatric participants with Phelan- McDermid Syndrome."
+        }
+      ],
+      "name": "NNZ-2591",
+      "use": "PMS symptoms",
+      "watch": "In trials",
+      "standing": "In trials"
+    },
+    {
+      "text": "RB001 is a gene therapy being tested in a trial for children with PMS.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "This is an open-label, dose-escalation study to evaluate the safety, tolerability, and clinical activity of a single dose of RB001 administered via intracerebroventricular (ICV) injection in pediatric with SHANK3 related Phelan-McDermid Syndrome."
+        }
+      ],
+      "name": "RB001",
+      "use": "Gene therapy for SHANK3-related PMS",
+      "watch": "In early trials",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "In most cases, PMS is a new change (de novo) that is not inherited from a parent. Some families have more than one child with PMS, which may be due to a parent carrying the change in some of their cells (germline mosaicism).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most individuals with PMS have a de novo deletion or a pathogenic variant of SHANK3."
+        },
+        {
+          "src": "S3",
+          "quote": "Some families with affected siblings have been described, so the origin of the rearrangement may be due to germinal mosaicism in one of the parents."
+        }
+      ],
+      "q": "What is the chance of having another child with PMS?"
+    },
+    {
+      "text": "If a parent has a balanced chromosome change, it can influence the risk of having another child with PMS. A geneticist can test the parents and give genetic counselling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The 22q13.3 deletion can be a simple deletion, a ring chromosome 22, or the result of a parental balanced chromosomal anomaly, influencing the risk of recurrence."
+        },
+        {
+          "src": "S5",
+          "quote": "We recommend referring all individuals with PMS and their parents to a clinical geneticist or a comparably experienced medical specialist for genetic counselling, further genetic testing, follow-up and discussion of prenatal diagnostic testing in subsequent pregnancies."
+        }
+      ],
+      "q": "Could a parent carry the change without having PMS themselves?"
+    },
+    {
+      "text": "People with a ring chromosome 22 have a higher risk of developing certain tumours, such as NF2-related schwannomatosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Individuals with a ring chromosome 22 have an increased risk of NF2-related schwannomatosis (formerly neurofibromatosis type 2) and atypical teratoid rhabdoid tumours"
+        }
+      ],
+      "q": "Are there any extra health risks for people with a ring chromosome 22?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with PMS may need early intervention and support via alternative and augmentative communication systems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Recommendations include regular medical check-ups of hearing and the assessment of other factors influencing communication, thorough evaluation of preverbal and verbal communicative skills, early intervention, and support via alternative/augmentative communication systems."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "One adult with PMS worked in a sheltered workshop.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "He lived at home, was described as pleasant and interacted well with his family. He worked in a sheltered workshop."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "If a woman with PMS wants to have a baby, she should talk to a geneticist. The condition can be passed on, and there are options for testing during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal diagnosis is possible and is based on cytogenetic and molecular analysis after an invasive amniocentesis test or chorial biopsy."
+        },
+        {
+          "src": "S5",
+          "quote": "We recommend referring all individuals with PMS and their parents to a clinical geneticist or a comparably experienced medical specialist for genetic counselling, further genetic testing, follow-up and discussion of prenatal diagnostic testing in subsequent pregnancies."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people with PMS develop mental health problems in adolescence or adulthood, such as bipolar disorder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Emerging evidence indicates that there are changes over time in the phenotype observed in individuals with PMS, including severe neuropsychiatric symptoms and loss of skills occurring in adolescence and adulthood."
+        },
+        {
+          "src": "S10",
+          "quote": "Clinical presentations included features of bipolar disorder, catatonia, psychosis, and loss of skills, occurring at a mean age of 20 years."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does a larger deletion always mean a more severe condition?",
+      "a": {
+        "text": "Some studies suggest that larger deletions are linked to more severe features, such as kidney problems and heart defects.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "Our results showed that increased deletion size was significantly associated with delay in gross and fine motor acquisitions, a spectrum of conditions related to poor muscle tone, renal malformations, mild dysmorphic features (e.g., large fleshy hands, sacral dimple, dysplastic toenails, supernumerary teeth), lymphedema, congenital heart defects, and more frequent neuroimaging abnormalities and infections."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies show that the size of the deletion does not always predict how severe the condition will be, and there is a lot of variation between people.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, the relationship is not consistent, since patients with deletions of similar size can have variable phenotypes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment with the geneticist",
+      "qs": [
+        "What exactly is the genetic change in my child, and what does it mean?",
+        "What is the chance of this happening again in a future pregnancy?",
+        "Which specialists should we see, and how often?"
+      ]
+    },
+    {
+      "when": "When discussing treatment and therapy",
+      "qs": [
+        "What therapies are most important for my child right now?",
+        "Are there any medicines that might help with behaviour or sleep?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What should we watch for as my child gets older?",
+        "What support is available for the family, such as respite care or counselling?",
+        "How can we prepare for school or work in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know why some people with PMS get mental health problems or lose skills in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Our survey highlights how little is currently known about neuropsychiatric presentations and loss of skills in PMS and underscores the importance of studying the natural history in individuals with PMS"
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood how the different genes that are missing in larger deletions contribute to the condition. More research is needed to understand this.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The large and, as yet, poorly documented range of genetic contributions to PMS impacts the search for therapeutic interventions."
+        }
+      ]
+    },
+    {
+      "text": "We do not know what causes sleep problems in PMS. They may be linked to mental health, physical problems, or medicines.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No study to date has focused on the underlying causes of sleeping problems in PMS, but comorbid mental health conditions, somatic causes, or (poly)pharmacy have been proposed as triggers for sleeping disturbances."
+        }
+      ]
+    }
+  ]
+}

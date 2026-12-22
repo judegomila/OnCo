@@ -1,0 +1,618 @@
+{
+  "orpha": "279914",
+  "slug": "intermediate-uveitis",
+  "name": "Intermediate uveitis",
+  "synonyms": [
+    "IU"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:279914",
+      "url": "https://www.orpha.net/en/disease/detail/279914",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Abraham 2021: Intermediate uveitis associated with MS: Diagnosis, clinical features, pathogenic mechanisms, and recommendations for management",
+      "url": "https://doi.org/10.1212/nxi.0000000000000909",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Heiligenhaus 1996: Long-term results of pars plana vitrectomy in the management of intermediate uveitis",
+      "url": "https://doi.org/10.1097/00055735-199606000-00013",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Shalaby 2020: Immune modulator therapy compared with vitrectomy for management of complicated intermediate uveitis: a prospective, randomized clinical study",
+      "url": "https://doi.org/10.5935/0004-2749.20200079",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Baharani 2023: The Efficacy and Safety of Intravitreal Dexamethasone Implant as Anti-inflammatory Monotherapy in the Management of Tuberculosis-associated Intermediate Uveitis",
+      "url": "https://doi.org/10.1080/09273948.2021.1986544",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Squires 2017: A systematic review and economic evaluation of adalimumab and dexamethasone for treating non-infectious intermediate uveitis, posterior uveitis or panuveitis in adults",
+      "url": "https://doi.org/10.3310/hta21680",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Teo 2023: Intermediate Uveitis: A Review",
+      "url": "https://doi.org/10.1080/09273948.2022.2070503",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Besagar 2025: Epidemiology of Intermediate Uveitis",
+      "url": "https://doi.org/10.1080/09273948.2024.2408411",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ozdal 2025: Review for Disease of the Year Clinical Features and Ocular Imaging in Intermediate Uveitis and Pars Planitis",
+      "url": "https://doi.org/10.1080/09273948.2024.2401140",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Amer 2025: Ocular Complications of Intermediate Uveitis",
+      "url": "https://doi.org/10.1080/09273948.2024.2378370",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Multicenter 2015: Benefits of Systemic Anti-inflammatory Therapy versus Fluocinolone Acetonide Intraocular Implant for Intermediate Uveitis, Posterior Uveitis, and Panuveitis: Fifty-four-Month Results of the Multicenter Uveitis Steroid Treatment (MUST) Trial and Follow-up Study",
+      "url": "https://doi.org/10.1016/j.ophtha.2015.06.042",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Sheppard 2017: Effect of Adalimumab on Visual Functioning in Patients With Noninfectious Intermediate Uveitis, Posterior Uveitis, and Panuveitis in the VISUAL-1 and VISUAL-2 Trials",
+      "url": "https://doi.org/10.1001/jamaophthalmol.2017.0603",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Suhler 2021: Long-Term Safety and Efficacy of Adalimumab in Patients with Noninfectious Intermediate Uveitis, Posterior Uveitis, or Panuveitis",
+      "url": "https://doi.org/10.1016/j.ophtha.2020.10.036",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Multicenter 2015: Quality of Life and Risks Associated with Systemic Anti-inflammatory Therapy versus Fluocinolone Acetonide Intraocular Implant for Intermediate Uveitis, Posterior Uveitis, or Panuveitis: Fifty-four-Month Results of the Multicenter Uveitis Steroid Treatment Trial and Follow-up Study",
+      "url": "https://doi.org/10.1016/j.ophtha.2015.06.043",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Murphy 2005: Quality of life and visual function in patients with intermediate uveitis",
+      "url": "https://doi.org/10.1136/bjo.2005.067421",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Abd 2020: Pattern of Intermediate Uveitis in an Egyptian Cohort",
+      "url": "https://doi.org/10.1080/09273948.2019.1668429",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Deuter 2018: Enteric-coated mycophenolate sodium in the treatment of non-infectious intermediate uveitis: results of a prospective, controlled, randomised, open-label, early terminated multicentre trial",
+      "url": "https://doi.org/10.1136/bjophthalmol-2017-310156",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Intermediate uveitis is an inflammation of the vitreous, the peripheral retinal blood vessels, and the pars plana. It often causes floaters and blurred vision, and can lead to visual loss if not controlled.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "IU is an anatomical description of uveitis, involving intraocular inflammation of the vitreous, peripheral retinal vasculature, and pars plana."
+      },
+      {
+        "src": "S3",
+        "quote": "The most common symptoms (if they occur) are floaters, blurred vision, pain, photophobia, and red eye."
+      },
+      {
+        "src": "S15",
+        "quote": "Uncontrolled chronic intraocular inflammation carries a high risk of visual loss."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Intermediate uveitis means swelling in the jelly-like fluid inside the eye and in a specific part of the eye wall. It can happen on its own, or it can be linked to a wider body condition, such as sarcoidosis or multiple sclerosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Intermediate uveitis is defined as inflammation of the vitreous and pars planitis. Etiology can be infectious, associated with a systemic disease, neoplastic or idiopathic."
+        },
+        {
+          "src": "S5",
+          "quote": "In most patients, IU is solely an ocular disorder. However, in a small number of patients, IU is a component of systemic disease, such as sarcoidosis, multiple sclerosis, Whipple’s disease, human T-cell lymphotropic virus infection, or intraocular lymphoma ."
+        }
+      ]
+    },
+    {
+      "text": "In a large Egyptian cohort, over half of patients had no specific cause confirmed, while sarcoidosis, tuberculosis, multiple sclerosis, and TINU accounted for the remainder.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "In over half of our cohort (58.77%), no specific cause could be confirmed. The remaining patients had sarcoidosis (16.26%), tuberculosis (14.85%), multiple sclerosis (9.09%), and TINU (1.02%)."
+        }
+      ]
+    },
+    {
+      "text": "Corticosteroids are the primary treatment, but long-term use can cause cataracts and glaucoma.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The primary treatment for IU is corticosteroids , which can be administered topically, orally, or periocularly ."
+        },
+        {
+          "src": "S3",
+          "quote": "frequent or chronic treatment with local or systemic corticosteroids can cause sight-threatening complications, like cataract, glaucoma and, central serous chorioretinopathy (CSCR)."
+        }
+      ]
+    },
+    {
+      "text": "In a retrospective case review at a tertiary center, 60% of patients had relatively preserved visual acuity after 10 years of follow-up. However, 40-60% of patients will develop at least one ocular complication during the disease course.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "a retrospective case review at a tertiary center found that 22.5% of patients with IU did not require treatment, and 60% had relatively preserved visual acuity after 10 years of follow-up."
+        },
+        {
+          "src": "S15",
+          "quote": "40-60% of the patients who suffer from IU will develop at least one ocular complication during the disease course."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Macular edema is a frequent complication, occurring in 30-79% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macular edema: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "A large proportion of cases are idiopathic, meaning no specific cause is found.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "In over half of our cohort (58.77%), no specific cause could be confirmed."
+        }
+      ],
+      "value": "58.77%"
+    },
+    {
+      "text": "In a large Egyptian cohort, the condition was more common in women than men.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "The study cohort comprised of 282 male and 499 female patients."
+        }
+      ],
+      "value": "499 vs 282"
+    },
+    {
+      "text": "Most patients maintain good visual function and quality of life despite the diagnosis.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The majority of patients with IU maintain good visual function and quality of life."
+        }
+      ],
+      "value": "Majority"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The cause of intermediate uveitis can be infectious, associated with a systemic disease, neoplastic, or idiopathic.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Etiology can be infectious, associated with a systemic disease, neoplastic or idiopathic."
+        }
+      ]
+    },
+    {
+      "text": "Inflammatory cells and proteins build up in the vitreous, the clear gel that fills the centre of the eye.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The vitreous is the site of greatest inflammation; it shows varying amounts of cells, fibrin, and cellular debris, depending on the severity of inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Pars planitis is the name for a type of intermediate uveitis with no known cause. It shows up as small white clumps called snowballs and snowbanks.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pars planitis is the term used for idiopathic intermediate uveitis that presents with snowballs and snowbanks."
+        }
+      ]
+    },
+    {
+      "text": "If the inflammation is not controlled, it carries a high risk of visual loss.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Uncontrolled chronic intraocular inflammation carries a high risk of visual loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in childhood, and proactive screening is essential in children because the inflammation can be 'occult' or hidden.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Proactive screening programs are essential in children because of the occult nature of IU in the pediatric age group and the high prevalence of complications at the initial visit."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "It usually shows up as long-lasting, mild inflammation. It mainly affects children and young adults.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It typically manifests as chronic low-grade inflammation, mainly affecting children and young adults."
+        }
+      ],
+      "age": "Young adults",
+      "title": "Young adults"
+    },
+    {
+      "text": "In middle age, the condition is often associated with multiple sclerosis, and patients may be more commonly female.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Typically, the onset of MS-associated IU is in middle age. Patients with MS-associated IU are more commonly female with relapsing-remitting MS (RRMS)"
+        }
+      ],
+      "age": "Middle age",
+      "title": "Middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The vitreous becomes cloudy with inflammatory cells and debris, which is the primary site of the disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The vitreous is the primary site of inflammation; and the presence of snowballs or snowbank defines its subtype, pars planitis."
+        }
+      ],
+      "part": "Vitreous",
+      "name": "Vitreous"
+    },
+    {
+      "text": "The macula, the centre of the retina, can develop swelling (edema).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macular edema: Frequent (79-30%)."
+        }
+      ],
+      "part": "Macula",
+      "name": "Macula"
+    },
+    {
+      "text": "The peripheral retinal blood vessels can be affected by inflammation (vasculitis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vasculitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S9",
+          "quote": "IU is an anatomical description of uveitis, involving intraocular inflammation of the vitreous, peripheral retinal vasculature, and pars plana."
+        }
+      ],
+      "part": "Retina",
+      "name": "Retina"
+    },
+    {
+      "text": "The lens can become cloudy (cataract) and the pressure inside the eye can rise (glaucoma).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%). Cataract: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lens and pressure",
+      "name": "Lens and pressure"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular follow-up by an ophthalmologist is required to manage complications that can develop insidiously.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As these complications can develop insidiously, regular follow-up by an ophthalmologist is required to manage them."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Ophthalmologist follow-up",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A full eye exam with the pupil made wide is essential to diagnose the condition in people who have floaters.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Awareness of the presentation and a dilated fundus examination in patients presenting with floaters is essential to the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Imaging such as optical coherence tomography (OCT) is used to differentiate between the complications of intermediate uveitis, disease modifying drugs, and corticosteroid treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "OCT imaging is indicated in patients with MS who develop visual distortion or central visual loss to differentiate between the complications of IU, DMDs like fingolimod, and corticosteroid treatment."
+        }
+      ]
+    },
+    {
+      "text": "PCR testing has improved the ability to find infections and cancers that can look like intermediate uveitis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "PCR testing has enhanced the ability to diagnose infectious and neoplastic conditions that masquerade as intermediate uveitis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Intermediate uveitis does not usually cause a relative afferent pupillary defect. It can happen if the optic disc swells, but this is uncommon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, IU is not associated with an RAPD, unless it becomes complicated by optic disc edema (which is uncommon)."
+        }
+      ],
+      "name": "Optic disc edema"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are the primary treatment. They can be given as eye drops, injections around the eye, or as tablets.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The primary treatment for IU is corticosteroids , which can be administered topically, orally, or periocularly ."
+        },
+        {
+          "src": "S3",
+          "quote": "frequent or chronic treatment with local or systemic corticosteroids can cause sight-threatening complications, like cataract, glaucoma and, central serous chorioretinopathy (CSCR)."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Primary treatment",
+      "watch": "Can cause cataracts, glaucoma, and central serous chorioretinopathy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Adalimumab is approved for non-infectious intermediate uveitis. It has been shown to improve visual function and reduce the need for steroids.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Adalimumab was recently approved for the treatment of noninfectious intermediate uveitis, posterior uveitis, and panuveitis."
+        },
+        {
+          "src": "S19",
+          "quote": "This post hoc analysis suggests that adalimumab is associated with statistically significant and clinically meaningful improvements in patient-reported visual functioning for patients with noninfectious intermediate uveitis, posterior uveitis, and panuveitis."
+        },
+        {
+          "src": "S21",
+          "quote": "Long-term treatment with adalimumab led to quiescence and reduced corticosteroid use for patients who entered VISUAL III with active uveitis and led to maintenance of quiescence for those with inactive uveitis."
+        },
+        {
+          "src": "S21",
+          "quote": "The most frequently reported treatment-emergent AEs of special interest were infections (n = 275; 79 events/100 patient-years [PY]); AEs and serious AEs occurred at a rate of 396 events/100 PY and 15 events/100 PY, respectively."
+        }
+      ],
+      "name": "Adalimumab",
+      "use": "For non-infectious uveitis",
+      "watch": "Increased risk of infections.",
+      "standing": "Approved"
+    },
+    {
+      "text": "A dexamethasone implant (Ozurdex) is given into the eye to control inflammation. In a small study of tuberculosis-related intermediate uveitis, it improved vision, reduced macular thickness and vitreous haze, and raised eye pressure in some eyes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "One RCT [HURON (active uveitis)] compared a single 0.7-mg dexamethasone implant against a sham procedure, with limited standard care also provided in both arms."
+        },
+        {
+          "src": "S7",
+          "quote": "Aim To study the long-term efficacy and safety of Ozurdex as anti-inflammatory monotherapy in the management of tuberculosis-associated intermediate uveitis (TBIU). Methods Retrospective analysis of eyes with TBIU that received Ozurdex as anti-inflammatory monotherapy with a follow-up of at least 1 year. Results 13 eyes (2 pseudophakic) of 11 patients were included. Mean BCVA improved from 0.65 to 0.11 at 3 months (p = .0005) and remained 0.11 at 1 year. Mean central foveal thickness improved from 452.87µ to 187.25µ at 3 months (p = .0009) and 184.62µ at 1 year in 8 eyes with CME. Mean vitreous haze improved from 2.38 to 0.11 at 3 months with no recurrences at 1 year. Mean IOP increased from 13.15mmHg to 15.53mmHg (p = .013) at 2 months and reduced to 12.46mmHg by 1 year. None required antiglaucoma medication. One eye underwent cataract surgery. The mean follow-up was 18.4 months. Conclusion Ozurdex is safe and efficacious in TBIU as anti-inflammatory monotherapy in conjunction with antitubercular therapy."
+        }
+      ],
+      "name": "Dexamethasone implant",
+      "use": "To control inflammation",
+      "watch": "Can raise eye pressure and cause cataracts.",
+      "standing": "In use"
+    },
+    {
+      "text": "A fluocinolone acetonide implant is a sensible option instead of whole-body treatment, particularly when only one eye is affected, or when whole-body treatment is not possible or has not worked.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "However, implant therapy is a reasonable alternative, especially for unilateral cases and when systemic therapy is not feasible or is not successful."
+        },
+        {
+          "src": "S22",
+          "quote": "These results suggest that fluocinolone acetonide implant therapy is associated with a clinically important increased risk of glaucoma and cataract with respect to systemic therapy, suggesting that careful monitoring and early intervention to prevent glaucoma is warranted with implant therapy."
+        }
+      ],
+      "name": "Fluocinolone acetonide implant",
+      "use": "For unilateral cases or when systemic therapy is not feasible",
+      "watch": "Higher risk of cataract and glaucoma compared to systemic therapy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate sodium is an immunosuppressant that can be used to prevent relapses in chronic cases.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "EC-MPS can be considered an effective and well-tolerated immunosuppressive drug to prevent relapses in patients with chronic IU."
+        },
+        {
+          "src": "S27",
+          "quote": "Only one patient had to discontinue EC-MPS due to increased liver enzymes."
+        }
+      ],
+      "name": "Mycophenolate sodium",
+      "use": "To prevent relapses in chronic IU",
+      "watch": "May cause increased liver enzymes.",
+      "standing": "In use"
+    },
+    {
+      "text": "Pars plana vitrectomy is a helpful operation for dealing with some problems in long-standing intermediate uveitis, such as vitreous membranes that pull the retina away.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pars plana vitrectomy is a useful tool for the management of certain complications in chronic intermediate uveitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Media opacities obscuring the visual axis, vitreous membranes causing tractional retinal detachment, macular puckers, and ciliary traction leading to hypotony are clear indications for this approach."
+        },
+        {
+          "src": "S5",
+          "quote": "The most common postoperative complication following vitrectomy was the development of cataract; two eyes developed progressive cataracts requiring extraction within 6 months postoperatively, whereas one eye developed a mild and stationary cataract that was not surgically removed."
+        },
+        {
+          "src": "S5",
+          "quote": "During PPV surgeries, epiretinal gliosis and retinal tear each occurred in one patient."
+        }
+      ],
+      "name": "Pars plana vitrectomy",
+      "use": "For complications",
+      "watch": "Can lead to cataracts or retinal tears.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Intermediate uveitis is generally not considered a hereditary condition. Inheritance is listed as 'not applicable' in clinical databases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people with intermediate uveitis maintain good visual function and quality of life.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The majority of patients with IU maintain good visual function and quality of life."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Regular monitoring is vital because the condition can be 'occult' or hidden, especially in children, and complications can develop without obvious symptoms.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Proactive screening programs are essential in children because of the occult nature of IU in the pediatric age group and the high prevalence of complications at the initial visit."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which is better for long-term control: a steroid implant or systemic medicine?",
+      "a": {
+        "text": "The MUST trial found that the implant controlled inflammation better than the whole-body treatment. But the eyesight results were about the same for both. For people with both eyes affected, the whole-body treatment may be chosen first because of cost and side effects.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Overall control of inflammation was superior in the implant group at every time point assessed (P"
+          },
+          {
+            "src": "S17",
+            "quote": "Visual outcomes of fluocinolone acetonide implant and systemic treatment for intermediate uveitis, posterior uveitis, and panuveitis were similarly favorable through 54 months."
+          },
+          {
+            "src": "S17",
+            "quote": "Based on cost effectiveness and side-effect considerations, systemic therapy may be indicated as the initial treatment for many bilateral uveitis cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, the implant is a reasonable alternative for unilateral cases or when systemic therapy is not feasible or is not successful.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "However, implant therapy is a reasonable alternative, especially for unilateral cases and when systemic therapy is not feasible or is not successful."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my intermediate uveitis?",
+        "Do I need any blood tests or scans to check for other health conditions?",
+        "How often will I need to see an eye specialist for monitoring?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the main side effects of the treatment I am being given?",
+        "How will we know if the treatment is working?",
+        "What should I do if my vision suddenly gets worse?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "Is there a risk of the inflammation coming back after I stop treatment?",
+        "How can I protect my eyes from complications like cataracts or glaucoma?",
+        "Who should I contact if I notice new floaters or blurred vision?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether intermediate uveitis is an early manifestation of multiple sclerosis or a separate condition that happens to occur at the same time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is still not known whether IU is one of the manifestations of MS or a coincident disorder."
+        }
+      ]
+    },
+    {
+      "text": "There are no known predictive clinical or investigation findings to identify which people with intermediate uveitis are at greater risk of developing multiple sclerosis later.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Consequently, there are no known predictive clinical or investigation findings to identify those people with IU at greater risk of developing MS later."
+        }
+      ]
+    }
+  ]
+}

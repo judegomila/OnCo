@@ -1,0 +1,582 @@
+{
+  "orpha": "42642",
+  "slug": "pfapa-syndrome",
+  "name": "PFAPA syndrome",
+  "synonyms": [
+    "Marshall syndrome with periodic fever",
+    "Periodic fever-aphtous stomatitis-pharyngitis-adenopathy syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:42642",
+      "url": "https://www.orpha.net/en/disease/detail/42642",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Erdogan 2016: Surgery vs medical treatment in the management of PFAPA syndrome: a comparative trial",
+      "url": "https://doi.org/10.1179/2046905515y.0000000051",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cavalcante 2025: Surgical management for periodic fever, aphthous stomatitis, pharyngitis and cervical adenitis (PFAPA) syndrome: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.jped.2025.03.006",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Yıldız 2020: Long-term management of patients with PFAPA syndrome",
+      "url": "https://doi.org/10.1007/s00405-020-05943-7",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Xia 2026: The efficacy of tonsillectomy in the management of PFAPA syndrome: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.3389/fsurg.2026.1825542",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Balagani 2024: Adult-Onset PFAPA Syndrome: Successful Management with Colchicine",
+      "url": "https://doi.org/10.12659/ajcr.943658",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Vanoni 2016: PFAPA syndrome: a review on treatment and outcome",
+      "url": "https://doi.org/10.1186/s12969-016-0101-9",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Wang 2021: Periodic fever, aphthous stomatitis, pharyngitis, and adenitis (PFAPA) syndrome: A review",
+      "url": "https://doi.org/10.1016/j.wjorl.2021.05.004",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Batu 2019: Periodic fever, aphthous stomatitis, pharyngitis, and cervical adenitis (PFAPA) syndrome: main features and an algorithm for clinical practice",
+      "url": "https://doi.org/10.1007/s00296-019-04257-0",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Sangiorgi 2019: Rare missense variants in the ALPK1 gene may predispose to periodic fever, aphthous stomatitis, pharyngitis and adenitis (PFAPA) syndrome",
+      "url": "https://doi.org/10.1038/s41431-019-0421-6",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Theodoropoulou 2016: Periodic Fever, Aphthous Stomatitis, Pharyngitis, and Cervical Adenitis (PFAPA) Syndrome: a Review of the Pathogenesis",
+      "url": "https://doi.org/10.1007/s11926-016-0567-y",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Garavello 2009: Effectiveness of adenotonsillectomy in PFAPA syndrome: a randomized study",
+      "url": "https://doi.org/10.1016/j.jpeds.2009.02.038",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Rydenman 2023: Tonsillectomy reduces the family impact of periodic fever, aphthous stomatitis, pharyngitis and cervical adenitis (PFAPA) syndrome and improves health-related quality of life in affected children",
+      "url": "https://doi.org/10.1186/s13023-023-02773-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "PFAPA is a condition in children. It causes regular fevers. These are often with a sore throat, mouth ulcers, or swollen neck glands. Children are well between attacks. It generally resolves by adolescence.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Periodic Fever, Aphthous Stomatitis, Pharyngitis, and Cervical Adenitis (PFAPA) syndrome is an idiopathic autoinflammatory disorder characterized by recurrent episodes of fever accompanied by pharyngitis, aphthous stomatitis, cervical adenitis, and leukocytosis"
+      },
+      {
+        "src": "S4",
+        "quote": "Between episodes, patients have completely asymptomatic intervals, with normal growth and development."
+      },
+      {
+        "src": "S9",
+        "quote": "Disease onset is usually before the age of 5 and generally resolves by adolescence."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "PFAPA is the most common periodic fever condition in children, typically starting before age 5. It is an autoinflammatory disorder. Episodes last 3 to 6 days and recur every 3 to 8 weeks, with children being completely well and growing normally between attacks.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Periodic fever, aphthous stomatitis, pharyngitis, and adenitis (PFAPA) syndrome is the most common periodic fever condition in children, with most cases appearing by the age of 5."
+        },
+        {
+          "src": "S4",
+          "quote": "Periodic Fever, Aphthous Stomatitis, Pharyngitis, and Cervical Adenitis (PFAPA) syndrome is an idiopathic autoinflammatory disorder characterized by recurrent episodes of fever accompanied by pharyngitis, aphthous stomatitis, cervical adenitis, and leukocytosis"
+        },
+        {
+          "src": "S9",
+          "quote": "It is characterized by episodes of fever lasting for 3–6 days with recurrence every 3–8 weeks, associated with at least one of three main symptoms: aphthous stomatitis, cervical adenitis, and pharyngitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Between episodes, patients have completely asymptomatic intervals, with normal growth and development."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made clinically, as there are no specific biomarkers available. Doctors should screen for other known periodic syndromes before assigning the diagnosis of PFAPA.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is made clinically, as there are no specific biomarkers available."
+        },
+        {
+          "src": "S9",
+          "quote": "patients should be screened clinically or genetically for other known periodic syndromes before assigning the diagnosis of PFAPA."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown, but research points to a genetic predisposition combined with an overactive innate immune response. Variants in genes related to the inflammasome, such as NLRP3 and MEFV, have been found in some patients, but no single gene causes the condition. It is considered a polygenic or multifactorial disorder.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "the presence of variants in inflammasome-related genes, mostly in NLRP3 and MEFV, suggests a possible role of inflammasome-composing genes in PFAPA pathogenesis. However, none of these variants seem to be relevant, alone, to its etiology, indicating a high genetic heterogeneity as well as an oligogenic or polygenic genetic background."
+        },
+        {
+          "src": "S12",
+          "quote": "The most relevant hypothesis for pathogenesis is that dysregulated immune system in a genetically predisposed individual responds to a yet unidentified trigger in an exaggerated way."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on stopping individual episodes and, in some cases, preventing them. A single dose of corticosteroids is highly effective at aborting a fever episode within hours. Tonsillectomy is an option that can lead to long-term remission. The condition is generally self-limiting, with most children outgrowing it by adolescence.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A single dose of prednisone (1– 2 mg/kg) or betamethasone (0.1–0.2 mg/kg) given at the onset of an episode can dramatically abort fever attacks in a few hours."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical interventions, particularly tonsillectomy, have gained attention for their potential to provide a curative solution."
+        },
+        {
+          "src": "S9",
+          "quote": "PFAPA syndrome is considered a self-limited disease that generally resolves spontaneously before adolescence."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common periodic fever in children",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Periodic fever, aphthous stomatitis, pharyngitis, and adenitis (PFAPA) syndrome is the most common periodic fever condition in children"
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "Typical age when symptoms first appear",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Typically, the syndrome presents in early childhood, with onset often occurring between the ages of 2 and 5 years."
+        }
+      ],
+      "value": "2 to 5 years"
+    },
+    {
+      "text": "How often fever episodes recur",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is characterized by episodes of fever lasting for 3–6 days with recurrence every 3–8 weeks"
+        }
+      ],
+      "value": "Every 3 to 8 weeks"
+    },
+    {
+      "text": "How many children in a small trial had complete remission after tonsillectomy",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The proportion of patients experiencing complete resolution was 63% in the surgery group and 5% in the control group"
+        }
+      ],
+      "value": "63%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child with a genetic predisposition has an immune system that is prone to overreacting.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most relevant hypothesis for pathogenesis is that dysregulated immune system in a genetically predisposed individual responds to a yet unidentified trigger in an exaggerated way."
+        }
+      ]
+    },
+    {
+      "text": "An unknown trigger sets off an exaggerated immune response in a genetically predisposed individual.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most relevant hypothesis for pathogenesis is that dysregulated immune system in a genetically predisposed individual responds to a yet unidentified trigger in an exaggerated way."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation causes a high fever, sore throat, mouth ulcers, or swollen neck glands.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Periodic Fever, Aphthous Stomatitis, Pharyngitis, and Cervical Adenitis (PFAPA) syndrome is an idiopathic autoinflammatory disorder characterized by recurrent episodes of fever accompanied by pharyngitis, aphthous stomatitis, cervical adenitis, and leukocytosis"
+        }
+      ]
+    },
+    {
+      "text": "The episode lasts a few days, then the child is completely well until the next episode.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is characterized by episodes of fever lasting for 3–6 days with recurrence every 3–8 weeks, associated with at least one of three main symptoms: aphthous stomatitis, cervical adenitis, and pharyngitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Between episodes, patients have completely asymptomatic intervals, with normal growth and development."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms usually start in early childhood, most often between 2 and 5 years of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Typically, the syndrome presents in early childhood, with onset often occurring between the ages of 2 and 5 years."
+        }
+      ],
+      "age": "2 to 5 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Episodes recur regularly, with the child being well between them.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is characterized by episodes of fever lasting for 3–6 days with recurrence every 3–8 weeks, associated with at least one of three main symptoms: aphthous stomatitis, cervical adenitis, and pharyngitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Between episodes, patients have completely asymptomatic intervals, with normal growth and development."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition usually resolves on its own by adolescence.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PFAPA syndrome is considered a self-limited disease that generally resolves spontaneously before adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "High fever is the main feature, often reaching above 39.8 degrees Celsius.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "recurrent febrile episodes exceeding 39.8 °C lasting 3–6 days and recurring every 3–8 weeks"
+        }
+      ],
+      "part": "General",
+      "name": "Fever"
+    },
+    {
+      "text": "Sore throat is very common during episodes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common concomitant symptoms were pharyngitis (94%), cervical adenitis (82%) and aphthous stomatitis (77%)."
+        }
+      ],
+      "part": "Throat",
+      "name": "Pharyngitis"
+    },
+    {
+      "text": "Painful mouth ulcers, known as aphthous stomatitis, occur in many patients with PFAPA.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common concomitant symptoms were pharyngitis (94%), cervical adenitis (82%) and aphthous stomatitis (77%)."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Aphthous stomatitis"
+    },
+    {
+      "text": "Swollen, tender lymph nodes in the neck are a frequent finding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common concomitant symptoms were pharyngitis (94%), cervical adenitis (82%) and aphthous stomatitis (77%)."
+        }
+      ],
+      "part": "Neck",
+      "name": "Cervical adenitis"
+    },
+    {
+      "text": "Some children also have headache or muscle pain during episodes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Headache: Frequent (79-30%). Myalgia: Frequent (79-30%)."
+        }
+      ],
+      "part": "General",
+      "name": "Other symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made clinically, as there are no specific biomarkers available.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is made clinically, as there are no specific biomarkers available."
+        }
+      ]
+    },
+    {
+      "text": "No single blood test can prove a person has PFAPA. Doctors check for other known periodic syndromes before making the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is made clinically, as there are no specific biomarkers available."
+        },
+        {
+          "src": "S9",
+          "quote": "patients should be screened clinically or genetically for other known periodic syndromes before assigning the diagnosis of PFAPA."
+        }
+      ]
+    },
+    {
+      "text": "A strong response to a single dose of steroids can support the diagnosis, as other periodic fever syndromes usually do not respond so dramatically.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the steroid response may be useful in distinguishing attacks of PFAPA from familial Mediterranean fever (FMF) or other hereditary periodic fever syndromes (HPF) and can be used as an additional criterion for diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PFAPA can look like bacterial tonsillitis. This can lead to children taking antibiotics they do not need.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The difficulty in distinguishing episodes of PFAPA from bacterial tonsillitis often results in the overuse of antibiotics in young children"
+        }
+      ],
+      "name": "Bacterial tonsillitis"
+    },
+    {
+      "text": "Familial Mediterranean fever is a different type of recurring fever illness. How a child reacts to steroid medicine may help doctors tell the two conditions apart.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the steroid response may be useful in distinguishing attacks of PFAPA from familial Mediterranean fever (FMF) or other hereditary periodic fever syndromes (HPF) and can be used as an additional criterion for diagnosis."
+        }
+      ],
+      "name": "Familial Mediterranean fever"
+    },
+    {
+      "text": "Other conditions can cause repeated fevers. These include infections, blood disorders, and other autoinflammatory diseases. Doctors need to rule these out before diagnosing PFAPA.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Differential diagnosis of PFAPA syndrome is broad, including infections, malignancies, systemic autoimmune diseases, and other autoinflammatory syndromes, such as familial Mediterranean fever."
+        }
+      ],
+      "name": "Other causes of recurrent fever"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A single dose of a corticosteroid, such as prednisone, given at the start of a fever episode can bring the fever down within a few hours.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A single dose of prednisone (1– 2 mg/kg) or betamethasone (0.1–0.2 mg/kg) given at the onset of an episode can dramatically abort fever attacks in a few hours."
+        },
+        {
+          "src": "S9",
+          "quote": "The usefulness of steroids is limited by the fact that the interval between episodes may be shortened in 25–50 % of cases. Moreover, the administration of corticosteroids does not prevent future fever attacks."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To stop a fever episode",
+      "watch": "It does not prevent future episodes, and in some children it can shorten the time between episodes.",
+      "standing": "In use"
+    },
+    {
+      "text": "Removing the tonsils, with or without the adenoids, can lead to complete resolution of PFAPA symptoms. In a small trial, 63% of children had complete resolution after surgery. The surgery group had a 1% risk of primary bleeding, plus risks of anaesthesia complications, postoperative pain affecting eating, and rare serious infections.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The proportion of patients experiencing complete resolution was 63% in the surgery group and 5% in the control group"
+        },
+        {
+          "src": "S6",
+          "quote": "Tonsillectomy, while generally safe, carries inherent surgical risks including peri-operative bleeding (estimated 1% for primary hemorrhage), anesthesia-related complications, postoperative pain affecting oral intake, and rare but serious infections."
+        }
+      ],
+      "name": "Tonsillectomy",
+      "use": "To prevent future episodes",
+      "watch": "Surgery carries risks, including bleeding and pain after the operation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Colchicine is a medicine used to reduce the number of PFAPA episodes. It may be an effective second line treatment. It is usually well tolerated. The most common side effects are gastrointestinal, in about 10%.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "These findings suggest that colchicine may be an effective second line treatment to prevent frequently recurrent fever episodes in PFAPA patients, in particular if prednisone is decreases the interval between episodes."
+        },
+        {
+          "src": "S9",
+          "quote": "Colchicine is usually well tolerated. The most common adverse reactions to colchicine are gastrointestinal (approximately 10 %)."
+        }
+      ],
+      "name": "Colchicine",
+      "use": "To reduce the frequency of episodes",
+      "watch": "The most common side effect is an upset stomach.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact way PFAPA is passed from parent to child is not known. Some families have more than one affected member, and the pattern in those families looks like autosomal dominant inheritance, but this has not been confirmed.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "While the condition is most commonly sporadic, a few cases are familial and are usually compatible with an autosomal dominant (AD) transmission pattern, with reduced penetrance in some pedigrees."
+        }
+      ],
+      "q": "How is PFAPA inherited?"
+    },
+    {
+      "text": "There is no single gene that causes PFAPA. Research suggests that several genes may each play a small part, making a child more likely to develop the condition.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "none of these variants seem to be relevant, alone, to its etiology, indicating a high genetic heterogeneity as well as an oligogenic or polygenic genetic background."
+        }
+      ],
+      "q": "Is there a single gene that causes PFAPA?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Frequent fever episodes can disrupt normal activities and cause stress for the family.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This cyclical burden can disrupt normal activities and impose psychological and logistical stress on families"
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Tonsillectomy, when it leads to a reduction in episodes, can improve the child's quality of life and reduce the stress on the family.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Tonsillectomy that leads to cessation or reduction of fever episodes eases the impact of the disease on the family."
+        }
+      ],
+      "title": "After treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery better than medication?",
+      "a": {
+        "text": "Some studies suggest that tonsillectomy is more effective than medication at stopping episodes, with higher remission rates.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "This study demonstrated that surgery is superior to medical treatment for PFAPA in terms of increased remission rates and a decrease in the number and duration of episodes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources say to try medicine first. This is because PFAPA often goes away on its own. Surgery has risks.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Medical treatment should be the first treatment option in patients with PFAPA syndrome."
+          },
+          {
+            "src": "S9",
+            "quote": "PFAPA syndrome is considered a self-limited disease that generally resolves spontaneously before adolescence."
+          },
+          {
+            "src": "S4",
+            "quote": "However, the risks of surgical complications, including bleeding and postoperative pain, as well as the long-term immunological impact of these surgical interventions must be weighed against the benefits."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other causes of recurrent fever have been ruled out?",
+        "How often can we expect episodes to happen?",
+        "What should we do when a fever episode starts?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the benefits and risks of using steroids for each episode?",
+        "Is my child a candidate for tonsillectomy, and what would that involve?",
+        "Are there any medicines that can reduce the number of episodes?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "When can we expect my child to outgrow this condition?",
+        "Could my other children or relatives be affected?",
+        "What should we watch for that might mean the diagnosis needs to be reviewed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of PFAPA is not known. It is not clear what triggers the immune system to overreact, or why the inflammation is mainly in the throat and neck.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "There remain unsolved issues in PFAPA such as the exact etiopathogenesis and genetic background, the reason why the inflammation is restricted to the oropharyngeal lymphoid tissue, reasons for clock-work regularity of attacks, and self-limited disease course."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether adults with PFAPA can have the condition resolve on its own, as there is no long-term data for adult patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "To date, no long-term outcome data are available for adult patients diagnosed with PFAPA syndrome, so it is not known whether adults with PFAPA syndrome may spontaneously undergo clinical remission."
+        }
+      ]
+    }
+  ]
+}

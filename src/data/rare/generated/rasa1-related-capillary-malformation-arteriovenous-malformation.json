@@ -1,0 +1,393 @@
+{
+  "orpha": "693907",
+  "slug": "rasa1-related-capillary-malformation-arteriovenous-malformation",
+  "name": "RASA1-related capillary malformation-arteriovenous malformation",
+  "synonyms": [
+    "CM-AVM1"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:693907",
+      "url": "https://www.orpha.net/en/disease/detail/693907",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chugh 2017: Pial Arteriovenous Fistula and Capillary Malformation-Arteriovenous Malformation Associated with RASA1 Mutation: 2 Pediatric Cases with Successful Surgical Management",
+      "url": "https://doi.org/10.1159/000474942",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Flore 2012: RASA1 analysis guides management in a family with capillary malformation-arteriovenous malformation",
+      "url": "https://doi.org/10.3233/pge-2012-020",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Nedelcu 2026: Capillary Malformation-Arteriovenous Malformation Syndrome Associated with RASA1 and EPHB4 Mutations: Comparative Case Series and Narrative Review",
+      "url": "https://doi.org/10.3390/life16061001",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Durrington 2013: A novel RASA1 mutation causing capillary malformation-arteriovenous malformation (CM-AVM) presenting during pregnancy",
+      "url": "https://doi.org/10.1002/ajmg.a.35935",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "RASA1-related capillary malformation-arteriovenous malformation is a rare, inherited blood vessel condition. It causes red birthmarks and fast-flowing connections between arteries and veins, which can affect the brain, skin, and other organs.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Capillary malformation-arteriovenous malformation (CM-AVM; MIM 60354) is an autosomal dominant disorder characterized by multifocal cutaneous capillary malformations, often in association with fast-flow vascular lesions, which may be cutaneous, subcutaneous, intramuscular, intraosseus, or cerebral arteriovenous malformations or arteriovenous fistulas."
+      },
+      {
+        "src": "S1",
+        "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by a change in the RASA1 gene, which is passed from parent to child in an autosomal dominant pattern. It is very rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CM-AVM results from heterozygous mutations in the RASA1 gene."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The main features are multiple red birthmarks on the skin and fast-flowing vascular connections, known as arteriovenous malformations or fistulas. These can occur in the skin, muscles, bones, or brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by multifocal cutaneous capillary malformations, often in association with fast-flow vascular lesions, which may be cutaneous, subcutaneous, intramuscular, intraosseus, or cerebral arteriovenous malformations or arteriovenous fistulas."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because skin birthmarks are common and may not be enough to confirm the condition on their own. Genetic testing for the RASA1 gene can help make a diagnosis and guide screening for family members.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Capillary malformations of the skin are common, and clinical examination alone may not be able to definitively diagnose-or exclude- CM-AVM."
+        },
+        {
+          "src": "S3",
+          "quote": "This case illustrates the benefit of molecular testing in diagnosis and making screening recommendations for families with CM-AVM."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the location of the vascular connections. Surgery or embolization (blocking the vessels) may be needed, especially for brain lesions, to prevent serious complications like heart failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the chance for definitive single-stage control of vascular shunt (obviating chances for radiation exposure with endovascular treatment) and surgically accessible location of these intracranial lesions, both patients were treated with surgery with excellent clinical and radiological outcome."
+        },
+        {
+          "src": "S2",
+          "quote": "In general, given the high mortality secondary to severe congestive heart failure when treated conservatively, the goal of treatment in cortical AVF in young children, even when asymptomatic, is rapid control of the shunt."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or at birth"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RASA1."
+        }
+      ],
+      "value": "RASA1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the RASA1 gene affects how blood vessels form and mature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These mutations disrupt vascular differentiation and lead to complex malformations involving the brain, skin, and systemic vasculature."
+        }
+      ]
+    },
+    {
+      "text": "This leads to red birthmarks on the skin and abnormal connections between arteries and veins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by multifocal cutaneous capillary malformations, often in association with fast-flow vascular lesions"
+        }
+      ]
+    },
+    {
+      "text": "These connections can form in the brain, muscles, bones, or other parts of the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which may be cutaneous, subcutaneous, intramuscular, intraosseus, or cerebral arteriovenous malformations or arteriovenous fistulas."
+        }
+      ]
+    },
+    {
+      "text": "A child with a fast-flowing connection in the brain had weakness and seizures, and the team treated it quickly because untreated connections can lead to severe heart failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "presented at the age of 32 months with speech delay, right-sided weakness, and focal seizures involving the right side of the body."
+        },
+        {
+          "src": "S2",
+          "quote": "In general, given the high mortality secondary to severe congestive heart failure when treated conservatively, the goal of treatment in cortical AVF in young children, even when asymptomatic, is rapid control of the shunt."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Before or at birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In infancy, a baby may show bulging of the eye. In early childhood, a child may show speech delay, weakness, or seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patient 2 presented with proptosis at the age of 9 months, but was otherwise neurologically intact."
+        },
+        {
+          "src": "S2",
+          "quote": "presented at the age of 32 months with speech delay, right-sided weakness, and focal seizures involving the right side of the body."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Infancy and early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Multiple red birthmarks, often on the face, head, and limbs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both he and his mother were noted to have multiple capillary malformations on the face, head, and extremities."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Arteriovenous malformations or fistulas in the brain can be associated with seizures and weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "magnetic resonance imaging and angiography of the brain revealed a large infratentorial arteriovenous fistula"
+        },
+        {
+          "src": "S2",
+          "quote": "presented at the age of 32 months with speech delay, right-sided weakness, and focal seizures involving the right side of the body."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "High-flow connections can put strain on the heart, leading to heart failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "given the high mortality secondary to severe congestive heart failure when treated conservatively"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Bulging of the eye (proptosis) can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patient 2 presented with proptosis at the age of 9 months"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "In one family, the mother with the RASA1 gene change had scans to check for fast-flowing connections in the brain and spine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "his mother will undergo magnetic resonance imaging and angiography screening for intracranial and spinal fast-flow lesions"
+        }
+      ],
+      "organ": "Brain and spine",
+      "test": "Magnetic resonance imaging and angiography",
+      "who": "Mother with the RASA1 gene change",
+      "start": "When the gene change is found",
+      "repeat": "Not specified in source"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Skin birthmarks alone are not enough to confirm the condition, as they are common in the general population.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Capillary malformations of the skin are common, and clinical examination alone may not be able to definitively diagnose-or exclude- CM-AVM."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the RASA1 gene can confirm a diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "RASA1 sequence analysis revealed a heterozygous mutation, confirming his diagnosis of CM-AVM."
+        }
+      ]
+    },
+    {
+      "text": "Scans like MRI and angiography are used to find fast-flowing connections in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "magnetic resonance imaging and angiography of the brain revealed a large infratentorial arteriovenous fistula"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery can be used to treat brain connections, especially when they are in a surgically accessible location.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the chance for definitive single-stage control of vascular shunt (obviating chances for radiation exposure with endovascular treatment) and surgically accessible location of these intracranial lesions, both patients were treated with surgery with excellent clinical and radiological outcome."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To control fast-flowing connections in the brain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Embolization can be used to treat connections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "for which he has had two embolization procedures."
+        }
+      ],
+      "name": "Embolization",
+      "use": "To block fast-flowing connections",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic testing can be offered to family members to see if they have the RASA1 gene change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Targeted mutation analysis has been offered to additional maternal family members."
+        }
+      ],
+      "q": "Can my family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, pregnancy was associated with worsening birthmarks and fluid build-up in the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "a patient with CM-AVM presenting during the late stages of pregnancy with pulmonary \"capillary level\" microvascular shunt, worsening cutaneous capillary malformations, and gross fluid overload."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to find all the connections in the body?",
+        "How often will we need scans to check for new or growing connections?",
+        "Who should be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks and benefits of surgery or embolization for this specific connection?",
+        "What will the recovery look like after treatment?",
+        "Are there any signs we should watch for at home that mean we need to come back quickly?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my other children or relatives be tested for the gene change?",
+        "What does the gene change mean for my future pregnancies?",
+        "Who can we talk to for support and advice about living with this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

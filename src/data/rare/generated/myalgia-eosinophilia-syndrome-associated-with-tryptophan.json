@@ -1,0 +1,360 @@
+{
+  "orpha": "2582",
+  "slug": "myalgia-eosinophilia-syndrome-associated-with-tryptophan",
+  "name": "Myalgia-eosinophilia syndrome associated with tryptophan",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2582",
+      "url": "https://www.orpha.net/en/disease/detail/2582",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ko 2023: Safety concerns regarding impurities in L-Tryptophan associated with eosinophilia myalgia syndrome",
+      "url": "https://doi.org/10.1016/j.fct.2023.113946",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Klein 1994: A comparative study on antibodies to nucleoli and 5-hydroxytryptamine in patients with fibromyalgia syndrome and tryptophan-induced eosinophilia-myalgia syndrome",
+      "url": "https://doi.org/10.1007/bf00207485",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Sullivan 1996: The natural history of eosinophilia-myalgia syndrome in a tryptophan-exposed cohort in South Carolina",
+      "url": "https://doi.org/10.1001/archinte.1996.00440090073007",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Daniels 1995: Epidemiology of potential association between L-tryptophan ingestion and eosinophilia-myalgia syndrome",
+      "url": "https://doi.org/10.1016/0895-4356(95)00503-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Myalgia-eosinophilia syndrome is a rare condition linked to taking L-tryptophan supplements. It causes inflammation in the muscles, skin, and lungs, along with a high number of a type of white blood cell called eosinophils.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "EMS is a rare condition characterized by inflammation in various organ systems including the muscles, skin, and lungs."
+      },
+      {
+        "src": "S1",
+        "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Myalgia-eosinophilia syndrome (EMS) is a rare condition that was reported to be related to L-tryptophan supplements. It is characterized by inflammation in multiple organ systems, including the muscles, skin, and lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Safety concerns have been raised however since a disease known as eosinophilia-myalgia syndrome (EMS) was reported to be related to L-tryptophan supplements. EMS is a rare condition characterized by inflammation in various organ systems including the muscles, skin, and lungs."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of EMS remains unknown. While several studies have speculated that impurities generated during the synthesis of L-tryptophan are related to the induction of EMS, no clear and convincing conclusions have been drawn so far.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Through several studies, it has been speculated that the six components generated during the process of L-tryptophan synthesis are related to the induction of EMS. In this review, we discuss the history of EMS and its controversial correlation with L-tryptophan use reported in several studies. Many in vitro and in vivo studies have been conducted to assess the putative correlation between impurities in L-tryptophan preparations and EMS, but no clear and convincing conclusions have been drawn so far."
+        },
+        {
+          "src": "S5",
+          "quote": "The cause of eosinophilia-myalgia syndrome remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "A follow-up study of a group of people exposed to tryptophan in South Carolina found that people who developed EMS during the 1989 epidemic were at increased risk of death, especially early after the disease started. However, survivors reported that the number and severity of major symptoms decreased over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This study assessing a tryptophan-exposed population found those persons who developed EMS during the 1989 epidemic were at increased risk for death, particularly early after disease onset. Survivors reported improvement or resolution of major symptoms, suggesting that the severity of EMS diminishes with time."
+        }
+      ]
+    },
+    {
+      "text": "The connection between L-tryptophan and EMS rests on two small studies that had serious methodological flaws. Later research on the specific brand of L-tryptophan also had design errors. These mistakes may have skewed the results, which casts doubt on the conclusions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The L-tryptophan-EMS association is based on two small studies that had important methodological inadequacies. Subsequent studies of brand of L-tryptophan also contained errors in design, which may have produced biased results and call the conclusions into question."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "High eosinophil count",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Muscle involvement",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the musculature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Skin thickening",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "Joint inflammation",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person takes L-tryptophan supplements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has been widely used as a feed additive for domestic animals and is also administered through dietary supplements in humans."
+        }
+      ]
+    },
+    {
+      "text": "Impurities in the L-tryptophan preparation may be involved, though this is not proven.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Through several studies, it has been speculated that the six components generated during the process of L-tryptophan synthesis are related to the induction of EMS."
+        }
+      ]
+    },
+    {
+      "text": "The body develops inflammation in various organ systems, including the muscles, skin, and lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EMS is a rare condition characterized by inflammation in various organ systems including the muscles, skin, and lungs."
+        }
+      ]
+    },
+    {
+      "text": "A high number of eosinophils, a type of white blood cell, builds up in the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Abnormality of the musculature is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the musculature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle abnormality"
+    },
+    {
+      "text": "Thickened skin and urticaria (hives) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urticaria: Frequent (79-30%). Thickened skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "Abnormality of the pleura (the lining of the lungs) is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the pleura: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung lining changes"
+    },
+    {
+      "text": "Arthritis and limitation of joint mobility are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%). Limitation of joint mobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint problems"
+    },
+    {
+      "text": "Increased total eosinophil count is very frequent, and lymphopenia (low lymphocyte count) is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%). Lymphopenia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood cell changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A high total eosinophil count is a very frequent finding in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fibromyalgia syndrome looks like EMS in clinical terms. In a study, antibodies to 5-HT were found in 73% of fibromyalgia patients but only 19% of acute EMS patients. However, 77% of EMS patients became positive for these antibodies two years later.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently we found that a defined autoantibody pattern consisting of antibodies to nucleoli, gangliosides, and phospholipids is closely related to the fibromyalgia syndrome (FS) which clinically resembles the EMS."
+        },
+        {
+          "src": "S3",
+          "quote": "Among patients with FS 73% had antibodies to 5-HT, in contrast to only 19% of patients with acute EMS. However, 77% of the 13 EMS patients analyzed 2 years later had become anti-5-HT antibody positive during that time."
+        }
+      ],
+      "name": "Fibromyalgia syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is L-tryptophan the cause of EMS?",
+      "a": {
+        "text": "Some studies say EMS was linked to L-tryptophan supplements. They also say that impurities in the product may have played a part.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Safety concerns have been raised however since a disease known as eosinophilia-myalgia syndrome (EMS) was reported to be related to L-tryptophan supplements."
+          },
+          {
+            "src": "S2",
+            "quote": "Through several studies, it has been speculated that the six components generated during the process of L-tryptophan synthesis are related to the induction of EMS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies point out problems with the methods used in the early research. They say the cause of EMS is still unknown.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The L-tryptophan-EMS association is based on two small studies that had important methodological inadequacies."
+          },
+          {
+            "src": "S5",
+            "quote": "The cause of eosinophilia-myalgia syndrome remains unknown."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the cause",
+      "qs": [
+        "Could the symptoms be related to any supplements or medications my child has taken?",
+        "What tests can confirm or rule out this condition?",
+        "Is there a specific brand or batch of L-tryptophan that is linked to this syndrome?"
+      ]
+    },
+    {
+      "when": "About symptoms",
+      "qs": [
+        "Which organs are most likely to be affected in my child's case?",
+        "How can we manage the muscle pain and skin changes at home?",
+        "What signs should we watch for that would mean the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How long do the symptoms usually last, and can they come back?",
+        "Are there any long-term effects on the muscles, skin, or lungs we should be aware of?",
+        "What kind of follow-up appointments and tests will be needed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of eosinophilia-myalgia syndrome remains unknown.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The cause of eosinophilia-myalgia syndrome remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "So far, no clear and convincing conclusions have been drawn about the link between impurities in L-tryptophan preparations and EMS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Many in vitro and in vivo studies have been conducted to assess the putative correlation between impurities in L-tryptophan preparations and EMS, but no clear and convincing conclusions have been drawn so far."
+        }
+      ]
+    }
+  ]
+}

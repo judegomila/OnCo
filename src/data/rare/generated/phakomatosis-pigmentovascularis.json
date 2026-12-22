@@ -1,0 +1,441 @@
+{
+  "orpha": "2875",
+  "slug": "phakomatosis-pigmentovascularis",
+  "name": "Phakomatosis pigmentovascularis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2875",
+      "url": "https://www.orpha.net/en/disease/detail/2875",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abdolrahimzadeh 2021: Ocular manifestations in phakomatosis pigmentovascularis: Current concepts on pathogenesis, diagnosis, and management",
+      "url": "https://doi.org/10.1016/j.survophthal.2020.10.002",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Martins 2019: Oral healthcare management of a child with phakomatosis pigmentovascularis associated with bilateral Sturge-Weber syndrome",
+      "url": "https://doi.org/10.1111/scd.12372",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zhang 2024: Somatic <i>GNA11/GNAQ</i> variants in a cohort of Chinese children with phakomatosis pigmentovascularis",
+      "url": "https://doi.org/10.1002/ped4.12424",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Kolipaka 2025: Clinical Insights Into a Large Cohort of Phakomatosis Pigmentovascularis",
+      "url": "https://doi.org/10.1097/ijg.0000000000002552",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Phakomatosis pigmentovascularis is a rare, non-inherited condition present at birth. It combines a birthmark with a patch of darker skin and can affect the eyes, brain, and bones.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Phakomatosis pigmentovascularis is a rare congenital multisystemic disease with variable manifestations where a vascular malformation of the skin is associated with a pigmentary nevus."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S1",
+        "quote": "Glaucoma: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Cerebral cortical atrophy: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Phakomatosis pigmentovascularis (PPV) is a rare congenital multisystemic disease. It is characterised by the co-occurrence of a vascular malformation of the skin and a pigmentary nevus. The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phakomatosis pigmentovascularis is a rare congenital multisystemic disease with variable manifestations where a vascular malformation of the skin is associated with a pigmentary nevus."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are a key part of this condition. In a large cohort, glaucoma was found in 88.2% of eyes. Both eyes were affected in 75% of cases. Surgery was needed to control pressure inside the eye in 64.7% of eyes. The surgery worked in 87% of eyes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Glaucoma was observed in 105 eyes (88.2%), with bilateral involvement present in 75% of cases."
+        },
+        {
+          "src": "S5",
+          "quote": "Surgical intervention was required for 64.7% of eyes for intraocular pressure control, with combined trabeculotomy and trabeculectomy being the predominant procedure used."
+        },
+        {
+          "src": "S5",
+          "quote": "Surgical success was noted in 87% of eyes, and 19.4% eyes had complications."
+        }
+      ]
+    },
+    {
+      "text": "Systemic abnormalities are common, noted in 51.6% of cases in a large cohort. Epilepsy (45%) and anaemia (36%) were the most frequently documented conditions. Other features include cerebral cortical atrophy, cerebral calcification, and reduced bone mineral density.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Systemic abnormalities were noted in 51.6% of cases, with epilepsy (45%) and anemia (36%) being the most frequently documented conditions."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral cortical atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral calcification: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Molecular genetics has clarified the pathogenesis. Postzygotic somatic variants in the GNAQ and GNA11 genes have been identified. A Chinese cohort of 13 patients found GNA11 variants in seven and GNAQ variants in four. Genotype-phenotype analysis suggests facial capillary malformation and ocular melanocytosis may be more frequent in patients with GNA11 mutations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thirteen patients were enrolled, all diagnosed with the cesioflammea type of PPV, except for one patient with an unclassifiable type."
+        },
+        {
+          "src": "S4",
+          "quote": "We identified somatic GNA11 c.547C>T (p.R183C) variant in seven patients and GNAQ c.548G>A (p.R183Q) in four patients, with low allelic fractions ranging from 2.1% to 8.6% through ultradeep sequencing."
+        },
+        {
+          "src": "S4",
+          "quote": "The genotype-phenotype correlation analysis, involving 15 patients with a GNA11 variant and 10 with a GNAQ variant, revealed that facial capillary malformation (87% vs . 50%, P = 0.075) and ocular melanocytosis (80% vs . 40%, P = 0.087) appeared to be more frequent in patients with GNA11 mutation compared to those with GNAQ mutations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Glaucoma prevalence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Glaucoma was observed in 105 eyes (88.2%), with bilateral involvement present in 75% of cases."
+        }
+      ],
+      "value": "88.2% of eyes"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most prevalent phenotype observed within the cohort was Phakomatosis cesioflammea (Type iib), affecting 65% of patients."
+        }
+      ],
+      "value": "Phakomatosis cesioflammea"
+    },
+    {
+      "text": "Systemic abnormalities",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Systemic abnormalities were noted in 51.6% of cases, with epilepsy (45%) and anemia (36%) being the most frequently documented conditions."
+        }
+      ],
+      "value": "51.6% of cases"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our study demonstrated that the majority of PPV patients in the Chinese population carried a postzygotic variant of GNAQ/GNA11 , thus further confirming the pathogenic role of GNAQ/GNA11 mosaicism in the development of PPV cesioflammea type."
+        }
+      ],
+      "value": "GNAQ/GNA11 variants"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the GNAQ or GNA11 gene happens after fertilisation, during early development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postzygotic mutations in the GNAQ/GNA11 genes, which encode the G-protein nucleotide binding protein alpha subunits, have been identified in patients with phakomatosis pigmentovascularis (PPV)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a mosaic pattern of cells with and without the mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our study demonstrated that the majority of PPV patients in the Chinese population carried a postzygotic variant of GNAQ/GNA11 , thus further confirming the pathogenic role of GNAQ/GNA11 mosaicism in the development of PPV cesioflammea type."
+        }
+      ]
+    },
+    {
+      "text": "This results in the characteristic birthmark and patch of darker skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phakomatosis pigmentovascularis is a rare congenital multisystemic disease with variable manifestations where a vascular malformation of the skin is associated with a pigmentary nevus."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present at birth (neonatal onset).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Birth",
+      "title": "Neonatal"
+    },
+    {
+      "text": "In a large cohort, the median age of presentation was 0.48 years (range 0.12 to 7.77 years).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The cohort had male preponderance (male: female ratio of 67%:33%), with median age of presentation at 0.48 (range=0.12, 7.77) years."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "A vascular malformation (birthmark) is associated with a pigmentary nevus (patch of darker skin).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phakomatosis pigmentovascularis is a rare congenital multisystemic disease with variable manifestations where a vascular malformation of the skin is associated with a pigmentary nevus."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Glaucoma is a frequent complication. Other ocular features include choroidal hemangioma and pigmentary alterations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ocular involvement includes glaucoma, choroidal hemangioma, and pigmentary alterations that predispose to uveal melanoma."
+        },
+        {
+          "src": "S5",
+          "quote": "Glaucoma was observed in 105 eyes (88.2%), with bilateral involvement present in 75% of cases."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Cerebral cortical atrophy and cerebral calcification are common. Epilepsy is a frequent systemic abnormality.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebral cortical atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral calcification: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Systemic abnormalities were noted in 51.6% of cases, with epilepsy (45%) and anemia (36%) being the most frequently documented conditions."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Reduced bone mineral density is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular dental visits are recommended to reduce the need for invasive treatments and improve well-being.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Moreover, regular visits to the dentist reduce the need for invasive treatments and improve the well-being of these individuals."
+        }
+      ],
+      "organ": "Mouth",
+      "test": "Dental examination",
+      "who": "Dentist",
+      "start": "At diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made on clinical grounds, based on the concurrent presence of pigmentary nevi and capillary malformation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is made on clinical grounds, although recent advances in molecular genetics have better clarified the etiopathogenesis of the condition."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis of PPV was established based on the concurrent presence of pigmentary nevi and capillary malformation, with classification conducted according to the Happle classification system."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests can find changes in the GNAQ and GNA11 genes that are not in every cell.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We performed whole-exome sequencing (WES) using skin lesion tissues from pediatric patients diagnosed with PPV. Additionally, ultradeep-targeted sequencing was conducted to validate the somatic mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgical intervention for intraocular pressure control in glaucoma. Combined trabeculotomy and trabeculectomy is the predominant procedure. Success was noted in 87% of eyes, with complications in 19.4%.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical intervention was required for 64.7% of eyes for intraocular pressure control, with combined trabeculotomy and trabeculectomy being the predominant procedure used."
+        },
+        {
+          "src": "S5",
+          "quote": "Surgical success was noted in 87% of eyes, and 19.4% eyes had complications."
+        }
+      ],
+      "name": "Surgery for glaucoma",
+      "use": "Intraocular pressure control",
+      "watch": "Complications in 19.4% of eyes",
+      "standing": "In use"
+    },
+    {
+      "text": "Minimally invasive restorative treatment for dental issues. A multidisciplinary approach is fundamental to avoid complications during dental intervention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Instruction about brushing technique and procedures for a suitable oral environment were then carried out using a minimally invasive restorative treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, a multidisciplinary approach to these patients is fundamental to avoid complications during dental intervention."
+        }
+      ],
+      "name": "Dental treatment",
+      "use": "Dental issues",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited. It is caused by a postzygotic mutation, meaning it occurs after fertilisation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "Postzygotic mutations in the GNAQ/GNA11 genes, which encode the G-protein nucleotide binding protein alpha subunits, have been identified in patients with phakomatosis pigmentovascularis (PPV)."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of different health professionals is essential to prevent problems during dental treatment. Regular dental check-ups lower the need for major treatments and improve quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, a multidisciplinary approach to these patients is fundamental to avoid complications during dental intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "Moreover, regular visits to the dentist reduce the need for invasive treatments and improve the well-being of these individuals."
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "Comprehensive multisystem evaluation is needed due to the common systemic abnormalities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Systemic abnormalities were common, emphasizing the need for comprehensive multisystem evaluation in these patients."
+        }
+      ],
+      "title": "Multisystem evaluation"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of phakomatosis pigmentovascularis does my child have?",
+        "What are the specific risks for my child's eyes and brain?",
+        "What kind of genetic testing is available and what would it show?"
+      ]
+    },
+    {
+      "when": "For eye care",
+      "qs": [
+        "How often should my child have eye checks?",
+        "What are the signs of glaucoma that we should watch for at home?",
+        "What are the options if my child needs surgery for glaucoma?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "How should we manage dental care for my child?",
+        "What kind of support is available for learning and development?",
+        "How can we prepare for future medical needs?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Little is known about the condition in the Chinese population.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, little is known about the Chinese population."
+        }
+      ]
+    }
+  ]
+}

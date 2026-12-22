@@ -1,0 +1,357 @@
+{
+  "orpha": "98907",
+  "slug": "neutral-lipid-storage-disease-with-ichthyosis",
+  "name": "Neutral lipid storage disease with ichthyosis",
+  "synonyms": [
+    "CDS",
+    "Chanarin-Dorfman syndrome",
+    "DCS",
+    "Dorfman-Chanarin syndrome",
+    "NLSDI"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98907",
+      "url": "https://www.orpha.net/en/disease/detail/98907",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chander 2011: Dorfman-Chanarin syndrome in two female siblings: a case report and discussion on approach and management",
+      "url": "https://doi.org/10.5070/d39cv1v629",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Beştaş 2011: The anesthetic management of a patient with Dorfman-Chanarin syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22428507/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cakmak 2021: Chanarin-Dorfman Syndrome: A comprehensive review",
+      "url": "https://doi.org/10.1111/liv.14794",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Neutral lipid storage disease with ichthyosis is a rare inherited condition that causes dry, scaly skin and builds up fat in cells. It starts in infancy or at birth.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Neutral lipid storage disease with ichthyosis. ORPHA:98907. Also called: CDS; Chanarin-Dorfman syndrome; DCS; Dorfman-Chanarin syndrome; NLSDI."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S4",
+        "quote": "The Chanarin-Dorfman syndrome (CDS) is a rare, autosomal recessively inherited genetic disease. This syndrome is associated with a decrease in the lipolysis activity in multiple tissue cells because of recessive mutations in the abhydrolase domain containing 5 (ABHD5) gene, which leads to the accumulation of lipid droplets in multiple types of cells."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neutral lipid storage disease with ichthyosis is a rare, autosomal recessive disorder caused by mutations in the ABHD5 gene. These mutations reduce the body's ability to break down fats, leading to a build-up of lipid droplets in many different types of cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Chanarin-Dorfman syndrome (CDS) is a rare, autosomal recessively inherited genetic disease. This syndrome is associated with a decrease in the lipolysis activity in multiple tissue cells because of recessive mutations in the abhydrolase domain containing 5 (ABHD5) gene, which leads to the accumulation of lipid droplets in multiple types of cells."
+        }
+      ]
+    },
+    {
+      "text": "The condition is highly variable. While dry, scaly skin (ichthyosis) is a hallmark, it can also cause muscle weakness and hearing loss. The specific symptoms a person experiences depend on the exact genetic mutation they have.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major clinical symptoms in patients with CDS include ichthyosis and intracytoplasmic lipid droplets. The variability of clinical symptoms in patients with CDS depends on a large number of mutations involved."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Congenital nonbullous ichthyosiform erythroderma: Very frequent (99-80%). Progressive proximal muscle weakness: Very frequent (99-80%). Small earlobe: Frequent (79-30%). Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Liver involvement is a significant clinical feature and a major cause of illness and death in people with this condition. It can present as fatty liver (hepatic steatosis), enlarged liver (hepatomegaly), or abnormal liver function tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In this syndrome, liver involvement is an important cause of mortality and morbidity."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic steatosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A key diagnostic clue is the presence of 'Jordan anomaly' on a blood smear. Because the condition is so rare, a high level of suspicion is needed to make the diagnosis, especially in children with congenital ichthyosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A peripheral blood smear demonstrated Jordan anomaly. This case emphasizes the need for peripheral blood smear screening in patients with congenital ichthyosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosing DCS is fairly simple and a high index of suspicion may lead to higher rates of detection of this rare disorder."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "A very frequent skin finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congenital nonbullous ichthyosiform erythroderma: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80% of people"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABHD5."
+        }
+      ],
+      "value": "ABHD5"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, which means a person has two copies of a mutation in the ABHD5 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Chanarin-Dorfman syndrome (CDS) is a rare, autosomal recessively inherited genetic disease. This syndrome is associated with a decrease in the lipolysis activity in multiple tissue cells because of recessive mutations in the abhydrolase domain containing 5 (ABHD5) gene"
+        }
+      ]
+    },
+    {
+      "text": "The mutation reduces the body's ability to break down fats (lipolysis).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This syndrome is associated with a decrease in the lipolysis activity in multiple tissue cells because of recessive mutations in the abhydrolase domain containing 5 (ABHD5) gene, which leads to the accumulation of lipid droplets in multiple types of cells."
+        }
+      ]
+    },
+    {
+      "text": "Fat droplets build up inside cells in many different parts of the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "which leads to the accumulation of lipid droplets in multiple types of cells."
+        }
+      ]
+    },
+    {
+      "text": "The main symptoms include dry, scaly skin and fat build-up inside cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major clinical symptoms in patients with CDS include ichthyosis and intracytoplasmic lipid droplets."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in infancy or at birth (neonatal period).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most common feature is congenital nonbullous ichthyosiform erythroderma, which is a type of dry, scaly skin that can be red and inflamed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congenital nonbullous ichthyosiform erythroderma: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Ichthyosis"
+    },
+    {
+      "text": "The liver can become fatty (hepatic steatosis) or enlarged (hepatomegaly), and liver function tests are often abnormal. This is a major cause of illness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic steatosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "In this syndrome, liver involvement is an important cause of mortality and morbidity."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver problems"
+    },
+    {
+      "text": "People often have progressive weakness in the muscles closest to the body's center (proximal muscle weakness), which can affect walking and movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Several eye problems are frequent, including squint (strabismus), drooping eyelids (ptosis), cataracts, and abnormal eye movements (nystagmus).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%). Ptosis: Frequent (79-30%). Subcapsular cataract: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye problems"
+    },
+    {
+      "text": "Small earlobes and sensorineural hearing impairment are frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Small earlobe: Frequent (79-30%). Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and Hearing",
+      "name": "Hearing and ear shape"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A blood smear can show a sign called 'Jordan anomaly'. This is especially important in people with congenital ichthyosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A peripheral blood smear demonstrated Jordan anomaly. This case emphasizes the need for peripheral blood smear screening in patients with congenital ichthyosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is also supported by blood tests showing abnormal liver function, abnormal lipids, and elevated muscle enzymes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Serum biochemistry revealed abnormal liver function tests, abnormal lipid profile, and elevated muscle-derived enzymes. A diagnosis of Dorfman-Chanarin syndrome was made in both the siblings."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Unlabelled Dorfman-Chanarin syndrome (DCS) is a very rare disorder of lipid metabolism that exhibits an autosomal recessive pattern of inheritance."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the condition affects multiple systems, careful planning is needed for surgery and anesthesia to ensure safety.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since the Dorfman-Chanarin syndrome is a multisystemic disease the choice of drugs and the conduct of anesthesia in these patients are important. Preoperative evaluation should be performed in detail and anesthetic method and drugs to be used should be chosen carefully in accordance with affected system, overall state of patient and characteristics of the operation, in order to decrease perioperative morbidity rates in these patients."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific tests do we need to confirm the diagnosis?",
+        "Which parts of my child's body are currently affected?",
+        "What is the plan for managing the skin condition?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "How often should we check the liver and muscles?",
+        "What signs should we watch for that mean we need to see you sooner?",
+        "Are there any special precautions for everyday activities or sports?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What does the long-term outlook look like for my child?",
+        "How can we support my child's development and learning?",
+        "What should we know if we are planning for more children in the future?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

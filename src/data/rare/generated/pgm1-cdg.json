@@ -1,0 +1,558 @@
+{
+  "orpha": "319646",
+  "slug": "pgm1-cdg",
+  "name": "PGM1-CDG",
+  "synonyms": [
+    "CDG syndrome type It",
+    "CDG-It",
+    "CDG1T",
+    "Congenital disorder of glycosylation type 1t",
+    "Congenital disorder of glycosylation type It",
+    "PGM1-related congenital disorder of glycosylation",
+    "Phosphoglucomutase-1 deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:319646",
+      "url": "https://www.orpha.net/en/disease/detail/319646",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Altassan 2021: International consensus guidelines for phosphoglucomutase 1 deficiency (PGM1-CDG): Diagnosis, follow-up, and management",
+      "url": "https://doi.org/10.1002/jimd.12286",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tian 2019: Congenital disorder of glycosylation type 1T with a novel truncated homozygous mutation in PGM1 gene and literature review",
+      "url": "https://doi.org/10.1016/j.nmd.2019.01.001",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Radenkovic 2018: Central nervous involvement is common in PGM1-CDG",
+      "url": "https://doi.org/10.1016/j.ymgme.2018.08.008",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Wong 2017: Oral D-galactose supplementation in PGM1-CDG",
+      "url": "https://doi.org/10.1038/gim.2017.41",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Akyüzlüer 2026: Pregnancy in a Woman with PGM1-CDG: Longitudinal Metabolic Follow-up During a Lactose-Supported Diet",
+      "url": "https://doi.org/10.4274/jcrpe.galenos.2026.2026-7-12",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "PGM1-CDG is a rare inherited disorder that affects how the body handles sugar and adds sugar chains to proteins. It can affect the liver and muscles, and symptoms often start in infancy. A sugar called D-galactose can improve many symptoms.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Phosphoglucomutase 1 (PGM1) deficiency is a rare genetic disorder that affects glycogen metabolism, glycolysis, and protein glycosylation."
+      },
+      {
+        "src": "S2",
+        "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+      },
+      {
+        "src": "S2",
+        "quote": "Unlike most other CDG, PGM1-CDG has an effective treatment option, d-galactose, which has been shown to improve many of the patients' symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "PGM1-CDG is a rare autosomal recessive condition caused by changes in the PGM1 gene. The PGM1 enzyme is needed for sugar breakdown and for adding sugar chains to proteins. When it is missing, several body systems can be affected, including the liver, heart, and muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PGM1."
+        },
+        {
+          "src": "S4",
+          "quote": "PGM1, the enzyme responsible for the reversible inter-conversion of glucose-1-P and glucose-6-P, is also involved in glycosylation, leading to a wide range of clinical manifestations, such as congenital malformations, hypoglycemia, hormonal dysregulation, myopathy, hepatopathy, and cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "PGM1-CDG is very rare, with fewer than one case per million people worldwide. Most people are diagnosed in infancy, but some are not found until adulthood. Symptoms can range from mild muscle problems to serious heart disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "Some patients develop life-threatening cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "Brain involvement is more common than previously thought. A review of 41 reported cases found that 17 had significant neurological problems, and some of these people did not have low blood sugar. This means the brain should be checked early in the diagnosis process.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We detected 17 patients out of the 41 reported PGM1-CDG cases with significant neurologic involvement."
+        },
+        {
+          "src": "S4",
+          "quote": "Several of these patients had no severe hypoglycemic episodes, or were adequately treated for hypoglycemia with no recurrent episodes of low blood sugars, while one patient had no reported hypoglycemic episodes."
+        },
+        {
+          "src": "S4",
+          "quote": "The central nervous system should be assessed early on during the diagnostic process to optimize outcome in patients with PGM1-CDG."
+        }
+      ]
+    },
+    {
+      "text": "D-galactose is a sugar that can be given by mouth to treat PGM1-CDG. A small pilot study of nine people showed that it improved liver tests, blood clotting, and the sugar chains on proteins. No side effects were reported in that study. Larger studies are ongoing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In a prospective pilot study, we evaluated the effects of oral D-gal in nine patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Abnormal baseline results (alanine transaminase, aspartate transaminase, activated partial thromboplastin time) improved or normalized already using 1 g/kg/day D-gal."
+        },
+        {
+          "src": "S6",
+          "quote": "Antithrombin-III levels and transferrin-glycosylation showed significant improvement, and increase in galactosylation and whole glycan content."
+        },
+        {
+          "src": "S6",
+          "quote": "No adverse effects were reported."
+        },
+        {
+          "src": "S6",
+          "quote": "Larger, longer-duration trials are ongoing."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy is possible for women with PGM1-CDG. One report describes a woman who had a healthy baby while keeping her sugar intake up through a diet rich in lactose. Her liver, heart, and muscle tests stayed stable during the pregnancy. This is a very small amount of information.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a woman with genetically confirmed PGM1-CDG who achieved a successful pregnancy with detailed longitudinal metabolic monitoring and maintenance of galactose intake through a lactose-supported diet."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver enzymes, coagulation parameters and cardiac status remained stable and creatine kinase levels did not worsen."
+        },
+        {
+          "src": "S7",
+          "quote": "A healthy female infant was delivered by elective cesarean section at 38 weeks."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or newborn period"
+    },
+    {
+      "text": "A treatment that can help",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike most other CDG, PGM1-CDG has an effective treatment option, d-galactose, which has been shown to improve many of the patients' symptoms."
+        }
+      ],
+      "value": "D-galactose"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "PGM1 is an enzyme that helps the body convert one form of sugar into another and is involved in adding sugar chains to proteins. When it is missing, this can lead to a wide range of problems, including low blood sugar, muscle weakness, and heart issues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PGM1, the enzyme responsible for the reversible inter-conversion of glucose-1-P and glucose-6-P, is also involved in glycosylation, leading to a wide range of clinical manifestations, such as congenital malformations, hypoglycemia, hormonal dysregulation, myopathy, hepatopathy, and cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to low blood sugar, liver problems, and muscle weakness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        }
+      ]
+    },
+    {
+      "text": "The heart and brain can also be affected, and some people develop a serious heart condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some patients develop life-threatening cardiomyopathy."
+        },
+        {
+          "src": "S4",
+          "quote": "We detected 17 patients out of the 41 reported PGM1-CDG cases with significant neurologic involvement."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and babies often show signs such as a cleft palate, liver problems, and low blood sugar.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Some people are not diagnosed until they are adults, and they may only have muscle problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver can be affected, causing abnormal liver tests and problems with blood clotting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        },
+        {
+          "src": "S6",
+          "quote": "Abnormal baseline results (alanine transaminase, aspartate transaminase, activated partial thromboplastin time) improved or normalized already using 1 g/kg/day D-gal."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The heart muscle can become diseased, which can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some patients develop life-threatening cardiomyopathy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The brain can be affected, causing neurological problems, even without low blood sugar.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We detected 17 patients out of the 41 reported PGM1-CDG cases with significant neurologic involvement."
+        },
+        {
+          "src": "S4",
+          "quote": "Several of these patients had no severe hypoglycemic episodes, or were adequately treated for hypoglycemia with no recurrent episodes of low blood sugars, while one patient had no reported hypoglycemic episodes."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some people are born with a cleft palate or a split uvula.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients present as infants with cleft palate, liver function abnormalities and hypoglycemia, but some patients present in adulthood with isolated muscle involvement."
+        },
+        {
+          "src": "S3",
+          "quote": "Here we report a 49-year-old man with exercise-induced fatigue and pain of muscle, tachypnea, cleft palate and bifid uvula."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [
+    {
+      "text": "The brain should be checked early in the diagnosis process to help get the best outcome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The central nervous system should be assessed early on during the diagnostic process to optimize outcome in patients with PGM1-CDG."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Brain assessment",
+      "who": "People with PGM1-CDG",
+      "start": "Early in diagnosis",
+      "repeat": "Early in diagnosis"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by looking for changes in the PGM1 gene. This can be done with a test called whole exome sequencing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "He was identified with a novel homozygous frameshift variant in Phosphoglucomutase type 1 gene (c.405delT p.N135Kfs*9) by whole exome sequencing."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may use blood tests to check liver function, blood clotting, and a test called transferrin glycosylation to monitor how a person is doing and how they respond to treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Laboratory studies were performed before and during treatment to monitor safety and effect on serum transferrin-glycosylation, coagulation, and liver and endocrine function."
+        },
+        {
+          "src": "S6",
+          "quote": "Antithrombin-III levels and transferrin-glycosylation showed significant improvement, and increase in galactosylation and whole glycan content."
+        }
+      ]
+    },
+    {
+      "text": "Doctors should look for PGM1-CDG in people with facial differences, muscle weakness, heart problems, and high ammonia after exercise, even if there is no extra sugar stored in the muscle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, genes associated with congenital disorders of glycosylation should be analyzed in patients with maxillofacial dysplasia, exertional weakness, cardiac involvement and exercise-induced-ammoniemia, without glycogen storage in skeletal muscle."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PGM1-CDG is different from most other CDG types because it has a treatment that works. The treatment is called D-galactose. It has been shown to improve many symptoms in patients. A muscle biopsy showed no extra sugar stored in the muscle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike most other CDG, PGM1-CDG has an effective treatment option, d-galactose, which has been shown to improve many of the patients' symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "Muscle biopsy exhibited minimal variation in fiber size without abnormal glycogen accumulation."
+        }
+      ],
+      "name": "Other CDG types and glycogen storage diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "D-galactose is a sugar that can be given by mouth. It has been shown to improve liver tests, blood clotting, and the sugar chains on proteins. A small pilot study of nine people found it was safe and effective. Larger studies are still being planned.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike most other CDG, PGM1-CDG has an effective treatment option, d-galactose, which has been shown to improve many of the patients' symptoms."
+        },
+        {
+          "src": "S6",
+          "quote": "In a prospective pilot study, we evaluated the effects of oral D-gal in nine patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Abnormal baseline results (alanine transaminase, aspartate transaminase, activated partial thromboplastin time) improved or normalized already using 1 g/kg/day D-gal."
+        },
+        {
+          "src": "S6",
+          "quote": "Antithrombin-III levels and transferrin-glycosylation showed significant improvement, and increase in galactosylation and whole glycan content."
+        },
+        {
+          "src": "S6",
+          "quote": "No adverse effects were reported."
+        },
+        {
+          "src": "S6",
+          "quote": "Larger, longer-duration trials are ongoing."
+        }
+      ],
+      "name": "D-galactose",
+      "use": "To improve symptoms of PGM1-CDG",
+      "watch": "No side effects were reported in the small pilot study, but larger studies are needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet rich in lactose can be used to keep sugar intake up, especially during pregnancy when the safety of the sugar in pill form is not fully known.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Given the limited safety data on pharmaceutical D-galactose use during pregnancy and uncertainty regarding potential fetal effects, galactose intake was maintained through a lactose-supported diet (estimated galactose intake of approximately 0.5 g/kg/day)."
+        }
+      ],
+      "name": "Lactose-supported diet",
+      "use": "To maintain galactose intake, especially during pregnancy",
+      "watch": "This is based on one report of a pregnancy, so more information is needed.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PGM1-CDG is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it passed down?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is possible for women with PGM1-CDG. One report describes a woman who had a healthy baby while keeping her sugar intake up through a diet rich in lactose. Her liver and heart tests stayed stable, and her muscle enzyme levels did not worsen during the pregnancy. This is a very small amount of information.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a woman with genetically confirmed PGM1-CDG who achieved a successful pregnancy with detailed longitudinal metabolic monitoring and maintenance of galactose intake through a lactose-supported diet."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver enzymes, coagulation parameters and cardiac status remained stable and creatine kinase levels did not worsen."
+        },
+        {
+          "src": "S7",
+          "quote": "A healthy female infant was delivered by elective cesarean section at 38 weeks."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "A person with PGM1-CDG reported exercise-induced fatigue and pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Here we report a 49-year-old man with exercise-induced fatigue and pain of muscle, tachypnea, cleft palate and bifid uvula."
+        },
+        {
+          "src": "S3",
+          "quote": "Exercise induced elevation of serum creatine kinase (CK), ammonia and lactic acid was recorded."
+        }
+      ],
+      "title": "Movement and exercise"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is brain involvement common?",
+      "a": {
+        "text": "One review says brain involvement is common and can happen without low blood sugar. They found 17 out of 41 reported cases had significant neurological problems.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "We detected 17 patients out of the 41 reported PGM1-CDG cases with significant neurologic involvement."
+          },
+          {
+            "src": "S4",
+            "quote": "Several of these patients had no severe hypoglycemic episodes, or were adequately treated for hypoglycemia with no recurrent episodes of low blood sugars, while one patient had no reported hypoglycemic episodes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says that, so far, PGM1 deficiency has not been linked to problems with the brain or nerves, or to learning difficulties. It says that seizures were thought to be caused by low blood sugar.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "So far, PGM1 deficiency has not been associated with central nervous system involvement or intellectual disability."
+          },
+          {
+            "src": "S4",
+            "quote": "Seizures and neurologic involvement in PGM1-CDG were thought to be a consequence of hypoglycemia."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which parts of my child's body should we check first?",
+        "How often will we need to see a specialist?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What side effects should we watch for?",
+        "How will the treatment affect my child's daily life?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect as my child grows older?",
+        "How will this affect my child's school or work?",
+        "What should we do if my child gets sick?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how safe D-galactose is during pregnancy. One report used a diet rich in lactose instead because of this uncertainty.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Given the limited safety data on pharmaceutical D-galactose use during pregnancy and uncertainty regarding potential fetal effects, galactose intake was maintained through a lactose-supported diet (estimated galactose intake of approximately 0.5 g/kg/day)."
+        }
+      ]
+    },
+    {
+      "text": "Larger, longer studies of D-galactose are ongoing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Larger, longer-duration trials are ongoing."
+        }
+      ]
+    }
+  ]
+}

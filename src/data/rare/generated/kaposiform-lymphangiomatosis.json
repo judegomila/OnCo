@@ -1,0 +1,487 @@
+{
+  "orpha": "464329",
+  "slug": "kaposiform-lymphangiomatosis",
+  "name": "Kaposiform lymphangiomatosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:464329",
+      "url": "https://www.orpha.net/en/disease/detail/464329",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Raam 2016: Point-of-Care Thoracic Ultrasonography in the Diagnosis and Management of Kaposiform Lymphangiomatosis",
+      "url": "https://doi.org/10.1097/pec.0000000000000968",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "McDaniel 2023: Kaposiform lymphangiomatosis: Diagnosis, pathogenesis, and treatment",
+      "url": "https://doi.org/10.1002/pbc.30219",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ozeki 2016: Clinical Features and Prognosis of Generalized Lymphatic Anomaly, Kaposiform Lymphangiomatosis, and Gorham-Stout Disease",
+      "url": "https://doi.org/10.1002/pbc.25914",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Ozeki 2019: Potential biomarkers of kaposiform lymphangiomatosis",
+      "url": "https://doi.org/10.1002/pbc.27878",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Yang 2026: Pregnancy Complicated by 3-Hydroxy-3-Methylglutaryl-CoA Lyase Deficiency and Kaposiform Lymphangiomatosis",
+      "url": "https://doi.org/10.1097/og9.0000000000000147",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kaposiform lymphangiomatosis is a rare, life-threatening disorder of the lymphatic system that begins in childhood. It can cause fluid build-up around the lungs and heart, and bleeding problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kaposiform lymphangiomatosis (KLA) is a life-threatening rare disease that can cause substantial morbidity, mortality, and social burdens for patients and their families."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S2",
+        "quote": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder complicated by consumptive coagulopathy and pericardial and pleural effusions."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kaposiform lymphangiomatosis (KLA) is a rare problem with the lymphatic system. It was first described in 2014. It is a type of generalized lymphatic anomaly. In the body, it shows small areas of spindle-shaped cells lining the lymph vessels, set against a background of damaged lymph channels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KLA is a lymphatic anomaly and significant advancements have been made in understanding its pathogenesis and etiology since its first description in 2014."
+        },
+        {
+          "src": "S5",
+          "quote": "Kaposiform lymphangiomatosis (KLA) has recently been distinguished as a novel subtype of generalized lymphatic anomaly (GLA), and is characterized by foci of spindle endothelial cells amid a background of malformed lymphatic channels."
+        }
+      ]
+    },
+    {
+      "text": "This disease can be life-threatening. It can cause serious illness, death, and a heavy burden on patients and their families. Doctors often find the diagnosis long after the first signs appear. Only a few centres in the world have the skills to diagnose and care for these patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kaposiform lymphangiomatosis (KLA) is a life-threatening rare disease that can cause substantial morbidity, mortality, and social burdens for patients and their families."
+        },
+        {
+          "src": "S3",
+          "quote": "Diagnosis often occurs long after initial symptoms, and there are few centers in the world with the expertise to diagnose and care for patients with the disease."
+        }
+      ]
+    },
+    {
+      "text": "KLA can be complicated by a problem with blood clotting and by fluid build-up around the heart and lungs. One report describes a 13-year-old girl. A bedside ultrasound of her chest found a large amount of fluid around her lung. This led to more tests and a diagnosis of this rare condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder complicated by consumptive coagulopathy and pericardial and pleural effusions."
+        },
+        {
+          "src": "S2",
+          "quote": "We present the case of a 13-year-old female adolescent given a diagnosis of a large pleural effusion by point-of-care thoracic ultrasonography, which led to further evaluation and diagnosis of this rare disorder."
+        }
+      ]
+    },
+    {
+      "text": "In a study, KLA had a significantly worse outcome than generalized lymphatic anomaly (GLA). Bleeding into the fluid around the heart and lungs was more common in KLA than in GLA. Finding and treating KLA early is very important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KLA had a significantly poorer outcome than GLA (P = 0.0268)."
+        },
+        {
+          "src": "S4",
+          "quote": "Hemorrhagic pericardial and pleural effusions were more frequent in KLA than GLA."
+        },
+        {
+          "src": "S4",
+          "quote": "Early diagnosis and treatment of KLA are crucial because KLA has high mortality."
+        }
+      ]
+    },
+    {
+      "text": "A study found that masses in the chest, bleeding into the fluid around the heart and lungs, clotting problems, and low platelet counts were more common in KLA than in generalized lymphatic anomaly (GLA). KLA had a significantly worse outcome than GLA.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mediastinal masses, hemorrhagic pericardial and pleural effusion, coagulation disorders, and thrombocytopenia were more frequent in KLA than in GLA."
+        },
+        {
+          "src": "S5",
+          "quote": "KLA had a significantly poorer outcome than GLA (P = 0.044)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Life-threatening rare disease",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kaposiform lymphangiomatosis (KLA) is a life-threatening rare disease that can cause substantial morbidity, mortality, and social burdens for patients and their families."
+        }
+      ],
+      "value": "Life-threatening"
+    },
+    {
+      "text": "Onset is typically in childhood",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Often causes fluid build-up around the lungs and heart",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder complicated by consumptive coagulopathy and pericardial and pleural effusions."
+        }
+      ],
+      "value": "Pericardial and pleural effusions"
+    },
+    {
+      "text": "Diagnosis is often delayed",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis often occurs long after initial symptoms, and there are few centers in the world with the expertise to diagnose and care for patients with the disease."
+        }
+      ],
+      "value": "Delayed diagnosis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "KLA is a problem with the lymphatic system. It shows small areas of spindle-shaped cells lining the lymph vessels, set against a background of damaged lymph channels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Kaposiform lymphangiomatosis (KLA) has recently been distinguished as a novel subtype of generalized lymphatic anomaly (GLA), and is characterized by foci of spindle endothelial cells amid a background of malformed lymphatic channels."
+        }
+      ]
+    },
+    {
+      "text": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder that is complicated by fluid build-up around the lungs and heart, known as pleural and pericardial effusions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder complicated by consumptive coagulopathy and pericardial and pleural effusions."
+        }
+      ]
+    },
+    {
+      "text": "The disease can also cause consumptive coagulopathy, a type of bleeding problem.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kaposiform lymphangiomatosis is a generalized lymphatic disorder complicated by consumptive coagulopathy and pericardial and pleural effusions."
+        }
+      ]
+    },
+    {
+      "text": "Bone changes, such as areas where bone is lost, can happen. In KLA, these are often in several places and do not get worse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In GLA and KLA, 18 patients had osteolytic lesions that were multifocal and nonprogressive osteolysis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In a study, the disease started more often in the first two decades of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease onset was more common in the first two decades of life (69 cases)."
+        }
+      ],
+      "age": "First two decades of life",
+      "title": "First two decades of life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lymphatic system is very frequently affected, with abnormal lymphatic vessel morphology and abnormality of the lymphatic system occurring in 99-80% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the lymphatic system: Very frequent (99-80%). Abnormal lymphatic vessel morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lymphatic system",
+      "name": "Lymphatic system"
+    },
+    {
+      "text": "The lungs and chest are very frequently affected, with abnormal lung morphology and pleural effusion occurring in 99-80% of cases. Abnormal mediastinum morphology is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal lung morphology: Very frequent (99-80%). Pleural effusion: Very frequent (99-80%). Abnormal mediastinum morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs and chest",
+      "name": "Lungs and chest"
+    },
+    {
+      "text": "The heart is frequently affected, with pericardial effusion occurring in 79-30% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pericardial effusion: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The bones are frequently affected, with osteolysis and abnormality of skeletal morphology occurring in 79-30% of cases. Fractures of the long bones are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteolysis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of skeletal morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fractures of the long bones: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The spleen is frequently affected, with abnormal spleen morphology occurring in 79-30% of cases. Hepatosplenomegaly and splenomegaly are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal spleen morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Spleen"
+    },
+    {
+      "text": "Bleeding problems are frequent, with abnormal bleeding and hypofibrinogenemia occurring in 79-30% of cases. Bruising susceptibility and ecchymosis are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal bleeding: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypofibrinogenemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bruising susceptibility: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ecchymosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood and clotting",
+      "name": "Blood and clotting"
+    },
+    {
+      "text": "The kidneys can be affected, with multiple renal cysts occurring occasionally and enlarged kidney being very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple renal cysts: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enlarged kidney: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often find the diagnosis long after the first signs appear. Only a few centres in the world have the skills to diagnose and care for these patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis often occurs long after initial symptoms, and there are few centers in the world with the expertise to diagnose and care for patients with the disease."
+        }
+      ]
+    },
+    {
+      "text": "In one case, a bedside ultrasound of the chest found fluid around the lung. This led to more tests and a diagnosis of KLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the case of a 13-year-old female adolescent given a diagnosis of a large pleural effusion by point-of-care thoracic ultrasonography, which led to further evaluation and diagnosis of this rare disorder."
+        }
+      ]
+    },
+    {
+      "text": "The cause of these diseases is not known. Diagnosis is made harder because they look similar to each other.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of these diseases remains unknown and diagnosis is confused by their similar clinical findings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "KLA can be confused with other complex lymphatic problems because of their similar clinical findings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of these diseases remains unknown and diagnosis is confused by their similar clinical findings."
+        }
+      ],
+      "name": "Generalized lymphatic anomaly (GLA) and Gorham-Stout disease (GSD)"
+    },
+    {
+      "text": "In GSD, osteolytic lesions were progressive and consecutive, while in GLA and KLA, osteolytic lesions were multifocal and nonprogressive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In GSD, osteolytic lesions were progressive and consecutive. In GLA and KLA, 18 patients had osteolytic lesions that were multifocal and nonprogressive osteolysis."
+        }
+      ],
+      "name": "Gorham-Stout disease (GSD)"
+    },
+    {
+      "text": "Hemorrhagic pericardial and pleural effusions were more frequent in KLA than in generalized lymphatic anomaly (GLA).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hemorrhagic pericardial and pleural effusions were more frequent in KLA than GLA."
+        }
+      ],
+      "name": "Generalized lymphatic anomaly (GLA)"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for KLA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is Kaposiform lymphangiomatosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A case report describes a woman with KLA who achieved a successful pregnancy outcome with multidisciplinary management, despite substantial maternal and fetal risks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case demonstrates that, with multidisciplinary management, patients with coexisting rare disorders can achieve successful pregnancy outcomes despite substantial maternal and fetal risks."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the fluid build-up around the lungs or heart?",
+        "How will we monitor for bleeding problems?",
+        "What specialists should be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "What side effects should we watch for?",
+        "How often will we need to have blood tests or scans?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term outlooks for my child?",
+        "Are there any clinical trials we should consider?",
+        "How can we support my child's emotional and social well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The etiology of KLA remains unknown.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of these diseases remains unknown and diagnosis is confused by their similar clinical findings."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "We urgently need more forward-looking studies to help sort out the risks of complex lymphatic anomalies and to improve care for KLA.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Further prospective studies to risk-stratify complex lymphatic anomalies and optimize management for KLA are urgently needed."
+        }
+      ]
+    }
+  ]
+}

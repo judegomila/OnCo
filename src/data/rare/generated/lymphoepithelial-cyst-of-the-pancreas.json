@@ -1,0 +1,289 @@
+{
+  "orpha": "697132",
+  "slug": "lymphoepithelial-cyst-of-the-pancreas",
+  "name": "Lymphoepithelial cyst of the pancreas",
+  "synonyms": [
+    "Pancreatic lymphoepithelial cyst"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:697132",
+      "url": "https://www.orpha.net/en/disease/detail/697132",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Komura 2021: Imaging features and pathological evaluation by EUS-FNA enable conservative management in patient of lymphoepithelial cyst of the pancreas: a case report",
+      "url": "https://doi.org/10.1007/s12328-020-01240-2",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Qiu 2025: Distal pancreatectomy with splenectomy for a large pancreatic lymphoepithelial cyst: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-025-05571-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "A lymphoepithelial cyst of the pancreas is a rare, benign lump in the pancreas. It is very uncommon, affecting fewer than 1 in 1 million people worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S2",
+        "quote": "Because pancreatic LECs are entirely benign"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a rare cystic lesion of the pancreas. It is characterised by a cavity lined with squamous epithelium and surrounded by lymphoid tissue, typically filled with keratin material.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pancreatic lymphoepithelial cysts (LECs) are rare cystic lesions filled with a keratinous substance and lined by squamous epithelium with underlying lymphoid tissue."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis before surgery is difficult because scans are not specific. A definitive diagnosis typically relies on examining the tissue after surgical removal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the imaging features of pancreatic LECs are not specific and preoperative diagnosis has proven difficult."
+        },
+        {
+          "src": "S3",
+          "quote": "Definitive diagnosis typically relies on histopathological examination after surgical excision."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Benign nature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because pancreatic LECs are entirely benign"
+        }
+      ],
+      "value": "Entirely benign"
+    },
+    {
+      "text": "Typical location",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They are typically solitary and may occur anywhere in the pancreas, with a predilection for the body and tail regions."
+        }
+      ],
+      "value": "Body and tail"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unclear, but one theory suggests it may develop from leftover embryonic tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One hypothesis suggests that it originates from displaced branchial arch remnants owing to their shared histological features."
+        }
+      ]
+    },
+    {
+      "text": "A pocket forms in the pancreas, lined by a type of skin-like cell and surrounded by immune system tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Histologically, it is lined by stratified squamous epithelium and surrounded by dense lymphoid tissue"
+        }
+      ]
+    },
+    {
+      "text": "As the pocket grows, it fills with a thick, paste-like substance made of shed cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Macroscopically, the cyst typically contains caseous or curd-like material, which is indicative of keratinous debris."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition commonly experience vague abdominal discomfort, occasionally accompanied by nausea, vomiting, or loss of appetite.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients commonly experience vague abdominal discomfort, occasionally accompanied by gastrointestinal symptoms such as nausea, vomiting, or loss of appetite."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It appears in adulthood. In one reported case, the lump was found by accident during a scan for another reason.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S2",
+          "quote": "A pancreatic mass was incidentally detected through abdominal ultrasonography in a 63-year-old male presenting without any symptoms."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Abdomen/Pancreas: The lump sits inside the pancreas, usually in the middle or tail sections. It can grow quite large and be closely associated with nearby blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "with a predilection for the body and tail regions."
+        },
+        {
+          "src": "S3",
+          "quote": "Imaging revealed a 7.5-cm cystic mass in the pancreatic tail, closely associated with the splenic vessels."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal discomfort"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Scans like CT or MRI can find the lump, but they cannot tell for sure if it is safe. Doctors often use a thin needle guided by an endoscope to take a sample of the fluid and cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Computed tomography (CT) and magnetic resonance imaging (MRI) are the primary imaging modalities used to evaluate pancreatic cystic lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "endoscopic ultrasound-guided fine needle aspiration (EUS-FNA) has emerged as a valuable diagnostic tool for PLECs."
+        }
+      ]
+    },
+    {
+      "text": "Looking at the cells under a microscope for a certain type of skin cell and immune cells confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cytological evaluation of EUS-FNA specimens often reveals benign keratinizing squamous epithelium, anucleate squamous cells, keratinous debris, and scattered lymphocytes under light microscopy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It looks very similar to other pancreatic cystic lesions, such as mucinous or serous cystic neoplasms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiologically, PLEC demonstrates variable imaging characteristics and may mimic other pancreatic cystic lesions, such as mucinous cystic neoplasms, serous cystic neoplasms, or cystic components of adenosquamous carcinoma."
+        }
+      ],
+      "name": "Mucinous or serous cystic neoplasms"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Watchful waiting without surgery is possible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We diagnosed a pancreatic LEC and opted for conservative management without surgery."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "For asymptomatic cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Removing the affected part of the pancreas is a common surgical procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, surgical intervention may be considered in patients with suspected PLEC who present with significant abdominal symptoms, when pancreatic malignancy cannot be definitively excluded after comprehensive evaluation, or when the patient has a strong preference for surgery (the diagnostic and treatment process for PLEC is shown in Fig. )."
+        },
+        {
+          "src": "S3",
+          "quote": "Common surgical procedures include local excision of the lesion, pancreaticoduodenectomy, and distal pancreatectomy with or without splenectomy."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "Symptomatic cases or when cancer cannot be ruled out",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This is not thought to be passed down through families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this hereditary?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could this cyst be mistaken for a different type of pancreatic lump?",
+        "Is a needle test (EUS-FNA) needed to confirm it is benign?",
+        "What are the risks of the needle test for my specific case?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Can we safely wait and monitor this instead of operating?",
+        "Which part of the pancreas would need to be removed if surgery is chosen?",
+        "How will removing the cyst affect my digestion?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will I need scans to make sure the cyst hasn't returned?",
+        "Are there any new symptoms I should report immediately?",
+        "Do I need to change my diet after recovery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet know exactly why these cysts form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact pathogenesis of PLEC remains uncertain."
+        }
+      ]
+    }
+  ]
+}

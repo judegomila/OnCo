@@ -1,0 +1,587 @@
+{
+  "orpha": "31827",
+  "slug": "paraquat-poisoning",
+  "name": "Paraquat poisoning",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:31827",
+      "url": "https://www.orpha.net/en/disease/detail/31827",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Vale 1987: Paraquat poisoning: clinical features and immediate general management",
+      "url": "https://doi.org/10.1177/096032718700600107",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Goyal 2024: A Study of Paraquat Poisoning Presentation, Severity, Management and Outcome in a Tertiary Care Hospital: Is There a Silver Lining in the Dark Clouds?",
+      "url": "https://doi.org/10.5005/jp-journals-10071-24764",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ahmed 2024: Management of Paraquat Poisoning-The Way Forward",
+      "url": "https://doi.org/10.5005/jp-journals-10071-24781",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Yang 2026: Extracorporeal therapies in the management of paraquat poisoning: a comprehensive review of current evidence",
+      "url": "https://doi.org/10.1080/07853890.2026.2621498",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Elenga 2018: Clinical features and prognosis of paraquat poisoning in French Guiana: A review of 62 cases",
+      "url": "https://doi.org/10.1097/md.0000000000009621",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Shadnia 2018: Delayed death following paraquat poisoning: three case reports and a literature review",
+      "url": "https://doi.org/10.1039/c8tx00120k",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Cao 2020: Comparison of severity index and plasma paraquat concentration for predicting survival after paraquat poisoning: A meta-analysis",
+      "url": "https://doi.org/10.1097/md.0000000000019063",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Li 2021: Glucocorticoid with cyclophosphamide for oral paraquat poisoning",
+      "url": "https://doi.org/10.1002/14651858.cd008084.pub5",
+      "kind": "review"
+    },
+    "S24": {
+      "label": "Trakulsrichai 2019: Clinical outcome of paraquat poisoning during pregnancy",
+      "url": "https://doi.org/10.1080/15563650.2018.1549328",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Lin 2021: Association between liberal oxygen therapy and mortality in patients with paraquat poisoning: A multi-center retrospective cohort study",
+      "url": "https://doi.org/10.1371/journal.pone.0245363",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Paraquat poisoning is a severe chemical injury from swallowing a herbicide. It damages the lungs, kidneys, and other organs, and there is no specific antidote.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Paraquat (1,1’-dimethyl-4, 4’-bipyridinium) is a commonly used herbicide, and accidental or intentional intake of this herbicide leads to ulceration of skin around the mouth, oral cavity, pharynx, and esophagus. Ingestion of paraquat also leads to respiratory failure, cardiac involvement, renal failure, hepatic derangements, and pulmonary fibrosis (long term)."
+      },
+      {
+        "src": "S3",
+        "quote": "Currently there is no antidote available."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Paraquat is a highly toxic, non-selective herbicide that causes poisoning primarily through ingestion, though skin absorption is possible. Most cases involve deliberate self-poisoning, but accidental ingestion and occupational exposure also occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In contrast to 10-15 years ago most cases of paraquat poisoning are now due to deliberate self-poisoning with parasuicidal or suicidal intent rather than to accidental ingestion. Less commonly, poisoning may follow careless handling of paraquat during occupational use. Although paraquat can be absorbed through the skin if improperly handled, poisoning usually follows ingestion and has rarely been reported after subcutaneous, intravenous or intraperitoneal injection."
+        },
+        {
+          "src": "S7",
+          "quote": "Paraquat (PQ), a highly effective non-selective contact herbicide, is extensively utilized in agriculture worldwide due to its low cost and potent weed-killing properties. Despite its benefits, PQ poses a significant global health threat due to its extreme toxicity to humans following ingestion, dermal exposure, or inhalation."
+        }
+      ]
+    },
+    {
+      "text": "The severity of poisoning is closely linked to the dose ingested. Mild poisoning (less than 20 mg/kg) usually causes only gastrointestinal symptoms and patients recover fully. Moderate to severe poisoning (20-40 mg/kg) can lead to renal failure and delayed pulmonary fibrosis, with death occurring in the majority of cases over 2-3 weeks. Fulminant poisoning (greater than 40 mg/kg) causes multiple organ failure and death within hours to a few days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mild poisoning occurs after the ingestion or injection of less than 20 mg of paraquat ion/kg body weight. In these cases patients are either asymptomatic or symptoms are confined to the gastrointestinal system. All patients recover fully. Moderate to severe poisoning usually follows the ingestion (rarely injection) of 20-40 mg of paraquat ion/kg body weight. Non-specific symptoms of ill health together with local gastrointestinal symptoms precede the development of renal failure (which may recover spontaneously) and pulmonary fibrosis which may not be manifest for days or weeks. Death occurs in the majority of cases but is usually delayed for 2-3 weeks. Acute fulminant poisoning follows the ingestion of substantial quantities of paraquat (greater than 40 mg of paraquat ion/kg body weight). In addition to local symptoms, multiple organ (cardiac, respiratory, hepatic, renal, adrenal, pancreatic, neurological) failure occurs. Death may supervene within hours and is never delayed for more than a few days."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism of toxicity involves the generation of free radicals that damage cellular organelles. Paraquat is structurally similar to polyamines, causing it to be selectively accumulated in the lungs, which leads to delayed pulmonary dysfunction and fibrosis. It also causes direct injury to the kidneys and liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paraquat metabolism leads to the generation of free radicals, which in turn damage the cellular organelles and cellular functions, thus causing irreparable loss of structure and function of many vital systems. Paraquat is structurally similar to polyamines, hence cells of pulmonary alveoli selectively accumulate polyamines as well as paraquat resulting in delayed pulmonary dysfunction ultimately causing pulmonary fibrosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Paraquat exerts its toxic and lethal effects by forming cation radicals post-metabolism, subsequently generating free oxygen radicals, leading to mitochondrial damage and apoptosis. Lungs are affected the most as the chemical is sequestrated here due to the concentration gradient, and alveolitis, alveolar damage, and fibrosis set in. Kidney failure occurs due to necrosis in the proximal convoluted tubule whereas acute liver injury occurs due to damage to the smooth endoplasmic reticulum and mitochondria, the distribution being high in these two organs."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific antidote for paraquat poisoning. Management includes supportive care such as oxygenation, immunosuppression, antioxidants, and renal replacement therapy. Early presentation to a hospital is significantly associated with outcome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently there is no antidote available. Supportive treatment includes oxygenation, immunosuppression, antioxidants, RRT, and HP wherever the resources are available."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment should be started early as the duration of the presentation has a significant association with the outcome."
+        }
+      ]
+    },
+    {
+      "text": "Extracorporeal therapies, particularly hemoperfusion (HP) and continuous renal replacement therapy (CRRT), are used to remove the toxin. Evidence suggests that early HP (within 4-6 hours) may improve survival, and combining HP with CRRT may offer the best outcomes. Haemodialysis (HD) is primarily used to manage acute kidney injury rather than for direct toxin removal.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early and repeated HP, especially within 4-6 h post-ingestion, improves survival by directly adsorbing PQ. CRRT supports renal function and facilitates sustained toxin removal, with the best outcomes observed when combined with HP."
+        },
+        {
+          "src": "S7",
+          "quote": "HD, while useful for managing acute kidney injury, appears ineffective for PQ elimination and may increase mortality."
+        }
+      ]
+    },
+    {
+      "text": "Immunosuppressive therapy, typically using high-dose glucocorticoids and cyclophosphamide, is frequently employed to reduce inflammation and may potentially slow the progression of pulmonary fibrosis. The overall evidence for its effectiveness is of low certainty.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Additionally, immunosuppressive therapies, typically involving high-dose glucocorticoids and cyclophosphamide, are frequently employed to reduce inflammation and potentially slow down the progression of pulmonary fibrosis."
+        },
+        {
+          "src": "S16",
+          "quote": "Low-certainly evidence suggests that glucocorticoids with cyclophosphamide in addition to standard care may slightly reduce mortality in hospitalised people with oral paraquat poisoning. However, we have limited confidence in this finding because of substantial heterogeneity and concerns about imprecision."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Lethal dose in adults",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The ingestion of as little as 5 to 15 millilitres of a 20% aqueous solution can be lethal in adults."
+        }
+      ],
+      "value": "5-15 mL of 20% solution"
+    },
+    {
+      "text": "Primary target organ",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Notably, PQ is actively taken up against a concentration gradient into lung tissue, making the lungs the primary target organ and leading to severe pneumonitis and subsequent fibrosis."
+        }
+      ],
+      "value": "Lungs"
+    },
+    {
+      "text": "Specific antidote",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently there is no antidote available."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Any suspected ingestion of paraquat is a medical emergency. Even if a person appears stable initially, they can deteriorate rapidly or suffer delayed death from pulmonary fibrosis or multi-organ failure over days to weeks.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients who, either intentionally or accidentally, ingested PQ earlier were initially found to be stable at the emergency department (ED). Therefore, they were discharged from the hospital under a follow-up. However, after several days, the patients were referred to the hospital for the second time and despite cardiovascular resuscitation (CPR) efforts, they suddenly expired. The delayed death following exposure to PQ was reported for inducing gradual progressive pulmonary fibrosis, metabolic acidosis, neurotoxicity, renal failure, and liver injury in poisoned patients. Therefore, PQ-intoxicated patients should be supervised for up to several weeks, and kept in the hospital for a longer period of time."
+        }
+      ],
+      "sign": "Ingestion of paraquat, even if the person seems fine at first"
+    }
+  ],
+  "how": [
+    {
+      "text": "Paraquat is ingested or absorbed through the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although paraquat can be absorbed through the skin if improperly handled, poisoning usually follows ingestion and has rarely been reported after subcutaneous, intravenous or intraperitoneal injection."
+        }
+      ]
+    },
+    {
+      "text": "The chemical causes ulceration of the skin around the mouth, oral cavity, pharynx, and esophagus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paraquat (1,1’-dimethyl-4, 4’-bipyridinium) is a commonly used herbicide, and accidental or intentional intake of this herbicide leads to ulceration of skin around the mouth, oral cavity, pharynx, and esophagus."
+        }
+      ]
+    },
+    {
+      "text": "Paraquat generates free radicals that damage cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paraquat metabolism leads to the generation of free radicals, which in turn damage the cellular organelles and cellular functions, thus causing irreparable loss of structure and function of many vital systems."
+        }
+      ]
+    },
+    {
+      "text": "The lungs selectively accumulate the paraquat, leading to delayed pulmonary dysfunction and fibrosis (scarring).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paraquat is structurally similar to polyamines, hence cells of pulmonary alveoli selectively accumulate polyamines as well as paraquat resulting in delayed pulmonary dysfunction ultimately causing pulmonary fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "The kidneys and liver are also damaged, which can lead to multi-organ failure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Kidney failure occurs due to necrosis in the proximal convoluted tubule whereas acute liver injury occurs due to damage to the smooth endoplasmic reticulum and mitochondria, the distribution being high in these two organs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most cases in a large Indian study were in young adults, with 68% of patients under 30 years old. The youngest patient was 15 and the oldest was 67.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most of the patients belonged to the younger age group with nearly 68% of patients of <30 years followed by 24% patients of 31–40 years of age, the youngest patient being 15 years old and the eldest being 67 years old."
+        }
+      ],
+      "age": "Young adults",
+      "title": "Young adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Mouth and throat: Paraquat causes ulceration of the skin around the mouth, oral cavity, pharynx, and esophagus. This can lead to perforation of the esophagus and infection of the chest cavity (mediastinitis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paraquat (1,1’-dimethyl-4, 4’-bipyridinium) is a commonly used herbicide, and accidental or intentional intake of this herbicide leads to ulceration of skin around the mouth, oral cavity, pharynx, and esophagus."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral and esophageal ulceration may lead to esophageal perforation, mediastinitis, and pneumomediastinum."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "The lungs are the primary target organ. Paraquat causes severe pneumonitis and progressive scarring (pulmonary fibrosis), which may not be manifest for days or weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Notably, PQ is actively taken up against a concentration gradient into lung tissue, making the lungs the primary target organ and leading to severe pneumonitis and subsequent fibrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "pulmonary fibrosis which may not be manifest for days or weeks."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Paraquat causes necrosis in the proximal convoluted tubule, leading to kidney failure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Kidney failure occurs due to necrosis in the proximal convoluted tubule"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The liver can be damaged, leading to acute liver injury.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "acute liver injury occurs due to damage to the smooth endoplasmic reticulum and mitochondria, the distribution being high in these two organs."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Severe poisoning can cause cardiac involvement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "multiple organ (cardiac, respiratory, hepatic, renal, adrenal, pancreatic, neurological) failure occurs."
+        }
+      ],
+      "part": "Heart and circulation",
+      "name": "Heart and circulation"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily based on a careful history of exposure. Patients are often conscious and can describe what they ingested. Bringing the container of the suspected substance to the hospital can be very helpful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on careful history taking along with the availability of causal agents brought by attendants of patients in most patients. Patients are mostly conscious and can narrate their history."
+        }
+      ]
+    },
+    {
+      "text": "A bedside urine test using sodium dithionite can confirm the presence of paraquat. The urine turns blue, and the darker the color, the higher the concentration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sodium dithionate tests (plasma and urine) can be done at bedside and can be used to assess the severity and outcome of paraquat poisoning. An early urine or plasma sample (10 mL) in an alkaline medium (5 mL of 1 molar sodium hydroxide) can confirm the presence of paraquat (blue urine) when a spatula of sodium dithionite reagent is added to the test tube. The darker the color the higher the concentration of paraquat."
+        }
+      ]
+    },
+    {
+      "text": "Measuring paraquat levels in the plasma can confirm the diagnosis and assess severity. A high plasma level is a strong predictor of a poor outcome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis typically involves a history of exposure, which can be supported by rapid bedside urine dithionite tests and quantitative measurements of plasma PQ levels."
+        },
+        {
+          "src": "S15",
+          "quote": "Overall, this study indicated that severity index and plasma PQ concentration have relatively high-prognostic value in patients with PQ poisoning, and that the sensitivity and specificity of plasma PQ concentration are superior to those of severity index."
+        }
+      ]
+    },
+    {
+      "text": "A person may appear stable at first but can deteriorate days later. It is crucial not to be reassured by an initial lack of severe symptoms.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients who, either intentionally or accidentally, ingested PQ earlier were initially found to be stable at the emergency department (ED). Therefore, they were discharged from the hospital under a follow-up. However, after several days, the patients were referred to the hospital for the second time and despite cardiovascular resuscitation (CPR) efforts, they suddenly expired."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Gastric lavage and activated charcoal are used to remove paraquat from the stomach and reduce its absorption into the body. This is most effective when done very early after ingestion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The cornerstone of clinical management relies on supportive care, which includes maintaining airway, breathing and circulation, along with efforts to limit further absorption of the poison through gastrointestinal decontamination methods such as gastric lavage, administration of activated charcoal and Fuller’s earth."
+        },
+        {
+          "src": "S8",
+          "quote": "The administration of activated charcoal or Pemba, in situ, within the first hour after ingestion of paraquat is essential."
+        }
+      ],
+      "name": "Gastric lavage and activated charcoal",
+      "use": "To reduce absorption of paraquat",
+      "watch": "Most effective when done within the first hour",
+      "standing": "In use"
+    },
+    {
+      "text": "Hemoperfusion (HP) is a procedure that filters the blood through a cartridge containing activated charcoal or resin to adsorb and remove paraquat. It is considered most effective when started early, ideally within 4 to 6 hours of ingestion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "HP is an extracorporeal blood purification technique that involves passing the patient’s blood through a cartridge containing adsorbent materials, typically activated charcoal or synthetic resins. The principle of action relies on the adsorption of toxins from the blood onto the surface of these materials."
+        },
+        {
+          "src": "S7",
+          "quote": "The optimal timing for initiating HP appears to be early after PQ ingestion, with many studies emphasizing the importance of starting treatment within the first 4 to 6 h to achieve the best possible results."
+        }
+      ],
+      "name": "Hemoperfusion (HP)",
+      "use": "To remove paraquat from the blood",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Continuous renal replacement therapy (CRRT) is a form of dialysis that continuously removes fluid and solutes from the blood. It supports kidney function and helps remove paraquat over a longer period. It is often used in combination with hemoperfusion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CRRT is an extracorporeal blood purification method commonly used in intensive care settings to provide continuous removal of solutes and fluid from the blood. In the context of PQ poisoning, CRRT aims to prevent or manage acute kidney injury (AKI), a frequent complication and also to facilitate the removal of PQ from the plasma."
+        },
+        {
+          "src": "S7",
+          "quote": "CRRT supports renal function and facilitates sustained toxin removal, with the best outcomes observed when combined with HP."
+        }
+      ],
+      "name": "Continuous renal replacement therapy (CRRT)",
+      "use": "To support kidney function and remove paraquat",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Haemodialysis (HD) is a form of dialysis. While it is useful for managing the acute kidney injury that occurs with paraquat poisoning, it is not effective at removing paraquat itself and should not be used as the primary method of detoxification.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "HD, while useful for managing acute kidney injury, appears ineffective for PQ elimination and may increase mortality."
+        },
+        {
+          "src": "S7",
+          "quote": "HD should not be the primary extracorporeal therapy aimed at removing PQ but remains an important tool for managing AKI and severe electrolyte or acid-base imbalances."
+        }
+      ],
+      "name": "Haemodialysis (HD)",
+      "use": "To manage acute kidney injury",
+      "watch": "Ineffective for paraquat elimination and may be associated with higher mortality.",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressive therapy, usually a combination of high-dose glucocorticoids (like methylprednisolone or dexamethasone) and cyclophosphamide, is used to reduce inflammation and slow the progression of lung fibrosis. Some studies show it may reduce mortality, but the evidence is not conclusive.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Additionally, immunosuppressive therapies, typically involving high-dose glucocorticoids and cyclophosphamide, are frequently employed to reduce inflammation and potentially slow down the progression of pulmonary fibrosis."
+        },
+        {
+          "src": "S16",
+          "quote": "Low-certainly evidence suggests that glucocorticoids with cyclophosphamide in addition to standard care may slightly reduce mortality in hospitalised people with oral paraquat poisoning. However, we have limited confidence in this finding because of substantial heterogeneity and concerns about imprecision."
+        }
+      ],
+      "name": "Immunosuppressive therapy (glucocorticoids and cyclophosphamide)",
+      "use": "To reduce inflammation and slow lung fibrosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antioxidants such as vitamin C and N-acetylcysteine are sometimes given to try to counteract the oxidative stress caused by paraquat. However, their effectiveness is uncertain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Antioxidants like vitamin C and N-acetylcysteine are also used to combat the oxidative stress induced by PQ. However, the effectiveness of these conventional treatments remains uncertain, particularly in cases of moderate to severe poisoning, highlighting the ongoing challenge in managing this condition."
+        }
+      ],
+      "name": "Antioxidants (e.g., vitamin C, N-acetylcysteine)",
+      "use": "To combat oxidative stress",
+      "watch": "Effectiveness remains uncertain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Therapeutic plasma exchange (TPE) is a procedure that removes the patient's plasma and replaces it with fresh plasma or albumin. It has been used in severe cases, but the evidence for its benefit is limited to small studies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "TPE, also known as plasmapheresis, is an extracorporeal procedure that involves removing a patient’s plasma, which may contain harmful substances like toxins or antibodies and replacing it with fresh frozen plasma or albumin."
+        },
+        {
+          "src": "S7",
+          "quote": "TPE shows potential benefits in severe cases if administered early, but evidence is limited to small studies."
+        }
+      ],
+      "name": "Therapeutic plasma exchange (TPE)",
+      "use": "To remove paraquat and toxic mediators from the blood",
+      "watch": "Lack of robust evidence.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxygen therapy should be used with extreme caution. Unless there is clear evidence of low oxygen levels (hypoxia), giving oxygen is associated with higher mortality.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Unless the evidence of hypoxia (SpO2 < 90%) is clear, oxygen therapy should be avoided because it is associated with increased mortality."
+        }
+      ],
+      "name": "Oxygen therapy",
+      "use": "To treat low oxygen levels (hypoxia)",
+      "watch": "Should be avoided unless there is clear evidence of hypoxia, as it is associated with increased mortality.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Paraquat poisoning is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one study of paraquat poisoning during pregnancy, all deaths occurred in patients with systemic toxicity.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Mortality rates of pregnant patients and their offspring delivered in-hospital were 25% and 44.4%, respectively; all deaths occurred in patients with systemic toxicity."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "It is important for the medical team to look into the mental health and stressors of the patient so that remedial actions can be taken at an earlier time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients were of young age, and most were students or of agriculture occupation, so their mental health and stressors should be looked into so that remedial actions can be taken at an earlier time."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At first presentation",
+      "qs": [
+        "What is the estimated amount of paraquat my child/partner ingested, and what does that mean for their prognosis?",
+        "Is it still early enough for treatments like hemoperfusion to be effective?",
+        "What tests can be done to confirm the diagnosis and measure the level of paraquat in the blood?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which specific treatments are you using to remove the paraquat from the body, and why have you chosen them?",
+        "How are you managing the damage to the lungs, kidneys, and other organs?",
+        "What are the signs that my child/partner is getting better or worse?"
+      ]
+    },
+    {
+      "when": "After the acute phase",
+      "qs": [
+        "What long-term effects on the lungs or other organs should we watch for?",
+        "What follow-up appointments and tests will be needed?",
+        "How can we get support for the mental health and emotional well-being of the whole family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The best time to start, how long to continue, and the exact steps for treatments like haemoperfusion and continuous renal replacement therapy are not yet clear. More research is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The optimal timing, duration and specific protocols for each therapy need further investigation to maximize their potential benefits."
+        }
+      ]
+    },
+    {
+      "text": "The true effectiveness of immunosuppressive therapy (glucocorticoids and cyclophosphamide) remains uncertain due to conflicting study results and low certainty of evidence.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Low-certainly evidence suggests that glucocorticoids with cyclophosphamide in addition to standard care may slightly reduce mortality in hospitalised people with oral paraquat poisoning. However, we have limited confidence in this finding because of substantial heterogeneity and concerns about imprecision."
+        }
+      ]
+    },
+    {
+      "text": "The role of hemodiafiltration (HDF) in paraquat poisoning is not well-defined, as there is a lack of dedicated clinical studies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The role of HDF in this context requires more dedicated studies to determine its effectiveness and ideal application."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "orpha": "370097",
+  "slug": "oculocutaneous-albinism-type-6",
+  "name": "Oculocutaneous albinism type 6",
+  "synonyms": [
+    "OCA6"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:370097",
+      "url": "https://www.orpha.net/en/disease/detail/370097",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Marshood 2022: Management of complicated proliferative diabetic retinopathy in a patient with oculocutaneous albinism",
+      "url": "https://doi.org/10.1016/j.ajoc.2022.101681",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Panchal 2021: Management of aggressive posterior retinopathy of prematurity in oculocutaneous albinism",
+      "url": "https://doi.org/10.1136/bcr-2020-238490",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kromberg 2023: Determining a Worldwide Prevalence of Oculocutaneous Albinism: A Systematic Review",
+      "url": "https://doi.org/10.1167/iovs.64.10.14",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Neveu 2022: Ophthalmological Manifestations of Oculocutaneous and Ocular Albinism: Current Perspectives",
+      "url": "https://doi.org/10.2147/opth.s329282",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ma 2023: Oculocutaneous albinism: epidemiology, genetics, skin manifestation, and psychosocial issues",
+      "url": "https://doi.org/10.1007/s00403-022-02335-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Teramae 2019: The Molecular Basis of Chemical Chaperone Therapy for Oculocutaneous Albinism Type 1A",
+      "url": "https://doi.org/10.1016/j.jid.2018.10.033",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kubasch 2017: [Oculocutaneous and ocular albinism]",
+      "url": "https://doi.org/10.1007/s00105-017-4061-x",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ruiz-Sanchez 2020: Amelanotic melanoma in a patient with oculocutaneous albinism",
+      "url": "https://doi.org/10.5070/d3265048785",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Maia 2015: Quality of life in patients with oculocutaneous albinism",
+      "url": "https://doi.org/10.1590/abd1806-4841.20153498",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Zhong 2019: Comprehensive analysis of spectral distribution of a large cohort of Chinese patients with non-syndromic oculocutaneous albinism facilitates genetic diagnosis",
+      "url": "https://doi.org/10.1111/pcmr.12790",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Schidlowski 2020: Non-syndromic Oculocutaneous Albinism: Novel Genetic Variants and Clinical Follow Up of a Brazilian Pediatric Cohort",
+      "url": "https://doi.org/10.3389/fgene.2020.00397",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Oculocutaneous albinism type 6 is a rare inherited condition that reduces pigment in the skin, hair, and eyes. It causes reduced vision, light sensitivity, and a higher risk of skin cancer.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Oculocutaneous albinism type 6. ORPHA:370097. Also called: OCA6."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Photophobia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Abnormal fundus morphology: Very frequent (99-80%). Reduced visual acuity: Very frequent (99-80%). Abnormal iris pigmentation: Very frequent (99-80%). Aplasia/Hypoplasia of the macula: Very frequent (99-80%). Abnormal foveal morphology on macular OCT: Very frequent (99-80%)."
+      },
+      {
+        "src": "S9",
+        "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oculocutaneous albinism type 6 (OCA6) is a rare autosomal recessive condition caused by variants in the SLC24A5 gene. It is one of several types of oculocutaneous albinism, which are characterized by reduced or absent melanin in the skin, hair, and eyes. The condition is very rare worldwide, with fewer than 1 in 1,000,000 cases or families reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC24A5."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000. signs and how often they occur: photophobia: very frequent (99-80%). nystagmus: very frequent (99-80%). abnormal fundus morphology: very frequent (99-80%). reduced visual acuity: very frequent (99-80%). abnormal iris pigmentation: very frequent (99-80%). aplasia/hypoplasia of the macula: very frequent (99-80%). abnormal foveal morphology on"
+        },
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        }
+      ]
+    },
+    {
+      "text": "Very frequent signs of OCA6 include reduced visual acuity, photophobia (light sensitivity), nystagmus (involuntary eye movements), abnormal iris pigmentation, and underdevelopment of the macula (the centre of the retina). These features are present in 80-99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Photophobia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Abnormal fundus morphology: Very frequent (99-80%). Reduced visual acuity: Very frequent (99-80%). Abnormal iris pigmentation: Very frequent (99-80%). Aplasia/Hypoplasia of the macula: Very frequent (99-80%). Abnormal foveal morphology on macular OCT: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Because of reduced melanin, people with OCA6 have less protection from ultraviolet (UV) light. This leads to a higher risk of skin damage and skin cancers, including squamous cell carcinoma and, less commonly, melanoma. In one case report, a person with oculocutaneous albinism developed complicated proliferative diabetic retinopathy, which was difficult to treat because the lack of pigment in the eye made standard laser and surgical techniques challenging.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the difficulty of using standard medical and surgical treatment strategies when caring for patients with oculocutaneous albinism and complicated proliferative diabetic retinopathy."
+        }
+      ]
+    },
+    {
+      "text": "OCA6 is caused by variants in the SLC24A5 gene. In some populations, such as in China, OCA6 is rare; one study identified the second OCA6 case in China. The condition can be mistaken for other types of albinism or for isolated visual impairment, especially in fair-skinned populations where the phenotype may be less obvious.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC24A5."
+        },
+        {
+          "src": "S17",
+          "quote": "The second OCA6 case in China was identified here."
+        },
+        {
+          "src": "S6",
+          "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000. signs and how often they occur: photophobia: very frequent (99-80%). nystagmus: very frequent (99-80%). abnormal fundus morphology: very frequent (99-80%). reduced visual acuity: very frequent (99-80%). abnormal iris pigmentation: very frequent (99-80%). aplasia/hypoplasia of the macula: very frequent (99-80%). abnormal foveal morphology on"
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC24A5."
+        }
+      ],
+      "value": "SLC24A5 gene"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main eye features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Photophobia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Abnormal fundus morphology: Very frequent (99-80%). Reduced visual acuity: Very frequent (99-80%). Abnormal iris pigmentation: Very frequent (99-80%). Aplasia/Hypoplasia of the macula: Very frequent (99-80%). Abnormal foveal morphology on macular OCT: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Reduced vision, light sensitivity, eye movements"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC24A5 gene is linked to oculocutaneous albinism, a condition characterized by a partial or complete reduction in melanin biosynthesis, leading to hypopigmentation of the eye, hair, and skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC24A5."
+        },
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        }
+      ]
+    },
+    {
+      "text": "Albinism often comes with underdevelopment of the fovea. This is the small pit in the centre of the retina that helps with sharp central vision. In foveal hypoplasia, this pit does not form fully or does not develop its specialised cells. In OCA6, the macula, the central part of the retina, is very often underdeveloped. This happens in 80 to 99 percent of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the macula: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Albinism is commonly associated with foveal hypoplasia, where there is complete or partial failure of foveal pit formation and specialization."
+        }
+      ]
+    },
+    {
+      "text": "Reduced vision, light sensitivity, and involuntary eye movements (nystagmus) are very frequent signs of OCA6.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Photophobia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "People with oculocutaneous albinism have less natural protection from ultraviolet light. This makes their skin more likely to be damaged and to develop skin cancers.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The age of onset for OCA6 is infancy or neonatal. Nystagmus in albinism develops within the first few weeks of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S8",
+          "quote": "Nystagmus in albinism is conjugate pendular or jerk type and develops within the first few weeks of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Reduced visual acuity and photophobia are very frequent signs of OCA6.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Vision and light sensitivity"
+    },
+    {
+      "text": "People with oculocutaneous albinism have less natural protection from ultraviolet light. This makes their skin more likely to be damaged and to develop skin cancers. They should see a skin specialist at least once a year. Doctors should be alert to possible skin problems.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Skin cancer risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "Reduced vision, light sensitivity, involuntary eye movements (nystagmus), abnormal iris pigmentation, and underdevelopment of the macula are very frequent signs of OCA6. The back of the eye (fundus) may look different, with blood vessels more visible.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Photophobia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Abnormal fundus morphology: Very frequent (99-80%). Reduced visual acuity: Very frequent (99-80%). Abnormal iris pigmentation: Very frequent (99-80%). Aplasia/Hypoplasia of the macula: Very frequent (99-80%). Abnormal foveal morphology on macular OCT: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The fundus was depigmented with prominently visible choroidal vessels."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye features"
+    },
+    {
+      "text": "Very light skin that is more sensitive to the sun. Over time, there is a higher risk of sun damage and skin cancers, including squamous cell carcinoma and, less commonly, melanoma.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        },
+        {
+          "src": "S14",
+          "quote": "These patients have a greater sensitivity to UV radiation and a predisposition to skin tumors, mainly squamous cell carcinoma and basal cell carcinomas, and to a lesser extent malignant melanomas."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin features"
+    },
+    {
+      "text": "Hypopigmentation of the hair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oculocutaneous albinism (OCA) is an autosomal recessive disease characterized by a partial or complete reduction in melanin biosynthesis within melanocytes, leading to hypopigmentation of the eye, hair, and skin."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair features"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular skin checks by a dermatologist, at least once a year, to look for signs of skin cancer.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Dermatology examination",
+      "who": "People with oculocutaneous albinism",
+      "start": "Not specified",
+      "repeat": "At least once a year"
+    },
+    {
+      "text": "Timely diagnostics and care by institutions specialized in ophthalmology.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology examination",
+      "who": "People with oculocutaneous albinism",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The different types of oculocutaneous albinism cannot always be told apart by looking at the person. Because of this, genetic testing has become an important way to classify the types. This helps with genetic advice and may guide the development of new treatments. For OCA6, the gene involved is SLC24A5.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC24A5."
+        },
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        }
+      ]
+    },
+    {
+      "text": "In fair-skinned populations, the condition may be missed or mistaken for other types of albinism or for isolated vision problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The eye features are similar across the different types of oculocutaneous albinism, so it can be hard to tell them apart without genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ophthalmic features are similar among the different disease variants and include decreased vision, photophobia, refractive errors, nystagmus, iris transillumination, hypopigmented fundi, and foveal hypoplasia."
+        },
+        {
+          "src": "S20",
+          "quote": "Because OCA subtypes are not always clinically distinguishable, molecular analysis has become an important tool for classifying types of OCA, which facilitates genetic counseling and can guide the development of new therapies."
+        }
+      ],
+      "name": "Other types of oculocutaneous albinism"
+    },
+    {
+      "text": "This is a different type of albinism that mainly affects the eyes. It is passed down in a different way, linked to the X chromosome. The reduced colour in the eyes is usually less than in oculocutaneous albinism.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Ocular albinism is distinguished by predominant involvement of the ocular tissues and X-linked inheritance, with the ocular hypopigmentation occurring to a lesser degree than in OCA."
+        }
+      ],
+      "name": "Ocular albinism"
+    },
+    {
+      "text": "In fair-skinned populations, the condition may be mistaken for a vision problem without the skin and hair features being obvious.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Prevalence for three countries in Europe (mean, 1 in 12,000; range, 1 in 10,000 to 1 in 15,000) may be underestimated, as the phenotype, in fair-skinned populations, may be missed or misdiagnosed as ocular albinism or isolated visual impairment."
+        }
+      ],
+      "name": "Isolated visual impairment"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Use consistent protection from ultraviolet light to lower the risk of skin cancer.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        }
+      ],
+      "name": "Sun protection",
+      "use": "To reduce the risk of skin cancer",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Seeing a dermatologist at least once a year to look for signs of skin cancer.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ],
+      "name": "Regular skin checks",
+      "use": "To find skin cancer early",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Timely diagnostics and care by institutions specialized in ophthalmology. Treatment of eye problems can be more difficult because the lack of pigment makes it hard to perform surgery.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        },
+        {
+          "src": "S2",
+          "quote": "If medical treatments fail in these patients, surgical approaches should be planned with extreme care due to the risks and challenges posed by hypopigmented fundi."
+        }
+      ],
+      "name": "Eye care",
+      "use": "To monitor and treat eye problems",
+      "watch": "Surgery can be more difficult due to the lack of pigment in the eye",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "OCA6 is inherited in an autosomal recessive way. This means a person needs two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Poor vision, skin problems, and social stigma may all affect the quality of life of people with oculocutaneous albinism.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of oculocutaneous albinos."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of albinism does my child have, and how do we know?",
+        "What will the eye features mean for my child's vision as they grow?",
+        "What genetic testing can we do to confirm the diagnosis and check the family?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What is the best way to protect my child's skin from the sun?",
+        "How often should we see a dermatologist for skin checks?",
+        "What kind of eye care does my child need, and how often?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my other children having this condition?",
+        "What should I watch for as my child gets older?",
+        "Is there any new research or treatment that we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no effective treatment for oculocutaneous albinism at present.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "No effective treatment for OCA is available at present."
+        }
+      ]
+    }
+  ]
+}

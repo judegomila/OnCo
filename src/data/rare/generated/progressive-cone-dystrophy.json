@@ -1,0 +1,335 @@
+{
+  "orpha": "1871",
+  "slug": "progressive-cone-dystrophy",
+  "name": "Progressive cone dystrophy",
+  "synonyms": [
+    "Cone dystrophy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1871",
+      "url": "https://www.orpha.net/en/disease/detail/1871",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Tsang 2018: Progressive Cone Dystrophy and Cone-Rod Dystrophy (XL, AD, and AR)",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_12",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Jaffal 2022: The research output of rod-cone dystrophy genetics",
+      "url": "https://doi.org/10.1186/s13023-022-02318-5",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kameya 2019: Phenotypical Characteristics of POC1B-Associated Retinopathy in Japanese Cohort: Cone Dystrophy With Normal Funduscopic Appearance",
+      "url": "https://doi.org/10.1167/iovs.19-26650",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Kikuchi 2015: Cone dystrophy in patient with homozygous RP1L1 mutation",
+      "url": "https://doi.org/10.1155/2015/545243",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "NCT07807111: Open-Label Study to Evaluate the Safety, Tolerability, and Efficacy of Gene Therapy (SPVN20) in Subjects With Rod-Cone Dystrophy",
+      "url": "https://clinicaltrials.gov/study/NCT07807111",
+      "kind": "trial"
+    },
+    "S18": {
+      "label": "NCT06789445: A Study to Investigate the Safety of OpCT-001 in Adults Who Have Primary Photoreceptor Disease (CLARICO)",
+      "url": "https://clinicaltrials.gov/study/NCT06789445",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Progressive cone dystrophy is a group of inherited eye conditions that usually begin in the mid-teens or later. People usually present with decreased central vision and a color vision deficit, and the visual loss is progressive and often accompanied by day blindness and light intolerance.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "A heterogenous group of diseases, progressive cone dystrophy usually begins in the mid-teenage years or later in life."
+      },
+      {
+        "src": "S3",
+        "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive cone dystrophy is a heterogeneous group of diseases. The estimated prevalence is 1 in 30,000 to 40,000 individuals. The condition typically begins in the mid-teenage years or later in life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A heterogenous group of diseases, progressive cone dystrophy usually begins in the mid-teenage years or later in life. The estimated prevalence is 1 in 30,000-40,000 individuals."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often start with trouble seeing things clearly in the center of their view. They may also find it hard to tell colors apart. This loss of sight gets worse over time. Many people also struggle to see in bright daylight. They may find strong light painful. As the condition progresses, seeing in the dark becomes difficult. The side vision, or peripheral field, also shrinks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia). Over time, affected individuals develop night blindness and loss of peripheral field."
+        }
+      ]
+    },
+    {
+      "text": "Sight can get very poor. It may drop to 20/200. In some cases, a person can only count fingers. There is some association between X-linked cone-rod dystrophy and very short-sightedness, or high myopia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Visual acuity deteriorates to 20/200 or even counting fingers. There is some association between X-linked cone-rod dystrophy (CORD) and high myopia."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing has identified variants in genes such as POC1B and RP1L1 that can cause cone dystrophy. For example, a homozygous RP1L1 mutation was identified in a patient with cone dystrophy, while POC1B mutations were found in a cohort of patients with cone dystrophy and normal funduscopic appearance.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A homozygous RP1L1 mutation (c.3628T>C, p.S1210P) was identified in the proband."
+        },
+        {
+          "src": "S12",
+          "quote": "Our findings indicate that a homozygous p.S1210P exchange in the RP1L1 gene can cause cone dystrophy."
+        },
+        {
+          "src": "S9",
+          "quote": "Whole-exome sequencing with targeted analyses identified homozygous or compound heterozygous mutations of the POC1B gene in 7 of 548 families in the JEGC database."
+        },
+        {
+          "src": "S9",
+          "quote": "Generalized or peripheral cone dystrophy with normal funduscopic appearance is the representative phenotype of POC1B-associated retinopathy in our cohort."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The estimated prevalence is 1 in 30,000-40,000 individuals."
+        }
+      ],
+      "value": "1 in 30,000-40,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive cone dystrophy usually begins in the mid-teenage years or later in life."
+        }
+      ],
+      "value": "Mid-teenage years or later"
+    },
+    {
+      "text": "Visual acuity",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Visual acuity deteriorates to 20/200 or even counting fingers."
+        }
+      ],
+      "value": "20/200 or counting fingers"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "People often notice that their central vision is not as sharp. They may also have trouble telling colors apart. This loss of sight usually gets worse over time. Many people also find bright light uncomfortable. They may struggle to see well during the day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia)."
+        }
+      ]
+    },
+    {
+      "text": "As the disease progresses, people may develop night blindness and loss of peripheral vision.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over time, affected individuals develop night blindness and loss of peripheral field."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually begins in the mid-teenage years or later. People usually present with decreased central vision and a colour vision deficit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive cone dystrophy usually begins in the mid-teenage years or later in life. The estimated prevalence is 1 in 30,000-40,000 individuals. Patients usually present with decreased central vision and a color vision deficit"
+        }
+      ],
+      "age": "Mid-teenage years or later",
+      "title": "Onset"
+    },
+    {
+      "text": "As time goes on, people with this condition often find it hard to see in the dark. Their side vision also gets smaller. Their central sight can become very weak. It may drop to 20/200. In severe cases, they can only count fingers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over time, affected individuals develop night blindness and loss of peripheral field. Visual acuity deteriorates to 20/200 or even counting fingers."
+        }
+      ],
+      "age": "Over time",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "This leads to decreased central vision, colour vision deficits, and light sensitivity. In some cases, it can be associated with high myopia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia)."
+        },
+        {
+          "src": "S3",
+          "quote": "There is some association between X-linked cone-rod dystrophy (CORD) and high myopia."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retina"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use a full eye exam to diagnose this. This may include checking the best possible sight with glasses. They test the side vision. They take photos of the back of the eye. They use special light to image the retina. They use a scan called optical coherence tomography. They also run tests that measure how the light-sensitive cells in the eye react to light.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ophthalmologic examinations including the best-corrected visual acuity, perimetry, fundus photography, fundus autofluorescence imaging, optical coherence tomography, and full-field and multifocal electroretinography (ERGs) were performed."
+        }
+      ]
+    },
+    {
+      "text": "Researchers used a specific type of genetic test. They looked at 548 families in a large database. In 7 of these families, they found changes in the POC1B gene. These changes were either two copies of the same mutation or two different mutations. In this group of patients, the main sign was a problem with the cone cells in the eye. This could affect the whole retina or just the edges. The back of the eye looked normal when examined.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Whole-exome sequencing with targeted analyses identified homozygous or compound heterozygous mutations of the POC1B gene in 7 of 548 families in the JEGC database."
+        },
+        {
+          "src": "S9",
+          "quote": "Generalized or peripheral cone dystrophy with normal funduscopic appearance is the representative phenotype of POC1B-associated retinopathy in our cohort."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "POC1B-associated retinopathy presents as cone dystrophy with a normal funduscopic appearance.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Generalized or peripheral cone dystrophy with normal funduscopic appearance is the representative phenotype of POC1B-associated retinopathy in our cohort."
+        }
+      ],
+      "name": "POC1B-associated retinopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Gene therapy (SPVN20) is being studied in a Phase 1/2 trial for advanced rod-cone dystrophy. The study aims to evaluate the safety, tolerability, and efficacy of escalating doses of SPVN20 administered via a single intravitreal injection.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Open-Label Study to Evaluate the Safety, Tolerability, and Efficacy of Gene Therapy (SPVN20) in Subjects With Rod-Cone Dystrophy. Status: RECRUITING. Phase: PHASE1/PHASE2."
+        },
+        {
+          "src": "S17",
+          "quote": "This open-label, multi-center study is to evaluate the safety, tolerability, and efficacy of escalating doses of a gene therapy called SPVN20 administered via a single intravitreal injection in participants with advanced Rod-Cone Dystrophy."
+        }
+      ],
+      "name": "SPVN20",
+      "use": "Advanced rod-cone dystrophy",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "OpCT-001 is being investigated in a Phase 1/2a study for primary photoreceptor disease. The study evaluates the safety, tolerability, and effect on clinical outcomes of OpCT-001 in adults.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Study OpCT-001-101 is a Phase 1/2a first-in-human, multisite, 2-part interventional study to evaluate the safety, tolerability, and the effect on clinical outcomes of OpCT-001 in approximately 54 adults with primary photoreceptor (PR) disease."
+        }
+      ],
+      "name": "OpCT-001",
+      "use": "Primary photoreceptor disease",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Progressive cone dystrophy can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The vision problems in cone-rod dystrophy can make everyday tasks much harder. It can affect how well a person feels. It can also cause serious stress or emotional strain for those affected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The visual impairment in RCD substantially alters daily functioning and well-being, and can have a significant psychological impact on affected individuals"
+        }
+      ],
+      "title": "Daily functioning and well-being"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests are needed to confirm the diagnosis?",
+        "Which genes are being tested, and what do the results mean?",
+        "How often should we have follow-up eye exams?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What are the best ways to manage light sensitivity and colour vision issues?",
+        "Are there any low-vision aids that could help with daily tasks?",
+        "How can we support my child's mental health and well-being?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of other family members being affected?",
+        "Should siblings or children be tested for the condition?",
+        "What genetic counseling options are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

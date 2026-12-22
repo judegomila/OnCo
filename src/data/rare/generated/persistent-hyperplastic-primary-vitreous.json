@@ -1,0 +1,459 @@
+{
+  "orpha": "91495",
+  "slug": "persistent-hyperplastic-primary-vitreous",
+  "name": "Persistent hyperplastic primary vitreous",
+  "synonyms": [
+    "Congenital retinal detachment",
+    "NCRNA disease",
+    "Non-syndromic congenital retinal non-attachment",
+    "PFVS",
+    "PHPV",
+    "Persistent fetal vasculature syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:91495",
+      "url": "https://www.orpha.net/en/disease/detail/91495",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Scott 1989: Management and visual acuity results of monocular congenital cataracts and persistent hyperplastic primary vitreous",
+      "url": "https://doi.org/10.1111/j.1442-9071.1989.tb00504.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Peyman 1976: Management of persistent hyperplastic primary vitreous by pars plana vitrectomy",
+      "url": "https://doi.org/10.1136/bjo.60.11.756",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Yusuf 2015: Unilateral persistent hyperplastic primary vitreous: intensive management approach with excellent outcome beyond visual maturation",
+      "url": "https://doi.org/10.1136/bcr-2014-206525",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Esmer 2016: Prenatal Diagnosis of Persistent Hyperplastic Primary Vitreous: Report of 2 Cases and Review of the Literature",
+      "url": "https://doi.org/10.7863/ultra.15.11040",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Yu 2023: Non-typical persistent hyperplastic primary vitreous: a rare case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12886-023-03024-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Persistent hyperplastic primary vitreous is a rare congenital eye condition where the baby's early blood vessels fail to disappear. This can cause a white pupil, cataracts, and poor vision in one or both eyes.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Persistent hyperplastic primary vitreous (PHPV), also known as persistent fetal vasculature (PFV), is a rare congenital malformation of the eye resulting from continuous proliferation of the original vitreous and hyaloid vasculature, which failed to regress normally during the embryonic period."
+      },
+      {
+        "src": "S10",
+        "quote": "Persistent hyperplastic primary vitreous is a spectrum of congenital ocular abnormalities characterized by leukocoria, microphthalmia, cataracts, extensive intravitreal hemorrhage, persistence of the hyaloid artery, glaucoma, and retinal detachment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "PHPV is a developmental disorder where the hyaloid vascular system, which normally disappears before birth, remains in the eye.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Persistent hyperplastic primary vitreous (PHPV) is an ocular developmental disorder resulting from incomplete apoptosis of the embryonic hyaloid vasculature."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually found in infancy or at birth. It is often one-sided and sporadic, though it can be linked to genetic changes in genes like FZD4, NDP, or ATOH7.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S11",
+          "quote": "According to the literature, approximately 90% of PHPV cases are sporadic and unilateral, with no difference in incidence between males and females, and are associated with poor vision in the affected eye."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: FZD4, NDP, ATOH7."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include a white pupil (leukocoria), a small eye (microphthalmia), and a cataract. The remaining blood vessels can pull on the retina, causing it to detach, or lead to glaucoma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Remnants of the hyaloid vascular system: Obligate (100%). Cataract: Very frequent (99-80%). Leukocoria: Very frequent (99-80%). Microphthalmia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Also, it can cause serious complications such as angle-closure glaucoma, hyphema, vitreous hemorrhage, and tractional retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves surgery to remove the cataract, followed by long-term care to treat glaucoma and prevent lazy eye (amblyopia). Early surgery and aggressive patching are key to the best possible vision.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early age of surgery, prompt optical correction with contact lens and aggressive patching therapy are required for successful visual rehabilitation."
+        },
+        {
+          "src": "S6",
+          "quote": "This case illustrates the excellent visual outcome possible in a child with complex, unilateral PHPV using an intensive management approach comprising: early surgical intervention for congenital cataract and secondary glaucoma, meticulous monitoring of refraction, visual acuity and intraocular pressure and motivated parents who engaged in the management."
+        }
+      ]
+    },
+    {
+      "text": "PHPV can be isolated, or it can be part of a wider syndrome, such as Walker-Warburg syndrome or trisomy 13.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It might be isolated or associated with congenital syndromes such as trisomy 13, Walker-Warburg syndrome, and Norrie disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "PHPV is a rare condition where the baby's first blood vessels in the eye do not disappear as they should.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Persistent hyperplastic primary vitreous (PHPV), also known as persistent fetal vasculature (PFV), is a rare congenital malformation of the eye resulting from continuous proliferation of the original vitreous and hyaloid vasculature, which failed to regress normally during the embryonic period."
+        }
+      ],
+      "value": "Rare congenital malformation"
+    },
+    {
+      "text": "Most cases are one-sided and happen by chance, with no difference between boys and girls.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "According to the literature, approximately 90% of PHPV cases are sporadic and unilateral, with no difference in incidence between males and females, and are associated with poor vision in the affected eye."
+        }
+      ],
+      "value": "90% sporadic and unilateral"
+    },
+    {
+      "text": "A white pupil is a very common sign, occurring in 80% to 99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Leukocoria: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "The condition can be linked to changes in specific genes, including FZD4, NDP, and ATOH7.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FZD4, NDP, ATOH7."
+        }
+      ],
+      "value": "FZD4, NDP, ATOH7"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the eye develops a temporary network of blood vessels called the hyaloid vasculature.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In the fetus, the original vitreous of the eye is formed in the seventh week of gestation and contains branches of the hyaloid artery between the crystalline lens and retina."
+        },
+        {
+          "src": "S11",
+          "quote": "During later stage, the original vitreous and hyaloid vasculature are replaced by avascular secondary vitreous, which initiates in the 20th week of gestation and completes at birth."
+        }
+      ]
+    },
+    {
+      "text": "Normally, these vessels disappear (regress) before birth as the eye matures.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "During later stage, the original vitreous and hyaloid vasculature are replaced by avascular secondary vitreous, which initiates in the 20th week of gestation and completes at birth."
+        }
+      ]
+    },
+    {
+      "text": "In PHPV, this process fails, and the vessels continue to grow or remain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Persistent hyperplastic primary vitreous (PHPV), also known as persistent fetal vasculature (PFV), is a rare congenital malformation of the eye resulting from continuous proliferation of the original vitreous and hyaloid vasculature, which failed to regress normally during the embryonic period."
+        }
+      ]
+    },
+    {
+      "text": "The remaining tissue can pull on the retina, causing it to detach, or lead to glaucoma.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Also, it can cause serious complications such as angle-closure glaucoma, hyphema, vitreous hemorrhage, and tractional retinal detachment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present at birth (neonatal) or found in early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Early detection"
+    },
+    {
+      "text": "In rare cases, PHPV may not be found until adulthood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, there is a dearth of literature on cases of PHPV in adulthood or with asymptomatic occurrence."
+        },
+        {
+          "src": "S11",
+          "quote": "This report presents the clinical and pathological findings of a non-typical PHPV case and discuss the current knowledge for this condition."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Late discovery"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eye may be smaller than usual (microphthalmia) or have a white pupil (leukocoria).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microphthalmia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Leukocoria: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "General eye appearance"
+    },
+    {
+      "text": "A cataract (Cloudy lens) is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lens",
+      "name": "Cataract"
+    },
+    {
+      "text": "Tractional retinal detachment is a frequent complication.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tractional retinal detachment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Retina",
+      "name": "Retinal detachment"
+    },
+    {
+      "text": "Angle closure glaucoma is a frequent complication.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Angle closure glaucoma: Frequent (79-30%)."
+        }
+      ],
+      "part": "Optic nerve/Fluid drainage",
+      "name": "Glaucoma"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often use ultrasound (B-scan) or MRI to see the shape of the tissue inside the eye, especially if the back of the eye is hard to see.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is now accepted that the b-scan ultrasonography, color doppler ultrasound, CT, and MRI are vital for disease diagnosis, especially in eyes in which the posterior segment is not visible."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, histopathology of tissue removed during surgery revealed the characteristics of PHPV.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We referred to cataract surgery along with histopathological study, that revealed characteristics of PHPV including fibrous connective tissues mainly composed of fibrocyte proliferation and a very few capillary vessels."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for retinoblastoma, so imaging is used to tell them apart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CT scanning can also show the PHPV membrane and the absence of calcification which is useful in the diagnosis of PHPV as well as differentiating PHPV from retinoblastoma."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PHPV can be mistaken for retinoblastoma. CT scans can help tell them apart because they can show the absence of calcification in PHPV.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CT scanning can also show the PHPV membrane and the absence of calcification which is useful in the diagnosis of PHPV as well as differentiating PHPV from retinoblastoma."
+        }
+      ],
+      "name": "Retinoblastoma"
+    },
+    {
+      "text": "It can also be part of a wider syndrome like Walker-Warburg syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It might be isolated or associated with congenital syndromes such as trisomy 13, Walker-Warburg syndrome, and Norrie disease."
+        }
+      ],
+      "name": "Walker-Warburg syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the cataract and the remaining blood vessel tissue can be done using a technique called vitrectomy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Two children with persistent hyperplastic primary vitreous (PHPV) underwent vitrectomy and lensectomy via the pars plana to remove the fibrovascular stalk."
+        }
+      ],
+      "name": "Vitrectomy and lensectomy",
+      "use": "To remove the cataract and fibrovascular stalk",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "After surgery, children need a contact lens and patching of the good eye to help the brain learn to use the affected eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early age of surgery, prompt optical correction with contact lens and aggressive patching therapy are required for successful visual rehabilitation."
+        }
+      ],
+      "name": "Optical correction and patching",
+      "use": "To prevent lazy eye (amblyopia) and improve vision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If glaucoma (high eye pressure) develops, it may need its own surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "early surgical intervention for congenital cataract and secondary glaucoma"
+        }
+      ],
+      "name": "Surgery for secondary glaucoma",
+      "use": "To treat secondary glaucoma",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PHPV can be inherited in an autosomal dominant or autosomal recessive way, but most cases are sporadic (happen by chance).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S11",
+          "quote": "According to the literature, approximately 90% of PHPV cases are sporadic and unilateral, with no difference in incidence between males and females, and are associated with poor vision in the affected eye."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, a child needed regular check-ups for eye pressure and vision, as well as intensive optometric and orthoptic input to manage lazy eye.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intensive optometric and orthoptic input was required for many years to manage the increasing anisometropic amblyopia with final visual acuity of 20/40 unaided in the affected eye and without evidence of glaucomatous optic neuropathy."
+        },
+        {
+          "src": "S6",
+          "quote": "meticulous monitoring of refraction, visual acuity and intraocular pressure"
+        }
+      ],
+      "title": "Long-term care"
+    },
+    {
+      "text": "In selected patients with PHPV, visual rehabilitation can be achieved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In selected patients with the diagnosis of PHPV or MCC, visual rehabilitation can be achieved."
+        }
+      ],
+      "title": "Vision outcomes"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is the condition affecting one eye or both?",
+        "Are there any signs that this is part of a wider syndrome?",
+        "What is the best way to monitor my child's eye pressure?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks of surgery for my child's specific type of PHPV?",
+        "How soon after surgery will we start patching and vision therapy?",
+        "What should we look for that would mean we need to see you urgently?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will my child need to have their eyes checked?",
+        "What are the signs of glaucoma coming back?",
+        "How can we support my child's development at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with PHPV worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

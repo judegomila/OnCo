@@ -1,0 +1,339 @@
+{
+  "orpha": "324977",
+  "slug": "proteasome-associated-autoinflammatory-syndrome",
+  "name": "Proteasome-associated autoinflammatory syndrome",
+  "synonyms": [
+    "ALDD syndrome",
+    "Autoinflammation-lipodystrophy-dermatosis syndrome",
+    "PRAAS",
+    "Proteasome disability syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:324977",
+      "url": "https://www.orpha.net/en/disease/detail/324977",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McDermott 2015: Proteasome-associated autoinflammatory syndromes: advances in pathogeneses, clinical presentations, diagnosis, and management",
+      "url": "https://doi.org/10.1111/ijd.12695",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ebstein 2019: Contribution of the Unfolded Protein Response (UPR) to the Pathogenesis of Proteasome-Associated Autoinflammatory Syndromes (PRAAS)",
+      "url": "https://doi.org/10.3389/fimmu.2019.02756",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Feist 2017: [Clinical aspects and genetics of proteasome-associated autoinflammatory syndromes (PRAAS)]",
+      "url": "https://doi.org/10.1007/s00393-017-0264-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Proteasome-associated autoinflammatory syndrome is a rare inherited condition that causes the body's immune system to attack its own tissues. It usually starts in early childhood with fevers, skin rashes, and loss of body fat.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The disease spectrum currently known as the proteasome-associated autoinflammatory syndromes (PRAAS) was first described in 1939 in patients who presented with recurrent fevers beginning in infancy or early childhood, which were accompanied by nodular erythema, a pernio-like rash, and joint contractures."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S4",
+        "quote": "The typical clinical manifestations are lipodystrophy, skin, joint and muscle involvement accompanied by a remarkable variability of other associated symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Proteasome-associated autoinflammatory syndrome (PRAAS) is a group of rare genetic disorders caused by mutations in genes that build the proteasome. When this system fails, proteins build up inside cells, which is accompanied by a type I interferon signature and autoinflammation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "By definition, PRAAS are caused by inherited and/or de novo loss-of-function mutations in genes encoding proteasome subunits such as PSMB8, PSMB9, PSMB7, PSMA3 , or proteasome assembly factors including POMP and PSMG2 , respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "Disruption of any of these subunits results in perturbed intracellular protein homeostasis including accumulation of ubiquitinated proteins which is accompanied by a type I interferon (IFN) signature."
+        },
+        {
+          "src": "S4",
+          "quote": "Accumulation of ubiquitinated proteins and the induction of type I interferon (IFN) genes seem to play a role in the pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often inherited in an autosomal recessive pattern, meaning a child must inherit two faulty copies of the gene, one from each parent. Some forms, such as those linked to the POMP gene, can be autosomal dominant and occur as a new mutation in the child. PSMB8 is one of the genes involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Monogenic inheritance of CANDLE/PRAAS occurs in an autosomal recessive manner through homozygous or compound heterozygous mutations in the PSMB8, PSMB4 , and PSMG2 genes (–, )."
+        },
+        {
+          "src": "S3",
+          "quote": "Up to now, POMP is the only form of PRAAS that has been shown to be an autosomal dominant monogenic disease in which the disease-causing variants are de novo alterations."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PSMB8."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, PRAAS presents with a wide range of symptoms that can vary significantly between patients. Common features include recurrent fevers, skin lesions such as nodular erythema, and a progressive loss of body fat known as lipodystrophy. Joint stiffness and muscle weakness are also frequent, often leading to contractures where the joints become permanently bent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease spectrum currently known as the proteasome-associated autoinflammatory syndromes (PRAAS) was first described in 1939 in patients who presented with recurrent fevers beginning in infancy or early childhood, which were accompanied by nodular erythema, a pernio-like rash, and joint contractures."
+        },
+        {
+          "src": "S4",
+          "quote": "The typical clinical manifestations are lipodystrophy, skin, joint and muscle involvement accompanied by a remarkable variability of other associated symptoms."
+        }
+      ]
+    },
+    {
+      "text": "In PRAAS, the body's protein balance is disturbed, and this is consistently accompanied by a type I interferon signature and autoinflammation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The perturbed protein homeostasis detected in these patients is consistently accompanied by manifestations of autoinflammation such as the uncontrolled release of proinflammatory cytokines and the generation and of a typical type I IFN signature with increased transcription rates of IFN-stimulated genes (ISG) including the ubiquitin-like modifier ISG15, the chemokines CXCL9 and CXCL10 (–)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy to childhood"
+    },
+    {
+      "text": "Main genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PSMB8."
+        }
+      ],
+      "value": "PSMB8 gene"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child is born with a mutation in a gene that helps build the proteasome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "By definition, PRAAS are caused by inherited and/or de novo loss-of-function mutations in genes encoding proteasome subunits such as PSMB8, PSMB9, PSMB7, PSMA3 , or proteasome assembly factors including POMP and PSMG2 , respectively."
+        }
+      ]
+    },
+    {
+      "text": "Because the proteasome does not work properly, damaged proteins build up inside the cell instead of being cleared away.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Disruption of any of these subunits results in perturbed intracellular protein homeostasis including accumulation of ubiquitinated proteins which is accompanied by a type I interferon (IFN) signature."
+        }
+      ]
+    },
+    {
+      "text": "Proteasome dysfunctions are potent type I interferon inducers, similarly to pathogens.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The observation that, similarly to pathogens, proteasome dysfunctions are potent type I IFN inducers is quite unexpected and, up to now, the underlying molecular mechanisms of this process remain largely unknown."
+        }
+      ]
+    },
+    {
+      "text": "This is accompanied by a constant release of inflammatory signals, specifically a type I interferon signature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The perturbed protein homeostasis detected in these patients is consistently accompanied by manifestations of autoinflammation such as the uncontrolled release of proinflammatory cytokines and the generation and of a typical type I IFN signature with increased transcription rates of IFN-stimulated genes (ISG) including the ubiquitin-like modifier ISG15, the chemokines CXCL9 and CXCL10 (–)."
+        }
+      ]
+    },
+    {
+      "text": "The typical clinical manifestations include lipodystrophy (loss of body fat), skin, joint and muscle involvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The typical clinical manifestations are lipodystrophy, skin, joint and muscle involvement accompanied by a remarkable variability of other associated symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease was first described in patients with recurrent fevers beginning in infancy or early childhood, accompanied by skin rashes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease spectrum currently known as the proteasome-associated autoinflammatory syndromes (PRAAS) was first described in 1939 in patients who presented with recurrent fevers beginning in infancy or early childhood, which were accompanied by nodular erythema, a pernio-like rash, and joint contractures."
+        }
+      ],
+      "age": "Infancy to early childhood",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin can be affected by rashes, including nodular erythema and a pernio-like rash.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease spectrum currently known as the proteasome-associated autoinflammatory syndromes (PRAAS) was first described in 1939 in patients who presented with recurrent fevers beginning in infancy or early childhood, which were accompanied by nodular erythema, a pernio-like rash, and joint contractures."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin rashes"
+    },
+    {
+      "text": "The body may lose its normal fat stores, a condition called lipodystrophy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The typical clinical manifestations are lipodystrophy, skin, joint and muscle involvement accompanied by a remarkable variability of other associated symptoms."
+        }
+      ],
+      "part": "Body fat",
+      "name": "Lipodystrophy"
+    },
+    {
+      "text": "Joints may develop contractures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease spectrum currently known as the proteasome-associated autoinflammatory syndromes (PRAAS) was first described in 1939 in patients who presented with recurrent fevers beginning in infancy or early childhood, which were accompanied by nodular erythema, a pernio-like rash, and joint contractures."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint contractures"
+    },
+    {
+      "text": "Muscles may be involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The typical clinical manifestations are lipodystrophy, skin, joint and muscle involvement accompanied by a remarkable variability of other associated symptoms."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can find the cause by testing a child's DNA. They look for changes in genes that make parts of a cell's protein-recycling system. These genes include PSMB8, PSMB9, and POMP.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "By definition, PRAAS are caused by inherited and/or de novo loss-of-function mutations in genes encoding proteasome subunits such as PSMB8, PSMB9, PSMB7, PSMA3 , or proteasome assembly factors including POMP and PSMG2 , respectively."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Doctors often group PRAAS with CANDLE syndrome, Nakajo-Nishimura syndrome, and JMP syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since then, several syndromes, such as chronic atypical neutrophilic dermatosis with lipodystrophy and elevated temperature (CANDLE) syndrome, Nakajo-Nishimura syndrome (NNS), joint contractures, muscle atrophy, microcytic anemia and panniculitis-induced lipodystrophy (JMP) syndrome, and Japanese autoinflammatory syndrome with lipodystrophy (JASL), have been used to categorize patients with diseases within the same spectrum."
+        }
+      ],
+      "name": "CANDLE, NNS, JMP, and JASL syndromes"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Some forms of PRAAS are passed down in a way where a child needs two changed copies of a gene, one from each parent, to be affected. Some forms, such as those linked to the POMP gene, are different. A child can be affected with just one changed copy. This change can also appear for the first time in the child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Monogenic inheritance of CANDLE/PRAAS occurs in an autosomal recessive manner through homozygous or compound heterozygous mutations in the PSMB8, PSMB4 , and PSMG2 genes (–, )."
+        },
+        {
+          "src": "S3",
+          "quote": "Up to now, POMP is the only form of PRAAS that has been shown to be an autosomal dominant monogenic disease in which the disease-causing variants are de novo alterations."
+        }
+      ],
+      "q": "How is this condition passed down in families?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific gene mutation caused this condition?",
+        "How will we know if the treatment is working?",
+        "What are the most common side effects of the medication?"
+      ]
+    },
+    {
+      "when": "During regular check-ups",
+      "qs": [
+        "How often should we check for joint stiffness?",
+        "What should we do if a fever lasts for more than a few days?",
+        "Are there any special tests we need to do to check the skin?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should our other children be tested for this gene?",
+        "What are the chances of this happening again in the family?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular mechanisms that cause the body to produce type I interferon in response to proteasome dysfunction are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The observation that, similarly to pathogens, proteasome dysfunctions are potent type I IFN inducers is quite unexpected and, up to now, the underlying molecular mechanisms of this process remain largely unknown."
+        }
+      ]
+    }
+  ]
+}

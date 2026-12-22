@@ -1,0 +1,427 @@
+{
+  "orpha": "79314",
+  "slug": "l-2-hydroxyglutaric-aciduria",
+  "name": "L-2-hydroxyglutaric aciduria",
+  "synonyms": [
+    "L-2-HGA",
+    "L-2-hydroxyglutaric acidemia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79314",
+      "url": "https://www.orpha.net/en/disease/detail/79314",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Zhang 2018: A novel compound heterozygous mutation of the L2HGDH gene in a Chinese boy with L-2-hydroxyglutaric aciduria: case report and literature review",
+      "url": "https://doi.org/10.1007/s10072-018-3483-2",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lipiński 2026: Riboflavin treatment in L-2-hydroxyglutaric aciduria: report on a pediatric patient and literature review",
+      "url": "https://doi.org/10.1007/s13353-025-00974-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lutz 2026: Characteristics of glioma in L-2-Hydroxyglutaric Aciduria: a case report and literature review",
+      "url": "https://doi.org/10.1016/j.neuchi.2026.101869",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Bıyık 2026: Subtle clinical and radiological findings as potential indicators of CNS tumors in L-2-hydroxyglutaric aciduria: a literature review",
+      "url": "https://doi.org/10.1007/s10072-026-09006-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Engin 2025: Genetic, neuroimaging, and clinical characteristics of a cohort of individuals with L-2-hydroxyglutaric aciduria from Türkiye",
+      "url": "https://doi.org/10.1515/jpem-2025-0021",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Jonckheere 2006: Normal pregnancy outcome in L-2-hydroxyglutaric aciduria",
+      "url": "https://doi.org/10.1007/s10545-006-0261-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "L-2-hydroxyglutaric aciduria is a rare inherited metabolic condition that causes a chemical called L-2-hydroxyglutaric acid to build up in the body. This buildup can damage the brain and spinal cord, leading to seizures, developmental disorders, and behavioral abnormalities.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA, #236,792) is an autosomal recessive neurodegenerative disorder caused by the deficiency of L-2-hydroxyglutarate dehydrogenase, a flavin adenine dinucleotide (FAD)-dependent enzyme, due to biallelic pathogenic variants in the L2HGDH gene."
+      },
+      {
+        "src": "S7",
+        "quote": "L-2-hydroxyglutaric aciduria (L2HGA) is a hereditary metabolic disorder characterized by the accumulation of L-2-hydroxyglutaric acid in body fluids, particularly in cerebrospinal fluid, which disrupts neuron function in the central nervous system and triggers oxidative stress. It can cause seizures, developmental disorders, and behavioral abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "L-2-hydroxyglutaric aciduria is an autosomal recessive neurodegenerative disorder caused by changes in the L2HGDH gene. This gene makes an enzyme called L-2-hydroxyglutarate dehydrogenase. When this enzyme is missing or not working properly, a chemical called L-2-hydroxyglutaric acid builds up in the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA, #236,792) is an autosomal recessive neurodegenerative disorder caused by the deficiency of L-2-hydroxyglutarate dehydrogenase, a flavin adenine dinucleotide (FAD)-dependent enzyme, due to biallelic pathogenic variants in the L2HGDH gene."
+        },
+        {
+          "src": "S7",
+          "quote": "L-2-hydroxyglutaric aciduria (L2HGA) is a hereditary metabolic disorder characterized by the accumulation of L-2-hydroxyglutaric acid in body fluids, particularly in cerebrospinal fluid, which disrupts neuron function in the central nervous system and triggers oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of this chemical is toxic to the brain's white matter, which can cause damage to the myelin (the protective coating around nerve fibers).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathogenesis of L2HGA is linked with the accumulation of L2HG which is toxic to the white matter, causing myelin vacuolation."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in early childhood and follows a slowly progressive course. Common features include cerebellar ataxia (unsteady walking), macrocephaly (larger than average head size), epilepsy, and pyramidal and extrapyramidal signs. Brain scans (MRI) typically show characteristic changes in the subcortical white matter and deep areas of the brain, including the dentate nucleus, globus pallidus, putamen, and caudate nucleus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L2HGA usually manifests in the first years of life with a slowly progressive course of cerebellar ataxia, and other neurological features including macrocephaly, epilepsy, and pyramidal and extrapyramidal signs"
+        },
+        {
+          "src": "S4",
+          "quote": "Steenweg et al. (Steenweg et al. ) systematically evaluated the brain MRIs of 56 patients, and found a highly characteristic pattern of MRI abnormalities in L2HGA including abnormalities of the subcortical cerebral white matter dentate nucleus, globus pallidus, putamen, and caudate nucleus."
+        }
+      ]
+    },
+    {
+      "text": "A significant and serious risk associated with this condition is an increased chance of developing brain tumors. Because early signs of a tumor can look like the normal brain changes caused by the metabolic condition, careful and regular monitoring with brain scans is essential.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA) is a metabolic disorder causing L-2-HG accumulation, resulting in myelin toxicity, and increased brain tumor risk."
+        },
+        {
+          "src": "S6",
+          "quote": "MRI findings that may initially be mistaken for metabolic changes or demyelinating lesions can complicate the early diagnosis of the tumor. Therefore, careful clinical follow-up involving serial contrast-enhanced MRIs is crucial for patients with L-2-HGA."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific treatment for L-2-hydroxyglutaric aciduria. Some reports suggest that giving riboflavin (vitamin B2) or FAD could be a potential therapeutic approach, but this has not worked for everyone. It seems to only help if the enzyme is still partially working, and not if the gene mutations have completely stopped the enzyme from being made.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No specific treatment exists for L2HGA; however, several reports suggest that flavin adenine dinucleotide (FAD) sodium or its precursor—riboflavin—could be considered a potential therapeutic approach"
+        },
+        {
+          "src": "S4",
+          "quote": "However, FAD/riboflavin supplementation is only effective in L2HGDH whereas truncated enzymes (presumed null mutations) are not responsive (due to the complete absence of residual enzyme activity), which was also shown in our study"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "A serious risk",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA) is a metabolic disorder causing L-2-HG accumulation, resulting in myelin toxicity, and increased brain tumor risk."
+        }
+      ],
+      "value": "Increased brain tumor risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a non-working L2HGDH gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Because the genes are not working, the body cannot make enough of the L-2-hydroxyglutarate dehydrogenase enzyme.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA, #236,792) is an autosomal recessive neurodegenerative disorder caused by the deficiency of L-2-hydroxyglutarate dehydrogenase, a flavin adenine dinucleotide (FAD)-dependent enzyme, due to biallelic pathogenic variants in the L2HGDH gene."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, a chemical called L-2-hydroxyglutaric acid builds up in the blood, urine, and brain fluid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The biochemical hallmark of L2HGA is an increased concentration of L-2-hydroxyglutaric acid in body fluids, including urine, cerebrospinal fluid, and plasma"
+        }
+      ]
+    },
+    {
+      "text": "This chemical is toxic to the brain's white matter and can cause damage to the protective coating around nerve fibers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathogenesis of L2HGA is linked with the accumulation of L2HG which is toxic to the white matter, causing myelin vacuolation."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of the chemical also increases the risk of brain tumors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "L-2-hydroxyglutaric aciduria (L-2-HGA) is a metabolic disorder causing L-2-HG accumulation, resulting in myelin toxicity, and increased brain tumor risk."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "This condition usually starts in the first years of life. It gets slowly worse over time. It causes unsteady movement from the cerebellum. It can also cause a larger-than-usual head, seizures, and signs of nerve problems in the brain and body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L2HGA usually manifests in the first years of life with a slowly progressive course of cerebellar ataxia, and other neurological features including macrocephaly, epilepsy, and pyramidal and extrapyramidal signs"
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Seizures are a very frequent feature of the condition, and a larger than average head size is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Brain tumors have been reported in people with this condition, with a mean age at diagnosis of 18 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Literature review yielded 20 documented cases of glioma in L-2-HGA patients, with a mean age at diagnosis of 18 ± 9.5 years."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "In people with this condition who develop brain tumors, the tumors are most often in the temporal lobe or thalamus/basal ganglia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tumor location was relatively stereotyped, with 75% in the temporal lobe or thalamus/basal ganglia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular brain scans (MRI) with contrast dye are recommended to monitor for the development of brain tumors, as early signs can be mistaken for the normal changes caused by the metabolic condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MRI findings that may initially be mistaken for metabolic changes or demyelinating lesions can complicate the early diagnosis of the tumor. Therefore, careful clinical follow-up involving serial contrast-enhanced MRIs is crucial for patients with L-2-HGA."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI with contrast",
+      "who": "People with L-2-hydroxyglutaric aciduria",
+      "start": "Diagnosis",
+      "repeat": "Serial (regularly)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors may suspect the condition when a child has movement problems and a brain scan (MRI) shows unusual changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A boy with psychomotor retardation and progressive ataxia accompanied by abnormal brain MRI findings was tested using whole-exome sequencing."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by finding high levels of L-2-hydroxyglutaric acid in the urine or blood, and by genetic testing that finds mutations in the L2HGDH gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The biochemical hallmark of L2HGA is an increased concentration of L-2-hydroxyglutaric acid in body fluids, including urine, cerebrospinal fluid, and plasma"
+        },
+        {
+          "src": "S4",
+          "quote": "Molecular analysis ( L2HGDH gene sequencing) was performed to confirm the clinical and biochemical diagnosis of L2HGA."
+        }
+      ]
+    },
+    {
+      "text": "Early signs of a brain tumor can be missed because they can look like the normal brain changes caused by the metabolic condition on a scan.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MRI findings that may initially be mistaken for metabolic changes or demyelinating lesions can complicate the early diagnosis of the tumor."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The brain changes seen in this condition can be mistaken for other conditions that cause damage to the brain's white matter, such as demyelinating diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MRI findings that may initially be mistaken for metabolic changes or demyelinating lesions can complicate the early diagnosis of the tumor."
+        }
+      ],
+      "name": "Demyelinating diseases"
+    },
+    {
+      "text": "Early signs of a brain tumor in this condition can be mistaken for the normal metabolic changes or for a demyelinating lesion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MRI findings that may initially be mistaken for metabolic changes or demyelinating lesions can complicate the early diagnosis of the tumor."
+        }
+      ],
+      "name": "Brain tumor"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines like valproic acid are used to control the seizures that can happen with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Valproic acid was implemented for the treatment of epilepsy with a good seizure control."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A woman with this condition can have a healthy pregnancy and baby. In one reported case, a woman with the condition had a normal pregnancy and her child was not affected by the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although pregnancy was repeatedly advised against because of the important degree of mental retardation and the potential risk of a toxic effect on the embryo and/or fetus (at that time no reports of maternal L-2-HGA were available), she became pregnant at 30 years of age and the pregnancy passed uneventfully."
+        },
+        {
+          "src": "S8",
+          "quote": "The child, not affected by the disease as shown by a normal urinary excretion of 2-hydroxyglutaric acid, was normal at birth."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the chances of having another child with this condition?",
+        "What kind of brain scans will we need, and how often?",
+        "What are the early signs of a brain tumor we should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Is riboflavin or FAD likely to help my child, given their specific gene mutations?",
+        "What are the best ways to manage the seizures?",
+        "How can we support my child's learning and development?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What kind of support services are available for my child as they grow older?",
+        "How will this condition affect my child's ability to live independently in the future?",
+        "Are there any new treatments or clinical trials we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why the brain damage happens in this condition, even though the missing enzyme is known.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As the pathogenesis of the extensive brain damage in affected persons remains largely unknown, notwithstanding the recent identification of the mutated gene and the deficient enzyme, one can only speculate on the mechanism by which embryo and fetus from a L-2-HGA mother are spared, at least in this case."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why a baby born to a mother with this condition is not affected by the disease, at least in this case.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "one can only speculate on the mechanism by which embryo and fetus from a L-2-HGA mother are spared, at least in this case."
+        }
+      ]
+    }
+  ]
+}

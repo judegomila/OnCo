@@ -1,0 +1,363 @@
+{
+  "orpha": "247834",
+  "slug": "occult-macular-dystrophy",
+  "name": "Occult macular dystrophy",
+  "synonyms": [
+    "Miyake disease",
+    "OCMD",
+    "OMD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:247834",
+      "url": "https://www.orpha.net/en/disease/detail/247834",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tsang 2018: Occult Macular Dystrophy",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_19",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Luoma-Overstreet 2022: Occult Macular Dystrophy: a case report and major review",
+      "url": "https://doi.org/10.1080/13816810.2022.2089361",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Li 2025: [Advances in the molecular genetics of occult macular dystrophy]",
+      "url": "https://doi.org/10.3760/cma.j.cn112142-20240910-00391",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Fujinami 2016: Novel RP1L1 Variants and Genotype-Photoreceptor Microstructural Phenotype Associations in Cohort of Japanese Patients With Occult Macular Dystrophy",
+      "url": "https://doi.org/10.1167/iovs.16-19670",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Occult macular dystrophy is a rare inherited eye condition that causes loss of central vision. The back of the eye often looks normal on routine checks, which can make it hard to spot. It is caused by changes in the RP1L1 gene and is passed from parent to child.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Occult Macular Dystrophy (OMD), a rare autosomal dominant disorder caused by mutations in the retinitis pigmentosa 1-like protein 1 gene (RP1L1), is characterized by loss of central visual acuity in the absence of fundoscopic abnormalities."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Occult macular dystrophy is an inherited condition of the macula, the part of the retina that controls central vision. It is linked to the breakdown of cone cells, which are the light-sensitive cells in the centre of the retina. The main sign is a drop in central vision, even though the back of the eye looks normal when checked with a light. People are usually middle-aged. They may notice a slow loss of central vision or a blind spot in the middle of their sight. The back of the eye and a dye test called fluorescein angiography usually look normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Occult macular dystrophy is an inherited macular disorder associated with cone degeneration. The characteristic clinical feature is decreased visual acuity despite a normal fundus appearance on ophthalmoscopy."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with occult macular dystrophy (OMD) are usually middle-aged and have progressive loss of central vision or notice central scotoma, but no significant abnormality is seen in the fundus or fluorescein angiography."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in the RP1L1 gene. It is passed down in an autosomal dominant way, meaning one copy of the changed gene is enough to cause the condition. In a review of the literature, 225 people with a confirmed gene change and symptoms were found. A further 15 people had a confirmed gene change but no symptoms. Not everyone with the gene change shows symptoms, and the age when symptoms start can vary widely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Occult Macular Dystrophy (OMD), a rare autosomal dominant disorder caused by mutations in the retinitis pigmentosa 1-like protein 1 gene (RP1L1), is characterized by loss of central visual acuity in the absence of fundoscopic abnormalities."
+        },
+        {
+          "src": "S3",
+          "quote": "There were 225 individuals with genetically confirmed, symptomatic OMD; an additional 15 had a confirmed mutation but were asymptomatic and discovered incidentally."
+        },
+        {
+          "src": "S3",
+          "quote": "Incomplete penetrance has been associated with the condition, and the age of onset is highly variable."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be hard because the back of the eye often looks normal. A scan called spectral-domain optical coherence tomography (OCT) may show changes, such as loss of the ellipsoid band in the central area. A full-field electroretinography (ERG) test is normal or may show a weaker response from cone cells. A multifocal ERG test shows a weaker response in the central retina. Genetic testing can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the lack of appreciable fundoscopic changes, correct identification of the disease can be difficult. Incomplete penetrance has been associated with the condition, and the age of onset is highly variable."
+        },
+        {
+          "src": "S2",
+          "quote": "Optical coherence tomography (OCT) shows loss of the ellipsoid band in the central area (Fig. 19.1). Full-field electroretinography (ERG) is normal or may show diminished cone response; multifocal ERG reveals diminished amplitude in the central retina."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients suspected of having OMD based on unexplained central vision loss and/or photophobia, changes may be detected with spectral-domain optical coherence tomography. Subsequently, the diagnosis can be confirmed with genetic analysis."
+        }
+      ]
+    },
+    {
+      "text": "A nationwide study in Japan looked at 23 patients from 21 families. It found nine harmful changes in the RP1L1 gene in 12 families (57%). The most common harmful change is the p.R45W substitution. The study found a strong link between the structure of the light-sensitive cells and the gene changes. This suggests two types of disease: an inherited form with the classic pattern (Miyake's disease), and a non-inherited form that looks similar but has a slowly worsening macula.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Twenty-three patients from 21 families with clinically diagnosed OMD were studied at 10 institutions throughout Japan."
+        },
+        {
+          "src": "S5",
+          "quote": "Nine pathogenic RP1L1 missense variants were identified in 12 families (57%) including three reported variants, namely, p.R45W, p.S1199C, and p.G1200A, and six novel variants, p.G221R, p.T1194M, p.T1196I, p.G1200D, p.G1200V, and p.V1201G."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic analysis confirmed the presence of a p.R45W substitution on the RP1L1 gene, the most common pathologic mutation in OMD."
+        },
+        {
+          "src": "S5",
+          "quote": "The significant association of the morphologic phenotypes and genotypes indicates that there are two types of pathophysiology underlying the occult macular dysfunction syndrome: a hereditary OMD with the classical phenotype (Miyake's disease), and a nonhereditary OMD-like syndrome with progressive occult maculopathy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Number of genetically confirmed symptomatic cases in literature review",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There were 225 individuals with genetically confirmed, symptomatic OMD; an additional 15 had a confirmed mutation but were asymptomatic and discovered incidentally."
+        }
+      ],
+      "value": "225"
+    },
+    {
+      "text": "Most common pathologic mutation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic analysis confirmed the presence of a p.R45W substitution on the RP1L1 gene, the most common pathologic mutation in OMD."
+        }
+      ],
+      "value": "p.R45W"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the RP1L1 gene is passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Occult Macular Dystrophy (OMD), a rare autosomal dominant disorder caused by mutations in the retinitis pigmentosa 1-like protein 1 gene (RP1L1), is characterized by loss of central visual acuity in the absence of fundoscopic abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "The change affects the cone cells in the macula.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Occult macular dystrophy is an inherited macular disorder associated with cone degeneration."
+        }
+      ]
+    },
+    {
+      "text": "Central vision gradually becomes less sharp.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with occult macular dystrophy (OMD) are usually middle-aged and have progressive loss of central vision or notice central scotoma, but no significant abnormality is seen in the fundus or fluorescein angiography."
+        }
+      ]
+    },
+    {
+      "text": "Because the back of the eye looks normal on routine checks, the condition is often missed until more detailed tests are done.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the lack of appreciable fundoscopic changes, correct identification of the disease can be difficult."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, though patients are usually middle-aged when they notice symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with occult macular dystrophy (OMD) are usually middle-aged and have progressive loss of central vision or notice central scotoma, but no significant abnormality is seen in the fundus or fluorescein angiography."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "Some people with the gene change never develop symptoms and are only found by chance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There were 225 individuals with genetically confirmed, symptomatic OMD; an additional 15 had a confirmed mutation but were asymptomatic and discovered incidentally."
+        }
+      ],
+      "age": "Variable",
+      "title": "Asymptomatic carriers"
+    }
+  ],
+  "body": [
+    {
+      "text": "The macula, the central part of the retina, is affected. This leads to loss of central visual acuity and sometimes a central scotoma (a blind spot in the middle of the visual field). Photophobia (sensitivity to light) may also occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with occult macular dystrophy (OMD) are usually middle-aged and have progressive loss of central vision or notice central scotoma, but no significant abnormality is seen in the fundus or fluorescein angiography."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients suspected of having OMD based on unexplained central vision loss and/or photophobia, changes may be detected with spectral-domain optical coherence tomography."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often missed because the back of the eye looks normal on routine checks. More detailed tests like optical coherence tomography (OCT) can show changes in the macula, such as loss of the ellipsoid band. Multifocal electroretinography (ERG) may show reduced activity in the central retina. Genetic testing confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the lack of appreciable fundoscopic changes, correct identification of the disease can be difficult."
+        },
+        {
+          "src": "S2",
+          "quote": "Optical coherence tomography (OCT) shows loss of the ellipsoid band in the central area (Fig. 19.1). Full-field electroretinography (ERG) is normal or may show diminished cone response; multifocal ERG reveals diminished amplitude in the central retina."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients suspected of having OMD based on unexplained central vision loss and/or photophobia, changes may be detected with spectral-domain optical coherence tomography. Subsequently, the diagnosis can be confirmed with genetic analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A non-inherited condition that looks like the inherited form can have a slowly worsening macula. A study found a strong link between the structure of the light-sensitive cells and the gene changes. This suggests the two are different types of disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The significant association of the morphologic phenotypes and genotypes indicates that there are two types of pathophysiology underlying the occult macular dysfunction syndrome: a hereditary OMD with the classical phenotype (Miyake's disease), and a nonhereditary OMD-like syndrome with progressive occult maculopathy."
+        }
+      ],
+      "name": "Nonhereditary OMD-like syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is passed from parent to child in an autosomal dominant pattern. However, not everyone with the gene change will develop symptoms, a feature known as incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Incomplete penetrance has been associated with the condition, and the age of onset is highly variable."
+        }
+      ],
+      "q": "What are the chances my child will inherit the gene change?"
+    },
+    {
+      "text": "Some people with the gene change never develop symptoms. In a review of the literature, 15 individuals had a confirmed mutation but were asymptomatic and discovered incidentally.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There were 225 individuals with genetically confirmed, symptomatic OMD; an additional 15 had a confirmed mutation but were asymptomatic and discovered incidentally."
+        }
+      ],
+      "q": "Can someone have the gene change but never get the condition?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can show changes in the macula even if the eye looks normal?",
+        "How likely is it that my child will develop symptoms if they inherit the gene change?",
+        "What does incomplete penetrance mean for our family?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "How often should we have eye checks to monitor central vision?",
+        "What signs should we watch for that might mean the condition is progressing?",
+        "Are there any new treatments being studied for this condition?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What can we do to help with sensitivity to light?",
+        "Are there any low-vision aids that might help with reading or driving?",
+        "How can we support my child's confidence if their vision changes over time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear whether the higher number of reported cases from Eastern Asia is due to better awareness and screening, or a genuinely higher rate of the condition in that region.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Much of the research discussing OMD has come from Eastern Asia, but whether this is due to a heightened awareness and screening protocols, or increased incidence is unclear."
+        }
+      ]
+    },
+    {
+      "text": "The exact point prevalence of the condition worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

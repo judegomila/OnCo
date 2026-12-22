@@ -1,0 +1,629 @@
+{
+  "orpha": "649",
+  "slug": "norrie-disease",
+  "name": "Norrie disease",
+  "synonyms": [
+    "Atrophia bulborum hereditaria",
+    "Episkopi blindness",
+    "Norrie-Warburg disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:649",
+      "url": "https://www.orpha.net/en/disease/detail/649",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Le 2023: Mechanisms Underlying Rare Inherited Pediatric Retinal Vascular Diseases: FEVR, Norrie Disease, Persistent Fetal Vascular Syndrome",
+      "url": "https://doi.org/10.3390/cells12212579",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Sowden 2020: Impact of sight and hearing loss in patients with Norrie disease: advantages of Dual Sensory clinics in patient care",
+      "url": "https://doi.org/10.1136/bmjpo-2020-000781",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Norrie disease is a rare condition passed down through the X chromosome. It affects sight and hearing. Many children also have other nerve problems and delays in development. The severity can vary. In this disease, the blood vessels in the retina do not form fully, or sometimes not at all.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Norrie disease (ND) is a rare, X-linked condition of visual and auditory impairment, often presenting with additional neurological features and developmental delays of varying severity."
+      },
+      {
+        "src": "S2",
+        "quote": "In Norrie disease and FEVR (Familial Exudative Vitreo-Retinopathy), there is partial to complete failure of retinal vasculature formation, resulting in regions of peripheral retinal tissue that remain avascular and hypoxic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Norrie disease is the most severe form of a spectrum of inherited retinal vascular disorders, including familial exudative vitreoretinopathy, retinopathy of prematurity, and Coat’s disease. It is caused by mutations in the NDP gene on the X chromosome, which encodes the Norrin protein. Norrin is an angiogenic factor and a neuroprotective growth factor. When this pathway is disrupted, the retina fails to form a complete network of blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ND is the most severe of a spectrum of vitreoretinopathies including familial exudative vitreoretinopathy, retinopathy of prematurity and Coat’s disease."
+        },
+        {
+          "src": "S3",
+          "quote": "ND is caused by mutations in the ND pseudoglioma ( NDP ) gene, located on the X chromosome, therefore, the vast majority of patients are male."
+        },
+        {
+          "src": "S2",
+          "quote": "NDP (Norrie Disease Protein, Norrin) is a cysteine-rich protein that serves as the ligand for the Norrin Wnt-signaling pathway."
+        },
+        {
+          "src": "S2",
+          "quote": "Norrin has been found to function as an angiogenic factor and as a neuroprotective growth factor."
+        },
+        {
+          "src": "S2",
+          "quote": "In Norrie disease and FEVR (Familial Exudative Vitreo-Retinopathy), there is partial to complete failure of retinal vasculature formation, resulting in regions of peripheral retinal tissue that remain avascular and hypoxic."
+        }
+      ]
+    },
+    {
+      "text": "This condition is X-linked recessive. The vast majority of patients are male. Some sources say that people who are partially sighted or blind have been found to have the same change. This shows the effect can vary. How bad the symptoms are can differ a lot, even in family members who have the same genetic change.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "ND is caused by mutations in the ND pseudoglioma ( NDP ) gene, located on the X chromosome, therefore, the vast majority of patients are male."
+        },
+        {
+          "src": "S3",
+          "quote": "The presentation of ND, even within families carrying identical NDP mutations, can be extremely variable."
+        },
+        {
+          "src": "S3",
+          "quote": "in some cases both partially sighted and blind individuals have been found to carry the same mutation."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the eyes, Norrie disease is a multisystem condition. The majority of patients develop progressive sensorineural hearing loss, often becoming noticeable in the second decade of life. Other features can include cognitive impairment, autism spectrum disorder, peripheral vascular disease, and seizure disorders. A study of 56 patients reported cognitive impairment in 28%, autism spectrum disorder in 27%, peripheral vascular disease in 38%, and seizure disorders in approximately 10%.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive sensorineural hearing loss develops in the majority of cases and is typically detected in the second decade of life."
+        },
+        {
+          "src": "S3",
+          "quote": "one study of 56 patients reporting cognitive impairment in 28%, ASD in 27%, PVD in 38% and seizure disorders in approximately 10% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis typically begins with a referral to an ophthalmologist after a white reflex in the pupil (leukocoria), rapid involuntary eye movements (nystagmus), or a failure to track movement is observed. A definitive diagnosis is made through a combination of ophthalmic examination, B-mode ultrasound, and genetic testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Initially, referral to an ophthalmologist is made on observation of nystagmus (rapid, involuntary eye movements), leukocoria (abnormal white reflection from the retina) or a failure of the infant to fix their gaze and follow movement."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients will eventually be referred to a specialist paediatric ophthalmologist, where they will be fully diagnosed by a combination of ophthalmic examination and investigation including B-mode ultrasound and subsequent genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary team to address the complex needs of the child. This includes hearing, speech and language therapists, an education team, social workers, support groups, psychologists and developmental specialists. Surgical interventions for the eyes have variable results and the long-term benefit is unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management of patients with ND requires input from a team of specialists and allied healthcare professionals, including hearing, speech and language therapists, an education team (including qualified teachers for the hearing impaired, visually impaired and the deaf-blind), social workers, support groups, psychologists and developmental specialists."
+        },
+        {
+          "src": "S3",
+          "quote": "At the clinician’s discretion, surgical interventions may be offered to paediatric patients with ND in an attempt to preserve light perception; however, published case studies demonstrate variable results and the long-term benefit is unclear."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Blindness",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While all affected patients are born blind, or lose their vision in infancy"
+        }
+      ],
+      "value": "Congenital or infantile"
+    },
+    {
+      "text": "Hearing loss",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive sensorineural hearing loss develops in the majority of cases and is typically detected in the second decade of life."
+        }
+      ],
+      "value": "Progressive, in the majority"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 in 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Norrin is a protein that acts as the ligand for the Norrin Wnt-signaling pathway.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NDP (Norrie Disease Protein, Norrin) is a cysteine-rich protein that serves as the ligand for the Norrin Wnt-signaling pathway."
+        }
+      ]
+    },
+    {
+      "text": "In Norrie disease, the blood vessels in the retina do not form fully, or sometimes not at all. This leaves areas of the outer retina without blood supply and short of oxygen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In Norrie disease and FEVR (Familial Exudative Vitreo-Retinopathy), there is partial to complete failure of retinal vasculature formation, resulting in regions of peripheral retinal tissue that remain avascular and hypoxic."
+        }
+      ]
+    },
+    {
+      "text": "Eye signs are present at birth or appear in early infancy. An eye check often shows small eyes, a cloudy cornea, bleeding inside the eye, cataracts, abnormal retinal tissue, and retinal detachment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ocular signs of the disease are present at birth or develop during early infancy, with clinical examination of the eye often revealing microphthalmia (abnormally small eyes), corneal opacity, vitreous haemorrhage (leakage of blood into the eye), cataracts, dysplastic retinal tissue and retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "Most people develop a gradual loss of hearing that affects the inner ear. This is usually found in the second decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive sensorineural hearing loss develops in the majority of cases and is typically detected in the second decade of life."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from the start of development. In some cases, it can be detected in the womb if the mother is a suspected or known carrier.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Though not routine, it is possible to identify ND in utero if the mother is a suspected or known carrier of the disease."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The child is born blind or loses vision in infancy. Parents may notice a white reflex in the eye or that the baby does not respond to light.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While all affected patients are born blind, or lose their vision in infancy"
+        },
+        {
+          "src": "S3",
+          "quote": "Parents may notice a white reflex in their child’s pupils, or that their child fails to respond to light."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth to early infancy"
+    },
+    {
+      "text": "Developmental delays, such as in sitting, crawling, and walking, may become apparent. Seizure disorders can also appear from a young age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A range of additional symptoms of ND, such as seizure disorders, typically appear from a young age"
+        },
+        {
+          "src": "S3",
+          "quote": "Visual impairment has a significant impact on early child development, with many skills (including sitting, crawling, walking and sound localisation) emerging later than in fully sighted children."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Progressive hearing loss typically begins to be detected in the second decade of life. One study reported a median age of onset of 12 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "progressive sensorineural hearing loss develops in the majority of cases and is typically detected in the second decade of life."
+        },
+        {
+          "src": "S3",
+          "quote": "Of those with hearing loss, most experience its onset by their mid-20s, with one study reporting the median age of onset was 12 years."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence and young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are abnormally small (microphthalmia) and may have a cloudy cornea, cataracts, or a detached retina. The retina itself is underdeveloped.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "clinical examination of the eye often revealing microphthalmia (abnormally small eyes), corneal opacity, vitreous haemorrhage (leakage of blood into the eye), cataracts, dysplastic retinal tissue and retinal detachment."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "There is a gradual loss of hearing that is usually symmetric and affects high frequencies first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "initial loss of high frequencies progressing to severe symmetric hearing loss, typically by 35 years of age."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The condition can be associated with cognitive impairment, autism spectrum disorder, and seizure disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ND is associated with cognitive impairment, neurodevelopmental disorders (eg, autism spectrum disorder [ASD]), peripheral vascular disease (PVD) and seizure disorders"
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Peripheral vascular disease (PVD) was reported in 38% of patients in a study of 56.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "peripheral vascular disease (PVD) and seizure disorders, with one study of 56 patients reporting cognitive impairment in 28%, ASD in 27%, PVD in 38% and seizure disorders in approximately 10% of patients."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Hearing: Regular monitoring by an audiologist is recommended to allow early intervention from the onset of impairment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Referral of patients with ND to audiology after diagnosis is important as regular monitoring allows early intervention from the onset of impairment."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Audiology",
+      "who": "Audiologist",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Eyes: Monitoring is important to ensure the eyes are not causing pain and to manage cosmetic concerns as the child grows.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Monitoring of the eyes should also be conducted to ensure they are not causing pain and, in patients with no light perception, consideration should be given to the fitting of scleral shells both for improved cosmesis and to promote midfacial growth."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmic examination",
+      "who": "Ophthalmologist",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Development: Early referral to a specialist developmental paediatrician is recommended to assess developmental issues as they arise.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As soon as blindness is detected in an infant they should be referred to a specialist developmental paediatrician with the expertise and resources to assess developmental issues as they arise."
+        }
+      ],
+      "organ": "Development",
+      "test": "Developmental assessment",
+      "who": "Developmental paediatrician",
+      "start": "As soon as blindness is detected",
+      "repeat": "As issues arise"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnostic process can be long and is often delayed because the condition is so rare. It usually starts when a white reflex in the pupil, rapid eye movements, or that the baby is not following objects with their eyes is observed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of ND can be a lengthy process. Initially, referral to an ophthalmologist is made on observation of nystagmus (rapid, involuntary eye movements), leukocoria (abnormal white reflection from the retina) or a failure of the infant to fix their gaze and follow movement."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to the rarity of the condition, appropriate referral and diagnosis may be delayed, and misdiagnoses (eg, of glaucoma, congenital cataract or retinoblastoma) can occur."
+        }
+      ]
+    },
+    {
+      "text": "A specialist child eye doctor will do a full eye check. They will use B-mode ultrasound to look at the eye’s structure. After that, genetic testing is done.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients will eventually be referred to a specialist paediatric ophthalmologist, where they will be fully diagnosed by a combination of ophthalmic examination and investigation including B-mode ultrasound and subsequent genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the condition can be mistaken for other eye conditions such as glaucoma, congenital cataract, or retinoblastoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "misdiagnoses (eg, of glaucoma, congenital cataract or retinoblastoma) can occur."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Glaucoma is a condition that can be mistaken for Norrie disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "misdiagnoses (eg, of glaucoma, congenital cataract or retinoblastoma) can occur."
+        }
+      ],
+      "name": "Glaucoma"
+    },
+    {
+      "text": "Congenital cataract is a condition that can be mistaken for Norrie disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "misdiagnoses (eg, of glaucoma, congenital cataract or retinoblastoma) can occur."
+        }
+      ],
+      "name": "Congenital cataract"
+    },
+    {
+      "text": "Retinoblastoma is a condition that can be mistaken for Norrie disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "misdiagnoses (eg, of glaucoma, congenital cataract or retinoblastoma) can occur."
+        }
+      ],
+      "name": "Retinoblastoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hearing aids are a common intervention to help with progressive hearing loss. As the hearing loss gets worse, the hearing aids may need to be upgraded or replaced.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hearing aids are a common intervention for patients with ND and treating audiology professionals should have a good knowledge of the range of hearing aids available (including those not accessible through the patient’s health service or medical insurance) in order to suggest the most appropriate devices."
+        },
+        {
+          "src": "S3",
+          "quote": "As hearing loss is progressive in ND, periodic and proactive hearing aid upgrades and the provision of assistive hearing devices may be required to ensure optimal amplification for patients."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "To manage progressive hearing loss",
+      "watch": "May need periodic upgrades as hearing loss progresses.",
+      "standing": "In use"
+    },
+    {
+      "text": "Some patients use cochlear implants. Patients have reported positive impacts on their quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients with ND use cochlear implants, and have reported positive impacts on their quality of life."
+        }
+      ],
+      "name": "Cochlear implants",
+      "use": "To manage hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A doctor may offer surgery to a child to try to keep the ability to see light. Results vary, and the long-term benefit is unclear. Surgery has risks, such as infection, bleeding, and glaucoma. These can cause eye pain and the need to remove the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the clinician’s discretion, surgical interventions may be offered to paediatric patients with ND in an attempt to preserve light perception; however, published case studies demonstrate variable results and the long-term benefit is unclear."
+        },
+        {
+          "src": "S3",
+          "quote": "These outcomes must be weighed against the risks associated with surgery (infection, bleeding and glaucoma), which may result in eye pain and the need for enucleation."
+        }
+      ],
+      "name": "Surgical intervention for the eyes",
+      "use": "To attempt to preserve light perception",
+      "watch": "Variable results, unclear long-term benefit, and risks of infection, bleeding, glaucoma, and eye pain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Scleral shells are considered for patients with no light perception to improve the appearance of the eye and to promote midfacial growth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "in patients with no light perception, consideration should be given to the fitting of scleral shells both for improved cosmesis and to promote midfacial growth."
+        }
+      ],
+      "name": "Scleral shells",
+      "use": "For improved cosmesis and to promote midfacial growth",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Norrie disease is inherited in an X-linked recessive pattern. The gene is on the X chromosome. The vast majority of patients are male.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "ND is caused by mutations in the ND pseudoglioma ( NDP ) gene, located on the X chromosome, therefore, the vast majority of patients are male."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Prenatal testing, such as amniocentesis or chorionic villus sampling, can be used during a pregnancy to check if the fetus has inherited the genetic change. Preimplantation genetic diagnosis can also be used with in vitro fertilisation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Amniocentesis or chorionic villus sampling with genetic testing can be used to identify pathogenic NDP variants and determine the sex of a fetus, while early signs of ocular pathology can be detected using ultrasound."
+        },
+        {
+          "src": "S3",
+          "quote": "Alternatively, preimplantation genetic diagnosis can be used to screen embryos derived from in vitro fertilisation to reduce the risk that a child inherits a pathogenic copy of NDP."
+        }
+      ],
+      "q": "What genetic testing is available?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with Norrie disease have additional educational needs. They may require support from qualified teachers for the visually impaired and, as hearing loss develops, for the hearing impaired or deaf-blind.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dual sensory loss has a significant impact on ND patients and is associated with communication problems, additional educational needs and feelings of isolation."
+        },
+        {
+          "src": "S3",
+          "quote": "an education team (including qualified teachers for the hearing impaired, visually impaired and the deaf-blind)"
+        }
+      ],
+      "title": "School and education"
+    },
+    {
+      "text": "Losing both sight and hearing can feel lonely and may stop people from doing things they once enjoyed. In a study of clinical histories and genotype data, most cognitively able Norrie disease patients reported short-term depression directly linked to the start of their hearing loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dual sensory loss can be isolating and may discourage patients from participating in activities they previously enjoyed."
+        },
+        {
+          "src": "S3",
+          "quote": "Transient depression, directly related to the onset of hearing loss, was reported by the majority of cognitively able ND patients included in a study of clinical histories and genotype data."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Many adults with Norrie disease are able to live independently. One study found that 75% of patients aged 18 and over had lived or were living independently. However, this can be a concern as hearing loss progresses, and for those with more severe neurological and cognitive features, independence may not be possible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with ND exhibit a high degree of independence, with one study reporting that of 32 patients aged ≥18 years, 75% had lived or were living independently; however, independence remains a concern as hearing loss progresses."
+        },
+        {
+          "src": "S3",
+          "quote": "For patients with ND with more severe neurological and cognitive features, independence may never be possible, placing a long-term psychosocial and care burden on their families."
+        }
+      ],
+      "title": "Independence"
+    },
+    {
+      "text": "If a mother is a known carrier, it is possible to identify the condition in the womb.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Though not routine, it is possible to identify ND in utero if the mother is a suspected or known carrier of the disease."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic change in my child's NDP gene?",
+        "What other health checks will my child need, and how often?",
+        "Who is on the team that will be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "For hearing",
+      "qs": [
+        "How often should my child's hearing be checked?",
+        "What are the signs of early hearing loss that I should look for at home?",
+        "What are the options for hearing aids or other devices, and how will we know when they need to be changed?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What support is available for my child's education and development?",
+        "How can we get support for the emotional impact of the diagnosis on our family?",
+        "What are the options for genetic testing for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is difficult to predict the range of symptoms a patient with Norrie disease will experience.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is difficult to predict the range of symptoms ND patients will experience."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the vestibular system, which is important for balance, is affected by Norrie disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Though reduced vestibular function is commonly associated with sensorineural hearing loss, it is not known whether the vestibular system is affected by ND."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may offer surgery to children with Norrie disease to try to keep their ability to see light. However, published case studies show mixed results, and the long-term benefit is unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the clinician’s discretion, surgical interventions may be offered to paediatric patients with ND in an attempt to preserve light perception; however, published case studies demonstrate variable results and the long-term benefit is unclear."
+        }
+      ]
+    }
+  ]
+}

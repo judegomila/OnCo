@@ -1,0 +1,417 @@
+{
+  "orpha": "60026",
+  "slug": "pulmonary-nodular-lymphoid-hyperplasia",
+  "name": "Pulmonary nodular lymphoid hyperplasia",
+  "synonyms": [
+    "Pulmonary pseudolymphoma"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:60026",
+      "url": "https://www.orpha.net/en/disease/detail/60026",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yell 2019: Pulmonary Nodular Lymphoid Hyperplasia",
+      "url": "https://doi.org/10.5858/arpa.2018-0188-rs",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Moriyama 2023: Pulmonary Nodular Lymphoid Hyperplasia Evaluated with Bronchoalveolar Lavage Fluid Findings: A Case Report and Review of the Literature on Japanese Patients",
+      "url": "https://doi.org/10.2169/internalmedicine.9310-21",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Darder 2021: Pulmonary nodular lymphoid hyperplasia and Sjögren's syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1007/s00296-021-04915-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pulmonary nodular lymphoid hyperplasia is a rare, non-cancerous overgrowth of immune cells in the lung that usually forms a lump. It is not a lymphoma and often causes no symptoms, though some people have a cough or shortness of breath.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pulmonary nodular lymphoid hyperplasia is an uncommon reactive lymphoproliferative disorder that presents as an asymptomatic lung mass."
+      },
+      {
+        "src": "S3",
+        "quote": "Pulmonary nodular lymphoid hyperplasia (PNLH) is a very rare disease characterized by nonclonal lymphoproliferation that usually forms a single nodule but rarely forms multiple pulmonary nodules."
+      },
+      {
+        "src": "S1",
+        "quote": "Cough: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Dyspnea: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pulmonary nodular lymphoid hyperplasia is a rare, reactive condition in which immune cells build up in the lung, usually forming a single nodule. It is not a cancer and does not involve the uncontrolled growth of a single cell line.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pulmonary nodular lymphoid hyperplasia (PNLH) is a very rare disease characterized by nonclonal lymphoproliferation that usually forms a single nodule but rarely forms multiple pulmonary nodules."
+        },
+        {
+          "src": "S2",
+          "quote": "Pulmonary nodular lymphoid hyperplasia is an uncommon reactive lymphoproliferative disorder that presents as an asymptomatic lung mass."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because the condition looks very similar to MALT lymphoma and IgG4-related disease under the microscope. A surgical biopsy is usually needed to confirm the diagnosis, as less invasive tests cannot reliably rule out lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The histopathologic diagnosis of pulmonary nodular lymphoid hyperplasia may be challenging because of its morphologic overlap with other diseases, such as extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue and immunoglobulin G4-related sclerosing disease."
+        },
+        {
+          "src": "S3",
+          "quote": "It is difficult to exclude MALT lymphoma from the diagnosis of PNLH without surgical excision."
+        }
+      ]
+    },
+    {
+      "text": "Most patients are middle-aged or older adults, and about half have no symptoms. When symptoms do occur, a cough is the most common, followed by coughing up blood. The condition is found equally in men and women.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In summary, the median age of the patients was 67 (range: 18-86) years old, and there were 6 men (46.2%) and 7 women. Six patients (46.2%) were asymptomatic, 5 (38.5%) had a cough, and 3 had hemoptysis (23.1%)."
+        },
+        {
+          "src": "S3",
+          "quote": "It has been shown that most patients were middle-aged and older adults, and no sex-based differences were found."
+        }
+      ]
+    },
+    {
+      "text": "The outlook is generally good. For a single nodule, surgical removal is the standard treatment. For multiple nodules, there is no standard treatment, but the condition often stays stable or improves on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In general, the prognosis of PNLH is favorable. It has been shown that, in 50 patients with a median follow-up time of 43 months, all patients were alive, except for 1 who died accidentally after lobectomy, and there were no recurrent cases."
+        },
+        {
+          "src": "S3",
+          "quote": "A standard treatment for PNLH has not been established, other than surgical resection for solitary nodules."
+        },
+        {
+          "src": "S3",
+          "quote": "For multiple diseases, appropriate pharmacotherapy has not been established, but spontaneous improvement or stable disease can be expected."
+        }
+      ]
+    },
+    {
+      "text": "The condition has been linked to Sjögren's syndrome. Doctors should consider this condition when Sjögren's patients have lung nodules.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulmonary nodular lymphoid hyperplasia, also known as pseudolymphoma, is an uncommon reactive lymphoproliferative disorder of unknown etiology that can be found in Sjögren's syndrome patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Although its rarity, we consider that pulmonary nodular lymphoid hyperplasia should be considered in the differential diagnosis of lung nodules or masses among Sjögren's syndrome patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pulmonary nodular lymphoid hyperplasia (PNLH) is a very rare disease"
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In summary, the median age of the patients was 67 (range: 18-86) years old"
+        }
+      ],
+      "value": "Median 67 years"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Six patients (46.2%) were asymptomatic, 5 (38.5%) had a cough, and 3 had hemoptysis (23.1%)."
+        }
+      ],
+      "value": "Cough"
+    },
+    {
+      "text": "Usual outlook",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In general, the prognosis of PNLH is favorable."
+        }
+      ],
+      "value": "Favorable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system reacts in the lung, causing immune cells to build up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pulmonary nodular lymphoid hyperplasia is an uncommon reactive lymphoproliferative disorder"
+        }
+      ]
+    },
+    {
+      "text": "This build-up usually forms a single lump or nodule in the lung, though it can sometimes form several.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by nonclonal lymphoproliferation that usually forms a single nodule but rarely forms multiple pulmonary nodules."
+        }
+      ]
+    },
+    {
+      "text": "The lump may not cause any symptoms, or it may lead to a cough or shortness of breath.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "presents as an asymptomatic lung mass."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start in childhood, adolescence, or adulthood, but most people are diagnosed in middle age or later.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "It has been shown that most patients were middle-aged and older adults"
+        }
+      ],
+      "age": "Childhood to older adulthood",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a lump or nodule in the lung. Scans may also show hazy areas or swollen lymph nodes in the chest.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by nonclonal lymphoproliferation that usually forms a single nodule but rarely forms multiple pulmonary nodules."
+        },
+        {
+          "src": "S1",
+          "quote": "Nodular pattern on pulmonary HRCT: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mediastinal lymphadenopathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Blood tests and scans are not specific enough to make a diagnosis. A surgical biopsy of the lung tissue is usually needed to confirm the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unfortunately, these clinical and radiological examinations are non-specific, and blood tests are also unhelpful for the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Ultimately, all 13 Japanese patients underwent a surgical biopsy for the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Before a biopsy, the condition can be mistaken for lung cancer. In one review, doctors thought 7 out of 13 patients had lung cancer before surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Previously, a preoperative differential diagnosis of lung cancer was considered for 7 out of 13 patients, 15 out of 67 patients, and 7 out of 9 patients from Japan, China, and South Korea, respectively"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MALT lymphoma can be told apart from this condition by checking for specific gene changes and cell markers that are present in lymphoma but not in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, in contrast to MALT lymphoma, none of the following features are present in PNLH: lymphoepithelial lesions, amyloid deposits, B-cell clonality, light-chain restriction, or MALT lymphoma-associated gene translocation."
+        }
+      ],
+      "name": "MALT lymphoma"
+    },
+    {
+      "text": "This is another condition that can look similar. It is usually told apart by the presence of eosinophils and blood vessel inflammation, which are not seen in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The presence of eosinophils and vasculitis is suggestive of an IgG4-related disease rather than PNLH."
+        }
+      ],
+      "name": "IgG4-related disease"
+    },
+    {
+      "text": "Doctors may think it is lung cancer before surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Previously, a preoperative differential diagnosis of lung cancer was considered for 7 out of 13 patients, 15 out of 67 patients, and 7 out of 9 patients from Japan, China, and South Korea, respectively"
+        }
+      ],
+      "name": "Lung cancer"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the lump is the standard treatment for a single nodule. In many cases, this is curative.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A standard treatment for PNLH has not been established, other than surgical resection for solitary nodules."
+        },
+        {
+          "src": "S3",
+          "quote": "The prognosis of PNLH is generally favorable, and a cure is expected using a surgical biopsy for solitary diseases."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "For a single nodule",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For multiple nodules, no standard drug treatment has been established. The condition often stays stable or improves on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For multiple diseases, appropriate pharmacotherapy has not been established, but spontaneous improvement or stable disease can be expected."
+        }
+      ],
+      "name": "Observation",
+      "use": "For multiple nodules",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids may be used to help with symptoms like cough. More evidence is needed to prove they work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The use of corticosteroids might relieve some symptoms, such as cough, but corticosteroids have side effects, so additional evidence for their efficacy is desired."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To relieve symptoms like cough",
+      "watch": "Side effects",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not described as inherited. It is a reactive condition, and its cause is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulmonary nodular lymphoid hyperplasia, also known as pseudolymphoma, is an uncommon reactive lymphoproliferative disorder of unknown etiology"
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How do you know this is not a lymphoma or lung cancer?",
+        "Do I need a surgical biopsy to confirm the diagnosis?",
+        "What are the chances of this being related to an autoimmune condition like Sjögren's syndrome?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is surgery the best option for my type of nodule?",
+        "If I have multiple nodules, what does watchful waiting involve?",
+        "Could corticosteroids help with my symptoms, and what are the risks?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often will I need scans to check on the condition?",
+        "What symptoms should make me contact the team urgently?",
+        "Is there anything I should avoid or do differently in my daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulmonary nodular lymphoid hyperplasia, also known as pseudolymphoma, is an uncommon reactive lymphoproliferative disorder of unknown etiology"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how strongly the condition is linked to Sjögren's syndrome, as the evidence is not strong enough to prove a connection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the evidence available was inadequate to prove the correlation between the features of PLNH and Sjogren's syndrome"
+        }
+      ]
+    },
+    {
+      "text": "There is not enough information about what is found in the fluid washed from the lungs (bronchoalveolar lavage fluid).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, information on bronchoalveolar lavage fluid (BALF) analyses is lacking."
+        }
+      ]
+    }
+  ]
+}

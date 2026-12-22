@@ -1,0 +1,885 @@
+{
+  "orpha": "309025",
+  "slug": "mevalonate-kinase-deficiency",
+  "name": "Mevalonate kinase deficiency",
+  "synonyms": [
+    "MKD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:309025",
+      "url": "https://www.orpha.net/en/disease/detail/309025",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Romano 2022: The 2021 EULAR/American College of Rheumatology points to consider for diagnosis, management and monitoring of the interleukin-1 mediated autoinflammatory diseases: cryopyrin-associated periodic syndromes, tumour necrosis factor receptor-associated periodic syndrome, mevalonate kinase deficiency, and deficiency of the interleukin-1 receptor antagonist",
+      "url": "https://doi.org/10.1136/annrheumdis-2021-221801",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Jeyaratnam 2020: Management of Mevalonate Kinase Deficiency: A Pediatric Perspective",
+      "url": "https://doi.org/10.3389/fimmu.2020.01150",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lengvári 2024: Mevalonate kinase deficiency: an updated clinical overview and revision of the SHARE recommendations",
+      "url": "https://doi.org/10.3389/fimmu.2024.1466844",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Favier 2016: Mevalonate kinase deficiency: current perspectives",
+      "url": "https://doi.org/10.2147/tacg.s93933",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Politiek 2021: Compromised Protein Prenylation as Pathogenic Mechanism in Mevalonate Kinase Deficiency",
+      "url": "https://doi.org/10.3389/fimmu.2021.724991",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zhang 2016: Natural history of mevalonate kinase deficiency: a literature review",
+      "url": "https://doi.org/10.1186/s12969-016-0091-7",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Rodrigues 2020: AA amyloidosis revealing mevalonate kinase deficiency: A report of 20 cases including two new French cases and a comprehensive review of literature",
+      "url": "https://doi.org/10.1016/j.semarthrit.2020.03.005",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Durel 2016: Observational Study of a French and Belgian Multicenter Cohort of 23 Patients Diagnosed in Adulthood With Mevalonate Kinase Deficiency",
+      "url": "https://doi.org/10.1097/md.0000000000003027",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "FDA label: Ilaris",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Mevalonate kinase deficiency (MKD) is a rare inherited condition. It causes repeated fevers and inflammation. It is caused by changes in the MVK gene. These changes affect how the body makes certain chemicals. These chemicals help control the immune system.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Mevalonate kinase deficiency (MKD) is a rare auto-inflammatory disorder (AID) characterized by a spectrum of clinical presentations that often intersect with other conditions and present diagnostic challenges."
+      },
+      {
+        "src": "S5",
+        "quote": "MKD arises from pathogenic variants of the mevalonate kinase gene ( MVK )."
+      },
+      {
+        "src": "S5",
+        "quote": "Pathogenic variants in this gene lead to a deficiency of mevalonate kinase, which is the enzyme responsible for converting mevalonic acid to 5-phosphomevalonate."
+      },
+      {
+        "src": "S3",
+        "quote": "Mevalonate kinase deficiency is an autosomal recessive inborn error of metabolism."
+      },
+      {
+        "src": "S6",
+        "quote": "MKD is characterized by autoinflammatory flares with fever, abdominal pain, mucoid and cutaneous lesions, and arthralgias."
+      },
+      {
+        "src": "S7",
+        "quote": "The inflammatory symptoms of patients with MKD point to a major role for isoprenoids in the regulation of the innate immune system."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mevalonate kinase deficiency is a rare, inherited autoinflammatory disorder caused by changes in the MVK gene. It exists on a spectrum, ranging from a milder form (formerly called hyperimmunoglobulin D syndrome) to a severe form (mevalonic aciduria). The condition is characterized by recurrent episodes of fever and systemic inflammation, which can affect multiple organs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mevalonate kinase deficiency (MKD) is a rare auto-inflammatory disorder (AID) characterized by a spectrum of clinical presentations that often intersect with other conditions and present diagnostic challenges."
+        },
+        {
+          "src": "S5",
+          "quote": "The spectrum of MKD ranges from mild to severe autoinflammatory disease."
+        },
+        {
+          "src": "S6",
+          "quote": "MKD is characterized by autoinflammatory flares with fever, abdominal pain, mucoid and cutaneous lesions, and arthralgias."
+        },
+        {
+          "src": "S3",
+          "quote": "Mevalonate kinase deficiency is an autosomal recessive inborn error of metabolism."
+        },
+        {
+          "src": "S6",
+          "quote": "Once thought to be two disparate entities, mevalonic aciduria (MA) and hyperimmunoglobulinemia D and periodic fever syndrome (HIDS) were discovered within 1 year of each other in the mid-1980s., These two clinically described phenotypes were subsequently linked in 1999 with the discovery of a shared genetic lesion in the MVK gene on chromosome 12q24."
+        },
+        {
+          "src": "S2",
+          "quote": "The interleukin-1 (IL-1) mediated systemic autoinflammatory diseases, including the cryopyrin-associated periodic syndromes (CAPS), tumour necrosis factor receptor-associated periodic syndrome (TRAPS), mevalonate kinase deficiency (MKD) and deficiency of the IL-1 receptor antagonist (DIRA), belong to a group of rare immunodysregulatory diseases that primarily present in early childhood with variable multiorgan involvement."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanism involves a shortage of isoprenoids, which are essential for normal immune function. This shortage leads to an overproduction of interleukin-1β (IL-1β), a protein that drives inflammation. The severity of the disease is largely determined by the level of remaining enzyme activity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the precise pathogenesis of MKD remains unclear, increasing evidence suggests that deficiency in protein prenylation leads to innate immune activation and systemic hyperinflammation."
+        },
+        {
+          "src": "S6",
+          "quote": "These gene defects not only interfere in the mevalonate pathway of cholesterol synthesis but also lead to episodes of hyperinflammation with increased secretion of interleukin 1b (IL-1β)."
+        },
+        {
+          "src": "S6",
+          "quote": "MKD is now viewed as a phenotypic continuum based on the degree of enzyme deficiency, with MA being the most severe phenotype and HIDS on the mild end of the spectrum."
+        },
+        {
+          "src": "S7",
+          "quote": "In particular a temporary shortage of the non-sterol isoprenoid geranylgeranyl pyrophosphate (GGPP) is increasingly linked with inflammation in MKD."
+        },
+        {
+          "src": "S7",
+          "quote": "The inflammatory symptoms of patients with MKD point to a major role for isoprenoids in the regulation of the innate immune system."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed through genetic testing of the MVK gene. While urinary mevalonic acid levels can be helpful, they are not definitive on their own. Enzyme activity assays are considered the gold standard.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prioritize MVK gene testing for its crucial role in establishing a definitive diagnosis of MKD, as it significantly contributes to confirming the condition."
+        },
+        {
+          "src": "S5",
+          "quote": "Urinary mevalonic acid levels are usually the highest during flares. Nevertheless, normal urinary mevalonic acid level alone has a low negative predictive value and does not negate the possibility of MKD and, therefore, is not mandatory before advancing to genetic testing."
+        },
+        {
+          "src": "S5",
+          "quote": "Enzyme activity measurements are the gold standard for diagnosing MKD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing inflammation and preventing long-term complications. Canakinumab is the only treatment with strong evidence and regulatory approval for this condition. Other options include anakinra, glucocorticoids, and non-steroidal anti-inflammatory drugs (NSAIDs), though the evidence for these is weaker.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The interleukin-1 antagonist canakinumab is the only well-studied and effective treatment for MKD patients with 35% of patients reaching complete remission in a large randomized controlled trial."
+        },
+        {
+          "src": "S5",
+          "quote": "The mainstay of treatments is with inhibitors of the interleukin-1 (IL-1) pathway, such as canakinumab (registered) or anakinra (off label), to treat and prevent inflammatory episodes."
+        },
+        {
+          "src": "S5",
+          "quote": "NSAIDs may be used to for symptomatic relief of mild disease flares."
+        },
+        {
+          "src": "S5",
+          "quote": "Short-term glucorticoids can be used to treat disease flares."
+        },
+        {
+          "src": "S3",
+          "quote": "Other therapeutic options include glucocorticoids and the IL-1 antagonist anakinra, although the level of evidence for these treatments is weaker."
+        }
+      ]
+    },
+    {
+      "text": "Long-term monitoring is essential to detect potential complications, such as AA amyloidosis, which can lead to kidney failure. Regular checks of inflammatory markers and kidney function are recommended. Patients should be managed by a multidisciplinary team with expertise in hereditary autoinflammatory disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although amyloidosis is a rare complication in MKD, patients with chronically elevated SAA levels may be at risk for amyloidosis; therefore, regular monitoring of the SAA level can help identify at-risk patients and initiate early interventions."
+        },
+        {
+          "src": "S5",
+          "quote": "Regular serological tests (every 3 months as a minimum) of acute phase markers (WCC, CRP, and SAA) should be used to monitor serological disease activity to detect subclinical inflammation."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients diagnosed with MKD should be managed within a multidisciplinary team framework led by clinicians with expertise in hereditary autoinflammatory disorders."
+        },
+        {
+          "src": "S3",
+          "quote": "In severely affected patients with ongoing inflammation, the disease can lead to AA-amyloidosis and ultimately kidney failure."
+        },
+        {
+          "src": "S5",
+          "quote": "Regular monitoring of urinalysis for microalbuminuria or protein to creatinine ratio is recommended."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mevalonate kinase deficiency is an autosomal recessive inborn error of metabolism."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1,000,000"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "ILARIS is indicated for the treatment of Hyperimmunoglobulin D (Hyper-IgD) Syndrome (HIDS)/Mevalonate Kinase Deficiency (MKD) in adult and pediatric patients."
+        },
+        {
+          "src": "S5",
+          "quote": "It has shown efficacy in HIDS by decreasing both the frequency and intensity of inflammatory episodes and has obtained EMA and FDA approval for MKD."
+        }
+      ],
+      "value": "Canakinumab"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Macrophage activation syndrome is a potentially life-threatening complication of mevalonate kinase deficiency. It involves ongoing abnormal inflammation. It can cause low blood cell counts, fevers, organ dysfunction, and high ferritin levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Macrophage activation syndrome (MAS) is a potentially life-threatening episode of sustained anomalous inflammation, which is manifested by cytopenias, fevers, organ dysfunction, and hyperferritinemia."
+        }
+      ],
+      "sign": "Sustained high fever or signs of organ problems during an attack."
+    }
+  ],
+  "how": [
+    {
+      "text": "Changes in the MVK gene lead to a shortage of the enzyme mevalonate kinase.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pathogenic variants in this gene lead to a deficiency of mevalonate kinase, which is the enzyme responsible for converting mevalonic acid to 5-phosphomevalonate."
+        }
+      ]
+    },
+    {
+      "text": "This shortage disrupts the production of isoprenoids, which are needed for normal immune cell function.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mevalonate kinase is essential for the biosynthesis of nonsterol isoprenoids, which mediate protein prenylation."
+        },
+        {
+          "src": "S7",
+          "quote": "The inflammatory symptoms of patients with MKD point to a major role for isoprenoids in the regulation of the innate immune system."
+        }
+      ]
+    },
+    {
+      "text": "Gene defects in mevalonate kinase deficiency lead to episodes of hyperinflammation with increased secretion of interleukin 1 beta. A temporary shortage of the non-sterol isoprenoid geranylgeranyl pyrophosphate is increasingly linked with inflammation in MKD.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These gene defects not only interfere in the mevalonate pathway of cholesterol synthesis but also lead to episodes of hyperinflammation with increased secretion of interleukin 1b (IL-1β)."
+        },
+        {
+          "src": "S7",
+          "quote": "In particular a temporary shortage of the non-sterol isoprenoid geranylgeranyl pyrophosphate (GGPP) is increasingly linked with inflammation in MKD."
+        }
+      ]
+    },
+    {
+      "text": "Mevalonate kinase deficiency causes episodes of inflammation. These episodes include fever, tummy pain, mucus-like and skin rashes, and joint pain. More research suggests that a problem with adding certain chemical groups to proteins (called prenylation) triggers the body's first line of immune defense. This leads to widespread, excessive inflammation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MKD is characterized by autoinflammatory flares with fever, abdominal pain, mucoid and cutaneous lesions, and arthralgias."
+        },
+        {
+          "src": "S6",
+          "quote": "Although the precise pathogenesis of MKD remains unclear, increasing evidence suggests that deficiency in protein prenylation leads to innate immune activation and systemic hyperinflammation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most people with mevalonate kinase deficiency have their first inflammatory attack before the age of one.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most patients demonstrate their first inflammatory attack prior to 1 year of age."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The frequency of febrile attacks is highest in childhood and gradually decreases after adolescence.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The frequency of recurrent febrile attacks is highest in childhood and gradually decreases after adolescence."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adults, the severity and frequency of attacks often decrease with age, although only about one-third of patients achieve remission.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "More than 65% of patients displayed decrease in severity and frequency of attacks with increasing age, but only 35% achieved remission."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin can develop rashes, which can range from a measles-like appearance to hives.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no true pathognomonic rash, with reports ranging from morbilliform to urticarial, appearing exanthems that are largely nonspecific."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The gastrointestinal tract is frequently affected, with symptoms including abdominal pain, nausea, vomiting, and diarrhea. Abdominal pain can be severe enough to be mistaken for a surgical emergency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Abdominal pain may be the most marked and debilitating feature of systemic inflammation, with severity of presentation prompting surgical evaluation for acute abdomen in some cases."
+        },
+        {
+          "src": "S3",
+          "quote": "This clinically manifests itself as fever and can be accompanied by gastrointestinal symptoms, oral ulcers, cervical lymphadenopathy, and skin rash."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients suffer from episodic high-grade fever, that may be accompanied by oral ulcers, cervical lymphadenopathy, nausea, vomiting, diarrhea, skin rashes or arthritis."
+        }
+      ],
+      "part": "Gastrointestinal",
+      "name": "Gastrointestinal"
+    },
+    {
+      "text": "The lymph nodes, particularly in the neck, often become swollen and painful during an attack.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "After fever, painful cervical adenopathy is the most common finding, along with pharyngitis and mucocutaneous ulcerations, making infectious processes difficult to discriminate early in disease course."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    },
+    {
+      "text": "Joints can experience pain (arthralgia) and, in some cases, erosive arthritis of the large joints.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While arthralgias are commonly seen, erosive arthritis of large joints can also occur."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "In the severe form of mevalonate kinase deficiency, the central nervous system can be affected. This can lead to developmental delay, unsteady movement, and seizures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, the major delineation between HIDS and MA phenotype is increased involvement in the central nervous system in MA, demonstrated by psychomotor retardation, ataxia, seizures, and myopathies."
+        }
+      ],
+      "part": "Central nervous system",
+      "name": "Central nervous system"
+    },
+    {
+      "text": "The kidneys can be affected by AA amyloidosis. This is a rare complication. It can potentially lead to kidney failure or the need for a kidney transplant.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Inflammatory A amyloidosis, a rare complication of MKD, can cause death or necessitate kidney transplantation."
+        },
+        {
+          "src": "S3",
+          "quote": "In severely affected patients with ongoing inflammation, the disease can lead to AA-amyloidosis and ultimately kidney failure."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The eyes can be involved, with symptoms including recurrent conjunctivitis, cataracts, and uveitis. Retinal degeneration has also been reported in severe cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ocular findings are also wide ranging including recurrent conjunctivitis, cataracts, and uveitis."
+        },
+        {
+          "src": "S3",
+          "quote": "Severely affected individuals may present with central nervous system damage or retinal degeneration, the pathogenesis of which is poorly understood."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular blood tests to check inflammatory markers like C-reactive protein (CRP) and serum amyloid A (SAA) are recommended at least every 3 months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Regular serological tests (every 3 months as a minimum) of acute phase markers (WCC, CRP, and SAA) should be used to monitor serological disease activity to detect subclinical inflammation."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Inflammatory markers (CRP, SAA)",
+      "who": "All patients",
+      "start": "Diagnosis",
+      "repeat": "Every 3 months"
+    },
+    {
+      "text": "Regular monitoring of urine for protein is recommended to check for early signs of kidney damage from amyloidosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Regular monitoring of urinalysis for microalbuminuria or protein to creatinine ratio is recommended."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Urinalysis for protein",
+      "who": "All patients",
+      "start": "Diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily based on identifying two pathogenic changes in the MVK gene. Genetic testing is recommended for all suspected cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the context of MKD, the diagnosis is anchored primarily in identifying biallelic mutations of MVK gene mutations."
+        },
+        {
+          "src": "S5",
+          "quote": "Conduct genetic testing for all suspected cases of MKD to confirm/refute the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Measuring mevalonic acid in the urine can be helpful, especially during a fever, but a normal result does not rule out the condition. It is not a substitute for genetic testing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Urinary mevalonic acid levels are usually the highest during flares. Nevertheless, normal urinary mevalonic acid level alone has a low negative predictive value and does not negate the possibility of MKD and, therefore, is not mandatory before advancing to genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Enzyme activity assays are considered the gold standard for diagnosis but are only available in a limited number of specialized laboratories. They are particularly useful for patients with severe symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Enzyme activity measurements are the gold standard for diagnosing MKD."
+        },
+        {
+          "src": "S5",
+          "quote": "It is recommended that enzyme activity assays be reserved for cases involving patients with particularly severe phenotypes, where the results may significantly influence the clinical decision, particularly in evaluating the need for bone marrow transplantation."
+        },
+        {
+          "src": "S5",
+          "quote": "This assay is conducted only in a limited number of specialised laboratories, thus limiting its availability as a routine diagnostic test."
+        }
+      ]
+    },
+    {
+      "text": "Testing for immunoglobulin D (IgD) levels is not recommended for diagnosis, as it has negligible diagnostic value and does not consistently correlate with disease activity, enzyme functionality, or genotype.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "IgD-level testing is not recommended due to its negligible diagnostic value."
+        },
+        {
+          "src": "S5",
+          "quote": "IgD levels do not consistently correlate with disease activity, enzyme functionality, or genotype in MKD (–)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Common infections can trigger or worsen the symptoms of mevalonate kinase deficiency. These symptoms include fever, painful swollen neck glands, and mouth sores. This can make early diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "After fever, painful cervical adenopathy is the most common finding, along with pharyngitis and mucocutaneous ulcerations, making infectious processes difficult to discriminate early in disease course."
+        },
+        {
+          "src": "S5",
+          "quote": "Environmental factors, such as infections, vaccinations or stress, can also influence the onset and severity of symptoms of MKD."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "In some cases, mevalonate kinase deficiency can present with symptoms similar to inflammatory bowel disease. This is particularly true in children with very early-onset disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In patients with very early-onset severe inflammatory bowel disease (IBD), particularly those with a history of recurrent or chronic fever, peritoneal adhesions, and atypical pathology of IBD, MKD should be a differential consideration."
+        },
+        {
+          "src": "S6",
+          "quote": "In line with this notion, two further cases reported in 2013 document severe neonatal onset colitis, responsive to anakinra, as the presenting feature of MVK mutations"
+        }
+      ],
+      "name": "Inflammatory bowel disease (IBD)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Canakinumab, sold as Ilaris, blocks a protein called interleukin-1 beta. It is the only treatment for MKD that has strong evidence and official approval. In a large trial, 35% of patients had complete remission after 16 weeks. It is given as an injection every 4 to 8 weeks.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "ILARIS is indicated for the treatment of Hyperimmunoglobulin D (Hyper-IgD) Syndrome (HIDS)/Mevalonate Kinase Deficiency (MKD) in adult and pediatric patients."
+        },
+        {
+          "src": "S21",
+          "quote": "ILARIS has been associated with an increased risk of serious infections."
+        },
+        {
+          "src": "S21",
+          "quote": "Avoid administration of live vaccines concurrently with ILARIS."
+        },
+        {
+          "src": "S3",
+          "quote": "This study showed that treatment with canakinumab, 150 mg (or 2 mg/kg in children <40 kg) every 4 weeks, leads to complete remission in 35% of patients after 16 weeks, compared to 6% in patients receiving placebo."
+        },
+        {
+          "src": "S7",
+          "quote": "A major advantage of canakinumab is that, due to its long half-life, it only needs to be injected approximately every 4 to 8 weeks."
+        },
+        {
+          "src": "S5",
+          "quote": "It has shown efficacy in HIDS by decreasing both the frequency and intensity of inflammatory episodes and has obtained EMA and FDA approval for MKD."
+        },
+        {
+          "src": "S3",
+          "quote": "The interleukin-1 antagonist canakinumab is the only well-studied and effective treatment for MKD patients with 35% of patients reaching complete remission in a large randomized controlled trial."
+        },
+        {
+          "src": "S5",
+          "quote": "Canakinumab (CAN), a neutralizing monoclonal antibody against interleukin-1β, offers the advantage of less frequent dosing because of its longer half-life, which can improve patient compliance and overall quality of life."
+        }
+      ],
+      "name": "Canakinumab (Ilaris)",
+      "use": "To treat and prevent inflammatory episodes",
+      "watch": "Increased risk of serious infections. Live vaccines should be avoided.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) and paracetamol can be used to relieve symptoms during an attack, especially in milder cases. They do not lead to remission.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment with paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs) can relieve symptoms during inflammatory attacks, but does not lead to remission."
+        },
+        {
+          "src": "S3",
+          "quote": "Mildly affected patients might benefit from cheaper, less invasive treatments such as paracetamol and NSAIDs."
+        },
+        {
+          "src": "S5",
+          "quote": "NSAIDs may be used to for symptomatic relief of mild disease flares."
+        }
+      ],
+      "name": "NSAIDs and paracetamol",
+      "use": "For symptomatic relief during attacks",
+      "watch": "Do not lead to remission.",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids (steroids) can be used for short-term treatment of disease flares, especially when given in high doses at the start of an attack. Prolonged use has possible side effects and requires vigilant monitoring.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Short-term glucorticoids can be used to treat disease flares."
+        },
+        {
+          "src": "S5",
+          "quote": "This strategy is supported by the three guidelines, including the German guidelines that highlight the possible side effects of prolonged use of corticosteroids and the need for vigilant monitoring."
+        },
+        {
+          "src": "S3",
+          "quote": "Glucocorticoids also reduce symptoms in MKD patients, especially when given in high dose at the start of an attack."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "For short-term treatment of disease flares",
+      "watch": "Side effects of prolonged use.",
+      "standing": "In use"
+    },
+    {
+      "text": "Etanercept blocks a protein called TNF. It can be used as a second-line treatment for people who do not respond to IL-1 inhibitors. The evidence for how well it works is mixed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Consider TNF or IL-6 blockade as potential second-line biologic agents for patients who do not respond adequately to interleukin-1 inhibitors."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the superior evidence for IL-1 blockade, etanercept is nowadays not a first-choice option, but mostly used to treat patients who have no access to or no response on IL-1 blockade (level of evidence 3)."
+        },
+        {
+          "src": "S3",
+          "quote": "Etanercept has been described in a retrospective case series in 27 patients, with 16 patients reporting some benefit and 11 patients not responding."
+        },
+        {
+          "src": "S7",
+          "quote": "Anti-TNF treatment is given in the form of etanercept, a recombinant human TNF receptor p75-Fc fusion protein."
+        }
+      ],
+      "name": "Etanercept",
+      "use": "As a second-line treatment for patients who do not respond to IL-1 inhibitors",
+      "watch": "Mixed evidence of effectiveness.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab blocks the receptor for IL-6. It has been used successfully in a few people who did not respond to other treatments. The evidence is limited to case reports.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tocilizumab, an IL-6 receptor antagonist, has potential as a therapeutic option for MKD. However, evidence is limited to case reports."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment with tocilizumab has been described in a case of a 13-year old girl after failing to anakinra and etanercept. On this treatment her disease went in remission, although infections had been an initial concern (level of evidence 4)."
+        },
+        {
+          "src": "S3",
+          "quote": "Another case report has mentioned a 32-year old woman failing treatment with simvastatin, NSAIDs and anakinra leading to hospitalization 11 times in 1 year. Treatment with tocilizumab was started along with methylprednisolone, since treatment with tocilizumab was experimental. This treatment was followed by remission, which enabled tapering of methylprednisolone."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "For patients who do not respond to other treatments",
+      "watch": "Evidence is limited to case reports.",
+      "standing": "In use"
+    },
+    {
+      "text": "Statins are not recommended for MKD. They can worsen a shortage of isoprenoids, which may trigger or worsen inflammatory attacks.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Statins or bisphosphonates for MKD treatment are not recommended."
+        },
+        {
+          "src": "S5",
+          "quote": "The SHARE guideline does not recommend the use of statins in the treatment of MKD, likely due to the potential complications arising from further isoprenoid depletion."
+        },
+        {
+          "src": "S5",
+          "quote": "Interestingly, in a single patient exhibiting the MA phenotype, administration of a statin appeared to trigger a severe attack."
+        },
+        {
+          "src": "S6",
+          "quote": "Statins were also utilized, with some reports of severe flares in patients with MA phenotype, and that treatment modality has largely been abandoned."
+        }
+      ],
+      "name": "Statins",
+      "use": "Not recommended for MKD treatment",
+      "watch": "Can worsen the shortage of isoprenoids and trigger attacks.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Anakinra is an interleukin-1 receptor antagonist that can be used for this condition, though it is off-label for it. In studies of people with mevalonate kinase deficiency, it shortened fever attacks and reduced symptoms, but did not reduce how often attacks happened, and it needs daily injections that can be painful.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anakinra, an interleukin-1 receptor antagonist, is approved for CAPS, FMF, and DIRA; however, for MKD, it is still off-label."
+        },
+        {
+          "src": "S3",
+          "quote": "This study showed that treatment was accompanied by shortening of fever attacks, lower CRP levels and reduction of symptoms, but did not lead to reduced frequency of fever episodes."
+        },
+        {
+          "src": "S3",
+          "quote": "A disadvantage reported by patients using continuous treatment is the need of daily painful injections."
+        }
+      ],
+      "name": "Anakinra",
+      "use": "To treat inflammatory episodes in mevalonate kinase deficiency",
+      "watch": "Daily painful injections",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MKD is inherited in an autosomal recessive way. This means a person must inherit two changed copies of the MVK gene, one from each parent, to have the condition. Parents are carriers, meaning they have one changed copy but do not have the disease themselves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mevalonate kinase deficiency is an autosomal recessive inborn error of metabolism."
+        },
+        {
+          "src": "S7",
+          "quote": "It is important to realize that parents or siblings of MKD patients, who are carriers of only one pathogenic variant in the MVK gene, are completely free of symptoms while showing MK enzyme activities ranging from 20-45%."
+        }
+      ],
+      "q": "How is MKD inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The unpredictable nature of MKD can significantly affect a person's life, including causing educational delays, increasing unemployment, and negatively impacting quality of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, the unpredictable course of MKD severely affects the lives of patients and family, such as causing educational delay, increasing unemployment and negatively affecting multiple aspects of quality of life."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "People with MKD should try to keep up with their routine jabs. The danger of a bad reaction to the disease is less than the risk of getting a serious illness that a vaccine can stop. It is vital to speak to a specialist before having any shots. This is especially true for live vaccines if you are taking biologic medicines.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with MKD should adhere to their vaccination schedule where possible, as the potential risk of a disease flare is outweighed by the serious consequences of vaccine-preventable infections."
+        },
+        {
+          "src": "S5",
+          "quote": "The vaccination strategy is dictated primarily by the immunomodulatory treatments used, rather than by the disease itself. It is recommended to consult international and national guidelines, specifically in relation to the receipt of live vaccines while on biologic treatment."
+        },
+        {
+          "src": "S5",
+          "quote": "Before receiving vaccines, patients with MKD should consult with their healthcare provider, ideally a specialist familiar with autoinflammatory diseases, to discuss the benefits and risks associated with vaccination in the context of their condition."
+        }
+      ],
+      "title": "Vaccinations"
+    },
+    {
+      "text": "Environmental factors such as infections, vaccinations, or stress can trigger or worsen symptoms of MKD. Managing these triggers is an important part of living with the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Environmental factors, such as infections, vaccinations or stress, can also influence the onset and severity of symptoms of MKD."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients and caregivers should be well informed about the role of targeted therapies, the importance of lifestyle adjustments to manage disease triggers, and the necessity of regular medical follow-up to monitor disease progression and response to treatment."
+        }
+      ],
+      "title": "Triggers"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is canakinumab the only evidence-based treatment?",
+      "a": {
+        "text": "Yes, canakinumab is the only treatment with strong evidence for mevalonate kinase deficiency.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The only truly evidence-based therapy in mevalonate kinase deficiency is IL-1 blockade with canakinumab (evidence level 1b)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Canakinumab is the main treatment. Other interleukin-1 inhibitors, such as anakinra, are also effective. They are recommended as alternatives.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The mainstay of treatments is with inhibitors of the interleukin-1 (IL-1) pathway, such as canakinumab (registered) or anakinra (off label), to treat and prevent inflammatory episodes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic change in my child's MVK gene, and what does it mean for their severity?",
+        "What are the signs of a flare, and how can we tell the difference between a flare and a common infection?",
+        "What is the plan for monitoring my child's health and preventing long-term complications?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the treatment, and how will we monitor for them?",
+        "How will we know if the treatment is working, and what are the targets we are aiming for?",
+        "What should we do if a flare starts, and when should we seek urgent medical help?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How might MKD affect my child's growth, development, and education?",
+        "What are the implications for my child's future, including work and family planning?",
+        "Are there any clinical trials or support groups that we could join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand how the body’s chemical fault leads to the inflammatory symptoms of MKD.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As MKD remains mysterious in both its precise pathogenesis and full breadth of phenotypic spectrum, we seek to review the most current perspectives in this fascinating disease."
+        }
+      ]
+    },
+    {
+      "text": "The true prevalence of MKD is unknown, and the actual numbers of people affected are likely under-reported due to misdiagnosis or under-reporting.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The true prevalence of MKD is unknown, while registries reported around 300 cases worldwide by 2013, the actual numbers are likely under-represented due to possible misdiagnosis or under-reporting, given the overlap of MKD symptoms with other inflammatory disorders."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreement on the most effective canakinumab dosage regimen for people with MKD. Some people need higher doses or more frequent doses to achieve a complete response.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there is no consensus on the most effective canakinumab dosage regimen for patients with MKD."
+        },
+        {
+          "src": "S5",
+          "quote": "Certain patients appear to require higher doses or more frequent dose intervals to achieve and maintain a complete response."
+        }
+      ]
+    }
+  ]
+}

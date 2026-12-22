@@ -1,0 +1,402 @@
+{
+  "orpha": "588",
+  "slug": "muscle-eye-brain-disease",
+  "name": "Muscle-eye-brain disease",
+  "synonyms": [
+    "MEB syndrome",
+    "Muscle-eye-brain syndrome",
+    "Santavuori congenital muscular dystrophy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:588",
+      "url": "https://www.orpha.net/en/disease/detail/588",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gholap 2023: Surgical Management of Iris Bombe in Muscle-Eye-Brain Disease",
+      "url": "https://doi.org/10.3928/01913913-20230518-01",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Al 2018: B3GALNT2-Related Dystroglycanopathy: Expansion of the Phenotype with Novel Mutation Associated with Muscle-Eye-Brain Disease, Walker-Warburg Syndrome, Epileptic Encephalopathy-West Syndrome, and Sensorineural Hearing Loss",
+      "url": "https://doi.org/10.1055/s-0038-1651519",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Kalampokini 2026: Epilepsy characteristics in patients with muscle-eye-brain disease: A systematic review of electroclinical features",
+      "url": "https://doi.org/10.1002/epd2.70217",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Christou 2026: Clinical Spectrum and Genetics of Ocular Manifestations in Muscle Eye Brain Disease: A Literature Review",
+      "url": "https://doi.org/10.1080/08820538.2026.2695816",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Muscle-eye-brain disease is a rare genetic condition that affects the muscles, eyes, and brain from birth. It causes muscle weakness, eye problems, and developmental delays.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Muscle eye brain (MEB) disease is a rare genetic disorder characterized by congenital muscular dystrophy, structural brain malformations and ocular abnormalities."
+      },
+      {
+        "src": "S4",
+        "quote": "The clinical spectrum of patients with MEB is broad, including hypotonia at birth, ocular symptoms, delay of motor milestones, and intellectual disability."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Muscle-eye-brain disease is a type of congenital muscular dystrophy. It is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of a changed gene to be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Muscle-Eye-Brain disease (MEB) is a dystroglycanopathy that belongs to the congenital muscular dystrophies."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects three main areas: muscles, eyes, and the brain. Muscle problems include weakness and low tone. Eye problems can include glaucoma, cataracts, and vision loss. Brain issues can include structural malformations and seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muscle eye brain (MEB) disease is a rare genetic disorder characterized by congenital muscular dystrophy, structural brain malformations and ocular abnormalities."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hydrocephalus: Very frequent (99-80%). Strabismus: Very frequent (99-80%). Glaucoma: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Cataract: Frequent (79-30%). Myopia: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%). Seizure: Frequent (79-30%). Hypotonia: Frequent (79-30%). Hypertonia: Frequent (79-30%). Gait disturbance: Very frequent (99-80%). Holoprosencephaly: Occasional (29-5%). Abnormality of the voice: Frequent (79-30%). Abnormality of speech or vocalization: Very frequent (99-80%). EEG abnormality: Very frequent (99-80%). Meningocele: Occasional (29-5%). Myopathy: Very frequent (99-80%). Elevated circulating creatine kinase concentration: Very frequent (99-80%). EMG abnormality: Very frequent (99-80%). Hemiplegia/hemiparesis: Occasional (29-5%). Aplasia/Hypoplasia of the cerebellum: Occasional (29-5%). Abnormality of movement: Frequent (79-30%). Cognitive impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Several genes can cause this condition, including POMGNT1, POMT1, POMT2, FKTN, FKRP, LARGE1, CRPPA, B3GALNT2, and GMPPB. The specific gene involved can influence how severe the condition is and which symptoms appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: POMGNT1, POMT1, POMT2, FKTN, FKRP, LARGE1, CRPPA, B3GALNT2, GMPPB."
+        },
+        {
+          "src": "S3",
+          "quote": "Only a few cases have been reported with B3GALNT2 -related dystroglycanopathy with variable severity ranging from mild CMD to severe muscle-eye-brain disease."
+        }
+      ]
+    },
+    {
+      "text": "Epilepsy is a common feature, often starting in the first six months of life. Absence seizures are the most common type. About one in four people with this condition have epilepsy that does not respond well to medication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epilepsy is a common feature, with onset usually in the first 6 months of life. Absences are the most common seizure type (58.8% of patients), followed by generalized tonic-clonic (33.8%) and focal seizures (21.3%). Patients present with drug-resistant epilepsy in approximately one fourth of cases (21.3%)."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are a hallmark of this condition. The most common findings include glaucoma, high myopia (nearsightedness), cataracts, and optic nerve problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The spectrum mainly includes ocular motility disorders, high myopia, glaucoma, cataract, optic nerve hypoplasia and retinal dysplastic and degenerative changes, while retinal detachment and microphthalmia are less commonly reported."
+        }
+      ]
+    },
+    {
+      "text": "A high level of creatine kinase in the blood is a common finding that can help point to a muscle problem. Eye tests, such as ultrasound biomicroscopy, are part of the diagnostic process.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "This highlights the importance of incorporating ultrasound biomicroscopy into the diagnostic algorithm of muscle-eye-brain disease and other types of congenital syndromic glaucoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Muscle-eye-brain disease is a rare genetic condition affecting muscles, eyes, and brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muscle eye brain (MEB) disease is a rare genetic disorder characterized by congenital muscular dystrophy, structural brain malformations and ocular abnormalities."
+        }
+      ],
+      "value": "Rare genetic condition"
+    },
+    {
+      "text": "It is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Epilepsy is common, often starting in the first six months of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epilepsy is a common feature, with onset usually in the first 6 months of life."
+        }
+      ],
+      "value": "Common feature"
+    },
+    {
+      "text": "Eye problems are very frequent, including glaucoma and vision loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very frequent (99-80%). Visual impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the B3GALNT2 gene affects how a protein called alpha-dystroglycan is modified.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in B3GALNT2 , encoding a glycosyltransferase enzyme involved in α-dystroglycan glycosylation, have been recently associated with dystroglycanopathy, a well-recognized subtype of congenital muscular dystrophy (CMD)."
+        }
+      ]
+    },
+    {
+      "text": "This condition is characterized by muscle disease, structural brain malformations, and eye abnormalities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muscle eye brain (MEB) disease is a rare genetic disorder characterized by congenital muscular dystrophy, structural brain malformations and ocular abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Low muscle tone appears, often from birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical spectrum of patients with MEB is broad, including hypotonia at birth, ocular symptoms, delay of motor milestones, and intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems develop, which can include glaucoma, cataracts, and retinal changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The spectrum mainly includes ocular motility disorders, high myopia, glaucoma, cataract, optic nerve hypoplasia and retinal dysplastic and degenerative changes, while retinal detachment and microphthalmia are less commonly reported."
+        }
+      ]
+    },
+    {
+      "text": "Brain problems can include structural malformations, seizures, and developmental delays.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Central nervous system manifestations include congenital brain abnormalities, neurodevelopmental delay, and epilepsy, making it a rare but important cause of developmental and epileptic encephalopathy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth: Low muscle tone and eye problems are present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical spectrum of patients with MEB is broad, including hypotonia at birth, ocular symptoms, delay of motor milestones, and intellectual disability."
+        }
+      ],
+      "age": "At birth",
+      "title": "Neonatal"
+    },
+    {
+      "text": "First six months: Seizures often start in this period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epilepsy is a common feature, with onset usually in the first 6 months of life."
+        }
+      ],
+      "age": "First 6 months",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness and low tone are common, and a blood test often shows high creatine kinase.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle"
+    },
+    {
+      "text": "Problems can include glaucoma, cataracts, nearsightedness, and vision loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Cataract: Frequent (79-30%). Myopia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye"
+    },
+    {
+      "text": "Seizures and cognitive impairment are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A blood test showing high creatine kinase can be a clue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Eye tests, including ultrasound biomicroscopy, can help find specific eye problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This highlights the importance of incorporating ultrasound biomicroscopy into the diagnostic algorithm of muscle-eye-brain disease and other types of congenital syndromic glaucoma."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans can show findings that are compatible with a diagnosis of this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical and radiologic findings are compatible with a diagnosis of severe muscle-eye-brain disease and more specifically Walker-Warburg syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in one of the known genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: POMGNT1, POMT1, POMT2, FKTN, FKRP, LARGE1, CRPPA, B3GALNT2, GMPPB."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In one case, the symptoms and scan results match a diagnosis of severe muscle-eye-brain disease. More specifically, they point to Walker-Warburg syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical and radiologic findings are compatible with a diagnosis of severe muscle-eye-brain disease and more specifically Walker-Warburg syndrome."
+        }
+      ],
+      "name": "Walker-Warburg syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery can be used to treat certain eye problems, such as iris bombe, which can cause glaucoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "She responded favorably to surgical management. Iris bombe can be a cause of glaucoma in muscle-eye-brain disease."
+        }
+      ],
+      "name": "Surgical management of iris bombe",
+      "use": "To treat glaucoma caused by iris bombe",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive pattern. This means both parents must carry a copy of a changed gene for a child to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Which genes were tested, and what were the results?",
+        "How will we monitor for new symptoms?"
+      ]
+    },
+    {
+      "when": "About eye care",
+      "qs": [
+        "How often should eye checks happen?",
+        "What are the signs of a serious eye problem?",
+        "What treatments are available for eye issues?"
+      ]
+    },
+    {
+      "when": "About seizures",
+      "qs": [
+        "What are the first signs of a seizure in my child?",
+        "How will we manage seizures if they start?",
+        "What should we do if a seizure lasts a long time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with this condition worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

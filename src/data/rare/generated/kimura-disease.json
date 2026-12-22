@@ -1,0 +1,501 @@
+{
+  "orpha": "482",
+  "slug": "kimura-disease",
+  "name": "Kimura disease",
+  "synonyms": [
+    "Eosinophilic lymphogranuloma"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:482",
+      "url": "https://www.orpha.net/en/disease/detail/482",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Fouda 2011: Kimura disease: a case report and review of the literature with a new management protocol",
+      "url": "https://doi.org/10.4061/2010/673908",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kapoor 2012: Kimura disease: diagnostic challenges and clinical management",
+      "url": "https://doi.org/10.1016/j.amjoto.2011.05.005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Heo 2024: Successful Management of Refractory Kimura Disease with CVP Chemotherapy: A Case Report",
+      "url": "https://doi.org/10.12659/ajcr.942753",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ye 2016: Comparison of Local Recurrence Rate of Three Treatment Modalities for Kimura Disease",
+      "url": "https://doi.org/10.1097/scs.0000000000002337",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yang 2022: Successful treatment of dupilumab in Kimura disease independent of IgE: A case report with literature review",
+      "url": "https://doi.org/10.3389/fimmu.2022.1084879",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kim 2022: Current concepts of Kimura disease: pathophysiology and evolution of treatment",
+      "url": "https://doi.org/10.7181/acfs.2022.01053",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Han 2023: Kimura Disease of the Periorbita and Earlobe in a 15-Year-Old Male: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1097/iop.0000000000002221",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Kimura disease is a rare inflammatory condition that causes painless lumps, usually in the head and neck. It is not cancer, but it can come back after treatment.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kimura disease is a rare inflammatory lesion of the head and neck region, usually seen in young Asian men."
+      },
+      {
+        "src": "S3",
+        "quote": "The natural history of the disease, however, appears to be indolent, without any malignant transformation reported, although recurrence can be frequent."
+      },
+      {
+        "src": "S2",
+        "quote": "It classically presents as a nontender subcutaneous swelling in head and neck region, predominantly in preauricular and submandibular area."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kimura disease is a rare, chronic inflammatory disorder of unknown cause. It typically presents as painless subcutaneous masses in the head and neck, often involving the salivary glands and lymph nodes. It is most common in young Asian men, though it can occur in other groups.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kimura disease (KD) is a chronic inflammatory disorder with angiolymphatic proliferation, usually affecting young men of Asian race but is rare in other races. The etiology of KD is still unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients usually present with a painless mass involving a major salivary gland with lymphadenopathy."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by high levels of eosinophils in the blood and tissues, and elevated immunoglobulin E (IgE). Histology shows lymphoid follicle growth and blood vessel changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%). Follicular hyperplasia: Very frequent (99-80%). Increased circulating IgE concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathologically, this tumor is composed of vascular proliferation and lymphoid infiltrate rich in eosinophils."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems, such as nephrotic syndrome, can occur in up to 60% of people with the disease. Diagnosis can be difficult and misleading.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In addition, nephrotic syndrome occurs in up to 60% of the KD patients."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of KD can be difficult and misleading, and patients with this disease are often evaluated using avoidable procedures by just not being aware of KD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is not standardised. A combination of surgery and radiotherapy may offer the best control of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical resection combined with postoperative RA is superior to either surgery or RA alone in treating Kimura disease."
+        },
+        {
+          "src": "S9",
+          "quote": "No single modality has been adopted as an optimal treatment for KD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "men are affected more commonly than women, with a 3 : 1 ratio."
+        }
+      ],
+      "value": "Men"
+    },
+    {
+      "text": "Blood test findings",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        }
+      ],
+      "value": "High eosinophils"
+    },
+    {
+      "text": "Risk of cancer",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "without any malignant transformation reported"
+        }
+      ],
+      "value": "Benign"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to be an abnormal immune response, possibly to an allergen or infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology of KD is still unknown but may be due to impairment or interference with immune regulation, atopic reaction to a persistent antigenic stimulus by arthropod bites, virus, and neoplasm."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an overgrowth of lymphoid tissue and blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is manifested by hyperplasia of lymphoid follicles and vascular endothelium."
+        }
+      ]
+    },
+    {
+      "text": "Eosinophils, a type of white blood cell, build up in the affected areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Peripheral eosinophilia and the presence of eosinophils in the inflammatory infiltrate suggest that KD might be a kind of hypersensitivity reaction."
+        }
+      ]
+    },
+    {
+      "text": "This causes painless lumps to form, often near the ears or under the jaw.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It classically presents as a nontender subcutaneous swelling in head and neck region, predominantly in preauricular and submandibular area."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It usually starts in young adulthood, most often between the ages of 20 and 40.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "KD is usually seen in young adults, with most patients being aged between 20 and 40 years of age"
+        }
+      ],
+      "age": "20-40 years",
+      "title": "Young adulthood"
+    },
+    {
+      "text": "Cases have been reported in teenagers, though this is less common than in young adults.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A 15-year-old Samoan male presented with a left upper eyelid mass"
+        },
+        {
+          "src": "S2",
+          "quote": "KD is usually seen in young adults, with most patients being aged between 20 and 40 years of age"
+        }
+      ],
+      "age": "15 years",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Painless lumps are most common here, especially around the ears and under the jaw.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It classically presents as a nontender subcutaneous swelling in head and neck region, predominantly in preauricular and submandibular area."
+        }
+      ],
+      "part": "Head and neck",
+      "name": "Head and neck"
+    },
+    {
+      "text": "It can affect the eyelids and the lacrimal gland (the tear gland), sometimes causing the eye to push forward (proptosis).",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A 15-year-old Samoan male presented with a left upper eyelid mass and later the contralateral earlobe and ipsilateral periorbita."
+        },
+        {
+          "src": "S14",
+          "quote": "Over half of periorbital KD patients had lacrimal gland involvement (51.3%; 19/37)."
+        },
+        {
+          "src": "S14",
+          "quote": "most had proptosis 71.4% (10/14)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "It can cause kidney problems, such as protein leaking into the urine (nephrotic syndrome).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coexisting renal disease is common, with an incidence ranging from 10% to 60%, while 10% to 12% of patients may suffer from nephrotic syndrome characterized by clinically relevant proteinuria in 12% to 16% of cases."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Swollen lymph nodes are a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made by taking a sample of the lump (biopsy) to look at under a microscope.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Since there is no definite single specific diagnostic tool for KD, biopsy or excision of the involved mass or lymph node is frequently required for a pathological diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests often show high eosinophils and high IgE.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased circulating IgE concentration: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for cancer (lymphoma) or other inflammatory conditions.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis includes angiolymphoid hyperplasia with eosinophilia (ALHE), angioimmunoblastic T-cell lymphoma, Hodgkin lymphoma, Langerhans cell histiocytosis, Castleman disease, florid follicular hyperplasia, dermatopathic lymphadenopathy, allergic granulomatosis of Churg and Strauss, drug reaction, tumor node metastases, and parasitic lymphadenitis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "ALHE is a different condition that can look similar. It often affects middle-aged Western women and usually does not cause high IgE or swollen lymph nodes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis includes angiolymphoid hyperplasia with eosinophilia (ALHE), angioimmunoblastic T-cell lymphoma, Hodgkin lymphoma, Langerhans cell histiocytosis, Castleman disease, florid follicular hyperplasia, dermatopathic lymphadenopathy, allergic granulomatosis of Churg and Strauss, drug reaction, tumor node metastases, and parasitic lymphadenitis."
+        },
+        {
+          "src": "S9",
+          "quote": "ALHE often affects middle-aged Western women presenting with a well-circumscribed subcutaneous mass in the head and neck region, normally without regional lymphadenopathy, serum eosinophilia, or elevated IgE levels."
+        }
+      ],
+      "name": "Angiolymphoid hyperplasia with eosinophilia (ALHE)"
+    },
+    {
+      "text": "This is a type of cancer that can look like Kimura disease on scans.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "On positron emission tomography-computed tomography, KD may resemble neoplastic disorders, such as lymphoma or metastatic lymphadenopathy."
+        }
+      ],
+      "name": "Lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the lump is often the first treatment, but the disease can come back.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "surgical excision of nodules is the first-line treatment, with recurrence rate up to 25%"
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove the lump",
+      "watch": "High recurrence rate",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids can shrink the lumps and help with kidney problems, but the disease may come back when they are stopped.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Steroids are used to control local lesions, lymphadenopathy, and nephrotic syndrome."
+        },
+        {
+          "src": "S9",
+          "quote": "Nakahara et al. reported that local recurrence was frequently observed during steroid dose tapering or drug withdrawal"
+        },
+        {
+          "src": "S9",
+          "quote": "long-term steroid use may cause digestive ulcers, osteoporosis, and acquired diabetes mellitus"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce inflammation and treat kidney problems",
+      "watch": "Recurrence when stopped; long-term side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Radiotherapy can be used, especially after surgery, to help stop the disease coming back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical resection combined with postoperative RA is superior to either surgery or RA alone in treating Kimura disease."
+        }
+      ],
+      "name": "Radiotherapy",
+      "use": "To control the disease after surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressants like cyclosporine can be used if the disease comes back.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "cyclosporine A is effective for recurrent KD patients."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "For recurrent disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how Kimura disease is passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease is chronic, meaning it lasts a long time. People may have periods where the disease is active and periods where it is quiet.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Kimura disease is a chronic condition that typically has a slow, fluctuating progression, with periods of activity and remission."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best treatment?",
+      "a": {
+        "text": "Some sources say surgery alone is the main treatment.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Surgery enables the greatest diagnostic accuracy and has been the mainstay of treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say a combination of surgery and radiotherapy is better for stopping it coming back.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Surgical resection combined with postoperative RA is superior to either surgery or RA alone in treating Kimura disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance of this coming back after treatment?",
+        "Do I need to have my kidneys checked regularly?",
+        "What are the signs that the disease is becoming active again?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the treatment I am being given?",
+        "How will we know if the treatment is working?",
+        "What should I do if I have a flare-up?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need to have check-ups?",
+        "Is there anything I can do to lower the risk of the disease coming back?",
+        "Who should I contact if I have new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Kimura disease is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology of KD is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat it is still being debated.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No single modality has been adopted as an optimal treatment for KD."
+        }
+      ]
+    }
+  ]
+}

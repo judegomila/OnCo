@@ -1,0 +1,372 @@
+{
+  "orpha": "83482",
+  "slug": "mycoplasma-encephalitis",
+  "name": "Mycoplasma encephalitis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83482",
+      "url": "https://www.orpha.net/en/disease/detail/83482",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhao 2026: Effects of Plan-Do-Check-Act Cycle Nursing Combined with Noise Management on Sleep and Clinical Outcomes in Children with Mycoplasma pneumoniae Pneumonia Complicated by Encephalitis",
+      "url": "https://doi.org/10.4103/nah.nah_113_26",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ueda 2016: Mycoplasma pneumoniae-associated mild encephalitis/encephalopathy with a reversible splenial lesion: report of two pediatric cases and a comprehensive literature review",
+      "url": "https://doi.org/10.1186/s12879-016-1985-1",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cunha 2019: Pharmacokinetic considerations in selecting optimal antibiotic therapy for Mycoplasma pneumoniae encephalitis",
+      "url": "https://doi.org/10.1007/s10096-018-03448-0",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mycoplasma encephalitis is a complication of Mycoplasma pneumoniae pneumonia. It can cause central nervous system symptoms, including altered consciousness and seizures. It can happen at any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mycoplasma pneumoniae pneumonia (MPP) is a common respiratory infectious disease in children, and some patients may further develop extrapulmonary complications, among which encephalitis is one of the most severe manifestations."
+      },
+      {
+        "src": "S2",
+        "quote": "In addition to respiratory symptoms such as fever and cough, these children may also present with central nervous system symptoms, including altered consciousness and seizures."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis typically involves a combination of clinical symptoms, cerebrospinal fluid analysis, electroencephalography (EEG), and neuroimaging. A positive nucleic acid test (PCR) on respiratory specimens is often used as the primary basis for diagnosing the underlying Mycoplasma pneumoniae infection, while serological tests provide supportive evidence. Encephalitis is confirmed by acute or subacute neurological manifestations alongside supportive test results.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fulfillment of the diagnostic criteria for MPP, supported by etiologic evidence. A positive nucleic acid test (PCR/NAAT) on respiratory specimens was used as the primary basis for diagnosis, while serological test results were used as supportive evidence."
+        },
+        {
+          "src": "S2",
+          "quote": "Fulfillment of the diagnostic criteria for encephalitis, based on acute or subacute neurological manifestations, such as altered consciousness, seizures, headache, abnormal movements, or other neurological signs, together with supportive cerebrospinal fluid findings, electroencephalographic abnormalities, and/or neuroimaging findings."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for Mycoplasma encephalitis involves anti-infective therapy, such as antibiotics, and may include glucocorticoids, anticonvulsants, or sedatives depending on the patient's clinical condition. Supportive measures like oxygen therapy are also used. The choice of antibiotic is influenced by factors including the drug's activity against the pathogen, resistance patterns, and its ability to penetrate the blood-brain barrier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Concomitant medical treatments, including anti-infective therapy, glucocorticoids, anticonvulsants or sedatives, oxygen therapy, and other supportive measures, were prescribed by physicians according to each child’s clinical condition and were not assigned based on nursing group."
+        },
+        {
+          "src": "S4",
+          "quote": "Effective antimicrobial therapy depends on several factors including degree of activity against the pathogen, antibiotic resistance, and when relevant, optimal tissue penetration factors."
+        }
+      ]
+    },
+    {
+      "text": "A specific form of this condition, known as mild encephalitis/encephalopathy with a reversible splenial lesion (MERS), is characterized by a reversible lesion in the splenium of the corpus callosum on brain imaging. In this form, the most common neurological symptom is drowsiness, followed by abnormal speech or behavior, ataxia, and seizures. The prognosis for this specific type is generally excellent, with most patients recovering fully.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically mild encephalopathy/encephalitis with a reversible splenial lesion (MERS) is a clinicoradiological entity with varied etiologies, characterized by a reversible lesion with homogeneously reduced diffusion in the corpus callosum, and often associated with symmetrical white matter lesions on neuroimaging."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common neurological symptom was drowsiness, followed by abnormal speech/behavior, ataxia, seizure, delirium, confusion, tremor, hallucination, irritability, muscle weakness, and facial nerve paralysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Conclusions Prognosis of M.pneumoniae-associated MERS is excellent."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which Mycoplasma pneumoniae causes brain inflammation is not fully understood. It is thought to involve indirect mechanisms, such as an immune-mediated response, rather than the germ directly invading the brain. Inflammatory markers and oxidative stress may also play a role in the development of brain lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As M.pneumoniae -associated encephalitis, PCR rarely detected M.pneuminiae in CSF of M.pneumoniae -associated MERS, suggesting indirect mechanisms such as immune-mediated mechanism rather than direct invasion of M.pneumoniae, leading to the SCC lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "Proinflammatory cytokines, oxidants and reduced anti-oxidant enzymes may lead to the SCC lesions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mycoplasma pneumoniae is a common cause of community-acquired pneumonia, accounting for up to 40% of cases in children, especially those aged 5 to 14 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mycoplasma pneumoniae ( M.pneumoniae ) is a major cause of community-acquired pneumonia (CAP), accounting for 15–20 % of CAP cases in adults and up to 40 % of cases in children, especially in those aged 5–14 years."
+        }
+      ],
+      "value": "Up to 40% of childhood pneumonia cases"
+    },
+    {
+      "text": "Mycoplasma pneumoniae-associated encephalitis occurs in 3.2 to 7.0% of patients with the infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "M.pneumoniae -associated encephalitis is a common cause of encephalitis in children, occurring in 0.1 cases per 100,000 populations of ≤19 years of age and in 3.2–7.0 % of patients with M.pneumoniae infection"
+        }
+      ],
+      "value": "3.2 to 7.0% of infected patients"
+    },
+    {
+      "text": "In a specific form of the disease called MERS, the most common neurological symptom is drowsiness, affecting 80% of reviewed cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As neurological symptoms, drowsiness (12/15, 80 %) was the most common"
+        }
+      ],
+      "value": "80% of MERS cases"
+    },
+    {
+      "text": "The condition is not inherited and can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages.\nInheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person catches the Mycoplasma pneumoniae germ, which causes a chest infection like pneumonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mycoplasma pneumoniae pneumonia (MPP) is a common respiratory infectious disease in children"
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the infection leads to complications outside the lungs, including inflammation of the brain known as encephalitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "some patients may further develop extrapulmonary complications, among which encephalitis is one of the most severe manifestations."
+        }
+      ]
+    },
+    {
+      "text": "The brain inflammation is thought to be caused by an indirect immune response rather than the germ directly invading the brain tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "suggesting indirect mechanisms such as immune-mediated mechanism rather than direct invasion of M.pneumoniae, leading to the SCC lesions."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition may present with neurological symptoms such as altered consciousness or seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "these children may also present with central nervous system symptoms, including altered consciousness and seizures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Mycoplasma pneumoniae is a major cause of pneumonia in children, especially those aged 5 to 14 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mycoplasma pneumoniae ( M.pneumoniae ) is a major cause of community-acquired pneumonia (CAP), accounting for 15–20 % of CAP cases in adults and up to 40 % of cases in children, especially in those aged 5–14 years."
+        }
+      ],
+      "age": "5 to 14 years",
+      "title": "Children"
+    },
+    {
+      "text": "Mycoplasma encephalitis can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main part of the body affected, leading to symptoms like altered consciousness, seizures, headache, and abnormal movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fulfillment of the diagnostic criteria for encephalitis, based on acute or subacute neurological manifestations, such as altered consciousness, seizures, headache, abnormal movements, or other neurological signs"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The lungs are often affected first, with symptoms such as fever and cough, which may precede the brain symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition to respiratory symptoms such as fever and cough, these children may also present with central nervous system symptoms"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis of the underlying Mycoplasma pneumoniae infection is primarily based on a positive nucleic acid test (PCR) on respiratory specimens, with serological tests used as supportive evidence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive nucleic acid test (PCR/NAAT) on respiratory specimens was used as the primary basis for diagnosis, while serological test results were used as supportive evidence."
+        }
+      ]
+    },
+    {
+      "text": "Encephalitis is diagnosed based on acute or subacute neurological manifestations, such as altered consciousness or seizures, along with supportive findings from cerebrospinal fluid analysis, electroencephalography, and/or neuroimaging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fulfillment of the diagnostic criteria for encephalitis, based on acute or subacute neurological manifestations, such as altered consciousness, seizures, headache, abnormal movements, or other neurological signs, together with supportive cerebrospinal fluid findings, electroencephalographic abnormalities, and/or neuroimaging findings."
+        }
+      ]
+    },
+    {
+      "text": "PCR is highly sensitive but can also give false-positive results due to colonization or prolonged shedding from a previous infection, and false-negative results due to sample issues or timing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCR is highly sensitive and measures blood, CSF, and pharyngeal samples. False positive results occur due to colonization and prolonged shedding from previous infection. False-negative results occur due to contamination, inhibitors in samples, or timing of sample collection."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Anti-infective therapy, such as antibiotics, is used to treat the Mycoplasma pneumoniae infection. The choice of antibiotic depends on its activity against the germ, resistance patterns, and its ability to reach the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Concomitant medical treatments, including anti-infective therapy, glucocorticoids, anticonvulsants or sedatives, oxygen therapy, and other supportive measures, were prescribed by physicians according to each child’s clinical condition"
+        },
+        {
+          "src": "S4",
+          "quote": "Effective antimicrobial therapy depends on several factors including degree of activity against the pathogen, antibiotic resistance, and when relevant, optimal tissue penetration factors."
+        }
+      ],
+      "name": "Anti-infective therapy",
+      "use": "To treat the Mycoplasma pneumoniae infection",
+      "watch": "Antibiotic resistance and ability to penetrate the blood-brain barrier",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids, which are steroid medicines, may be given as part of medical treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Concomitant medical treatments, including anti-infective therapy, glucocorticoids, anticonvulsants or sedatives, oxygen therapy, and other supportive measures, were prescribed by physicians according to each child’s clinical condition"
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "As part of medical treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Mycoplasma encephalitis is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "During hospitalization, children with this condition may have their sleep disrupted by fever, cough, neurological symptoms, and ward noise. Structured nursing care and noise management can help improve sleep and recovery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children with MPP complicated by encephalitis often present with fever, cough, irritability, and neurological symptoms at the same time, all of which may disrupt sleep in combination with environmental stimuli in the ward."
+        },
+        {
+          "src": "S2",
+          "quote": "Compared with routine nursing alone, the addition of PDCA cycle nursing combined with noise management was associated with greater improvement in sleep during hospitalization, faster relief of clinical symptoms, and a lower overall incidence of complications in children with MPP complicated by encephalitis"
+        }
+      ],
+      "title": "Hospital care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were used to confirm the Mycoplasma infection and the encephalitis?",
+        "How likely is it that the brain symptoms are caused by the Mycoplasma infection?",
+        "What other conditions have been ruled out?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which medicines are being given and what is each one for?",
+        "How will you monitor my child's brain function during treatment?",
+        "What signs should we watch for that might mean the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "What follow-up tests or appointments are needed?",
+        "Are there any long-term effects we should be aware of?",
+        "When can my child return to school or normal activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the lesions in the splenium of the corpus callosum cause neurological manifestations is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It remains unknown how the SCC lesions cause neurological manifestations."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear how the splenium lesions happen in MERS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mechanism by which the SCC lesions occur in MERS remains elusive."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "orpha": "664787",
+  "slug": "nicolau-syndrome",
+  "name": "Nicolau syndrome",
+  "synonyms": [
+    "Embolia cutis medicamentosa",
+    "Livedo-like dermatitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:664787",
+      "url": "https://www.orpha.net/en/disease/detail/664787",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Killedar 2021: Ayurveda management of Nicolau syndrome W.S.R to Kotha - a case report",
+      "url": "https://doi.org/10.1016/j.jaim.2020.07.004",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lardelli 2020: Nicolau syndrome caused by non-steroidal anti-inflammatory drugs: Systematic literature review",
+      "url": "https://doi.org/10.1111/ijcp.13567",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Esme 2021: Nicolau syndrome following subcutaneous glatiramer acetate injection: A case report and review of the literature",
+      "url": "https://doi.org/10.4103/ijp.ijp_166_21",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Raju 2020: Nicolau Syndrome, Masquerader of Postinjection Sciatic Nerve Injury: Case Report and Review of Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2020.07.029",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Zargarbashi 2023: Extensive Deep Tissue Involvement in Nicolau Syndrome and Below-Knee Amputation: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1177/1534734620948768",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Arslan 2016: Coincidence of Nicolau Syndrome and Rhabdomyolysis: Report of a Forensic Autopsy Case and Review of the Literature",
+      "url": "https://doi.org/10.1111/1556-4029.13126",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Abtahi-Naeini 2025: Nicolau syndrome in a pediatric patient after corticosteroid injection: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-025-05437-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Nicolau syndrome is a rare reaction to an injection that cuts off blood flow to the skin and deeper tissue. It starts with sudden pain and colour change at the injection site, which can turn into a sore and dead tissue.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Intramuscular or, more rarely, local drug injection is occasionally followed by immediate local pain, livedoid skin lesions and, some days later, the development of ischemic lesions. This very uncommon but potentially severe reaction, termed Nicolau syndrome"
+      },
+      {
+        "src": "S2",
+        "quote": "It represents an acute symptom complex of severe pain at injection site, erythema or blanching (ischemic pallor) of the skin and eventually leading to the skin and underlying tissue necrosis"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nicolau syndrome is an uncommon iatrogenic ischaemic necrosis of the skin and deeper tissue. It is not an inherited condition, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nicolau syndrome is an uncommon iatrogenic ischemic necrosis of the skin and deeper tissue."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable. How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition is traditionally associated with bismuth and beta-lactam antimicrobials, but has also been reported after non-steroidal anti-inflammatory drugs (NSAIDs). A systematic review of 62 cases published after 1992 found that 53 occurred after diclofenac, with the remainder linked to other NSAIDs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This very uncommon but potentially severe reaction, termed Nicolau syndrome, is traditionally associated with bismuth and β-lactam antimicrobials."
+        },
+        {
+          "src": "S3",
+          "quote": "Sixty-two cases (40 females and 22 males aged from 13 to 81, median 57 years) of Nicolau syndrome were published after 1992. Fifty-three cases occurred after diclofenac. The remaining nine cases were associated with ketoprofen (N = 2), ketorolac (N = 2), phenylbutazone (N = 2), etofenamate (N = 1), ibuprofen (N = 1) and piroxicam (N = 1)."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis is not fully understood but is thought to involve direct vascular injury, vasospasm, or thrombosis/embolism. The viscous nature of some drugs may trigger acute vasospasm and arterial embolism. Inflammation initiated by vascular injury may also play a significant role in the progression of ischaemia and necrosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The viscous nature of these drugs sometimes triggers acute vasospasm and even arterial embolism."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the pathogenesis of the disease is still not fully understood, direct injury to vessels with unintentional injections (1) or vascular compression following thrombosis or embolism (2) is suggested to involve the main underlying pathogenetic events that cause skin necrosis."
+        },
+        {
+          "src": "S8",
+          "quote": "Recent studies have indicated that inflammation, which is initiated by vascular injury, may play a significant role in the pathophysiology of ischemia and subsequent necrosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus or standard guideline for the treatment of Nicolau syndrome. Management is phasic and depends on the extent of the necrotic lesion, ranging from conservative measures such as dressings, topical or systemic corticosteroids, heparin, and surgical debridement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no consensus on treatment of NS so far. Phasic treatments depend on the extent of the necrotic lesion and ranges from medication to surgical debridement."
+        },
+        {
+          "src": "S4",
+          "quote": "Due to the small number of cases, there is no standard care algorithm in the medical management of Nicolau syndrome. Various treatment methods have been used based on the ulcer's extent, including dressings, topical or systemic corticosteroids, heparin, and surgical debridement."
+        },
+        {
+          "src": "S8",
+          "quote": "There are still no standard guidelines for treating NS and the management strategies primarily include the administration of anticoagulant agents, alongside systemic vasoactive medications and corticosteroids."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily based on clinical history and examination, supported by histopathology. It can be mistaken for cellulitis, necrotizing fasciitis, vasculitis, cutaneous cholesterol emboli, compartment syndrome, or injection sciatic nerve injury. Early recognition is critical to prevent serious complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of Nicolau syndrome is mainly based on the clinical and histopathological findings, excluding other possible diagnoses. Although the disease can be distinguished by its typical clinical features and suggestive history of injectable medication, it may mimic several cutaneous conditions. The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "We have presented a case of a rare and probably underdiagnosed pathological entity, Nicolau syndrome, which can be confused with injection palsy."
+        },
+        {
+          "src": "S7",
+          "quote": "Early diagnosis of NS before the occurrence of complications is the most important issue in patient education and can be life-saving."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most common trigger in a review of 62 cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sixty-two cases (40 females and 22 males aged from 13 to 81, median 57 years) of Nicolau syndrome were published after 1992. Fifty-three cases occurred after diclofenac."
+        }
+      ],
+      "value": "Diclofenac"
+    },
+    {
+      "text": "Typical onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It represents an acute symptom complex of severe pain at injection site, erythema or blanching (ischemic pallor) of the skin and eventually leading to the skin and underlying tissue necrosis"
+        }
+      ],
+      "value": "Immediate pain and colour change"
+    },
+    {
+      "text": "Treatment consensus",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no consensus on treatment of NS so far."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A drug is injected into a muscle, under the skin, or into an artery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Administration of intramuscular, intraarterial or subcutaneous injection of particular drugs ends up into a rare entity known as Nicolau syndrome (NS)."
+        }
+      ]
+    },
+    {
+      "text": "The injection causes direct injury to a blood vessel, or the drug triggers a sudden narrowing of the blood vessels (vasospasm) or a small clot (thrombosis/embolism).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "direct injury to vessels with unintentional injections (1) or vascular compression following thrombosis or embolism (2) is suggested to involve the main underlying pathogenetic events that cause skin necrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "The viscous nature of these drugs sometimes triggers acute vasospasm and even arterial embolism."
+        }
+      ]
+    },
+    {
+      "text": "Blood flow to the skin and deeper tissue is reduced due to a localized vasospasm, causing ischaemia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This condition initially starts with pain and pallor due to a localized vasospasm reflex, with subsequent erythema, livedoid or hemorrhagic lesions, and blisters."
+        }
+      ]
+    },
+    {
+      "text": "The person experiences sudden severe pain, and the skin at the injection site turns red or pale.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It represents an acute symptom complex of severe pain at injection site, erythema or blanching (ischemic pallor) of the skin"
+        }
+      ]
+    },
+    {
+      "text": "The skin and underlying tissue can die (necrosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "eventually leading to the skin and underlying tissue necrosis which may be associated with a range of both injection sites and drugs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cases have been reported in people of all ages, from a 14-day-old infant to an 81-year-old adult. A review of 62 cases found a median age of 57 years, with 40 females and 22 males.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sixty-two cases (40 females and 22 males aged from 13 to 81, median 57 years) of Nicolau syndrome were published after 1992."
+        },
+        {
+          "src": "S8",
+          "quote": "In reported cases of NS following corticosteroid injections, a wide range of ages has been observed, with the youngest being a 14-day-old infant and the oldest a 79-year-old individual."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin may become red, purple, or develop ulcers or dead tissue (necrosis).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "NS presents as skin and subcutaneous fat necrosis"
+        },
+        {
+          "src": "S4",
+          "quote": "It is often characterized by an acute and severe pain accompanying erythema that tends to rapidly evolve into the livedoid reticular or hemorrhagic patches and less commonly to ulcers and skin necrosis."
+        }
+      ],
+      "part": "Skin and subcutaneous fat",
+      "name": "Skin and subcutaneous fat"
+    },
+    {
+      "text": "In severe cases, the ischaemia can extend to the underlying muscle tissue, causing muscle death (rhabdomyolysis) and potentially leading to acute kidney failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "extensive necrosis can occur that affects not only the dermal and subcutaneous layers but can also extend to the underlying muscle tissue."
+        },
+        {
+          "src": "S7",
+          "quote": "Possible ischemic process triggered the RM and subsequent acute renal failure."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle"
+    },
+    {
+      "text": "The condition can be mistaken for a nerve injury (injection palsy). Nerve damage (ischaemic neuropathy) has also been reported as a complication.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nicolau syndrome, which can be confused with injection palsy."
+        },
+        {
+          "src": "S8",
+          "quote": "in some cases, the pain persisted longer, leading to significant complications such as ischemic neuropathy of the left lumbosacral or lumbar plexus in 1–2 years."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The underlying problem is damage to or blockage of small blood vessels, which can be seen on biopsy as fibrin deposits within capillaries and necrotic cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histopathological examination of the lesion showed marked epidermal ischemia, necrotic keratinocytes, fibrin deposits within multiple capillaries, and no remarkable inflammation."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is mainly based on clinical and histopathological findings. It is a diagnosis of exclusion, meaning other conditions must be ruled out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of Nicolau syndrome is mainly based on the clinical and histopathological findings, excluding other possible diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy (histopathology) can confirm the diagnosis by showing ischaemia, dead skin cells, and fibrin deposits in the small blood vessels, with little inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histopathological examination of the lesion showed marked epidermal ischemia, necrotic keratinocytes, fibrin deposits within multiple capillaries, and no remarkable inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Imaging such as ultrasound may be used to look for swelling, inflammation, or an abscess, and to help rule out other conditions like cellulitis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The patient underwent imaging studies and the ultrasound imaging showed severe swelling and inflammation but there was no evidence of abscess formation, which was in favor of ruling out infectious differentials such as cellulitis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or mistaken for other problems, including cellulitis, necrotizing fasciitis, vasculitis, cutaneous cholesterol emboli, compartment syndrome, or a sciatic nerve injury from the injection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "Before diagnosing injection sciatic nerve injury, the possibility of medically treatable Nicolau syndrome should be considered."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cellulitis is an infectious condition that can be mistaken for Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        }
+      ],
+      "name": "Cellulitis"
+    },
+    {
+      "text": "Necrotizing fasciitis is an infectious condition that can be mistaken for Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Gluteal abscess, necrotizing fasciitis were taken as differential diagnosis."
+        }
+      ],
+      "name": "Necrotizing fasciitis"
+    },
+    {
+      "text": "Vasculitis is a condition that can be mistaken for Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        }
+      ],
+      "name": "Vasculitis"
+    },
+    {
+      "text": "Injection sciatic nerve injury (injection palsy) can be mistaken for Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nicolau syndrome, which can be confused with injection palsy."
+        }
+      ],
+      "name": "Injection sciatic nerve injury"
+    },
+    {
+      "text": "These are other conditions that can mimic the skin changes or swelling seen in Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly described differential diagnoses are infectious conditions such as cellulitis, necrotizing fasciitis or vasculitis, cutaneous cholesterol emboli, and compartment syndrome."
+        }
+      ],
+      "name": "Cutaneous cholesterol emboli and compartment syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical treatment is the main treatment in the necrotic phase. It depends on the size of the affected area.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical treatment is the treatment choice in necrotic phase, which depends on the size of the affected site."
+        }
+      ],
+      "name": "Surgical debridement",
+      "use": "To remove dead tissue in the necrotic phase",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Skin grafting or flaps may be indicated in certain instances.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In certain instances, more invasive interventions such as skin grafts and flaps or surgical debridement may be indicated."
+        }
+      ],
+      "name": "Skin grafting or flaps",
+      "use": "As a more invasive intervention",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticoagulant agents, such as heparin, have been used as part of the management strategy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the management strategies primarily include the administration of anticoagulant agents, alongside systemic vasoactive medications and corticosteroids."
+        },
+        {
+          "src": "S4",
+          "quote": "Various treatment methods have been used based on the ulcer's extent, including dressings, topical or systemic corticosteroids, heparin, and surgical debridement."
+        }
+      ],
+      "name": "Anticoagulant agents (e.g., heparin)",
+      "use": "As part of the management strategy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical or systemic corticosteroids have been used as part of the management strategy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Various treatment methods have been used based on the ulcer's extent, including dressings, topical or systemic corticosteroids, heparin, and surgical debridement."
+        }
+      ],
+      "name": "Corticosteroids (topical or systemic)",
+      "use": "As part of the management strategy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Prophylactic antibiotics have been reported to be beneficial in Nicolau syndrome cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Prophylactic antibiotic therapy has been reported to be beneficial in NS cases."
+        }
+      ],
+      "name": "Prophylactic antibiotics",
+      "use": "As part of the management strategy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hyperbaric oxygen therapy may be considered as a therapeutic option in some cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In addition, hyperbaric oxygen therapy may be considered as a therapeutic option."
+        }
+      ],
+      "name": "Hyperbaric oxygen therapy",
+      "use": "As a therapeutic option",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic vasoactive medications have been used as part of the management strategy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the management strategies primarily include the administration of anticoagulant agents, alongside systemic vasoactive medications and corticosteroids."
+        }
+      ],
+      "name": "Systemic vasoactive medications",
+      "use": "As part of the management strategy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Nicolau syndrome is not an inherited condition. It is an iatrogenic (caused by medical treatment) reaction to an injection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nicolau syndrome is an uncommon iatrogenic ischemic necrosis of the skin and deeper tissue."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Skin changes can have a serious impact on a person's psychological life and self-confidence, which is particularly important to care for in children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Obviously, skin changes can have a serious impact on the patient’s psychological life and self-confidence, and this is more important to care for in the pediatric population."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Complications of Nicolau syndrome include contractures (tightening of the skin and tissue) and deformities resulting from scarring, especially in cases of extensive tissue loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complications of NS include contractures and deformities resulting from scarring in cases of extensive tissue loss."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "In severe cases, a lot of tissue may be lost. This may need surgery or skin grafting.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "in severe cases, extensive tissue loss may necessitate surgical intervention or skin grafting procedures."
+        }
+      ],
+      "title": "Surgery and grafting"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's symptoms, and how do you know it is Nicolau syndrome?",
+        "What other conditions could this be, and how have you ruled them out?",
+        "What tests do you recommend, and what will they show?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the plan for treating the skin and tissue damage?",
+        "Will my child need surgery, and if so, what kind?",
+        "What medicines will be used, and what are the side effects?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect for the healing process, and how long will it take?",
+        "Will there be any long-term effects, such as scarring or stiffness?",
+        "How can we prevent this from happening again if more injections are needed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis (cause) of Nicolau syndrome is still not fully understood. It is thought to involve vascular injury, thrombosis, or immunological and allergic mechanisms, but the precise mechanisms are unclear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the pathogenesis of the disease is still not fully understood, direct injury to vessels with unintentional injections (1) or vascular compression following thrombosis or embolism (2) is suggested to involve the main underlying pathogenetic events that cause skin necrosis."
+        },
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of NS is still poorly understood but immunological and allergic mechanisms have been reported related to the phenomenon."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus or standard guideline for the treatment of Nicolau syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no consensus on treatment of NS so far."
+        },
+        {
+          "src": "S8",
+          "quote": "There are still no standard guidelines for treating NS"
+        }
+      ]
+    }
+  ]
+}

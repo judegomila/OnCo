@@ -1,0 +1,396 @@
+{
+  "orpha": "2842",
+  "slug": "penoscrotal-transposition",
+  "name": "Penoscrotal transposition",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2842",
+      "url": "https://www.orpha.net/en/disease/detail/2842",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lockhart 1985: Urethral advancement in management of penoscrotal transposition",
+      "url": "https://doi.org/10.1016/0090-4295(85)90491-1",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kurt 2020: Prenatal diagnosis of complete penoscrotal transposition with normal scrotum: Two case reports and review of the literature",
+      "url": "https://doi.org/10.1002/jcu.22834",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Glassberg 1998: The Koyanagi-Nonomura 1-stage bucket repair of severe hypospadias with and without penoscrotal transposition",
+      "url": "https://doi.org/10.1097/00005392-199809020-00038",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Mokhless 2011: Z-plasty for sculpturing of the bifid scrotum in severe hypospadias associated with penoscrotal transposition",
+      "url": "https://doi.org/10.1016/j.jpurol.2011.02.023",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Allred 2024: An epidemiologic study of penoscrotal transposition by maternal characteristics using data from the Texas birth defects registry",
+      "url": "https://doi.org/10.1002/bdr2.2270",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Penoscrotal transposition is a rare birth defect where the penis sits below the scrotum. It is usually associated with other urinary system abnormalities and is noticed in infancy or at birth.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Penoscrotal transposition (PST) is an uncommon urogenital malformation in which the penis is mal-positioned to be inferior to the scrotum."
+      },
+      {
+        "src": "S3",
+        "quote": "Complete penoscrotal transposition is an extremely rare congenital anomaly and is usually associated with other urinary system abnormalities."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Penoscrotal transposition is a rare congenital anomaly. It is frequently associated with other urinary and genital abnormalities, including hypospadias, renal agenesis, and renal dysplasia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Complete penoscrotal transposition is an extremely rare congenital anomaly and is usually associated with other urinary system abnormalities."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hypospadias: Very frequent (99-80%). Shawl scrotum: Frequent (79-30%). Abnormality of the ureter: Very frequent (99-80%). Abnormality of the genital system: Very frequent (99-80%). Renal agenesis: Very frequent (99-80%). Renal dysplasia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible by identifying perineal anatomy and its relationship to the scrotum and phallus. Cases may present with oligohydramnios and megacystis due to lower urinary tract obstruction, which can lead to poor perinatal outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal diagnosis is feasible by demonstrating perineal anatomy and its relation with scrotum and phallus. We describe two prenatal cases presenting with oligohydramniosis and megacystis due to lower urinary tract obstruction. Postnatal diagnosis was confirmed in both cases. Considering the dismal perinatal outcome, an accurate prenatal diagnosis is required for counseling the parents and preparing for postnatal care."
+        }
+      ]
+    },
+    {
+      "text": "A Thiersch-Duplay skin tube can move the urethral opening to a more suitable position for definitive reconstruction. Z-plasty techniques are used to contour the bifid scrotum and improve aesthetic outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A Thiersch-Duplay skin tube created from perineal skin advances the urethral opening to the penoscrotal junction. This leaves the meatus in a more suitable position for definitive reconstruction."
+        },
+        {
+          "src": "S5",
+          "quote": "We describe a technique whereby the bifid scrotum is rebuilt and contoured using single or multiple Z-plasties."
+        },
+        {
+          "src": "S5",
+          "quote": "In repairing bifid scrotum associated with hypospadias, the principle of Z-plasty can be incorporated in scrotal contouring. This elongates, relaxes and interrupts the longitudinal tension of the midline closure."
+        }
+      ]
+    },
+    {
+      "text": "Epidemiological data from the Texas Birth Defects Registry indicates a prevalence of 0.61 per 10,000 live male births. The condition is more common in infants of mothers with higher educational attainment and older maternal age.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, 251 infants had PST, providing a prevalence of 0.61/10,000 live male births (95% CI: 0.53-0.68). PST prevalence was significantly lower among infants of mothers who had lower educational attainment ( high school), who were younger ("
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, 251 infants had PST, providing a prevalence of 0.61/10,000 live male births (95% CI: 0.53-0.68)."
+        }
+      ],
+      "value": "0.61/10,000 live male births"
+    },
+    {
+      "text": "Hypospadias",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hypospadias: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Renal agenesis",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal agenesis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is a congenital anomaly where the penis is positioned below the scrotum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Penoscrotal transposition (PST) is an uncommon urogenital malformation in which the penis is mal-positioned to be inferior to the scrotum."
+        }
+      ]
+    },
+    {
+      "text": "It is often associated with other urinary system abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Complete penoscrotal transposition is an extremely rare congenital anomaly and is usually associated with other urinary system abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, lower urinary tract obstruction can occur, leading to oligohydramnios and megacystis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We describe two prenatal cases presenting with oligohydramniosis and megacystis due to lower urinary tract obstruction."
+        }
+      ]
+    },
+    {
+      "text": "The condition is noticed in infancy or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal/Infancy: The condition is noticed in infancy or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Noticed in infancy or at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The penis is positioned below the scrotum, and hypospadias is very frequent.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Penoscrotal transposition (PST) is an uncommon urogenital malformation in which the penis is mal-positioned to be inferior to the scrotum."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hypospadias: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Genital system",
+      "name": "Penoscrotal transposition and hypospadias"
+    },
+    {
+      "text": "Renal agenesis and renal dysplasia are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal agenesis: Very frequent (99-80%). Renal dysplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Renal agenesis and dysplasia"
+    },
+    {
+      "text": "Abnormality of the ureter is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the ureter: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ureters",
+      "name": "Ureter abnormality"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It is possible to tell before birth if the genitals are developing in the wrong place. This is done by looking at the area between the legs and how it sits next to the scrotum and penis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal diagnosis is feasible by demonstrating perineal anatomy and its relation with scrotum and phallus."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal diagnosis is confirmed after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postnatal diagnosis was confirmed in both cases."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A Thiersch-Duplay skin tube is a strip of skin taken from the perineum. Surgeons use this strip to move the urethral opening to the penoscrotal junction, where the penis meets the scrotum. This puts the opening in a better spot for the main repair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A Thiersch-Duplay skin tube created from perineal skin advances the urethral opening to the penoscrotal junction. This leaves the meatus in a more suitable position for definitive reconstruction."
+        }
+      ],
+      "name": "Thiersch-Duplay skin tube",
+      "use": "Advances the urethral opening to the penoscrotal junction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The Koyanagi-Nonomura 1-stage repair gives excellent cosmetic results in severe hypospadias while keeping the available urethral plate tissue. It is especially suitable when penoscrotal transposition is present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report our experience with 1-stage Koyanagi-Nonomura hypospadias repair, which may be performed even when penoscrotal transposition is present."
+        },
+        {
+          "src": "S4",
+          "quote": "The Koyanagi-Nonomura 1-stage repair provides excellent cosmetic results in severe hypospadias while preserving the available urethral plate tissue. It is particularly suitable when there is associated penoscrotal transposition."
+        }
+      ],
+      "name": "Koyanagi-Nonomura 1-stage repair",
+      "use": "Repair of severe hypospadias with penoscrotal transposition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Z-plasty techniques are used to rebuild and contour the bifid scrotum, improving aesthetic outcomes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We describe a technique whereby the bifid scrotum is rebuilt and contoured using single or multiple Z-plasties."
+        },
+        {
+          "src": "S5",
+          "quote": "In repairing bifid scrotum associated with hypospadias, the principle of Z-plasty can be incorporated in scrotal contouring."
+        }
+      ],
+      "name": "Z-plasty",
+      "use": "Rebuild and contour the bifid scrotum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A 1-stage Koyanagi-Nonomura hypospadias repair can be performed even when penoscrotal transposition is present. In a small study of 14 boys, 7 developed one or more fistulas that were later repaired.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report our experience with 1-stage Koyanagi-Nonomura hypospadias repair, which may be performed even when penoscrotal transposition is present."
+        },
+        {
+          "src": "S4",
+          "quote": "In 7 of the 14 boys 1 or more fistulas developed that were subsequently repaired."
+        }
+      ],
+      "name": "Hypospadias repair",
+      "use": "For severe hypospadias, which may be present with penoscrotal transposition.",
+      "watch": "Fistulas can develop, which may need further repair.",
+      "standing": "In use"
+    },
+    {
+      "text": "Hypospadias correction can be performed during the same operation as the correction of penoscrotal transposition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "in 8 penoscrotal transposition was corrected during the same operation."
+        },
+        {
+          "src": "S4",
+          "quote": "In 7 of the 14 boys 1 or more fistulas developed that were subsequently repaired."
+        }
+      ],
+      "name": "Hypospadias correction",
+      "use": "To correct the position of the urethral opening, which can be done at the same time as correcting penoscrotal transposition.",
+      "watch": "Fistulas can develop, which may need further repair.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance can be autosomal recessive, X-linked recessive, or not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Not applicable, X-linked recessive."
+        }
+      ],
+      "q": "What is the inheritance pattern?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What other abnormalities should we check for?",
+        "Is prenatal diagnosis possible in future pregnancies?",
+        "What does the prognosis look like for our child?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What surgical options are available for our child?",
+        "What are the risks of surgery, such as fistulas or scarring?",
+        "How many surgeries will likely be needed?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What follow-up care is needed after surgery?",
+        "Are there any long-term effects on kidney function?",
+        "What should we watch for as our child grows?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The underlying etiology of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Our findings help to understand the risk for PST among select maternal demographic characteristics and may assist in generating hypotheses about the underlying etiology of this condition for future work."
+        }
+      ]
+    }
+  ]
+}

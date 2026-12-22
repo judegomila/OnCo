@@ -1,0 +1,508 @@
+{
+  "orpha": "499",
+  "slug": "kerion-celsi",
+  "name": "Kerion celsi",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:499",
+      "url": "https://www.orpha.net/en/disease/detail/499",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pranteda 2013: Pharmacological management of pediatric Kerion celsi",
+      "url": "https://doi.org/10.1177/039463201302600417",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Figueroa 2024: Understanding Kerion Celsi in Children: Diagnosis and Therapeutic Guidelines Through an Algorithm",
+      "url": "https://doi.org/10.7759/cureus.58475",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chiriac 2024: Kerion Celsi in infants and children-A narrative review 2010-2023",
+      "url": "https://doi.org/10.1111/myc.13675",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chiriac 2021: [Kerion Celsi due to Microsporum canis infection]",
+      "url": "https://doi.org/10.1007/s00105-021-04817-1",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Herzum 2024: Erythema nodosum triggered by kerion celsi in pediatrics: literature review and case report",
+      "url": "https://doi.org/10.1016/j.abd.2023.02.009",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Hussain 1999: A randomized, comparative trial of treatment of kerion celsi with griseofulvin plus oral prednisolone vs. griseofulvin alone",
+      "url": "https://doi.org/10.1080/02681219980000151",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kerion celsi is an inflammatory fungal infection of the scalp, often called scalp ringworm. It causes painful, swollen, pus-filled patches that can lead to scarring hair loss if not treated early.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Kerion Celsi is an inflammatory, deep fungal infection of the scalp."
+      },
+      {
+        "src": "S3",
+        "quote": "Kerion celsi (KC), known as scalp ringworm, is the most common dermatophytosis in children."
+      },
+      {
+        "src": "S4",
+        "quote": "It represents with swelling, boggy lesions, pain, alopecia and purulent secretions."
+      },
+      {
+        "src": "S4",
+        "quote": "Early and sufficient treatment prevents scarring alopecia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kerion celsi is the inflammatory form of tinea capitis (scalp ringworm). It is caused by dermatophyte fungi. One source names Microsporum canis and Trichophyton mentagrophytes as the most common agents, while another names Trichophyton tonsurans and Microsporum canis. The condition is characterized by a painful, tender plaque with pustules, abscesses, and crusts, and can be accompanied by swollen lymph nodes and fever.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KC is the inflammatory variety of tinea capitis (TC), with the most common causative agents being Microsporum canis and Trichophyton mentagrophytes."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common isolated fungal species are anthropophilic Trichophyton (T.) tonsurans and zoophilic Microsporum (M.) canis"
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical presentation is characterized by an inflammatory plaque that is tender to the touch and consists of multiple pustules, abscesses, ulcers, and honey-colored crusts."
+        },
+        {
+          "src": "S4",
+          "quote": "Extracutaneous manifestations include regional lymphadenopathy, fever and very rare fungemia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most common in children, particularly between the ages of 3 and 7, and is rare in neonates. The intense inflammation is a hypersensitivity reaction to the fungus, which can lead to scarring hair loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is rare in neonates but gets more common in children about 3 years and older."
+        },
+        {
+          "src": "S3",
+          "quote": "Scalp ringworm is observed in the majority of cases in children, up to 98%, between the ages of three and seven years old"
+        },
+        {
+          "src": "S3",
+          "quote": "It results from a hypersensitivity reaction to dermatophytes, leading to a severe inflammatory response with follicular pustules and neutrophilic infiltration around hair follicles, which may progress to granulomatous infiltration and resolve with scarring alopecia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical examination and laboratory tests. These include direct microscopy, fungal culture, and molecular procedures. Trichoscopy is a non-invasive method that can help diagnose the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of kerion celsi is based on clinical examination and laboratory tests."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosis should be confirmed by microscopy, fungal culture and molecular procedures."
+        },
+        {
+          "src": "S3",
+          "quote": "Trichoscopy is an easy and non-invasive method with higher sensitivity compared to direct examination (94% versus 49.1%) in diagnosing KC."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to cure the infection and prevent scarring hair loss. It involves oral antifungal medications. Topical antifungals and systemic antibiotics may be added when necessary. Surgery should be avoided. Early and sufficient treatment is key to preventing scarring hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment aims to cure and prevent cicatricial alopecia. Oral antifungals are used for this purpose"
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment is medical with systemic and topical antifungals supplemented by systemic antibiotics when necessary, while surgery needs to be avoided."
+        },
+        {
+          "src": "S4",
+          "quote": "Early and sufficient treatment prevents scarring alopecia."
+        }
+      ]
+    },
+    {
+      "text": "A complication is a dermatophytid (id) reaction, where the body's immune response to the scalp infection causes a reaction elsewhere. This can be mistaken for an allergic reaction to the antifungal treatment. The most important condition to rule out is a bacterial skin and soft tissue infection.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Id reactions are secondary inflammatory reactions developing from a remote localized immunological insult, such as fungal infections."
+        },
+        {
+          "src": "S6",
+          "quote": "Of note, the diagnosis of Id reactions is essential for the correct management of the patient, as these autoimmune reactions mainly (70%) occur after antimycotic initiation and can be misdiagnosed with allergic reactions to antifungals, leading to erroneous therapy discontinuation."
+        },
+        {
+          "src": "S4",
+          "quote": "The most important differential diagnosis is bacterial skin and soft tissue infections."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common in children",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Scalp ringworm is observed in the majority of cases in children, up to 98%, between the ages of three and seven years old"
+        }
+      ],
+      "value": "Up to 98% of cases"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common isolated fungal species are anthropophilic Trichophyton (T.) tonsurans and zoophilic Microsporum (M.) canis"
+        }
+      ],
+      "value": "Fungal infection"
+    },
+    {
+      "text": "Scarring hair loss",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early and sufficient treatment prevents scarring alopecia."
+        }
+      ],
+      "value": "Scarring hair loss"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis should be confirmed by microscopy, fungal culture and molecular procedures."
+        }
+      ],
+      "value": "Lab tests needed"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A painful, swollen, pus-filled patch on the scalp, especially with fever and swollen neck glands, needs prompt medical attention to prevent permanent hair loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It represents with swelling, boggy lesions, pain, alopecia and purulent secretions."
+        },
+        {
+          "src": "S4",
+          "quote": "Extracutaneous manifestations include regional lymphadenopathy, fever and very rare fungemia."
+        },
+        {
+          "src": "S4",
+          "quote": "Early and sufficient treatment prevents scarring alopecia."
+        }
+      ],
+      "sign": "Painful, swollen, pus-filled scalp patch with fever"
+    }
+  ],
+  "how": [
+    {
+      "text": "The body's immune system reacts strongly to the fungus, causing a severe inflammatory response.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It results from a hypersensitivity reaction to dermatophytes, leading to a severe inflammatory response with follicular pustules and neutrophilic infiltration around hair follicles"
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to the formation of a painful plaque filled with pustules, abscesses, and crusts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation is characterized by an inflammatory plaque that is tender to the touch and consists of multiple pustules, abscesses, ulcers, and honey-colored crusts."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation may progress and resolve with scarring hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which may progress to granulomatous infiltration and resolve with scarring alopecia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonates: The condition is rare in newborns.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is rare in neonates"
+        }
+      ],
+      "age": "Newborns",
+      "title": "Rare in newborns"
+    },
+    {
+      "text": "Most cases of scalp ringworm happen in children aged three to seven, making up up to 98% of cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Scalp ringworm is observed in the majority of cases in children, up to 98%, between the ages of three and seven years old"
+        }
+      ],
+      "age": "3-7 years",
+      "title": "Most common age group"
+    },
+    {
+      "text": "Older children and adults: The condition can occur at any age. It often resolves on its own by puberty.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "It affects both sexes equally and involute at puberty."
+        }
+      ],
+      "age": "All ages",
+      "title": "Can occur at any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is painful, swollen, boggy lesions with pus and hair loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It represents with swelling, boggy lesions, pain, alopecia and purulent secretions."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Painful, pus-filled plaque"
+    },
+    {
+      "text": "Swollen lymph nodes can occur as a manifestation of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Extracutaneous manifestations include regional lymphadenopathy"
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Swollen lymph nodes"
+    },
+    {
+      "text": "An immune reaction can cause a secondary inflammatory reaction elsewhere on the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Id reactions are secondary inflammatory reactions developing from a remote localized immunological insult, such as fungal infections."
+        }
+      ],
+      "part": "Skin (elsewhere)",
+      "name": "Rash or nodules (id reaction)"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis starts with a clinical examination and medical history, including any contact with animals or other affected people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of kerion celsi is based on clinical examination and laboratory tests. It includes the patient's history (disease course, other affected individuals among the patient's social contacts, exposure to animals, and trips)"
+        }
+      ]
+    },
+    {
+      "text": "Laboratory tests are needed to confirm the diagnosis. These include direct microscopy, fungal culture, and molecular procedures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis should be confirmed by microscopy, fungal culture and molecular procedures."
+        }
+      ]
+    },
+    {
+      "text": "A Wood's lamp may show a yellow-green glow, but a negative result does not rule out the infection. Trichoscopy is a non-invasive method that can help diagnose the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of TC caused by Microsporum spp. may be considered to be confirmed if the Wood light examination shows a yellow-green fluorescence. However, the sensitivity of this test for fungal scalp infections is not high enough to definitively rule out a Microsporum infection merely based on the absence of a yellow-green fluorescence."
+        },
+        {
+          "src": "S3",
+          "quote": "Trichoscopy is an easy and non-invasive method with higher sensitivity compared to direct examination (94% versus 49.1%) in diagnosing KC."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, the condition was mistaken for a bacterial skin infection and treated with antibiotics first, which can delay correct treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report on an 11-year-old boy with Kerion Celsi, who was initially treated using antibiotics under the common misdiagnosis of a bacterial infection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bacterial skin and soft tissue infections are the most important condition to rule out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most important differential diagnosis is bacterial skin and soft tissue infections."
+        }
+      ],
+      "name": "Bacterial skin infection"
+    },
+    {
+      "text": "An id reaction can be mistaken for an allergic reaction to the antifungal medication.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Of note, the diagnosis of Id reactions is essential for the correct management of the patient, as these autoimmune reactions mainly (70%) occur after antimycotic initiation and can be misdiagnosed with allergic reactions to antifungals, leading to erroneous therapy discontinuation."
+        }
+      ],
+      "name": "Allergic reaction to medication"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral steroids like prednisolone are sometimes given with the antifungal. A randomized study found that adding prednisolone to griseofulvin did not lead to better results than griseofulvin alone.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In this randomized study, the efficacy of combination therapy with oral griseofulvin and oral prednisolone (n =17) was compared to oral griseofulvin alone (n=13) in the treatment of kerion celsi."
+        },
+        {
+          "src": "S7",
+          "quote": "In our opinion the combination of oral prednisolone with griseofulvin does not result in additional objective or subjective improvement compared to griseofulvin alone in cases with kerion celsi."
+        }
+      ],
+      "name": "Prednisolone",
+      "use": "Oral steroid",
+      "watch": "No added benefit over antifungal alone in one study",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical antifungals and systemic antibiotics may be added to the treatment plan when necessary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment is medical with systemic and topical antifungals supplemented by systemic antibiotics when necessary"
+        }
+      ],
+      "name": "Topical antifungals and systemic antibiotics",
+      "use": "To treat the infection and when necessary",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Griseofulvin is an oral antifungal used to treat kerion celsi. In a small randomized study, it cured all 13 people who took it alone, and it was also used in a case where itraconazole had failed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report a case of severe tinea capitis, treated successfully with griseofulvin. In our opinion, the treatment of this severe dermatophytosis with griseofulvin is safe and effective. Other treatments, such as itraconazole pulsed therapy, failed, despite an initial improvement, leading to an aggressive recurrence of the lesion."
+        },
+        {
+          "src": "S7",
+          "quote": "In this randomized study, the efficacy of combination therapy with oral griseofulvin and oral prednisolone (n =17) was compared to oral griseofulvin alone (n=13) in the treatment of kerion celsi. Both groups were treated with oral griseofulvin for 8 weeks whereas oral prednisolone was given in tapering doses for 3-4 weeks to the first group only. The final evaluation at week 12 showed a cure rate of 100% in both groups without any significant difference in terms of clinical or mycological cure (P>0.05)."
+        }
+      ],
+      "name": "Griseofulvin",
+      "use": "Treatment of kerion celsi",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Kerion celsi is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A concern for a child is the risk of scarring hair loss if the infection is not treated early and effectively.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early and sufficient treatment prevents scarring alopecia."
+        }
+      ],
+      "title": "Hair loss"
+    },
+    {
+      "text": "The condition can be painful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most significant symptom of this type of scalp ringworm is pain."
+        }
+      ],
+      "title": "Pain"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of fungus is causing the infection?",
+        "What tests are needed to confirm the diagnosis?",
+        "Could this be a bacterial infection instead?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which antifungal medication is best for my child?",
+        "How long will the treatment take?",
+        "What are the side effects of the medication?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we do to prevent permanent hair loss?",
+        "How can we stop the infection from spreading to other family members?",
+        "When will my child's hair start to grow back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact worldwide prevalence of kerion celsi is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

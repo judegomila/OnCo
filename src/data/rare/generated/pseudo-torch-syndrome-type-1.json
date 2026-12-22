@@ -1,0 +1,355 @@
+{
+  "orpha": "1229",
+  "slug": "pseudo-torch-syndrome-type-1",
+  "name": "Pseudo-TORCH syndrome type 1",
+  "synonyms": [
+    "Pseudo-TORCH syndrome due to OCLN deficiency",
+    "OCLN-related pseudo-TORCH syndrome",
+    "BLC-PMG",
+    "Band like calcification with simplified gyration and polymicrogyria",
+    "Bilateral band-like calcification with polymicrogyria",
+    "Microcephaly-intracranial calcification-intellectual disability syndrome",
+    "PTORCH1",
+    "Pseudo-TORCH syndrome-1"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1229",
+      "url": "https://www.orpha.net/en/disease/detail/1229",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Berk 2013: Anaesthetic Management of a Patient with Pseudo-TORCH Syndrome",
+      "url": "https://doi.org/10.5152/balkanmedj.2013.6960",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Aggarwal 2016: Renal dysfunction in sibs with band like calcification with simplified gyration and polymicrogyria: Report of a new mutation and review of literature",
+      "url": "https://doi.org/10.1016/j.ejmg.2015.11.014",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Meuwissen 2016: Human USP18 deficiency underlies type 1 interferonopathy leading to severe pseudo-TORCH syndrome",
+      "url": "https://doi.org/10.1084/jem.20151529",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pseudo-TORCH syndrome type 1 is a genetic condition. It is associated with small head size, brain calcification, and seizures, often appearing before or shortly after birth.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Pseudo-TORCH syndrome type 1. ORPHA:1229. Also called: Pseudo-TORCH syndrome due to OCLN deficiency; OCLN-related pseudo-TORCH syndrome; BLC-PMG; Band like calcification with simplified gyration and polymicrogyria; Bilateral band-like calcification with polymicrogyria; Microcephaly-intracranial calcification-intellectual disability syndrome; PTORCH1; Pseudo-TORCH syndrome-1."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudo-TORCH syndrome type 1 is an autosomal recessive disorder caused by mutations in the OCLN gene. It is characterised by a distinct brain structure pattern known as band-like calcification with simplified gyration and polymicrogyria (BLC-PMG).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: OCLN."
+        },
+        {
+          "src": "S3",
+          "quote": "Band like calcification with simplified gyration and polymicrogyria (BLC-PMG) is a distinct neuroradiological phenotype initially reported as a pseudo-TORCH syndrome and known to result from biallelic mutations in the Occludin(OCLN) gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than one in a million cases reported worldwide. It typically presents in the antenatal or neonatal period with microcephaly, seizures, and cerebral calcification.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Some patients may experience renal dysfunction, which may be an unrecognized manifestation of the disorder. Monitoring for kidney issues is recommended as part of clinical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A literature review suggests that renal dysfunction may be an unrecognized phenotypic manifestation of OCLN mutations and monitoring for the same should form part of the clinical care of these individuals."
+        }
+      ]
+    },
+    {
+      "text": "Anaesthetic management in these patients requires careful planning due to increased perioperative risk. Features such as microcephaly, growth failure, and potential respiratory issues must be considered during procedures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with Pseudo-TORCH syndrome, the perioperative anaesthetic risk was increased. We believe that using a supraglottic airway device to secure the airway is less invasive than intubation, and can be performed without the need of muscle relaxants."
+        },
+        {
+          "src": "S2",
+          "quote": "Microcephaly, growth failure, high palate and bilateral rales in the lungs were detected in pre-anaesthetic physical examination."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: OCLN."
+        }
+      ],
+      "value": "OCLN gene"
+    },
+    {
+      "text": "Common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+        }
+      ],
+      "value": "Microcephaly, seizures, calcification"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the OCLN gene happen in both copies of the gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Band like calcification with simplified gyration and polymicrogyria (BLC-PMG) is a distinct neuroradiological phenotype initially reported as a pseudo-TORCH syndrome and known to result from biallelic mutations in the Occludin(OCLN) gene."
+        }
+      ]
+    },
+    {
+      "text": "These mutations affect brain development before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "The brain develops a distinct pattern of band-like calcification and abnormal folding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Band like calcification with simplified gyration and polymicrogyria (BLC-PMG) is a distinct neuroradiological phenotype initially reported as a pseudo-TORCH syndrome and known to result from biallelic mutations in the Occludin(OCLN) gene."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms such as microcephaly, seizures, and movement difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal): The condition can begin during pregnancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Newborn period (neonatal): The condition can begin in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    }
+  ],
+  "body": [
+    {
+      "text": "Microcephaly, cerebral calcification, and seizures are very frequent. Cerebral cortical atrophy and abnormality of movement are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Seizures, spasticity, and hyperreflexia are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%). Hyperreflexia: Very frequent (99-80%). Cerebral cortical atrophy: Frequent (79-30%). Cerebral calcification: Very frequent (99-80%). Abnormality of movement: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Renal dysfunction may occur and should be monitored.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A literature review suggests that renal dysfunction may be an unrecognized phenotypic manifestation of OCLN mutations and monitoring for the same should form part of the clinical care of these individuals."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Monitoring for renal dysfunction is recommended as part of clinical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A literature review suggests that renal dysfunction may be an unrecognized phenotypic manifestation of OCLN mutations and monitoring for the same should form part of the clinical care of these individuals."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Monitoring for renal dysfunction",
+      "who": "People with OCLN mutations",
+      "start": "As part of clinical care",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Brain imaging shows a distinct pattern of band-like calcification with simplified gyration and polymicrogyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Band like calcification with simplified gyration and polymicrogyria (BLC-PMG) is a distinct neuroradiological phenotype initially reported as a pseudo-TORCH syndrome and known to result from biallelic mutations in the Occludin(OCLN) gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pseudo-TORCH syndrome can look like the effects of a birth infection, but no infection is found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pseudo-TORCH syndrome (PTS) is characterized by microcephaly, enlarged ventricles, cerebral calcification, and, occasionally, by systemic features at birth resembling the sequelae of congenital infection but in the absence of an infectious agent."
+        }
+      ],
+      "name": "Congenital infections"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Parents of a child with the condition are carriers of one copy of the mutated gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Are parents carriers?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the OCLN mutation?",
+        "What does the brain imaging show about the pattern of calcification?",
+        "Are there any other family members who should be tested?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "How often should we check kidney function?",
+        "What signs of worsening seizures should we watch for?",
+        "What support services are available for development and movement?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of another child being affected?",
+        "What genetic counselling options are available for us?",
+        "Are there prenatal testing options for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Kidney problems may be a sign that has not been noticed before.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A literature review suggests that renal dysfunction may be an unrecognized phenotypic manifestation of OCLN mutations and monitoring for the same should form part of the clinical care of these individuals."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "orpha": "31825",
+  "slug": "methanol-poisoning",
+  "name": "Methanol poisoning",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:31825",
+      "url": "https://www.orpha.net/en/disease/detail/31825",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Barceloux 2002: American Academy of Clinical Toxicology practice guidelines on the treatment of methanol poisoning",
+      "url": "https://doi.org/10.1081/clt-120006745",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Roberts 2015: Recommendations for the role of extracorporeal treatments in the management of acute methanol poisoning: a systematic review and consensus statement",
+      "url": "https://doi.org/10.1097/ccm.0000000000000708",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Alhusain 2024: Clinical presentation and management of methanol poisoning outbreaks in Riyadh, Saudi Arabia: a retrospective analysis",
+      "url": "https://doi.org/10.1186/s12873-024-00976-1",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Hekmat 2012: Should Guidelines for Conventional Hemodialysis Initiation in Acute Methanol Poisoning, Be Revised, When no Fomepizloe is Used?",
+      "url": "https://doi.org/10.5812/ircmj.3467",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Nekoukar 2021: Methanol poisoning as a new world challenge: A review",
+      "url": "https://doi.org/10.1016/j.amsu.2021.102445",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mousavi-Roknabadi 2022: Methanol poisoning during COVID-19 pandemic; A systematic scoping review",
+      "url": "https://doi.org/10.1016/j.ajem.2021.11.026",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Mana 2019: Methanol Poisoning as an Acute Toxicological Basal Ganglia Lesion Model: Evidence from Brain Volumetry and Cognition",
+      "url": "https://doi.org/10.1111/acer.14077",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Rulisek 2020: Health-related quality of life determinants in survivors of a mass methanol poisoning outbreak: six-year prospective cohort study",
+      "url": "https://doi.org/10.1080/15563650.2019.1702994",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Kotikova 2020: Peripheral polyneuropathy after acute methanol poisoning: Six-year prospective cohort study",
+      "url": "https://doi.org/10.1016/j.neuro.2020.04.010",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Braga 2026: Methanol poisoning in pregnancy: A hidden threat in obstetric care",
+      "url": "https://doi.org/10.1177/1753495x261439673",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "FDA label: Fomepizole",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Methanol poisoning is a medical emergency caused by swallowing a toxic alcohol. It damages the eyes, causing vision problems up to blindness. It can be treated with antidotes and dialysis.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Methanol poisoning typically induces nausea, vomiting, abdominal pain, and mild central nervous system depression. There is then a latent period lasting approximately 12-24 hours, depending, in part, on the methanol dose ingested, following which an uncompensated metabolic acidosis develops and visualfunction becomes impaired, ranging from blurred vision and altered visual fields to complete blindness."
+      },
+      {
+        "src": "S2",
+        "quote": "The management of methanol poisoning includes standard supportive care, the correction of metabolic acidosis, the administration of folinic acid, the provision of an antidote to inhibit the metabolism of methanol to formate, and selective hemodialysis to correct severe metabolic abnormalities and to enhance methanol and formate elimination."
+      },
+      {
+        "src": "S9",
+        "quote": "Since MP is associated with high morbidity and mortality, it should be considered seriously and instantly managed."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Methanol is a toxic alcohol that is rapidly absorbed after ingestion. The body converts it into formic acid, which is linked to the severe acidosis and eye damage seen in poisoning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The absorption of methanol following oral administration is rapid and peak methanol concentrations occur within 30-60minutes."
+        },
+        {
+          "src": "S2",
+          "quote": "Methanol is oxidized by alcohol dehydrogenase to formaldehyde. The oxidation of formaldehyde to formic acid is facilitated by formaldehyde dehydrogenase."
+        },
+        {
+          "src": "S2",
+          "quote": "In cases of methanol poisoning, formic acid accumulates and there is a direct correlation between the formic acid concentration and increased morbidity and mortality."
+        },
+        {
+          "src": "S2",
+          "quote": "The acidosis observed in methanol poisoning appears to be caused directly or indirectly by formic acid production."
+        },
+        {
+          "src": "S2",
+          "quote": "Formic acid has also been shown to inhibit cytochrome oxidase and is the prime cause of ocular toxicity"
+        }
+      ]
+    },
+    {
+      "text": "Symptoms often start with nausea and vomiting, followed by a quiet period of 12 to 24 hours. After this, severe acidosis and vision problems appear. Blurred vision with a normal level of alertness is a strong sign of methanol poisoning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methanol poisoning typically induces nausea, vomiting, abdominal pain, and mild central nervous system depression. There is then a latent period lasting approximately 12-24 hours, depending, in part, on the methanol dose ingested, following which an uncompensated metabolic acidosis develops and visualfunction becomes impaired, ranging from blurred vision and altered visual fields to complete blindness."
+        },
+        {
+          "src": "S9",
+          "quote": "Blurred vision with normal consciousness is a strong suspicious sign of an MP."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on stopping the body from making more formic acid. This is done with antidotes like fomepizole or ethanol. Dialysis is used in severe cases to remove the poison and correct the acid levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the patient presenting with ophthalmologic abnormalities or significant acidosis, the acidosis should be corrected with intravenous sodium bicarbonate, the further generation of toxic metabolite should be blocked by the administration of fomepizole or ethanol and formic acid metabolism should be enhanced by the administration of intravenous folinic acid. Hemodialysis may also be required to correct severe metabolic abnormalities and to enhance methanol and formate elimination."
+        }
+      ]
+    },
+    {
+      "text": "Survivors may face long-term problems. These include vision loss, brain damage, and nerve damage in the arms and legs. These issues can last for at least six years after the initial poisoning.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Acute methanol poisoning was associated with a significant decrease of health-related quality of life of survivors persisting for at least six years after discharge. The more pronounced decrease in QoL scores was observed in the patients with hemorrhagic brain lesions and visual sequelae of poisoning with abnormal RNFL thickness."
+        },
+        {
+          "src": "S22",
+          "quote": "PNP was observed in 20/55 (36 %) patients, which, in most of the cases, was mild axonal sensorimotor neuropathy. In 8/55 (15 %) patients, worsening of electromyographic findings was registered during the follow-up period, including 5 cases with newly diagnosed PNP and 3 cases of PNP progression."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The body reaches peak levels of methanol in the blood within 30 to 60 minutes of swallowing it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The absorption of methanol following oral administration is rapid and peak methanol concentrations occur within 30-60minutes."
+        }
+      ],
+      "value": "30-60 minutes"
+    },
+    {
+      "text": "Fomepizole is the preferred medicine to stop the body from turning methanol into its toxic form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although both ethanol and fomepizole are effective, fomepizole is the preferred antidote for methanol poisoning."
+        },
+        {
+          "src": "S2",
+          "quote": "the further generation of toxic metabolite should be blocked by the administration of fomepizole or ethanol"
+        }
+      ],
+      "value": "Fomepizole"
+    },
+    {
+      "text": "In one study of 23 patients, 17.4% died, but early treatment with dialysis and antidotes helped many survive.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A total of 23 patients presented to the ED over the two methanol toxicity outbreaks."
+        },
+        {
+          "src": "S6",
+          "quote": "This study demonstrates the multifaceted clinical presentation of methanol poisoning, culminating in a 17.4% mortality rate. Notably, our findings emphasize the critical role of prompt diagnosis and swift initiation of combined fomepizole therapy and hemodialysis in mitigating mortality and minimizing the potential for chronic visual sequelae associated with methanol poisoning."
+        }
+      ],
+      "value": "17.4%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "This is a life-threatening emergency that can lead to permanent damage or death if not treated immediately.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Since MP is associated with high morbidity and mortality, it should be considered seriously and instantly managed. Delay in treatment may cause complications, permanent damage, and even death."
+        },
+        {
+          "src": "S9",
+          "quote": "Blurred vision with normal consciousness is a strong suspicious sign of an MP."
+        }
+      ],
+      "sign": "Blurred vision"
+    },
+    {
+      "text": "Severe acidosis and confusion are signs of a medical emergency that requires immediate hospital care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Acute methanol intoxication, whether unintentional or deliberate, necessitates prompt intervention to prevent severe morbidity and mortality."
+        },
+        {
+          "src": "S6",
+          "quote": "From the 22 patients who arrived alive to the ED, the most common symptoms were nausea or vomiting (17/22, 74%), altered level of consciousness (10/22, 44%), impaired vision (9/22, 39%) and abdominal pain (7/22, 30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Metabolic acidosis with a high anion gap is the most prominent laboratory abnormality."
+        }
+      ],
+      "sign": "Confusion or loss of consciousness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person swallows or absorbs methanol, often from fake alcohol or hand sanitizer.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Poisoning often arises from consumption of illicit or non-commercially produced alcoholic beverages, sometimes referred to as “moonshine.” These beverages inadvertently produce methanol during their synthesis."
+        },
+        {
+          "src": "S2",
+          "quote": "Almost all cases of acute methanol toxicity result from ingestion, though rarely cases of poisoning have followed inhalation or dermal absorption."
+        },
+        {
+          "src": "S10",
+          "quote": "Some hand sanitizer products may contain unacceptable active ingredients (especially methanol) other than the recommended alcohols (ethanol or isopropyl alcohol), which can be toxic due to respiratory and dermal exposure, and it may lead death if swallowed."
+        }
+      ]
+    },
+    {
+      "text": "The body quickly absorbs the methanol into the blood, reaching peak levels within an hour.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The absorption of methanol following oral administration is rapid and peak methanol concentrations occur within 30-60minutes."
+        }
+      ]
+    },
+    {
+      "text": "Enzymes in the body change the methanol into formaldehyde and then into formic acid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methanol is oxidized by alcohol dehydrogenase to formaldehyde. The oxidation of formaldehyde to formic acid is facilitated by formaldehyde dehydrogenase."
+        }
+      ]
+    },
+    {
+      "text": "Formic acid builds up in the blood, causing severe acidosis and damaging the optic nerve and brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In cases of methanol poisoning, formic acid accumulates and there is a direct correlation between the formic acid concentration and increased morbidity and mortality. The acidosis observed in methanol poisoning appears to be caused directly or indirectly by formic acid production."
+        },
+        {
+          "src": "S6",
+          "quote": "Formic acid is toxic to the optic nerve, the CNS and the mitochondria and its concentration is directly related to the risk of morbidity and mortality."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Methanol poisoning can happen at any age, from infants to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "In infants, skin contact with methanol can be a major route of poisoning, sometimes leading to severe acidosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Methanol penetrates throughout the skin; this route of intoxication is predominantly reported in infants even with fatal metabolic acidosis."
+        }
+      ],
+      "age": "Infants",
+      "title": "Infants"
+    },
+    {
+      "text": "Methanol poisoning causes the most illness and death in young, healthy people.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Morbidity and mortality in methanol poisoning are most prevalent amongst young and healthy people."
+        }
+      ],
+      "age": "Young adults",
+      "title": "Young adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are highly sensitive to the toxic byproducts of methanol, which can cause blurred vision, a 'snowfield' appearance, or total blindness.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Untreated methanol overdose causes specific ocular toxicity determined by destruction of optic nerve and pigmented retinal epithelial cells, resulting in visual defects, ranging from blurred vision to “snowfield vision” or total blindness in severe poisoning."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The brain can suffer from bleeding and death of cells in the basal ganglia, which can lead to movement problems and cognitive issues.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Bilateral basal ganglia lesions, bilateral necrosis of the putamen (with or without hemorrhage), and less commonly, the caudate nucleus is characteristically abnormal visualized on computed tomography (CT) scan or magnetic resonance imaging (MRI) after MP."
+        },
+        {
+          "src": "S9",
+          "quote": "Many patients develop Parkinsonism after poisoning by methanol, a finding that is consistent with the lesions in the basal ganglia lesions."
+        },
+        {
+          "src": "S14",
+          "quote": "Survivors of methanol poisoning exhibit long-term executive and memory deficits."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The kidneys can be injured by the poison, leading to a condition called acute kidney injury, which is more common in severe cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Both acute kidney injury (AKI) and pancreatitis are reported after MP. Some of the AKI cases resulting from MP may be due to myoglobinuria. AKI is associated with more severe poisoning, as manifested by low initial serum pH, high initial osmolality, and high peak formate concentration."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The stomach and intestines often react with nausea, vomiting, and abdominal pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methanol poisoning typically induces nausea, vomiting, abdominal pain, and mild central nervous system depression."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood tests are used to check for acid levels and the amount of methanol in the body.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The primary laboratory tests should include serum electrolytes (Na, K, BS, BUN, Cr, U/A, and plasma osmolality) and serum ethanol and methanol concentrations. Blood gas analysis with a lactate concentration is also useful in the early assessment of seemingly ill patients."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Blood gas and methanol levels",
+      "who": "Patients with suspected poisoning",
+      "start": "Early assessment",
+      "repeat": ""
+    },
+    {
+      "text": "Eye exams are conducted for patients presenting with vision complaints.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Additionally, assessments by ophthalmologist and/or neurologist were conducted for patients presenting with vision or neurological complaints."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology evaluation",
+      "who": "Patients with vision complaints",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a high 'anion gap' in the blood, which shows that the blood is too acidic. They also check for a high 'osmol gap', which can be an early sign of the poison.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "when patients are presented with an anion gap acidosis of unknown causation and mostly with no history of ingestion, the first suspicion is often the possibility of methanol toxicity."
+        },
+        {
+          "src": "S9",
+          "quote": "A potential early replacement sign of an MP is an elevated osmol gap."
+        }
+      ]
+    },
+    {
+      "text": "A blood test for methanol is the most direct way to confirm the diagnosis, though it may not be available in all hospitals.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "serum methanol and formate concentrations are ideal tests when toxic alcohol poisoning is suspected a few hours after exposure."
+        },
+        {
+          "src": "S9",
+          "quote": "However, these concentrations are most commonly measured by gas chromatography or enzymatic assays for methanol and formate, and may need more readily available clinical tests."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans like CT or MRI can show damage to the basal ganglia, which is a common finding in methanol poisoning.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Bilateral basal ganglia lesions, bilateral necrosis of the putamen (with or without hemorrhage), and less commonly, the caudate nucleus is characteristically abnormal visualized on computed tomography (CT) scan or magnetic resonance imaging (MRI) after MP."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Methanol poisoning can look like regular alcohol intoxication, but it is much more dangerous because it causes severe acidosis and blindness.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "clinical presentations of methanol and ethanol poisoning are similar (e.g., headache, blurred vision, nausea, vomiting, abdominal pain, loss of coordination, and decreased level of consciousness), but patients with methanol poisoning could develop severe anion-gap metabolic acidosis, seizures, and blindness."
+        }
+      ],
+      "name": "Ethanol poisoning"
+    },
+    {
+      "text": "It can be mistaken for other causes of high acid levels in the blood, such as diabetic ketoacidosis or high lactate levels.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Unless clinical evidence suggests otherwise, it is significant to exclude metabolic acidosis with ketoacidosis and elevated lactate concentration, which are the most common causes of anion gap acidosis, before pursuing methanol in these patients."
+        }
+      ],
+      "name": "Other causes of anion gap acidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fomepizole is a medicine that stops the body from turning methanol into its toxic form. It is the preferred antidote.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although both ethanol and fomepizole are effective, fomepizole is the preferred antidote for methanol poisoning."
+        },
+        {
+          "src": "S2",
+          "quote": "the further generation of toxic metabolite should be blocked by the administration of fomepizole or ethanol"
+        },
+        {
+          "src": "S27",
+          "quote": "Fomepizole injection is indicated as an antidote for ethylene glycol (such as antifreeze) or methanol poisoning, or for use in suspected ethylene glycol or methanol ingestion, either alone or in combination with hemodialysis"
+        }
+      ],
+      "name": "Fomepizole",
+      "use": "To stop the production of toxic metabolite",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Hemodialysis is a procedure that filters the blood to remove methanol and formic acid. It is used in severe cases to correct dangerous acid levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intermittent hemodialysis is the modality of choice and continuous modalities are acceptable alternatives."
+        },
+        {
+          "src": "S2",
+          "quote": "Hemodialysis may also be required to correct severe metabolic abnormalities and to enhance methanol and formate elimination."
+        }
+      ],
+      "name": "Hemodialysis",
+      "use": "To remove the poison and correct severe acidosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Folic acid or folinic acid is given to help the body break down the remaining formic acid more quickly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "formic acid metabolism should be enhanced by the administration of intravenous folinic acid."
+        }
+      ],
+      "name": "Folic acid / Folinic acid",
+      "use": "To speed up the breakdown of formic acid",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium bicarbonate is given to lower the acidity of the blood and protect the brain and eyes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Administration of sodium bicarbonate is recommended to tackle metabolic acidosis and to reduce formic acid penetration into the CNS and optic nerve."
+        }
+      ],
+      "name": "Sodium bicarbonate",
+      "use": "To correct metabolic acidosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Methanol poisoning is not a genetic condition. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors may face long-term health problems that persist for at least six years.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Acute methanol poisoning was associated with a significant decrease of health-related quality of life of survivors persisting for at least six years after discharge."
+        }
+      ],
+      "title": "Long-term health"
+    },
+    {
+      "text": "Pregnant women who are poisoned can pass the methanol to the baby, which can cause serious harm to the developing fetus.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Methanol freely crosses the placenta, and fetal metabolism of formate is limited, making the fetus particularly susceptible to hypoxic and metabolic injury."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some survivors develop nerve damage in their limbs, which can cause weakness or numbness over time.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "PNP was observed in 20/55 (36 %) patients, which, in most of the cases, was mild axonal sensorimotor neuropathy."
+        }
+      ],
+      "title": "Movement and nerves"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should dialysis be started?",
+      "a": {
+        "text": "Some guidelines suggest starting dialysis when the methanol level is 25 mg/dL.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "the American Academy of Clinical Toxicology’s practice guidelines suggest that, until more work is done, a methanol concentration of 25 mg/dL remains a reasonable indication for hemodialysis"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts suggest that a lower level, such as 15 mg/dL, might be a better threshold to save lives, especially if fomepizole is not used.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "But selecting a serum methanol threshold level of 15mg/dl, instead of more than 25mg/dl, had a significant improving effect on the sensitivity of the mortality prediction, increasing it to 75% while not decreasing the specificity that continued to remain still at 88%."
+          },
+          {
+            "src": "S8",
+            "quote": "We conclude that lowering the threshold level for initiating conventional hemodialysis, especially when the antidote fomepizole is not given for any reason, may benefit the patients with acute methanol poisoning."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the hospital",
+      "qs": [
+        "What is the current level of methanol in the blood?",
+        "Is the blood acidity (pH) level improving with treatment?",
+        "Do we need to start dialysis to help remove the poison?"
+      ]
+    },
+    {
+      "when": "During recovery",
+      "qs": [
+        "What kind of vision tests should we do to check for long-term damage?",
+        "Are there any signs of brain injury that we should watch for?",
+        "How often should we have follow-up blood tests?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "What kind of physical or occupational therapy is recommended?",
+        "How can we keep methanol-containing products safe at home?",
+        "What should we do if symptoms return or get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why the eyes are more affected by formic acid than other parts of the body.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although it is unclear why this results in ocular toxicity while other tissues are comparatively saved, retinal pigmented epithelial and optic nerve cells appear to be uniquely susceptible."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of methanol poisoning on the peripheral nervous system are unknown.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The impact of methanol exposure on the peripheral nervous system is unknown."
+        }
+      ]
+    }
+  ]
+}

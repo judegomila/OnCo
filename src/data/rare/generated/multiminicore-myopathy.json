@@ -1,0 +1,365 @@
+{
+  "orpha": "598",
+  "slug": "multiminicore-myopathy",
+  "name": "Multiminicore myopathy",
+  "synonyms": [
+    "MmD",
+    "Multiminicore disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:598",
+      "url": "https://www.orpha.net/en/disease/detail/598",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ogasawara 2021: A review of core myopathy: central core disease, multiminicore disease, dusty core disease, and core-rod myopathy",
+      "url": "https://doi.org/10.1016/j.nmd.2021.08.015",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "NCT06791369: The Prevalence of RYR1-related Disease",
+      "url": "https://clinicaltrials.gov/study/NCT06791369",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Multiminicore myopathy is a type of core myopathy, a group of muscle diseases with different genetic causes. Signs can appear before birth, at birth, in infancy, or in childhood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+      },
+      {
+        "src": "S2",
+        "quote": "Core myopathies are clinically, pathologically, and genetically heterogeneous muscle diseases."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multiminicore myopathy is a type of core myopathy, a group of rare muscle diseases. It is diagnosed by muscle biopsy, which shows specific changes in the muscle fibres.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Core myopathies are clinically, pathologically, and genetically heterogeneous muscle diseases."
+        },
+        {
+          "src": "S2",
+          "quote": "Core myopathies are diagnosed by muscle biopsy showing focally reduced oxidative enzyme activity and can be pathologically divided into central core disease, multiminicore disease, dusty core disease, and core-rod myopathy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be inherited in different ways, including autosomal dominant and autosomal recessive patterns. This means a child can inherit the condition from one or both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Very frequent signs include myopathy and minicore myopathy. Frequent signs include low muscle tone and breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopathy: Very frequent (99-80%). Minicore myopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is important for an accurate diagnosis. Several genes have been linked to core myopathies, including RYR1, SELENON, and others.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although RYR1-related myopathy is the most common core myopathy, an increasing number of other causative genes have been reported, including SELENON, MYH2, MYH7, TTN, CCDC78, UNC45B, ACTN2, MEGF10, CFL2, KBTBD13, and TRIP4."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic analysis allows us to diagnose each core myopathy more accurately."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Muscle weakness is the most common sign, seen in most people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopathy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Low muscle tone is a frequent sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Breathing problems can occur due to muscle weakness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "The condition can be inherited in more than one way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Multiminicore myopathy can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Weakness affects the arms, legs, and breathing muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness in lower limbs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness in upper limbs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Stiffness or extra movement can occur, and some people have joint problems present at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthrogryposis multiplex congenita: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Curvature of the spine (scoliosis) and stiffness can develop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spinal rigidity: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Some people have eye movement problems, such as crossed eyes or difficulty moving the eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "External ophthalmoplegia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A muscle biopsy is used to look for specific changes in the muscle fibres, such as reduced enzyme activity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Core myopathies are diagnosed by muscle biopsy showing focally reduced oxidative enzyme activity and can be pathologically divided into central core disease, multiminicore disease, dusty core disease, and core-rod myopathy."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing helps confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis allows us to diagnose each core myopathy more accurately."
+        }
+      ]
+    },
+    {
+      "text": "Electromyography (EMG) may show abnormal results.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "EMG abnormality: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern. This means a child can inherit it from one or both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can help identify the specific gene change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis allows us to diagnose each core myopathy more accurately."
+        }
+      ],
+      "q": "What does genetic testing show?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Breathing difficulties are a frequent sign, and can be due to muscle weakness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "title": "Breathing"
+    },
+    {
+      "text": "Growth difficulties are a frequent sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "Joint problems, such as stiffness or extra movement, are frequent signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        }
+      ],
+      "title": "Joints"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change caused this condition?",
+        "What does the muscle biopsy show, and what does that mean for my child?",
+        "How will we monitor breathing and muscle strength over time?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the chance of other children or relatives being affected?",
+        "What genetic tests are available for family members?",
+        "Can we speak to a genetic counsellor about inheritance?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What signs should we watch for that mean breathing is getting worse?",
+        "How can we help with joint stiffness or movement at home?",
+        "Who should we contact if my child has a fever or is unwell?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with this condition is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The precise prevalence of RYR1-related conditions is currently unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although RYR1-related conditions are believed to be amongst the most common neuromuscular disorders, their precise prevalence (i.e. the number of cases in a particular population at a given time) is currently unknown."
+        }
+      ]
+    }
+  ]
+}

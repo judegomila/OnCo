@@ -1,0 +1,574 @@
+{
+  "orpha": "723290",
+  "slug": "pregnancy-associated-spontaneous-coronary-artery-dissection",
+  "name": "Pregnancy-associated spontaneous coronary artery dissection",
+  "synonyms": [
+    "P-SCAD",
+    "PASCAD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:723290",
+      "url": "https://www.orpha.net/en/disease/detail/723290",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Paratz 2018: Evolving management and improving outcomes of pregnancy-associated spontaneous coronary artery dissection (P-SCAD): a systematic review",
+      "url": "https://doi.org/10.1016/j.ijcha.2017.12.001",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Taheri 2026: Pregnancy-Associated Spontaneous Coronary Artery Dissection With Left Main Involvement: Clinical Presentation, Management, and Outcomes",
+      "url": "https://doi.org/10.1016/j.jacadv.2026.103392",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Zeven 2023: Pregnancy-Associated Spontaneous Coronary Artery Dissection in Women: A Literature Review",
+      "url": "https://doi.org/10.1016/j.curtheres.2023.100697",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Milani 2025: Unveiling an insidious diagnosis and its implications for clinical practice: Individual patient data systematic review of pregnancy-associated spontaneous coronary artery dissection",
+      "url": "https://doi.org/10.1016/j.ijcard.2024.132582",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Cade 2017: Pregnancy-associated spontaneous coronary artery dissection: insights from a case series of 13 patients",
+      "url": "https://doi.org/10.1093/ehjci/jew021",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Maeder 2005: Pregnancy-associated spontaneous coronary artery dissection: impact of medical treatment. Case report and systematic review",
+      "url": "https://doi.org/10.1007/s00392-005-0302-6",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Chen 2021: Pregnancy-Associated Spontaneous Coronary Artery Dissection: Clinical Characteristics, Outcomes, and Risk During Subsequent Pregnancy",
+      "url": "https://doi.org/10.25270/jic/20.00529",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Bai 2020: The pregnancy-associated spontaneous coronary artery dissection in a young woman with a novel missense mutation in NOTCH1: a case report",
+      "url": "https://doi.org/10.1186/s12881-020-01058-2",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Lee 2018: Pregnancy-associated spontaneous coronary artery dissection (PASCAD): An etiology for chest pain in the young peripartum patient",
+      "url": "https://doi.org/10.1017/cem.2018.9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pregnancy-associated spontaneous coronary artery dissection is a rare heart condition where a tear forms in the wall of a coronary artery during pregnancy or after birth. It can cause a heart attack and is more common in the weeks after delivery.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pregnancy-associated spontaneous coronary artery dissection (P-SCAD) is defined as SCAD occurring during pregnancy or within 3 months post-partum."
+      },
+      {
+        "src": "S5",
+        "quote": "Spontaneous coronary artery dissection (SCAD) is defined as “an acute manifestation of a false, separate lumen within the coronary artery, either caused by an internal tear or an acute bleeding within the tunica media of the arterial wall not resulting from trauma or atrogenic separation.”"
+      },
+      {
+        "src": "S4",
+        "quote": "P-SCAD clustered in the early postpartum period, with 73% within 12 weeks of delivery."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "P-SCAD is a leading cause of myocardial infarction in pregnancy and the postpartum period. It is characterized by a spontaneous tear or bleeding in the coronary artery wall, not caused by trauma or a procedure. The condition predominantly affects young, healthy women who often lack traditional cardiovascular risk factors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In pregnancy-associated myocardial infarction, SCAD is consistently reported as a leading etiology, and pregnancy-associated spontaneous coronary artery dissection (P-SCAD) remains a major driver of maternal peripartum cardiovascular morbidity."
+        },
+        {
+          "src": "S5",
+          "quote": "Spontaneous coronary artery dissection (SCAD) is defined as “an acute manifestation of a false, separate lumen within the coronary artery, either caused by an internal tear or an acute bleeding within the tunica media of the arterial wall not resulting from trauma or atrogenic separation.”"
+        },
+        {
+          "src": "S13",
+          "quote": "This condition is predominately seen in young healthy females with no traditional risk factors for coronary artery or cardiac disease, and typically in the postpartum period."
+        }
+      ]
+    },
+    {
+      "text": "The condition most frequently occurs in the early postpartum period, with a significant clustering in the first 12 weeks after delivery. While it can occur during pregnancy, the majority of cases are identified after birth. The left anterior descending artery is the most commonly affected vessel, and multivessel involvement is frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "P-SCAD clustered in the early postpartum period, with 73% within 12 weeks of delivery."
+        },
+        {
+          "src": "S6",
+          "quote": "64 (20.4 %) were prepartum, 249 (79.6 %) postpartum."
+        },
+        {
+          "src": "S6",
+          "quote": "Multivessel dissection was present in 45.2 % of cases, with left anterior descending artery being most frequently affected (74.4 %)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation is often severe, with a high rate of ST-segment elevation myocardial infarction (STEMI). Patients may present with chest pain, back pain, headache, shortness of breath, or dizziness. Involvement of the left main coronary artery is associated with a higher risk of severe morbidity and the need for surgical revascularization.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most common presentation was ST-elevation myocardial infarction (72.6 %)."
+        },
+        {
+          "src": "S4",
+          "quote": "LM involvement defines a distinct, high-risk P-SCAD phenotype characterized by early postpartum presentation, severe clinical manifestations, and multivessel involvement, frequently necessitating surgical revascularization."
+        },
+        {
+          "src": "S5",
+          "quote": "Initial presentation and symptoms were reported to include chest pain, back pain, headache, shortness of breath, and dizziness for both P-SCAD and NP-SCAD patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily confirmed by coronary angiography. Because symptoms can mimic other conditions and women are often not considered at high risk for heart disease, misdiagnosis is a significant challenge. Troponin levels are higher in P-SCAD compared with non-pregnancy SCAD.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Angiography is considered the gold standard , , for diagnosing SCAD, especially in the absence of recognized coronary risk factors."
+        },
+        {
+          "src": "S5",
+          "quote": "SCAD occurs predominantly in women, and thus presents a diagnostic challenge because women are not typically considered at risk for developing cardiovascular diseases and may present with symptoms that mimic other medical conditions."
+        },
+        {
+          "src": "S5",
+          "quote": "P-SCAD was associated with higher ST-segment elevation myocardial infarction rates, higher troponin levels, and a greater risk of cardiogenic shock compared with NP-SCAD cohorts."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "P-SCAD is the most common cause of heart attack in pregnancy and the postpartum period.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pregnancy-Associated Spontaneous Coronary Artery Dissection (P-SCAD) is the most common cause of myocardial infarction in pregnancy and postpartum."
+        }
+      ],
+      "value": "Leading cause"
+    },
+    {
+      "text": "Most cases occur in the first 12 weeks after delivery, with a median of about 10 days postpartum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "P-SCAD clustered in the early postpartum period, with 73% within 12 weeks of delivery."
+        },
+        {
+          "src": "S7",
+          "quote": "P-SCAD occurred during the puerperium in 12 patients with a median time of 10 days."
+        }
+      ],
+      "value": "Early postpartum"
+    },
+    {
+      "text": "The left anterior descending artery is the most frequently affected vessel, and nearly half of cases involve more than one artery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Multivessel dissection was present in 45.2 % of cases, with left anterior descending artery being most frequently affected (74.4 %)."
+        }
+      ],
+      "value": "Multivessel"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Chest pain, shortness of breath, or dizziness in a pregnant or recently postpartum woman can be a sign of P-SCAD. Because it can lead to heart failure or cardiogenic shock, it requires immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Failure to immediately address this condition can lead to acute heart failure, cardiogenic shock, and death."
+        },
+        {
+          "src": "S5",
+          "quote": "Initial presentation and symptoms were reported to include chest pain, back pain, headache, shortness of breath, and dizziness for both P-SCAD and NP-SCAD patients."
+        }
+      ],
+      "sign": "Chest pain or shortness of breath"
+    }
+  ],
+  "how": [
+    {
+      "text": "During pregnancy, the heart pumps more blood. The total amount of blood in the body also rises.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pregnancy causes increased cardiac output and a higher level of blood volume in the circulatory system."
+        }
+      ]
+    },
+    {
+      "text": "Spontaneous coronary artery dissection is defined as a bleed inside the wall of a heart artery. This bleed squeezes the main channel where blood flows.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "SCAD is defined as an intramural hematoma within the coronary artery that compresses the true lumen."
+        }
+      ]
+    },
+    {
+      "text": "If the pressure inside the artery wall rises, it may cause the heart muscle to lack oxygen. This can lead to heart muscle death.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Expansion by increased pressures may lead to subsequent myocardial ischemia and infarction."
+        }
+      ]
+    },
+    {
+      "text": "When the main left artery is affected, the risk is very high. This is because a large area of the heart is at risk. It is also often linked to problems in several arteries. The patient's condition can worsen quickly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Left main (LM) coronary involvement represents one of the highest-risk anatomic patterns in SCAD because of the myocardial territory at risk, frequent association with multivessel disease, and the potential for rapid clinical deterioration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "P-SCAD is an adult condition that occurs during pregnancy or in the postpartum period. It is most common in women in their mid-30s.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S6",
+          "quote": "Median age was 34 (SD 5) years old"
+        }
+      ],
+      "age": "Adult (mid-30s)",
+      "title": "Pregnancy and Postpartum"
+    },
+    {
+      "text": "The risk is highest in the first 12 weeks after delivery. It can also occur during the third trimester of pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "P-SCAD clustered in the early postpartum period, with 73% within 12 weeks of delivery."
+        },
+        {
+          "src": "S5",
+          "quote": "The third trimester saw the higher rate of P-SCAD during pregnancy."
+        }
+      ],
+      "age": "Postpartum (first 12 weeks)",
+      "title": "Early Postpartum"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart is the primary organ affected. The dissection usually involves the left anterior descending artery. Involvement of the left main artery is a high-risk pattern that can affect a large area of the heart muscle.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Multivessel dissection was present in 45.2 % of cases, with left anterior descending artery being most frequently affected (74.4 %)."
+        },
+        {
+          "src": "S4",
+          "quote": "Left main (LM) coronary involvement represents one of the highest-risk anatomic patterns in SCAD because of the myocardial territory at risk, frequent association with multivessel disease, and the potential for rapid clinical deterioration."
+        }
+      ],
+      "part": "Heart",
+      "name": "Coronary Arteries"
+    },
+    {
+      "text": "The condition can lead to heart failure, where the heart cannot pump blood effectively, or cardiogenic shock, a severe drop in blood pressure that affects other organs.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Failure to immediately address this condition can lead to acute heart failure, cardiogenic shock, and death."
+        },
+        {
+          "src": "S6",
+          "quote": "Cardiac arrest and cardiogenic shock occurred in 18.4 % and 16.1 %, respectively."
+        }
+      ],
+      "part": "Circulatory System",
+      "name": "Heart Failure and Shock"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Coronary angiography is the gold standard for diagnosis. Intravascular imaging like optical coherence tomography or intravascular ultrasound can help confirm the diagnosis, especially when the angiogram is unclear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Angiography is considered the gold standard , , for diagnosing SCAD, especially in the absence of recognized coronary risk factors."
+        },
+        {
+          "src": "S5",
+          "quote": "Additional intravascular imaging, such as intravascular ultrasound or optical coherence tomography, may be required for confirmation when the most common form of SCAD, type 2, is suspected, because its structure may preclude accurate diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be missed because women are often not considered at risk for heart disease. Symptoms can be mistaken for other medical conditions. In some cases, the ECG and vital signs may be normal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SCAD occurs predominantly in women, and thus presents a diagnostic challenge because women are not typically considered at risk for developing cardiovascular diseases and may present with symptoms that mimic other medical conditions."
+        },
+        {
+          "src": "S5",
+          "quote": "in 33% of SCAD patients, electrocardiograph tests yield normal findings and vital signs are normal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "P-SCAD can be mistaken for a typical heart attack caused by atherosclerosis (blocked arteries). However, P-SCAD usually occurs in younger women without traditional risk factors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because these symptoms are also indicative of (obstructive) atherosclerotic acute coronary syndrome (ACS), there is a risk of emergency department misdiagnosis or delayed SCAD diagnosis."
+        },
+        {
+          "src": "S13",
+          "quote": "This condition is predominately seen in young healthy females with no traditional risk factors for coronary artery or cardiac disease, and typically in the postpartum period."
+        }
+      ],
+      "name": "Atherosclerotic Heart Attack"
+    },
+    {
+      "text": "It can also be confused with pulmonary embolism (a blood clot in the lung), which is a serious cause of chest pain in pregnancy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "An emergency physician's differential diagnosis for chest pain in the peripartum patient often includes serious etiologies such as pulmonary embolism or myocardial infarction (MI)."
+        }
+      ],
+      "name": "Pulmonary Embolism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doctors recommend a non-invasive, wait-and-see approach for stable patients whose blood flow is good. However, for patients with spontaneous coronary artery dissection linked to pregnancy, this strategy often failed. These patients frequently needed further treatment, such as angioplasty or bypass surgery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Conservative, noninvasive SCAD treatment approach is recommended for stable patients with good blood flow."
+        },
+        {
+          "src": "S5",
+          "quote": "A conservative approach was found to be less effective for P-SCAD patients, often resulting in failure and the need for further treatment such as PCI and CABG procedure."
+        }
+      ],
+      "name": "Conservative Medical Management",
+      "use": "Stable patients",
+      "watch": "May require later intervention",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous coronary intervention (PCI) is a revascularization strategy. It is used when there is poor blood flow or ongoing symptoms, but it can be difficult in SCAD and may sometimes make the dissection worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PCI is recommended only if there is poor coronary flow, persistent chest pain, or persistent ST elevation, and in case of hemodynamic instability."
+        },
+        {
+          "src": "S4",
+          "quote": "revascularization strategies for SCAD, particularly percutaneous coronary intervention (PCI), can be technically difficult and may be complicated by propagation of dissection or loss of distal flow."
+        }
+      ],
+      "name": "Percutaneous Coronary Intervention (PCI)",
+      "use": "Poor flow or instability",
+      "watch": "Risk of worsening dissection",
+      "standing": "In use"
+    },
+    {
+      "text": "Coronary artery bypass grafting (CABG) is a surgical revascularization. It is typically reserved for the most severe cases, such as those involving the left main artery, or when PCI is not successful.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CABG is reserved for the most serious cases or when PCI fails because the success rates for P-SCAD patients are lower than NP-SCAD patients."
+        },
+        {
+          "src": "S4",
+          "quote": "LM involvement defines a distinct, high-risk P-SCAD phenotype characterized by early postpartum presentation, severe clinical manifestations, and multivessel involvement, frequently necessitating surgical revascularization."
+        }
+      ],
+      "name": "Coronary Artery Bypass Grafting (CABG)",
+      "use": "Severe cases or PCI failure",
+      "watch": "Major surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "Thrombolytic drugs are often prescribed in acute coronary syndrome, but they are not recommended for P-SCAD because they can expand the dissection and worsen coronary spasms, leading to coronary rupture.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Thrombolytic treatment may be harmful and is not recommended"
+        },
+        {
+          "src": "S5",
+          "quote": "thrombolytic agents, often prescribed in ACS, are viewed as inappropriate for SCAD treatment because they could expand the dissection and worsen coronary spasms , , leading to coronary rupture."
+        }
+      ],
+      "name": "Thrombolytics",
+      "use": "Not recommended",
+      "watch": "Can worsen dissection",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Medicines that stop blood clots must be used carefully during pregnancy because of risks to the baby. The same care is needed for women before menopause who might have heavy periods.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "When treating P-SCAD patients, antiplatelets should be prescribed carefully given the risks to the fetus, and similar caution is warranted before prescribing them to premenopausal women who could be at risk for menorrhagia."
+        }
+      ],
+      "name": "Antiplatelet Therapy",
+      "use": "Prevent clots",
+      "watch": "Bleeding risk and fetal safety",
+      "standing": "In use"
+    },
+    {
+      "text": "Aspirin is part of the medical treatment used for this condition. In one small review of 16 patients, medical treatment including a beta blocker and antiplatelet therapy led to complete healing of the dissection in about one third of patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In conclusion, medical treatment including ASA, clopidogrel and betablocker therapy results in an excellent clinical and angiographic result in approximately one third of patients with P-SCAD."
+        },
+        {
+          "src": "S8",
+          "quote": "In 10/16 (63%) patients medical treatment including betablocker and antiplatelet therapy was given leading to complete resolution of the dissection in 5 of them (31% of all patients) at follow-up, whereas in the other 5 patients the dissections were persisting or even progressive."
+        }
+      ],
+      "name": "Aspirin",
+      "use": "Medical treatment for pregnancy-associated spontaneous coronary artery dissection",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "P-SCAD is not typically inherited in a simple pattern. However, some cases are associated with rare genetic variants that affect the strength of the artery walls.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S11",
+          "quote": "We, for the first time, identified a novel missense variant in the NOTCH1 gene, which appears to be a potential predisposing factor for artery fragility."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Fibromuscular dysplasia (FMD) is a condition where the artery walls are weak and lose flexibility.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because FMD affects the artery walls, causing them to lose flexibility and become weak, , its greater occurrence in women relative to men implicates estrogen—along with other hormonal factors relating to fertility treatments, chemical contraception, hormone replacement therapy, and pregnancy—in its emergence."
+        }
+      ],
+      "q": "What is FMD?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After recovery, seven women had successful later pregnancies without heart problems. Doctors should advise patients using a team approach that includes heart and pregnancy specialists.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Seven patients had successful subsequent pregnancies without cardiac complications."
+        },
+        {
+          "src": "S5",
+          "quote": "Counseling should be conducted using a multidisciplinary approach involving cardiology and obstetrics specialists."
+        }
+      ],
+      "title": "Future Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is conservative management enough for P-SCAD?",
+      "a": {
+        "text": "Conservative management is recommended for stable patients with good blood flow.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Conservative, noninvasive SCAD treatment approach is recommended for stable patients with good blood flow."
+          }
+        ]
+      },
+      "b": {
+        "text": "For patients with spontaneous coronary artery dissection linked to pregnancy, a wait-and-see strategy often did not work well. This frequently meant they needed more invasive treatments, such as angioplasty or bypass surgery.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "A conservative approach was found to be less effective for P-SCAD patients, often resulting in failure and the need for further treatment such as PCI and CABG procedure."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which artery is affected and how extensive is the dissection?",
+        "What is the plan for monitoring my heart function in the coming weeks?",
+        "Are there any signs of a related condition like fibromuscular dysplasia that I should be screened for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Why was this specific treatment chosen over a more conservative approach?",
+        "What are the risks of the procedure for my current pregnancy or breastfeeding status?",
+        "How will my medications be adjusted as I recover and if I plan to have more children?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What is my risk of having another dissection in the future?",
+        "What should I look for that would mean I need to go back to the hospital?",
+        "How should I prepare for a future pregnancy if I decide to have more children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of P-SCAD is not fully understood. More research is needed to discover potential triggers during pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More research is needed to discover potential triggers during pregnancy, which is also supported by Tweet et al"
+        },
+        {
+          "src": "S11",
+          "quote": "Although it has been recognized as one of the genetically mediated vascular disorders, the genetic pathogenesis of SCAD remains obscure to date."
+        }
+      ]
+    },
+    {
+      "text": "More research into the blood vessel and hormone changes in SCAD may help explain why the P-SCAD type is more severe. This could also help doctors sort patients by risk and tailor treatment to each person.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Further investigation into the vascular and hormonal mechanisms of SCAD may clarify why the P-SCAD phenotype is associated with more severe presentation and inform risk-stratification strategies to guide individualized management."
+        }
+      ]
+    }
+  ]
+}

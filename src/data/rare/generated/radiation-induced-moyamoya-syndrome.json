@@ -1,0 +1,321 @@
+{
+  "orpha": "726832",
+  "slug": "radiation-induced-moyamoya-syndrome",
+  "name": "Radiation-induced Moyamoya syndrome",
+  "synonyms": [
+    "RIMMS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:726832",
+      "url": "https://www.orpha.net/en/disease/detail/726832",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Scala 2020: Radiation-Induced Moyamoya Syndrome in Children with Brain Tumors: Case Series and Literature Review",
+      "url": "https://doi.org/10.1016/j.wneu.2019.11.155",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Elkatatny 2023: The incidence of radiation-induced moyamoya among pediatric brain tumor patients who received photon radiation versus those who received proton beam therapy: a systematic review",
+      "url": "https://doi.org/10.1007/s10143-023-02055-8",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Scala 2019: Radiation-Induced Moyamoya Syndrome After Proton Therapy in Child with Clival Chordoma: Natural History and Surgical Treatment",
+      "url": "https://doi.org/10.1016/j.wneu.2018.12.048",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Radiation-induced moyamoya syndrome can occur after radiation treatment. It can cause strokes and is more common in younger children.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The risk of developing RIMS is higher in younger children, in patients with optic pathway glioma, and in those receiving higher radiation doses."
+      },
+      {
+        "src": "S2",
+        "quote": "Headache is the most common presenting symptom and cerebral infarction is frequent."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Risk factors for developing RIMS include younger age at the time of radiation, a diagnosis of optic pathway glioma, and the receipt of higher radiation doses. The condition can occur after both photon and proton beam therapy, although some reviews suggest a higher incidence following proton therapy, particularly in children under five years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk of developing RIMS is higher in younger children, in patients with optic pathway glioma, and in those receiving higher radiation doses."
+        },
+        {
+          "src": "S3",
+          "quote": "In this review, we report that the incidence of moyamoya syndrome after receiving proton beam therapy is almost double that of photon-induced moyamoya syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients who received proton beam therapy for the management of pediatric brain tumors are more likely to develop moyamoya syndrome at the age of less than 5 years."
+        }
+      ]
+    },
+    {
+      "text": "The most common presenting symptom is headache, and cerebral infarction (stroke) is a frequent complication. Strict neuroimaging surveillance is recommended for all patients treated with radiotherapy, including those who received proton beam therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Headache is the most common presenting symptom and cerebral infarction is frequent."
+        },
+        {
+          "src": "S4",
+          "quote": "Regardless of the presence of known risk factors for MMS, strict neuroimaging surveillance is indicated in all patients treated with radiotherapy including those receiving proton beam therapy."
+        }
+      ]
+    },
+    {
+      "text": "Surgical revascularization, such as pial synangiosis or encephaloduroarteriosynangiosis, is the preferred treatment. In case series, these procedures have led to the growth of new blood vessels and clinical improvement or stability in all patients. Medical therapy alone has not been shown to significantly affect the clinical course.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The preferred surgical techniques were pial synangiosis and encephaloduroarteriosynangiosis."
+        },
+        {
+          "src": "S2",
+          "quote": "In our case series, surgical revascularization led to neovascularization, with clinical improvement or stability in all patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Medical therapy did not significantly affect the clinical course."
+        }
+      ]
+    },
+    {
+      "text": "Prevention strategies include the use of new radiation techniques, such as intensity-modulated radiation therapy, and increasing dose saving for organs at risk. Prompt diagnosis and early surgical revascularization are considered pivotal in decreasing the clinical impact of this complication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The use of new techniques, such as the intensity-modulated RT, and the increasing dose saving for the organs at risk, are essential to prevent iatrogenic vasculopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Prompt diagnosis and early surgical revascularization play a pivotal role in decreasing the clinical impact of this complication."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Headache is the most common symptom.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Headache is the most common presenting symptom and cerebral infarction is frequent."
+        }
+      ],
+      "value": "Headache"
+    },
+    {
+      "text": "The risk is higher in younger children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk of developing RIMS is higher in younger children, in patients with optic pathway glioma, and in those receiving higher radiation doses."
+        }
+      ],
+      "value": "Younger age"
+    },
+    {
+      "text": "Surgery can lead to clinical improvement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In our case series, surgical revascularization led to neovascularization, with clinical improvement or stability in all patients."
+        }
+      ],
+      "value": "Surgical improvement"
+    },
+    {
+      "text": "It can occur after proton therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the better toxicity profile of proton beam therapy, the risk of moyamoya syndrome still exists."
+        }
+      ],
+      "value": "Proton therapy risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Radiation treatment for a brain tumor can damage the blood vessels in the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With the increasing diffusion of this treatment, iatrogenic damage to cerebrovascular tissues contouring the radiation target volume has become the subject of debate, especially radiation-induced moyamoya syndrome (RIMS)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically starts in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood/Adolescence",
+      "title": "Age of onset"
+    },
+    {
+      "text": "Children under five are at a higher risk, especially after proton therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients who received proton beam therapy for the management of pediatric brain tumors are more likely to develop moyamoya syndrome at the age of less than 5 years."
+        }
+      ],
+      "age": "Under 5 years",
+      "title": "High-risk age group"
+    },
+    {
+      "text": "Most cases after proton therapy are diagnosed within the first two years after treatment ends.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Meanwhile, most patients with proton-induced moyamoya are more likely to be diagnosed within the first 2 years after the completion of their proton beam therapy."
+        }
+      ],
+      "age": "Within 2 years post-treatment",
+      "title": "Typical diagnosis window"
+    }
+  ],
+  "body": [],
+  "checks": [
+    {
+      "text": "Strict neuroimaging surveillance is recommended for all patients treated with radiotherapy, including those who received proton beam therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regardless of the presence of known risk factors for MMS, strict neuroimaging surveillance is indicated in all patients treated with radiotherapy including those receiving proton beam therapy."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Neuroimaging",
+      "who": "All patients treated with radiotherapy",
+      "start": "After radiotherapy",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is found using neuroimaging scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regardless of the presence of known risk factors for MMS, strict neuroimaging surveillance is indicated in all patients treated with radiotherapy including those receiving proton beam therapy."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgical revascularization, such as pial synangiosis or encephaloduroarteriosynangiosis, is used to create new blood flow to the brain. In a case series, this led to the growth of new vessels and clinical improvement or stability in all patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The preferred surgical techniques were pial synangiosis and encephaloduroarteriosynangiosis."
+        },
+        {
+          "src": "S2",
+          "quote": "In our case series, surgical revascularization led to neovascularization, with clinical improvement or stability in all patients."
+        }
+      ],
+      "name": "Surgical revascularization",
+      "use": "To improve blood flow to the brain",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is proton therapy more likely to cause moyamoya than photon therapy?",
+      "a": {
+        "text": "One review says that moyamoya syndrome, a rare narrowing of the brain's blood vessels, happens almost twice as often after proton beam therapy as after photon therapy.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In this review, we report that the incidence of moyamoya syndrome after receiving proton beam therapy is almost double that of photon-induced moyamoya syndrome."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that proton therapy has a better side effect profile due to its physical properties, though the risk of moyamoya still exists.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The better side effects profile of proton beam therapy compared with that of photon radiation therapy is due to its physical properties, mainly the sharp dose fall-off after energy deposition in the Bragg peak."
+          },
+          {
+            "src": "S3",
+            "quote": "Despite the better toxicity profile of proton beam therapy, the risk of moyamoya syndrome still exists."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to check the blood vessels in the brain?",
+        "How often should we have these scans?",
+        "What are the signs of a stroke we should watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is surgery the best option for my child?",
+        "What are the risks of the surgery?",
+        "What can we expect after the surgery?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Can my child go back to school?",
+        "Are there any activities we should avoid?",
+        "Who should we contact if symptoms change?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact point prevalence of this condition worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

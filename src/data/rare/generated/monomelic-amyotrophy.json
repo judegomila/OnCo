@@ -1,0 +1,599 @@
+{
+  "orpha": "65684",
+  "slug": "monomelic-amyotrophy",
+  "name": "Monomelic amyotrophy",
+  "synonyms": [
+    "Benign focal amyotrophy",
+    "Hirayama disease",
+    "JMADUE",
+    "Juvenile muscular atrophy of distal upper extremity",
+    "Juvenile muscular atrophy of the distal upper limb"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:65684",
+      "url": "https://www.orpha.net/en/disease/detail/65684",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Srivastava 2020: Surgical Management of Hirayama Disease: A Rare Entity with Unusual Clinical Features",
+      "url": "https://doi.org/10.4103/ajns.ajns_291_19",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sharma 2024: Venous pathology targeted surgical management in Hirayama disease: A comprehensive case series of nine cases exploring this potential etiology",
+      "url": "https://doi.org/10.4103/jcvjs.jcvjs_179_23",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Kurland 2023: Surgical management of Hirayama disease in a pediatric patient presenting with severe cervical kyphosis and focal myelopathy: illustrative case",
+      "url": "https://doi.org/10.3171/case22544",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Wang 2021: Update on the Pathogenesis, Clinical Diagnosis, and Treatment of Hirayama Disease",
+      "url": "https://doi.org/10.3389/fneur.2021.811943",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gao 2022: Do patients with Hirayama disease require surgical treatment? A review of the literature",
+      "url": "https://doi.org/10.5582/irdr.2022.01105",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Prablek 2024: Anterior cervical discectomy and fusion for the treatment of pediatric Hirayama disease",
+      "url": "https://doi.org/10.1007/s00381-024-06281-3",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Nalini 2014: Monomelic amyotrophy: clinical profile and natural history of 279 cases seen over 35 years (1976-2010)",
+      "url": "https://doi.org/10.3109/21678421.2014.903976",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Vengalil 2024: Monomelic Amyotrophy/Hirayama Disease: Surgical Outcome in a Large Cohort of Indian Patients",
+      "url": "https://doi.org/10.1016/j.wneu.2023.11.087",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Chen 2023: The role of leisure-time physical activity in maintaining cervical lordosis after anterior cervical fusion and its impact on the motor function in patients with hirayama disease: a retrospective cohort analysis",
+      "url": "https://doi.org/10.1186/s12891-023-07038-w",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Zubair 2024: Long term quality of life follow-up and functional impairment study in patients with Hirayama disease",
+      "url": "https://doi.org/10.1016/j.jns.2024.122952",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hirayama disease is a rare condition that causes weakness in the forearm and hand, most often in young men. It is thought to be caused by the spinal cord being compressed when the neck bends forward.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Hirayama disease (HD) is a rare type of cervical myelopathy in young males due to neck flexion causing cervical cord atrophy and asymmetric flattening with preferential involvement of anterior horn cells of the spinal cord."
+      },
+      {
+        "src": "S3",
+        "quote": "This is due to forward displacement of the cord during neck flexion getting compressed between the posterior part of the vertebral body and the posterior dura."
+      },
+      {
+        "src": "S3",
+        "quote": "Most cases report an asymmetric lower motor neuron type of weakness predominantly involving the forearm and hand muscles."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The proposed mechanism involves repeated neck flexion causing the spinal cord to be compressed between the vertebral body and the posterior dura. This leads to reduced blood flow to the anterior horn cells and atrophy of the spinal cord.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is due to forward displacement of the cord during neck flexion getting compressed between the posterior part of the vertebral body and the posterior dura."
+        },
+        {
+          "src": "S3",
+          "quote": "Repeated neck flexion causes gradual cord changes which include ischemia of anterior horn cells (AHCs) and cord atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically progresses for 2 to 5 years before reaching a plateau and becoming self-limiting. Sensory loss, autonomic dysfunction, and upper motor neuron signs are rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural history of this disease reaches a plateau in terms of neurological involvement after 2-5 years and is considered a self-remitting disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "Sensory, autonomic system involvement and upper motor neuron signs are rare."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily based on clinical features and dynamic magnetic resonance imaging (MRI) of the cervical spine, which shows forward displacement of the posterior dural sac during neck flexion. Electrophysiological studies show signs of chronic motor axon denervation with the likely site being the anterior horn cell.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MRI is very important to confirm clinical suspect of HD, and a standardized MRI protocol using axial and sagittal images in both neutral and flexed position is needed to make diagnosis and to follow-up affected patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Flexion MRI showed forward displacement of posterior dural sac and revealed a T2-weighted hypointense space posterior to the dural sac which was getting corrected on neck extension."
+        },
+        {
+          "src": "S3",
+          "quote": "The nerve conduction studies/electromyography (EMG) findings were in synchronicity with the MRI report with signs of chronic motor axon denervation with likely site being the AHC."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to avoid neck flexion. Conservative management with a cervical collar is first-line, but surgical intervention is an option for patients who do not improve.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Finally, the main purpose of treatment is to avoid neck flexion. Cervical collar is the first-line treatment for HD, while several surgical methods are available and have achieved satisfactory results."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical intervention remains an option in patients who do not improve with cervical collar."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HD is mainly seen in young males of Asian ethnicity in the second and third decades of life."
+        }
+      ],
+      "value": "Young males"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Mean age of onset was 19.5 ± 4.18 years."
+        }
+      ],
+      "value": "19.5 years"
+    },
+    {
+      "text": "Duration of progression",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural history of this disease reaches a plateau in terms of neurological involvement after 2-5 years and is considered a self-remitting disorder."
+        }
+      ],
+      "value": "2-5 years"
+    },
+    {
+      "text": "Prevalence in Japan",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "in a Japanese survey, the prevalence was estimated at 1/30,000 people."
+        }
+      ],
+      "value": "1/30,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition may stem from a mismatch between the lengths of the spinal cord and the spinal canal during growth spurts, in combination with weak neck extensors.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "it may stem from a mismatch between the spinal cord and canal lengths during growth spurts in combination with weak neck extensors."
+        }
+      ]
+    },
+    {
+      "text": "When the neck bends forward, the spinal cord is displaced forward and compressed between the vertebral body and the posterior dura.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is due to forward displacement of the cord during neck flexion getting compressed between the posterior part of the vertebral body and the posterior dura."
+        }
+      ]
+    },
+    {
+      "text": "Repeated neck flexion causes reduced blood flow to the anterior horn cells of the spinal cord.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated neck flexion causes gradual cord changes which include ischemia of anterior horn cells (AHCs) and cord atrophy."
+        }
+      ]
+    },
+    {
+      "text": "Over time, these nerve cells are damaged, leading to handgrip weakness and difficulty with fine activities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated neck flexion causes gradual cord changes which include ischemia of anterior horn cells (AHCs) and cord atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "This causes the persistence of symptoms such as handgrip weakness, difficulty in writing and other fine activities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adolescence (typically 15-20 years): Symptoms include weakness and wasting of the hand and forearm muscles, in one or both arms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease preferentially affects young men between 15 and 20 years of age and is characterized by muscle weakness and atrophy in the distal portion of one or both upper limbs."
+        }
+      ],
+      "age": "15-20 years",
+      "title": "Onset"
+    },
+    {
+      "text": "Progression (2-5 years): The weakness and wasting gradually worsen over a period of 2 to 5 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural history of this disease reaches a plateau in terms of neurological involvement after 2-5 years and is considered a self-remitting disorder."
+        }
+      ],
+      "age": "2-5 years after onset",
+      "title": "Progression"
+    },
+    {
+      "text": "After 2 to 5 years, the disease typically stops progressing and becomes self-limiting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural history of this disease reaches a plateau in terms of neurological involvement after 2-5 years and is considered a self-remitting disorder."
+        }
+      ],
+      "age": "After 2-5 years",
+      "title": "Plateau"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lower cervical spinal cord can become atrophied, with reduced blood flow to the anterior horn cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated neck flexion causes gradual cord changes which include ischemia of anterior horn cells (AHCs) and cord atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "HD differs from classical types of motor neuron disease because of its nonprogressive course and pathologic finding of chronic microcirculatory changes in the territory of anterior spinal artery supplying the anterior horn cells of lower cervical cord."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "Weakness and wasting of the muscles in the hand and forearm are the main features, with the brachioradialis muscle typically spared, giving a characteristic oblique appearance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HD is characterized by the insidious onset of unilateral or asymmetric atrophy of hand and forearm with sparing of brachioradialis muscle giving a characteristic appearance of oblique amyotrophy involving C7, C8, and T1 myotomes."
+        }
+      ],
+      "part": "Hand and forearm",
+      "name": "Hand and forearm"
+    },
+    {
+      "text": "The cervical spine may show a loss of normal curvature (lordosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Plain radiographs revealed loss of cervical lordosis."
+        }
+      ],
+      "part": "Neck",
+      "name": "Neck"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Magnetic resonance imaging (MRI) of the cervical spine in neutral and flexed positions is used to confirm the diagnosis and follow the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MRI is very important to confirm clinical suspect of HD, and a standardized MRI protocol using axial and sagittal images in both neutral and flexed position is needed to make diagnosis and to follow-up affected patients."
+        }
+      ],
+      "organ": "Cervical spine",
+      "test": "MRI",
+      "who": "Patients with suspected or confirmed Hirayama disease",
+      "start": "At diagnosis",
+      "repeat": "As needed for follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of clinical features, electrophysiological studies, and magnetic resonance imaging (MRI).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis was made based on the Huashan diagnostic criteria which includes clinical manifestation, imaging, and electrophysiology."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include insidious onset of weakness and wasting of the hand and forearm muscles, usually in one arm, with sparing of the brachioradialis muscle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HD is characterized by the insidious onset of unilateral or asymmetric atrophy of hand and forearm with sparing of brachioradialis muscle giving a characteristic appearance of oblique amyotrophy involving C7, C8, and T1 myotomes."
+        }
+      ]
+    },
+    {
+      "text": "Electrophysiological studies (nerve conduction studies and electromyography) show signs of damage to the anterior horn cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The nerve conduction studies/electromyography (EMG) findings were in synchronicity with the MRI report with signs of chronic motor axon denervation with likely site being the AHC."
+        }
+      ]
+    },
+    {
+      "text": "MRI of the cervical spine in neutral and flexed positions is the key imaging test. It shows forward displacement of the posterior dural sac and a space behind the dural sac during neck flexion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MRI is very important to confirm clinical suspect of HD, and a standardized MRI protocol using axial and sagittal images in both neutral and flexed position is needed to make diagnosis and to follow-up affected patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Flexion MRI showed forward displacement of posterior dural sac and revealed a T2-weighted hypointense space posterior to the dural sac which was getting corrected on neck extension."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, if MRI is inconclusive, a computed tomography (CT) venogram of the cervical spine may be used to show engorged veins.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In cases where magnetic resonance imaging (MRI) failed to demonstrate engorged veins, a computed tomography (CT) venogram of the cervical spine was used as an imaging tool."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "These conditions can be ruled out by clinical examination and electromyography.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis of peripheral nerve entrapment and thoracic outlet syndrome was ruled out clinically and EMG studies."
+        }
+      ],
+      "name": "Peripheral nerve entrapment and thoracic outlet syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A cervical collar is used to limit neck flexion. It is the first-line treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Cervical collar is the first-line treatment for HD, while several surgical methods are available and have achieved satisfactory results."
+        },
+        {
+          "src": "S3",
+          "quote": "The treatment of HD involves cervical collar immobilization in neck extension; however, this requires compliance with collar for a prolonged duration."
+        }
+      ],
+      "name": "Cervical collar",
+      "use": "To limit neck flexion",
+      "watch": "Requires strict compliance for a prolonged duration.",
+      "standing": "In use"
+    },
+    {
+      "text": "Posterior cervical fixation without fusion is a surgical option for patients who do not improve with a cervical collar.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical intervention remains an option in patients who do not improve with cervical collar."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical treatment modalities include posterior cervical fixation without decompression and fusion, as described by Xu et al ."
+        }
+      ],
+      "name": "Posterior cervical fixation without fusion",
+      "use": "For patients who do not improve with a cervical collar",
+      "watch": "Surgical risks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Another operation described is cervical duraplasty with tenting sutures through laminoplasty. This procedure opens the space around the spinal cord to relieve pressure. It aims to keep the neck straight and allow normal movement. In young people with Hirayama disease, it has been used without major problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cervical duraplasty with tenting sutures through laminoplasty is another described surgical technique. This technique leads to spinal cord decompression with the preservation of cervical alignment and local physiological motion in young patients with HD without major complications."
+        }
+      ],
+      "name": "Cervical duraplasty with tenting sutures",
+      "use": "To decompress the spinal cord while preserving neck movement",
+      "watch": "Surgical risks.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of Hirayama disease is unknown. It is usually a sporadic condition, meaning it occurs by chance and is not inherited from a parent. However, a few cases of familial occurrence have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "Hirayama disease (HD) is a sporadic juvenile muscular atrophy which affects muscles of forearm and hand."
+        },
+        {
+          "src": "S4",
+          "quote": "At the present time, no genetic predisposition has been highlighted; however, familial cases have been reported."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The weakness of the hand can make fine motor tasks like writing difficult. Physiotherapy to strengthen the neck muscles is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This causes the persistence of symptoms such as handgrip weakness, difficulty in writing and other fine activities."
+        },
+        {
+          "src": "S7",
+          "quote": "Physiotherapy to strengthen cervical extensors is also recommended."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Physiotherapy to strengthen the neck muscles is recommended. After surgery, leisure-time physical activity may help maintain cervical lordosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Physiotherapy to strengthen cervical extensors is also recommended."
+        },
+        {
+          "src": "S27",
+          "quote": "Postoperative LTPA has a positive effect on recovery/maintenance of cervical lordosis after operation, which may alleviate the motor unit loss of distal upper limbs in HD patients."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "The condition can affect quality of life, although most patients remain functional with limitations.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Overall, QOL was affected by HD though most patients were functional with limitations."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best surgical approach?",
+      "a": {
+        "text": "Some sources suggest that anterior cervical discectomy and fusion (ACDF) is the best surgical approach.",
+        "evidence": [
+          {
+            "src": "S25",
+            "quote": "Anterior cervical discectomy and fusion (ACDF) is identified as the best surgical approach."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest that posterior cervical fixation without fusion or laminectomy with venous coagulation are effective and preserve neck movement.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Surgical treatment modalities include posterior cervical fixation without decompression and fusion, as described by Xu et al ."
+          },
+          {
+            "src": "S4",
+            "quote": "Surgical management with laminectomy and venous coagulation with or without expansile laminoplasty has delivered consistent improvement in neurological outcomes and long-term disease stabilization without the restriction of movements and lesser complications."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is surgery necessary for all patients?",
+      "a": {
+        "text": "Some sources advocate for a conservative approach with a cervical collar as the first-line treatment, with surgery as an option for those who do not improve.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Cervical collar is the first-line treatment for HD, while several surgical methods are available and have achieved satisfactory results."
+          },
+          {
+            "src": "S3",
+            "quote": "Surgical intervention remains an option in patients who do not improve with cervical collar."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest that early surgical intervention during the progressive phase may be beneficial to prevent long-term disability.",
+        "evidence": [
+          {
+            "src": "S25",
+            "quote": "Because motor disability ensues over time, early surgical intervention during the progressive phase is advocated."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's hand weakness?",
+        "What tests are needed to confirm the diagnosis?",
+        "How will this condition affect my child's daily activities in the long term?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the benefits and risks of using a cervical collar?",
+        "Is my child a candidate for surgery, and if so, which type is recommended?",
+        "What is the expected outcome of the proposed treatment?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will my child need follow-up appointments and MRI scans?",
+        "What signs should we watch for that might indicate the condition is worsening?",
+        "What kind of physiotherapy or occupational therapy would be helpful?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Hirayama disease is not fully understood. Several theories have been proposed, and the exact factors that cause cervical venous dilatations remain unsolved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology and the exact cause of HD largely remain debatable and rely on the understanding of few theories which have been put forward."
+        },
+        {
+          "src": "S4",
+          "quote": "The question that remains unsolved is the exact factors that cause these cervical venous dilatations and also the long-term follow-up after coagulation to look for recurrence and stability of the cervical spine."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes after different surgical procedures are not well established, and more research is needed to determine the best approach.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "However, no studies have compared the advantages and limitations of the two surgical methods."
+        },
+        {
+          "src": "S15",
+          "quote": "However, comprehensive research is crucial for evolving diagnosis and treatment paradigms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "orpha": "246",
+  "slug": "postaxial-acrofacial-dysostosis",
+  "name": "Postaxial acrofacial dysostosis",
+  "synonyms": [
+    "Acrofacial dysostosis, Genee-Wiedemann type",
+    "Mandibulofacial dysostosis with postaxial limb anomalies",
+    "Miller syndrome",
+    "POADS",
+    "Postaxial acrodysostosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:246",
+      "url": "https://www.orpha.net/en/disease/detail/246",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Richards 1987: Miller's syndrome. Anaesthetic management of postaxial acrofacial dysostosis",
+      "url": "https://doi.org/10.1111/j.1365-2044.1987.tb04114.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "van 2025: Unveiling the Phenotypic Spectrum of Miller Syndrome: A Systematic Review",
+      "url": "https://doi.org/10.1097/scs.0000000000011501",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Aubert 2026: The Phenotypic Spectrum of Miller Syndrome: Insight From a French Cohort",
+      "url": "https://doi.org/10.1111/cge.70015",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Postaxial acrofacial dysostosis is also known as Miller syndrome. It is an inherited condition caused by changes in the DHODH gene. Parents pass it on in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Postaxial acrofacial dysostosis. ORPHA:246. Also called: Acrofacial dysostosis, Genee-Wiedemann type; Mandibulofacial dysostosis with postaxial limb anomalies; Miller syndrome; POADS; Postaxial acrodysostosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: DHODH."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Postaxial acrofacial dysostosis is a very rare condition. It belongs to a group of disorders called facial dysostosis syndromes. This condition causes problems with the face, skull, and limbs. It is estimated to affect fewer than one in a million newborns. The condition is passed down in an autosomal recessive pattern. This means a child must inherit two faulty copies of a specific gene. The problem is caused by harmful changes in both copies of the dihydroorotate dehydrogenase (DHODH) gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Miller syndrome, also referred to as postaxial acrofacial dysostosis syndrome (POADS), Genée-Wiedemann syndrome, and Wildervanck-Smith syndrome (OMIM #263750), is a rare condition within the group of facial dysostosis syndromes, characterized by craniofacial and limb anomalies. Although the exact prevalence of Miller syndrome is currently still unknown, it is estimated to affect less than one in a million newborns. The condition follows an autosomal recessive inheritance pattern and is attributed to biallelic pathogenic variants in the dihydroorotate dehydrogenase ( DHODH ) gene, a discovery made around 2010."
+        }
+      ]
+    },
+    {
+      "text": "A review of 44 cases showed that facial and skull problems were very common. These included an underdeveloped middle part of the face (72.7%) and a small lower jaw (75.0%). Clefts in the mouth or face were seen in 77.3% of cases. Eyelid problems occurred in 70.5% of cases. Problems with the outer ear were found in 63.6% of cases. Limb problems were present in every single case. These mainly affected the hands (95.5%), forearms (52.3%), and feet (90.9%).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In total, 44 cases of Miller syndrome were found, with only 18.2% having genetic confirmation. Craniofacial anomalies were prominent, including midface hypoplasia (72.7%) and micrognathia (75.0%), orofacial clefts (77.3%), eyelid anomalies (70.5%), and external ear anomalies (63.6%). Limb anomalies were present in all cases, primarily involving the hands (95.5%), forearms (52.3%), and feet (90.9%)."
+        }
+      ]
+    },
+    {
+      "text": "The DHODH gene makes a key protein. This protein works inside the mitochondria, which are the energy centers of cells. It is part of the process that creates pyrimidines from scratch. Scientists do not yet know exactly how this gene affects early development. The physical features of Miller syndrome look very similar to other facial dysostosis syndromes. For example, Treacher-Collins syndrome usually does not involve limb problems. Nager syndrome often has more prominent problems on the inner side of the limbs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This gene, located at chromosome 16q22.2, encodes an integral protein involved in the de novo pyrimidine biosynthesis pathway within mitochondria. The precise role of DHODH in embryonal development, however, remains unknown at this point. Phenotypic characteristics in Miller syndrome closely resemble those found in other facial dysostosis syndromes, such as Treacher-Collins syndrome, which typically lacks limb anomalies, and Nager syndrome, where preaxial limb anomalies are generally more prominent."
+        }
+      ]
+    },
+    {
+      "text": "A group of 10 people from seven families in France showed new findings. Several members of one family, where the parents are related, had optic atrophy. This is damage to the nerve that carries vision. The typical limb defects, such as missing fifth fingers or toes, matched earlier descriptions. However, problems with the inner side of the limbs were frequent. This included underdeveloped thumbs and shins. Congenital heart defects were common, mostly holes in the wall between the heart’s upper chambers. All living individuals in this group had normal brain and nervous system development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We present a cohort of 10 individuals from seven families affected by Miller syndrome, spanning the prenatal stage to 46 years of age. We report on the largest cohort of Miller syndrome to date, which highlights novel findings, including optic atrophy in multiple members of one consanguineous family. The typical postaxial limb defects, including the absence of the 5th digit, were consistent with prior descriptions, but we highlighted the frequent involvement of preaxial structures (thumb and tibial hypoplasia). A higher incidence of camptodactyly and the presence of facial nevus in two patients were notable findings. Congenital heart defects, primarily atrial septal defects, were common, and all living individuals had normal neurodevelopment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fewer than 1 in 1,000,000 people worldwide have this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: DHODH."
+        }
+      ],
+      "value": "DHODH"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The DHODH gene makes a protein that helps make pyrimidines in the mitochondria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This gene, located at chromosome 16q22.2, encodes an integral protein involved in the de novo pyrimidine biosynthesis pathway within mitochondria."
+        }
+      ]
+    },
+    {
+      "text": "The condition starts before birth or in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts before birth or in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth and in the newborn period"
+    }
+  ],
+  "body": [
+    {
+      "text": "Underdevelopment of the midface and lower jaw (micrognathia) is very common, along with cleft palate and cleft lip.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypoplasia of craniofacial structures was the most prevalent (N=39, 88.6%), including micrognathia (N=33, 75.0%) and various degrees of midface hypoplasia (N=32, 72.7%). The majority of cases were also reported to have an orofacial cleft (N=34, 77.3%)."
+        }
+      ],
+      "part": "Face and jaws",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "Eyelid anomalies such as slanting eye openings, ectropion (turned-out eyelids), and colobomas (gaps in the eyelid) are frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Eyelid anomalies were also prevalent, affecting at least 31 cases (70.5%). Slanting palpebral fissures were reported the most (N=19, 43.2%), both up-slanting (N=6, 13.6%) and down-slanting (N=13, 29.5%). Other frequently reported eyelid anomalies included ectropion (N=14, 31.8%), blepharophimosis (N=8, 18.2%), absent or scarce (medial) lower eyelashes (N=8, 18.2%), and colobomas of the upper or lower eyelids (N=9, 20.5%)."
+        }
+      ],
+      "part": "Eyes and eyelids",
+      "name": "Eyes"
+    },
+    {
+      "text": "External ear anomalies like cupped ears and low-set ears are common. Middle ear anomalies were described in 4 cases. Hearing loss was reported in 8 cases, and 6 cases had at least bilateral conductive hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "External ear anomalies were observed in 28 cases (63.6%). Cupped ears (N=20, 45.5%) and low-set ears (N=13, 29.5%) were the most frequently reported anomalies. Middle ear anomalies seemed less prevalent and were only described in 4 cases (9.1%). ,, Few studies reported findings on hearing, but in those that did, hearing loss was reported in 8 cases (18.2%), and normal hearing was observed in 10 patients (22.7%). Six cases (13.6%) were further specified as having at least bilateral conductive hearing loss."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Limb anomalies are present in all cases, primarily involving the hands, forearms, and feet. This includes absent or malformed fifth fingers and toes, syndactyly (joined fingers), and thumb abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Extracraniofacial anomalies were also frequently reported, with limb anomalies being a prominent feature in all patients. These limb anomalies primarily involved the hands (N=42, 95.5%), forearms (N=23, 52.3%), and feet (N=40, 90.9%). In both the hands and the feet, the most commonly reported anomalies were absent or malformed 5 th ray(s) (N=39, 88.6%; N=36, 81.8%, respectively), along with syndactyly of nonspecific rays (N=11, 25.0%; N=8, 18.2%, respectively). In addition, thumb absence or malformation was frequently described (N=17, 38.6%), as well as camptodactyly (N=7, 15.9%), a single palmar crease(s) (N=5, 11.4%), and carpal fusions (N=4, 9.1%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Congenital heart defects, such as ventricular septal defects and atrial septal defects, have been reported in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cardiac anomalies were documented in 7 cases (15.9%), encompassing ventricular septal defects (N=4, 9.1%), patent ductus arteriosus (N=2, 4.5%), atrial septal defects (N=1, 2.3%), and tricuspid valve insufficiency (N=1, 2.3%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Doctors confirmed that at least 24 children (54.5%) developed their thinking skills normally. Five children (11.4%) had problems with their thinking skills. In at least one of these five, the cause was a lack of oxygen around the time of birth and a small head size. The other four children had mild delays in learning to speak or reaching normal developmental steps.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Normal cognitive development was confirmed in at least 24 cases (54.5%). Abnormal cognitive development was reported in 5 cases (11.4%) with at least one case attributed to perinatal hypoxia and microcephaly. The 4 remaining cases had mild delays in the development of speech or the achievement of developmental milestones."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is rare and has features similar to other facial dysostosis syndromes, which can make it difficult to distinguish from them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The phenotypic overlap and variability, together with their rarity, can pose challenges in distinguishing between facial dysostosis syndromes for (targeted) genetic testing, accurately informing clinicians and parents in case of prenatal diagnosis, and genetic counseling for family planning."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Treacher-Collins syndrome typically lacks limb anomalies, whereas limb anomalies are universally present in Miller syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Phenotypic characteristics in Miller syndrome closely resemble those found in other facial dysostosis syndromes, such as Treacher-Collins syndrome, which typically lacks limb anomalies, and Nager syndrome, where preaxial limb anomalies are generally more prominent."
+        },
+        {
+          "src": "S4",
+          "quote": "Limb anomalies were universally present in Nager and Miller syndrome patients, whereas rare in Treacher-Collins syndrome."
+        }
+      ],
+      "name": "Treacher-Collins syndrome"
+    },
+    {
+      "text": "In Nager syndrome, preaxial limb anomalies (affecting the thumb side) are generally more prominent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Phenotypic characteristics in Miller syndrome closely resemble those found in other facial dysostosis syndromes, such as Treacher-Collins syndrome, which typically lacks limb anomalies, and Nager syndrome, where preaxial limb anomalies are generally more prominent."
+        }
+      ],
+      "name": "Nager syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment is generally similar to that for other facial dysostosis syndromes. It is tailored to each patient. It is important to check for any differences between these syndromes. These differences might need extra care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Furthermore, although the treatment of facial dysostosis syndromes is broadly similar and personalized to the patient, it is important to rule out potential differences between the syndromes that may require additional attention, especially given their diverse aetiology."
+        }
+      ],
+      "name": "Personalized care",
+      "use": "Management of facial and limb anomalies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anaesthetic management requires special attention due to the specific problems that may be encountered when dealing with this syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The anaesthetic management is discussed and the problems which may be encountered when dealing with this syndrome are highlighted."
+        }
+      ],
+      "name": "Anaesthetic management",
+      "use": "Surgical procedures",
+      "watch": "Problems may be encountered",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition follows an autosomal recessive inheritance pattern. This means a child must inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "Distinguishing between facial dysostosis syndromes can pose challenges for genetic counseling for family planning and for informing parents in case of prenatal diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The phenotypic overlap and variability, together with their rarity, can pose challenges in distinguishing between facial dysostosis syndromes for (targeted) genetic testing, accurately informing clinicians and parents in case of prenatal diagnosis, and genetic counseling for family planning."
+        }
+      ],
+      "q": "Genetic counseling"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a French cohort, all living individuals had normal neurodevelopment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital heart defects, primarily atrial septal defects, were common, and all living individuals had normal neurodevelopment."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Finding the condition early in pregnancy is very important. This is especially true if there are major limb or heart problems. Early diagnosis helps with care and genetic advice.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early prenatal diagnosis, particularly in the presence of cardinal limb and cardiac malformations, is crucial for management and genetic counseling."
+        }
+      ],
+      "title": "Prenatal diagnosis"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific features led to the diagnosis of Miller syndrome?",
+        "Has genetic testing confirmed the diagnosis?",
+        "How does this condition differ from similar syndromes like Treacher-Collins or Nager?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What are the specific anaesthetic risks for my child?",
+        "What kind of specialized care is needed for the facial and limb differences?",
+        "How often should we have check-ups for hearing and heart health?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "What does autosomal recessive inheritance mean for our other children?",
+        "Can we get genetic counseling for family planning?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The precise role of the DHODH gene in embryonal development remains unknown.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The precise role of DHODH in embryonal development, however, remains unknown at this point."
+        }
+      ]
+    },
+    {
+      "text": "The exact prevalence of Miller syndrome is currently still unknown.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the exact prevalence of Miller syndrome is currently still unknown, it is estimated to affect less than one in a million newborns."
+        }
+      ]
+    }
+  ]
+}

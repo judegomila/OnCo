@@ -1,0 +1,257 @@
+{
+  "orpha": "168",
+  "slug": "loose-anagen-syndrome",
+  "name": "Loose anagen syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:168",
+      "url": "https://www.orpha.net/en/disease/detail/168",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cantatore-Francis 2009: Practical guidelines for evaluation of loose anagen hair syndrome",
+      "url": "https://doi.org/10.1001/archdermatol.2009.220",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shenderey 2026: Loose Anagen Hair Syndrome: A Scoping Review",
+      "url": "https://doi.org/10.1111/pde.70342",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Reynolds 2026: PPP1CB-Related Noonan Syndrome with Loose Anagen Hair: A Systematic Review",
+      "url": "https://doi.org/10.3390/genes17060603",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Loose anagen syndrome is a rare, non-scarring hair loss condition. In one review, most patients were female.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Loose anagen hair syndrome (LAHS) is a rare, non-scarring alopecia that may occur sporadically or follow autosomal dominant inheritance."
+      },
+      {
+        "src": "S3",
+        "quote": "Most patients were female (78.6%) with Type A LAHS (88.5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Loose anagen hair syndrome (LAHS) is a rare, non-scarring hair loss condition. It can happen by chance or be passed down in families. It is often found in young girls who have thin or fine hair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loose anagen hair syndrome (LAHS) is a rare, non-scarring alopecia that may occur sporadically or follow autosomal dominant inheritance."
+        },
+        {
+          "src": "S2",
+          "quote": "Loose anagen hair syndrome is a common nonscarring alopecia in young girls with a history of sparse or fine hair."
+        }
+      ]
+    },
+    {
+      "text": "A review of 76 studies found that most patients were female (78.6%). The most common type was Type A LAHS (88.5%). The average age of patients was 6.2 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seventy-six studies, encompassing 425 patients with LAHS (mean age: 6.2 years), were included. Most patients were female (78.6%) with Type A LAHS (88.5%)."
+        }
+      ]
+    },
+    {
+      "text": "There is a related condition called Noonan-like syndrome with loose anagen hair type 2 (NSLH2). This is caused by changes in the PPP1CB gene. It includes loose anagen hair along with other features like heart defects, short stature, and developmental delays.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NSLH2 is a clinically recognizable RASopathy with a consistent core phenotype comprising loose anagen hair, congenital heart defects, short stature, macrocephaly, and neurodevelopmental delay."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in children with hair loss",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 10% of all children with alopecia had LAHS."
+        }
+      ],
+      "value": "10%"
+    },
+    {
+      "text": "Most patients are girls",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients were female (78.6%)"
+        }
+      ],
+      "value": "78.6%"
+    },
+    {
+      "text": "Average age when it starts",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age (95% confidence interval) at onset differed between patients with LAHS (2.8 [1.2-4.3] years)"
+        }
+      ],
+      "value": "2.8 years"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients were female (78.6%) with Type A LAHS (88.5%)."
+        }
+      ],
+      "value": "Type A (88.5%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Loose anagen hair syndrome is a rare type of hair loss that does not scar the scalp.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loose anagen hair syndrome (LAHS) is a rare, non-scarring alopecia"
+        }
+      ]
+    },
+    {
+      "text": "The hair can be pulled out easily.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "LAHS should be considered in children presenting with diffuse shedding and easily extractable hair."
+        }
+      ]
+    },
+    {
+      "text": "This leads to sparse or fine hair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loose anagen hair syndrome is a common nonscarring alopecia in young girls with a history of sparse or fine hair."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one study, the average age at onset was 2.8 years, with a 95% confidence interval from 1.2 to 4.3 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age (95% confidence interval) at onset differed between patients with LAHS (2.8 [1.2-4.3] years)"
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the hair, which can be sparse or fine and can be pulled out easily.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loose anagen hair syndrome is a common nonscarring alopecia in young girls with a history of sparse or fine hair."
+        },
+        {
+          "src": "S3",
+          "quote": "LAHS should be considered in children presenting with diffuse shedding and easily extractable hair."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A hair-pull test can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Before ordering extensive blood testing in young girls with diffusely thin hair, it is important to perform a hair-pull test, as a trichogram can be instrumental in the confirmation of a diagnosis of LAHS."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In one review, most children who received treatment were given topical minoxidil.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "16.8% received treatment, primarily with topical minoxidil (88.2%)."
+        }
+      ],
+      "name": "Topical minoxidil",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It can be passed down in families in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Is a hair-pull test enough, or do we need a biopsy?",
+        "Could this be related to a genetic condition?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the options for helping the hair grow?",
+        "Are there any side effects to the treatments?",
+        "How long will it take to see if a treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will the hair get better on its own?",
+        "Should other family members be tested?",
+        "What can we expect as the child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to understand how the condition changes over time and which treatments work best.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical or oral minoxidil may be beneficial, but further studies are needed to clarify the natural history and comparative effectiveness of treatment."
+        }
+      ]
+    }
+  ]
+}

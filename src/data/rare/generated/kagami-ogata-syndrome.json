@@ -1,0 +1,780 @@
+{
+  "orpha": "254519",
+  "slug": "kagami-ogata-syndrome",
+  "name": "Kagami-Ogata syndrome",
+  "synonyms": [
+    "KOS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Yamagata 2018: Anesthetic management of a child with Kagami-Ogata syndrome complicated with marked tracheal deviation: a case report",
+      "url": "https://doi.org/10.1186/s40981-018-0199-5",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nishimoto 2020: Anesthetic management of a 12-year-old child with Kagami-Ogata syndrome for pectus excavatum: a case report",
+      "url": "https://doi.org/10.1186/s40981-020-00397-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ogata 2016: Kagami-Ogata syndrome: a clinically recognizable upd(14)pat and related disorder affecting the chromosome 14q32.2 imprinted region",
+      "url": "https://doi.org/10.1038/jhg.2015.113",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yang 2024: Prenatal diagnosis of recurrent Kagami-Ogata syndrome inherited from a mother affected by Temple syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12920-024-01987-4",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Smith 2024: Adults with paternal UPD14 causing Kagami-Ogata syndrome: Case report and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.63625",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Kagami-Ogata syndrome is a rare congenital imprinting disorder. It is characterized by craniofacial dysmorphism and thoracic abnormalities, including a small bell-shaped thorax in infancy and a coat-hanger appearance of the ribs from infancy through childhood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Kagami-Ogata syndrome (KOS) is a rare congenital imprinting disorder."
+      },
+      {
+        "src": "S2",
+        "quote": "KOS is characterized by craniofacial dysmorphism and thoracic abnormalities."
+      },
+      {
+        "src": "S2",
+        "quote": "Thoracic abnormalities include a small bell-shaped thorax in infancy and coat-hanger appearance of the ribs from infancy through childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kagami-Ogata syndrome is a condition present from birth. It happens when certain genes on chromosome 14q32 do not work as they should. In about two-thirds of people with the syndrome, both copies of chromosome 14 come from the father. This is called paternal uniparental disomy 14. Epimutations and small missing pieces of chromosome 14 are found in similar numbers. From infancy through childhood and puberty, the face has full cheeks and a protruding philtrum. The ribs also show a wider “coat-hanger” angle. These features are unique to the condition and can identify it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kagami-Ogata syndrome (KOS) is a congenital disease caused by abnormal expression of the imprinted genes in chromosome 14q32."
+        },
+        {
+          "src": "S4",
+          "quote": "upd(14)pat accounts for approximately two-thirds of KOS patients, and epimutations and microdeletions are identified with a similar frequency."
+        },
+        {
+          "src": "S4",
+          "quote": "the facial ‘gestalt' with full cheeks and protruding philtrum and the increased coat-hanger angle to the ribs constitute unique pathognomonic features from infancy through childhood/puberty"
+        }
+      ]
+    },
+    {
+      "text": "Breathing trouble starts right after birth in most people with Kagami-Ogata syndrome. Most need a breathing tube and a machine to help them breathe. The shape of the chest is thought to be part of the cause. The lungs are smaller and the chest wall is stiffer. This usually causes a type of breathing problem where the lungs cannot expand fully. Thirty-two patients needed a breathing machine. The middle value for the time they needed it was one month. The time ranged from 0.1 to 17 months. About one-third of patients had a tracheostomy, which is a small opening in the neck for a breathing tube. As the chest grows wider, the breathing trouble usually gets less severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory distress in patients with KOS develops immediately after birth, requiring intubation and mechanical ventilation in most cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Structural thoracic abnormalities are presumed to be part of the cause, leading to reduced lung volume, functional residual capacity (FRC), and low thoracic compliance, generally resulting in restrictive respiratory disease."
+        },
+        {
+          "src": "S4",
+          "quote": "mechanical ventilation was required by 32 patients, and was discontinued during infancy in 22 patients, with a median duration of 1 month (range, 0.1–17 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "tracheostomy was performed in approximately one-third of patients"
+        },
+        {
+          "src": "S2",
+          "quote": "as the M/W ratio improves with growth, respiratory distress becomes less severe"
+        }
+      ]
+    },
+    {
+      "text": "Feeding difficulties are very common, with almost all patients needing tube feeding. The median duration of tube feeding is about 7.5 months. Developmental delay is invariably present, with a median developmental quotient of 55. Gross motor development is also delayed, with head control achieved at around 7 months, sitting at around 12 months, and walking at around 25.5 months. Despite these delays, all patients in the study went to school and managed their daily lives from childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "tube feeding was necessary in all but a single patient, and was discontinued in 16 patients, with a median period of ~7.5 months (range, 0.1–89 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "developmental delay was invariably present in 26 patients examined for developmental status, with the median developmental/intellectual quotient of 55 (range, 29–70)"
+        },
+        {
+          "src": "S4",
+          "quote": "head control being achieved at ~7 months (range, 3–14 months), sitting without support at ~12 months (range, 8–27 months) and walking without support at 25.5 months (range, 20–90 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "all patients go to school by themselves and get on their daily lives from childhood, although they have developmental delay"
+        }
+      ]
+    },
+    {
+      "text": "People with Kagami-Ogata syndrome can stop needing a breathing machine, a hole in the neck for breathing, and a tube for food. A liver cancer called hepatoblastoma has been found in 3 babies. Regular checks for this cancer are advised. These checks include a blood test for a protein called alpha-fetoprotein and an ultrasound scan of the tummy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "patients with KOS become free from mechanical ventilation, tracheostomy and tube feeding"
+        },
+        {
+          "src": "S4",
+          "quote": "hepatoblastoma has been identified in three infantile patients"
+        },
+        {
+          "src": "S4",
+          "quote": "periodical screenings for hepatoblastoma are recommended, including serum α-fetoprotein measurement and abdominal ultrasonography"
+        }
+      ]
+    },
+    {
+      "text": "Kagami-Ogata syndrome is very rare. Fewer than 100 people in Japan have it. About 50 people with the condition have been reported in medical records. The main problems with giving anaesthetic are breathing trouble and difficulty putting a tube into the windpipe. It is best to wait until after infancy for any planned surgery. This is because breathing is more stable as the child gets older.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KOS is a rare disease, with fewer than 100 patients in Japan."
+        },
+        {
+          "src": "S2",
+          "quote": "Only approximately 50 patients with KOS have been identified in the literature"
+        },
+        {
+          "src": "S2",
+          "quote": "The problems related to the anesthetic management of patients with KOS are respiratory distress and difficult endotracheal intubation."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with KOS should preferably undergo elective surgery only after infancy because their respiratory status is more stable as they grow older."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The most common cause of Kagami-Ogata syndrome is paternal uniparental disomy 14, where a child inherits two copies of chromosome 14 from the father.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "upd(14)pat accounts for approximately two-thirds of KOS patients"
+        }
+      ],
+      "value": "Paternal uniparental disomy 14"
+    },
+    {
+      "text": "The increased coat-hanger angle to the ribs constitutes a unique pathognomonic feature from infancy through childhood and puberty.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the increased coat-hanger angle to the ribs constitute unique pathognomonic features from infancy through childhood/puberty"
+        }
+      ],
+      "value": "Coat-hanger angle"
+    },
+    {
+      "text": "Mechanical ventilation was required by 32 patients, with a median duration of 1 month. Tracheostomy was performed in approximately one-third of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "mechanical ventilation was required by 32 patients, and was discontinued during infancy in 22 patients, with a median duration of 1 month (range, 0.1–17 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "tracheostomy was performed in approximately one-third of patients"
+        }
+      ],
+      "value": "Mechanical ventilation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A genetic error causes abnormal expression of the imprinted genes in chromosome 14q32. This is most often due to paternal uniparental disomy 14, which accounts for approximately two-thirds of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kagami-Ogata syndrome (KOS) is a congenital disease caused by abnormal expression of the imprinted genes in chromosome 14q32."
+        },
+        {
+          "src": "S4",
+          "quote": "upd(14)pat accounts for approximately two-thirds of KOS patients"
+        }
+      ]
+    },
+    {
+      "text": "Kagami-Ogata syndrome is marked by differences in the face and head, and problems with the chest. Problems with the belly wall, a large placenta, and too much fluid around the baby are common in the condition. But these features can also happen in other conditions, so they are not unique to Kagami-Ogata syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "KOS is characterized by craniofacial dysmorphism and thoracic abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "abdominal wall defects including omphalocele, placentomegaly and polyhydramnios represent characteristic but not specific features in KOS"
+        }
+      ]
+    },
+    {
+      "text": "The shape of the chest is thought to be part of the cause of breathing trouble. The lungs are smaller and the chest wall is stiffer. This usually causes a type of breathing problem where the lungs cannot expand fully. Breathing trouble starts right after birth in most people with Kagami-Ogata syndrome. Most need a breathing tube and a machine to help them breathe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural thoracic abnormalities are presumed to be part of the cause, leading to reduced lung volume, functional residual capacity (FRC), and low thoracic compliance, generally resulting in restrictive respiratory disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Respiratory distress in patients with KOS develops immediately after birth, requiring intubation and mechanical ventilation in most cases."
+        }
+      ]
+    },
+    {
+      "text": "All but one patient needed a tube to feed them. All 26 patients who were checked for development had a delay in development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "tube feeding was necessary in all but a single patient"
+        },
+        {
+          "src": "S4",
+          "quote": "developmental delay was invariably present in 26 patients examined for developmental status"
+        }
+      ]
+    },
+    {
+      "text": "As the mid to widest thoracic diameter ratio improves with growth, respiratory distress becomes less severe. Patients with Kagami-Ogata syndrome become free from mechanical ventilation, tracheostomy and tube feeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "as the M/W ratio improves with growth, respiratory distress becomes less severe"
+        },
+        {
+          "src": "S4",
+          "quote": "patients with KOS become free from mechanical ventilation, tracheostomy and tube feeding"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the condition can be found with genetic tests. In one case, a test called a single-nucleotide polymorphism array found a missing piece of chromosome 14q32. This piece came from the mother. The test led to the diagnosis. The two affected pregnancies both showed the baby growing too large, too much fluid around the baby, and a belly wall problem called an omphalocele.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prenatal genetic testing using a single-nucleotide polymorphism array detected a 268.2-kb deletion in the chromosome 14q32 imprinted region inherited from the mother, leading to the diagnosis of KOS."
+        },
+        {
+          "src": "S7",
+          "quote": "The woman's two affected pregnancies exhibited recurrent manifestations of prenatal overgrowth, polyhydramnios, and omphalocele, as well as a small bell-shaped thorax with coat-hanger ribs postnatally."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "In the first days of life, breathing problems start right after birth. Most babies need a tube in the windpipe and a breathing machine. Feeding is very hard. All but one patient needed a tube for food.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory distress in patients with KOS develops immediately after birth, requiring intubation and mechanical ventilation in most cases."
+        },
+        {
+          "src": "S4",
+          "quote": "tube feeding was necessary in all but a single patient"
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Mechanical ventilation was required by 32 patients, with a median duration of 1 month. Tracheostomy was performed in approximately one-third of patients. Tube feeding was necessary in all but a single patient, with a median period of about 7.5 months. Head control was achieved at about 7 months, sitting without support at about 12 months, and walking without support at 25.5 months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "mechanical ventilation was required by 32 patients, and was discontinued during infancy in 22 patients, with a median duration of 1 month (range, 0.1–17 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "tracheostomy was performed in approximately one-third of patients"
+        },
+        {
+          "src": "S4",
+          "quote": "tube feeding was necessary in all but a single patient, and was discontinued in 16 patients, with a median period of ~7.5 months (range, 0.1–89 months)"
+        },
+        {
+          "src": "S4",
+          "quote": "head control being achieved at ~7 months (range, 3–14 months), sitting without support at ~12 months (range, 8–27 months) and walking without support at 25.5 months (range, 20–90 months)"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "As the chest grows wider, the breathing trouble gets less severe. People with Kagami-Ogata syndrome no longer need a breathing machine, a tracheostomy, or a feeding tube. All patients go to school on their own and manage their daily lives from childhood. They do have a delay in development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "as the M/W ratio improves with growth, respiratory distress becomes less severe"
+        },
+        {
+          "src": "S4",
+          "quote": "patients with KOS become free from mechanical ventilation, tracheostomy and tube feeding"
+        },
+        {
+          "src": "S4",
+          "quote": "all patients go to school by themselves and get on their daily lives from childhood, although they have developmental delay"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "There is very little written about how this condition affects adults. The first adult with KOS from a father-only chromosome 14 problem was a 35-year-old man. This shows that thinking and learning can vary, that connective tissue problems can be present, and that long-term cancer risk is not clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "there is a dearth of literature describing the natural history of the condition in adults"
+        },
+        {
+          "src": "S8",
+          "quote": "Herein, we describe a 35-year-old man, the first adult with KOS reported due to paternal uniparental disomy 14"
+        },
+        {
+          "src": "S8",
+          "quote": "This highlights the variability in neurocognitive phenotypes, the presence of connective tissue abnormalities, and the uncertainties around long-term cancer risk."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Differences in the face and head include a low nasal bridge, full cheeks, a protruding philtrum, a small lower jaw, and a short, webbed neck. From infancy through childhood and puberty, the face has full cheeks and a protruding philtrum. The ribs also show a wider “coat-hanger” angle. These features are unique to the condition and can identify it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Craniofacial dysmorphism includes a depressed nasal bridge, full cheeks, protruding philtrum, micrognathia, and short-webbed neck."
+        },
+        {
+          "src": "S4",
+          "quote": "the facial ‘gestalt' with full cheeks and protruding philtrum and the increased coat-hanger angle to the ribs constitute unique pathognomonic features from infancy through childhood/puberty"
+        }
+      ],
+      "part": "Face",
+      "name": "Craniofacial features"
+    },
+    {
+      "text": "Chest problems include a small, bell-shaped chest in infancy. The ribs look like a coat-hanger from infancy through childhood. The shape of the chest is thought to be part of the cause of breathing trouble. The lungs are smaller and the chest wall is stiffer. This usually causes a type of breathing problem where the lungs cannot expand fully. As the chest grows wider, the breathing trouble usually gets less severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thoracic abnormalities include a small bell-shaped thorax in infancy and coat-hanger appearance of the ribs from infancy through childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "Structural thoracic abnormalities are presumed to be part of the cause, leading to reduced lung volume, functional residual capacity (FRC), and low thoracic compliance, generally resulting in restrictive respiratory disease."
+        },
+        {
+          "src": "S2",
+          "quote": "as the M/W ratio improves with growth, respiratory distress becomes less severe"
+        }
+      ],
+      "part": "Chest",
+      "name": "Thoracic abnormalities"
+    },
+    {
+      "text": "The abdomen may have wall defects, including omphalocele (a hole in the belly wall through which the intestines or other organs can protrude). This is a characteristic but not specific feature of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "abdominal wall defects including omphalocele, placentomegaly and polyhydramnios represent characteristic but not specific features in KOS"
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal wall defects"
+    },
+    {
+      "text": "The brain and nervous system are affected, leading to developmental delay and intellectual disability. The median developmental quotient is 55. Gross motor development is also delayed, with delays in head control, sitting, and walking.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "developmental delay was invariably present in 26 patients examined for developmental status, with the median developmental/intellectual quotient of 55 (range, 29–70)"
+        },
+        {
+          "src": "S4",
+          "quote": "gross motor development was also almost invariably delayed, with head control being achieved at ~7 months (range, 3–14 months), sitting without support at ~12 months (range, 8–27 months) and walking without support at 25.5 months (range, 20–90 months)"
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Developmental delay"
+    },
+    {
+      "text": "The liver is at risk of developing hepatoblastoma, a type of cancer. This has been identified in three infantile patients. Periodic screenings for this cancer are recommended, including serum alpha-fetoprotein measurement and abdominal ultrasonography.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "hepatoblastoma has been identified in three infantile patients"
+        },
+        {
+          "src": "S4",
+          "quote": "periodical screenings for hepatoblastoma are recommended, including serum α-fetoprotein measurement and abdominal ultrasonography"
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatoblastoma risk"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Before birth, the condition can be found with genetic tests. In one case, a test called a single-nucleotide polymorphism array found a missing piece of chromosome 14q32. This piece came from the mother. The test led to the diagnosis. The two affected pregnancies both showed the baby growing too large, too much fluid around the baby, and a belly wall problem called an omphalocele.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prenatal genetic testing using a single-nucleotide polymorphism array detected a 268.2-kb deletion in the chromosome 14q32 imprinted region inherited from the mother, leading to the diagnosis of KOS."
+        },
+        {
+          "src": "S7",
+          "quote": "The woman's two affected pregnancies exhibited recurrent manifestations of prenatal overgrowth, polyhydramnios, and omphalocele, as well as a small bell-shaped thorax with coat-hanger ribs postnatally."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the condition can be recognised by a particular face and the wider “coat-hanger” angle of the ribs. The particular face and the wider rib angle are needed to make a clinical diagnosis of Kagami-Ogata syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the facial ‘gestalt' with full cheeks and protruding philtrum and the increased coat-hanger angle to the ribs constitute unique pathognomonic features from infancy through childhood/puberty"
+        },
+        {
+          "src": "S4",
+          "quote": "The facial gestalt and the increased coat-hanger angle are mandatory for the clinical diagnosis of KOS"
+        }
+      ]
+    },
+    {
+      "text": "If KOS is confirmed, the next step is to check for a father-only chromosome 14 problem. If this is found, a chromosome test is advised to look for a Robertsonian translocation or an i(14q) chromosome. If the patient has such an abnormal chromosome, the chance of KOS happening again in the family should be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If the diagnosis of KOS is confirmed, upd(14)pat should be examined as the second step."
+        },
+        {
+          "src": "S4",
+          "quote": "When upd(14)pat is identified, karyotyping is recommended to examine the possibility of Robertsonian translocation or i(14q) chromosome."
+        },
+        {
+          "src": "S4",
+          "quote": "If the patient has such an abnormal chromosome, a recurrent risk of KOS should be considered."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Beckwith-Wiedemann syndrome and androgenetic mosaicism can be mistaken for Kagami-Ogata syndrome because they share some features, such as abdominal wall defects, placentomegaly, and polyhydramnios. However, the facial gestalt and the increased coat-hanger angle are unique to Kagami-Ogata syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "abdominal wall defects including omphalocele, placentomegaly and polyhydramnios represent characteristic but not specific features in KOS, as they are also observed in several disorders such as Beckwith–Wiedemann syndrome and androgenetic mosaicism"
+        },
+        {
+          "src": "S4",
+          "quote": "the facial ‘gestalt' with full cheeks and protruding philtrum and the increased coat-hanger angle to the ribs constitute unique pathognomonic features from infancy through childhood/puberty"
+        }
+      ],
+      "name": "Beckwith-Wiedemann syndrome"
+    },
+    {
+      "text": "Jeune syndrome, campomelic dysplasia, thanatophoric dysplasia, and achondrogenesis can also cause a small chest. But the small bell-shaped chest and coat-hanger ribs are specific to KOS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The small thorax is also seen in patients with Jeune syndrome, campomelic dysplasia, thanatophoric dysplasia, and achondrogenesis."
+        },
+        {
+          "src": "S2",
+          "quote": "However, the small bell-shaped thorax and coat-hanger appearance of the ribs are specific to patients with KOS."
+        }
+      ],
+      "name": "Jeune syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mechanical ventilation was required by 32 patients, with a median duration of 1 month. It was discontinued during infancy in 22 patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "mechanical ventilation was required by 32 patients, and was discontinued during infancy in 22 patients, with a median duration of 1 month (range, 0.1–17 months)"
+        },
+        {
+          "src": "S2",
+          "quote": "The duration of mechanical ventilation is variable, with a median period of 1 month, and is apparently unrelated to gestational age."
+        }
+      ],
+      "name": "Mechanical ventilation",
+      "use": "To support breathing in newborns and infants with respiratory distress",
+      "watch": "The duration of mechanical ventilation is variable, with a median period of 1 month, and is apparently unrelated to gestational age.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tracheostomy was performed in approximately one-third of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "tracheostomy was performed in approximately one-third of patients"
+        }
+      ],
+      "name": "Tracheostomy",
+      "use": "A procedure performed in patients with Kagami-Ogata syndrome",
+      "watch": "The procedure is performed in about one-third of patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tube feeding was necessary in all but a single patient, with a median period of about 7.5 months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "tube feeding was necessary in all but a single patient, and was discontinued in 16 patients, with a median period of ~7.5 months (range, 0.1–89 months)"
+        }
+      ],
+      "name": "Tube feeding",
+      "use": "To provide nutrition to patients with feeding difficulties",
+      "watch": "The median duration of tube feeding is about 7.5 months.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for omphalocele is part of the symptomatic management for Kagami-Ogata syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The management for KOS remains symptomatic, including mechanical ventilation, tracheostomy, tube feeding, surgical operation for omphalocele and supportive therapy for developmental delay."
+        }
+      ],
+      "name": "Surgical operation for omphalocele",
+      "use": "To repair abdominal wall defects",
+      "watch": "The procedure is part of the symptomatic management for the condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive therapy for developmental delay is part of the symptomatic management for Kagami-Ogata syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The management for KOS remains symptomatic, including mechanical ventilation, tracheostomy, tube feeding, surgical operation for omphalocele and supportive therapy for developmental delay."
+        }
+      ],
+      "name": "Supportive therapy for developmental delay",
+      "use": "To support development and improve quality of life",
+      "watch": "The therapy is part of the symptomatic management for the condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Periodic screenings for hepatoblastoma are recommended, including serum alpha-fetoprotein measurement and abdominal ultrasonography. Hepatoblastoma has been identified in three infantile patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "periodical screenings for hepatoblastoma are recommended, including serum α-fetoprotein measurement and abdominal ultrasonography"
+        },
+        {
+          "src": "S4",
+          "quote": "hepatoblastoma has been identified in three infantile patients"
+        }
+      ],
+      "name": "Hepatoblastoma screening",
+      "use": "To detect hepatoblastoma early",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Giving anaesthetic to people with KOS is hard because of breathing problems and a difficult tube in the windpipe. A full check of the airways before surgery is important, even if breathing is stable. Planned surgery is best done after the baby stage, when breathing is more stable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The problems related to the anesthetic management of patients with KOS are respiratory distress and difficult endotracheal intubation."
+        },
+        {
+          "src": "S2",
+          "quote": "Thorough preoperative evaluation of the respiratory tract is important even in KOS patients with a stable respiratory condition."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with KOS should preferably undergo elective surgery only after infancy because their respiratory status is more stable as they grow older."
+        }
+      ],
+      "name": "Anesthetic management",
+      "use": "To manage anesthesia safely during surgery",
+      "watch": "Respiratory distress and difficult endotracheal intubation are the main challenges.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition usually happens by chance and is not passed from a parent. But small missing pieces of chromosome 14 can happen by chance or be passed from the mother. If passed from the mother, there is a 50% chance of KOS happening again.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Upd(14)pat and epimutations reported to date are invariably sporadic, whereas microdeletions of variable sizes are identified as a sporadic form or as a familial form transmitted from the mother."
+        },
+        {
+          "src": "S4",
+          "quote": "In the latter case, there is a 50% recurrence risk of KOS."
+        }
+      ],
+      "q": "Is Kagami-Ogata syndrome inherited?"
+    },
+    {
+      "text": "If a missing piece is found, it is advised to check whether it happened by chance or came from the mother. If it came from the mother, there is a 50% chance of KOS happening again.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If a deletion is identified, it is recommended to examine whether the deletion is formed as a de novo event or derived from the mother."
+        },
+        {
+          "src": "S4",
+          "quote": "In the latter case, there is a 50% recurrence risk of KOS."
+        }
+      ],
+      "q": "What is the chance of having another child with Kagami-Ogata syndrome?"
+    },
+    {
+      "text": "If a father-only chromosome 14 problem is found, a chromosome test is advised to look for a Robertsonian translocation or an i(14q) chromosome. If the patient has such an abnormal chromosome, the chance of KOS happening again in the family should be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When upd(14)pat is identified, karyotyping is recommended to examine the possibility of Robertsonian translocation or i(14q) chromosome."
+        },
+        {
+          "src": "S4",
+          "quote": "If the patient has such an abnormal chromosome, a recurrent risk of KOS should be considered."
+        }
+      ],
+      "q": "What tests are needed to understand the genetic cause of Kagami-Ogata syndrome?"
+    }
+  ],
+  "living": [
+    {
+      "text": "All patients go to school on their own and manage their daily lives from childhood. They do have a delay in development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "all patients go to school by themselves and get on their daily lives from childhood, although they have developmental delay"
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "There is very little written about how this condition affects adults. The first adult with KOS from a father-only chromosome 14 problem was a 35-year-old man. This shows that thinking and learning can vary, that connective tissue problems can be present, and that long-term cancer risk is not clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "there is a dearth of literature describing the natural history of the condition in adults"
+        },
+        {
+          "src": "S8",
+          "quote": "Herein, we describe a 35-year-old man, the first adult with KOS reported due to paternal uniparental disomy 14"
+        },
+        {
+          "src": "S8",
+          "quote": "This highlights the variability in neurocognitive phenotypes, the presence of connective tissue abnormalities, and the uncertainties around long-term cancer risk."
+        }
+      ],
+      "title": "Adulthood"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic cause of my child's Kagami-Ogata syndrome?",
+        "What are the chances of having another child with this condition?",
+        "What tests are needed to monitor my child's health?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks and benefits of the proposed treatment?",
+        "How will my child's breathing be managed?",
+        "What can I expect from the recovery process?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What are the long-term effects of Kagami-Ogata syndrome?",
+        "How can I support my child's development?",
+        "What should I watch for as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly why breathing is hard in Kagami-Ogata syndrome, but there are several possible reasons. Problems with the shape of the chest are thought to be part of the cause. These can make the lungs smaller, reduce the amount of air left in them after a normal breath, and make the chest less able to stretch. This usually leads to a type of breathing problem where the lungs cannot expand fully.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanism of this respiratory distress has not yet been clarified, although there are several possible explanations."
+        },
+        {
+          "src": "S2",
+          "quote": "Structural thoracic abnormalities are presumed to be part of the cause, leading to reduced lung volume, functional residual capacity (FRC), and low thoracic compliance, generally resulting in restrictive respiratory disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether the windpipe being pushed to one side is only seen in people with Kagami-Ogata syndrome, because no earlier reports have described this in people with the syndrome. The windpipe can be pushed to one side by many things, including an enlarged thyroid gland, a growth in the neck or chest, injury, a collapsed lung, or a curved spine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is unclear whether this tracheal deviation is specific to patients with KOS, because there are no previous reports of tracheal deviation in patients with KOS."
+        },
+        {
+          "src": "S2",
+          "quote": "The tracheal deviation could be caused by various factors, including a thyroid goiter, a tumor in the neck and thorax, trauma, lung collapse, or spinal deformities."
+        }
+      ]
+    },
+    {
+      "text": "It is unknown why paternal uniparental disomy is predominant in Kagami-Ogata syndrome and Temple syndrome, and why epimutations are predominant in Silver-Russell syndrome and Beckwith-Wiedemann syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is unknown why upd and epimutations are predominant in KOS/TS and Silver–Russell syndrome/Beckwith–Wiedemann syndrome, respectively"
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know how the IG-DMR controls the activity of the MEG gene in the placenta. It is still not fully understood how the two unmethylated DMRs from the mother act as ICCs and interact in the body, but important progress has been made on this question.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it remains unknown how the IG-DMR regulates the MEG expression in the placenta"
+        },
+        {
+          "src": "S4",
+          "quote": "Although it remains to be elucidated how the two unmethylated DMRs of maternal origin function as ICCs with an interaction in the body, significant progress has been made for this issue."
+        }
+      ]
+    },
+    {
+      "text": "There is very little written about how this condition develops in adults. This shows that thinking and learning can vary widely, that connective tissue problems are present, and that long-term cancer risk is uncertain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "there is a dearth of literature describing the natural history of the condition in adults"
+        },
+        {
+          "src": "S8",
+          "quote": "This highlights the variability in neurocognitive phenotypes, the presence of connective tissue abnormalities, and the uncertainties around long-term cancer risk."
+        }
+      ]
+    }
+  ]
+}

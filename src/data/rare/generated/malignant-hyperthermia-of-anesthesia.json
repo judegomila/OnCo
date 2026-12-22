@@ -1,0 +1,708 @@
+{
+  "orpha": "423",
+  "slug": "malignant-hyperthermia-of-anesthesia",
+  "name": "Malignant hyperthermia of anesthesia",
+  "synonyms": [
+    "Hyperthermia of anesthesia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:423",
+      "url": "https://www.orpha.net/en/disease/detail/423",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Murray 1999: Local anesthesia and malignant hyperthermia: review of the literature and recommendations for the dermatologic surgeon",
+      "url": "https://doi.org/10.1046/j.1524-4725.1999.98214.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Jacquot 1989: [Management of a patient with malignant hyperthermia susceptibility during anesthesia and daily living]",
+      "url": "https://doi.org/10.1016/s0750-7658(89)80008-5",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Chi 2022: Perioperative management of malignant hyperthermia during general anesthesia: A report of two cases",
+      "url": "https://doi.org/10.1002/ccr3.6426",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Creech 2019: Change of Anesthesia Management for a Patient Undergoing CABG by an Incidental Finding of a Genetic Variant Associated with Malignant Hyperthermia",
+      "url": "https://doi.org/10.1155/2019/3189719",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Murao 2026: Anesthesia Management in a Patient With a History of Fulminant Malignant Hyperthermia and a Homozygous RYR1 p.Arg530His Variant Undergoing Laparoscopic Surgery: A Case Report",
+      "url": "https://doi.org/10.12659/ajcr.953046",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Gray 2017: Anesthesia-induced rhabdomyolysis or malignant hyperthermia: is defining the crisis important?",
+      "url": "https://doi.org/10.1111/pan.13130",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Klingler 2016: [Pharmacogenetics in anesthesia and intensive care medicine : Clinical and legal challenges exemplified by malignant hyperthermia]",
+      "url": "https://doi.org/10.1007/s00101-016-0167-2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Berman 2026: Malignant Hyperthermia in Obstetric Anesthesia",
+      "url": "https://doi.org/10.1016/j.aan.2026.04.002",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Malignant hyperthermia of anesthesia is a rare inherited muscle condition. It causes a dangerous, rapid rise in body temperature and muscle stiffness when certain anaesthetic drugs are given.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "Malignant hyperthermia (MH) is a pharmacogenetic disorder characterized by a life-threatening hypermetabolic response to volatile anesthetic agents and depolarizing muscle relaxants in susceptible individuals."
+      },
+      {
+        "src": "S5",
+        "quote": "Malignant hyperthermia (MH) is a rare genetic skeletal muscle disease usually induced by inhaling anesthetics or depolarized skeletal muscle relaxants. This potentially lethal hypermetabolic crisis is associated with a rapid and uncontrolled increase in sarcoplasmic Ca 2+ in the skeletal muscle cells. This instigates strong contractions of systemic muscles, a rapid increase in body temperature, and progressive circulatory failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Malignant hyperthermia is a rare, life-threatening reaction to certain anaesthetic drugs in people with a genetic susceptibility. It is a crisis that can happen during or after surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Malignant hyperthermia (MH) is a rare syndrome that is a major cause of anesthetic-related morbidity and mortality in otherwise well patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Malignant hyperthermia (MH) is a rare genetic skeletal muscle disease usually induced by inhaling anesthetics or depolarized skeletal muscle relaxants."
+        },
+        {
+          "src": "S5",
+          "quote": "Malignant hyperthermia can occur anytime during anesthesia induction, intraoperatively, or after anesthesia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to raise the risk. The main genes involved are RYR1 and CACNA1S, with STAC3 also linked in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: RYR1, CACNA1S."
+        },
+        {
+          "src": "S6",
+          "quote": "Three genes, RYR1 (ryanodine receptor 1), CACNA1S (calcium voltage-gated channel subunit α 1 subunit S receptor), and STAC3 (SH3 and cysteine rich domain 3 protein), have been associated with MH susceptibility."
+        }
+      ]
+    },
+    {
+      "text": "The crisis is triggered by volatile anaesthetic gases or the muscle relaxant suxamethonium (succinylcholine). These drugs cause an uncontrolled release of calcium in muscle cells, leading to a rapid rise in temperature, muscle stiffness, and a fast heart rate.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Malignant hyperthermia (MH) is a rare but potentially fatal pharmacogenetic disorder triggered by volatile anesthetics or suxamethonium, most commonly associated with variants in the ryanodine receptor type 1 (RYR1) gene."
+        },
+        {
+          "src": "S7",
+          "quote": "These triggering agents cause uncontrolled calcium release from the sarcoplasmic reticulum in skeletal muscle, leading to a marked hypermetabolic response."
+        },
+        {
+          "src": "S5",
+          "quote": "This potentially lethal hypermetabolic crisis is associated with a rapid and uncontrolled increase in sarcoplasmic Ca 2+ in the skeletal muscle cells. This instigates strong contractions of systemic muscles, a rapid increase in body temperature, and progressive circulatory failure."
+        },
+        {
+          "src": "S7",
+          "quote": "Following the administration of halothane, tachycardia (120 beats min −1 ) with ventricular premature contractions occurred, and body temperature gradually increased."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made through genetic testing or a muscle biopsy test called the caffeine-halothane contracture test. Many gene changes are yet to be tested, which can make management decisions difficult.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing and the caffeine‐halothane contracture test (CHCT) are two alternatives for investigating MH susceptibility, with the reference standard being the CHCT skeletal muscle contracture test in vitro."
+        },
+        {
+          "src": "S6",
+          "quote": "Multiple genetic variants have been identified in these three genes. Some of those variants were pathogenic, but many others are yet to be tested. Such uncertainty can make it challenging for anesthesia providers as there is currently no anesthesia guideline for each genetic variant in patients who have neither clinical nor family history of MH."
+        }
+      ]
+    },
+    {
+      "text": "Treatment of an acute crisis involves stopping the trigger drugs, giving high-flow oxygen, cooling the body, and giving the drug dantrolene. Dantrolene works by blocking the release of calcium from muscle cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment primarily aimed to reverse the reaction and treat complications and may include termination of possible trigger drugs, replacement of the soda lime and respiratory circuits, provision of 100% oxygen at maximum flow, increasing minute ventilation to 2–3 times the normal limit, cooling the body's surface, and administration of dantrolene sodium."
+        },
+        {
+          "src": "S5",
+          "quote": "Direct or indirect inhibition of the RYR is hypothesized to be fundamental to the molecular action of dantrolene, decreasing intracellular calcium concentrations."
+        }
+      ]
+    },
+    {
+      "text": "People with a known or suspected risk must avoid trigger drugs and use safe anaesthetic techniques, such as total intravenous anaesthesia or regional anaesthesia. They may consider carrying a medical alert card or bracelet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "\"trigger\" drugs such as volatile anaesthetics (halothane, enflurane, isoflurane) and depolarizing muscle relaxants must be imperatively avoided; \"non-trigger\" drugs should be used, such as nitrous oxide, barbiturates, benzodiazepines, propofol, opiates, non-depolarizing muscle relaxants, amide or ester local anaesthetics at the usual doses without adrenaline."
+        },
+        {
+          "src": "S7",
+          "quote": "Accordingly, individuals considered susceptible to MH are recommended to avoid known triggering agents and to undergo regional anesthesia or total intravenous anesthesia (TIVA) when general anesthesia is necessary."
+        },
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams, notify family members of the result, and encourage genetic testing since first degree relatives are at a 50% risk of carrying a mutation, visit the Malignant Hyperthermia Association for the US website to educate themselves, and consider wearing a medical alert bracelet."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is thankfully a rare disorder with events approximately 1:40,000 in adults and 1:15,000 in pediatrics."
+        }
+      ],
+      "value": "1 in 40,000 adults"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RYR1, CACNA1S."
+        }
+      ],
+      "value": "RYR1 and CACNA1S"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden, unexplained rise in the level of carbon dioxide in the breath (end-tidal CO2) during anaesthesia can be the first sign of a crisis. It is a sensitive index for early detection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, in both patients, an unexplained, unexpected increase in PCO 2 or PetCO 2 was the first symptom (Figures and )."
+        },
+        {
+          "src": "S5",
+          "quote": "PetCO 2 is a sensitive index for the early detection of MH"
+        }
+      ],
+      "sign": "Rising carbon dioxide levels on the anaesthetic monitor"
+    },
+    {
+      "text": "A rapid rise in body temperature and muscle stiffness are serious signs that the crisis is progressing. Delayed treatment can lead to death within hours.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Delayed treatment can result in death within hours from severe acidosis, hyperkalemia, intractable arrhythmia, and circulatory failure."
+        },
+        {
+          "src": "S5",
+          "quote": "This instigates strong contractions of systemic muscles, a rapid increase in body temperature, and progressive circulatory failure."
+        }
+      ],
+      "sign": "Rapidly rising temperature and muscle stiffness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits a change in a gene, such as RYR1 or CACNA1S, which affects how calcium is handled in their muscle cells.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RYR1, CACNA1S."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S5",
+          "quote": "Three genes— RYR1 , calcium voltage‐gated channel subunit alpha1 S , and SH3 and cysteine‐rich domain 3 —are associated with MH susceptibility and the extreme dysregulation of skeletal muscle Ca 2+ homeostasis that produce the clinical features of MH under anesthesia."
+        }
+      ]
+    },
+    {
+      "text": "During surgery, a trigger drug such as a volatile anaesthetic gas or suxamethonium may be given, which can start a crisis in a susceptible person.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Malignant hyperthermia (MH) is a rare but potentially fatal pharmacogenetic disorder triggered by volatile anesthetics or suxamethonium, most commonly associated with variants in the ryanodine receptor type 1 (RYR1) gene."
+        },
+        {
+          "src": "S5",
+          "quote": "Malignant hyperthermia (MH) is a rare genetic skeletal muscle disease usually induced by inhaling anesthetics or depolarized skeletal muscle relaxants."
+        }
+      ]
+    },
+    {
+      "text": "The drug causes an uncontrolled release of calcium from the muscle cells' internal stores.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These triggering agents cause uncontrolled calcium release from the sarcoplasmic reticulum in skeletal muscle, leading to a marked hypermetabolic response."
+        }
+      ]
+    },
+    {
+      "text": "The muscles contract strongly, producing a large amount of heat.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This instigates strong contractions of systemic muscles, a rapid increase in body temperature, and progressive circulatory failure."
+        }
+      ]
+    },
+    {
+      "text": "If not treated quickly, the body's systems fail due to severe acidosis, high potassium levels, and heart rhythm problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Delayed treatment can result in death within hours from severe acidosis, hyperkalemia, intractable arrhythmia, and circulatory failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear at any age, from childhood to old age, when a person is exposed to a trigger drug.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S5",
+          "quote": "Malignant hyperthermia (MH) is a rare genetic skeletal muscle disease usually induced by inhaling anesthetics or depolarized skeletal muscle relaxants."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "During a crisis, muscles contract strongly, and muscle breakdown (rhabdomyolysis) can occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This instigates strong contractions of systemic muscles, a rapid increase in body temperature, and progressive circulatory failure."
+        },
+        {
+          "src": "S1",
+          "quote": "Acute rhabdomyolysis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The heart rate increases rapidly, and dangerous heart rhythms can occur. The heart can also stop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Supraventricular tachycardia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular tachycardia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Delayed treatment can result in death within hours from severe acidosis, hyperkalemia, intractable arrhythmia, and circulatory failure."
+        },
+        {
+          "src": "S5",
+          "quote": "At 10:45 am , the patient's HR suddenly dropped to 20 bpm, blood pressure (BP) decreased to 60/40 mmHg, and SpO 2 was 77%, and we immediately performed cardiopulmonary resuscitation to treat cardiac arrest."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Myoglobin in the urine (myoglobinuria) and acute kidney injury can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myoglobinuria: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Acute kidney injury: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The blood can become too acidic (acidosis), and levels of potassium and phosphate can rise to dangerous levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Metabolic acidosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperkalemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperphosphatemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In two reported cases, an unexplained, unexpected rise in carbon dioxide levels was the first sign of the condition during surgery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, in both patients, an unexplained, unexpected increase in PCO 2 or PetCO 2 was the first symptom (Figures and )."
+        },
+        {
+          "src": "S5",
+          "quote": "Malignant hyperthermia (MH) is a rare genetic skeletal muscle disease usually induced by inhaling anesthetics or depolarized skeletal muscle relaxants."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can look for changes in the RYR1, CACNA1S, or STAC3 genes. However, many gene changes are of unknown significance, so a negative test does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Three genes, RYR1 , CACNA1S , and STAC3 , have been associated with MH susceptibility."
+        },
+        {
+          "src": "S6",
+          "quote": "Multiple genetic variants have been identified in these three genes. Some of those variants were pathogenic, but many others are yet to be tested."
+        },
+        {
+          "src": "S14",
+          "quote": "Furthermore, MH predisposition is not excluded by negative mutation screening."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy test called the caffeine-halothane contracture test is the reference standard for diagnosis. It involves taking a small piece of muscle and testing how it reacts to certain drugs in the lab.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing and the caffeine‐halothane contracture test (CHCT) are two alternatives for investigating MH susceptibility, with the reference standard being the CHCT skeletal muscle contracture test in vitro."
+        }
+      ]
+    },
+    {
+      "text": "First-degree relatives of a person with the condition have a 50% chance of carrying the gene change.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams, notify family members of the result, and encourage genetic testing since first degree relatives are at a 50% risk of carrying a mutation"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a similar condition where muscles break down in response to the same drugs. It can be hard to tell apart from malignant hyperthermia during a crisis, but the treatment is different.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Anesthesia-induced rhabdomyolysis and malignant hyperthermia occur in response to the same agents and present with similar clinical features."
+        },
+        {
+          "src": "S9",
+          "quote": "Distinguishing between these diagnoses can be challenging in a clinical crisis yet making the distinction is critical as prompt appropriate management may be life-saving, whereas delayed recognition and/or inappropriate management will almost certainly result in death."
+        }
+      ],
+      "name": "Anesthesia-induced rhabdomyolysis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dantrolene is an antidote for the condition. It works by inhibiting the ryanodine receptor (RYR), which decreases calcium levels inside muscle cells. It should be used as soon as possible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dantrolene sodium is an antidote to MH."
+        },
+        {
+          "src": "S5",
+          "quote": "Direct or indirect inhibition of the RYR is hypothesized to be fundamental to the molecular action of dantrolene, decreasing intracellular calcium concentrations."
+        },
+        {
+          "src": "S5",
+          "quote": "Therefore, dantrolene should be used as soon as possible before the dissolution damage of the skeletal muscle occurs."
+        }
+      ],
+      "name": "Dantrolene",
+      "use": "To treat an acute crisis",
+      "watch": "It should be given as soon as possible.",
+      "standing": "In use"
+    },
+    {
+      "text": "Trigger drugs, such as volatile anaesthetics and depolarizing muscle relaxants, must be avoided.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "\"trigger\" drugs such as volatile anaesthetics (halothane, enflurane, isoflurane) and depolarizing muscle relaxants must be imperatively avoided"
+        }
+      ],
+      "name": "Avoiding trigger drugs",
+      "use": "To prevent a crisis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Safe anaesthetic techniques, such as total intravenous anaesthesia (using drugs like propofol) or regional anaesthesia, can be used instead of trigger drugs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Accordingly, individuals considered susceptible to MH are recommended to avoid known triggering agents and to undergo regional anesthesia or total intravenous anesthesia (TIVA) when general anesthesia is necessary."
+        },
+        {
+          "src": "S3",
+          "quote": "\"non-trigger\" drugs should be used, such as nitrous oxide, barbiturates, benzodiazepines, propofol, opiates, non-depolarizing muscle relaxants, amide or ester local anaesthetics at the usual doses without adrenaline."
+        }
+      ],
+      "name": "Safe anaesthetic techniques",
+      "use": "To provide anaesthesia without triggering a crisis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Local anaesthetics are safe to use in normal doses for people with this condition. The role of stress and adrenaline (epinephrine) in triggering a crisis is likely minimal, but there is some debate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Local anesthesia is safe for use in usual doses in MH-susceptible patients."
+        },
+        {
+          "src": "S2",
+          "quote": "The role of stress and epinephrine in precipitating episodes of MH is likely minimal, but controversy remains in the anesthesia and dental literature."
+        }
+      ],
+      "name": "Local anaesthetics",
+      "use": "For local procedures",
+      "watch": "The role of adrenaline in local anaesthetics is debated, but likely minimal.",
+      "standing": "In use"
+    },
+    {
+      "text": "Remimazolam is a benzodiazepine approved in Japan. Lab tests show it does not raise calcium levels in cells with certain gene changes. Clinical evidence for its safety in people with a confirmed risk is limited, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Remimazolam, an ultra-short-acting benzodiazepine approved in Japan for general anesthesia, has been shown in vitro not to increase intracellular calcium concentrations in cells expressing MH-associated RYR1 variants."
+        },
+        {
+          "src": "S7",
+          "quote": "However, clinical evidence regarding its safety in genetically confirmed MH remains limited."
+        },
+        {
+          "src": "S7",
+          "quote": "Further studies and accumulation of clinical experience are required to better define the safety profile of remimazolam in patients with genetically confirmed MH susceptibility."
+        }
+      ],
+      "name": "Remimazolam",
+      "use": "As part of a safe anaesthetic technique",
+      "watch": "Clinical evidence is limited. It is approved in Japan.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually inherited in an autosomal dominant pattern. This means that if one parent has the gene change, each child has a 50% chance of inheriting it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams, notify family members of the result, and encourage genetic testing since first degree relatives are at a 50% risk of carrying a mutation"
+        }
+      ],
+      "q": "What is the chance of my child inheriting this?"
+    },
+    {
+      "text": "It is important to tell all family members, especially first-degree relatives (parents, siblings, children), about the risk. They may want to have a genetic test.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams, notify family members of the result, and encourage genetic testing since first degree relatives are at a 50% risk of carrying a mutation"
+        }
+      ],
+      "q": "Who else in the family should be tested?"
+    },
+    {
+      "text": "A person can have the gene change but never have a crisis. This is called incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is traditionally thought of as autosomal dominant but exhibits incomplete penetrance."
+        }
+      ],
+      "q": "Can I have the gene but never have a problem?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with a known risk may consider wearing a medical alert bracelet.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams, notify family members of the result, and encourage genetic testing since first degree relatives are at a 50% risk of carrying a mutation, visit the Malignant Hyperthermia Association for the US website to educate themselves, and consider wearing a medical alert bracelet."
+        }
+      ],
+      "title": "Medical alert"
+    },
+    {
+      "text": "It is important to ensure clear communication of the condition to surgeons and anaesthetic teams.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of MH, they recommend to patients that they ensure clear communication of their susceptibility to their surgeon and anesthesia teams"
+        }
+      ],
+      "title": "Telling healthcare teams"
+    },
+    {
+      "text": "People with a confirmed risk can have safe anaesthesia. This means they can still have surgery if needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, anaesthesia of the MH susceptible (MhS) patient is quite possible without any more risk than for patients who are not MhS."
+        }
+      ],
+      "title": "Having surgery"
+    },
+    {
+      "text": "Trigger drugs must be avoided. Many answers about daily life are not yet definitive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This counselling is not always easy to provide, because many answers are not, as yet, definitive."
+        },
+        {
+          "src": "S3",
+          "quote": "\"trigger\" drugs such as volatile anaesthetics (halothane, enflurane, isoflurane) and depolarizing muscle relaxants must be imperatively avoided"
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is adrenaline in local anaesthetics safe?",
+      "a": {
+        "text": "One source says the role of adrenaline in triggering a crisis is likely minimal.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The role of stress and epinephrine in precipitating episodes of MH is likely minimal, but controversy remains in the anesthesia and dental literature."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source recommends using local anaesthetics without adrenaline to be safe.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "\"non-trigger\" drugs should be used, such as nitrous oxide, barbiturates, benzodiazepines, propofol, opiates, non-depolarizing muscle relaxants, amide or ester local anaesthetics at the usual doses without adrenaline."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before any surgery or procedure",
+      "qs": [
+        "How will you make sure I am not given any trigger drugs?",
+        "What type of anaesthesia will be used for my procedure?",
+        "Is dantrolene available in this hospital in case of an emergency?"
+      ]
+    },
+    {
+      "when": "When discussing diagnosis",
+      "qs": [
+        "What does my genetic test result mean for my risk?",
+        "Should my family members have a genetic test?",
+        "Do I need a muscle biopsy test to confirm my diagnosis?"
+      ]
+    },
+    {
+      "when": "For daily life and emergencies",
+      "qs": [
+        "What should I do if I need emergency surgery?",
+        "Is it safe to have a dental procedure with local anaesthetic?",
+        "What should I tell a doctor if I am in an accident?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The clinical significance of many gene changes in the RYR1, CACNA1S, and STAC3 genes is not yet known. This makes it difficult to decide how to manage people who have these changes but no family history.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Multiple genetic variants have been identified in these three genes. Some of those variants were pathogenic, but many others are yet to be tested."
+        },
+        {
+          "src": "S6",
+          "quote": "Such uncertainty can make it challenging for anesthesia providers as there is currently no anesthesia guideline for each genetic variant in patients who have neither clinical nor family history of MH."
+        }
+      ]
+    },
+    {
+      "text": "The role of stress and adrenaline in triggering a crisis is not fully settled, and there is some debate in the medical literature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The role of stress and epinephrine in precipitating episodes of MH is likely minimal, but controversy remains in the anesthesia and dental literature."
+        }
+      ]
+    },
+    {
+      "text": "The safety of remimazolam in people with a confirmed risk is not yet fully established, as clinical evidence remains limited.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, clinical evidence regarding its safety in genetically confirmed MH remains limited."
+        },
+        {
+          "src": "S7",
+          "quote": "Further studies and accumulation of clinical experience are required to better define the safety profile of remimazolam in patients with genetically confirmed MH susceptibility."
+        }
+      ]
+    }
+  ]
+}

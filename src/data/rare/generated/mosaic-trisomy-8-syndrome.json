@@ -1,0 +1,239 @@
+{
+  "orpha": "96061",
+  "slug": "mosaic-trisomy-8-syndrome",
+  "name": "Mosaic trisomy 8 syndrome",
+  "synonyms": [
+    "Mosaic trisomy chromosome 8",
+    "Trisomy 8 mosaicism",
+    "Warkany syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:96061",
+      "url": "https://www.orpha.net/en/disease/detail/96061",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "van 2001: Management of prenatally detected trisomy 8 mosaicism",
+      "url": "https://doi.org/10.1002/pd.215",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Li 2021: Trisomy 9 mosaic syndrome: Sixteen additional patients with new and/or less commonly reported features, literature review, and suggested clinical guidelines",
+      "url": "https://doi.org/10.1002/ajmg.a.62251",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Thomsen 2021: Trisomy 8 mosaicism in the placenta: A Danish cohort study of 37 cases and a literature review",
+      "url": "https://doi.org/10.1002/pd.5875",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Magni 2026: Hematologic Manifestations of Constitutional Trisomy 8 Mosaicism: Two Cases and a Systematic Review of Cytogenetically Confirmed Patients",
+      "url": "https://doi.org/10.1002/gcc.70163",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mosaic trisomy 8 syndrome is a rare chromosomal condition. It is associated with congenital anomalies and blood cancers.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Constitutional trisomy 8 mosaicism (CT8M) is a rare chromosomal disorder associated with congenital anomalies and hematologic malignancies, although its hematologic spectrum remains poorly defined."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Prenatal diagnosis can be challenging because the extra chromosome may be present in the placenta but not in the fetus, or vice versa. Follow-up testing with amniocentesis or fetal blood sampling is often needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These findings indicate the difficulties in the prenatal diagnosis of trisomy 8 mosaicism. When found in chorionic villi, it mostly represented CPM, while in a case of true fetal trisomy 8 mosaicism, the cytotrophoblast cells showed a normal karyotype. So, the cytotrophoblast compartment of chorionic villi is a poor indicator of the presence or absence of fetal trisomy 8 mosaicism. Follow-up investigations including amniocentesis and especially fetal blood sampling are required to come to a definite prenatal diagnosis of trisomy 8 mosaicism."
+        },
+        {
+          "src": "S5",
+          "quote": "T8M detected in a CVS was associated with fetal involvement in 18 out of 97 pregnancies (18.6% [95%CI: 11.4-27.7]). Eight out of 70 (11.4% [95%CI: 5.1-21.3]) interpreted prenatally to be confined placental mosaicism (CPM) were subsequently found to be true fetal mosaicisms (TFM). Conclusion T8M detected in CVS poses a significant risk of fetal involvement, and examination of amniotic fluid (AF) and/or fetal tissue should be offered. However, a normal result of AF still has a considerable residual risk of fetal involvement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Moderate intellectual disability",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, moderate: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Kidney issues",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Frequent (79-30%). Hydronephrosis: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    },
+    {
+      "text": "Blood disorders",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Constitutional trisomy 8 mosaicism (CT8M) is a rare chromosomal disorder associated with congenital anomalies and hematologic malignancies, although its hematologic spectrum remains poorly defined."
+        }
+      ],
+      "value": "Associated"
+    },
+    {
+      "text": "Prenatal detection",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "T8M detected in a CVS was associated with fetal involvement in 18 out of 97 pregnancies (18.6% [95%CI: 11.4-27.7])."
+        }
+      ],
+      "value": "18.6% fetal involvement"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "These extra copies of chromosome 8 can affect the development of various organs and systems in the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Constitutional trisomy 8 mosaicism (CT8M) is a rare chromosomal disorder associated with congenital anomalies and hematologic malignancies, although its hematologic spectrum remains poorly defined."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Some cases are detected during prenatal testing, such as chorionic villus sampling or amniocentesis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report on ten pregnancies with trisomy 8 mosaicism. Nine cases were prenatally detected in chorionic villi (n=6), amniotic fluid (AF) cells (n=2) or fetal blood (FB) lymphocytes (n=1)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal detection"
+    },
+    {
+      "text": "Some people may develop blood disorders or other health issues later in life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Our findings suggest that CT8M represents a lifelong state of mosaic hematopoiesis with variable hematologic manifestations and uncertain malignant potential."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Facial differences such as a long face, wide nose, and large ears are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dolichocephaly: Frequent (79-30%). Long face: Frequent (79-30%). Hypertelorism: Frequent (79-30%). Micrognathia: Frequent (79-30%). Abnormal pinna morphology: Frequent (79-30%). Macrotia: Frequent (79-30%). Protruding ear: Frequent (79-30%). Wide nose: Frequent (79-30%). Broad nasal tip: Frequent (79-30%). Anteverted nares: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial"
+    },
+    {
+      "text": "Skeletal abnormalities such as scoliosis, narrow chest, and limited joint mobility are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal rib morphology: Frequent (79-30%). Narrow chest: Frequent (79-30%). Limitation of joint mobility: Frequent (79-30%). Deep plantar creases: Frequent (79-30%). Frontal bossing: Frequent (79-30%). Scoliosis: Frequent (79-30%). Narrow pelvis bone: Frequent (79-30%). Vertebral segmentation defect: Frequent (79-30%). Deep palmar crease: Frequent (79-30%). Patellar aplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal"
+    },
+    {
+      "text": "Kidney issues such as vesicoureteral reflux and hydronephrosis are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Frequent (79-30%). Hydronephrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis can be challenging because the extra chromosome may be present in the placenta but not in the fetus, or vice versa. Follow-up testing with amniocentesis or fetal blood sampling is often needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These findings indicate the difficulties in the prenatal diagnosis of trisomy 8 mosaicism. When found in chorionic villi, it mostly represented CPM, while in a case of true fetal trisomy 8 mosaicism, the cytotrophoblast cells showed a normal karyotype. So, the cytotrophoblast compartment of chorionic villi is a poor indicator of the presence or absence of fetal trisomy 8 mosaicism. Follow-up investigations including amniocentesis and especially fetal blood sampling are required to come to a definite prenatal diagnosis of trisomy 8 mosaicism."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the level of mosaicism mean for my child's health?",
+        "What other tests do we need to confirm the diagnosis?",
+        "What are the chances of having another child with this condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What symptoms should we watch for that might indicate a blood disorder?",
+        "How often should we have kidney function tests?",
+        "What therapies can help with developmental delays?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term health risks for my child?",
+        "How can we support my child's education and development?",
+        "What should we expect as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term outcomes for people with this condition are not well understood, and more research is needed to determine the best practices for clinical management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future longitudinal studies will be key to monitor long-term outcomes of individuals with T9M and determine best practices for clinical management."
+        }
+      ]
+    },
+    {
+      "text": "The hematologic spectrum of mosaic trisomy 8 syndrome remains poorly defined, and it is not clear what the risk of developing blood disorders is for each individual.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Constitutional trisomy 8 mosaicism (CT8M) is a rare chromosomal disorder associated with congenital anomalies and hematologic malignancies, although its hematologic spectrum remains poorly defined."
+        }
+      ]
+    }
+  ]
+}

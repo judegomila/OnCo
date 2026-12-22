@@ -1,0 +1,445 @@
+{
+  "orpha": "2510",
+  "slug": "micro-syndrome",
+  "name": "Micro syndrome",
+  "synonyms": [
+    "WARBM",
+    "Warburg micro syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2510",
+      "url": "https://www.orpha.net/en/disease/detail/2510",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thakkar 2025: Pediatric Anesthetic Management of a Patient With Warburg Micro Syndrome, a Rare Autosomal Recessive Genetic Disorder",
+      "url": "https://doi.org/10.1002/ccr3.71219",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Akkuş 2023: First Clinical Report of Two RAB3GAP1 Pathogenic Variant in Warburg Micro Syndrome",
+      "url": "https://doi.org/10.1055/s-0043-1768693",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Micro syndrome is a rare genetic condition that affects the brain and eyes. It causes small head and eye size, and delays in learning and development.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Warburg micro (WARBM) syndrome is an autosomal recessive disease characterized by severe brain and eye abnormalities."
+      },
+      {
+        "src": "S2",
+        "quote": "The “micro” in Warburg micro syndrome refers to the morphologic traits of affected patients, including microcephaly, micrognathia, microcornea, and/or microphthalmia."
+      },
+      {
+        "src": "S2",
+        "quote": "Overall, it is characterized by visual impairment and neurodevelopmental delay."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is characterized by severe brain and eye abnormalities. Common features include a small head (microcephaly), small eyes (microphthalmia), and small corneas (microcornea). People with the condition often have visual impairment and delays in development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Warburg micro (WARBM) syndrome is an autosomal recessive disease characterized by severe brain and eye abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "The “micro” in Warburg micro syndrome refers to the morphologic traits of affected patients, including microcephaly, micrognathia, microcornea, and/or microphthalmia."
+        },
+        {
+          "src": "S2",
+          "quote": "Overall, it is characterized by visual impairment and neurodevelopmental delay."
+        }
+      ]
+    },
+    {
+      "text": "Muscle tone is often low, which can progress to muscle weakness and stiffness (spasticity). Other frequent features include short stature, a high roof of the mouth, and a short nose. In males, undescended testicles are very common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected children often present with intellectual disability, microcephaly, growth failure, diminished muscle tone, and progressive muscle weakness and spasticity."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition is so rare, there are no specific guidelines for anesthetic management. Anesthetic care requires careful planning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the rarity of this condition, there are currently no specific guidelines for anesthetic management in Warburg Micro patients, and there are no case reports outlining optimal or successful management."
+        },
+        {
+          "src": "S2",
+          "quote": "This case demonstrates safe and successful anesthesia in a patient with Warburg micro syndrome while exemplifying the importance of considering all aspects of a patient's presentation and history when developing an optimal anesthetic plan."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Warburg micro syndrome is an extremely rare autosomal recessive genetic disorder with only 100 families documented worldwide."
+        }
+      ],
+      "value": "100 families"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Warburg micro syndrome is a rare disorder caused by mutations in one of four autosomal recessive genes: RAB3GAP1, RAB3GAP2, RAB18, or TCB1D20."
+        }
+      ],
+      "value": "4 genes"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The “micro” in Warburg micro syndrome refers to the morphologic traits of affected patients, including microcephaly, micrognathia, microcornea, and/or microphthalmia."
+        }
+      ],
+      "value": "Small head and eyes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of four genes (RAB3GAP1, RAB3GAP2, RAB18, or TBC1D20) causes the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RAB3GAP1, RAB3GAP2, RAB18, TBC1D20."
+        },
+        {
+          "src": "S2",
+          "quote": "Warburg micro syndrome is a rare disorder caused by mutations in one of four autosomal recessive genes: RAB3GAP1, RAB3GAP2, RAB18, or TCB1D20."
+        }
+      ]
+    },
+    {
+      "text": "This leads to severe abnormalities in the brain and eyes, such as a small head and small eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Warburg micro (WARBM) syndrome is an autosomal recessive disease characterized by severe brain and eye abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "The “micro” in Warburg micro syndrome refers to the morphologic traits of affected patients, including microcephaly, micrognathia, microcornea, and/or microphthalmia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by delays in learning and development, as well as low muscle tone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Overall, it is characterized by visual impairment and neurodevelopmental delay."
+        },
+        {
+          "src": "S2",
+          "quote": "Affected children often present with intellectual disability, microcephaly, growth failure, diminished muscle tone, and progressive muscle weakness and spasticity."
+        }
+      ]
+    },
+    {
+      "text": "Muscle tone can be low, and muscle weakness and stiffness (spasticity) can progress over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected children often present with intellectual disability, microcephaly, growth failure, diminished muscle tone, and progressive muscle weakness and spasticity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, growth may be slower than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth, babies can have a small head, small eyes, and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both patients had microcephaly, microphthalmia, microcornea, bilateral congenital cataracts, severe intellectual disability, and congenital hypotonia."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In childhood, delays in learning and development are present. Muscle stiffness may be present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected children often present with intellectual disability, microcephaly, growth failure, diminished muscle tone, and progressive muscle weakness and spasticity."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Puberty may be delayed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed puberty: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The head can be smaller than usual. Delays in learning and development are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes are often small, with a small cornea and clouding of the lens (cataracts). Vision problems are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcornea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microphthalmia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Overall, it is characterized by visual impairment and neurodevelopmental delay."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Muscles may have low tone. Muscle stiffness (spasticity) is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The face may have a high roof of the mouth, a short nose, and a wide bridge between the eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The body may be shorter than expected, and the spine can curve (scoliosis or kyphosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Body"
+    },
+    {
+      "text": "In males, the testicles may not move into the scrotum (cryptorchidism), and the penis may be smaller than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of penis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The name of the condition refers to physical features, such as a small head and small eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The “micro” in Warburg micro syndrome refers to the morphologic traits of affected patients, including microcephaly, micrognathia, microcornea, and/or microphthalmia."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in the RAB3GAP1, RAB3GAP2, RAB18, or TBC1D20 genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using the method of next-generation sequencing and sanger sequencing, we found two nonsense variations at the splice site in exon 7 of RAB3GAP1 in the WARBM syndrome patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: RAB3GAP1, RAB3GAP2, RAB18, TBC1D20."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Anesthetic care requires careful planning. Certain medicines, like succinylcholine, are avoided because they can cause serious muscle problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the patient's history of Warburg micro syndrome, muscle weakness, and a tracheostomy, the decision was made to avoid succinylcholine."
+        },
+        {
+          "src": "S2",
+          "quote": "Both succinylcholine and halogenated agents can trigger reactions such as malignant hyperthermia, rhabdomyolysis, and severe hyperkalemia; neither was used in this case."
+        }
+      ],
+      "name": "Anesthetic management",
+      "use": "For surgery",
+      "watch": "Risk of muscle complications",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Micro syndrome is inherited in an autosomal recessive way. This means a child must inherit two changed copies of the gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific gene changes caused my child's condition?",
+        "What kind of support and therapy will my child need?",
+        "Who should we see for regular check-ups (like an eye specialist or a movement therapist)?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "How will my child's condition change as they get older?",
+        "What kind of help will my child need at school or at work?",
+        "Are there any support groups or charities we can join?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should other family members have a genetic test?",
+        "What are the chances of my other children having this condition?",
+        "Can we speak to a genetic counsellor about having more children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Because the condition is so rare, there are no specific guidelines for anesthetic management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the rarity of this condition, there are currently no specific guidelines for anesthetic management in Warburg Micro patients, and there are no case reports outlining optimal or successful management."
+        }
+      ]
+    }
+  ]
+}

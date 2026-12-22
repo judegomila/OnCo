@@ -1,0 +1,465 @@
+{
+  "orpha": "98523",
+  "slug": "pontocerebellar-hypoplasia",
+  "name": "Pontocerebellar hypoplasia",
+  "synonyms": [
+    "PCH",
+    "Pontoneocerebellar atrophy",
+    "Pontoneocerebellar hypoplasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98523",
+      "url": "https://www.orpha.net/en/disease/detail/98523",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ivanov 2018: Pontocerebellar hypoplasia type 1 for the neuropediatrician: Genotype-phenotype correlations and diagnostic guidelines based on new cases and overview of the literature",
+      "url": "https://doi.org/10.1016/j.ejpn.2018.03.011",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "van 2018: What's new in pontocerebellar hypoplasia? An update on genes and subtypes",
+      "url": "https://doi.org/10.1186/s13023-018-0826-2",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zakaria 2024: Classic \"PCH\" Genes are a Rare Cause of Radiologic Pontocerebellar Hypoplasia",
+      "url": "https://doi.org/10.1007/s12311-023-01544-2",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kukulka 2025: Pontocerebellar hypoplasia: a review from 1912 to 2022",
+      "url": "https://doi.org/10.1093/braincomms/fcaf298",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Škarica 2025: Pontocerebellar Hypoplasia Type 1 and Associated Neuronopathies",
+      "url": "https://doi.org/10.3390/genes16050585",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pontocerebellar hypoplasia is a rare group of neurodegenerative disorders that mainly start before birth. The pons and cerebellum, parts of the brain, are underdeveloped or shrink, and people have problems with movement and thinking.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pontocerebellar hypoplasia (PCH) describes a rare, heterogeneous group of neurodegenerative disorders mainly with a prenatal onset. Patients have severe hypoplasia or atrophy of cerebellum and pons, with variable involvement of supratentorial structures, motor and cognitive impairments."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pontocerebellar hypoplasia is a rare group of neurodegenerative disorders that mainly start before birth. It is inherited in an autosomal recessive pattern. The condition has many subtypes, with 11 to 17 recognized.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pontocerebellar hypoplasia (PCH) describes a rare, heterogeneous group of neurodegenerative disorders mainly with a prenatal onset."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Based on distinct clinical features and genetic causes, current classification comprises 11 types of PCH."
+        },
+        {
+          "src": "S8",
+          "quote": "At this time, there are 17 variants of PCH distinguished by clinical presentation and distinctive radiological and biochemical features in addition to pontine and cerebellar hypoplasia."
+        }
+      ]
+    },
+    {
+      "text": "The most common subtypes are PCH1, PCH2, and PCH6. PCH1 involves muscle weakness and low muscle tone. PCH2 involves jitteriness and trouble with sucking and swallowing. PCH6 involves severe epilepsy and high lactate levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Our review shows that the most reported types of pontocerebellar hypoplasia are 1, 2 and 6; less frequently described are 3, 4 and 9."
+        },
+        {
+          "src": "S3",
+          "quote": "PCH1 is characterized by anterior horn degeneration in the spinal cord with muscle weakness and hypotonia."
+        },
+        {
+          "src": "S3",
+          "quote": "PCH2 is distinguished by neonatal jitteriness, incoordination of sucking and swallowing, lack of voluntary motor development and grasping and – in most patients- almost complete absence of cognitive development."
+        },
+        {
+          "src": "S3",
+          "quote": "The canonical PCH6 phenotype consists of severe early onset epilepsy, progressive global atrophy including pons and cerebellum, lactic acidosis and/or mitochondrial respiratory chain defects."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis uses neuroimaging and genetic testing. Neuroimaging is the most reliable tool, especially when done over time. Broad genetic testing, including exome or multigene panels, is recommended for people with PCH-like imaging.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Among these, neuroimaging is most reliable, especially when followed serially."
+        },
+        {
+          "src": "S5",
+          "quote": "Broad genetic testing, including chromosomal microarray and exome or multigene panels, is recommended in individuals with PCH-like imaging appearance."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for PCH. Treatment is symptomatic and supportive. The condition is severe, with very limited developmental progress and often early death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No curative treatment is available for any type of PCH. Treatment is symptomatic in all subtypes."
+        },
+        {
+          "src": "S6",
+          "quote": "Currently, there are no treatments for PCH and affected infants and children are supported symptomatically."
+        },
+        {
+          "src": "S3",
+          "quote": "Overall, PCH is a severe disorder with very limited or sometimes virtually absent developmental progress, and often early lethality."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Infancy, Neonatal"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No curative treatment is available for any type of PCH. Treatment is symptomatic in all subtypes."
+        }
+      ],
+      "value": "Symptomatic"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic changes in genes involved in RNA processing or translation occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seventeen PCH-related genes are now listed in the OMIM database, most of them have a function in RNA processing or translation."
+        }
+      ]
+    },
+    {
+      "text": "These changes affect the development of the pons and cerebellum in the brain before birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pontocerebellar hypoplasia (PCH) describes a rare, heterogeneous group of neurodegenerative disorders mainly with a prenatal onset."
+        }
+      ]
+    },
+    {
+      "text": "The underdeveloped brain areas lead to severe delays in movement and thinking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients have severe hypoplasia or atrophy of cerebellum and pons, with variable involvement of supratentorial structures, motor and cognitive impairments."
+        }
+      ]
+    },
+    {
+      "text": "In some types, other parts of the brain or body, such as the spinal cord or muscles, are also affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCH1 is characterized by anterior horn degeneration in the spinal cord with muscle weakness and hypotonia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Polyhydramnios (too much amniotic fluid) may be seen before birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early reports describe PCH1 as a neonatally lethal disorder with polyhydramnios, congenital contractures, respiratory failure and severe muscle hypotonia."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may have trouble with sucking and swallowing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, PCH2A is distinguished by generalized clonus and incoordination of sucking and swallowing in the neonate."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Toddlers and young children may have spasticity, dystonia, chorea, and epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The toddler and young child suffer from spasticity, dystonia/chorea and epilepsy and show a lack of voluntary motor development and grasping and almost complete absence of cognitive development."
+        }
+      ],
+      "age": "Toddler and young child",
+      "title": "Toddler and young child"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pons and cerebellum are underdeveloped. This can lead to severe delays in movement and thinking, and in some types, the rest of the brain also shrinks over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients have severe hypoplasia or atrophy of cerebellum and pons, with variable involvement of supratentorial structures, motor and cognitive impairments."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "In PCH1, the spinal cord is affected, leading to muscle weakness and low tone (hypotonia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCH1 is characterized by anterior horn degeneration in the spinal cord with muscle weakness and hypotonia."
+        }
+      ],
+      "part": "Muscles and nerves",
+      "name": "Muscles and nerves"
+    },
+    {
+      "text": "Pontocerebellar hypoplasia may be associated with optic nerve atrophy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pontocerebellar hypoplasia is a rare neurodegenerative syndrome characterized by severe hypoplasia or atrophy of pons and cerebellum that may be associated with other brain malformations, microcephaly, optic nerve atrophy, dystonia, ataxia and neuromuscular disorders."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Clinical signs: Doctors look for muscle weakness and low muscle tone in PCH1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCH1 is characterized by anterior horn degeneration in the spinal cord with muscle weakness and hypotonia."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging: Neuroimaging is the most reliable way to see the underdevelopment of the pons and cerebellum. Ultrasound may not be accurate enough, especially early in pregnancy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Among these, neuroimaging is most reliable, especially when followed serially."
+        },
+        {
+          "src": "S6",
+          "quote": "However, ultrasound may be unreliable and insufficiently sensitive for the diagnosis, especially at earlier gestational ages."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing: Broad tests, such as chromosomal microarray and exome or multigene panels, are recommended for people whose scans look like PCH.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Broad genetic testing, including chromosomal microarray and exome or multigene panels, is recommended in individuals with PCH-like imaging appearance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PCH1 can look like SMA, but PCH1 also has brain involvement and other features like vision problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The PCH1sub-types with early death (between ages 1 day and 17 months), seen in patients with p.G31A/EXOSC3 or SLC25A46 mutations have a SMA type 1-like clinical presentation but with global developmental delay, visual and hearing impairment, with or without microcephaly, nystagmus and optic atrophy."
+        }
+      ],
+      "name": "Spinal muscular atrophy (SMA)"
+    },
+    {
+      "text": "This condition also affects the cerebellum, but the pattern of underdevelopment is different, and it has a specific sign called the 'molar tooth sign'.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PCH vermal growth is relatively spared compared to the cerebellar hemispheres, while in disorders like Joubert syndrome and Dandy-Walker malformation the vermis is mainly affected. The molar tooth sign, caused by elongation and a more horizontal course of the superior cerebellar peduncle, is characteristic of Joubert syndrome."
+        }
+      ],
+      "name": "Joubert syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Babies and children may need a tube (like a PEG tube) to help them eat and drink safely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients often suffer from feeding problems requiring PEG feeding."
+        }
+      ],
+      "name": "Feeding support",
+      "use": "To help with feeding difficulties",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Seizure medicines: Some medicines, like phenobarbital and topiramate, have been reported to help reduce seizures in some children with PCH2A.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seizures in PCH2A are difficult to treat, but a relatively good effect on phenobarbital and topiramate is reported (resulting in a reduction in seizure frequency in 11 out of 15 and 6 out of 7 patients, respectively)."
+        }
+      ],
+      "name": "Phenobarbital and topiramate",
+      "use": "To treat seizures",
+      "watch": "Seizures can be difficult to treat.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "If the specific gene mutation is known, options like invasive prenatal testing or preimplantation genetic diagnosis (PGD) can be discussed for family planning.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In families were the causal genetic defect is identified, preimplantation genetic diagnosis (PGD) or invasive prenatal testing should be offered for family planning."
+        }
+      ],
+      "q": "What are our options for future pregnancies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with PCH often need help with daily activities like eating, moving, and communicating. A team of therapists and specialists can provide support.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Frequently, there is a need for longer-term support by physical, occupational and speech therapists, nutritionists and audiologists."
+        }
+      ],
+      "title": "Daily care"
+    },
+    {
+      "text": "Sleep apnoea can be detected by sleep monitoring.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sleep apnoea, which is a frequently reported and life-threatening complication in PCH, and which may lead to sudden infant death, can be detected by sleep monitoring."
+        }
+      ],
+      "title": "Health monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many types of PCH are there?",
+      "a": {
+        "text": "Some sources say there are 11 types.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Based on distinct clinical features and genetic causes, current classification comprises 11 types of PCH."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say there are 17 variants.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "At this time, there are 17 variants of PCH distinguished by clinical presentation and distinctive radiological and biochemical features in addition to pontine and cerebellar hypoplasia."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific type or subtype of PCH does my child have?",
+        "What does this mean for my child's development and health?",
+        "What tests do we need to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What kind of support and therapy can help my child?",
+        "How do we manage feeding and breathing difficulties?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "Can we have genetic testing for other family members?",
+        "What are our options for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why defects in these processes result in a brain-specific phenotype.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is unknown why defects in these apparently ubiquitous processes result in a brain-specific phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The exact incidence and prevalence of PCH are unknown.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The exact overall incidence and prevalence of PCH are unknown."
+        }
+      ]
+    }
+  ]
+}

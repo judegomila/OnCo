@@ -1,0 +1,623 @@
+{
+  "orpha": "2237",
+  "slug": "hypoparathyroidism-sensorineural-deafness-renal-disease-syndrome",
+  "name": "Hypoparathyroidism-sensorineural deafness-renal disease syndrome",
+  "synonyms": [
+    "Barakat syndrome",
+    "HDR syndrome",
+    "Hypoparathyroidism-sensorineural hearing loss-renal disease syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2237",
+      "url": "https://www.orpha.net/en/disease/detail/2237",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Barakat 2018: Barakat syndrome revisited",
+      "url": "https://doi.org/10.1002/ajmg.a.38693",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Rive 2024: HDR syndrome: Large cohort and systematic review",
+      "url": "https://doi.org/10.1111/cge.14583",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hasegawa 2024: A novel frameshift variant of GATA3 (p.Ala17ProfsTer178) responsible for HDR syndrome in a Japanese family",
+      "url": "https://doi.org/10.1507/endocrj.ej24-0147",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2025: [Analysis of a neonate with Hypoparathyroidism-sensorineural deafness-renal dysplasia syndrome and a literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20250317-00161",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hypoparathyroidism-sensorineural deafness-renal disease syndrome is a rare inherited condition. It affects the parathyroid glands, hearing, and kidneys. It is also called Barakat syndrome, HDR syndrome, or Hypoparathyroidism-sensorineural hearing loss-renal disease syndrome. It can start at any age. It is passed down in an autosomal dominant way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hypoparathyroidism-sensorineural deafness-renal disease syndrome. ORPHA:2237. Also called: Barakat syndrome; HDR syndrome; Hypoparathyroidism-sensorineural hearing loss-renal disease syndrome.\nGenes: GATA3.\nAge of onset: All ages.\nInheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "It is a rare genetic disorder characterized by the triad of hypoparathyroidism \"H,\" sensorineural deafness \"D,\" and renal disease \"R.\" The defect is caused by deletions in chromosome 10p14 or mutations in the GATA3 gene."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypoparathyroidism-sensorineural deafness-renal disease syndrome, also known as Barakat syndrome or HDR syndrome, is a rare autosomal dominant genetic disorder. It is primarily characterized by a triad of clinical features: hypoparathyroidism (underactive parathyroid glands), sensorineural deafness (hearing loss), and renal disease (kidney abnormalities). The condition is caused by pathogenic variants in the GATA3 gene or deletions in chromosome 10p14.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Barakat syndrome also known as HDR syndrome (Online Mendelian Inheritance in Man [OMIM] 146255), was first described by Barakat et al. in . It is a rare genetic disorder characterized by the triad of hypoparathyroidism \"H,\" sensorineural deafness \"D,\" and renal disease \"R.\" The defect is caused by deletions in chromosome 10p14 or mutations in the GATA3 gene."
+        },
+        {
+          "src": "S4",
+          "quote": "HDR syndrome is an autosomal dominant disorder characterized by hypoparathyroidism (H), deafness (D), and renal dysplasia (R) caused by genetic variants of the GATA3 gene."
+        }
+      ]
+    },
+    {
+      "text": "The GATA3 gene encodes a transcription factor involved in the embryonic development of several tissues, including the kidney, parathyroid gland, inner ear, thymus, and central nervous system. The penetrance of each associated condition is variable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GATA binding protein 3 (GATA3) is a transcription factor involved in the embryonic development of several tissues, such as the kidney, parathyroid gland, inner ear, thymus, central nervous system, ovary, testis, and adipose tissues."
+        },
+        {
+          "src": "S3",
+          "quote": "An autosomal dominant disease caused by heterozygous pathogenic GATA3 variants, the penetrance of each associated condition is variable."
+        }
+      ]
+    },
+    {
+      "text": "While the classic triad of hypoparathyroidism, deafness, and renal disease is the hallmark of the syndrome, many patients also experience other features. These can include genital malformations, basal ganglia calcifications, hypogonadotropic hypogonadism, polycystic ovaries, abnormal Mullerian duct structures, and cognitive disabilities. The frequency of these additional symptoms can vary.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some conditions such as hearing loss are almost always present, while others described as rare initially, do not seem to be so rare after all (genital malformations and basal ganglia calcifications)."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, patients with HDR syndrome exhibit a triad of phenotypes, as well as hypogonadotropic hypogonadism, polycystic ovaries, abnormal Mullerian duct structures, and cognitive disabilities."
+        }
+      ]
+    },
+    {
+      "text": "Clinical guidelines suggest that the diagnosis can be confirmed in patients who have all three components of the triad, or in those with two components and a positive family history, with GATA3 testing being optional. For patients with isolated deafness or renal disease, especially with a family history, confirmatory GATA3 testing is indicated. In cases of non-surgical hypoparathyroidism where deafness and renal disease are ruled out, GATA3 studies are generally not needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest that the diagnosis could be confirmed in patients who have all three components, and in those who have two components with a positive family history. GATA3 testing is optional to establish the diagnosis in these patients. The syndrome should be considered in patients with isolated \"D\" where other causes of \"D\" have been excluded and those with isolated \"R,\" especially if there is family history of any of these components. In these instances, confirmatory GATA3 testing is indicated to confirm the diagnosis. In patients with nonsurgical \"H,\" where \"D\" and \"R\" have been conclusively ruled out GATA3 studies are not needed as none of these patients were shown to be GATA3 haploinsufficient."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on monitoring and treating the individual components of the syndrome. Hearing function should be assessed as early as possible, and patients require ongoing monitoring of parathyroid function and vesicoureteral reflux to prevent complications. For hypoparathyroidism, treatment typically involves activated vitamin D supplements with careful monitoring of serum and urine calcium levels to prevent the formation of kidney stones and calcium deposition in soft tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As mentioned in the literature, hearing function should always be assessed as early as possible and follow up of patients with HDR syndrome should include monitoring of parathyroid function and vesicoureteral reflux in order to prevent complications."
+        },
+        {
+          "src": "S4",
+          "quote": "For hypoparathyroidism, activated vitamin D supplements with monitoring of serum and urine calcium levels are recommended to prevent the formation of iatrogenic renal and urinary system stones and calcium deposition in the soft tissue."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GATA3."
+        }
+      ],
+      "value": "GATA3 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Core clinical features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Renal dysplasia: Obligate (100%). Progressive sensorineural hearing impairment: Obligate (100%). Hypoparathyroidism: Obligate (100%)."
+        }
+      ],
+      "value": "Triad of H, D, and R"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe hypocalcemia can cause tetany, numbness, and impaired consciousness. This requires immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 38-year-old Japanese man was transported by an ambulance and admitted to our hospital due to nausea, impaired consciousness, and hypocalcemia-induced tetany."
+        },
+        {
+          "src": "S4",
+          "quote": "Physical examination revealed numbness and tetany in the limbs, with positive Chvostek’s and Trousseau’s signs (B)."
+        }
+      ],
+      "sign": "Numbness, muscle spasms, or impaired consciousness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A pathogenic variant in the GATA3 gene or a deletion in chromosome 10p14 occurs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The defect is caused by deletions in chromosome 10p14 or mutations in the GATA3 gene."
+        }
+      ]
+    },
+    {
+      "text": "The GATA3 protein is not produced correctly or in sufficient amounts (haploinsufficiency).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HDR syndrome is caused by a haploinsufficiency of the GATA3 gene located on chromosome 10p14-p15."
+        }
+      ]
+    },
+    {
+      "text": "The GATA3 protein is involved in the embryonic development of tissues including the parathyroid glands, inner ear, and kidneys.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GATA binding protein 3 (GATA3) is a transcription factor involved in the embryonic development of several tissues, such as the kidney, parathyroid gland, inner ear, thymus, central nervous system, ovary, testis, and adipose tissues."
+        }
+      ]
+    },
+    {
+      "text": "The characteristic symptoms include hypoparathyroidism, sensorineural deafness, and renal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a rare genetic disorder characterized by the triad of hypoparathyroidism \"H,\" sensorineural deafness \"D,\" and renal disease \"R.\""
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Some infants are diagnosed at birth with hypocalcemia, hearing loss, or kidney malformations. In a review of nine neonatal cases, 66.6% exhibited the typical triad, and 77.7% had hypoparathyroidism with hypocalcemic convulsion as the initial symptom.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among the nine cases diagnosed in neonatal period, 66.6% (6/9) exhibited the typical triad, 77.7% (7/9) had hypoparathyroidism with hypocalcemic convulsion as the initial symptom, 22.2% (2/9) had sensorineural hearing loss or renal malformation, and 66.6% (6/9) had multiple malformations including facial dysmorphism and congenital heart disease."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborns"
+    },
+    {
+      "text": "Childhood: Hearing loss is often diagnosed early, with an average age of 9.8 years in a review of Japanese cases. Hypoparathyroidism and renal defects are typically diagnosed later, with average ages of 16.7 and 17.0 years, respectively.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, the average ages at which patients were diagnosed with hypoparathyroidism, hearing loss, and renal defects/disorders were 16.7, 9.8, and 17.0 years, respectively (B)."
+        }
+      ],
+      "age": "Childhood/Adolescence",
+      "title": "Children and Teens"
+    },
+    {
+      "text": "Adulthood: The frequency of each phenotypic triad increases with age. Some features, such as cataracts, may be recognized in adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, the frequencies of each phenotypic triad of HDR syndrome increase with age."
+        },
+        {
+          "src": "S4",
+          "quote": "He underwent bilateral cataract surgery at 38 years of age."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hypoparathyroidism, hypocalcemia, and hypocalcemic seizures are all listed as features of the syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoparathyroidism: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypocalcemic seizures: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypocalcemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Parathyroid glands",
+      "name": "Hypoparathyroidism"
+    },
+    {
+      "text": "Sensorineural hearing loss is a core feature and is progressive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive sensorineural hearing impairment: Obligate (100%)."
+        }
+      ],
+      "part": "Inner ear",
+      "name": "Sensorineural deafness"
+    },
+    {
+      "text": "A wide range of abnormalities can occur, including renal dysplasia, unilateral renal agenesis (absence of one kidney), polycystic kidney dysplasia, and vesicoureteral reflux (urine flowing backward from the bladder to the kidney).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal dysplasia: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polycystic kidney dysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unilateral renal agenesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Renal disease"
+    },
+    {
+      "text": "Malformations such as septate vagina, uterus didelphys (double uterus), and vaginal atresia can occur, though they are less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Septate vagina: Occasional (29-5%). Uterus didelphys: Occasional (29-5%). Vaginal atresia: Very rare (<4-1%). Aplasia of the uterus: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Genital tract",
+      "name": "Genital malformations"
+    },
+    {
+      "text": "Calcifications in the basal ganglia can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some conditions such as hearing loss are almost always present, while others described as rare initially, do not seem to be so rare after all (genital malformations and basal ganglia calcifications)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Basal ganglia calcifications"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Hearing function should be assessed as early as possible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As mentioned in the literature, hearing function should always be assessed as early as possible and follow up of patients with HDR syndrome should include monitoring of parathyroid function and vesicoureteral reflux in order to prevent complications."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Hearing assessment",
+      "who": "All patients",
+      "start": "As early as possible",
+      "repeat": ""
+    },
+    {
+      "text": "Parathyroid function should be monitored to prevent complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As mentioned in the literature, hearing function should always be assessed as early as possible and follow up of patients with HDR syndrome should include monitoring of parathyroid function and vesicoureteral reflux in order to prevent complications."
+        }
+      ],
+      "organ": "Parathyroid glands",
+      "test": "Parathyroid function monitoring",
+      "who": "All patients",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Vesicoureteral reflux should be monitored to prevent complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As mentioned in the literature, hearing function should always be assessed as early as possible and follow up of patients with HDR syndrome should include monitoring of parathyroid function and vesicoureteral reflux in order to prevent complications."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Vesicoureteral reflux monitoring",
+      "who": "All patients",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Clinical diagnosis can be confirmed in patients who have all three components of the triad, or in those with two components and a positive family history. Genetic testing for GATA3 variants is optional to establish the diagnosis in these patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest that the diagnosis could be confirmed in patients who have all three components, and in those who have two components with a positive family history. GATA3 testing is optional to establish the diagnosis in these patients."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome should be considered in patients with isolated deafness (after other causes are excluded) or isolated renal disease, especially if there is a family history. In these cases, confirmatory GATA3 testing is indicated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome should be considered in patients with isolated \"D\" where other causes of \"D\" have been excluded and those with isolated \"R,\" especially if there is family history of any of these components. In these instances, confirmatory GATA3 testing is indicated to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "In patients with non-surgical hypoparathyroidism where deafness and renal disease are conclusively ruled out, GATA3 studies are not needed, as these patients have not been shown to be GATA3 haploinsufficient.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with nonsurgical \"H,\" where \"D\" and \"R\" have been conclusively ruled out GATA3 studies are not needed as none of these patients were shown to be GATA3 haploinsufficient."
+        }
+      ]
+    },
+    {
+      "text": "For babies born with one of the signs of HDR triad, or with other birth defects, genetic testing should be done.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Conclusion For neonates presenting with one of the symptoms of HDR triad or in combination with other malformations, genetic testing should be carried out."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "If a child has only hearing loss, and other causes have been ruled out, HDR syndrome should be considered, especially if there is a family history.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome should be considered in patients with isolated \"D\" where other causes of \"D\" have been excluded and those with isolated \"R,\" especially if there is family history of any of these components."
+        }
+      ],
+      "name": "Isolated sensorineural deafness"
+    },
+    {
+      "text": "If a child has only kidney disease, HDR syndrome should be considered, especially if there is a family history of any of the HDR signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome should be considered in patients with isolated \"D\" where other causes of \"D\" have been excluded and those with isolated \"R,\" especially if there is family history of any of these components."
+        }
+      ],
+      "name": "Isolated renal disease"
+    },
+    {
+      "text": "If a child has low calcium levels not caused by surgery, and hearing loss and kidney disease have been ruled out, GATA3 testing is not needed. This suggests HDR syndrome is less likely.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with nonsurgical \"H,\" where \"D\" and \"R\" have been conclusively ruled out GATA3 studies are not needed as none of these patients were shown to be GATA3 haploinsufficient."
+        }
+      ],
+      "name": "Non-surgical hypoparathyroidism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Activated vitamin D (calcitriol) is used to treat hypoparathyroidism. It is given with monitoring of serum and urine calcium levels to prevent kidney stones and calcium deposition in soft tissues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For hypoparathyroidism, activated vitamin D supplements with monitoring of serum and urine calcium levels are recommended to prevent the formation of iatrogenic renal and urinary system stones and calcium deposition in the soft tissue."
+        }
+      ],
+      "name": "Activated vitamin D (calcitriol)",
+      "use": "Hypoparathyroidism",
+      "watch": "Kidney stones and calcium deposition in soft tissues",
+      "standing": "In use"
+    },
+    {
+      "text": "The therapeutic target for corrected calcium is around the lower limit of the reference range to suppress the progression of chronic kidney disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The therapeutic target level of cCa should be around lower limit of reference range to suppress the progression of chronic kidney disease."
+        }
+      ],
+      "name": "Corrected calcium target",
+      "use": "Hypoparathyroidism",
+      "watch": "Progression of chronic kidney disease",
+      "standing": "In use"
+    },
+    {
+      "text": "A hearing aid may be used to manage hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "He was diagnosed with moderate bilateral hearing loss at 4 years of age and required a hearing aid."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "Sensorineural deafness",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance my child will inherit this condition?"
+    },
+    {
+      "text": "The condition can be familial or sporadic. In a review of Japanese cases, approximately half were familial and half were sporadic.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incidence of reported Japanese cases was approximately half familial and half sporadic (A)."
+        }
+      ],
+      "q": "Is this condition inherited or can it happen by chance?"
+    },
+    {
+      "text": "Families affected by HDR syndrome should be offered genetic counseling. This is because early diagnosis is important. It helps with timely treatment, genetic counseling, and preventing emergencies from very low calcium levels and permanent complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, early diagnosis of HDR syndrome is crucial to provide timely intervention, genetic counseling, and prevention of emergencies caused by severe hypocalcemia and irreversible complications."
+        }
+      ],
+      "q": "Should we consider genetic counseling for our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School: A patient with mild intellectual delay and cognitive impairment received special language training in junior high school.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As he had a mild intellectual delay and cognitive impairment, he received special language training in junior high school."
+        }
+      ],
+      "title": "School and Learning"
+    },
+    {
+      "text": "Muscle spasms and numbness can occur in the limbs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Physical examination revealed numbness and tetany in the limbs, with positive Chvostek’s and Trousseau’s signs (B)."
+        }
+      ],
+      "title": "Movement and Physical Health"
+    },
+    {
+      "text": "Some people with HDR syndrome may have cognitive disabilities. They may also have low hormone levels that affect the ovaries or testes, polycystic ovaries, abnormal structures from the Mullerian ducts, and the main three features of the syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, patients with HDR syndrome exhibit a triad of phenotypes, as well as hypogonadotropic hypogonadism, polycystic ovaries, abnormal Mullerian duct structures, and cognitive disabilities."
+        }
+      ],
+      "title": "Mental Health and Cognition"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is GATA3 testing necessary for diagnosis in all cases?",
+      "a": {
+        "text": "GATA3 testing is optional for patients who have all three components of the triad or two components with a positive family history.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "We suggest that the diagnosis could be confirmed in patients who have all three components, and in those who have two components with a positive family history. GATA3 testing is optional to establish the diagnosis in these patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "GATA3 testing is indicated for patients with isolated deafness or renal disease, especially with a family history, to confirm the diagnosis.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The syndrome should be considered in patients with isolated \"D\" where other causes of \"D\" have been excluded and those with isolated \"R,\" especially if there is family history of any of these components. In these instances, confirmatory GATA3 testing is indicated to confirm the diagnosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis, and what does it mean for my child's health?",
+        "How often will we need to monitor my child's calcium levels, hearing, and kidney function?",
+        "What are the signs of low calcium that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the goal for my child's calcium levels, and how will we know if the treatment is working?",
+        "What are the potential side effects of the medications, and how can we manage them?",
+        "How will we monitor for kidney stones or other complications related to calcium levels?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term outlooks for my child's hearing, kidney function, and overall health?",
+        "Should other family members be tested for the genetic variant?",
+        "What support services are available for my child's education and daily living?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The relationship between genotype and phenotype is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Literature reviews have provided some answers, but many questions remain, in particular what the relationship is between genotype and phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The link between HDR syndrome and thyroid deficiency has not been reported before.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Association of HDR with thyroid deficiency has been unreported previously."
+        }
+      ]
+    }
+  ]
+}

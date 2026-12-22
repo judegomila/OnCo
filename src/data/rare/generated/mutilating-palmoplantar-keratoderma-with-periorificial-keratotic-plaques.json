@@ -1,0 +1,378 @@
+{
+  "orpha": "659",
+  "slug": "mutilating-palmoplantar-keratoderma-with-periorificial-keratotic-plaques",
+  "name": "Mutilating palmoplantar keratoderma with periorificial keratotic plaques",
+  "synonyms": [
+    "Mutilating palmoplantar hyperkeratosis with periorificial keratotic plaques",
+    "Olmsted syndrome",
+    "Palmoplantar and periorificial keratoderma"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:659",
+      "url": "https://www.orpha.net/en/disease/detail/659",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lu 2024: Pathogenesis and management of TRPV3 -related Olmsted syndrome",
+      "url": "https://doi.org/10.3389/fgene.2024.1459109",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "NCT07090889: Study of KM-023 in Healthy Volunteers and Patients With Olmsted Syndrome.",
+      "url": "https://clinicaltrials.gov/study/NCT07090889",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Olmsted syndrome is a hereditary skin condition that causes thick, hard skin on the palms and soles and around the mouth, nose, and other openings. It can be very painful.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Olmsted syndrome (OS) is a rare hereditary dermatosis characterized by symmetrically distributed, destructive, inflammatory palmoplantar keratoderma (PPK) with periorificial keratotic plaques."
+      },
+      {
+        "src": "S2",
+        "quote": "It is also accompanied by varying degrees of pruritus, pain, and even erythermalgia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Olmsted syndrome is a rare hereditary skin disorder. It is most often caused by changes in the TRPV3 gene, which makes a channel that controls calcium flow in skin cells. When this channel is overactive, skin cells die in increased numbers, leading to thick, inflamed skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Olmsted syndrome (OS) is a rare hereditary dermatosis characterized by symmetrically distributed, destructive, inflammatory palmoplantar keratoderma (PPK) with periorificial keratotic plaques."
+        },
+        {
+          "src": "S2",
+          "quote": "Although MBTPS2 for X-linked recessive OS and PERP for autosomal dominant OS have been reported, the most common etiology of OS is gain-of-function mutations in TRPV3 with different patterns of inheritance."
+        },
+        {
+          "src": "S2",
+          "quote": "The TRPV3 gene encodes a channel that allows calcium ion influx into keratinocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "gain-of-function mutations in TRPV3 (p.Gly573Cys, p.Gly573Ser, and p.Trp692Gly) lead to sustained channel opening, continuous influx of Ca 2+ into cells, causing calcium overload and inducing increased apoptosis of keratinocytes, which may result in the hyperkeratosis observed in OS."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects both sexes, with a male predominance of approximately 63%. It is extremely rare, with an estimated prevalence of less than 1 in 1,000,000. Most cases are sporadic, but familial cases with autosomal dominant, autosomal recessive, or X-linked inheritance have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease affects both genders with male predisposition, which accounts for approximately 63% of reported OS patients."
+        },
+        {
+          "src": "S2",
+          "quote": "the prevalence is estimated to be below 1 in 1,000,000."
+        },
+        {
+          "src": "S2",
+          "quote": "Though most reported cases are sporadic, familial cases with different genetic patterns (autosomal dominant, autosomal recessive, or X-linked inheritance) have also been documented."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is most effectively made through molecular genetics, particularly when the clinical presentation is atypical. The TRPV3 gene is the most common cause, but mutations in MBTPS2 (X-linked) and PERP (autosomal dominant) can also lead to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of specific biological markers, molecular genetics is the most effective method for establishing a diagnosis, particularly when the clinical presentation is atypical."
+        },
+        {
+          "src": "S2",
+          "quote": "Although MBTPS2 for X-linked recessive OS and PERP for autosomal dominant OS have been reported, the most common etiology of OS is gain-of-function mutations in TRPV3 with different patterns of inheritance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the prevalence is estimated to be below 1 in 1,000,000."
+        }
+      ],
+      "value": "Below 1 in 1,000,000"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the most common etiology of OS is gain-of-function mutations in TRPV3 with different patterns of inheritance."
+        }
+      ],
+      "value": "TRPV3 gene mutation"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy to Childhood"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable, X-linked recessive."
+        }
+      ],
+      "value": "Autosomal dominant or X-linked"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TRPV3 gene makes a skin channel stay open too long.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "gain-of-function mutations in TRPV3 (p.Gly573Cys, p.Gly573Ser, and p.Trp692Gly) lead to sustained channel opening, continuous influx of Ca 2+ into cells, causing calcium overload and inducing increased apoptosis of keratinocytes, which may result in the hyperkeratosis observed in OS."
+        }
+      ]
+    },
+    {
+      "text": "This causes too much calcium to enter skin cells, which disrupts their normal growth and death cycle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "continuous influx of Ca 2+ into cells, causing calcium overload and inducing increased apoptosis of keratinocytes, which may result in the hyperkeratosis observed in OS."
+        }
+      ]
+    },
+    {
+      "text": "The skin becomes inflamed and produces too much thick, hard tissue (keratin).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Olmsted syndrome is characterized by symmetrically distributed, destructive, inflammatory palmoplantar keratoderma with periorificial keratotic plaques"
+        }
+      ]
+    },
+    {
+      "text": "This leads to the main symptoms: thick skin on hands and feet, and hard plaques around the mouth and nose.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The PPK could be very mild, focal, non-mutilating to extremely severe, diffuse and mutilating (e.g., spontaneous amputation). Periorificial hyperkeratosis could be noted in perioral, perinasal, perianal areas, perineum, and ear meatus."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear in the newborn period (neonatal), in infancy, or later in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal to Childhood",
+      "title": "Early Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Thick, hard skin on the palms of the hands and soles of the feet (palmoplantar keratoderma).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Palmoplantar keratoderma: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Palmoplantar keratoderma"
+    },
+    {
+      "text": "Hard, thickened skin (plaques) around the mouth, nose, ears, and other openings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Periorificial hyperkeratosis could be noted in perioral, perinasal, perianal areas, perineum, and ear meatus."
+        }
+      ],
+      "part": "Face and other openings",
+      "name": "Periorificial plaques"
+    },
+    {
+      "text": "Thickened skin and skin cracks (fissures) can occur elsewhere on the body.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin fissure: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "General skin thickening"
+    },
+    {
+      "text": "Hair may be sparse or thin, and nails can be abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal fingernail morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hair and nails",
+      "name": "Hair and nail changes"
+    },
+    {
+      "text": "Teeth may be missing (hypodontia) or have other abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Dental issues"
+    },
+    {
+      "text": "Some people may have hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing loss"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is most effectively made through molecular genetics, particularly when the clinical presentation is atypical.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of specific biological markers, molecular genetics is the most effective method for establishing a diagnosis, particularly when the clinical presentation is atypical."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Traditional treatments include creams to soften the skin (emollients), medicines to remove thick skin (keratolytics), and oral retinoids. These can provide some relief, but the effect is often poor to moderate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Topical therapies include emollients (white petrolatum), keratolytic agents (urea, salicylic acid), wet dressings, boric acid, tar, retinoids, shale oil, corticosteroids, and calcineurin inhibitors, but their efficacy is generally poor to moderate."
+        },
+        {
+          "src": "S2",
+          "quote": "In some OS patients, systemic use of retinoids (acitretin, isotretinoin), corticosteroids, or methotrexate has resulted in varying degrees of relief from poor to moderate."
+        }
+      ],
+      "name": "Traditional therapies",
+      "use": "To manage skin symptoms",
+      "watch": "Efficacy is generally poor to moderate.",
+      "standing": "In use"
+    },
+    {
+      "text": "KM-023 is a new medicine being tested in a clinical trial to see if it is safe and effective for Olmsted syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The trial is conducted in order to assess the safety of KM-023 and to observe what effects, both beneficial and adverse, it has on the body, and the way the body absorbs and eliminates KM-023, first in healthy participants, then in Olmsted Syndrome patients."
+        }
+      ],
+      "name": "KM-023",
+      "use": "To assess safety and efficacy",
+      "watch": "It is currently in a clinical trial.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "The thick, hard skin can be very painful and itchy. In severe cases, it can be mutilating, such as spontaneous amputation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is also accompanied by varying degrees of pruritus, pain, and even erythermalgia."
+        },
+        {
+          "src": "S2",
+          "quote": "The PPK could be very mild, focal, non-mutilating to extremely severe, diffuse and mutilating (e.g., spontaneous amputation)."
+        }
+      ],
+      "title": "Daily life and pain"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific gene test is needed to confirm the diagnosis?",
+        "Should other family members be tested for the genetic change?",
+        "What does the specific genetic result mean for the severity of the condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which treatments are most likely to help with the pain and skin thickening?",
+        "What are the potential side effects of the new targeted therapies like erlotinib?",
+        "How often will we need to see a specialist to monitor the treatment?"
+      ]
+    },
+    {
+      "when": "Daily Care",
+      "qs": [
+        "What is the best daily routine for softening and caring for the skin?",
+        "How can we manage the pain and itching at home?",
+        "What signs of infection should we watch for in the skin cracks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the TRPV3 gene change causes the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the mechanism by which TRPV3 causes OS remains unclear, and there needs to be more comprehensive summaries regarding the progress of potential therapeutic drugs."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand the importance of the EGFR and mTOR pathways in the condition and to develop better, more individualized treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, more case series and further basic researches are needed to elucidate the importance of EGFR and mTOR in the pathogenesis of TRPV3 -related OS and the subsequent therapeutic effect of respective signaling inhibitors, thus contributing to the individualized therapy respective to different TRPV3 mutations."
+        }
+      ]
+    }
+  ]
+}

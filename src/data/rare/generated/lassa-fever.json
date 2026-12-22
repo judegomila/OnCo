@@ -1,0 +1,792 @@
+{
+  "orpha": "99824",
+  "slug": "lassa-fever",
+  "name": "Lassa fever",
+  "synonyms": [
+    "LF",
+    "Lassa hemorrhagic fever"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99824",
+      "url": "https://www.orpha.net/en/disease/detail/99824",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bausch 2010: Review of the literature and proposed guidelines for the use of oral ribavirin as postexposure prophylaxis for Lassa fever",
+      "url": "https://doi.org/10.1086/657315",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Asogun 2019: Lassa Fever: Epidemiology, Clinical Features, Diagnosis, Management and Prevention",
+      "url": "https://doi.org/10.1016/j.idc.2019.08.002",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Uwishema 2021: Lassa fever amidst the COVID-19 pandemic in Africa: A rising concern, efforts, challenges, and future recommendations",
+      "url": "https://doi.org/10.1002/jmv.27219",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ehlkes 2017: Management of a Lassa fever outbreak, Rhineland-Palatinate, Germany, 2016",
+      "url": "https://doi.org/10.2807/1560-7917.es.2017.22.39.16-00728",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Fatiregun 2017: Epidemic preparedness and management: A guide on Lassa fever outbreak preparedness plan",
+      "url": "https://doi.org/10.4103/0300-1652.218414",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Garry 2023: Lassa fever - the road ahead",
+      "url": "https://doi.org/10.1038/s41579-022-00789-8",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Eberhardt 2019: Ribavirin for the treatment of Lassa fever: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.ijid.2019.07.015",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mateer 2018: Lassa fever-induced sensorineural hearing loss: A neglected public health and social burden",
+      "url": "https://doi.org/10.1371/journal.pntd.0006187",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Salam 2022: Ribavirin for treating Lassa fever: A systematic review of pre-clinical studies and implications for human dosing",
+      "url": "https://doi.org/10.1371/journal.pntd.0010289",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Price 1988: A prospective study of maternal and fetal outcome in acute Lassa fever infection during pregnancy",
+      "url": "https://doi.org/10.1136/bmj.297.6648.584",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Okokhere 2018: Clinical and laboratory predictors of Lassa fever outcome in a dedicated treatment facility in Nigeria: a retrospective, observational cohort study",
+      "url": "https://doi.org/10.1016/s1473-3099(18)30121-x",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Demby 1994: Early diagnosis of Lassa fever by reverse transcription-PCR",
+      "url": "https://doi.org/10.1128/jcm.32.12.2898-2903.1994",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Duvignaud 2021: Lassa fever outcomes and prognostic factors in Nigeria (LASCOPE): a prospective cohort study",
+      "url": "https://doi.org/10.1016/s2214-109x(20)30518-0",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Thielebein 2022: Virus persistence after recovery from acute Lassa fever in Nigeria: a 2-year interim analysis of a prospective longitudinal cohort study",
+      "url": "https://doi.org/10.1016/s2666-5247(21)00178-6",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Amberg 2022: Safety and Pharmacokinetics of LHF-535, a Potential Treatment for Lassa Fever, in Healthy Adults",
+      "url": "https://doi.org/10.1128/aac.00951-22",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Bello 2016: Lassa Fever in Pregnancy: Report of 2 Cases Seen at the University College Hospital, Ibadan",
+      "url": "https://doi.org/10.1155/2016/9673683",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "NCT06222723: LAssa Fever Adjunct Treatment With DEXamethasone",
+      "url": "https://clinicaltrials.gov/study/NCT06222723",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT06212336: ISTH/ANRS 0409s INTEGRATE Lassa Fever Study",
+      "url": "https://clinicaltrials.gov/study/NCT06212336",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Lassa fever is a viral illness caused by the Lassa virus, found mainly in West Africa. It often starts with fever and sore throat, and can become a severe bleeding illness that affects the liver, kidneys, and brain.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Lassa fever, caused by the Lassa virus of the Arenaviruses family, is a re-emerging public health concern that has led to 300,000 infections and 5000 deaths annually in Africa. Highly prevalent in Sierra Leone, Liberia, Guinea, Nigeria, Côte d'lvoire, Ghana, Togo, and Benin, patients infected with the virus can manifest with cough, sore throat, headache, nausea, and vomiting among other symptoms."
+      },
+      {
+        "src": "S1",
+        "quote": "Fever: Very frequent (99-80%)."
+      },
+      {
+        "src": "S10",
+        "quote": "LASV targets the liver, spleen, kidneys, heart, adrenal glands, and bone marrow. LASV has been isolated from the CSF of patients and animal models, demonstrating the ability of LASV to infect the brain."
+      },
+      {
+        "src": "S6",
+        "quote": "Signs of increased vascular permeability, such as haemorrhages, oedema, and shock, indicate severe LF."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lassa fever is an acute viral haemorrhagic fever caused by Lassa virus, an arenavirus endemic in West Africa. The main reservoir is the multimammate rat (Mastomys natalensis), and infection in people usually follows exposure to rodent excreta, blood, or meat, or to contaminated dust. Human-to-human transmission can occur through contact with infected blood or body fluids, and has caused hospital outbreaks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lassa fever (LF) is a viral haemorrhagic fever (VHF) caused by Lassa virus (LASV) – an enveloped, single stranded RNA virus belonging to the family of Arenaviridae. The incubation period ranges from 3 to 21 days. Disease onset is characterised by unspecific, influenza-like symptoms. Signs of increased vascular permeability, such as haemorrhages, oedema, and shock, indicate severe LF."
+        },
+        {
+          "src": "S6",
+          "quote": "LASV is endemic in West Africa. It is mainly transmitted via excretions of rodents, either by direct contact with the mucosae or breached skin, ingestion of contaminated food, or inhalation of contaminated dust. Its natural hosts are multimammate rats ( Mastomys natalensis ), which do not develop symptoms, but can excrete the virus for an extended period of time."
+        },
+        {
+          "src": "S2",
+          "quote": "Transmission of Lassa virus between humans may occur through direct contact with infected blood or bodily secretions."
+        },
+        {
+          "src": "S4",
+          "quote": "Primary infection occurs from contact with Lassa virus-infected rodents and exposure to their excreta, blood, or meat."
+        },
+        {
+          "src": "S7",
+          "quote": "The secondary human-to-human transmission with the potential for nosocomial outbreaks with high case-fatality is common."
+        }
+      ]
+    },
+    {
+      "text": "The incubation period is reported as 2 to 21 days in some sources and 3 to 21 days in others. Onset is usually gradual, with fever, headache, malaise, sore throat, cough, and gastrointestinal symptoms. A minority of people develop the classic severe picture with bleeding, facial or neck swelling, and shock. Most infections are asymptomatic or mild, but the disease is particularly severe in pregnant women and their offsprings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Incubation takes 2 to 21 days."
+        },
+        {
+          "src": "S6",
+          "quote": "The incubation period ranges from 3 to 21 days. Disease onset is characterised by unspecific, influenza-like symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "There is a gradual onset of fever, headache, malaise, and other nonspecific signs and symptoms. Pharyngitis, myalgias, retrosternal pain, cough, and gastrointestinal symptoms are typically seen., A minority present with classic symptoms of bleeding, neck/facial swelling, and shock."
+        },
+        {
+          "src": "S8",
+          "quote": "It has been estimated that as many as 80% of LASV infections are asymptomatic or mild ."
+        },
+        {
+          "src": "S7",
+          "quote": "The disease is, particularly, severe in pregnant women and their offsprings."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because early symptoms overlap with malaria, typhoid, dengue, and other febrile illnesses. Reverse transcription-polymerase chain reaction (RT-PCR) on blood can detect virus RNA in most patients at admission and in all patients by the third day of admission. Antibody tests (IgM and IgG) are also used, but IgM can persist for months or years and is not a reliable marker of recent infection. Rapid diagnostic tests exist but are in limited use.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms are difficult to distinguish from malaria, typhoid, dengue, yellow fever, and other viral hemorrhagic fevers."
+        },
+        {
+          "src": "S19",
+          "quote": "RT-PCR detected virus RNA in 79% of the patients at the time of admission, comparing favorably with IF, which detected antibodies in only 21% of the patients. Lassa virus RNA was detected by RT-PCR in all 29 patients by the third day of admission, whereas antibody was detectable by IF in only 52% of the patients."
+        },
+        {
+          "src": "S8",
+          "quote": "IgM antibodies appear not to be a reliable indicator of recent LASV infection, as this class of anti-LASV antibody can persist for months or years after infection ."
+        },
+        {
+          "src": "S8",
+          "quote": "a qualitative rapid diagnostic test that is visually interpreted by the end user, requiring no instrumentation, is also available but in limited use"
+        }
+      ]
+    },
+    {
+      "text": "Treatment is mainly supportive, with fluid replacement and antipyretic drugs; intensive care is needed for severe disease. Ribavirin is the standard antiviral and is most effective when started early, but its overall benefit is uncertain and it is not approved for Lassa fever. It is contraindicated in pregnancy unless the mother's life is at risk. High virus load, raised liver enzymes, bleeding, encephalitis, edema, and third-trimester pregnancy are associated with a poor outcome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Symptomatic treatment of LF comprises fluid replacement and antipyretic drugs. Intensive care is required for the management of severe LF. The nucleosid-analogon ribavirin inhibits viral replication and its early administration was shown to improve survival of patients with LF."
+        },
+        {
+          "src": "S7",
+          "quote": "Antiviral, ribavirin is most effective when started within the first 6 days of illness.,, However, major toxicities include mild hemolysis and suppression of erythropoiesis; although, both are reversible. Ribavirin is, presently, contraindicated in pregnancy, although may be warranted if mother's life is at risk."
+        },
+        {
+          "src": "S10",
+          "quote": "Early administration of ribavirin has been shown to decrease mortality by inhibiting LASV replication, but due to its toxic effects, ribavirin is not approved by the FDA for use against LF."
+        },
+        {
+          "src": "S7",
+          "quote": "High viremia, serum aspartate aminotransferase level >150 IU/L, bleeding, encephalitis, edema, and third trimester of pregnancy are associated with poor prognosis in Lassa fever."
+        },
+        {
+          "src": "S14",
+          "quote": "Ribavirin is currently the standard of care for treating Lassa fever. However, the human clinical trial data supporting its use suffer from several serious flaws that render the results and conclusions unreliable."
+        }
+      ]
+    },
+    {
+      "text": "Survivors can have long-term complications, most notably sudden-onset sensorineural hearing loss, which occurs in about one-third of survivors and may be permanent. Other sequelae include neurological and visual defects, ataxia, and post-infectious fatigue. Lassa virus RNA can persist in body fluids after recovery, and infectious virus has been isolated from seminal fluid for up to 12 months, implying a risk of sexual transmission.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sudden-onset SNHL, one complication of LF, occurs in approximately one-third of survivors and constitutes a neglected public health and social burden."
+        },
+        {
+          "src": "S8",
+          "quote": "Temporary or permanent unilateral or bilateral deafness has been reported to occur in ~30% of those who survive Lassa fever ,– . Other long-term sequelae in survivors include neurological and visual defects – ."
+        },
+        {
+          "src": "S23",
+          "quote": "Lassa virus RNA remained detectable up to month 12 in seminal fluid."
+        },
+        {
+          "src": "S23",
+          "quote": "Infectious virus was isolated from 48 (52%) of 93 virus RNA-positive seminal fluid samples collected between month 0 and 12."
+        },
+        {
+          "src": "S23",
+          "quote": "The persistence of infectious virus in seminal fluid implies a risk of sexual transmission of Lassa fever."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lassa fever, caused by the Lassa virus of the Arenaviruses family, is a re-emerging public health concern that has led to 300,000 infections and 5000 deaths annually in Africa."
+        }
+      ],
+      "value": "300,000 infections and 5,000 deaths a year in Africa"
+    },
+    {
+      "text": "How often it is fatal",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to the high proportion of inapparent and mildly symptomatic infections, overall mortality of LASV infection is ca 1%, but increases to 18–31% for cases that require hospital care."
+        }
+      ],
+      "value": "About 1% overall, 18 to 31% in hospitalised cases"
+    },
+    {
+      "text": "How long until symptoms appear",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Incubation takes 2 to 21 days."
+        }
+      ],
+      "value": "2 to 21 days"
+    },
+    {
+      "text": "Hearing loss after recovery",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sudden-onset SNHL, one complication of LF, occurs in approximately one-third of survivors and constitutes a neglected public health and social burden."
+        }
+      ],
+      "value": "About one-third of survivors"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Bleeding, swelling, or collapse in someone with Lassa fever indicate severe disease. Death from Lassa fever is the result of damage to the lining of blood vessels, fluid leaking from tiny blood vessels, shock, and failure of multiple organs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Signs of increased vascular permeability, such as haemorrhages, oedema, and shock, indicate severe LF."
+        },
+        {
+          "src": "S6",
+          "quote": "Death from LF/VHF is the result of endothelial damage, capillary leak, shock, and multi-organ failure."
+        }
+      ],
+      "sign": "Bleeding, swelling, or collapse"
+    }
+  ],
+  "how": [
+    {
+      "text": "The virus lives in the multimammate rat, which does not get sick but can pass the virus for a long time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Its natural hosts are multimammate rats ( Mastomys natalensis ), which do not develop symptoms, but can excrete the virus for an extended period of time."
+        }
+      ]
+    },
+    {
+      "text": "People get infected by touching or breathing in rodent excreta, or eating contaminated food.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is mainly transmitted via excretions of rodents, either by direct contact with the mucosae or breached skin, ingestion of contaminated food, or inhalation of contaminated dust."
+        }
+      ]
+    },
+    {
+      "text": "After an incubation of 2 to 21 days, a person develops fever, headache, sore throat, and other flu-like symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Incubation takes 2 to 21 days."
+        },
+        {
+          "src": "S7",
+          "quote": "There is a gradual onset of fever, headache, malaise, and other nonspecific signs and symptoms. Pharyngitis, myalgias, retrosternal pain, cough, and gastrointestinal symptoms are typically seen."
+        }
+      ]
+    },
+    {
+      "text": "In some people the virus spreads and causes bleeding, swelling, and shock, which indicate severe disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Signs of increased vascular permeability, such as haemorrhages, oedema, and shock, indicate severe LF."
+        }
+      ]
+    },
+    {
+      "text": "Sudden hearing loss is a complication of Lassa fever that occurs in about one-third of survivors.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sudden-onset SNHL, one complication of LF, occurs in approximately one-third of survivors and constitutes a neglected public health and social burden."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Lassa fever can affect people of all ages, including newborn infants.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S20",
+          "quote": "Patients of all ages, including newborn infants, were eligible for inclusion, as were pregnant women."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In Nigeria, being older than 45 increases the risk of dying. In Sierra Leone, more people who die from the disease are children, teenagers, or young adults.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Age older than 45 years is a risk factor for death in Nigeria , whereas in Sierra Leone more fatal cases occur in children, teenagers or young adults ."
+        }
+      ],
+      "age": "Age-related risk",
+      "title": "Age-related risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "The whole body: fever and weakness are very frequent; headache and muscle weakness are frequent; bleeding, facial swelling, joint pain, and shock are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Increased circulating IgM level: Very frequent (99-80%). Spontaneous abortion: Very frequent (99-80%). Viremia: Very frequent (99-80%). Asthenia: Very frequent (99-80%). Menometrorrhagia: Very frequent (99-80%). Muscle weakness: Frequent (79-30%). Dysphagia: Frequent (79-30%). Nausea and vomiting: Frequent (79-30%). Abdominal pain: Frequent (79-30%). Headache: Frequent (79-30%). Cough: Frequent (79-30%). Pharyngitis: Frequent (79-30%). Chest pain: Frequent (79-30%). Facial edema: Occasional (29-5%). Hearing impairment: Occasional (29-5%). Conjunctivitis: Occasional (29-5%). Jaundice: Occasional (29-5%). Seizure: Occasional (29-5%). Premature birth: Occasional (29-5%). Abnormal bleeding: Occasional (29-5%). Diarrhea: Occasional (29-5%). Dyspnea: Occasional (29-5%). Arthralgia: Occasional (29-5%). Back pain: Occasional (29-5%). Shock: Occasional (29-5%). Oliguria: Occasional (29-5%). Sepsis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    },
+    {
+      "text": "Sudden-onset sensorineural hearing loss occurs in about one-third of survivors.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sudden-onset SNHL, one complication of LF, occurs in approximately one-third of survivors and constitutes a neglected public health and social burden."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Raised liver enzymes are associated with a worse outcome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Other significant laboratory findings associated with fatality are elevated liver enzymes (aspartate and alanine transamidases (AST and ALT)), as well as elevated levels of the kidney enzyme creatinine ."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Acute kidney injury is an important complication and is strongly associated with poor outcome; dialysis may be needed.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Acute kidney injury was strongly associated with poor outcome (case-fatality rate of 60% [49 of 81 patients]; odds ratio [OR] 15, p"
+        },
+        {
+          "src": "S8",
+          "quote": "Dialysis in patients with evidence of kidney injury is used frequently in Nigeria for the treatment of Lassa fever ."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Seizures, and later ataxia or neuropsychiatric changes can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Along with SNHL, other neurological sequelae, including ataxia and acute or chronic neuropsychiatric syndromes, have been associated with LASV but at a much lower rate."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The disease is particularly severe in the third trimester, with a high risk of maternal death and fetal loss.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The risk of death from Lassa fever in the third trimester is significantly higher than that in the first two trimesters and higher than that for non-pregnant women, but evacuation of the uterus can significantly improve the mother's chance of survival."
+        },
+        {
+          "src": "S10",
+          "quote": "Fetal mortality rate is about 80% if a pregnant mother contracts LF in her third trimester."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Pregnancy"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Malaria, typhoid, dengue, yellow fever, and other viral haemorrhagic fevers can be difficult to distinguish from Lassa fever.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms are difficult to distinguish from malaria, typhoid, dengue, yellow fever, and other viral hemorrhagic fevers."
+        }
+      ],
+      "name": "Malaria, typhoid, dengue, yellow fever"
+    },
+    {
+      "text": "Streptococcal throat infection, leptospirosis, bacterial sepsis, meningitis, and other febrile illnesses can also mimic Lassa fever, making clinical diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Lassa fever could be confused with malaria, typhoid fever, streptococcal pharyngitis, leptospirosis, bacterial sepsis, bacterial meningitis, arboviral infection, anicteric hepatitis, enterovirus infection, and bacterial or viral conjunctivitis; hence, clinical diagnosis is often difficult."
+        }
+      ],
+      "name": "Other febrile illnesses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ribavirin is the standard antiviral for Lassa fever. It is most effective when started early, within the first 6 days of illness, but its overall benefit is uncertain and it is not approved for Lassa fever. It can cause mild anaemia and is contraindicated in pregnancy unless the mother's life is at risk.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Antiviral, ribavirin is most effective when started within the first 6 days of illness.,, However, major toxicities include mild hemolysis and suppression of erythropoiesis; although, both are reversible. Ribavirin is, presently, contraindicated in pregnancy, although may be warranted if mother's life is at risk."
+        },
+        {
+          "src": "S10",
+          "quote": "Early administration of ribavirin has been shown to decrease mortality by inhibiting LASV replication, but due to its toxic effects, ribavirin is not approved by the FDA for use against LF."
+        },
+        {
+          "src": "S6",
+          "quote": "The nucleosid-analogon ribavirin inhibits viral replication and its early administration was shown to improve survival of patients with LF."
+        },
+        {
+          "src": "S14",
+          "quote": "Ribavirin is currently the standard of care for treating Lassa fever. However, the human clinical trial data supporting its use suffer from several serious flaws that render the results and conclusions unreliable."
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "Treatment of Lassa fever",
+      "watch": "Mild anaemia; contraindicated in pregnancy unless life-threatening",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment for Lassa fever symptoms includes replacing fluids and giving fever-reducing medicines. Severe Lassa fever needs care in an intensive care unit.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Symptomatic treatment of LF comprises fluid replacement and antipyretic drugs. Intensive care is required for the management of severe LF."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Management of Lassa fever",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dialysis is used for people with kidney injury.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Dialysis in patients with evidence of kidney injury is used frequently in Nigeria for the treatment of Lassa fever ."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "Kidney injury",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids or cochlear implants are used for people who develop hearing loss.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment consists of hearing aids or, in severe cases, cochlear implants."
+        }
+      ],
+      "name": "Hearing aids or cochlear implants",
+      "use": "Hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Favipiravir is a type of antiviral medicine. In animal studies, it worked better than ribavirin against Lassa virus. Two people with Lassa fever survived after taking favipiravir and ribavirin together. However, the virus was still found in their blood and semen for a long time. A clinical trial is currently testing this treatment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Favipiravir (T-705), a small-molecule purine analogue , has greater efficacy than ribavirin in treating LASV infection in several animal models – . Two patients with Lassa fever survived after a combination treatment with favipiravir and ribavirin, but viral RNA was detected in their blood and semen for a prolonged period ."
+        },
+        {
+          "src": "S33",
+          "quote": "ISTH/ANRS 0409s INTEGRATE Lassa Fever Study. Status: RECRUITING. Phase: PHASE2/PHASE3. Tests: Favipiravir, Ribavirin, Dexamethasone, ARN-75039 high dose, ARN-75039 low dose."
+        }
+      ],
+      "name": "Favipiravir",
+      "use": "Treatment of Lassa fever",
+      "watch": "Viral RNA can persist in blood and semen",
+      "standing": "In trials"
+    },
+    {
+      "text": "LHF-535 is a small-molecule antiviral that blocks the virus from entering cells. It was well tolerated in two phase 1 trials in healthy volunteers, but it has not been tested in people with Lassa fever.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "LHF-535 is a small-molecule antiviral currently under development as a therapeutic option to treat Lassa fever and other viral hemorrhagic fevers of arenavirus origin. The human safety and pharmacokinetics of LHF-535 were evaluated in two phase 1 trials in healthy volunteers."
+        },
+        {
+          "src": "S8",
+          "quote": "The novel drug LHF-535 (Kineta, Seattle, WA, USA), a viral entry inhibitor of LASV, has proven safe in a phase Ia human clinical trial."
+        }
+      ],
+      "name": "LHF-535",
+      "use": "Treatment of Lassa fever",
+      "watch": "Not yet tested in people with Lassa fever",
+      "standing": "In trials"
+    },
+    {
+      "text": "Dexamethasone is a corticosteroid being tested as an adjunct treatment for Lassa fever in a phase 2 trial.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "LAssa Fever Adjunct Treatment With DEXamethasone. Status: RECRUITING. Phase: PHASE2. Tests: Dexamethasone, Ribavirin. Ages: 18 Years to any. Dexamethasone is a corticosteroid which can modulate inflammatory-mediated tissue damage associated with a wide range of infectious diseases."
+        }
+      ],
+      "name": "Dexamethasone",
+      "use": "Adjunct treatment for Lassa fever",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Vertical transmission from mother to child has been documented.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Vertical transmission from mother to child has been documented."
+        }
+      ],
+      "q": "Can a mother pass Lassa fever to her baby?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Hearing loss after Lassa fever can lead to social isolation and unemployment. In endemic countries, access to hearing aids is limited, which makes the impact worse.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the endemic countries, where access to hearing aids is limited, SNHL results in a decline of the quality of life for those affected."
+        },
+        {
+          "src": "S10",
+          "quote": "SNHL individuals are more likely to be unemployed and more often terminated due to tinnitus, vertigo, and the accumulation of sick days. Socially, the lack of understanding and perception of speech lead to social isolation and a decline in communication."
+        }
+      ],
+      "title": "Hearing loss and daily life"
+    },
+    {
+      "text": "Lassa fever is particularly dangerous in the third trimester. Evacuation of the uterus can improve the mother's chance of survival, but fetal loss is very high.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The condition of the mother improved rapidly after evacuation of the uterus, whether by spontaneous abortion, evacuation of retained products of conception, or normal delivery; 10 of 26 women without uterine evacuation died, but only four of 39 women with evacuation died (p = 0.0016)."
+        },
+        {
+          "src": "S10",
+          "quote": "Fetal mortality rate is about 80% if a pregnant mother contracts LF in her third trimester."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Lassa virus RNA can persist in seminal fluid for up to 12 months after recovery, so there is a risk of passing the virus to a partner.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Lassa virus RNA remained detectable up to month 12 in seminal fluid."
+        },
+        {
+          "src": "S23",
+          "quote": "The persistence of infectious virus in seminal fluid implies a risk of sexual transmission of Lassa fever."
+        }
+      ],
+      "title": "Sexual transmission"
+    },
+    {
+      "text": "Post-infectious fatigue: some survivors experience debilitating fatigue 3 to 6 months after recovery, which can reduce productivity.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Another complication for LF survivors is a postinfectious fatigue syndrome. At 3 to 6 months post convalescence, a subset of patients experience debilitating fatigue, which results in loss of productivity."
+        }
+      ],
+      "title": "Fatigue after recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How effective is ribavirin?",
+      "a": {
+        "text": "Some sources say ribavirin can improve outcomes and that early administration improves survival.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Ribavirin can improve outcomes."
+          },
+          {
+            "src": "S6",
+            "quote": "The nucleosid-analogon ribavirin inhibits viral replication and its early administration was shown to improve survival of patients with LF."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the evidence for ribavirin is unreliable and that it may put patients with mild Lassa fever at increased risk of death.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Based on the available data, current treatment guidelines may therefore put patients with mild LF at increased risk of death. The role of ribavirin in the treatment of LF requires urgent reassessment."
+          },
+          {
+            "src": "S14",
+            "quote": "Ribavirin is currently the standard of care for treating Lassa fever. However, the human clinical trial data supporting its use suffer from several serious flaws that render the results and conclusions unreliable."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the incubation period?",
+      "a": {
+        "text": "Some sources say the incubation period is 2 to 21 days.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Incubation takes 2 to 21 days."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the incubation period is 3 to 21 days or 5 to 21 days.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The incubation period ranges from 3 to 21 days."
+          },
+          {
+            "src": "S7",
+            "quote": "The incubation period is 5–21 days in a susceptible host."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to confirm Lassa fever, and what do the results mean?",
+        "How likely is it that this is Lassa fever and not another illness like malaria or typhoid?",
+        "What are the signs that the illness is getting worse, and when should we go to hospital?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the plan for supportive care, and how will we know if it is working?",
+        "What are the risks of ribavirin, and is it the right choice for this person?",
+        "What should we watch for in the first few days, and when should we call the team?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term complications should we watch for, such as hearing loss or fatigue?",
+        "How long should we wait before it is safe to have sexual contact, and what precautions are needed?",
+        "What follow-up tests or check-ups are recommended, and how often?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the true number of Lassa fever cases. This is partly because there are few tests available to diagnose the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The true incidence of Lassa fever has not been determined, in part because of the general lack of available diagnostic assays."
+        }
+      ]
+    },
+    {
+      "text": "We do not know why some people get sicker than others. It may be due to different types of Lassa virus. It could also depend on how the virus entered the body and how much of it. A person’s genes or other health problems may also play a part.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The reasons for the variation in disease severity are unknown, but may be related to differences in LASV strain, route and dose of inoculation, host genetic susceptibility, or comorbid infections or conditions."
+        }
+      ]
+    },
+    {
+      "text": "The mechanism of Lassa fever-induced hearing loss is not fully understood. It may be due to direct viral damage or immune-mediated injury.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "While the majority of evidence favors the immune-mediated hypothesis, direct viral damage cannot be ruled out."
+        }
+      ]
+    },
+    {
+      "text": "We have not fully studied the risk of Lassa virus coming back, although this is well documented for Ebola virus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The risk of LASV recrudescence, as is well documented for Ebola virus , , has yet to be adequately investigated."
+        }
+      ]
+    }
+  ]
+}

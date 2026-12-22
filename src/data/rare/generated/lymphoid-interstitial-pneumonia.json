@@ -1,0 +1,479 @@
+{
+  "orpha": "79128",
+  "slug": "lymphoid-interstitial-pneumonia",
+  "name": "Lymphoid interstitial pneumonia",
+  "synonyms": [
+    "Lymphocytic interstitial pneumonia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79128",
+      "url": "https://www.orpha.net/en/disease/detail/79128",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Panchabhai 2016: Lymphocytic Interstitial Pneumonia",
+      "url": "https://doi.org/10.1016/j.ccm.2016.04.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Zhu 2022: Transformation of lymphoid interstitial pneumonia (LIP) into malignant lymphoma in patients with Sjogren's syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1186/s13019-022-01826-6",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Çağan 2024: Bronchiolar adenoma/ciliated muconodular papillary tumor complicated by lymphoid interstitial pneumonia in a patient with Sjögren's disease: A case report and systematic review",
+      "url": "https://doi.org/10.1111/1759-7714.15420",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Liu 2023: Lymphocytic interstitial pneumonia presenting with a ground glass nodule: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000033613",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Prenzel 2020: Lymphocytic interstitial pneumonia and follicular bronchiolitis in children: A registry-based case series",
+      "url": "https://doi.org/10.1002/ppul.24680",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Lymphoid interstitial pneumonia is a rare lung condition where immune cells build up in the air sacs, causing cough and breathlessness. It often appears alongside autoimmune diseases or infections, and a lung biopsy is needed to confirm it.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Lymphocytic interstitial pneumonia (LIP) is a rare lung disease on the spectrum of benign pulmonary lymphoproliferative disorders. LIP is frequently associated with connective tissue diseases or infections."
+      },
+      {
+        "src": "S4",
+        "quote": "Lymphocytic interstitial pneumonia (LIP) is a benign parenchymal polyclonal proliferative disorder in the lung characterized by diffuse lymphocytic infiltration admixed with plasma cells and other cellular elements."
+      },
+      {
+        "src": "S4",
+        "quote": "The most common symptoms are dry cough and progressive dyspnea."
+      },
+      {
+        "src": "S4",
+        "quote": "However, the final diagnosis of LIP depends on lung biopsy, which is pathologically characterized by diffuse lymphocytic infiltration in the pulmonary interstitium."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lymphoid interstitial pneumonia is a rare, benign lung condition where immune cells build up in the lung tissue. It is often linked to connective tissue diseases or infections. When no cause is found, it is called idiopathic, but doctors should always look for an underlying condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lymphocytic interstitial pneumonia (LIP) is a rare lung disease on the spectrum of benign pulmonary lymphoproliferative disorders. LIP is frequently associated with connective tissue diseases or infections. Idiopathic LIP is rare; every attempt must be made to diagnose underlying conditions when LIP is diagnosed."
+        },
+        {
+          "src": "S4",
+          "quote": "Lymphocytic interstitial pneumonia (LIP) is a benign parenchymal polyclonal proliferative disorder in the lung characterized by diffuse lymphocytic infiltration admixed with plasma cells and other cellular elements."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts slowly with a dry cough and breathlessness. Other symptoms can include fever, weight loss, and joint pain. Lung function tests often show that the lungs cannot expand fully and cannot move oxygen into the blood well.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical manifestations of LIP are nonspecific. The most common symptoms are dry cough and progressive dyspnea. Other symptoms include wasting, fever, joint and chest pain, and occasional hemoptysis."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients present with restrictive ventilatory dysfunction, reduced diffusing capacity, and variable degrees of hypoxemia."
+        }
+      ]
+    },
+    {
+      "text": "A chest scan called a high-resolution CT is the main way to see the lung changes. It often shows hazy areas, small nodules, and thin-walled cysts. A lung biopsy is needed to confirm the diagnosis and to make sure it is not a cancer called lymphoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "High resolution CTs (HRCTs) show ground glass opacities, central lobular and subpleural nodules with unclear boundary accompanied by thickening of interlobular septum and bronchial blood bundle, more common in the lower lobes. Thin-walled cystic cavities are found in 68–82% of patients."
+        },
+        {
+          "src": "S4",
+          "quote": "However, the final diagnosis of LIP depends on lung biopsy, which is pathologically characterized by diffuse lymphocytic infiltration in the pulmonary interstitium."
+        },
+        {
+          "src": "S2",
+          "quote": "Demonstrating polyclonality with immunohistochemistry is the key to differentiating LIP from lymphoma."
+        }
+      ]
+    },
+    {
+      "text": "In a small study of children, steroids were the main treatment and helped most patients. However, the condition can be long-lasting in children, and some people may develop a cancer called lymphoma later on.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Systemic steroids as intravenous pulses (11 out of 13) or oral intake (10 out of 13) were the main treatments and showed high response rates of 100% and 90%, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "Reports indicate that about 5% of patients developed low grade malignant B cell lymphoma."
+        },
+        {
+          "src": "S10",
+          "quote": "Within the mean observation period of 68 months, all children had chronic courses, eight out of 13 had severe diseases, two died, and one worsened."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cough"
+    },
+    {
+      "text": "Lung scan finding",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thin-walled cystic cavities are found in 68–82% of patients."
+        }
+      ],
+      "value": "68 to 82%"
+    },
+    {
+      "text": "Risk of lymphoma",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reports indicate that about 5% of patients developed low grade malignant B cell lymphoma."
+        }
+      ],
+      "value": "5%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is often linked to autoimmune diseases or viral infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Studies have shown that this disease is often associated with autoimmune diseases and viral infections."
+        }
+      ]
+    },
+    {
+      "text": "Immune cells build up in the lung tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lymphocytic interstitial pneumonia (LIP) is a benign parenchymal polyclonal proliferative disorder in the lung characterized by diffuse lymphocytic infiltration admixed with plasma cells and other cellular elements."
+        }
+      ]
+    },
+    {
+      "text": "The walls between the air sacs become thickened.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is histologically characterized by widespread diffuse lymphocytic infiltration of the pulmonary interstitium, and the enlargement and widening of the alveolar septum."
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms are a dry cough and breathlessness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common symptoms are dry cough and progressive dyspnea."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, symptoms often start in the first two years of life, but diagnosis can take several years.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Most patients became symptomatic during the first 2 years of life, with a mean lag time to diagnosis of 4 years."
+        }
+      ],
+      "age": "0-2 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In adults, the average age at diagnosis is between 52 and 56 years, and it is more common in women.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients are females and middle-aged or elderly, with an average age of initial diagnosis of 52–56 years."
+        }
+      ],
+      "age": "52-56 years",
+      "title": "Middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part affected. It causes cough, breathlessness, and can lead to cysts in the lung tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common symptoms are dry cough and progressive dyspnea."
+        },
+        {
+          "src": "S4",
+          "quote": "Thin-walled cystic cavities are found in 68–82% of patients."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some people may have a rash or eczema-like skin changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Dry eyes can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratoconjunctivitis sicca: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A high-resolution CT scan of the chest can show hazy areas, nodules, and thin-walled cysts in the lungs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "High resolution CTs (HRCTs) show ground glass opacities, central lobular and subpleural nodules with unclear boundary accompanied by thickening of interlobular septum and bronchial blood bundle, more common in the lower lobes. Thin-walled cystic cavities are found in 68–82% of patients."
+        }
+      ]
+    },
+    {
+      "text": "A lung biopsy is needed to confirm the diagnosis. The sample is checked under a microscope to see the build-up of immune cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, the final diagnosis of LIP depends on lung biopsy, which is pathologically characterized by diffuse lymphocytic infiltration in the pulmonary interstitium."
+        }
+      ]
+    },
+    {
+      "text": "Tests on the biopsy sample check that the immune cells are a mix of different types, which helps rule out lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Demonstrating polyclonality with immunohistochemistry is the key to differentiating LIP from lymphoma."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or mistaken for other lung problems, especially if the scan shows a single nodule that looks like a cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "LIP is easily misdiagnosed by clinicians and radiologists."
+        },
+        {
+          "src": "S8",
+          "quote": "The single ground glass nodule in the unilateral middle lobe of the lung demonstrated by chest CT in this patient was not a characteristic imaging presentation of LIP and needs to be differentiated from malignant tumors."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a cancer of the immune cells. It can be told apart from LIP by checking if the cells are a mix of types (LIP) or all the same type (lymphoma).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differentiation from primary malignant lymphoma of the lung: LIP lesion displays diffuse infiltration of lymphocytes, while primary malignant lymphoma is a localized lesion. The lymphocytes of LIP are polyclonal and those of primary malignant lymphoma are monoclonal."
+        }
+      ],
+      "name": "Lymphoma"
+    },
+    {
+      "text": "This is another lung condition. It can be told apart by the pattern of changes on a CT scan and the amount of immune cell build-up in a biopsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differentiation from NSIP: The main pathological features of NSIP are diffuse distribution of pulmonary lesions, uniform with each other with no structural remodeling. The extent of inflammatory cell infiltration is less than that of LIP."
+        }
+      ],
+      "name": "Nonspecific interstitial pneumonia"
+    },
+    {
+      "text": "This condition causes cysts in the lungs. It can be told apart because it often causes a collapsed lung and the cysts are spread evenly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differentiation from pulmonary LAM: The common manifestation of LAM is pneumothorax. LAM is characterized by proliferation of neoplastic smooth muscle cells (LAM cells) in the lung parenchyma. High-resolution CT demonstrates a large number of cystic lesions evenly distributed throughout the lung tissue with normal intermediate lung parenchyma."
+        }
+      ],
+      "name": "Pulmonary lymphangioleiomyomatosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroids are the main treatment. In a small study of children, they helped most patients feel better.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Systemic steroids as intravenous pulses (11 out of 13) or oral intake (10 out of 13) were the main treatments and showed high response rates of 100% and 90%, respectively."
+        }
+      ],
+      "name": "Steroids",
+      "use": "To calm the immune system and reduce lung inflammation",
+      "watch": "Side effects of long-term use",
+      "standing": "In use"
+    },
+    {
+      "text": "Other medicines that calm the immune system, such as mycophenolate, are sometimes used alongside steroids.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Subsequently, treatment with steroids (methylprednisolone 1 mg/kg) and Cellcept (mycophenolic acid 500 mg twice daily) was initiated."
+        }
+      ],
+      "name": "Mycophenolate",
+      "use": "To calm the immune system",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not usually passed from parent to child. It is often linked to other autoimmune conditions or infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "Studies have shown that this disease is often associated with autoimmune diseases and viral infections."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a small study of children, the condition was long-lasting.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Within the mean observation period of 68 months, all children had chronic courses, eight out of 13 had severe diseases, two died, and one worsened."
+        }
+      ],
+      "title": "Long-term monitoring"
+    },
+    {
+      "text": "Severe viral infections are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe viral infection: Frequent (79-30%)."
+        }
+      ],
+      "title": "Infection risk"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does LIP turn into lymphoma?",
+      "a": {
+        "text": "Some sources say that about 5% of people with LIP develop lymphoma.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Reports indicate that about 5% of patients developed low grade malignant B cell lymphoma."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say it is unclear if LIP turns into lymphoma, or if the lymphoma was there from the start.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "While approximately 5% of cases of LIP transform to lymphoma it is unclear whether LIP undergoes malignant transformation or whether the lymphoma develops as a comorbid process."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is causing the lymphoid interstitial pneumonia in my family member?",
+        "What tests are needed to confirm the diagnosis?",
+        "How will we monitor for any changes in the lungs?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medicines we are taking?",
+        "How will we know if the treatment is working?",
+        "What should we do if the symptoms get worse?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will we need to have check-ups?",
+        "What are the signs that the condition is changing?",
+        "How can we support our family member's daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact etiology is not clear."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the condition turns into lymphoma or if the lymphoma was there from the start.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While approximately 5% of cases of LIP transform to lymphoma it is unclear whether LIP undergoes malignant transformation or whether the lymphoma develops as a comorbid process."
+        }
+      ]
+    }
+  ]
+}

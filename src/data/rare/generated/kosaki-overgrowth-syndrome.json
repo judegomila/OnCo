@@ -1,0 +1,321 @@
+{
+  "orpha": "477831",
+  "slug": "kosaki-overgrowth-syndrome",
+  "name": "Kosaki overgrowth syndrome",
+  "synonyms": [
+    "Skeletal overgrowth-craniofacial dysmorphism-hyperelastic skin-white matter lesions syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:477831",
+      "url": "https://www.orpha.net/en/disease/detail/477831",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zarate 2019: Constitutive activation of the PI3K-AKT pathway and cardiovascular abnormalities in an individual with Kosaki overgrowth syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.61145",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Gladkauskas 2026: Recurrent platelet-derived growth factor receptor beta gene mutations in Kosaki overgrowth syndrome: a molecular and clinical overview",
+      "url": "https://doi.org/10.1097/mcd.0000000000000547",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "NCT05953857: Knowing and Treating Kosaki/Penttinen Syndromes",
+      "url": "https://clinicaltrials.gov/study/NCT05953857",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Kosaki overgrowth syndrome is a rare genetic condition that causes the body to grow too much after birth. It can affect the face and skin.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kosaki overgrowth syndrome (KOGS) is a rare genetic disorder linked to germline variants in the platelet-derived growth factor receptor beta gene ( PDGFRB ) that is characterized by postnatal overgrowth, hyperelastic skin, lipodystrophy, and craniofacial anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kosaki overgrowth syndrome is a rare genetic disorder caused by changes in the PDGFRB gene. It is characterized by postnatal overgrowth, hyperelastic skin, lipodystrophy, and craniofacial anomalies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kosaki overgrowth syndrome (KOGS) is a rare genetic disorder linked to germline variants in the platelet-derived growth factor receptor beta gene ( PDGFRB ) that is characterized by postnatal overgrowth, hyperelastic skin, lipodystrophy, and craniofacial anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The condition is linked to germline variants in the PDGFRB gene. These variants cause the PDGFRB protein to be constantly active, which can lead to the overgrowth seen in the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both variants induced phosphorylation of specific PDGFRβ tyrosine residues and activated downstream signaling pathways in the absence of ligand stimulation, which could contribute to the phenotypic overgrowth observed in KOGS."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features can include distinctive facial features, brain white matter lesions, developmental delay, and systemic connective tissue findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kosaki overgrowth syndrome is a recently described syndrome characterized by distinctive facial features, brain white matter lesions, and developmental delay. Germline activating heterozygous PDGFRB mutations have been reported in this condition. Systemic connective tissue-type findings have been described in some individuals."
+        }
+      ]
+    },
+    {
+      "text": "Cardiovascular abnormalities, such as saccular aneurysms in the coronary arteries, have been reported. Baseline echocardiographic evaluation is recommended for all individuals with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cardiovascular imaging during adolescence revealed saccular aneurysms in both coronary artery systems and subtle tortuosity of the cervical vertebral arteries. Exome sequencing trio analysis identified a de novo previously reported pathogenic variant in PDGFRB, c.1696T>C (p.[Trp566Arg]). Further functional studies included platelet-derived growth factor cellular metabolic pathway activity that confirmed the variant causes a constitutive activation of the PI3K-AKT pathway. This is the first report to characterize the activating nature of this PDGFRB variant. We also highlight the connective tissue findings seen in Kosaki overgrowth syndrome and recommend baseline echocardiographic evaluation in all individuals with this condition with particular emphasis on coronary arteries."
+        }
+      ]
+    },
+    {
+      "text": "The natural history of the syndrome is poorly understood, as only case reports have been published. An international consortium was created in 2019 to follow treated and untreated patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The natural history of these two syndromes remains poorly understood as only case-reports have been published. Therefore, an international consortium was created in December 2019 by Pr FAIVRE (CHU Dijon Bourgogne \\& ERN ITHACA) to follow treated and untreated patients"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PDGFRB."
+        }
+      ],
+      "value": "PDGFRB gene"
+    },
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        }
+      ],
+      "value": "No data available"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Kosaki overgrowth syndrome (KOGS) is a rare genetic condition. It is linked to changes in the PDGFRB gene. These changes are present in the body's cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kosaki overgrowth syndrome (KOGS) is a rare genetic disorder linked to germline variants in the platelet-derived growth factor receptor beta gene ( PDGFRB )"
+        }
+      ]
+    },
+    {
+      "text": "These changes make the PDGFRB protein stay active. It stays active even without a growth signal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both variants induced phosphorylation of specific PDGFRβ tyrosine residues and activated downstream signaling pathways in the absence of ligand stimulation"
+        }
+      ]
+    },
+    {
+      "text": "The constant activity of the protein could contribute to overgrowth of the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which could contribute to the phenotypic overgrowth observed in KOGS."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: The condition is present from infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Onset"
+    },
+    {
+      "text": "Adolescence: Cardiovascular abnormalities, such as saccular aneurysms in the coronary arteries, may be found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cardiovascular imaging during adolescence revealed saccular aneurysms in both coronary artery systems and subtle tortuosity of the cervical vertebral arteries."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Cardiovascular findings"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin can be soft and hyperextensible (hyperelastic).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Her physical exam included distinctive craniofacial dysmorphism, as well as soft and hyperextensible skin."
+        }
+      ],
+      "part": "Skin",
+      "name": "Hyperelastic skin"
+    },
+    {
+      "text": "Overgrowth and progressive scoliosis (curvature of the spine) can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a history of hydrocephalus, Dandy-Walker malformation, cervical spine arachnoid cyst, progressive scoliosis, and overgrowth."
+        }
+      ],
+      "part": "Bones",
+      "name": "Overgrowth and scoliosis"
+    },
+    {
+      "text": "Brain white matter lesions have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kosaki overgrowth syndrome is a recently described syndrome characterized by distinctive facial features, brain white matter lesions, and developmental delay."
+        }
+      ],
+      "part": "Brain",
+      "name": "White matter lesions"
+    },
+    {
+      "text": "Saccular aneurysms in the coronary arteries and tortuosity of the cervical vertebral arteries were found in one person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cardiovascular imaging during adolescence revealed saccular aneurysms in both coronary artery systems and subtle tortuosity of the cervical vertebral arteries."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Aneurysms and tortuosity"
+    },
+    {
+      "text": "Distinctive craniofacial dysmorphism (unusual facial features) was found in one person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Her physical exam included distinctive craniofacial dysmorphism, as well as soft and hyperextensible skin."
+        }
+      ],
+      "part": "Face",
+      "name": "Craniofacial dysmorphism"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Baseline echocardiographic evaluation is recommended for all individuals with this condition, with particular emphasis on the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We also highlight the connective tissue findings seen in Kosaki overgrowth syndrome and recommend baseline echocardiographic evaluation in all individuals with this condition with particular emphasis on coronary arteries."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "All individuals with Kosaki overgrowth syndrome",
+      "start": "Baseline",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "In one person, doctors found a change in the PDGFRB gene using a test called exome sequencing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exome sequencing trio analysis identified a de novo previously reported pathogenic variant in PDGFRB, c.1696T>C (p.[Trp566Arg])."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "There is no data available on how the condition is inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "What does the genetic result mean for my child?",
+        "Who should we see for a specialist opinion?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for treatment?",
+        "What are the side effects of the treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "What check-ups will my child need?",
+        "How often will we need to see a cardiologist?",
+        "What signs should we watch for at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history of the syndrome is poorly understood, as only case reports have been published.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The natural history of these two syndromes remains poorly understood as only case-reports have been published."
+        }
+      ]
+    }
+  ]
+}

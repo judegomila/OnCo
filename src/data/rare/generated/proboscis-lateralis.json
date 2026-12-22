@@ -1,0 +1,487 @@
+{
+  "orpha": "141099",
+  "slug": "proboscis-lateralis",
+  "name": "Proboscis lateralis",
+  "synonyms": [
+    "Congenital tubular nose"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:141099",
+      "url": "https://www.orpha.net/en/disease/detail/141099",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chaisrisawadisuk 2023: Proboscis Lateralis With Basal Encephalocele: A Report of Clinical Management and Reconstructive Approach",
+      "url": "https://doi.org/10.1177/10556656221096323",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Galiè 2019: The arrhinias: Proboscis lateralis literature review and surgical update",
+      "url": "https://doi.org/10.1016/j.jcms.2018.12.013",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sahu 2021: Ophthalmic manifestations of proboscis lateralis",
+      "url": "https://doi.org/10.1136/bmjophth-2020-000558",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hakimi 2025: Proboscis lateralis with trans-ethmoidal meningocele and congenital nostril hypoplasia: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12887-025-06355-4",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Proboscis lateralis is a rare birth defect of the face where a tube-like structure grows from the inner corner of the eye. It can be linked with eye, brain, and cleft lip or palate problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Proboscis lateralis is a rare craniofacial anomaly in which a rudimentary nasal appendage arises at the medial canthal area. The severity depends on organ involvement, including eyes, nose, cleft lip/palate, and/or concomitant intracranial anomalies."
+      },
+      {
+        "src": "S5",
+        "quote": "Proboscis lateralis is an uncommon craniofacial malformation characterized by the presence of a rudimentary tubular nasal appendage originating from the medial canthal region. The degree of severity varies according to the extent of associated structural involvement, which may include ocular and nasal abnormalities, cleft lip and/or palate, and concurrent intracranial anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Proboscis lateralis is a rare birth defect of the face. It was first described in 1861 by Forster in a book on birth defects of the human body. The affected side of the nose has a small, tube-like nasal part. This part can be attached at any point along the line where the front of the upper jaw and the front nasal area join during early development. It may be caused by a problem with the nasal placode, the early tissue that forms the nose. This can lead to a missing or underdeveloped half of the nose.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Proboscis lateralis (PL) is a rare malformation, reported for the first time in 1861 by Forster in his monograph on congenital malformations of the human body. The abnormal side of the nose is represented by a tube-like rudimentary nasal structure, attached at any point along the embryonic fusion line between the anterior maxilla and the frontonasal processes."
+        },
+        {
+          "src": "S4",
+          "quote": "Proboscis lateralis (PL) is a rare congenital malformation of the craniofacial structure with varied clinical associations."
+        },
+        {
+          "src": "S5",
+          "quote": "Embryologically, it may result from maldevelopment or duplication of the nasal placode, leading to variable degrees of heminasal aplasia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically unilateral and is frequently associated with other craniofacial anomalies. Common associations include heminasal aplasia, eye defects such as eyelid coloboma and microphthalmia, and brain abnormalities. The severity of the condition depends on the extent of these associated organ involvements.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is usually associated with heminasal aplasia or hypoplasia, microphthalmia, and - less commonly - with midline clefting. Associated brain and cranial vault anomalies are seen in 19% of these patients. PL is usually unilateral, with very few symmetrical/bilateral cases being reported (3)."
+        },
+        {
+          "src": "S4",
+          "quote": "The three most common ocular abnormalities in PL were eyelid coloboma (32.6%), hypertelorism (25.3%) and iris coloboma (22.4%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The degree of severity varies according to the extent of associated structural involvement, which may include ocular and nasal abnormalities, cleft lip and/or palate, and concurrent intracranial anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis often involves imaging to rule out intracranial connections. A multidisciplinary approach is recommended for management, involving specialties such as pediatrics, otorhinolaryngology, plastic surgery, and ophthalmology. Surgical reconstruction is generally deferred until facial growth is complete, though early intervention may be needed to address cosmetic concerns and facilitate balanced facial growth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest doing the preoperative CT and/or MRI to rule out associated intracranial anomalies and reliably preoperative planning tools."
+        },
+        {
+          "src": "S5",
+          "quote": "The management of PL necessitates a multidisciplinary approach, engaging specialties such as pediatrics, otorhinolaryngology, plastic surgery, anesthesiology, ophthalmology, radiology, and psychiatry to address both functional and aesthetic concerns effectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Definitive aesthetic reconstruction is typically postponed until late adolescence, when nasal skeletal development is largely complete. Nonetheless, early surgical intervention is advised to address cosmetic concerns and to facilitate balanced facial growth."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The documented occurrence is less than 1 per 100 000 population."
+        }
+      ],
+      "value": "Less than 1 in 100,000"
+    },
+    {
+      "text": "Most common eye feature",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In PL, eyelid coloboma (32.6%) is the most common ocular feature"
+        }
+      ],
+      "value": "Eyelid coloboma (32.6%)"
+    },
+    {
+      "text": "Most common systemic feature",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sinonasal deformity is the most common systemic abnormality, detected in 87.9% of cases of PL"
+        }
+      ],
+      "value": "Sinonasal deformity (87.9%)"
+    },
+    {
+      "text": "Typical side",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PL is usually unilateral, with very few symmetrical/bilateral cases being reported (3)."
+        }
+      ],
+      "value": "Usually unilateral"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy (weeks 4-8), a problem occurs in head and face development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Head and face development occurs between 4 and 8 weeks of embryogenesis. The insult during this period results in a constellation of malformations."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the formation of a tube-like structure (proboscis) instead of a normal nose on one side of the face.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PL the nasal cavity on the affected side is replaced by a tubular appendage located off-center from the midline of the face, arising commonly from the medial aspect of the roof of the orbit (2)."
+        }
+      ]
+    },
+    {
+      "text": "The defect can also affect nearby structures, leading to eye abnormalities, cleft lip or palate, and brain issues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The degree of severity varies according to the extent of associated structural involvement, which may include ocular and nasal abnormalities, cleft lip and/or palate, and concurrent intracranial anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The child is born with the facial difference, which may be visible at birth or detected by ultrasound during pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The proboscis represents a conspicuous facial malformation that can be identified either at birth or prenatally via ultrasound (USG)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can sometimes be seen on an ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The proboscis represents a conspicuous facial malformation that can be identified either at birth or prenatally via ultrasound (USG)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: The tube-like structure is visible on the face.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The proboscis represents a conspicuous facial malformation that can be identified either at birth or prenatally via ultrasound (USG)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "Late adolescence: Definitive cosmetic surgery to rebuild the nose is usually done when facial growth is nearly complete.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Definitive aesthetic reconstruction is typically postponed until late adolescence, when nasal skeletal development is largely complete."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "A tube-like structure replaces the normal nose on one side. The nose may be underdeveloped (heminasal aplasia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PL the nasal cavity on the affected side is replaced by a tubular appendage located off-center from the midline of the face, arising commonly from the medial aspect of the roof of the orbit (2). It is usually associated with heminasal aplasia or hypoplasia"
+        }
+      ],
+      "part": "Face and Nose",
+      "name": "Face and Nose"
+    },
+    {
+      "text": "Common problems include a gap in the eyelid (coloboma), eyes set far apart (hypertelorism), and defects in the iris. The eye itself may be small (microphthalmia) or absent (anophthalmia).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The three most common ocular abnormalities in PL were eyelid coloboma (32.6%), hypertelorism (25.3%) and iris coloboma (22.4%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Micro-ophthalmia/anophthalmia was observed in 20 cases (20%), of which 13 (65%) were unilateral and 7 (35%) were bilateral."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Some people have brain abnormalities, such as enlarged fluid-filled spaces (ventriculomegaly) or a part of the brain pushing through a skull defect (encephalocele).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The frequently observed subtypes comprised heminasal aplasia (53.5%) and ethmoidal hypoplasia (22.2%) among cases of sinonasal deformity, high-arched palate (15.1%) among facial deformities, and ventricular dilatation (34.4%) among brain abnormalities."
+        },
+        {
+          "src": "S5",
+          "quote": "Computed tomography revealed herniation of a portion of the right frontal lobe through a 2 × 1 cm bony defect into the preseptal region."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The sinuses on the affected side are often underdeveloped.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, underdevelopment of the ipsilateral maxillary (antrum), ethmoid, and frontal sinuses is commonly noted."
+        }
+      ],
+      "part": "Sinuses",
+      "name": "Sinuses"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Imaging (CT or MRI) is recommended before surgery to check for brain connections and plan the operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest doing the preoperative CT and/or MRI to rule out associated intracranial anomalies and reliably preoperative planning tools."
+        }
+      ],
+      "organ": "Brain and face",
+      "test": "CT or MRI scan",
+      "who": "Before surgery",
+      "start": "Before surgery",
+      "repeat": "Before surgery"
+    },
+    {
+      "text": "An adequate eye examination is recommended to check for eye defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The results recommend an adequate ophthalmic evaluation while screening for a congenital deformity in cases of PL."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmic evaluation",
+      "who": "While screening",
+      "start": "While screening",
+      "repeat": "While screening"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be identified by the visible facial difference at birth or prenatally via ultrasound. Imaging scans like CT or MRI are used to look for connections to the brain and to plan surgery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The proboscis represents a conspicuous facial malformation that can be identified either at birth or prenatally via ultrasound (USG)."
+        },
+        {
+          "src": "S2",
+          "quote": "We suggest doing the preoperative CT and/or MRI to rule out associated intracranial anomalies and reliably preoperative planning tools."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for an eye problem, leading to delays in getting the right care.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient was initially misdiagnosed with an ophthalmic disorder and underwent multiple referrals before definitive evaluation at our unit."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for an eye disorder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient was initially misdiagnosed with an ophthalmic disorder and underwent multiple referrals before definitive evaluation at our unit."
+        }
+      ],
+      "name": "Ophthalmic disorder"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the tube-like structure and repair any connection to the brain (encephalocele) is done to restore nasal airway patency and facial symmetry.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The primary surgical goals in encephalocele management include complete excision of the herniated sac, achievement of a watertight dural closure, and reconstruction of the bony defect to restore both nasal airway patency and facial symmetry."
+        }
+      ],
+      "name": "Encephalocele repair",
+      "use": "To repair a connection between the brain and the face",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cosmetic surgery to rebuild the nose is usually done later, when the nose has finished growing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Definitive aesthetic reconstruction is typically postponed until late adolescence, when nasal skeletal development is largely complete."
+        }
+      ],
+      "name": "Nasal reconstruction",
+      "use": "To rebuild the nose for appearance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A prosthetic device (artificial nose) can be used in the meantime to improve appearance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the interim, a prosthetic device provides suitable management, offering the best match in color and texture to the contralateral normal heminose."
+        }
+      ],
+      "name": "Prosthetic device",
+      "use": "To improve appearance before final surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Early intervention is recommended to minimize the psychosocial impact associated with the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The optimal timing of PL treatment remains a subject of debate; however, early intervention during childhood is generally recommended to minimize the psychosocial impact associated with the condition."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Regular follow-up with a team of specialists is needed to optimize facial aesthetics and address psychosocial concerns.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the child grows, regular follow-up and ongoing multidisciplinary consultations are essential to optimize facial aesthetics and address psychosocial concerns."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are brain abnormalities?",
+      "a": {
+        "text": "One review says brain and cranial vault anomalies are seen in 19% of patients.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Associated brain and cranial vault anomalies are seen in 19% of these patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review of 100 cases found central nervous system involvement in 56.2% of cases.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Sinonasal deformity is the most common systemic abnormality, detected in 87.9% of cases of PL, as compared with central nervous system involvement (56.2%) and other anomalies."
+          },
+          {
+            "src": "S4",
+            "quote": "We identified 100 cases, including one of our own which met our research criteria for analysis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other parts of the body might be affected?",
+        "What scans do we need to check the brain and sinuses?",
+        "Who should be on our care team?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks of the surgery?",
+        "When will the nose be rebuilt?",
+        "Can we use a prosthetic nose in the meantime?"
+      ]
+    },
+    {
+      "when": "Long term",
+      "qs": [
+        "How often will we need to see the team?",
+        "What support is available for my child's emotional well-being?",
+        "What should we watch for after surgery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, the causative factor is uncertain."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why the condition is more common in boys than girls.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The reported incidence of PL is fewer than one case per 100,000 live births, with a noted male predominance at a ratio of approximately 3:1. The underlying cause of this sex-related disparity has yet to be elucidated."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "orpha": "96181",
+  "slug": "maternal-uniparental-disomy-of-chromosome-6-syndrome",
+  "name": "Maternal uniparental disomy of chromosome 6 syndrome",
+  "synonyms": [
+    "UPD(6)mat"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:96181",
+      "url": "https://www.orpha.net/en/disease/detail/96181",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lazier 2016: Maternal uniparental disomy for chromosome 6 in a patient with IUGR, ambiguous genitalia, and persistent mullerian structures",
+      "url": "https://doi.org/10.1002/ajmg.a.37876",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fridman 2025: Uniparental disomy (UPD) as the cause of inconsistencies in parentage tests: report of maternal UPD of chromosome 2 and review of the literature",
+      "url": "https://doi.org/10.1007/s00414-025-03428-y",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Maternal uniparental disomy of chromosome 6 is a rare genetic condition where a child inherits both copies of chromosome 6 from the mother. It can cause growth problems before birth and a range of health issues, including eye problems and intellectual disability.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Maternal uniparental disomy of chromosome 6 syndrome. ORPHA:96181. Also called: UPD(6)mat."
+      },
+      {
+        "src": "S2",
+        "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Maternal uniparental disomy of chromosome 6 (UPD(6)mat) is a rare genetic condition in which a person inherits both copies of chromosome 6 from their mother. It is extremely rare, with fewer than one case per million people worldwide. The condition has been reported in only a small number of cases, with intrauterine growth restriction (IUGR) being the most consistently associated feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ]
+    },
+    {
+      "text": "This condition can appear before birth or in the first weeks of life. One report describes a boy with severe growth restriction in the womb and unclear sex characteristics. This combination had not been seen before with this specific chromosome issue. The boy had a chromosome change where he inherited two copies of a 171 megabase section of chromosome 6 from his mother. This area spans from 6p25.3 to 6q27. No harmful changes in the number of gene copies were found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "We present a case of a male patient with isodisomy upd(6)mat resulting in severe IUGR and ambiguous genitalia, a phenotype not previously described in association with this chromosome finding."
+        },
+        {
+          "src": "S2",
+          "quote": "Karyotype is 46, XY and SNP array revealed maternal isodisomy of 171 Mb at 6p25.3q27 with no pathogenic copy number variants."
+        }
+      ]
+    },
+    {
+      "text": "The clinical features of UPD(6)mat are varied. Frequent signs include inguinal hernia, hydrocele of the testis, cleft palate, cleft upper lip, triangular face, rod-cone dystrophy, abnormal electroretinogram, progressive visual loss, eczematoid dermatitis, intellectual disability, intrauterine growth retardation, thrombocytopenia, ventriculomegaly, immunodeficiency, slender long bones, and spontaneous abortion. Occasional features include delayed gross motor development, accelerated bone age after puberty, congenital adrenal hyperplasia, clitoral hypertrophy, and increased serum testosterone level.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "Only a small number of cases have been reported",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ],
+      "value": "13 previously reported cases"
+    },
+    {
+      "text": "Growth problems before birth are a common feature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ],
+      "value": "IUGR is the main associated phenotype"
+    },
+    {
+      "text": "The condition can present before birth or in the newborn period",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal or Neonatal onset"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The disruption can lead to growth problems before birth, such as intrauterine growth restriction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ]
+    },
+    {
+      "text": "Other features may develop, including eye problems, intellectual disability, and various physical abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Growth problems such as intrauterine growth restriction can be detected during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient initially presented prenatally with IUGR at 19 weeks gestation with placental dysfunction and ambiguous genitalia noted at 27 weeks."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In one reported case, differences in the genitals and undescended gonads were noticed after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatally, the patient had external genital abnormalities, the gonads were in the inguinal canal and there was a rudimentary appearing vagina and uterus."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Features such as intellectual disability, eye problems, and developmental delays are listed as signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Rod-cone dystrophy, abnormal electroretinogram, and progressive visual loss are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Intellectual disability and ventriculomegaly (enlarged brain ventricles) are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Triangular face, cleft palate, and cleft upper lip are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Inguinal hernia, hydrocele of the testis, and ambiguous genitalia have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "We present a case of a male patient with isodisomy upd(6)mat resulting in severe IUGR and ambiguous genitalia, a phenotype not previously described in association with this chromosome finding."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Eczematoid dermatitis is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Thrombocytopenia (low platelet count) is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Immunodeficiency is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune system"
+    },
+    {
+      "text": "Slender long bones are a frequent feature, and accelerated bone age after puberty is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Congenital adrenal hyperplasia is an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inguinal hernia: Frequent (79-30%). Hydrocele testis: Frequent (79-30%). Cleft palate: Frequent (79-30%). Cleft upper lip: Frequent (79-30%). Triangular face: Frequent (79-30%). Rod-cone dystrophy: Frequent (79-30%). Abnormal electroretinogram: Frequent (79-30%). Progressive visual loss: Frequent (79-30%). Eczematoid dermatitis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Thrombocytopenia: Frequent (79-30%). Ventriculomegaly: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Slender long bone: Frequent (79-30%). Spontaneous abortion: Frequent (79-30%). Delayed gross motor development: Occasional (29-5%). Accelerated bone age after puberty: Occasional (29-5%). Congenital adrenal hyperplasia: Occasional (29-5%). Clitoral hypertrophy: Occasional (29-5%). Increased serum testosterone level: Occasional (29-5%)."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be detected prenatally, as one patient presented prenatally with intrauterine growth restriction and ambiguous genitalia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient initially presented prenatally with IUGR at 19 weeks gestation with placental dysfunction and ambiguous genitalia noted at 27 weeks."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a karyotype test showed 46, XY and a SNP array test found maternal isodisomy covering 171 Mb from 6p25.3 to q27, with no harmful copy number changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Karyotype is 46, XY and SNP array revealed maternal isodisomy of 171 Mb at 6p25.3q27 with no pathogenic copy number variants."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, the combination of severe growth restriction and ambiguous genitalia had not been described before with this chromosome finding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present a case of a male patient with isodisomy upd(6)mat resulting in severe IUGR and ambiguous genitalia, a phenotype not previously described in association with this chromosome finding."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is extremely rare and has only been reported in a small number of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    },
+    {
+      "text": "The condition can impact parentage testing, leading to apparent false parentage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This rare condition is relevant for medical genetics due to imprinting disorders or recessive diseases; however, it may also impact for parentage testing, leading to apparent false parentage."
+        }
+      ],
+      "q": "How does this condition affect parentage testing?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the genetic test result mean for my child?",
+        "What are the most common features of this condition?",
+        "How will this condition affect my child's development?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "What regular check-ups does my child need?",
+        "Who should we see for eye problems?",
+        "How do we manage skin conditions?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "What genetic counselling is available for our family?",
+        "How does this condition affect parentage testing?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Maternal uniparental disomy of chromosome 6 is rare and had only been reported 13 times before one case report.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal uniparental disomy of chromosome 6 [upd(6)mat] is rare and has only been previously reported 13 times with the main associated phenotype being IUGR."
+        }
+      ]
+    }
+  ]
+}

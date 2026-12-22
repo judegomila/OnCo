@@ -1,0 +1,403 @@
+{
+  "orpha": "79323",
+  "slug": "mpdu1-cdg",
+  "name": "MPDU1-CDG",
+  "synonyms": [
+    "CDG syndrome type If",
+    "CDG-If",
+    "CDG1F",
+    "Carbohydrate deficient glycoprotein syndrome type If",
+    "Congenital disorder of glycosylation type 1f",
+    "Congenital disorder of glycosylation type If"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79323",
+      "url": "https://www.orpha.net/en/disease/detail/79323",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tian 2019: Congenital disorder of glycosylation type 1T with a novel truncated homozygous mutation in PGM1 gene and literature review",
+      "url": "https://doi.org/10.1016/j.nmd.2019.01.001",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Sätilä 2016: [Congenital disorder of glycosylation type Ia (CDG Ia) - underdiagnosed entity?]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26951030/",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "MPDU1-CDG is a rare inherited disorder caused by defective glycosylation of proteins. It usually starts in infancy.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "MPDU1-CDG. ORPHA:79323. Also called: CDG syndrome type If; CDG-If; CDG1F; Carbohydrate deficient glycoprotein syndrome type If; Congenital disorder of glycosylation type 1f; Congenital disorder of glycosylation type If."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S3",
+        "quote": "Congenital disorders of glycosylation (CDG) are a relatively recently identified group of multisystem disorders caused by defective glycosylation of N-glycosylated proteins."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MPDU1-CDG is a type of congenital disorder of glycosylation (CDG). CDGs are a group of multisystem disorders caused by defective glycosylation of proteins and lipids. In MPDU1-CDG, a mutation in the MPDU1 gene leads to a defect in this process.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "MPDU1-CDG. ORPHA:79323. Also called: CDG syndrome type If; CDG-If; CDG1F; Carbohydrate deficient glycoprotein syndrome type If; Congenital disorder of glycosylation type 1f; Congenital disorder of glycosylation type If."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MPDU1."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital disorders of glycosylation (CDG) are a relatively recently identified group of multisystem disorders caused by defective glycosylation of N-glycosylated proteins."
+        },
+        {
+          "src": "S2",
+          "quote": "The congenital disorders of glycosylation are a group of clinically and biochemically heterogeneous diseases characterized by multisystem involvement due to glycosylation defect of protein and lipid."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. It is very rare, with fewer than 1 in 1,000,000 cases or families reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically begin in infancy or the neonatal period. A very frequent finding is an abnormal pattern of transferrin in the blood, a protein that carries iron. Severe intellectual disability is also very frequent, occurring in 80% to 99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Type I transferrin isoform profile: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Other common features include low muscle tone (floppy infant), which is frequent, and a range of occasional findings. These can include skin problems like eczema or ichthyosis, seizures, and issues with the kidneys such as cortical cysts. Some children may also have feeding difficulties that require a nasogastric tube.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal cortical cysts: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nasogastric tube feeding: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a very rare condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "It is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Symptoms usually start in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    },
+    {
+      "text": "An abnormal transferrin profile is a very frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Type I transferrin isoform profile: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a changed MPDU1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MPDU1."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a range of symptoms, often starting in infancy, affecting the brain and muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Type I transferrin isoform profile: Very frequent (99-80%). Intellectual disability, severe: Very frequent (99-80%). Abnormal enzyme/coenzyme activity: Very frequent (99-80%). Floppy infant: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Symptoms are apparent in infancy. This can include low muscle tone and feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Severe intellectual disability is very frequent. Other possible features include seizures, optic atrophy (damage to the optic nerve), and an abnormal pattern of brain activity called hypsarrhythmia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypsarrhythmia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Low muscle tone (floppy infant) is a frequent finding. Some people may also have high muscle tone (hypertonia) or elevated levels of a muscle enzyme called creatine kinase.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Skin problems are occasional, including eczematoid dermatitis (a type of eczema), ichthyosis (scaly skin), and scaling skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scaling skin: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Renal cortical cysts (fluid-filled sacs in the kidney) are an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal cortical cysts: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Some people may have a wide anterior fontanel (a large soft spot on the head), parietal bossing (a prominent back of the head), prominent frontal sinuses, and a thin vermilion border (thin red edge of the lips).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wide anterior fontanel: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Parietal bossing: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent frontal sinuses: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin vermilion border: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A Type I transferrin isoform profile is a very frequent finding in MPDU1-CDG.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Type I transferrin isoform profile: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with the MPDU1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MPDU1."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "MPDU1-CDG is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of MPDU1-CDG?",
+        "What does the transferrin test show, and how is it interpreted?",
+        "Can genetic testing identify the specific changes in the MPDU1 gene?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What kind of support and therapies are available for my child's specific symptoms?",
+        "How often should we have check-ups, and what will they involve?",
+        "Are there any treatments being studied for this condition?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of having another child with MPDU1-CDG?",
+        "Can my other children be tested to see if they are carriers?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

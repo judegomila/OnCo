@@ -1,0 +1,553 @@
+{
+  "orpha": "221074",
+  "slug": "marchiafava-bignami-disease",
+  "name": "Marchiafava-Bignami disease",
+  "synonyms": [
+    "MBD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:221074",
+      "url": "https://www.orpha.net/en/disease/detail/221074",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hillbom 2014: Diagnosis and management of Marchiafava-Bignami disease: a review of CT/MRI confirmed cases",
+      "url": "https://doi.org/10.1136/jnnp-2013-305979",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Singer 2023: Diagnosis and Management of Marchiafava-Bignami Disease, a Rare Neurological Complication of Long-term Alcohol Abuse",
+      "url": "https://doi.org/10.15190/d.2023.7",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Singh 2022: Marchiafava Bignami Disease: A Rare Neurological Complication of Long-Term Alcohol Abuse",
+      "url": "https://doi.org/10.7759/cureus.30863",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Alshimemeri 2025: Marchiafava-Bignami disease post-bariatric surgery: A case report and review of similar cases",
+      "url": "https://doi.org/10.17712/nsj.2025.1.20240036",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Marchiafava-Bignami disease is a rare adult condition that damages the corpus callosum, the bridge of nerve fibres linking the two halves of the brain. It is most often linked to long-term alcohol use and poor nutrition, and can cause confusion, unsteady walking, slurred speech and memory problems.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Marchiafava Bignami disease (MBD) is a neurological disorder characterized by myelin degeneration and tissue necrosis within the central nervous system. This condition predominantly afflicts individuals with chronic alcohol abuse and malnutrition."
+      },
+      {
+        "src": "S4",
+        "quote": "The most distinctive pathological feature of MBD is the necrotic degeneration specifically observed in the corpus callosum; however, emerging evidence also indicates the potential involvement of other brain regions."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Confusion: Occasional (29-5%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Gait ataxia: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Dysarthria: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Memory impairment: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Marchiafava-Bignami disease (MBD) is a rare neurological disorder involving demyelination and necrosis of the corpus callosum, the main white-matter bridge between the brain's hemispheres. It is most commonly associated with chronic alcohol use and malnutrition, but has also been reported in non-alcoholic people with conditions such as diabetes, bariatric surgery, anorexia nervosa, sepsis, carbon monoxide poisoning, cerebral malaria and sickle cell disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Marchiafava Bignami disease (MBD) is a neurological disorder characterized by myelin degeneration and tissue necrosis within the central nervous system. This condition predominantly afflicts individuals with chronic alcohol abuse and malnutrition."
+        },
+        {
+          "src": "S4",
+          "quote": "Other potential causes of MBD include: 1) As a side effect of ketoacidosis brought on by diabetes mellitus or alcoholism, sudden changes in serum osmolality, also known as callosal myelinolysis, can occur ; 2) Non-alcoholic malnourishment following bypass surgeries ; 3) Additionally, sepsis, carbon monoxide overdose, cerebral malaria, and sickle cell disease have all been related to MBD ."
+        },
+        {
+          "src": "S7",
+          "quote": "Rare etiologies have been implicated in the development of MBD, including anorexia nervosa, diabetes, and hepatitis C."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood. Alcohol can deplete thiamine (vitamin B1), which impairs carbohydrate metabolism and reduces the energy available to cells, hindering myelin synthesis and impairing signal transmission. The corpus callosum is particularly vulnerable because of its high myelin content and its role as the main commissure linking the two hemispheres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although its specific cause is still unknown, MBD is thought to be caused by a combination of B-complex vitamin deficiency and alcohol-induced neurotoxicity ."
+        },
+        {
+          "src": "S4",
+          "quote": "The main pathophysiological mechanisms involve alcohol consumption, which leads to thiamine depletion and disrupts various metabolic pathways. This, in turn, hinders myelin synthesis and impairs signal transmission, resulting in a wide range of symptoms and signs."
+        },
+        {
+          "src": "S4",
+          "quote": "Thiamine can impair neurological function by altering the metabolism of carbohydrates and decreasing the amount of adenosine triphosphate accessible (ATP)."
+        },
+        {
+          "src": "S4",
+          "quote": "Due to the high myelin concentration of the corpus callosum and its critical function as the main white matter commissure bridging the two hemispheres, the corpus callosum is particularly vulnerable to injury ."
+        }
+      ]
+    },
+    {
+      "text": "MBD can present acutely, subacutely or chronically. Acute presentations include loss of consciousness, convulsions, apathy, aggression, disorientation and psychosis. Subacute presentations may include depressive symptoms, ataxia, apraxia, agraphia, anomia, dysarthria and visual symptoms. Chronic presentations include behavioural problems, auditory delusions, visual hallucinations and progressive global dementia. Some patients develop interhemispheric disconnection syndrome, which can cause unilateral symptoms such as agraphia or apraxia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "1. Acute Presentation : Symptoms include loss of consciousness, convulsions, apathy, aggression, disorientation, and psychosis suddenly appearing in this type."
+        },
+        {
+          "src": "S4",
+          "quote": "2. Subacute Presentation : Patients may exhibit depressive, ataxic, apraxia, agraphia, anomia, dysarthria, and visual symptoms. These signs and symptoms may be a manifestation of the interhemispheric disconnection syndrome, which frequently presents unilaterally."
+        },
+        {
+          "src": "S4",
+          "quote": "3. Chronic Presentation : This variety includes behavioral problems, auditory delusions, visual hallucinations, and severe global dementia that is progressing. There may also be interhemispheric disconnection syndrome symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a detailed medical history and brain imaging. MRI is considered the gold standard for visualising corpus callosum lesions. Diffusion-weighted imaging (DWI) can detect early lesions, while diffusion tensor imaging (DTI) may help track recovery. The diagnosis can be challenging because symptoms are nonspecific, and the condition was historically only identified at autopsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, with a detailed medical history and imaging modalities such as magnetic resonance imaging (MRI) and computed tomography (CT), it is now possible to diagnose MBD and differentiate it from other diseases with similar clinical presentations."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI is considered the gold standard for visualizing lesions in the corpus callosum and other affected areas."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI-diffusion-weighted imaging (DWI) detects early lesions, while diffusion tensor imaging (DTI) investigates clinical manifestations and recovery."
+        },
+        {
+          "src": "S4",
+          "quote": "In the era preceding the development of sophisticated imaging methodologies, the diagnosis of MBD was primarily established through postmortem examination conducted during autopsies."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosing MBD can be challenging due to its presenting symptoms being nonspecific."
+        }
+      ]
+    },
+    {
+      "text": "Prognosis varies widely. Some people recover fully, while others have persistent symptoms for years. Poor prognostic indicators include extensive cerebral cortex involvement, severe disturbances in consciousness, extracallosal lesions, and heavy alcohol use. Lesions confined to the splenium of the corpus callosum are associated with better outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While some may enjoy a full recovery, others may endure years with unabated symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "Poor prognostic indicators for MBD include extensive cerebral cortex involvement and severe disturbances in consciousness."
+        },
+        {
+          "src": "S4",
+          "quote": "A worse prognosis and a higher chance of severe dementia are also linked to extracallosal lesions, cerebral lobe dysfunction, significant consciousness disturbance, and heavy alcohol usage."
+        },
+        {
+          "src": "S7",
+          "quote": "It has been previously reported that lesions confined to the splenium of the corpus are associated with better prognoses."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most affected brain area",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most distinctive pathological feature of MBD is the necrotic degeneration specifically observed in the corpus callosum; however, emerging evidence also indicates the potential involvement of other brain regions."
+        }
+      ],
+      "value": "Corpus callosum"
+    },
+    {
+      "text": "Main risk factors",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition predominantly afflicts individuals with chronic alcohol abuse and malnutrition."
+        }
+      ],
+      "value": "Alcohol and malnutrition"
+    },
+    {
+      "text": "Thiamine given by injection within two weeks of symptoms starting is associated with better outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A better outcome was observed among those who were treated within 2 weeks after onset of symptoms with parenteral thiamine (p=0.033)."
+        }
+      ],
+      "value": "Thiamine by injection within two weeks"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Long-term alcohol use can lead to low levels of thiamine (vitamin B1).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main pathophysiological mechanisms involve alcohol consumption, which leads to thiamine depletion and disrupts various metabolic pathways."
+        }
+      ]
+    },
+    {
+      "text": "Thiamine deficiency impairs carbohydrate metabolism and reduces the energy available to cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thiamine can impair neurological function by altering the metabolism of carbohydrates and decreasing the amount of adenosine triphosphate accessible (ATP)."
+        }
+      ]
+    },
+    {
+      "text": "The corpus callosum, which has a high concentration of myelin and links the two brain hemispheres, is particularly vulnerable to this damage.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to the high myelin concentration of the corpus callosum and its critical function as the main white matter commissure bridging the two hemispheres, the corpus callosum is particularly vulnerable to injury ."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "MBD is an adult condition. The average age of onset is around 45 years, and most affected people are between 40 and 60 years old. It is more common in men, likely because of the closer link between the disease and alcohol use in men.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S4",
+          "quote": "The average age of onset of MBD is around 45 years ."
+        },
+        {
+          "src": "S6",
+          "quote": "The vast majority of the afflicted have a long-term history of chronic alcohol use and malnutrition, are male and are between the ages of 40 and 60 years."
+        },
+        {
+          "src": "S4",
+          "quote": "However, it has a higher incidence in men, likely due to the closer association of the disease with alcohol consumption in males than females ."
+        }
+      ],
+      "age": "Adult (average around 45 years)",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main area affected is the corpus callosum. In this condition, the tissue in the corpus callosum dies. In some cases, the damage spreads to other parts of the brain. These include the basal ganglia, the cerebral lobes, the subcortical areas, and the white matter inside the brain hemispheres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most distinctive pathological feature of MBD is the necrotic degeneration specifically observed in the corpus callosum; however, emerging evidence also indicates the potential involvement of other brain regions."
+        },
+        {
+          "src": "S4",
+          "quote": "Furthermore, emerging evidence indicates that MBD can extend beyond the corpus callosum, affecting additional brain regions, including the basal ganglia, cerebral lobes, subcortical areas, and white matter within the hemisphere ."
+        }
+      ],
+      "part": "Brain (corpus callosum and other regions)",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After recovery from MBD, repeated mental health tests and brain scans are recommended, ideally using diffusion tensor imaging, to monitor recovery and track any ongoing changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recovery should be followed by repeated neuropsychological and MRI examinations, preferably using diffusion tensor imaging."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Neuropsychological and MRI examinations (preferably diffusion tensor imaging)",
+      "who": "People who have recovered from MBD",
+      "start": "After recovery",
+      "repeat": "Repeated (frequency not specified)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a detailed medical history, physical examination, neurological and cognitive assessment, blood tests, and brain imaging. MRI is the best test for seeing corpus callosum damage. Diffusion-weighted imaging can detect early damage, and diffusion tensor imaging may help track recovery. Diagnosis can be hard because symptoms are nonspecific, and the condition was historically only found at autopsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A thorough evaluation of Marchiafava-Bignami disease (MBD) is required, involving collecting a patient's medical and personal history, a physical examination, a neurological and cognitive assessment, blood testing, and imaging scans."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI is considered the gold standard for visualizing lesions in the corpus callosum and other affected areas."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI-diffusion-weighted imaging (DWI) detects early lesions, while diffusion tensor imaging (DTI) investigates clinical manifestations and recovery."
+        },
+        {
+          "src": "S4",
+          "quote": "In the era preceding the development of sophisticated imaging methodologies, the diagnosis of MBD was primarily established through postmortem examination conducted during autopsies."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosing MBD can be challenging due to its presenting symptoms being nonspecific."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MBD can be mistaken for several other conditions that cause corpus callosum damage, including Wernicke's encephalopathy, multiple sclerosis, cancers, and other alcohol-related disorders. MBD look-alikes are usually told apart by single, quickly disappearing back-part lesions, fewer signs and symptoms (except for seizures, one-sided weakness, and four-limb weakness), eye movements, and quick, full recovery. MBD patients often have severe symptoms with slow recovery, while look-alike disorders usually have milder symptoms that resolve within a week.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mimicking conditions were differentiated from MBD by the occurrence of solitary and rapidly disappearing splenial lesions; fewer signs and symptoms with exception of seizures, hemiparesis and tetraparesis; nystagmus; and rapid and complete recovery."
+        },
+        {
+          "src": "S4",
+          "quote": "Differential diagnosis involves ruling out other alcohol-related disorders, such as neoplastic conditions, Wernicke's encephalopathy, and multiple sclerosis, among others, through careful evaluation."
+        },
+        {
+          "src": "S4",
+          "quote": "In contrast, mimicking disorders typically present with milder symptoms resolved within a week."
+        }
+      ],
+      "name": "Wernicke's encephalopathy, multiple sclerosis, neoplastic conditions, and other alcohol-related disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Thiamine, also called vitamin B1, is the main treatment for MBD. It is given by injection, especially if it is started soon after symptoms begin. A review of confirmed cases found better outcomes when people got thiamine by injection within two weeks of symptoms starting. Thiamine treatment has also shown good or full recovery in non-alcoholic cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A better outcome was observed among those who were treated within 2 weeks after onset of symptoms with parenteral thiamine (p=0.033)."
+        },
+        {
+          "src": "S4",
+          "quote": "Notably, thiamine treatment reduces the likelihood of unfavorable consequences, particularly when administered promptly, and thus is endorsed as the primary therapeutic approach for MBD."
+        },
+        {
+          "src": "S4",
+          "quote": "Contrary to earlier suggestions, thiamine therapy has exhibited favorable or complete recovery outcomes even in non-alcoholic cases, suggesting its efficacy beyond alcohol-related scenarios ."
+        }
+      ],
+      "name": "Thiamine (vitamin B1)",
+      "use": "Primary treatment for MBD",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids have been used in some MBD cases to address brain swelling, loss of nerve coating, and inflammation. However, evidence is limited, and one careful study found no clear overall benefit. Using multivitamins at the same time makes it hard to tell which factor caused the improvements.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Corticosteroids offer prospective advantages in addressing brain edema, demyelination, and inflammation; research findings present a heterogeneous outcome pattern."
+        },
+        {
+          "src": "S4",
+          "quote": "Although several investigations have documented favorable outcomes subsequent to corticosteroid administration, the meticulous analysis conducted by Hillbom et al. revealed no statistically significant overall positive impact ."
+        },
+        {
+          "src": "S4",
+          "quote": "The administration of both corticosteroids and multivitamins to numerous subjects presented a considerable challenge in determining the primary factor responsible for observed improvements in recovery."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To address brain edema, demyelination and inflammation",
+      "watch": "Evidence is limited; no statistically significant overall positive impact was found in a detailed analysis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Amantadine is a dopaminergic and antiviral medication that has been used in some MBD cases, although how it works in this condition is unclear. It may help relieve symptoms due to its dopaminergic effect, but no strong data support its use.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amantadine is a dopaminergic and antiviral medication utilized in some MBD instances, albeit it is unclear how it works in this condition."
+        },
+        {
+          "src": "S6",
+          "quote": "Amantadine is another drug that is used, the mechanism is unknown, and no rigorous data are backing up the use, but it may prove helpful in relieving the patient's symptoms due to its dopaminergic effect."
+        }
+      ],
+      "name": "Amantadine",
+      "use": "To relieve symptoms in some MBD cases",
+      "watch": "Mechanism is unknown and no rigorous data support its use.",
+      "standing": "In use"
+    },
+    {
+      "text": "Folic acid can be given orally for the treatment or prevention of megaloblastic and macrocytic anemias linked to alcohol use disorder and malnutrition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Megaloblastic and macrocytic anemias linked to alcohol use disorder and malnutrition can be treated or prevented by supplementing with folic acid at 1 to 5 mg taken orally once daily."
+        }
+      ],
+      "name": "Folic acid",
+      "use": "Treatment or prevention of megaloblastic and macrocytic anemias",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin B complex pills may be given as needed to supplement other B vitamins in people with MBD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vitamin B Complex pills may be administered as needed to supplement other B vitamins."
+        }
+      ],
+      "name": "Vitamin B complex",
+      "use": "To supplement other B vitamins",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MBD is thought to be caused by a mix of B-complex vitamin deficiency and alcohol-related nerve damage. Other possible causes include sudden changes in blood osmolality, non-alcoholic malnutrition, sepsis, carbon monoxide overdose, cerebral malaria, and sickle cell disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although its specific cause is still unknown, MBD is thought to be caused by a combination of B-complex vitamin deficiency and alcohol-induced neurotoxicity ."
+        },
+        {
+          "src": "S4",
+          "quote": "Other potential causes of MBD include: 1) As a side effect of ketoacidosis brought on by diabetes mellitus or alcoholism, sudden changes in serum osmolality, also known as callosal myelinolysis, can occur ; 2) Non-alcoholic malnourishment following bypass surgeries ; 3) Additionally, sepsis, carbon monoxide overdose, cerebral malaria, and sickle cell disease have all been related to MBD ."
+        }
+      ],
+      "q": "Is MBD inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors of MBD may experience interhemispheric disconnection syndrome. Chronic MBD can present with behavioural problems, hearing things that are not there, seeing things that are not there, and progressive global dementia. Some people may have persistent symptoms for years, while others recover fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Survivors of MBD may experience interhemispheric disconnection syndrome ."
+        },
+        {
+          "src": "S4",
+          "quote": "3. Chronic Presentation : This variety includes behavioral problems, auditory delusions, visual hallucinations, and severe global dementia that is progressing. There may also be interhemispheric disconnection syndrome symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "While some may enjoy a full recovery, others may endure years with unabated symptoms."
+        }
+      ],
+      "title": "Daily life and long-term effects"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do corticosteroids help in MBD?",
+      "a": {
+        "text": "Some reports say corticosteroids helped. These drugs are thought to reduce swelling, help the blood-brain barrier, and lower white blood cell production. But one careful study found no clear overall benefit.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Although several investigations have documented favorable outcomes subsequent to corticosteroid administration, the meticulous analysis conducted by Hillbom et al. revealed no statistically significant overall positive impact ."
+          },
+          {
+            "src": "S6",
+            "quote": "But generally, corticosteroids are also administrated as they are postulated to reduce inflammatory edema, stabilize the blood-brain barrier, and decrease the production of leucocytes."
+          }
+        ]
+      },
+      "b": {
+        "text": "A detailed analysis by Hillbom et al. revealed no statistically significant overall positive impact from corticosteroids, and the concurrent use of multivitamins makes it difficult to determine the primary factor responsible for observed improvements.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Although several investigations have documented favorable outcomes subsequent to corticosteroid administration, the meticulous analysis conducted by Hillbom et al. revealed no statistically significant overall positive impact ."
+          },
+          {
+            "src": "S4",
+            "quote": "The administration of both corticosteroids and multivitamins to numerous subjects presented a considerable challenge in determining the primary factor responsible for observed improvements in recovery."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of MBD in my case?",
+        "What imaging tests are needed to confirm the diagnosis and track recovery?",
+        "How will my condition be monitored over time?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the role of thiamine in my treatment, and how quickly should it be started?",
+        "Are corticosteroids or other medications appropriate for my case?",
+        "What side effects should I watch for with my treatment?"
+      ]
+    },
+    {
+      "when": "About recovery and daily life",
+      "qs": [
+        "What long-term effects might I experience, and how can they be managed?",
+        "What follow-up tests and assessments are recommended after recovery?",
+        "What support services are available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know what causes MBD or how it develops. We do not know how thiamine treatment might help. We do not know if giving thiamine and corticosteroids together works, because the condition is so rare. More research is needed to see what treatments work for MBD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact pathophysiology of MBD remains unclear, but several explanations have been proposed:"
+        },
+        {
+          "src": "S6",
+          "quote": "The precise method through which thiamine therapy for MBD might work is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "The efficacy of combined therapy with thiamine and corticosteroids remains uncertain due to the condition's rarity."
+        },
+        {
+          "src": "S4",
+          "quote": "Further research is needed to evaluate the effectiveness of interventions in MBD management."
+        }
+      ]
+    }
+  ]
+}

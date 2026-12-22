@@ -1,0 +1,267 @@
+{
+  "orpha": "96187",
+  "slug": "maternal-uniparental-disomy-of-chromosome-21-syndrome",
+  "name": "Maternal uniparental disomy of chromosome 21 syndrome",
+  "synonyms": [
+    "UPD(21)mat"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:96187",
+      "url": "https://www.orpha.net/en/disease/detail/96187",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Fridman 2025: Uniparental disomy (UPD) as the cause of inconsistencies in parentage tests: report of maternal UPD of chromosome 2 and review of the literature",
+      "url": "https://doi.org/10.1007/s00414-025-03428-y",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chen 2020: Prenatal diagnosis of low-level mosaicism for trisomy 21 by amniocentesis in a pregnancy associated with maternal uniparental disomy of chromosome 21 in the fetus and a favorable outcome",
+      "url": "https://doi.org/10.1016/j.tjog.2020.07.023",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Maternal uniparental disomy of chromosome 21 is a genetic condition where a child inherits both copies of chromosome 21 from the mother. In one reported case, the baby was healthy.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Uniparental disomy (UPD) is the abnormal situation in which both members of a chromosome pair exclusively comprise material of one of the parents."
+      },
+      {
+        "src": "S4",
+        "quote": "Polymorphic DNA marker analysis on the DNAs extracted from cord blood and parental bloods revealed maternal uniparental heterodisomy 21 in the baby."
+      },
+      {
+        "src": "S4",
+        "quote": "At 39 weeks of gestation, a 3,494-g phenotypically normal female baby was delivered without phenotypic features of Down syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Maternal uniparental disomy of chromosome 21 (UPD(21)mat) is a chromosomal condition. It occurs when a child inherits two copies of chromosome 21 from the mother. In one reported case, this happened alongside mosaicism for trisomy 21.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Uniparental disomy (UPD) is the abnormal situation in which both members of a chromosome pair exclusively comprise material of one of the parents."
+        },
+        {
+          "src": "S4",
+          "quote": "Polymorphic DNA marker analysis on the DNAs extracted from cord blood and parental bloods revealed maternal uniparental heterodisomy 21 in the baby."
+        },
+        {
+          "src": "S4",
+          "quote": "Low-level mosaicism for trisomy 21 at amniocentesis associated with maternal UPD 21 in the fetus can have a favorable outcome."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a baby was found to have low-level mosaicism for trisomy 21 and maternal UPD 21. The baby was born healthy with no features of Down syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 39 weeks of gestation, a 3,494-g phenotypically normal female baby was delivered without phenotypic features of Down syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Low-level mosaicism for trisomy 21 at amniocentesis associated with maternal UPD 21 in the fetus can have a favorable outcome."
+        }
+      ]
+    },
+    {
+      "text": "UPD can also affect parentage testing, causing results that appear to show a mismatch between the child and one parent. If a test shows inconsistencies of at least two markers on a single chromosome, UPD should be considered as a possible explanation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The case reported here illustrates that UPD should be considered in cases of parentage testing exhibiting inconsistencies of at least two markers exclusively in a single chromosome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Uniparental disomy (UPD) is the abnormal situation in which both members of a chromosome pair exclusively comprise material of one of the parents."
+        }
+      ],
+      "value": "Genetic condition"
+    },
+    {
+      "text": "Outcome can be healthy",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 39 weeks of gestation, a 3,494-g phenotypically normal female baby was delivered without phenotypic features of Down syndrome."
+        }
+      ],
+      "value": "Healthy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of chromosome 21 from the mother and none from the father.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Polymorphic DNA marker analysis on the DNAs extracted from cord blood and parental bloods revealed maternal uniparental heterodisomy 21 in the baby."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one reported case, the condition was found during amniocentesis before birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 39-year-old woman underwent amniocentesis at 17 weeks of gestation because of advanced maternal age."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Found before birth"
+    },
+    {
+      "text": "In one reported case, the baby was born healthy with no signs of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 39 weeks of gestation, a 3,494-g phenotypically normal female baby was delivered without phenotypic features of Down syndrome."
+        }
+      ],
+      "age": "Birth",
+      "title": "Healthy at birth"
+    },
+    {
+      "text": "Infancy: Follow-up tests may show that the level of extra chromosome 21 cells changes over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interphase fluorescence in situ hybridization analysis on buccal mucosal cells revealed trisomy 21 signals in 15/101 (14.9%) buccal cells at birth and in 1/122 (0.82%) buccal cells at age 45 days."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Changes in cell levels"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition involves an abnormal number of chromosome 21 copies in some cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amniocentesis revealed a karyotype of 47,XX,+21[6]/46,XX[25]."
+        }
+      ],
+      "part": "Chromosomes",
+      "name": "Chromosome 21"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found using genetic tests such as array comparative genomic hybridization and polymorphic DNA marker analysis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Simultaneous array comparative genomic hybridization (aCGH) analysis on the DNA extracted from uncultured amniocytes revealed arr (21) × 2-3, (X) × 2 with about 18% gene dosage increase in chromosome 21 consistent with mosaic trisomy 21."
+        },
+        {
+          "src": "S4",
+          "quote": "Polymorphic DNA marker analysis on the DNAs extracted from cord blood and parental bloods revealed maternal uniparental heterodisomy 21 in the baby."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A DNA test that checks a child’s parents may give a wrong result if the child has uniparental disomy. This can make it look like the child is not related to one parent. The report says this should be thought about when at least two markers on one chromosome do not match.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The case reported here illustrates that UPD should be considered in cases of parentage testing exhibiting inconsistencies of at least two markers exclusively in a single chromosome."
+        }
+      ],
+      "name": "False parentage"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "In the reported case, both copies of chromosome 21 came from the mother.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Polymorphic DNA marker analysis on the DNAs extracted from cord blood and parental bloods revealed maternal uniparental heterodisomy 21 in the baby."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, the baby was phenotypically normal at birth and had no visible features of Down syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 39 weeks of gestation, a 3,494-g phenotypically normal female baby was delivered without phenotypic features of Down syndrome."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Families may need genetic counseling to understand the condition and its implications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After genetic counseling, the parents decided to continue the pregnancy."
+        }
+      ],
+      "title": "Support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were used to find this condition?",
+        "Does my child have any extra copies of chromosome 21 in some cells?",
+        "What does this mean for my child's health?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will my child's condition change as they grow?",
+        "What regular check-ups are recommended?",
+        "Are there any long-term health risks?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Could this happen again in another pregnancy?",
+        "Should my partner or I have any genetic tests?",
+        "Who can we talk to for more support?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

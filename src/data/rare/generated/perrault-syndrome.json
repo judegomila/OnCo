@@ -1,0 +1,473 @@
+{
+  "orpha": "2855",
+  "slug": "perrault-syndrome",
+  "name": "Perrault syndrome",
+  "synonyms": [
+    "XX gonadal dysgenesis-deafness syndrome",
+    "XX gonadal dysgenesis-hearing loss syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2855",
+      "url": "https://www.orpha.net/en/disease/detail/2855",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lerat 2016: An Application of NGS for Molecular Investigations in Perrault Syndrome: Study of 14 Families and Review of the Literature",
+      "url": "https://doi.org/10.1002/humu.23120",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Faridi 2022: New insights into Perrault syndrome, a clinically and genetically heterogeneous disorder",
+      "url": "https://doi.org/10.1007/s00439-021-02319-7",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Carminho-Rodrigues 2020: LARS2-Perrault syndrome: a new case report and literature review",
+      "url": "https://doi.org/10.1186/s12881-020-01028-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Shokouhian 2026: Genetic etiology of Perrault syndrome in Iranian families: first report from Iran and literature review",
+      "url": "https://doi.org/10.1007/s13353-025-00940-0",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tlili 2026: Comprehensive Insights into Perrault Syndrome: Genetic Diversity and Clinical Implications",
+      "url": "https://doi.org/10.1007/s43032-026-02126-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Perrault syndrome is an inherited condition that causes hearing loss in both sexes and problems with the ovaries in people with a 46,XX karyotype. It is passed down in an autosomal recessive pattern.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Perrault syndrome is inherited as an autosomal recessive disorder characterized by bilateral mild to severe childhood sensorineural hearing loss with variable age of onset in both sexes and ovarian dysfunction in females who have a 46, XX karyotype."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Perrault syndrome is an autosomal recessive condition defined by sensorineural hearing loss in both males and females and ovarian dysfunction in females. The hearing loss can range from mild to severe and may present in childhood or later. In females, primary or secondary ovarian failure is a characteristic feature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Perrault syndrome is inherited as an autosomal recessive disorder characterized by bilateral mild to severe childhood sensorineural hearing loss with variable age of onset in both sexes and ovarian dysfunction in females who have a 46, XX karyotype."
+        },
+        {
+          "src": "S6",
+          "quote": "Perrault syndrome (PS) is an extremely rare autosomal recessive condition characterized primarily by bilateral sensorineural hearing loss in both genders and primary or secondary ovarian failure in females."
+        }
+      ]
+    },
+    {
+      "text": "The condition is genetically heterogeneous, with pathogenic variants identified in multiple genes. Recent reviews have highlighted genes such as CLPP, ERAL1, GGPS1, HARS2, HSD17B4, LARS2, RMND1, and TWNK. These genes are involved in mitochondrial function or peroxisomal processes, which are central to cellular energy metabolism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Here, we review the molecular genetics and clinical phenotype of Perrault syndrome and focus on supporting evidence for the eight genes (CLPP, ERAL1, GGPS1, HARS2, HSD17B4, LARS2, RMND1, TWNK) associated with Perrault syndrome."
+        },
+        {
+          "src": "S7",
+          "quote": "Each of these genes plays a critical role either in mitochondrial function or peroxisomal processes, central to cellular energy metabolism and biosynthesis pathways."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features can extend beyond hearing and reproductive issues. Some individuals may experience neurological symptoms such as developmental delay, intellectual disability, ataxia, or peripheral neuropathy. The severity of these additional features can vary and may depend on the specific genetic variant involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since the initial clinical description of Perrault syndrome 70 years ago, the phenotype of some subjects may additionally involve developmental delay, intellectual deficit and other neurological disabilities, which can vary in severity in part dependent upon the genetic variants and the gene involved."
+        },
+        {
+          "src": "S6",
+          "quote": "Neurological features such as cerebral ataxia, peripheral neuropathy, epilepsy, and intellectual disability are frequent manifestations of PS."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis often involves genetic testing, such as next-generation sequencing or whole-exome sequencing, to identify pathogenic variants in known Perrault syndrome genes. Molecular analysis can confirm the clinical diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of NGS, molecular analysis confirmed the clinical diagnosis of PS in 28.6% of our cohort and four novel mutations were found in four Perrault genes."
+        },
+        {
+          "src": "S4",
+          "quote": "Our case demonstrates that whole-exome sequencing is essential in the diagnosis of hearing loss in children."
+        }
+      ]
+    },
+    {
+      "text": "Management is supportive and multidisciplinary, focusing on hearing rehabilitation and endocrinological surveillance to prevent secondary complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Systematic genetic screening of children with hearing loss allows the early identification of a Perrault syndrome in order to ensure specific endocrinological surveillance and management to prevent secondary complications."
+        },
+        {
+          "src": "S4",
+          "quote": "Hearing loss should be assessed and treated by a multidisciplinary team including an audiologist and otolaryngologist."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Hearing loss is a core feature of Perrault syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Premature ovarian insufficiency is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Premature ovarian insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Perrault syndrome is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a changed gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This leads to sensorineural hearing loss, which can range from mild to severe and may develop at different ages.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Perrault syndrome is inherited as an autosomal recessive disorder characterized by bilateral mild to severe childhood sensorineural hearing loss with variable age of onset in both sexes"
+        }
+      ]
+    },
+    {
+      "text": "In females, the condition is characterized by primary or secondary ovarian failure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Perrault syndrome (PS) is an extremely rare autosomal recessive condition characterized primarily by bilateral sensorineural hearing loss in both genders and primary or secondary ovarian failure in females."
+        }
+      ]
+    },
+    {
+      "text": "Some individuals may also develop neurological symptoms, such as ataxia or intellectual disability.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neurological features such as cerebral ataxia, peripheral neuropathy, epilepsy, and intellectual disability are frequent manifestations of PS."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Hearing loss can develop in childhood, with the age of onset varying between individuals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Perrault syndrome is inherited as an autosomal recessive disorder characterized by bilateral mild to severe childhood sensorineural hearing loss with variable age of onset in both sexes"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Hearing loss onset"
+    },
+    {
+      "text": "Primary amenorrhea is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Frequent (79-30%)."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Ovarian dysfunction"
+    },
+    {
+      "text": "Neurological symptoms, if present, can vary in severity, with some individuals developing features such as intellectual disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since the initial clinical description of Perrault syndrome 70 years ago, the phenotype of some subjects may additionally involve developmental delay, intellectual deficit and other neurological disabilities, which can vary in severity in part dependent upon the genetic variants and the gene involved."
+        }
+      ],
+      "age": "Variable",
+      "title": "Neurological features"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sensorineural hearing loss is a very frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ear",
+      "name": "Hearing loss"
+    },
+    {
+      "text": "Premature ovarian insufficiency is a frequent feature of the condition in females.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Premature ovarian insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Ovarian dysfunction"
+    },
+    {
+      "text": "The brain and nervous system may be affected in some individuals, causing symptoms such as ataxia, intellectual disability, or peripheral neuropathy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neurological features such as cerebral ataxia, peripheral neuropathy, epilepsy, and intellectual disability are frequent manifestations of PS."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Neurological features"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A team of different specialists should check and treat hearing loss. This group includes an audiologist and an ear, nose, and throat doctor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hearing loss should be assessed and treated by a multidisciplinary team including an audiologist and otolaryngologist."
+        }
+      ],
+      "organ": "Ear",
+      "test": "Hearing assessment",
+      "who": "All individuals",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is characterized by sensorineural hearing loss and ovarian dysfunction in females.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Perrault syndrome is inherited as an autosomal recessive disorder characterized by bilateral mild to severe childhood sensorineural hearing loss with variable age of onset in both sexes and ovarian dysfunction in females who have a 46, XX karyotype."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, such as next-generation sequencing or whole-exome sequencing, can identify pathogenic variants in known Perrault syndrome genes, confirming the molecular diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of NGS, molecular analysis confirmed the clinical diagnosis of PS in 28.6% of our cohort and four novel mutations were found in four Perrault genes."
+        }
+      ]
+    },
+    {
+      "text": "Molecular analysis can help identify novel mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the unsolved cases, exome sequencing should be performed to search for a sixth unknown PS gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Deafness and impaired fertility are the hallmarks of Perrault syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sometimes deafness and impaired fertility, which are the hallmarks of Perrault syndrome, co-occur in a person."
+        }
+      ],
+      "name": "Other causes of hearing loss and ovarian dysfunction"
+    },
+    {
+      "text": "A change in the YARS gene was found. This gene is also linked to Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A homozygous variant in YARS (MIM 603623), a gene previously related with Charcot-Marie-Tooth disease, was identified."
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hearing aids are one possible intervention for those with hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Possible interventions for those with hearing loss include special educational resources, hearing aids, vibrotactile devices and cochlear implantation, which is an option for children older than 12 months with severe-to-profound hearing loss."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "Hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cochlear implants are one option. They can be used for children over 12 months old who have severe to profound hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Possible interventions for those with hearing loss include special educational resources, hearing aids, vibrotactile devices and cochlear implantation, which is an option for children older than 12 months with severe-to-profound hearing loss."
+        }
+      ],
+      "name": "Cochlear implant",
+      "use": "Severe-to-profound hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Endocrinological management is important to monitor pubertal development and induce puberty to permit normal bone mineralization.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pubertal development will be monitored in the future in order to induce puberty and permit normal bone mineralization."
+        }
+      ],
+      "name": "Endocrinological management",
+      "use": "Ovarian dysfunction",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Perrault syndrome is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In this case, the patient inherited one changed gene from each parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Segregation analysis showed that the patient inherited the p.(Asn153His) variant from her father and p.(Thr522Asn) from her mother, consistent with an autosomal recessive mode of inheritance."
+        }
+      ],
+      "q": "Can siblings be affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with hearing loss may need special educational resources.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Possible interventions for those with hearing loss include special educational resources, hearing aids, vibrotactile devices and cochlear implantation, which is an option for children older than 12 months with severe-to-profound hearing loss."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Pubertal development will be monitored in order to induce puberty and permit normal bone mineralization.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pubertal development will be monitored in the future in order to induce puberty and permit normal bone mineralization."
+        }
+      ],
+      "title": "Puberty and bone health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene or genes are involved in my child's condition?",
+        "What does this mean for my child's hearing and reproductive health?",
+        "What kind of support and monitoring will we need going forward?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the chances of having another child with Perrault syndrome?",
+        "Can we have carrier testing for family members?",
+        "What options do we have for genetic counseling or prenatal testing?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "How often should we have hearing and endocrinology check-ups?",
+        "What signs should we watch for that might indicate a change in my child's condition?",
+        "Who should we contact if we have concerns between appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The molecular genetic basis for some individuals with clinical features of Perrault syndrome remains under investigation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variants of these eight genes only account for approximately half of the individuals with clinical features of Perrault syndrome where the molecular genetic base remains under investigation."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear whether neurological symptoms may develop later in life for some individuals, as most patients were relatively young at genetic diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, as most patients were relatively young at genetic diagnosis, it remains unclear whether neurological symptoms may develop later."
+        }
+      ]
+    }
+  ]
+}

@@ -22,5 +22,10 @@
   "mitochondrial-neurogastrointestinal-encephalomyopathy": "the open model's own wording breaks a house rule the gates enforce (tone: \"relentlessly\"), 22 December 2026",
   "sunct-syndrome": "the open model's own wording breaks a house rule the gates enforce (tone: \"devastating\"), 22 December 2026",
   "wilson-disease": "the open model's own wording breaks a house rule the gates enforce (tone: \"invariably fatal\"), 22 December 2026",
-  "self-limited-epilepsy-with-centrotemporal-spikes": "the open model's own wording breaks a house rule the gates enforce (\"spikes\" in the summary, here the EEG sense), 22 December 2026"
+  "self-limited-epilepsy-with-centrotemporal-spikes": "the open model's own wording breaks a house rule the gates enforce (\"spikes\" in the summary, here the EEG sense), 22 December 2026",
+  "kawasaki-disease": "Treatments leave out intravenous immunoglobulin, the main treatment, as an entry of its own",
+  "ovarian-hyperstimulation-syndrome": "Lists clomiphene, a fertility drug whose label warns it can cause the syndrome, among its treatments",
+  "pai-syndrome": "Lists 'Intracranial lipomas', a finding, as a treatment",
+  "microcephalic-osteodysplastic-primordial-dwarfism-type-ii": "Lists MRI and MRA, an imaging test, as a treatment",
+  "neuroferritinopathy": "House style: the summary calls the progression 'relentless', a word the tone rules forbid (src/lib/tone.test.ts); needs a reword"
 }

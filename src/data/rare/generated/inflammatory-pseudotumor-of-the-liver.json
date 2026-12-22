@@ -1,0 +1,502 @@
+{
+  "orpha": "90003",
+  "slug": "inflammatory-pseudotumor-of-the-liver",
+  "name": "Inflammatory pseudotumor of the liver",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90003",
+      "url": "https://www.orpha.net/en/disease/detail/90003",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Wang 2023: Inflammatory Pseudotumor of the Liver",
+      "url": "https://doi.org/10.1016/j.path.2023.04.010",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Barabino 2024: Inflammatory Pseudotumor of the Liver or Intrahepatic Cholangiocarcinoma, That's the Question: A Review of the Literature",
+      "url": "https://doi.org/10.3390/cancers16172926",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2026: A rare case of syphilitic hepatic inflammatory pseudotumor misdiagnosed as liver metastasis: Case report and mini-review",
+      "url": "https://doi.org/10.1097/md.0000000000049413",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Maze 1999: Inflammatory pseudotumor of the liver and pregnancy",
+      "url": "https://doi.org/10.1111/j.1572-0241.1999.890_s.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Inflammatory pseudotumor of the liver is a rare, benign, tumor-like mass made of inflammatory cells and scar tissue. It can look like cancer on scans, but it is not a true cancer.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "An inflammatory pseudotumor of the liver is a rare tumor-like lesion composed of polymorphous inflammatory cell infiltrates and variable amounts of fibrosis that can often mimic a malignant liver neoplasm."
+      },
+      {
+        "src": "S4",
+        "quote": "IPT has been reported in 0.7% of all liver mass, thus it is a very rare benign lesion often disappearing spontaneously."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Inflammatory pseudotumor of the liver is a benign, non-metastasizing mass lesion. It is composed of myofibroblastic spindle cells, inflammatory cells (plasma cells, lymphocytes, macrophages), and areas of fibrosis. Its appearance on imaging often mimics malignant liver tumors, particularly peripheral intrahepatic cholangiocarcinoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hepatic inflammatory pseudotumor (IPTL) is a benign, non-metastasizing tumor characterized by the presence of myofibroblastic spindle cells associated with heterogeneous populations of inflammatory cells, such as plasma cells, lymphocytes, and macrophages, as well as areas of fibrosis and necrosis without cellular anaplasia or atypical mitoses."
+        },
+        {
+          "src": "S4",
+          "quote": "Its deceptive name “pseudotumor” was given by Umiker in 1954 as the ability in mimicking a malignant tumor on imaging, especially peripheral intrahepatic cholangiocarcinoma (ICC)."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown in most cases. It is presumed to be an exaggerated response to an infectious organism. In some cases, it is linked to syphilis. The lymphoplasmacytic type is associated with IgG4-related disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These lesions are presumed to be an exuberant response to an infectious organism, although in most cases the causative agent is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "The lymphoplasmacytic type is associated with IgG4-related disease (IgG4-RD) according to the 2020 revised comprehensive diagnostic criteria for IgG4-RD."
+        },
+        {
+          "src": "S5",
+          "quote": "Syphilitic hepatic inflammatory pseudotumor is a rare benign lesion caused by Treponema pallidum infection, which can manifest at any stage of syphilis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because imaging is non-specific. Blood tests for tumor markers like alpha-fetoprotein are usually normal. A liver biopsy is crucial for diagnosis but is not always performed due to risks.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The analysis of 69 cases published from 1953 confirmed that the risk factors are unclear, the imaging data is not specific, and biopsy is crucial but not so widely used in clinical practice due to the procedure's related risks, and relatively low effectiveness and improvement in imaging analysis."
+        },
+        {
+          "src": "S4",
+          "quote": "Laboratory exams are not useful for guidance when IPTL is suspected, except for cholestasis or increased transaminase in coexisting complicated cholelithiasis (12.7% of cases). Moreover, serum tumor markers are useless, because alpha fetoprotein (AFP) was almost within normal limits in the reported cases."
+        }
+      ]
+    },
+    {
+      "text": "Treatment has shifted from surgery to conservative management in recent years. Conservative approaches include antibiotics, corticosteroids, or non-steroidal anti-inflammatory drugs. Some of these lesions recurred.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We noticed a real change in attitude before and after 2000 as described in , showing, through the years, a decrease in surgical approaches (from 88.5% to 48.9%) in favor of conservative approaches (from 11.5% to 51.1%), due to better imaging quality, clinical surveillance, and oncological knowledge."
+        },
+        {
+          "src": "S4",
+          "quote": "Many authors reported a good result after conservative management with antibiotics, corticosteroids or non-steroidal un-inflammatory drugs, but some of these lesions recurred."
+        }
+      ]
+    },
+    {
+      "text": "A multidiscisciplinary team is recommended for management. This includes liver surgeons, medical oncologists, hepatologists, and radiologists. The team discusses the factors that lead to a choice between conservative and surgical attitudes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "there is a solid recommendation to manage this condition with a multidisciplinary team."
+        },
+        {
+          "src": "S4",
+          "quote": "The treatment of IPTL remains controversial, oscillating between conservative and surgical attitudes depending on several factors that should be discussed within a multidisciplinary tumor board (MDT), including liver surgeons, medical oncologists, hepatologists, and radiologists."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IPT has been reported in 0.7% of all liver mass, thus it is a very rare benign lesion often disappearing spontaneously."
+        }
+      ],
+      "value": "0.7% of liver masses"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mean age was 43 years (range, 2 to 83 y), including 20 pediatric and 49 adult cases."
+        }
+      ],
+      "value": "Mean age 43 years"
+    },
+    {
+      "text": "Most common symptoms",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on this review, the majority of the patients were symptomatic (83.1%); 37 and 38 of these presented, respectively, abdominal pain (53.5%) and fever (52.1%)."
+        }
+      ],
+      "value": "Abdominal pain and fever"
+    },
+    {
+      "text": "Prognosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Even if an inflammatory pseudotumor of the liver is a benign tumor with a good prognosis, not requiring any treatment in most cases, sometimes it remains challenging to differentiate it from ICC"
+        }
+      ],
+      "value": "Good prognosis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The spots are thought to be an overreaction to a germ, but in most cases the germ is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These lesions are presumed to be an exuberant response to an infectious organism, although in most cases the causative agent is unknown."
+        }
+      ]
+    },
+    {
+      "text": "Inflammatory cells and scar tissue build up, forming a mass that looks like a tumor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hepatic inflammatory pseudotumor (IPTL) is a benign, non-metastasizing tumor characterized by the presence of myofibroblastic spindle cells associated with heterogeneous populations of inflammatory cells, such as plasma cells, lymphocytes, and macrophages, as well as areas of fibrosis and necrosis without cellular anaplasia or atypical mitoses."
+        }
+      ]
+    },
+    {
+      "text": "The mass can cause symptoms like abdominal pain and fever.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on this review, the majority of the patients were symptomatic (83.1%); 37 and 38 of these presented, respectively, abdominal pain (53.5%) and fever (52.1%)."
+        }
+      ]
+    },
+    {
+      "text": "Imaging shows a liver mass that often looks like cancer, especially peripheral intrahepatic cholangiocarcinoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Its deceptive name “pseudotumor” was given by Umiker in 1954 as the ability in mimicking a malignant tumor on imaging, especially peripheral intrahepatic cholangiocarcinoma (ICC)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can occur at any age, from children to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    },
+    {
+      "text": "In children, it is slightly more common in girls. In adults, it is more common in men.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most of the pediatric patients were female (54%), while males were predominant in adulthood (65.5%)."
+        }
+      ],
+      "age": "Children and adults",
+      "title": "Gender differences"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a mass in the liver. It can cause abdominal pain and fever.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neoplasm of the liver: Obligate (100%). Abnormal liver sonography: Obligate (100%). Fever: Frequent (79-30%). Abdominal pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Some cases involve a biliary tract abnormality.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Biliary tract abnormality: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bile ducts",
+      "name": "Bile ducts"
+    },
+    {
+      "text": "Symptoms like weight loss and fatigue can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Weight loss: Occasional (29-5%). Vomiting: Occasional (29-5%). Nausea: Occasional (29-5%). Abdominal distention: Occasional (29-5%). Asthenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up with ultrasound is recommended after conservative treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "when an MDT hears of benignancy, we are authorized to keep on with the conservative strategy, followed by long-term US follow-up."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Ultrasound",
+      "who": "Patients with confirmed benign IPL",
+      "start": "After diagnosis",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Scans such as ultrasound, CT, and MRI can show a lump in the liver. However, it often looks like cancer. No scan pattern can prove the lump is an inflammatory pseudotumor of the liver (IPL).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-invasive diagnosis is often difficult, since the liver’s IPT on imaging may show different behaviors, varying from progressive contrast enhancing (CE) in the portal phase during the CT scan or at hypo-intensity in the T1 phase, hyper-intensity in the T2 phase, and hypo-intensity in the hepatobiliary phase at MRI, mimicking an intrahepatic cholangiocarcinoma (ICC), to a typical CE wash-in and wash-out in the vascular phases at CT or MRI, which is suggestive for hepatocellular carcinoma."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests for tumor markers (like alpha-fetoprotein) are usually normal and not helpful for diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moreover, serum tumor markers are useless, because alpha fetoprotein (AFP) was almost within normal limits in the reported cases."
+        }
+      ]
+    },
+    {
+      "text": "Liver biopsy is crucial for diagnosis but is not always performed due to the procedure's related risks and relatively low effectiveness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "biopsy is crucial but not so widely used in clinical practice due to the procedure's related risks, and relatively low effectiveness and improvement in imaging analysis."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, surgery is needed to get a tissue sample if biopsy is not possible or inconclusive. The final diagnosis is often made after surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "surgery remains the modality of choice for most of the cases with an indeterminate diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inflammatory pseudotumor of the liver can mimic peripheral intrahepatic cholangiocarcinoma on imaging.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Its deceptive name “pseudotumor” was given by Umiker in 1954 as the ability in mimicking a malignant tumor on imaging, especially peripheral intrahepatic cholangiocarcinoma (ICC)."
+        }
+      ],
+      "name": "Intrahepatic cholangiocarcinoma"
+    },
+    {
+      "text": "On CT or MRI, an inflammatory pseudotumor of the liver can show a typical contrast wash-in and wash-out pattern, which is suggestive for hepatocellular carcinoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-invasive diagnosis is often difficult, since the liver’s IPT on imaging may show different behaviors, varying from progressive contrast enhancing (CE) in the portal phase during the CT scan or at hypo-intensity in the T1 phase, hyper-intensity in the T2 phase, and hypo-intensity in the hepatobiliary phase at MRI, mimicking an intrahepatic cholangiocarcinoma (ICC), to a typical CE wash-in and wash-out in the vascular phases at CT or MRI, which is suggestive for hepatocellular carcinoma."
+        }
+      ],
+      "name": "Hepatocellular carcinoma"
+    },
+    {
+      "text": "Inflammatory pseudotumor of the liver can be misdiagnosed as metastatic disease due to its clinical and radiological resemblance to malignant liver tumors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Due to its clinical and radiological resemblance to malignant liver tumors, it frequently poses a diagnostic challenge, often leading to potential misdiagnosis as metastatic disease."
+        }
+      ],
+      "name": "Metastatic cancer"
+    },
+    {
+      "text": "This is a different type of tumor that can look similar on biopsy. Special stains are needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Finally, true neoplasms can mimic IPTs and must be excluded with appropriate ancillary studies, including inflammatory myofibroblastic tumor, follicular dendritic cell tumor, inflammatory angiomyolipoma, Hodgkin lymphoma, and inflammatory hepatocellular carcinoma."
+        }
+      ],
+      "name": "Inflammatory myofibroblastic tumor"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antibiotics are used if an infection, such as syphilis, is found to be the cause. They can lead to rapid symptomatic relief and normalization of liver enzymes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unlike malignant tumors requiring surgery or chemotherapy, syphilitic hepatic inflammatory pseudotumor responds remarkably well to antibiotic therapy. Penicillin G remains the first-line treatment, leading to rapid symptomatic relief and normalization of liver enzymes."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat IPL caused by infection (e.g., syphilis)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids (like prednisone) can shrink the mass, as shown by a reduction from 38 mm to 8 mm in one case.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient was scheduled for conservative treatment with prednisone 75 mg/die for 1 month, followed by a gradual reduction in the therapy dose, thus obtaining almost the complete disappearance of the liver mass pseudotumor, measuring from 38 mm to 8 mm after 20 months of follow-up."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To shrink the mass",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery (liver resection) is the modality of choice for most cases with an indeterminate diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "surgery remains the modality of choice for most of the cases with an indeterminate diagnosis."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove the mass and confirm diagnosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Inflammatory pseudotumor of the liver is a benign lesion that often disappears spontaneously.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IPT has been reported in 0.7% of all liver mass, thus it is a very rare benign lesion often disappearing spontaneously."
+        }
+      ],
+      "name": "Observation",
+      "use": "For confirmed benign IPL",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable. It is not considered a genetic condition that runs in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "There is one report of IPL being managed without surgery during pregnancy. This suggests it can be monitored in some cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Our patient represents the first reported case of IPL that was managed conservatively during an intrauterine pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should surgery be the first step or should doctors try conservative treatment first?",
+      "a": {
+        "text": "Some doctors prefer surgery first in cases where the diagnosis is uncertain.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "some current authors preferred, in indeterminate cases, surgery first rather than ultrasound (US)-guided biopsy, as this was performed in more recent reports in 38% of the cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other doctors prefer a conservative strategy, followed by long-term ultrasound follow-up, when the mass is considered benign.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "when an MDT hears of benignancy, we are authorized to keep on with the conservative strategy, followed by long-term US follow-up."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance this is cancer rather than an inflammatory pseudotumor?",
+        "Do I need a biopsy, or can we watch it with scans first?",
+        "What are the risks of a liver biopsy in my case?"
+      ]
+    },
+    {
+      "when": "Choosing treatment",
+      "qs": [
+        "Can this be treated with medicine instead of surgery?",
+        "What happens if the mass does not shrink with treatment?",
+        "How often will I need scans to check the mass?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What symptoms should make me call the team urgently?",
+        "Can the mass come back after it has gone away?",
+        "Are there any long-term effects on my liver function?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of IPL is unknown in most cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These lesions are presumed to be an exuberant response to an infectious organism, although in most cases the causative agent is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear why some people develop IPL and others do not.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the risk factors are unclear"
+        }
+      ]
+    }
+  ]
+}

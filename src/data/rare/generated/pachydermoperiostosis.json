@@ -1,0 +1,568 @@
+{
+  "orpha": "2796",
+  "slug": "pachydermoperiostosis",
+  "name": "Pachydermoperiostosis",
+  "synonyms": [
+    "PDP",
+    "Touraine-Solente-Gole syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2796",
+      "url": "https://www.orpha.net/en/disease/detail/2796",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Taichao 2018: Comprehensive Surgical Strategies for the Management of Pachydermoperiostosis",
+      "url": "https://doi.org/10.1055/s-0038-1653992",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hu 2026: Pachydermoperiostosis (Touraine-Solente-Gole syndrome): A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000049450",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ghosn 2010: Treatment of pachydermoperiostosis pachydermia with botulinum toxin type A",
+      "url": "https://doi.org/10.1016/j.jaad.2009.08.067",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pachydermoperiostosis is a rare condition that thickens the skin, causes finger clubbing, and builds extra bone on the long bones. Most cases become noticeable during the teenage years and progress over a decade before stabilizing.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pachydermoperiostosis (PDP), or Touraine-Solente-Gole syndrome, is a rare primary form of hypertrophic osteoarthropathy (HOA) characterized by the triad of pachyderma (skin thickening), digital clubbing, and periostosis."
+      },
+      {
+        "src": "S3",
+        "quote": "Most cases manifest during adolescence and progress over a decade before stabilizing."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pachydermoperiostosis is caused by changes in the HPGD or SLCO2A1 genes, which disrupt the breakdown of prostaglandin E2, leading to its build-up in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is genetically heterogeneous, primarily involving mutations in the 15-hydroxyprostaglandin dehydrogenase (HPGD) or Solute Carrier Organic Anion Transporter Family Member 2A1 (SLCO2A1) genes, which disrupt prostaglandin E2 (PGE2) metabolism, leading to its systemic accumulation."
+        }
+      ]
+    },
+    {
+      "text": "The classic signs are thickened skin, clubbed fingers and toes, and new bone growth along the long bones. Other common features include heavy sweating, seborrheic dermatitis, and bone pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The hallmark clinical features of PDP include pachyderma, digital clubbing, and periostosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Very frequent (99-80%). Seborrheic dermatitis: Very frequent (99-80%). Thickened skin: Very frequent (99-80%). Clubbing: Very frequent (99-80%). Bone pain: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made from the clinical signs and X-rays showing bone changes. Genetic testing was recommended in this case but declined by the family.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of PDP remains clinical, supported by radiological findings."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic testing for 15-hydroxyprostaglandin dehydrogenase (HPGD) and Solute Carrier Organic Anion Transporter Family Member 2A1 (SLCO2A1) mutations was recommended but declined."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on easing symptoms. Non-steroidal anti-inflammatory drugs can help joint symptoms, while isotretinoin may improve skin manifestations. Surgery is an option for cosmetic improvement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management relies on non-steroidal anti-inflammatory drugs for joint symptoms, with isotretinoin offering additional benefit for cutaneous manifestations."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical treatment has now become one of the optimal strategies mainly aiming for its cosmetic improvement."
+        }
+      ]
+    },
+    {
+      "text": "The condition is generally self-limiting, with changes progressing over several years before stabilizing. Regular monitoring is advisable to detect potential complications such as myelofibrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generally, PDP exhibits a self-limiting course, with cutaneous and skeletal changes progressing over several years before stabilizing."
+        },
+        {
+          "src": "S3",
+          "quote": "However, regular monitoring is advisable to detect potential complications such as myelofibrosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "Most cases manifest during adolescence and progress over a decade before stabilizing."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    },
+    {
+      "text": "Main signs",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The hallmark clinical features of PDP include pachyderma, digital clubbing, and periostosis."
+        }
+      ],
+      "value": "Thick skin, clubbing, bone growth"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HPGD, SLCO2A1."
+        }
+      ],
+      "value": "HPGD or SLCO2A1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the HPGD or SLCO2A1 gene means the body cannot break down prostaglandin E2 properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is genetically heterogeneous, primarily involving mutations in the 15-hydroxyprostaglandin dehydrogenase (HPGD) or Solute Carrier Organic Anion Transporter Family Member 2A1 (SLCO2A1) genes, which disrupt prostaglandin E2 (PGE2) metabolism, leading to its systemic accumulation."
+        }
+      ]
+    },
+    {
+      "text": "Prostaglandin E2 builds up in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in either gene result in sustained high levels of PGE2, leading to diverse clinical and biochemical presentations."
+        }
+      ]
+    },
+    {
+      "text": "These changes usually start in childhood or adolescence and progress over several years before settling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most cases manifest during adolescence and progress over a decade before stabilizing."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Most cases become noticeable during the teenage years and progress over a decade before stabilizing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most cases manifest during adolescence and progress over a decade before stabilizing."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin can become thick, oily, and sweaty. The face and scalp may develop alterations such as leonine facies and cutis verticis gyrata.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike secondary HOA, PDP is characterized by widespread and pronounced cutaneous overgrowth, often leading to facial and scalp alterations such as leonine facies and cutis verticis gyrata, respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "Glandular hypertrophy manifests as seborrhea, ptosis, acne, and hyperhidrosis."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The fingers and toes can become clubbed, with a drumstick appearance of the nails. Lower limb soft tissue swelling may resemble elephantiasis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Digital clubbing, a consequence of edema and soft tissue enlargement, can result in a characteristic drumstick appearance of the nails, while lower limb soft tissue swelling may resemble elephantiasis."
+        }
+      ],
+      "part": "Fingers and toes",
+      "name": "Fingers and toes"
+    },
+    {
+      "text": "New bone growth can occur along the long bones. This can cause changes in bone shape.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Periostosis, visualized radiologically, is a defining feature, particularly evident along the shafts of tubular bones."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cortical bone morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Joint pain, swelling, and limitation of joint mobility can occur. Swelling may be seen in the knees.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%). Limitation of joint mobility: Frequent (79-30%). Joint swelling: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients may present with arthritis or arthralgia, with synovial effusion potentially observed in the knees."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The face can develop coarse features and acne. The eyelids may droop, and the eyelashes may become long.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Long eyelashes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Acne: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up is advised to monitor the condition and detect any potential complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long-term follow-up is advised."
+        }
+      ],
+      "organ": "General",
+      "test": "Long-term follow-up",
+      "who": "People with pachydermoperiostosis",
+      "start": "After diagnosis",
+      "repeat": "Long-term"
+    },
+    {
+      "text": "Monitoring for potential complications such as myelofibrosis is advisable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, regular monitoring is advisable to detect potential complications such as myelofibrosis."
+        }
+      ],
+      "organ": "Bone marrow",
+      "test": "Monitoring for myelofibrosis",
+      "who": "People with pachydermoperiostosis",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Vigilance for neurological symptoms related to spinal canal or foraminal stenosis is recommended, as these may require surgical intervention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "long-term follow-up should include vigilance for neurological symptoms related to spinal canal or foraminal stenosis, which may require surgical intervention."
+        }
+      ],
+      "organ": "Spine",
+      "test": "Vigilance for neurological symptoms",
+      "who": "People with pachydermoperiostosis",
+      "start": "After diagnosis",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily based on clinical signs, supported by radiological findings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of PDP remains clinical, supported by radiological findings."
+        }
+      ]
+    },
+    {
+      "text": "Doctors suggested a DNA test to look for changes in two genes, HPGD and SLCO2A1. The family chose not to have it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic testing for 15-hydroxyprostaglandin dehydrogenase (HPGD) and Solute Carrier Organic Anion Transporter Family Member 2A1 (SLCO2A1) mutations was recommended but declined."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other conditions that can cause similar signs, such as secondary hypertrophic osteoarthropathy, thyroid acropachy, acromegaly, and POEMS syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis is crucial to distinguish PDP from secondary HOA, which often accompanies underlying pulmonary, cardiac, hepatic, gastrointestinal, or mediastinal diseases and malignancies."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, conditions such as thyroid acropachy, acromegaly, and POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, monoclonal gammopathy and skin changes) share clinical and radiological similarities with PDP."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This often accompanies underlying lung, heart, liver, gut, or mediastinal diseases and malignancies. It is distinguished from pachydermoperiostosis through differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis is crucial to distinguish PDP from secondary HOA, which often accompanies underlying pulmonary, cardiac, hepatic, gastrointestinal, or mediastinal diseases and malignancies."
+        }
+      ],
+      "name": "Secondary hypertrophic osteoarthropathy"
+    },
+    {
+      "text": "This condition shares clinical and radiological similarities with pachydermoperiostosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, conditions such as thyroid acropachy, acromegaly, and POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, monoclonal gammopathy and skin changes) share clinical and radiological similarities with PDP."
+        }
+      ],
+      "name": "Thyroid acropachy"
+    },
+    {
+      "text": "This condition also shares clinical and radiological similarities with pachydermoperiostosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, conditions such as thyroid acropachy, acromegaly, and POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, monoclonal gammopathy and skin changes) share clinical and radiological similarities with PDP."
+        }
+      ],
+      "name": "Acromegaly"
+    },
+    {
+      "text": "This condition, which involves nerve problems, organ enlargement, hormone changes, and skin changes, can look similar to pachydermoperiostosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, conditions such as thyroid acropachy, acromegaly, and POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, monoclonal gammopathy and skin changes) share clinical and radiological similarities with PDP."
+        }
+      ],
+      "name": "POEMS syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) are commonly used in the management of pachydermoperiostosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therapeutically, non-steroidal anti-inflammatory drugs are commonly employed in PDP management, although their impact on structural hypertrophy progression requires further investigation."
+        }
+      ],
+      "name": "Non-steroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "Management of pachydermoperiostosis",
+      "watch": "Their impact on structural hypertrophy progression requires further investigation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Isotretinoin can improve pachyderma and cutis verticis gyrata.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One study indicates that colchicine can alleviate joint symptoms, folliculitis, and pachyderma, while isotretinoin improves pachyderma and cutis verticis gyrata."
+        }
+      ],
+      "name": "Isotretinoin",
+      "use": "Pachyderma and cutis verticis gyrata",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Colchicine can help with joint symptoms, folliculitis, and skin thickening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One study indicates that colchicine can alleviate joint symptoms, folliculitis, and pachyderma, while isotretinoin improves pachyderma and cutis verticis gyrata."
+        }
+      ],
+      "name": "Colchicine",
+      "use": "Joint symptoms, folliculitis, and skin thickening",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Etoricoxib, sometimes combined with aescin, has been shown to reduce joint pain and inflammation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Similarly, another article suggests that the combination of etoricoxib and aescin significantly reduces joint pain and inflammation without compromising liver and renal function during a 1-year follow-up period."
+        }
+      ],
+      "name": "Etoricoxib",
+      "use": "Joint pain and inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with significant bone turnover, intravenous bisphosphonates such as zoledronic acid have been used to reduce bone-specific alkaline phosphatase levels and potentially slow bony overgrowth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For patients with significant bone turnover, intravenous bisphosphonates (e.g., zoledronic acid) have been used successfully, leading to a marked decrease in bone-specific ALP levels and potentially mitigating bony overgrowth."
+        }
+      ],
+      "name": "Bisphosphonates (e.g., zoledronic acid)",
+      "use": "Significant bone turnover",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin type A injections can temporarily improve the cosmetic appearance of pachydermia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "BTX-A is a simple procedure that may be of value in temporarily improving the cosmetic appearance of pachydermia in patients with PDP."
+        },
+        {
+          "src": "S5",
+          "quote": "One patient exhibited a mild exacerbation of his ptosis."
+        }
+      ],
+      "name": "Botulinum toxin type A",
+      "use": "Cosmetic appearance of pachydermia",
+      "watch": "One patient exhibited a mild exacerbation of his ptosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be considered for severe joint deformity or thickened scalp skin (cutis verticis gyrata).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For severe joint deformity or cutis verticis gyrata, surgical correction can be considered."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Severe joint deformity or cutis verticis gyrata",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pachydermoperiostosis can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing was recommended for definitive diagnosis and familial counseling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "confirmatory genetic testing via Sanger sequencing or a targeted next-generation sequencing panel was strongly recommended for definitive diagnosis and familial counseling."
+        }
+      ],
+      "q": "Can we have genetic testing for family planning?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is generally self-limiting, with changes stabilising after several years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generally, PDP exhibits a self-limiting course, with cutaneous and skeletal changes progressing over several years before stabilizing."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Should we have genetic testing?",
+        "What other conditions need to be ruled out?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which treatments are best for our child's symptoms?",
+        "What are the side effects of the medicines?",
+        "When would surgery be considered?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often do we need follow-up appointments?",
+        "What complications should we watch for?",
+        "How can we support our child at school and with friends?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The impact of non-steroidal anti-inflammatory drugs on the progression of structural hypertrophy requires further investigation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therapeutically, non-steroidal anti-inflammatory drugs are commonly employed in PDP management, although their impact on structural hypertrophy progression requires further investigation."
+        }
+      ]
+    }
+  ]
+}

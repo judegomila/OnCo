@@ -1,0 +1,459 @@
+{
+  "orpha": "542310",
+  "slug": "leukoencephalopathy-with-calcifications-and-cysts",
+  "name": "Leukoencephalopathy with calcifications and cysts",
+  "synonyms": [
+    "LCC",
+    "Labrune syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:542310",
+      "url": "https://www.orpha.net/en/disease/detail/542310",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Paff 2022: Leukoencephalopathy with brain calcifications and cysts (Labrune syndrome) case report: diagnosis and management of a rare neurological disease",
+      "url": "https://doi.org/10.1186/s12883-021-02531-y",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Osman 2020: Leukoencephalopathy with calcifications and cysts (LCC): 5 cases and literature review",
+      "url": "https://doi.org/10.1016/j.neurol.2019.06.006",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kobets 2021: Surgical considerations in Labrune syndrome",
+      "url": "https://doi.org/10.1007/s00381-020-04861-7",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Picchi 2021: Neuroimaging findings in leukoencephalopathy with calcifications and cysts: case report and review of the literature",
+      "url": "https://doi.org/10.1007/s10072-021-05560-0",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Politano 2023: Expanding the Natural History of <i>SNORD118</i>-Related Ribosomopathy: Hints from an Early-Diagnosed Patient with Leukoencephalopathy with Calcifications and Cysts and Overview of the Literature",
+      "url": "https://doi.org/10.3390/genes14091817",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Wilson 2024: Case report and discussion of pregnancy in a woman with Labrune syndrome and neurofibromatosis type 1",
+      "url": "https://doi.org/10.1177/1753495x221149161",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Leukoencephalopathy with calcifications and cysts is a rare inherited brain condition. It causes changes in the brain's white matter, calcium deposits, and fluid-filled cysts. It can lead to seizures and movement problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Leukoencephalopathy with calcifications and cysts. ORPHA:542310. Also called: LCC; Labrune syndrome."
+      },
+      {
+        "src": "S3",
+        "quote": "Leukoencephalopathy with brain calcifications and cysts (LCC; also known as Labrune syndrome) is a rare genetic microangiopathy caused by biallelic mutations in SNORD118."
+      },
+      {
+        "src": "S4",
+        "quote": "Leukoencephalopathy with calcifications and cysts (LCC) is a rare autosomal recessive cerebral angiomatous-like microangiopathy characterized by diffuse and asymmetric white-matter lesions associated with multiple calcifications and cysts."
+      },
+      {
+        "src": "S1",
+        "quote": "Seizure: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Ataxia: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leukoencephalopathy with calcifications and cysts (LCC), also called Labrune syndrome, is a rare inherited condition. It is passed down in an autosomal recessive way. The condition affects the small blood vessels in the brain. Brain scans usually show three main signs: changes in the white matter, calcium deposits in the brain, and fluid-filled sacs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Leukoencephalopathy with brain calcifications and cysts (LCC; also known as Labrune syndrome) is a rare genetic microangiopathy caused by biallelic mutations in SNORD118."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "Leukoencephalopathy with cerebral calcifications and cysts (LCC) is a neurological disorder characterized by the radiological triad of white matter abnormalities, intracranial calcifications and cystic lesions variable in size resulting from a diffuse cerebral microangiopathy."
+        }
+      ]
+    },
+    {
+      "text": "The disease may present with seizures, cerebellar ataxia, or extrapyramidal symptoms, which may progress to cognitive decline, brainstem dysfunction, and quadriplegia. While most patients present in childhood or young adulthood, late adult-onset cases have been reported, with the latest presentation occurring at 70 years of age. The clinical spectrum is highly heterogeneous, and the course of the disease is variable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease may present with seizures, cerebellar ataxia, or extrapyramidal symptoms and may progress to cognitive decline, brainstem dysfunction, and quadriplegia."
+        },
+        {
+          "src": "S3",
+          "quote": "While the majority of patients present in childhood or young adulthood, multiple instances of late, adult-onset LCC have been reported in the literature, with the latest reported presentation occurring at 70 years."
+        },
+        {
+          "src": "S4",
+          "quote": "In LCC, the clinical spectrum is largely heterogeneous and the course of the disease appears highly variable in contrast to other hereditary cerebral small vessel diseases."
+        }
+      ]
+    },
+    {
+      "text": "The underlying pathology is a microangiopathy, where small blood vessels become sclerotic and occluded, leading to ischemia (lack of blood flow) rather than demyelination. The exact mechanism by which SNORD118 mutations lead to this phenotype is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings support that the white matter changes seen in LCC arise as a consequence of ischemia rather than demyelination."
+        },
+        {
+          "src": "S3",
+          "quote": "Presumably, sclerosis and occlusion of small vessels causes ischemia, which then leads to downstream pathologic changes."
+        },
+        {
+          "src": "S3",
+          "quote": "The mechanisms by which loss-of-function mutations in SNORD118 lead to the phenotype of leukoencephalopathy, calcifications and intracranial cysts is unknown."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often challenging due to the rarity of the condition and the broad differential diagnosis. Neuroimaging is key, showing the characteristic triad of findings. Genetic testing for SNORD118 mutations confirms the diagnosis. Brain biopsy may be performed to rule out other conditions like infection, and can show the microangiopathic changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of LCC is challenging given the diversity of ages at presentation and its rareness."
+        },
+        {
+          "src": "S3",
+          "quote": "Neuroimaging shows a characteristic triad of diffuse white matter hyperintense signal on T 2 -weighted imaging, cerebral calcifications, and parenchymal cysts."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequent genetic analysis revealed compound heterozygous n.*9C > T mutation and an n.59 T > C mutation in SNORD118 , confirming the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Biopsy has been commonly performed in suspected cases of LCC, likely owing to the broad differential diagnosis and the frequent need for neurosurgical intervention to treat mass effect."
+        },
+        {
+          "src": "S3",
+          "quote": "A pathologically confirmed diagnosis would also obviate the need for empiric antimicrobial or immunomodulatory agents that may be considered while genetic testing is being performed."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathologic examination revealed white matter with a spectrum of microangiopathic changes"
+        }
+      ]
+    },
+    {
+      "text": "There are currently no approved treatments for LCC. Surgery, such as cyst drainage or shunting, may be required if cysts cause increased intracranial pressure or mass effect. Bevacizumab, an anti-angiogenic drug, has been tried in some patients with mixed results, but its effectiveness remains uncertain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, there are no approved treatments available for LCC."
+        },
+        {
+          "src": "S9",
+          "quote": "Corticosteroids, surgery, and recently bevacizumab, have been tried with unclear results since the natural history of the disease remains elusive."
+        },
+        {
+          "src": "S5",
+          "quote": "Based on our literature review, surgery is the standard treatment of choice for patients with progressive symptoms and growing lesions on imaging studies, with outcomes favoring less-invasive stereotactic approaches with contingencies of reservoir placement when cysts recur."
+        },
+        {
+          "src": "S9",
+          "quote": "Some patients develop signs of increased intracranial pressure due to cyst enlargement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SNORD118."
+        }
+      ],
+      "value": "SNORD118"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Variable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The SNORD118 gene makes a small RNA needed for making ribosomes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "SNORD118 transcribes for a small nucleolar RNA, which is necessary for correct ribosome biogenesis, hence the classification of LCC among ribosomopathies."
+        }
+      ]
+    },
+    {
+      "text": "This leads to damage in the small blood vessels of the brain, a condition called microangiopathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Leukoencephalopathy with brain calcifications and cysts (LCC; also known as Labrune syndrome) is a rare genetic microangiopathy caused by biallelic mutations in SNORD118."
+        }
+      ]
+    },
+    {
+      "text": "The damaged blood vessels become narrowed or blocked, reducing blood flow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Presumably, sclerosis and occlusion of small vessels causes ischemia, which then leads to downstream pathologic changes."
+        }
+      ]
+    },
+    {
+      "text": "The lack of blood flow causes the white matter to be damaged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings support that the white matter changes seen in LCC arise as a consequence of ischemia rather than demyelination."
+        }
+      ]
+    },
+    {
+      "text": "As the cysts grow or the damage spreads, they can press on other parts of the brain, causing symptoms like seizures and movement problems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Typically, progressive focal neurological deficits and seizures are the first clinical manifestation, but the severity of symptoms can vary according to the size and location of the cystic lesions holding compressive effects on the surrounding brain tissue."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Symptoms can begin in childhood, with seizures being a common first sign.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main inaugural symptoms were seizures (36%; mean age at onset: 5.2±9.5 years) and progressive neurological symptoms including ataxia, dystonia and spasticity (26%; 27.8±23.6 years)."
+        },
+        {
+          "src": "S9",
+          "quote": "Based on our comprehensive analysis, seizures emerge as the predominant clinical manifestation in pediatric patients, being reported in nearly half of the cases."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Adolescence and young adulthood: This is a common time for presentation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the majority of patients present in childhood or young adulthood, multiple instances of late, adult-onset LCC have been reported in the literature, with the latest reported presentation occurring at 70 years."
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Common onset"
+    },
+    {
+      "text": "Adulthood: Some people are not diagnosed until later in life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the majority of patients present in childhood or young adulthood, multiple instances of late, adult-onset LCC have been reported in the literature, with the latest reported presentation occurring at 70 years."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the brain, causing changes in the white matter, calcifications, and cysts.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Leukoencephalopathy with cerebral calcifications and cysts (LCC) is a neurological disorder characterized by the radiological triad of white matter abnormalities, intracranial calcifications and cystic lesions variable in size resulting from a diffuse cerebral microangiopathy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on brain imaging and genetic testing. Brain scans show the characteristic triad of white matter changes, calcifications, and cysts. Genetic testing for mutations in the SNORD118 gene confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neuroimaging shows a characteristic triad of diffuse white matter hyperintense signal on T 2 -weighted imaging, cerebral calcifications, and parenchymal cysts."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequent genetic analysis revealed compound heterozygous n.*9C > T mutation and an n.59 T > C mutation in SNORD118 , confirming the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "A brain biopsy may be performed if the diagnosis is uncertain, to rule out other conditions. The biopsy can show the characteristic microangiopathic changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Biopsy has been commonly performed in suspected cases of LCC, likely owing to the broad differential diagnosis and the frequent need for neurosurgical intervention to treat mass effect."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathologic examination revealed white matter with a spectrum of microangiopathic changes"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a similar condition that also causes brain calcifications and cysts, but it also affects the eyes and other organs. It is caused by mutations in a different gene, CTC1.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Similar neuroradiological appearances have been found in the Coats plus syndrome, a systemic disorder caused by a genetic diffuse microangiopathy that affects not only the brain but also the retina and multiple organs, with a more complex clinical picture that address the diagnosis; biallelic mutations in CTC1 gene, encoding the conserved telomere maintenance component 1 (CTC1), are responsible of this systemic disorder."
+        }
+      ],
+      "name": "Coats plus syndrome"
+    },
+    {
+      "text": "Brain scans in LCC can sometimes look like a brain infection or a brain tumour.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Various neoplastic, neuroinflammatory, and infectious etiologies were initially considered in the differential diagnosis, although serology was negative."
+        }
+      ],
+      "name": "Infections and tumors"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery is used to treat cysts that are causing pressure on the brain. This can involve draining the cyst or placing a shunt to drain fluid. It is the standard treatment for people with progressive symptoms and growing cysts.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Based on our literature review, surgery is the standard treatment of choice for patients with progressive symptoms and growing lesions on imaging studies, with outcomes favoring less-invasive stereotactic approaches with contingencies of reservoir placement when cysts recur."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To relieve pressure from growing cysts",
+      "watch": "Cysts can recur after surgery.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "LCC is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "There is one report of a woman with LCC having a successful pregnancy. It is important to have advice before pregnancy and a team of different health professionals to manage care.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This case report details the pregnancy of a primiparous woman with Labrune syndrome and neurofibromatosis type 1 who experienced a seizure in the second trimester of pregnancy, but went on to deliver her baby at term with good outcome for mother and baby."
+        },
+        {
+          "src": "S11",
+          "quote": "The case highlights the importance of pre-pregnancy advice in women with genetic conditions, and a multidisciplinary approach to the care of women with rare and complicated medical conditions during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Is a brain biopsy necessary in our case?",
+        "What other conditions could look like this on a scan?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for treating the cysts?",
+        "What are the risks and benefits of surgery?",
+        "Should we consider any other treatments, like bevacizumab?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often will we need to have brain scans?",
+        "What symptoms should we watch for that mean we need to see you urgently?",
+        "What support services are available for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how changes in the SNORD118 gene cause the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mechanisms by which loss-of-function mutations in SNORD118 lead to the phenotype of leukoencephalopathy, calcifications and intracranial cysts is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The natural history of the disease is not well known, which makes it difficult to know how it will progress in any individual person or how to best interpret the results of treatments.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Corticosteroids, surgery, and recently bevacizumab, have been tried with unclear results since the natural history of the disease remains elusive."
+        }
+      ]
+    }
+  ]
+}

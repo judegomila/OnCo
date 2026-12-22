@@ -1,0 +1,467 @@
+{
+  "orpha": "398097",
+  "slug": "neonatal-antiphospholipid-syndrome",
+  "name": "Neonatal antiphospholipid syndrome",
+  "synonyms": [
+    "Neonatal Hughes syndrome",
+    "Neonatal antiphospholipid antibody syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:398097",
+      "url": "https://www.orpha.net/en/disease/detail/398097",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tzatzadaki-Amantou 2026: Neonatal antiphospholipid syndrome-associated thrombosis: Diagnostic pitfalls and therapeutic frontiers",
+      "url": "https://doi.org/10.1016/j.blre.2026.101433",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Bor 2025: A case of atypical infantile de novo antiphospholipid syndrome presenting with neonatal ischemic stroke without any triggering risk factors as a \"second hit\" and review of the literature",
+      "url": "https://doi.org/10.1007/s12026-025-09605-w",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Gris 2023: Antiphospholipid Antibodies in Pregnancy: Maternal and Neonatal Implications",
+      "url": "https://doi.org/10.1055/s-0042-1756193",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neonatal antiphospholipid syndrome is a rare blood-clotting condition in newborns linked to antiphospholipid antibodies. It can lead to clots, most often in the brain, causing stroke.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Neonatal antiphospholipid syndrome (APS) is an exceptionally rare but clinically significant thrombotic disorder associated with antiphospholipid antibodies (aPL) in the neonatal period."
+      },
+      {
+        "src": "S2",
+        "quote": "Available evidence from case reports and small series indicates that arterial thrombosis predominates, particularly neonatal arterial ischemic stroke, while venous thrombosis is less frequent."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neonatal antiphospholipid syndrome is a rare condition where a newborn develops blood clots due to antiphospholipid antibodies. These antibodies can come from the mother crossing the placenta or be produced by the baby's own immune system. The condition is extremely rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two principal pathogenic mechanisms have been proposed: passive transplacental transfer of maternal antiphospholipid antibodies and de novo neonatal production of aPL."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Most babies born to mothers with these antibodies do not develop clots. About 30% of newborns to antibody-positive mothers have detectable antibodies at birth, but clotting complications are very uncommon. A second problem, such as infection, stress, or a blood vessel catheter, may help trigger a clot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although approximately 30% of neonates born to aPL-positive mothers exhibit detectable antibodies at birth, thrombotic complications remain exceedingly uncommon."
+        },
+        {
+          "src": "S2",
+          "quote": "A \"second-hit\" model involving additional prothrombotic triggers such as infection, perinatal stress, inherited thrombophilia, or vascular catheters likely contributes to thrombogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because there are no specific rules for newborns. Doctors must look at the baby's symptoms, confirm a clot, test the mother's blood, and check the baby's antibody levels over time. They must also rule out other causes of clotting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis remains challenging because no validated neonatal-specific classification criteria exist, and interpretation of laboratory findings is confounded by transient maternal antibody transfer."
+        },
+        {
+          "src": "S2",
+          "quote": "Current diagnostic approaches rely on clinical suspicion, thrombosis confirmation, maternal antibody testing, serial neonatal aPL measurements, and exclusion of other prothrombotic conditions."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is based on guidelines for older children and adults. Low-molecular-weight heparin is the main blood-thinning medicine used. Some babies' antibodies go away on their own, which raises questions about how long treatment is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management strategies are extrapolated from pediatric and adult APS guidelines, with low-molecular-weight heparin representing the mainstay of anticoagulant therapy in affected neonates."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, aPL levels normalized over time without recurrence, raising questions about the need for long-term anticoagulation in select cases, including ours."
+        }
+      ]
+    },
+    {
+      "text": "The brain is the most common place for clots to form, especially in the arteries. Long-term follow-up of the brain and development is important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the low incidence of clinical APS manifestations in infants, the brain is the most affected organ by thrombotic events, with the cerebral artery being the most affected site within the brain, as also highlighted in our current review."
+        },
+        {
+          "src": "S2",
+          "quote": "Establishing age-specific criteria and long-term neurodevelopmental follow-up is critical for improving clinical outcomes and understanding the prognosis of this early-onset autoimmune condition."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Most common clot location",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the low incidence of clinical APS manifestations in infants, the brain is the most affected organ by thrombotic events, with the cerebral artery being the most affected site within the brain, as also highlighted in our current review."
+        }
+      ],
+      "value": "Brain arteries"
+    },
+    {
+      "text": "Antibodies at birth",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although approximately 30% of neonates born to aPL-positive mothers exhibit detectable antibodies at birth, thrombotic complications remain exceedingly uncommon."
+        }
+      ],
+      "value": "About 30%"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Antibodies that cause clots get into the baby's blood, either from the mother or made by the baby.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two principal pathogenic mechanisms have been proposed: passive transplacental transfer of maternal antiphospholipid antibodies and de novo neonatal production of aPL."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies make the blood more likely to clot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neonatal antiphospholipid syndrome (APS) is an exceptionally rare but clinically significant thrombotic disorder associated with antiphospholipid antibodies (aPL) in the neonatal period."
+        }
+      ]
+    },
+    {
+      "text": "Another problem like an infection or a catheter may add to the risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A \"second-hit\" model involving additional prothrombotic triggers such as infection, perinatal stress, inherited thrombophilia, or vascular catheters likely contributes to thrombogenesis."
+        }
+      ]
+    },
+    {
+      "text": "A clot forms, most often in a brain artery, blocking blood flow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the low incidence of clinical APS manifestations in infants, the brain is the most affected organ by thrombotic events, with the cerebral artery being the most affected site within the brain, as also highlighted in our current review."
+        }
+      ]
+    },
+    {
+      "text": "In one baby, reduced movement in the limbs was observed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At 3.5 months of age, the parents observed reduced spontaneous movement in the left limbs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the baby may have antibodies in their blood, but usually no signs of a clot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although approximately 30% of neonates born to aPL-positive mothers exhibit detectable antibodies at birth, thrombotic complications remain exceedingly uncommon."
+        }
+      ],
+      "age": "Birth",
+      "title": "Antibodies present"
+    },
+    {
+      "text": "In one baby, reduced movement in the limbs was observed at 3.5 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At 3.5 months of age, the parents observed reduced spontaneous movement in the left limbs."
+        }
+      ],
+      "age": "First few months",
+      "title": "Clot and stroke"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the most common place for clots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the low incidence of clinical APS manifestations in infants, the brain is the most affected organ by thrombotic events, with the cerebral artery being the most affected site within the brain, as also highlighted in our current review."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Clots can also form in the brain veins, and in one case a clot was found in the right atrium of the heart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Another presented with a right atrial thrombus, while one developed sinus venous thrombosis."
+        }
+      ],
+      "part": "Veins",
+      "name": "Veins"
+    },
+    {
+      "text": "In rare cases, clots can affect the intestines or kidneys, which can be very serious.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One patient presented with small bowel infarction, renal vein thrombosis, and stroke associated with catastrophic APS."
+        }
+      ],
+      "part": "Intestines and kidneys",
+      "name": "Intestines and kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There are no specific rules for diagnosing this in newborns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis remains challenging because no validated neonatal-specific classification criteria exist, and interpretation of laboratory findings is confounded by transient maternal antibody transfer."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests check for the antibodies in the baby and the mother. The baby's levels are checked over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current diagnostic approaches rely on clinical suspicion, thrombosis confirmation, maternal antibody testing, serial neonatal aPL measurements, and exclusion of other prothrombotic conditions."
+        }
+      ]
+    },
+    {
+      "text": "It can be missed if the mother does not have the antibodies, because doctors may not think to test the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This delay is attributed to low clinician awareness or due to the absence of maternal or family history in de novo cases, whereas in maternally transmitted APS, nearly 40% of mothers had a diagnosis of APS before delivery, and others had a history of multiple miscarriages."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Testing for other clotting disorders helps tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current diagnostic approaches rely on clinical suspicion, thrombosis confirmation, maternal antibody testing, serial neonatal aPL measurements, and exclusion of other prothrombotic conditions."
+        }
+      ],
+      "name": "Other causes of stroke"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a blood-thinning medicine used to treat or prevent clots. It is the main treatment used for this condition in newborns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management strategies are extrapolated from pediatric and adult APS guidelines, with low-molecular-weight heparin representing the mainstay of anticoagulant therapy in affected neonates."
+        }
+      ],
+      "name": "Low-molecular-weight heparin",
+      "use": "To treat or prevent blood clots",
+      "watch": "It is a blood thinner, so there is a risk of bleeding.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a blood-thinning medicine that can be used in some cases. It was used in one baby until their antibodies went away.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient received antiplatelet therapy with acetylsalicylic acid (ASA) at a dosage of 3 mg/kg, which was maintained until the normalization of high aPL levels, within 2.5 years."
+        }
+      ],
+      "name": "Acetylsalicylic acid",
+      "use": "To treat or prevent blood clots",
+      "watch": "It is a blood thinner, so there is a risk of bleeding.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a blood-thinning medicine that can be used in some cases. It was used in one baby before switching to another medicine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "one patient was initially given unfractionated heparin, which was later switched to LMWH"
+        }
+      ],
+      "name": "Unfractionated heparin",
+      "use": "To treat or prevent blood clots",
+      "watch": "It is a blood thinner, so there is a risk of bleeding.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not passed down from parents to children in the usual way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "If a mother has the antibodies, her baby may have them too, but this does not mean the baby will get a clot. Most babies do not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although approximately 30% of neonates born to aPL-positive mothers exhibit detectable antibodies at birth, thrombotic complications remain exceedingly uncommon."
+        }
+      ],
+      "q": "What if the mother has the antibodies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-term follow-up of development is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Establishing age-specific criteria and long-term neurodevelopmental follow-up is critical for improving clinical outcomes and understanding the prognosis of this early-onset autoimmune condition."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Some babies may not need long-term treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings suggest that some patients meeting APS criteria may experience transient disease without recurrence, potentially eliminating the need for long-term anticoagulant therapy unless other risk factors are present."
+        }
+      ],
+      "title": "Treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a 'second hit' always needed?",
+      "a": {
+        "text": "A second problem, like an infection, may help cause a clot.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "A \"second-hit\" model involving additional prothrombotic triggers such as infection, perinatal stress, inherited thrombophilia, or vascular catheters likely contributes to thrombogenesis."
+          }
+        ]
+      },
+      "b": {
+        "text": "One case report found a baby with a clot and no other risk factors.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "our case exhibited no prenatal, maternal, or thrombophilic risk factors."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What caused the clot in our baby?",
+        "How will you check if the antibodies are going away?",
+        "What are the signs of a new clot we should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will the treatment last?",
+        "What are the side effects of the blood-thinning medicine?",
+        "How will you monitor for bleeding?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What kind of follow-up will our baby need?",
+        "Who will check our baby's development?",
+        "What should we do if we are worried about a new problem?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known how the baby's own body makes these antibodies in some cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research is required to elucidate the mechanisms underlying de novo aPL synthesis and its clinical implications."
+        }
+      ]
+    },
+    {
+      "text": "Checking antibody levels over time can guide treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings suggest a potential transient form of infantile APS and highlight the importance of sequential aPL testing to guide treatment."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the subtle brain changes seen in some children will affect their development.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Central nervous system imaging using high-resolution techniques has shown subtle impairments in the white matter, associated with the most pathogenic aPL Abs and the clinical significance of this is under investigation."
+        }
+      ]
+    }
+  ]
+}

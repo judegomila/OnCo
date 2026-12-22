@@ -1,0 +1,565 @@
+{
+  "orpha": "526",
+  "slug": "liddle-syndrome",
+  "name": "Liddle syndrome",
+  "synonyms": [
+    "Pseudoaldosteronism"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:526",
+      "url": "https://www.orpha.net/en/disease/detail/526",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Awadalla 2017: Management of Liddle Syndrome in Pregnancy: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1155/2017/6279460",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tetti 2018: Liddle Syndrome: Review of the Literature and Description of a New Case",
+      "url": "https://doi.org/10.3390/ijms19030812",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Yang 2018: Genetic screening of SCNN1B and SCNN1G genes in early-onset hypertensive patients helps to identify Liddle syndrome",
+      "url": "https://doi.org/10.1080/10641963.2017.1334799",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Fan 2020: Pediatric Liddle Syndrome Caused by a Novel SCNN1G Variant in a Chinese Family and Characterized by Early-Onset Hypertension",
+      "url": "https://doi.org/10.1093/ajh/hpaa037",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tokunaga 2025: A parent and child with Liddle syndrome diagnosed correctly with the child as the proband: a case report with review of literature",
+      "url": "https://doi.org/10.1507/endocrj.ej24-0180",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Li 2026: Novel frameshift variant in the β subunit of epithelial sodium channels uncovers Liddle syndrome in a young patient with metabolic syndrome: a case report with review of literature",
+      "url": "https://doi.org/10.1507/endocrj.ej25-0509",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Liddle syndrome is an inherited condition that causes high blood pressure and low potassium. It is caused by a change in a gene that controls how the kidneys handle salt.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Liddle syndrome is an autosomal dominant genetic condition that causes hypertension and hypokalemia due to a gain-of-function mutation in the SCNN1B or SCNN1G genes which code for the epithelial sodium channel in the kidney."
+      },
+      {
+        "src": "S3",
+        "quote": "Liddle syndrome is an inherited form of low-renin hypertension, transmitted with an autosomal dominant pattern."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Liddle syndrome is an inherited form of high blood pressure. It is caused by a change in one of three genes (SCNN1A, SCNN1B, or SCNN1G) that make parts of a salt channel in the kidney. This channel becomes too active, causing the body to keep too much salt and water, which raises blood pressure. At the same time, the body loses too much potassium, which can lead to low levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Liddle syndrome is an inherited form of low-renin hypertension, transmitted with an autosomal dominant pattern."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecular basis of Liddle syndrome resides in germline mutations of the SCNN1A , SCNN1B and SCNN1G genes, encoding the α, β, and γ-subunits of the epithelial Na⁺ channel (ENaC), respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "The majority of the substitutions cause an increased expression of the channel at the distal nephron apical membrane, with subsequent enhanced renal sodium reabsorption."
+        },
+        {
+          "src": "S2",
+          "quote": "This leads to increased sodium and water reabsorption causing hypertension."
+        },
+        {
+          "src": "S2",
+          "quote": "This mutation results in pathological reabsorption of sodium and water from the tubule and excretion of potassium into the urine which results in hypertension, hypokalemia, metabolic alkalosis, and suppression of renin and aldosterone."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal dominant pattern, meaning a child has a 50% chance of inheriting it if one parent has the gene change. Symptoms can vary widely, even within the same family. Some people may have very high blood pressure, while others have milder symptoms or even normal blood pressure. The most common signs are high blood pressure that starts at a young age, low potassium, and low levels of two hormones called renin and aldosterone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic screening has to be performed also in first-degree relatives of a mutation carrier given the autosomal dominant inheritance (50% risk of transmission) and the variable phenotype reported in some families."
+        },
+        {
+          "src": "S3",
+          "quote": "The typical clinical feature is resistant, early onset salt-sensitive arterial hypertension, often associated with a family history for early onset hypertension and sudden death."
+        },
+        {
+          "src": "S3",
+          "quote": "Biochemically, the characteristic findings are hypokalemia, metabolic alkalosis, suppressed PRA (plasma renin activity) and low serum aldosterone levels."
+        },
+        {
+          "src": "S3",
+          "quote": "However, extremely severe phenotypes and mild forms can coexist, with some patients carrying a causative mutation who are normotensive or in whom a clinical diagnosis of LS was made in old age."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed with a genetic test that looks for changes in the SCNN1A, SCNN1B, or SCNN1G genes. Doctors may suspect the condition based on high blood pressure starting at a young age, low potassium, and a family history of high blood pressure. It is important to rule out other causes of high blood pressure first. Because symptoms can be mild or atypical, the condition is sometimes missed or mistaken for other types of high blood pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of Liddle syndrome is based on SCNN1A , SCNN1B and SCNN1G gene sequencing."
+        },
+        {
+          "src": "S3",
+          "quote": "The genetic test is appropriate in the presence of early onset hypertension, hypokalemia, low renin and low aldosterone, with or without a positive family history."
+        },
+        {
+          "src": "S6",
+          "quote": "Genetic screening for Liddle syndrome should be considered in hypertensive subjects with early penetrance, maybe no more than 30 years, after exclusion of common secondary causes of hypertension."
+        },
+        {
+          "src": "S11",
+          "quote": "The clinical phenotypes of LS are variable and nonspecific, making it prone to both misdiagnosis and missed diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on blocking the overactive salt channel. The main medicines used are amiloride and triamterene, which are a type of diuretic that helps the body keep potassium. These medicines are usually very effective at lowering blood pressure and correcting low potassium. A low-salt diet can also help. In pregnancy, amiloride is the preferred medicine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The specific treatment of LS is represented by K + -sparing diuretics amiloride and triamterene, that are ENaC blockers."
+        },
+        {
+          "src": "S3",
+          "quote": "EnaC blockers are effective in normalizing both blood pressure and the typical biochemical alterations (hypokalemia, suppressed PRA and low aldosterone level)."
+        },
+        {
+          "src": "S3",
+          "quote": "According to the pathophysiology, the efficacy of the ENaC blockers is enhanced by dietary low salt intake (2 g NaCl/day)"
+        },
+        {
+          "src": "S2",
+          "quote": "Amiloride is preferred in pregnancy over triamterene for treatment of Liddle syndrome due to its safety profile in pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "If left untreated, the high blood pressure can damage the heart, kidneys, and blood vessels. This can lead to serious problems like an enlarged heart, kidney disease, and damage to the blood vessels in the eyes. Early diagnosis and treatment are key to preventing these long-term complications. Family members of a person with Liddle syndrome should be offered a blood pressure check and a check for low potassium, as they may also be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "as a consequence of hypertension, including headache, dizziness, retinopathy, chronic kidney disease, left ventricular hypertrophy and sudden death (supposed to be caused by malignant arrhythmias elicited by severe hypokalemia)."
+        },
+        {
+          "src": "S7",
+          "quote": "Early identification and specific management of LS in children and adolescents are important to prevent the development of hypertensive end-organ disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Finally, encourage first-degree relatives to be evaluated for elevated blood pressure and hypokalemia, including the newborn infant."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCNN1A, SCNN1B, SCNN1G."
+        }
+      ],
+      "value": "SCNN1A, SCNN1B, SCNN1G"
+    },
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy to adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes (SCNN1A, SCNN1B, or SCNN1G) is passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCNN1A, SCNN1B, SCNN1G."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "This change stops the kidney’s salt channel, called ENaC, from being removed. It stays open too long. This means the kidney takes in more salt.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The loss of the proline-rich sequence prevents the internalization and degradation of the channel via the ubiquitination-proteasomal pathway and allows the accumulation of ENaC in the distal nephron apical membrane leading to an increase in sodium reabsorption."
+        }
+      ]
+    },
+    {
+      "text": "The kidney keeps too much salt and water, which raises blood pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This leads to increased sodium and water reabsorption causing hypertension."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, the kidney loses too much potassium into the urine, leading to low potassium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This mutation results in pathological reabsorption of sodium and water from the tubule and excretion of potassium into the urine which results in hypertension, hypokalemia, metabolic alkalosis, and suppression of renin and aldosterone."
+        }
+      ]
+    },
+    {
+      "text": "The high blood pressure and low potassium can cause symptoms like muscle weakness, and over time, damage to the heart and kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other signs and symptoms frequently reported arise as a consequence of hypokalemia and include muscular weakness, polyuria (as low K + concentrations in the tubular fluid prevent the Na + /2Cl − /K + pump of the thick ascending limb of the loop of Henle and the Na + /K + pump of the collecting duct from working properly and downregulate aquaporin-2 channels), polydipsia (secondary to polyuria), and as a consequence of hypertension, including headache, dizziness, retinopathy, chronic kidney disease, left ventricular hypertrophy and sudden death (supposed to be caused by malignant arrhythmias elicited by severe hypokalemia)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: High blood pressure can start very early, sometimes in infancy or childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Adolescence: This is a common time for the condition to be noticed, as high blood pressure starting at a young age is a common feature.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "a systematic review of 54 reported index cases revealed the early-onset hypertension, aged no more than 30 years, as a common feature."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Teen years"
+    },
+    {
+      "text": "Adulthood: If not diagnosed earlier, the condition can be found in adulthood. The severity of symptoms can vary, and some people may have milder forms that are only found later in life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, extremely severe phenotypes and mild forms can coexist, with some patients carrying a causative mutation who are normotensive or in whom a clinical diagnosis of LS was made in old age."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is in the kidneys, where the salt channel is too active. This leads to high blood pressure. Over time, the high blood pressure can damage the kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypertension results from increased Na + reabsorption at the distal nephron level, leading to volume expansion, which is also responsible for the observed biochemical phenotype of low renin and low serum aldosterone."
+        },
+        {
+          "src": "S3",
+          "quote": "as a consequence of hypertension, including headache, dizziness, retinopathy, chronic kidney disease, left ventricular hypertrophy and sudden death (supposed to be caused by malignant arrhythmias elicited by severe hypokalemia)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney problems"
+    },
+    {
+      "text": "The high blood pressure puts extra strain on the heart and blood vessels. This can lead to an enlarged heart and damage to the small blood vessels in the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "as a consequence of hypertension, including headache, dizziness, retinopathy, chronic kidney disease, left ventricular hypertrophy and sudden death (supposed to be caused by malignant arrhythmias elicited by severe hypokalemia)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessel damage"
+    },
+    {
+      "text": "Low potassium levels can cause muscle weakness. In severe cases, it can affect the heart's rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other signs and symptoms frequently reported arise as a consequence of hypokalemia and include muscular weakness, polyuria (as low K + concentrations in the tubular fluid prevent the Na + /2Cl − /K + pump of the thick ascending limb of the loop of Henle and the Na + /K + pump of the collecting duct from working properly and downregulate aquaporin-2 channels), polydipsia (secondary to polyuria), and as a consequence of hypertension, including headache, dizziness, retinopathy, chronic kidney disease, left ventricular hypertrophy and sudden death (supposed to be caused by malignant arrhythmias elicited by severe hypokalemia)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    }
+  ],
+  "checks": [
+    {
+      "text": "In pregnancy, weekly checks are recommended when starting amiloride to monitor blood pressure and potassium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Weekly prenatal care appointments should be scheduled during initiation of amiloride to monitor blood pressure and potassium and to titrate the dose along with evaluation of preeclampsia and fetal growth restriction."
+        }
+      ],
+      "organ": "Blood pressure and potassium",
+      "test": "Blood pressure and blood test for potassium",
+      "who": "People with Liddle syndrome, especially during pregnancy",
+      "start": "When starting amiloride in pregnancy",
+      "repeat": "Weekly during initiation of amiloride in pregnancy"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed with a genetic test that looks for changes in the SCNN1A, SCNN1B, or SCNN1G genes. Doctors may suspect the condition based on symptoms like high blood pressure starting at a young age, low potassium, and low levels of renin and aldosterone. A family history of high blood pressure is also a clue. It is important to rule out other causes of high blood pressure first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of Liddle syndrome is based on SCNN1A , SCNN1B and SCNN1G gene sequencing."
+        },
+        {
+          "src": "S3",
+          "quote": "The genetic test is appropriate in the presence of early onset hypertension, hypokalemia, low renin and low aldosterone, with or without a positive family history."
+        },
+        {
+          "src": "S6",
+          "quote": "Genetic screening for Liddle syndrome should be considered in hypertensive subjects with early penetrance, maybe no more than 30 years, after exclusion of common secondary causes of hypertension."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition that causes high blood pressure and low potassium. The key difference is that in Liddle syndrome, the levels of the hormone aldosterone are low. A person with Liddle syndrome will not respond to a medicine called spironolactone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first family affected by a new clinical syndrome that mimicked primary aldosteronism was reported by Liddle et al. in 1963 (pseudoaldosteronism, subsequently named Liddle syndrome, OMIM #177200)."
+        },
+        {
+          "src": "S3",
+          "quote": "Neither hypertension nor hypokalemia improve under treatment with spironolactone (since activation of the mineralocorticoid receptor is not implicated in Na + reabsorption) and this might represent an additional clinical criterion to suspect Liddle syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Biochemically, the characteristic findings are hypokalemia, metabolic alkalosis, suppressed PRA (plasma renin activity) and low serum aldosterone levels."
+        }
+      ],
+      "name": "Primary aldosteronism"
+    },
+    {
+      "text": "Liddle syndrome can be mistaken for this type of high blood pressure. Clues that point to Liddle syndrome include high blood pressure starting at a young age, low potassium, and a strong family history.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Liddle syndrome is a rare monogenic form of hypertension that can be misdiagnosed as essential hypertension or, in the context of obesity, be mistaken for metabolic syndrome."
+        },
+        {
+          "src": "S11",
+          "quote": "The clinical phenotypes of LS are variable and nonspecific, making it prone to both misdiagnosis and missed diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "The genetic test is appropriate in the presence of early onset hypertension, hypokalemia, low renin and low aldosterone, with or without a positive family history."
+        }
+      ],
+      "name": "Essential hypertension"
+    },
+    {
+      "text": "In young people who are overweight, Liddle syndrome can be mistaken for metabolic syndrome.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Liddle syndrome is a rare monogenic form of hypertension that can be misdiagnosed as essential hypertension or, in the context of obesity, be mistaken for metabolic syndrome."
+        }
+      ],
+      "name": "Metabolic syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Amiloride is a medicine that blocks the overactive salt channel in the kidney. It is the preferred medicine to use during pregnancy. It is effective at lowering blood pressure and correcting low potassium.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The specific treatment of LS is represented by K + -sparing diuretics amiloride and triamterene, that are ENaC blockers."
+        },
+        {
+          "src": "S2",
+          "quote": "Amiloride is preferred in pregnancy over triamterene for treatment of Liddle syndrome due to its safety profile in pregnancy."
+        },
+        {
+          "src": "S3",
+          "quote": "EnaC blockers are effective in normalizing both blood pressure and the typical biochemical alterations (hypokalemia, suppressed PRA and low aldosterone level)."
+        }
+      ],
+      "name": "Amiloride",
+      "use": "To lower blood pressure and correct low potassium",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Triamterene is another medicine that works in the same way as amiloride. It can be used to treat Liddle syndrome, but it is generally avoided during pregnancy because it can interfere with folic acid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The specific treatment of LS is represented by K + -sparing diuretics amiloride and triamterene, that are ENaC blockers."
+        },
+        {
+          "src": "S2",
+          "quote": "triamterene (generally avoided in pregnancy due to interference with folic acid metabolism, pregnancy category C)."
+        }
+      ],
+      "name": "Triamterene",
+      "use": "To lower blood pressure and correct low potassium",
+      "watch": "It is generally avoided in pregnancy.",
+      "standing": "In use"
+    },
+    {
+      "text": "A low-salt diet can help make the medicines work better. This is because the medicines and salt compete for the same channel in the kidney. Reducing salt intake helps the medicines block the channel more effectively.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to the pathophysiology, the efficacy of the ENaC blockers is enhanced by dietary low salt intake (2 g NaCl/day); indeed, the competition between these molecules and sodium at the level of the ENaC ionic pore is well known."
+        }
+      ],
+      "name": "Low-salt diet",
+      "use": "To help the medicines work better",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In some cases, if blood pressure is not fully controlled with amiloride or triamterene, other blood pressure medicines may be added. This is more common during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pregnant patients with Liddle syndrome may require additional agents to achieve their blood pressure target which could be done by adding a second agent to the first-line medications, the ENaC blockers."
+        },
+        {
+          "src": "S2",
+          "quote": "Warnock has suggested that, in patients with Liddle syndrome who correct their potassium with ENaC-blocking medication but remain hypertensive, the addition of beta blockers or vasodilators may be beneficial."
+        }
+      ],
+      "name": "Other blood pressure medicines",
+      "use": "To help control blood pressure if the first-line medicine is not enough",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Women with Liddle syndrome can have babies, but they need careful monitoring. The condition can be a risk for both the mother and the baby. Amiloride is the preferred medicine to use during pregnancy. After delivery, the blood pressure medicine plan should be reviewed, as the body's needs can change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Amiloride is preferred in pregnancy over triamterene for treatment of Liddle syndrome due to its safety profile in pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the potential for the number of ENaC channels to change after delivery, the blood pressure medication regimen should be reevaluated after a patient with Liddle syndrome delivers."
+        },
+        {
+          "src": "S2",
+          "quote": "Although only a few cases of Liddle syndrome in pregnancy have been reported, there is an association with both fetal growth restriction and preeclampsia."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "With the right treatment, people with Liddle syndrome can have their blood pressure and potassium levels normalized. It is important to have check-ups for potassium while on treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "EnaC blockers are effective in normalizing both blood pressure and the typical biochemical alterations (hypokalemia, suppressed PRA and low aldosterone level)."
+        },
+        {
+          "src": "S3",
+          "quote": "Monitoring serum electrolytes during therapy is worthwhile, although the incidence of hyperkalemia is rare if renal function is normal and potassium intake is not excessive."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene change that has been found?",
+        "What are the chances of my other children or family members having this condition?",
+        "What are the main goals of the treatment plan?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the side effects of the medicine I am being given?",
+        "How often will I need to have my blood pressure and potassium checked?",
+        "Is there a special diet I should follow?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What should I watch out for in terms of long-term health?",
+        "How will this condition affect my ability to have a baby?",
+        "Who should I contact if I have symptoms like muscle weakness or an irregular heartbeat?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people who have Liddle syndrome is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "The prevalence of Liddle syndrome across the general hypertensive population is unknown."
+        }
+      ]
+    }
+  ]
+}

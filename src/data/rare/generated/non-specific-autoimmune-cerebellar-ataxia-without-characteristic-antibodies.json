@@ -1,0 +1,466 @@
+{
+  "orpha": "624268",
+  "slug": "non-specific-autoimmune-cerebellar-ataxia-without-characteristic-antibodies",
+  "name": "Non-specific autoimmune cerebellar ataxia without characteristic antibodies",
+  "synonyms": [
+    "Non-specific autoimmune CA without characteristic antibodies",
+    "PACA",
+    "Primary Autoimmune Cerebellar Ataxia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:624268",
+      "url": "https://www.orpha.net/en/disease/detail/624268",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hadjivassiliou 2020: Diagnostic Criteria for Primary Autoimmune Cerebellar Ataxia-Guidelines from an International Task Force on Immune-Mediated Cerebellar Ataxias",
+      "url": "https://doi.org/10.1007/s12311-020-01132-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Schwarzwald 2023: Anti-neurochondrin antibody as a biomarker in primary autoimmune cerebellar ataxia-a case report and review of the literature",
+      "url": "https://doi.org/10.1111/ene.15648",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Liu 2024: Prognostic and relapsing factors of primary autoimmune cerebellar ataxia: a prospective cohort study",
+      "url": "https://doi.org/10.1007/s00415-023-12128-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a condition where the immune system is suspected to be involved in causing damage to the cerebellum. It is not inherited and can start at any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The term primary autoimmune cerebellar ataxia (PACA) was introduced to describe a group of patients with suspected IMCA in which neither a trigger nor any pathogenic neuronal antibodies have been discovered as yet."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary autoimmune cerebellar ataxia (PACA) is a diagnosis of exclusion used when a person has progressive ataxia and no other cause can be found. An international task force created specific criteria to help doctors identify this condition, which may be treatable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The aim is to enable clinicians to consider PACA when encountering a patient with progressive ataxia and no other diagnosis given that such consideration might have important therapeutic implications."
+        },
+        {
+          "src": "S2",
+          "quote": "The task force proposes that the term primary autoimmune cerebellar ataxia (PACA) should encompass all ataxias that fulfil the criteria outlined in Fig."
+        }
+      ]
+    },
+    {
+      "text": "To be diagnosed with PACA, a person must have a predominantly subacute or acute pure cerebellar syndrome. This usually means unsteady walking that may be accompanied by limb incoordination, slurred speech, or eye movement problems. The condition typically develops over days to months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Predominantly subacute or acute pure cerebellar syndrome (gait ataxia that may be associated with variable degrees of limb incoordination, dysarthria, nystagmus, diplopia)"
+        },
+        {
+          "src": "S2",
+          "quote": "Most IMCAs are of acute (days) or subacute (weeks or months) onset."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a brain scan (MRI) that is normal or shows atrophy of the cerebellar vermis. Doctors must also find at least two of the following: abnormal white cell counts in the spinal fluid, specific protein bands in the spinal fluid, a history of other autoimmune diseases, or certain antibodies in the blood. Other causes of ataxia must be ruled out by a specialist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MRI at presentation usually normal or may show primarily cerebellar vermian atrophy with (if available) reduced MR spectroscopy (NAA/Cr ratio) of the vermis"
+        },
+        {
+          "src": "S2",
+          "quote": "At least 2 of the following: CSF pleocytosis and/or positive CSF-restricted IgG oligoclonal bands History of other autoimmune disorders or family history of autoimmune disorders in first-degree relatives Presence of antibodies that support autoimmunity but not yet shown to be either directly involved in ataxia pathogenesis (Table ) or to be markers of ataxia with a known trigger"
+        },
+        {
+          "src": "S2",
+          "quote": "Exclusion of alternative causes made by an experienced neurologist or ataxia specialist (including other causes of immune ataxia such as PCD, GA, PIC and ones that are associated with well-characterized pathogenic antibodies)"
+        }
+      ]
+    },
+    {
+      "text": "A study of 68 people found that 84.6% of the 65 who received first-line immunotherapy responded. The study also found that younger age at onset, peripheral nerve problems, and high protein levels in the spinal fluid were factors associated with relapse. Responsiveness to treatment and the absence of nerve problems were linked to a better long-term outcome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 68 patients were included and 35.3% were male."
+        },
+        {
+          "src": "S4",
+          "quote": "Of the 65 patients who received first-line immunotherapy, 55 (84.6%) were responsive and 10 (15.4%) were not."
+        },
+        {
+          "src": "S4",
+          "quote": "Onset age ≤ 43 years (HR 5.245; 95% CI 1.499-18.35; p = 0.009), presence of peripheral neuropathy/radiculopathy (HR 4.280; 95% CI 1.622-11.298; p = 0.003) and elevated cerebrospinal fluid (CSF) protein concentration (HR 3.443; 95% CI 1.083-10.951; p = 0.036) were statistically significant relapsing factors."
+        },
+        {
+          "src": "S4",
+          "quote": "Responsiveness to first-line immunotherapy emerged as an independent factor for favorable prognosis (HR 16.762; 95% CI 2.877-97.655; p = 0.002), as did the absence of peripheral neuropathy/radiculopathy (HR 14.286; 95% CI 2.41-83.333; p = 0.003)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not inherited. However, it is not uncommon for a person with PACA or their close relatives to have other autoimmune conditions, such as thyroid disease or type 1 diabetes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "It is not uncommon, however, for either the patient with immune ataxia or their first-degree relative being affected by another autoimmune disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Common examples of such autoimmune diseases include thyroid autoimmunity, Sjogren’s syndrome, pernicious anaemia, type 1 diabetes mellitus (DM) and vitiligo."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Response to treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of the 65 patients who received first-line immunotherapy, 55 (84.6%) were responsive and 10 (15.4%) were not."
+        }
+      ],
+      "value": "84.6%"
+    },
+    {
+      "text": "Relapse rate",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Relapses occurred in 19 (27.9%) patients."
+        }
+      ],
+      "value": "27.9%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system is suspected to be involved in causing damage to the cerebellum, the part of the brain that controls balance and coordination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The term primary autoimmune cerebellar ataxia (PACA) was introduced to describe a group of patients with suspected IMCA in which neither a trigger nor any pathogenic neuronal antibodies have been discovered as yet."
+        }
+      ]
+    },
+    {
+      "text": "Imaging can show shrinkage of the cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "follow-up imaging in October 2021 and July 2022 revealed marked cerebellar atrophy (29% volume loss)."
+        }
+      ]
+    },
+    {
+      "text": "As the cerebellum is affected, the person begins to have trouble with balance and coordination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical correlate is that of gait ataxia either in isolation or more prominent than limb ataxia."
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, the condition usually gets worse over time, though the speed of progression can vary.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progression as a rule is faster in immune than in genetic ataxias, and immune ataxias follow a progressive course when untreated."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to old age. In a study, the median age at onset was 42.9 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S4",
+          "quote": "The median onset age was 42.9 years (IQR 22.1-54.0)."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cerebellum, which controls balance and coordination, is the main part of the body affected. This leads to unsteady walking and sometimes trouble with limb movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical correlate is that of gait ataxia either in isolation or more prominent than limb ataxia."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Balance and coordination"
+    },
+    {
+      "text": "The eyes may be affected, causing double vision or involuntary eye movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Predominantly subacute or acute pure cerebellar syndrome (gait ataxia that may be associated with variable degrees of limb incoordination, dysarthria, nystagmus, diplopia)"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye movements"
+    },
+    {
+      "text": "Speech can become slurred.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Predominantly subacute or acute pure cerebellar syndrome (gait ataxia that may be associated with variable degrees of limb incoordination, dysarthria, nystagmus, diplopia)"
+        }
+      ],
+      "part": "Speech",
+      "name": "Speech"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of symptoms, brain scans, and spinal fluid tests. Doctors must rule out other causes of ataxia, such as other immune diseases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The proposed diagnostic criteria for PACA are based on clinical (mode of onset, pattern of cerebellar involvement, presence of other autoimmune diseases), imaging findings (MRI and if available MR spectroscopy showing preferential, but not exclusive involvement of vermis) and laboratory investigations (CSF pleocytosis and/or CSF-restricted IgG oligoclonal bands) parameters."
+        },
+        {
+          "src": "S2",
+          "quote": "Exclusion of alternative causes made by an experienced neurologist or ataxia specialist (including other causes of immune ataxia such as PCD, GA, PIC and ones that are associated with well-characterized pathogenic antibodies)"
+        }
+      ]
+    },
+    {
+      "text": "A brain scan (MRI) at presentation is usually normal or may show shrinkage of the cerebellum, particularly the middle part called the vermis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MRI at presentation usually normal or may show primarily cerebellar vermian atrophy with (if available) reduced MR spectroscopy (NAA/Cr ratio) of the vermis"
+        }
+      ]
+    },
+    {
+      "text": "Spinal fluid tests may show an increased number of white blood cells or specific protein bands that suggest an immune process.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cerebrospinal fluid examination can sometimes provide some pointers to an immune pathogenesis with the presence of pleocytosis (anything above normal range for white cells) and/or CSF-restricted IgG oligoclonal bands."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests for certain antibodies can support the diagnosis, but these antibodies are not always the direct cause of the ataxia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The presence of antibodies that suggest autoimmune tendency can be helpful in the diagnosis of IMCA. Such antibodies are not always pathogenic, may not necessarily be anti-neuronal but can simply signify tendency to autoimmunity even in the absence of a concurrent autoimmune disease (e.g. presence of thyroid peroxidase, intrinsic factor antibodies, anti-Ro)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Genetic ataxias can look similar but usually progress much more slowly over many years and often have a family history.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic ataxias tend to progress slowly (usually over many years) with often a poorly defined temporal onset uncommon."
+        },
+        {
+          "src": "S2",
+          "quote": "It is extremely rare for an IMCA to be associated with a family history of ataxia. Therefore, the presence of a family history of ataxia suggests a genetic rather than an immune ataxia."
+        }
+      ],
+      "name": "Genetic ataxias"
+    },
+    {
+      "text": "Multiple system atrophy (MSA-C) can get worse quickly. But it usually has other signs that help tell it apart from PACA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The only non-immune-mediated ataxia where progression can be fast is cerebellar variant of multiple system atrophy (MSA-C). However a number of additional features should allow the distinction of MSA-C from PACA."
+        }
+      ],
+      "name": "Multiple system atrophy (MSA-C)"
+    },
+    {
+      "text": "Other immune-mediated ataxias, such as those caused by gluten or linked to cancer, must be ruled out before a diagnosis of PACA is made.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exclusion of alternative causes made by an experienced neurologist or ataxia specialist (including other causes of immune ataxia such as PCD, GA, PIC and ones that are associated with well-characterized pathogenic antibodies)"
+        }
+      ],
+      "name": "Other immune-mediated ataxias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "First-line immunotherapy is used to treat the condition. In a study of 65 people, 84.6% responded to this treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of the 65 patients who received first-line immunotherapy, 55 (84.6%) were responsive and 10 (15.4%) were not."
+        }
+      ],
+      "name": "First-line immunotherapy",
+      "use": "To treat the immune attack on the cerebellum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids and cyclophosphamide are examples of immunotherapies that have been used. In one case report, a person's condition stabilized after starting these treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "diagnosis of PACA was given and immunotherapy (steroids and cyclophosphamide) was started in January 2022. In March 2022 a stabilization of disease was observed."
+        }
+      ],
+      "name": "Steroids and cyclophosphamide",
+      "use": "To treat the immune attack on the cerebellum",
+      "watch": "This is based on a single case report.",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate is another immunosuppressant that has been used. In one case, brain scans showed improvement after a year of treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fig. 1 MR spectroscopy of the cerebellar vermis of a patient with PACA before and a year after treatment with mycophenolate. Note the improvement of the NAA/Cr area ratio from 0.92 pre-treatment to 1.12 after treatment. This was associated with clinical improvement"
+        }
+      ],
+      "name": "Mycophenolate",
+      "use": "To treat the immune attack on the cerebellum",
+      "watch": "This is based on a single case report.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not passed from parent to child. Still, it is not rare for a person with PACA, or a close family member, to also have another autoimmune disease. Examples include thyroid disease or type 1 diabetes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "It is not uncommon, however, for either the patient with immune ataxia or their first-degree relative being affected by another autoimmune disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Common examples of such autoimmune diseases include thyroid autoimmunity, Sjogren’s syndrome, pernicious anaemia, type 1 diabetes mellitus (DM) and vitiligo."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "It is important to work with an experienced neurologist or ataxia specialist to rule out other causes of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exclusion of alternative causes made by an experienced neurologist or ataxia specialist (including other causes of immune ataxia such as PCD, GA, PIC and ones that are associated with well-characterized pathogenic antibodies)"
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out other causes of ataxia?",
+        "How will we know if the treatment is working?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the immunotherapy I am taking?",
+        "How often will I need to have my spinal fluid or blood tested?",
+        "What should I do if I notice my symptoms changing?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the chances of the condition coming back?",
+        "How will this condition affect my ability to work or drive?",
+        "Are there any support groups or resources for people with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not yet known. Doctors do not yet know which specific antibodies or triggers are directly responsible for the ataxia in most people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The term primary autoimmune cerebellar ataxia (PACA) was introduced to describe a group of patients with suspected IMCA in which neither a trigger nor any pathogenic neuronal antibodies have been discovered as yet."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how common the condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

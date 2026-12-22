@@ -1,0 +1,534 @@
+{
+  "orpha": "2483",
+  "slug": "melkersson-rosenthal-syndrome",
+  "name": "Melkersson-Rosenthal syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Stein 1999: Melkersson-Rosenthal syndrome in childhood: successful management with combination steroid and minocycline therapy",
+      "url": "https://doi.org/10.1016/s0190-9622(99)70011-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dhawan 2020: Management Strategies of Melkersson-Rosenthal Syndrome: A Review",
+      "url": "https://doi.org/10.2147/ijgm.s186315",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Glickman 1992: The surgical management of Melkersson-Rosenthal syndrome",
+      "url": "https://doi.org/10.1097/00006534-199205000-00006",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Huss 2026: Challenges in the management of Melkersson-Rosenthal syndrome: a case report and systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42627278/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Savasta 2019: Melkersson⁻Rosenthal Syndrome in Childhood: Report of Three Paediatric Cases and a Review of the Literature",
+      "url": "https://doi.org/10.3390/ijerph16071289",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Mansour 2019: Melkersson-Rosenthal syndrome: About a Tunisian family and review of the literature",
+      "url": "https://doi.org/10.1016/j.clineuro.2019.105457",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kuraitis 2020: Morbihan disease: a case report and differentiation from Melkersson-Rosenthal syndrome",
+      "url": "https://doi.org/10.5070/d3266049317",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tan 2015: Recurrent facial palsy in Melkersson Rosenthal syndrome: total facial nerve decompression is effective to prevent further recurrence",
+      "url": "https://doi.org/10.1016/j.amjoto.2014.12.001",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Melkersson-Rosenthal syndrome is a rare condition that causes swelling of the face or lips, weakness of the facial nerve, and a grooved tongue. It usually starts in young adulthood, though it can begin in childhood, and the cause is not known.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Melkersson-Rosenthal syndrome (MRS) is a clinical syndrome characterized by the triad of oro-facial edema, facial nerve palsy, and furrowing of the tongue."
+      },
+      {
+        "src": "S3",
+        "quote": "The onset of symptoms is most commonly between 25 and 40 years (range 1–69 years), with a female preponderance (sex ratio of 2:1)."
+      },
+      {
+        "src": "S3",
+        "quote": "The etiology if MRS is unclear."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Melkersson-Rosenthal syndrome is a rare neuro-mucocutaneous condition defined by a triad of recurrent orofacial swelling, facial nerve palsy, and a fissured tongue. The full triad is present in only a minority of cases, with monosymptomatic or oligosymptomatic forms being more common. The condition is of unknown aetiology, though genetic, immune, and infectious factors have been proposed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Melkersson–Rosenthal syndrome (MRS) is a rare neuro-mucocutaneous condition of unknown aetiology, clinically characterised by a triad of synchronous or metachronous symptoms: recurrent peripheral facial palsy, relapsing orofacial oedema, and a fissured tongue."
+        },
+        {
+          "src": "S8",
+          "quote": "However, only 8–25% of the cases show the complete triad, since the majority of the patients present with oligosymptomatic or monosymptomatic forms."
+        },
+        {
+          "src": "S8",
+          "quote": "The aetiology of this disease is still unclear. However, genetic factors, alterations in immune functions, infections, and allergic reactions have been postulated."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is clinical, requiring two or more of the three features. The diagnosis is frequently delayed, with a median delay of 4 to 9 years. Investigations are primarily directed at excluding other causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two or more of the above are essential for making a clinical diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis is frequently delayed with the median time to the diagnosis being 4–9 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Investigations are primarily directed to the exclusion of systemic etiologies."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific treatment for the syndrome. Corticosteroids are the mainstay of therapy, improving symptoms in 50 to 80% of patients and reducing relapse frequency by 60 to 75%. For medically refractory recurrent facial palsy, surgical decompression of the facial nerve may be considered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no specific treatment for MRS. Traditionally, corticosteroids have been the mainstay of treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Therapy with corticosteroids leads to improvement in 50–80% of patients and reduced relapse frequency by 60–75%."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical decompression of the facial nerve may be considered in medically refractory recurrent facial nerve palsies."
+        }
+      ]
+    },
+    {
+      "text": "Onset in children is common between 7 and 12 years. Recurrent facial palsy in a child should alert the clinician to the possibility of this syndrome. Close multidisciplinary follow-up is recommended to manage the condition and minimise relapses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset in children is common between 7 and 12 years of age, with the youngest child described at 22 months of age."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the presence of recurrent facial nerve palsies in children should alert the treating physician to the presence of an underlying MRS."
+        },
+        {
+          "src": "S8",
+          "quote": "Close multidisciplinary follow-up of these children with a team composed by paediatricians, neurologists, neuro-ophthalmologists, dermatologists, and otolaryngologists is crucial to guarantee exhaustive management and treatment success, while minimising relapses."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The classic triad of symptoms is not always present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The classic triad appears in only 8% to 45% of cases."
+        }
+      ],
+      "value": "8-45%"
+    },
+    {
+      "text": "The condition is more common in women than men.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The onset of symptoms is most commonly between 25 and 40 years (range 1–69 years), with a female preponderance (sex ratio of 2:1)."
+        }
+      ],
+      "value": "2:1"
+    },
+    {
+      "text": "Diagnosis is often delayed by several years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is frequently delayed with the median time to the diagnosis being 4–9 years."
+        }
+      ],
+      "value": "4-9 years"
+    },
+    {
+      "text": "Corticosteroids improve symptoms in 50 to 80% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therapy with corticosteroids leads to improvement in 50–80% of patients and reduced relapse frequency by 60–75%."
+        }
+      ],
+      "value": "50-80%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to involve an abnormal immune response, possibly triggered by infections or genetic factors.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The aetiology of this disease is still unclear. However, genetic factors, alterations in immune functions, infections, and allergic reactions have been postulated."
+        }
+      ]
+    },
+    {
+      "text": "This leads to inflammation and swelling of the face, lips, or tongue, and can cause the facial nerve to become weak.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Melkersson-Rosenthal syndrome (MRS) is a clinical syndrome characterized by the triad of oro-facial edema, facial nerve palsy, and furrowing of the tongue."
+        }
+      ]
+    },
+    {
+      "text": "The facial palsy often appears before the swelling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Facial palsy is usually the first clinical feature and precedes oro-facial edema by months to years."
+        }
+      ]
+    },
+    {
+      "text": "If swelling does not fully resolve, it can lead to permanent thickening or fibrosis of the affected tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Partial or non-resolution of edema may lead to fibrosis and may lead to permanent disfiguration of the face."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, onset is most common between 7 and 12 years of age, with the youngest reported case at 22 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset in children is common between 7 and 12 years of age, with the youngest child described at 22 months of age."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In young adults, symptoms usually start between the ages of 25 and 40. The age range is 1 to 69 years. More women than men are affected, with a ratio of 2 to 1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The onset of symptoms is most commonly between 25 and 40 years (range 1–69 years), with a female preponderance (sex ratio of 2:1)."
+        }
+      ],
+      "age": "Young adulthood",
+      "title": "Young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The swelling is painless and non-pitting. It is mostly confined to the lips, with the upper lip more frequently involved than the lower lip.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Oedema is acute, non-pitting, and painless. It is mostly confined to the lips, the upper one being more frequently affected, but it can also affect ipsilateral buccal mucosa, the nose, the eyelids, genitalia, or it can show a wider involvement of the face of the patients."
+        }
+      ],
+      "part": "Lips",
+      "name": "Lips"
+    },
+    {
+      "text": "The tongue may show deep grooves, known as a fissured tongue. This can sometimes lead to secondary infections or changes in taste.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fissured tongue (lingua plicata) is defined as grooves on the dorsum of the tongue which are at least 2 mm deep and 15 mm long."
+        },
+        {
+          "src": "S3",
+          "quote": "Fissuring may lead to secondary infections, hypertrophy, loss of papillae, loss of taste, and dysesthesia."
+        }
+      ],
+      "part": "Tongue",
+      "name": "Tongue"
+    },
+    {
+      "text": "The facial nerve can be affected, causing weakness or paralysis of the muscles on one or both sides of the face.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Facial paralysis may be unilateral or bilateral."
+        }
+      ],
+      "part": "Facial nerve",
+      "name": "Facial nerve"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made based on the clinical history and examination findings. Two or more of the three classic features are required, or one feature with biopsy evidence of granulomatous cheilitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two or more of the above are essential for making a clinical diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Only one of the two clinical features is sufficient for diagnosis in the presence of histopathological evidence of granulomatous cheilitis in the biopsy of the eyelid or the lip."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult in cases of isolated facial paralysis or eyelid swelling, and is frequently delayed. Incomplete presentations may be missed if suspicion is low, especially in young children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is difficult in cases of isolated facial paralysis or isolated eyelid edema alone."
+        },
+        {
+          "src": "S3",
+          "quote": "Incomplete presentations often present to the dermatologist or the otorhinolaryngologist and may be missed if the suspicion is low, especially at a young age."
+        }
+      ]
+    },
+    {
+      "text": "Investigations are used to rule out other conditions that can cause similar symptoms, such as allergic or hereditary angioedema, rosacea, foreign body reactions, tuberculosis, and Wegener's granulomatosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Investigations are primarily directed to the exclusion of systemic etiologies."
+        },
+        {
+          "src": "S8",
+          "quote": "Before any invasive test is performed, however, clinicians should rule out common oro-facial swelling aetiologies, which include allergic or hereditary angioedema as a major differential diagnosis, but also rosacea, foreign body reactions, tuberculosis, and Wegener’s granulomatosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Morbihan disease can be mistaken for Melkersson-Rosenthal syndrome, as both cause upper facial swelling. However, Morbihan disease is more likely if there is no lip swelling or facial nerve weakness, especially in someone with a history of rosacea.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In a patient with upper facial swelling, an absence of orolabial swelling, and lack of facial neuropathy, we argue for a diagnosis of Morbihan disease over Melkersson-Rosenthal syndrome, especially if the patient has a history of rosacea."
+        }
+      ],
+      "name": "Morbihan disease"
+    },
+    {
+      "text": "Sarcoidosis and Crohn's disease can share identical clinical and biopsy findings with Melkersson-Rosenthal syndrome, making them important conditions to rule out.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, sarcoidosis and Crohn disease can share identical clinical and bioptic findings, and indeed the relationship between these entities has not yet been clarified."
+        }
+      ],
+      "name": "Sarcoidosis and Crohn's disease"
+    },
+    {
+      "text": "Angioedema is a condition to consider when someone has swelling of the face or mouth. It can be told apart from MRS by its shorter duration, its response to antihistamines, and the fact that MRS swelling can lead to tissue fibrosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Differential diagnosis with angioedema is based on the duration of the symptoms, on antihistaminic response, and on the natural history of the tissues involved: MRS oedema lasts longer, does not respond to histaminic therapy, and can lead to tissue fibrosis."
+        }
+      ],
+      "name": "Angioedema"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are the main treatment. They are typically given as a short course of oral medication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traditionally, corticosteroids have been the mainstay of treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Typically, oral corticosteroids are used for 1 week and tapered over 2 weeks."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Main treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intralesional triamcinolone acetonide is a steroid injected directly into the swollen area. It is used for persistent orofacial edema that does not respond to oral steroids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intralesional triamcinolone acetonide (TA) (1–1.5 mL of 10–20 mg/mL solution) and lignocaine may be used in local edema."
+        },
+        {
+          "src": "S3",
+          "quote": "We suggest oral corticosteroid if both facial paralysis and oro-facial edema are present, and intralesional injections if oro-facial edema alone is present or is refractory to oral corticosteroid."
+        }
+      ],
+      "name": "Intralesional triamcinolone acetonide",
+      "use": "For persistent orofacial edema",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Minocycline is an antibiotic that has been used in combination with steroids. It may have an anti-inflammatory effect.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We describe two children with Melkersson-Rosenthal syndrome in whom combination treatment with prednisone and minocycline proved effective and well tolerated."
+        },
+        {
+          "src": "S3",
+          "quote": "Corticosteroid-antibiotic combinations with minocycline, and roxithromycin have also been used because of the possible anti-inflammatory effect in these two antibiotics."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "In combination with steroids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical decompression of the facial nerve is an option for people who have recurrent facial palsy that does not respond to medical treatment. It involves a procedure to relieve pressure on the nerve.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical decompression of the facial nerve may be considered in medically refractory recurrent facial nerve palsies."
+        },
+        {
+          "src": "S14",
+          "quote": "Total facial nerve decompression was effective to prevent further episodes of facial palsy in MRS."
+        }
+      ],
+      "name": "Facial nerve decompression",
+      "use": "For recurrent facial palsy that does not respond to medical treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery on the lips, such as cheiloplasty, may be considered for persistent lip swelling that does not respond to other treatments. This can involve removing some of the swollen tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cheiloplasty may be considered in cases of failure of triamcinolone acetonide."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical excision and reconstruction were carried out in five patients with chronic lip or eyelid edema. This provided relief in all cases."
+        }
+      ],
+      "name": "Cheiloplasty",
+      "use": "For persistent lip swelling",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can run in families, and some cases have been reported with an autosomal dominant inheritance pattern. However, the exact genetic cause is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In another family, four generation of family members were affected due to an autosomal dominant transmission."
+        },
+        {
+          "src": "S9",
+          "quote": "However; present available studies do not provide sufficient evidence to confirm a genetic origin."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Recurrent episodes of the condition can lead to personality changes, anxiety, and depression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recurrent episodes of MRS may lead to personality changes, anxiety, and depression."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is the classic triad of symptoms?",
+      "a": {
+        "text": "One source states that the classic triad appears in only 8% to 45% of cases.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The classic triad appears in only 8% to 45% of cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source suggests that only 8 to 25% of cases show the complete triad.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "However, only 8–25% of the cases show the complete triad, since the majority of the patients present with oligosymptomatic or monosymptomatic forms."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's symptoms?",
+        "What other conditions need to be ruled out?",
+        "What tests are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "How will we know if the treatment is working?",
+        "What should we do if the symptoms come back?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will my child need to be seen by the medical team?",
+        "Are there any lifestyle changes that could help?",
+        "What support is available for my child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Melkersson-Rosenthal syndrome is not known. While genetic factors have been proposed, no single cause has been confirmed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology if MRS is unclear."
+        },
+        {
+          "src": "S9",
+          "quote": "However; present available studies do not provide sufficient evidence to confirm a genetic origin."
+        }
+      ]
+    }
+  ]
+}

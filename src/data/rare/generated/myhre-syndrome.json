@@ -1,0 +1,675 @@
+{
+  "orpha": "2588",
+  "slug": "myhre-syndrome",
+  "name": "Myhre syndrome",
+  "synonyms": [
+    "Facial dysmorphism-intellectual disability-short stature-deafness syndrome",
+    "Facial dysmorphism-intellectual disability-short stature-hearing loss syndrome",
+    "Myhre-LAPS syndrome",
+    "Myhre-Laryngotracheal stenosis-arthropathy-prognathism-short stature syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2588",
+      "url": "https://www.orpha.net/en/disease/detail/2588",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Lin 2016: Gain-of-function mutations in SMAD4 cause a distinctive repertoire of cardiovascular phenotypes in patients with Myhre syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.37739",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Yang 2023: A newborn male with Myhre syndrome, hearing loss, and complete syndactyly of fingers 3-4",
+      "url": "https://doi.org/10.1002/mgg3.2103",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Viaut 2025: Review of the Molecular and Developmental Basis of Myhre Syndrome, Bench Research",
+      "url": "https://doi.org/10.1002/ajmg.c.70010",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Mittal 2025: Review of Cutaneous Manifestations in Myhre Syndrome With Histopathological Analyses and Genotype-Phenotype Correlation",
+      "url": "https://doi.org/10.1002/ajmgc.70005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Brand 2025: Autosomal Dominant Transmission Reframes Reproductive Counseling in Myhre Syndrome: A Novel Family and Literature Review",
+      "url": "https://doi.org/10.1002/ajmg.c.32161",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "De 2025: Therapy for Myhre Syndrome: Goals, Misconceptions, and Current Agents",
+      "url": "https://doi.org/10.1002/ajmg.c.70008",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Zhu 2025: Unraveling the Mechanistic Spectrum of Myhre Syndrome: SMAD4 Signaling Disruption, Skeletal Phenotypes, and Translational Innovation",
+      "url": "https://doi.org/10.1002/ajmgc.70004",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Garavelli 2016: Natural history and life-threatening complications in Myhre syndrome and review of the literature",
+      "url": "https://doi.org/10.1007/s00431-016-2761-3",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Cappuccio 2021: A pilot clinical trial with losartan in Myhre syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.62019",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Yang 2022: Natural history of Myhre syndrome",
+      "url": "https://doi.org/10.1186/s13023-022-02447-x",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Young 2025: Descriptive Epidemiology From the Myhre Syndrome Foundation Registry: The Value of Self-Reported Data",
+      "url": "https://doi.org/10.1002/ajmg.c.32159",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Myhre syndrome is a rare genetic condition that affects connective tissue, causing short stature, facial differences, and stiff joints. It is caused by a change in the SMAD4 gene and can affect the heart, lungs, and hearing.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Myhre Syndrome (MYHRS, MIM #139210) is a rare, multisystem connective tissue disorder caused by recurrent heterozygous gain-of-function pathogenic variants in the SMAD4 gene, a key player in TGF-β signaling and a regulator of extracellular matrix homeostasis."
+      },
+      {
+        "src": "S10",
+        "quote": "MYHRS individuals often present with short stature, joint contractures, cardiac valve defects, subglottic stenosis, and skin thickening."
+      },
+      {
+        "src": "S1",
+        "quote": "Mandibular prognathia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hypoplasia of the maxilla: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hearing impairment: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Myhre syndrome is an autosomal dominant connective tissue disorder caused by specific gain-of-function variants in the SMAD4 gene. It is characterized by a progressive fibrotic phenotype affecting the skeletal, cardiovascular, respiratory, and integumentary systems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Myhre Syndrome (MYHRS, MIM #139210) is a rare, multisystem connective tissue disorder caused by recurrent heterozygous gain-of-function pathogenic variants in the SMAD4 gene, a key player in TGF-β signaling and a regulator of extracellular matrix homeostasis."
+        },
+        {
+          "src": "S10",
+          "quote": "MYHRS is characterized by a progressive fibrotic phenotype affecting multiple organ systems, including the skeletal, cardiovascular, respiratory, and integumentary systems."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "MYHRS is a rare condition. People with it often have short height, stiff joints, heart valve problems, a narrowed airway below the voice box, and thick skin. Some also have neurodevelopmental disorders, such as autism spectrum disorder. Even when the same gene changes are found, people can look very different.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MYHRS individuals often present with short stature, joint contractures, cardiac valve defects, subglottic stenosis, and skin thickening."
+        },
+        {
+          "src": "S10",
+          "quote": "Neurodevelopmental disorders, including autism spectrum disorder, may also occur."
+        },
+        {
+          "src": "S10",
+          "quote": "Despite the recurrent mutations, MYHRS individuals have significant phenotypic variability."
+        }
+      ]
+    },
+    {
+      "text": "Cardiovascular abnormalities are common, affecting about 70% of patients. These include congenital heart defects, pericardial disease, restrictive cardiomyopathy, and systemic hypertension.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seventy percent had a cardiovascular abnormality including congenital heart defects (63%), pericardial disease (17%), restrictive cardiomyopathy (9%), and systemic hypertension (15%)."
+        }
+      ]
+    },
+    {
+      "text": "Respiratory involvement consists of choanal stenosis and laryngotracheal proliferative fibrosis, which can manifest as progressive tachypnea, exertional dyspnea, and respiratory distress. Early clinical diagnosis is important because of potentially fatal respiratory compromise.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Respiratory involvement consists of choanal stenosis and laryngotracheal proliferative fibrosis manifested as progressive tachypnea, exertional dyspnea, and respiratory distress."
+        },
+        {
+          "src": "S5",
+          "quote": "Early clinical diagnosis is important because of potentially fatal respiratory compromise (Alape et al., ; Kilci et al., ; McGowan et al., ; Oldenburg et al., )."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for Myhre syndrome is currently symptomatic, and no disease-modifying therapies are available. Potential future therapies include TGF-β inhibitors, anti-fibrotic drugs, and gene editing approaches. A pilot study suggested that losartan might improve skin, joint, and heart abnormalities.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment for MYHRS is symptomatic, and no disease-modifying therapies are currently available."
+        },
+        {
+          "src": "S10",
+          "quote": "In this article, we discuss potential future therapies in MYHRS, such as TGF-β inhibitors, anti-fibrotic drugs, and gene editing approaches."
+        },
+        {
+          "src": "S14",
+          "quote": "the present study suggests that losartan might improve skin, joint and heart abnormalities of MS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SMAD4."
+        }
+      ],
+      "value": "SMAD4 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Cardiovascular involvement",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seventy percent had a cardiovascular abnormality including congenital heart defects (63%), pericardial disease (17%), restrictive cardiomyopathy (9%), and systemic hypertension (15%)."
+        }
+      ],
+      "value": "70%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Progressive breathing difficulty or respiratory distress",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Respiratory involvement consists of choanal stenosis and laryngotracheal proliferative fibrosis manifested as progressive tachypnea, exertional dyspnea, and respiratory distress."
+        },
+        {
+          "src": "S5",
+          "quote": "Early clinical diagnosis is important because of potentially fatal respiratory compromise (Alape et al., ; Kilci et al., ; McGowan et al., ; Oldenburg et al., )."
+        }
+      ],
+      "sign": "Breathing becomes harder, faster, or more laboured, especially with activity"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the SMAD4 gene leads to a protein that is too active.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Extensive cellular and genetic evidence supports a gain-of-function (GoF) mechanism wherein mutant SMAD4 displays increased protein stability and prolonged nuclear localization, enhancing canonical SMAD signaling and driving overexpression of profibrotic and extracellular matrix (ECM) genes."
+        }
+      ]
+    },
+    {
+      "text": "Current evidence suggests that overactive signaling contributes to disorganization and fibrosis of the tissue matrix, a relationship that remains under active investigation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Current evidence suggests that dysregulation of TGFβ/BMP signaling contributes to extracellular matrix (ECM) disorganization and fibrosis in MS, a relationship that remains under active investigation."
+        }
+      ]
+    },
+    {
+      "text": "Tissues in the body, such as skin, joints, and airways, become thickened and stiff.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Myhre syndrome is a rare multisystem disorder characterized by distinctive facial features, hearing loss, and progressive fibrosis affecting the skin, joints, lungs, and cardiovascular system."
+        }
+      ]
+    },
+    {
+      "text": "MYHRS is a condition that causes scar tissue to build up over time. This can affect many parts of the body, including the bones, heart and blood vessels, lungs, and skin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MYHRS is characterized by a progressive fibrotic phenotype affecting multiple organ systems, including the skeletal, cardiovascular, respiratory, and integumentary systems."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, some people are smaller than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In infancy, diagnosis can be challenging.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The early clinical diagnosis of Myhre syndrome remains a major challenge, particularly in the first year of life."
+        },
+        {
+          "src": "S13",
+          "quote": "While most of the clinical features manifest during childhood, the diagnosis may be challenging during the first years of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In preschool age, neurodevelopmental disorders are common.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In preschool age, neurodevelopment disorders were reported in 80% of children."
+        }
+      ],
+      "age": "Preschool",
+      "title": "Preschool"
+    },
+    {
+      "text": "In school age, specific facial and skeletal features, thickened skin, and joint limitation often become more apparent.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Specifics facial and skeletal features, thickened skin and joint limitation occured mainly in school age children."
+        }
+      ],
+      "age": "School age",
+      "title": "School age"
+    },
+    {
+      "text": "In adolescence, pulmonary arterial hypertension and vascular stenosis can occur.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The adolescence was marked by the occurrence of pulmonary arterial hypertension (PAH) and vascular stenosis."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face may have a narrow mouth, thin upper lip, underdeveloped upper jaw, and protruding lower jaw.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%). Thin vermilion border: Very frequent (99-80%). Mandibular prognathia: Very frequent (99-80%). Hypoplasia of the maxilla: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "The skin often becomes thick and stiff, and wounds may heal abnormally.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most reported cutaneous finding was thickened or stiff skin (76%), followed by keratosis pilaris (22%) and impaired wound healing or abnormal scarring (18%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Joints can become stiff and have limited movement, particularly in the hands and arms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "limited joint mobility (with particular difficulty in fist‐clenching and arm‐raising)"
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The heart and blood vessels can be affected by congenital defects, pericardial disease, and hypertension.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seventy percent had a cardiovascular abnormality including congenital heart defects (63%), pericardial disease (17%), restrictive cardiomyopathy (9%), and systemic hypertension (15%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "The airways can become narrowed due to fibrosis, leading to breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Respiratory involvement consists of choanal stenosis and laryngotracheal proliferative fibrosis manifested as progressive tachypnea, exertional dyspnea, and respiratory distress."
+        }
+      ],
+      "part": "Airways and lungs",
+      "name": "Respiratory system"
+    },
+    {
+      "text": "Hearing loss is common and can be conductive, sensorineural, or mixed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "conductive hearing loss accounted for 26.8% (15 of 56) of cases whilst sensorineural and mixed hearing loss accounted for 10.8% and 17.9% of cases, respectively."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular hearing tests are recommended to monitor for early onset or progressive hearing loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "To avoid learning and behavioral problems caused by hearing loss, we recommend that patients are regularly monitored and undertake frequent hearing tests."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Hearing tests",
+      "who": "People with Myhre syndrome",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Cardiological follow-up is recommended due to the risk of life-threatening pericarditis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We also note that pericarditis and laryngotracheal involvement represent important life-threatening complications of Myhre syndrome that justify the recommendation for cardiological and ENT follow-up for these patients."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiological follow-up",
+      "who": "People with Myhre syndrome",
+      "start": "",
+      "repeat": "As recommended by the care team"
+    },
+    {
+      "text": "Doctors advise regular checks by an ear, nose and throat specialist. This is to watch for a narrowing of the windpipe and voice box, which can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We also note that pericarditis and laryngotracheal involvement represent important life-threatening complications of Myhre syndrome that justify the recommendation for cardiological and ENT follow-up for these patients."
+        }
+      ],
+      "organ": "Airways",
+      "test": "ENT follow-up",
+      "who": "People with Myhre syndrome",
+      "start": "",
+      "repeat": "As recommended by the care team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by genetic testing that identifies a pathogenic variant in the SMAD4 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The early diagnosis of Myhre syndrome is challenging and relies on the detection of characteristic clinical features and confirmation by genetic analysis."
+        },
+        {
+          "src": "S5",
+          "quote": "A recurrent de novo missense variant c.1498A > G p.I500V(p. Ile500Val) in SMAD4 was detected confirming the clinical diagnosis of Myhre syndrome at the age of 38 days."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis in infancy can be difficult because the typical clinical features are mild and may be overlooked.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The early clinical diagnosis of Myhre syndrome in infancy is challenging because the typical clinical dysmorphic features are mild and may be overlooked."
+        }
+      ]
+    },
+    {
+      "text": "Short length or stature, short palpebral fissures, and brachydactyly with hyperconvex nails can be early signs that lead to diagnosis in the first years of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Short length/stature, short palpebral fissures, and brachydactyly with hyperconvex nails represent signs/features that might lead to the correct diagnosis in the first years of life and direct to the proper molecular analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Myhre syndrome can be mistaken for other genetic syndromes such as acromicric dysplasia and geleophysic dysplasia, which also have growth retardation, facial differences, and cardiovascular involvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Differential diagnosis includes other genetic syndromes such as acromicric dysplasia (MIM #102370) (Le Goff & Cormier‐Daire, ) and geleophysic dysplasia (MIM ## 231,050) (McInerney‐Leo et al., ). These syndromes are associated with growth retardation, facial dysmorphic features, finger deformity, stiff gait and cardiovascular involvement."
+        }
+      ],
+      "name": "Acromicric dysplasia and geleophysic dysplasia"
+    },
+    {
+      "text": "It can also be confused with Marfan syndrome, Loeys-Dietz syndrome, or Shprintzen-Goldberg syndrome, but cardiomyopathy and pericardial abnormalities help distinguish Myhre syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cardiomyopathy and pericardial abnormalities distinguish Myhre syndrome from other disorders caused by mutations in the TGF-β signaling cascade (Marfan, Loeys-Dietz, or Shprintzen-Goldberg syndromes)."
+        }
+      ],
+      "name": "Marfan, Loeys-Dietz, or Shprintzen-Goldberg syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Losartan is a medicine that has been studied in a small pilot trial for Myhre syndrome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In three MS subjects, improvements in skin thickness, joint ROM and to a lesser extent of myocardial strain, were observed after 6 and 12 months of losartan treatment."
+        },
+        {
+          "src": "S14",
+          "quote": "the present study suggests that losartan might improve skin, joint and heart abnormalities of MS."
+        }
+      ],
+      "name": "Losartan",
+      "use": "To improve skin, joint, and heart abnormalities",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Surgical interventions should be evaluated with extreme caution due to the tendency to develop fibrosis, which can cause significant morbidity and mortality.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical intervention should be evaluated with extreme caution and with as little invasion as possible due to the tendency to develop fibrosis which may cause significant morbidity and mortality (Yu et al., )."
+        }
+      ],
+      "name": "Surgical intervention",
+      "use": "For specific complications",
+      "watch": "High risk of fibrosis and complications.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There are reports of families where an affected parent passed the condition to a child. In these familial cases, the phenotype may be milder.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Over recent years, there has been a steady increase in the number of families reported with an affected parent and child."
+        },
+        {
+          "src": "S8",
+          "quote": "we developed a clinical severity score and compared familial cases to sporadic cases, revealing a milder phenotype in familial cases."
+        }
+      ],
+      "q": "Can it be passed from parent to child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Myhre syndrome may have neurodevelopmental disorders, including autism spectrum disorder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Neurodevelopmental disorders, including autism spectrum disorder, may also occur."
+        }
+      ],
+      "title": "Learning and behaviour"
+    },
+    {
+      "text": "Hearing loss can affect learning and behaviour, so regular monitoring and early intervention are important.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "To avoid learning and behavioral problems caused by hearing loss, we recommend that patients are regularly monitored and undertake frequent hearing tests."
+        }
+      ],
+      "title": "Hearing and speech"
+    },
+    {
+      "text": "Joints may become stiff. This can make it hard to move, especially when making a fist or lifting the arms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "limited joint mobility (with particular difficulty in fist‐clenching and arm‐raising)"
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Mothers who have Myhre syndrome may have a higher chance of infertility and pregnancy loss.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Affected mothers with Myhre syndrome may be at increased risk of infertility and pregnancy loss."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the primary mechanism of the SMAD4 mutation gain-of-function or dominant-negative?",
+      "a": {
+        "text": "The prevailing and best-supported model is a gain-of-function mechanism, where mutant SMAD4 shows increased stability and signaling.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Although a dominant-negative (DN) effect was recently proposed for some variants, GoF remains the prevailing and best-supported model."
+          },
+          {
+            "src": "S11",
+            "quote": "Extensive cellular and genetic evidence supports a gain-of-function (GoF) mechanism wherein mutant SMAD4 displays increased protein stability and prolonged nuclear localization, enhancing canonical SMAD signaling and driving overexpression of profibrotic and extracellular matrix (ECM) genes."
+          }
+        ]
+      },
+      "b": {
+        "text": "A dominant-negative effect has been recently proposed for some variants.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Although a dominant-negative (DN) effect was recently proposed for some variants, GoF remains the prevailing and best-supported model."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific change in the SMAD4 gene was found, and what does that mean for my child's health?",
+        "What are the early signs we should watch for in the first few years of life?",
+        "How will we confirm the diagnosis, and what tests are needed?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What kind of hearing tests should we do, and how often?",
+        "How should we manage joint stiffness and skin thickening at home?",
+        "What support is available for learning and behaviour?"
+      ]
+    },
+    {
+      "when": "For long-term health",
+      "qs": [
+        "How often should we see a heart specialist and an ear, nose, and throat specialist?",
+        "What are the signs of a serious heart or breathing problem that need urgent help?",
+        "Are there any clinical trials or new treatments we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet fully understand how Myhre syndrome develops over time. This is because there are few people with the condition and their symptoms vary widely.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The natural history of Myhre syndrome is still not fully understood due to a small patient population with a heterogeneity of symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Scientists are still studying how a problem with TGFβ/BMP signalling leads to fibrosis in Myhre syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Current evidence suggests that dysregulation of TGFβ/BMP signaling contributes to extracellular matrix (ECM) disorganization and fibrosis in MS, a relationship that remains under active investigation."
+        }
+      ]
+    },
+    {
+      "text": "Direct mechanistic studies in bone tissue to understand the skeletal pathophysiology remain limited.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "though direct mechanistic studies in bone tissue remain limited."
+        }
+      ]
+    }
+  ]
+}

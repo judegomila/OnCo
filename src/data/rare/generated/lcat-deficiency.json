@@ -1,0 +1,623 @@
+{
+  "orpha": "650",
+  "slug": "lcat-deficiency",
+  "name": "LCAT deficiency",
+  "synonyms": [
+    "Lecithin-cholesterol acyltransferase deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:650",
+      "url": "https://www.orpha.net/en/disease/detail/650",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Aranda 2008: Therapeutic management of a new case of LCAT deficiency with a multifactorial long-term approach based on high doses of angiotensin II receptor blockers (ARBs)",
+      "url": "https://doi.org/10.5414/cnp69213",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zemsky 2019: Case Report: Management of Corneal Clouding from Lecithin: Cholesterol Acyltransferase Deficiency",
+      "url": "https://doi.org/10.1097/opx.0000000000001329",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Pavanello 2020: Genetic, biochemical, and clinical features of LCAT deficiency: update for 2020",
+      "url": "https://doi.org/10.1097/mol.0000000000000697",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mehta 2021: LCAT deficiency: a systematic review with the clinical and genetic description of Mexican kindred",
+      "url": "https://doi.org/10.1186/s12944-021-01498-6",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kuroda 2021: Current Status of Familial LCAT Deficiency in Japan",
+      "url": "https://doi.org/10.5551/jat.rv17051",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Pavanello 2020: Progression of chronic kidney disease in familial LCAT deficiency: a follow-up of the Italian cohort",
+      "url": "https://doi.org/10.1194/jlr.p120000976",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Leal-Gonzalez 2021: LCAT deficiency and pregnancy: Case report",
+      "url": "https://doi.org/10.1177/1753495x20950574",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "LCAT deficiency is a rare inherited disorder of fat (lipid) metabolism. It causes very low levels of a good cholesterol called HDL, which can lead to clouding of the cornea, kidney disease, and anaemia.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Genetic LCAT deficiency is a rare metabolic disorder characterized by low-plasma HDL cholesterol levels. Clinical manifestations of the disease include corneal opacification, anemia, and renal disease"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "LCAT deficiency is an autosomal recessive disorder caused by mutations in the LCAT gene, which encodes an enzyme that modifies cholesterol in the blood. The condition presents in two main forms: familial LCAT deficiency (FLD), where both alpha and beta enzyme activities are lost, and fish-eye disease (FED), where only alpha activity is lost.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "LCAT deficiency is a rare autosomal recessive disease. Loss of LCAT function causes decreased maturation of HDL particles and increased HDL levels of unesterified cholesterol and phosphatidylcholine."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease is characterized by two distinct phenotypes, familial LCAT deficiency (FLD) and Fish Eye disease (FED). In FLD, both the alpha and beta LCAT activity is lost, leading to extremely low plasma HDL-C (below the 5th percentile for the population), premature corneal opacification, hemolytic anemia, proteinuria and renal failure. In FED, only the alpha LCAT activity is lost, the beta activity is preserved, permitting cholesterol esterification on VLDL and LDL but not on HDL."
+        },
+        {
+          "src": "S7",
+          "quote": "Familial LCAT deficiency is an intractable autosomal recessive disorder caused by inherited dysfunction of the LCAT enzyme."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of the disease is very low HDL cholesterol and corneal opacity. In FLD, these are accompanied by haemolytic anaemia, proteinuria, and progressive kidney failure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In FLD, both the alpha and beta LCAT activity is lost, leading to extremely low plasma HDL-C (below the 5th percentile for the population), premature corneal opacification, hemolytic anemia, proteinuria and renal failure."
+        },
+        {
+          "src": "S6",
+          "quote": "Renal damage is the principle cause of morbidity and mortality in FLD. This usually begins as proteinuria in childhood and progresses to renal failure in the fourth decade."
+        }
+      ]
+    },
+    {
+      "text": "The average age at diagnosis is 42 years. Fish eye disease is usually diagnosed later than familial LCAT deficiency (average 55 years vs. 41 years). The main clinical signs in both conditions are corneal opacity and low HDL-C. These are the key features for suspecting these diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of diagnosis was 42 ± 16.5 years, with fish eye disease identified later than familial LCAT deficiency (55 ± 13.8 vs. 41 ± 14.7 years respectively)."
+        },
+        {
+          "src": "S7",
+          "quote": "The main clinical findings in FLD and FED are corneal opacity and low HDL-C. They are the key signs for suspecting these diseases."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved cure for LCAT deficiency. Management is supportive and focuses on slowing the progression of kidney disease. This includes a low-fat diet and renoprotective drugs such as ACE inhibitors or ARBs. Enzyme replacement and gene therapy are under development.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is no currently approved effective treatment for FLD and FED. Effective treatments would be replacement with normal or recombinant LCAT enzymes and gene therapy, and they are now under development. To mitigate renal dysfunction, a low-fat diet and renoprotective drugs, such as angiotensin converting enzyme (ACE) inhibitors or angiotensin II receptor blockers (ARB), are prescribed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "The most frequent signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertriglyceridemia: Very frequent (99-80%). Decreased HDL cholesterol concentration: Very frequent (99-80%). Decreased apolipoprotein AI level: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "The main cause of serious illness",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical manifestations of the disease include corneal opacification, anemia, and renal disease, which represents the major cause of morbidity and mortality in carriers."
+        }
+      ],
+      "value": "Kidney disease"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the LCAT gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Loss of LCAT function leads to decreased maturation of HDL particles.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Loss of LCAT function causes decreased maturation of HDL particles and increased HDL levels of unesterified cholesterol and phosphatidylcholine."
+        }
+      ]
+    },
+    {
+      "text": "This leads to low levels of HDL cholesterol.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic LCAT deficiency is a rare metabolic disorder characterized by low-plasma HDL cholesterol levels."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal fats build up in the cornea of the eye, causing clouding, and in the kidneys, causing damage.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "FC and phospholipids accumulate excessively in the cornea due to lack of the LCAT reaction. Corneal turbidity is observed from early childhood in both FLD and FED, with patients presenting severe visual impairment and requiring corneal transplantation."
+        },
+        {
+          "src": "S7",
+          "quote": "Proteinuria is detected relatively early in the life of patients and frequently develops into progressive renal failure at 40 to 50 years of age, and eventually requires hemodialysis"
+        },
+        {
+          "src": "S7",
+          "quote": "Renal lesions begin with deposition of lipid in the glomerular basement membrane, and later in the mesangium and capillary subendothelium."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the kidney damage can progress to kidney failure, and the red blood cells may break down, causing anaemia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In FLD, both the alpha and beta LCAT activity is lost, leading to extremely low plasma HDL-C (below the 5th percentile for the population), premature corneal opacification, hemolytic anemia, proteinuria and renal failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Corneal clouding can be seen from early childhood. Proteinuria (protein in the urine) can also appear early, with one case reported at age 3.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Corneal turbidity is observed from early childhood in both FLD and FED, with patients presenting severe visual impairment and requiring corneal transplantation."
+        },
+        {
+          "src": "S7",
+          "quote": "It has been reported that proteinuria occurred in FLD patients at 3 years of age ."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The mean age of diagnosis is 42 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of diagnosis was 42 ± 16.5 years, with fish eye disease identified later than familial LCAT deficiency (55 ± 13.8 vs. 41 ± 14.7 years respectively)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    },
+    {
+      "text": "Kidney failure typically occurs in the fourth or fifth decade of life. In a large Italian cohort, renal failure occurred at a median age of 46 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Proteinuria is detected relatively early in the life of patients and frequently develops into progressive renal failure at 40 to 50 years of age, and eventually requires hemodialysis"
+        },
+        {
+          "src": "S9",
+          "quote": "We show that renal failure occurs at the median age of 46 years, with a median time to a second recurrence of 10 years."
+        }
+      ],
+      "age": "40s to 50s",
+      "title": "40s to 50s"
+    }
+  ],
+  "body": [
+    {
+      "text": "Clouding of the cornea (the clear front part of the eye) is a very common feature. This can lead to visual impairment and may require a corneal transplant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Corneal turbidity is observed from early childhood in both FLD and FED, with patients presenting severe visual impairment and requiring corneal transplantation."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Protein in the urine is a frequent early sign. This can progress to kidney failure, which may require dialysis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Proteinuria is detected relatively early in the life of patients and frequently develops into progressive renal failure at 40 to 50 years of age, and eventually requires hemodialysis"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Haemolytic anaemia, where red blood cells break down, is a frequent feature of familial LCAT deficiency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemolytic anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Mild hemolytic anemia is present in many cases of FLD. A blood count shows a decreased hemoglobin level."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Atherosclerosis (hardening of the arteries) is a frequent feature. Premature coronary artery disease is more common in fish-eye disease than in familial LCAT deficiency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atherosclerosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature coronary artery atherosclerosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "There was a significantly greater risk of premature coronary artery disease in fish eye disease compared to familial LCAT deficiency."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "When a patient has a low HDL cholesterol level and corneal opacity, LCAT activity analysis should be considered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "When a patient has an HDL-C level less than 25 mg/dL and corneal opacity, LCAT activity analysis should be considered (proposed by the Committee on Primary Dyslipidemia under the Research Program on Rare and Intractable Diseases of the Ministry of Health, Labour and Welfare of Japan in 2020)."
+        }
+      ],
+      "organ": "Blood",
+      "test": "LCAT activity analysis",
+      "who": "Patients with low HDL cholesterol and corneal opacity",
+      "start": "When suspected",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "A contrast sensitivity test is useful for assessing the extent of corneal opacity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "To assess the extent of corneal opacity, a contrast sensitivity test is useful."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Contrast sensitivity test",
+      "who": "Patients with corneal opacity",
+      "start": "When suspected",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often diagnosed late, with corneal opacification being the main reason for medical consultation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This disease continues to be diagnosed late, with corneal opacifications being the principal reason for consultation."
+        }
+      ]
+    },
+    {
+      "text": "Key signs for suspecting the disease include corneal opacity and low HDL cholesterol. Protein in the urine is also observed in many cases of familial LCAT deficiency.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The main clinical findings in FLD and FED are corneal opacity and low HDL-C. They are the key signs for suspecting these diseases. Proteinuria and/or anemia are also observed in many cases of FLD, but not in FED."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for mutations in the LCAT gene is useful for the final diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Genetic analysis is useful for the final diagnosis, combined with the results of the above examinations. The recessive inheritance format is determined through identification of mutations in the LCAT gene of the FLD or FED patients."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed. One patient had seen several specialists and had multiple biopsies before being diagnosed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "She had attended consultations with several specialists, had undergone three kidney biopsies and one bone marrow aspiration; despite this she had not been diagnosed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Tangier disease and other hereditary low HDL conditions can look similar, as they also cause very low HDL and corneal opacity. They can be told apart by measuring apolipoprotein A-I levels, which are more severely reduced in Tangier disease, and by genetic testing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients with apoA-I deficiency and Tangier disease have a marked reduction in plasma HDL-C levels, which are generally lower than those in FLD and FED. Corneal opacity is also observed in these diseases. The apo A-I level is about 30-50 mg/dL in patients with FLD or FED, but levels in Tangier disease are more markedly decreased (less than 10 mg/dL). Thus, the plasma apolipoprotein A-I concentration is useful for the differential diagnosis of these diseases. However, genetic analysis may be needed for final differentiation of diseases with hereditary low HDL-cholesterolemia."
+        }
+      ],
+      "name": "Tangier disease"
+    },
+    {
+      "text": "Serious liver disease can cause a secondary drop in LCAT enzyme levels, which needs to be ruled out.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "LCAT is an enzyme produced in the liver, so its biosynthesis is susceptible to hepatic damage. It is thus necessary to differentiate FLD and FED from conditions where there is a secondary decrease in the enzyme due to serious liver dysfunction."
+        }
+      ],
+      "name": "Secondary LCAT deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A low-fat diet is prescribed to help slow the progression of kidney disease. It may reduce the abnormal lipoproteins associated with the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "To mitigate renal dysfunction, a low-fat diet and renoprotective drugs, such as angiotensin converting enzyme (ACE) inhibitors or angiotensin II receptor blockers (ARB), are prescribed."
+        },
+        {
+          "src": "S7",
+          "quote": "A low-fat diet may lead to a decrease in abnormal lipoproteins associated with LCAT deficiency as well as reduced renal damage, although it may not be effective in all cases."
+        }
+      ],
+      "name": "Low-fat diet",
+      "use": "To slow kidney disease",
+      "watch": "May not be effective in all cases",
+      "standing": "In use"
+    },
+    {
+      "text": "ACE inhibitors and ARBs are renoprotective drugs used to slow the decline in kidney function. ACE inhibitors have also been reported to reduce protein in the urine.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "To mitigate renal dysfunction, a low-fat diet and renoprotective drugs, such as angiotensin converting enzyme (ACE) inhibitors or angiotensin II receptor blockers (ARB), are prescribed."
+        },
+        {
+          "src": "S7",
+          "quote": "ACE inhibitors reportedly reduced proteinuria after one year of treatment."
+        }
+      ],
+      "name": "ACE inhibitors and ARBs",
+      "use": "To protect the kidneys",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lipid-lowering drugs, such as statins and fibrates, have been used in combination with other treatments to manage the abnormal blood fats.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report here a new case of FLD caused by two novel mutations in the LCAT gene in which, for the first time, aggressive therapy with angiotensin II receptor blockers and lipid-lowering drugs showed benefit in blood pressure, lipid abnormalities, proteinuria and also kidney function, probably delaying progression to renal failure."
+        },
+        {
+          "src": "S7",
+          "quote": "Also, combination therapy of nicotinic acid and fenofibrate lead to a reduction in LpX and an associated reduction in albuminuria in a patient."
+        }
+      ],
+      "name": "Lipid-lowering drugs",
+      "use": "To manage abnormal blood fats",
+      "watch": "Evidence is from small case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Corneal transplantation (penetrating keratoplasty) can be performed to improve vision in people with severe corneal clouding. Long-term follow-up with contact lenses can provide good outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Long-term follow-up and contact lens fitting after penetrating keratoplasty provide best possible outcomes."
+        },
+        {
+          "src": "S4",
+          "quote": "Penetrating keratoplasty may be necessary to provide better quality of vision in LCAT deficiency patients, specifically to enhance one's contrast sensitivity, despite relatively good Snellen visual acuity."
+        }
+      ],
+      "name": "Corneal transplantation",
+      "use": "To improve vision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Kidney transplantation can be used to treat kidney failure, but the kidney disease is likely to recur in the transplanted organ.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Kidney transplantation to treat renal dysfunction and corneal transplantation to remedy visual impairment are performed, but the risk of recurrence is inevitably high."
+        }
+      ],
+      "name": "Kidney transplantation",
+      "use": "To treat kidney failure",
+      "watch": "High risk of the disease recurring in the new kidney",
+      "standing": "In use"
+    },
+    {
+      "text": "A treatment that replaces the missing LCAT enzyme has been tested in clinical trials. In one trial, a high dose of the enzyme improved anaemia and kidney function to some degree, and also improved some blood fat levels, including a rise in the good cholesterol. However, the effects faded, and by two weeks after the dose, levels had returned to where they were before treatment. The supply of the enzyme ran out during the trial. Some people on the highest dose developed antibodies against the enzyme.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A clinical trial on rhLCAT has been conducted in the United States. High-dose rhLCAT (9.0 mg/kg) improved anemia and renal function to some degree with improvement in lipid parameters, including an increase in HDL-C but there was a return to the pre-treatment status by 2 weeks after administration, and the supply of rhLCAT became insufficient during the trial."
+        },
+        {
+          "src": "S7",
+          "quote": "It was reported that antibodies against rhLCAT appeared in some of the participants on the highest dose of rhLCAT."
+        }
+      ],
+      "name": "Recombinant human LCAT (rhLCAT)",
+      "use": "To replace the missing enzyme",
+      "watch": "Effects are temporary and antibodies can form",
+      "standing": "In trials"
+    },
+    {
+      "text": "Gene therapy is being developed. In Japan, a first-in-human study is underway. It uses the patient’s own cells, which have been changed in the lab to carry a working copy of the LCAT gene, and then put back into the body. The first patient has been followed for more than three years. So far, the treatment has been well tolerated.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In Japan, the first in-human study on gene therapy/regenerative medicine via auto-transplantation of LCAT gene-transduced preadipocytes has been approved by the Ministry of Health, Labor and Welfare, under the Act on Securement of Safety of Regenerative Medicine. The first patient has been followed up for more than three years since transplantation at Chiba University Hospital. It was well-tolerated."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To treat the condition",
+      "watch": "Still in early stages of development",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "LCAT deficiency is inherited in an autosomal recessive pattern. This means a person needs to inherit two faulty copies of the LCAT gene to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "The clinical phenotype is only apparent in individuals who carry two mutant LCAT alleles."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be complicated by the condition. One case report described a woman who had episodes of pancreatitis (inflammation of the pancreas) caused by high blood fats and protein in her urine during pregnancy. Her baby's growth was also restricted.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Described here is the case of a 29-year-old pregnant woman with a diagnosis of LCAT deficiency (c.140G>A in exon 4), who had three episodes of hypertriglyceridemia-induced pancreatitis and nephrotic-range proteinuria throughout the pregnancy. Furthermore, fetal ultrasounds carried out during the second and third trimester revealed a steady reduction in fetal growth rate, and fetal growth restriction (FGR) was diagnosed."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The diagnosis of the subtypes of this rare genetic disease requires the involvement of multiple departments, including lipid metabolism, nephrology, and ophthalmology.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnosis of the subtypes of this rare genetic disease, FLD and FED, requires the involvement of multiple departments such as lipid metabolism, nephrology, and ophthalmology."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which type of LCAT deficiency does my child have, and how will that affect their long-term health?",
+        "What tests do we need to do to monitor their kidneys and eyes?",
+        "Who should we see for regular check-ups, and how often?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the diet and medication plan for my child?",
+        "Are there any clinical trials for enzyme replacement or gene therapy that we could consider?",
+        "What are the signs that their kidney function is getting worse?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Should my other children and I be tested to see if we are carriers?",
+        "What does this mean for future pregnancies in our family?",
+        "Where can we find a support group for families with LCAT deficiency?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of kidney damage in people with complete LCAT deficiency is not fully understood. More research is needed to answer this and other open questions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The collection of large series of affected individuals is needed to answer various open questions on this rare disorder of lipid metabolism, such as the cause of renal damage in patients with complete LCAT deficiency and the cardiovascular risk in carriers of different LCAT gene mutations."
+        }
+      ]
+    },
+    {
+      "text": "The cardiovascular risk for people with different LCAT gene mutations is not yet clear. More research is needed to answer this open question.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The collection of large series of affected individuals is needed to answer various open questions on this rare disorder of lipid metabolism, such as the cause of renal damage in patients with complete LCAT deficiency and the cardiovascular risk in carriers of different LCAT gene mutations."
+        }
+      ]
+    },
+    {
+      "text": "It is not possible to predict whether a person with a specific LCAT mutation will develop familial LCAT deficiency or fish-eye disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "At present, it is impossible to predict the phenotype (FLD or FED) associated with LCAT mutation."
+        }
+      ]
+    }
+  ]
+}

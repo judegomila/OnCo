@@ -1,0 +1,634 @@
+{
+  "orpha": "662",
+  "slug": "lymphedema-with-yellow-nails",
+  "name": "Lymphedema with yellow nails",
+  "synonyms": [
+    "YNS",
+    "Yellow nail syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:662",
+      "url": "https://www.orpha.net/en/disease/detail/662",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Omari 2008: Management of incarcerated inguinal hernia in a patient with yellow nail syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18301845/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Curtis 2025: Diagnosis and management of yellow nail syndrome: An international multi-institutional retrospective cohort study of 111 cases by an expert panel",
+      "url": "https://doi.org/10.1016/j.jaad.2025.07.039",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Vignes 2017: Yellow nail syndrome: a review",
+      "url": "https://doi.org/10.1186/s13023-017-0594-4",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kurin 2017: Yellow nail syndrome: a case report and review of treatment options",
+      "url": "https://doi.org/10.1111/crj.12354",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Xu 2021: Respiratory manifestation of yellow nail syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1177/03000605211063313",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Williams 1991: Successful use of topical vitamin E solution in the treatment of nail changes in yellow nail syndrome",
+      "url": "https://doi.org/10.1001/archderm.1991.01680060097012",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Lambert 2006: Yellow nail syndrome in three siblings: a randomized double-blind trial of topical vitamin E",
+      "url": "https://doi.org/10.1111/j.1525-1470.2006.00251.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Yellow nail syndrome is a rare condition that affects the nails, lymphatic system, and lungs. It causes yellow nails, swelling, and breathing problems. It usually appears in older adults but can start in childhood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Yellow nail syndrome (YNS) is a rare syndrome with unknown pathogenesis characterized by a clinical triad of respiratory disease, lymphedema, and xanthonychia."
+      },
+      {
+        "src": "S6",
+        "quote": "YNS most often occurs in adults over 50 years old, with no sex predominance. Pediatric forms are very rarely reported: YNS may be present at birth (congenital) or develop before the age of 10 years."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Yellow nail syndrome is a rare disorder defined by a triad of yellow nail discoloration, lymphedema, and respiratory disease. Diagnosis is difficult because the three features do not always appear at the same time and may develop sequentially. The complete triad is present in only 27 to 60 percent of patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS is diagnosed based on a triad associating yellow nail discoloration, pulmonary manifestations (chronic cough, bronchiectasia, pleural effusion) and lower limb lymphedema."
+        },
+        {
+          "src": "S6",
+          "quote": "The three components are not necessarily present simultaneously, and may appear individually and sequentially, thereby making YNS diagnosis difficult."
+        },
+        {
+          "src": "S6",
+          "quote": "The complete triad is present only in 27–60% of the patients"
+        }
+      ]
+    },
+    {
+      "text": "The cause of the condition is unknown, but impaired lymphatic drainage is the most commonly proposed explanation. The slow, thickened nails may result from fibrosis under the nail bed. An international study found that oral vitamin E combined with oral azole antifungals had the highest complete response rate for nail changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS etiology remains unknown but a role of lymphatic impairment is usually evoked."
+        },
+        {
+          "src": "S6",
+          "quote": "Defective lymphatic drainage might be responsible for the slow growth and thickened nails observed in YNS, and may reflect subungual tissue sclerosis leading to lymphatic obstruction."
+        },
+        {
+          "src": "S4",
+          "quote": "The therapeutic regimen with highest complete response rate was oral vitamin E combined with oral azole antifungals."
+        }
+      ]
+    },
+    {
+      "text": "Respiratory involvement is common and includes chronic cough, pleural effusions, and bronchiectasis. Pleural effusions are usually exudative and lymphocyte-predominant. Chronic sinusitis is also frequently associated.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chronic cough is the most frequent pulmonary manifestation seen in 56% of YNS patients, with pleural effusions found in 14–46% of the patients."
+        },
+        {
+          "src": "S6",
+          "quote": "95% of effusions were described as exudates (median protein level: 4.2 g/dl) and 5% as transudates that harbored a median nucleated cell count of 1540 cells/mm 3 with 96% lymphocytic predominance."
+        },
+        {
+          "src": "S6",
+          "quote": "Bronchiectasias are present in 44%."
+        },
+        {
+          "src": "S6",
+          "quote": "Acute or chronic rhinosinusitis is very common in YNS patients, estimated between 14 and 83%."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be associated with other diseases, including autoimmune disorders and cancer. The link with cancer has led to it being considered a paraneoplastic syndrome. Treatment is symptomatic and not standardized, and the condition can sometimes resolve on its own.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS is more frequently isolated but may be associated in rare cases with autoimmune diseases, other clinical manifestations implicating lymphatic functions or cancer and, hence, is also considered a paraneoplastic syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "YNS management is symptomatic and not codified. YNS can resolve spontaneously."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The three main features",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Yellow nail syndrome (YNS) is a rare syndrome with unknown pathogenesis characterized by a clinical triad of respiratory disease, lymphedema, and xanthonychia."
+        }
+      ],
+      "value": "Yellow nails, lymphedema, and lung disease"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS most often occurs in adults over 50 years old, with no sex predominance."
+        }
+      ],
+      "value": "Usually over 50"
+    },
+    {
+      "text": "Complete triad present",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The complete triad is present only in 27–60% of the patients"
+        }
+      ],
+      "value": "27 to 60 percent"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A trapped hernia in someone with this condition and fluid in the abdomen is a life-threatening emergency that needs urgent surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hernial incarceration or strangulation in these patients is a life-threatening complication, and requires urgent surgical intervention."
+        }
+      ],
+      "sign": "Sudden severe pain and swelling in the groin or abdomen"
+    }
+  ],
+  "how": [
+    {
+      "text": "The exact cause is not known, but problems with the lymphatic system are thought to be involved.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS etiology remains unknown but a role of lymphatic impairment is usually evoked."
+        }
+      ]
+    },
+    {
+      "text": "Impaired lymph drainage can lead to fluid build-up in the legs, causing swelling.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The increased volume of the lymphedematous limb is caused by excess lymph accumulation but also fibrosis resulting from fibroblast stimulation and excess adipose tissue due to adipocyte stimulation."
+        }
+      ]
+    },
+    {
+      "text": "The same lymphatic problems may affect the lungs, leading to fluid around the lungs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lymphatic involvement is often evoked to explain lymphedema, pleural effusion (particularly chylothorax) or nail discoloration"
+        }
+      ]
+    },
+    {
+      "text": "Fibrosis under the nail bed may slow nail growth and make nails thick.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Defective lymphatic drainage might be responsible for the slow growth and thickened nails observed in YNS, and may reflect subungual tissue sclerosis leading to lymphatic obstruction."
+        }
+      ]
+    },
+    {
+      "text": "The three features do not always appear together and can develop one after another over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The three components are not necessarily present simultaneously, and may appear individually and sequentially, thereby making YNS diagnosis difficult."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present at birth or develop before the age of 10, though this is very rare.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pediatric forms are very rarely reported: YNS may be present at birth (congenital) or develop before the age of 10 years."
+        }
+      ],
+      "age": "Birth to 10 years",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition most often appears in adults over 50 years old.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS most often occurs in adults over 50 years old, with no sex predominance."
+        }
+      ],
+      "age": "Over 50",
+      "title": "Older adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Nails become yellow and thickened. The normal nail shape and cuticle may disappear, and the nail may separate from the nail bed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nail discoloration varies from pale yellow to more or less dark greenish. The nail plate becomes thickened, with an enhanced transverse curvature (overcurvature), sometimes with a notable hump, cross-ridging, very hard (scleronychia) and difficult-to-trim nail, and cuticle disappearance."
+        },
+        {
+          "src": "S6",
+          "quote": "Onycholysis (distal nail plate–nail bed separation) may occur with possible proximal spreading, leading to complete nail shedding."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nail changes"
+    },
+    {
+      "text": "Chronic cough, fluid around the lungs, and widening of the airways can occur.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chronic cough is the most frequent pulmonary manifestation seen in 56% of YNS patients, with pleural effusions found in 14–46% of the patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Bronchiectasias are present in 44%."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Respiratory disease"
+    },
+    {
+      "text": "Inflammation of the sinuses is common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Acute or chronic rhinosinusitis is very common in YNS patients, estimated between 14 and 83%."
+        }
+      ],
+      "part": "Sinuses and nose",
+      "name": "Sinusitis"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with suspected yellow nail syndrome should have a fungal examination of the nails and be referred to a lung specialist.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We suggest that patients with suspected YNS undergo mycologic examination and referral to pulmonology."
+        }
+      ],
+      "organ": "Nails and lungs",
+      "test": "Fungal nail test and lung specialist review",
+      "who": "People with suspected yellow nail syndrome",
+      "start": "When suspected",
+      "repeat": ""
+    },
+    {
+      "text": "Vaccinations against flu and pneumococci are strongly recommended for people with this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Vaccinations against flu and pneumococci are strongly recommended."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Flu and pneumococcal vaccines",
+      "who": "People with yellow nail syndrome",
+      "start": "Ongoing",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical findings and ruling out other causes. The three main features do not always appear at the same time, which can make diagnosis difficult. A fungal nail infection must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The diagnosis is based on the clinical findings and the exclusion of other possible causes, and the pathogenesis is poorly understood."
+        },
+        {
+          "src": "S6",
+          "quote": "The three components are not necessarily present simultaneously, and may appear individually and sequentially, thereby making YNS diagnosis difficult."
+        },
+        {
+          "src": "S6",
+          "quote": "Nail infection or mycosis should be ruled out before considering YNS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Nail fungus can cause yellow discoloration and must be ruled out before considering this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nail infection or mycosis should be ruled out before considering YNS. Candida-, Aspergillus- or dermatophyte-caused nail mycosis may cause such discoloration."
+        }
+      ],
+      "name": "Nail fungus"
+    },
+    {
+      "text": "Certain drugs used for rheumatoid arthritis, especially thiol compounds like bucillamine and penicillamine, can cause similar nail changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "d-Penicillamine, bucillamine and tiopronin are three thiol compounds used for long-term treatment of rheumatoid arthritis. For the rare cases of drug-related YNS, nail discoloration was the first manifestation in 88% of them"
+        }
+      ],
+      "name": "Drug-induced nail changes"
+    },
+    {
+      "text": "Other nail conditions such as psoriasis, lichen planus, and chronic paronychia are considered in the differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In children and adults, differential diagnoses include planus lichen, psoriasis or alopecia areata, chronic paronychia, onychogryphosis and acquired pachyonychia."
+        }
+      ],
+      "name": "Other nail conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral vitamin E alone has been used, but with incomplete or inconsistent results.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Oral vitamin E is the only agent that successfully treated YNS. Oral α-tocopherol (vitamin E) was frequently prescribed at 1000–1200 IU/day, with incomplete or inconstant efficacy."
+        }
+      ],
+      "name": "Oral vitamin E",
+      "use": "Nail changes",
+      "watch": "Incomplete or inconsistent efficacy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical vitamin E applied to the nails has been studied in small trials. One small study showed improvement, but a randomized trial in three siblings found no significant benefit over placebo.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "After 6 months of therapy, the three nails treated with active solution showed marked clinical improvement and a corresponding increase in nail growth rates."
+        },
+        {
+          "src": "S12",
+          "quote": "We found that vitamin E solution had no significant effect (p = 0.84) on fingernail growth or the global appearance score (p = 1.0) when compared with placebo."
+        }
+      ],
+      "name": "Topical vitamin E",
+      "use": "Nail changes",
+      "watch": "Results are mixed; a randomized trial in three siblings found no significant benefit.",
+      "standing": "In use"
+    },
+    {
+      "text": "For pleural effusions, surgical options include pleurodesis, decortication, and pleural-peritoneal shunts. These have shown partial or complete responses in a majority of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical intervention of recurrent and/or large pleural effusions is useful: decortication/pleurectomy, pleurodesis (talc, picibanil, quinacrine) and pleural–peritoneal shunts were the most effective treatments of symptomatic pleural effusions with, respectively, 89, 82 and 67% partial or complete responses."
+        }
+      ],
+      "name": "Surgical treatment of pleural effusions",
+      "use": "Fluid around the lungs",
+      "watch": "Reserved for recurrent or large effusions.",
+      "standing": "In use"
+    },
+    {
+      "text": "Octreotide, a somatostatin analogue, has been used to treat pleural effusions and chylous ascites. It can reduce chylous fluid but may lose effect over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Octreotide, a somatostatin analog, was also used to treat YNS pleural effusions or chylous ascites and lymphedema, and generated positive responses."
+        },
+        {
+          "src": "S6",
+          "quote": "One initial octreotide responder became “resistant”, suggesting tachyphylaxis to long-lasting treatment"
+        }
+      ],
+      "name": "Octreotide",
+      "use": "Pleural effusions and chylous ascites",
+      "watch": "May lose effect with long-term use.",
+      "standing": "In use"
+    },
+    {
+      "text": "Lymphedema is managed with compression bandages, skin care, exercises, and manual lymph drainage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lymphedema treatment is based on low-stretch bandages and the wearing of elastic compression garments combined with skin care, exercises and, as needed, manual lymph drainage."
+        }
+      ],
+      "name": "Compression therapy and lymphedema management",
+      "use": "Swelling in the legs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For bronchiectasis with chronic sputum, antibiotic prophylaxis and chest physiotherapy are used to help manage symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antibiotic prophylaxis is prescribed for bronchiectasia with chronic sputum production."
+        },
+        {
+          "src": "S6",
+          "quote": "Physiotherapy training (postural drainage, chest physiotherapy, flutter valve), combined or not with antibiotic prophylaxis, is also prescribed to help patients self-manage their chronic expectoration."
+        }
+      ],
+      "name": "Antibiotics and chest physiotherapy",
+      "use": "Bronchiectasis and chronic cough",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For chronic sinusitis, treatments include antibiotics, nasal steroids, saline irrigation, and decongestants. Endoscopic sinus surgery may be needed if medications do not work well.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment of chronic sinusitis is not specific for YNS patients but global responses to medications, including short-course oral antibiotics, topical intranasal steroids, saline irrigation and topical or oral decongestant, are poor."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgical procedures may be necessary and are essentially based on endoscopic sinus surgery"
+        }
+      ],
+      "name": "Sinusitis treatment",
+      "use": "Sinus inflammation",
+      "watch": "Responses to medications are often poor.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "A familial form has been very rarely described. The few reported family cases appear to follow a dominant pattern, but there is no genetic evidence to support this.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A familial form of YNS has very rarely been described, affecting two siblings or a family with eight cases in four sibships over two generations."
+        },
+        {
+          "src": "S6",
+          "quote": "The very few reported familial cases mimic a dominant inheritance pattern, which is not supported by any genetic evidence."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "One study in a patient with this condition found that whole-exome sequencing was negative, suggesting no single gene cause was identified in that case.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "We performed clinical whole-exome sequencing, and the results were negative."
+        }
+      ],
+      "q": "Can genetic testing find the cause?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with lymphedema need to take care of their skin to prevent infections.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "skin/nail care (to detect and eliminate potential sites of entry for infection)"
+        }
+      ],
+      "title": "Skin care"
+    },
+    {
+      "text": "Learning self-bandaging techniques can help people manage their swelling at home and maintain independence.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The aim of learning self-bandaging is to improve the patient’s autonomy to manage his/her own lymphedema."
+        }
+      ],
+      "title": "Self-management"
+    },
+    {
+      "text": "Vaccinations against flu and pneumococci are strongly recommended.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Vaccinations against flu and pneumococci are strongly recommended."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does topical vitamin E help nail changes?",
+      "a": {
+        "text": "One small study found that topical vitamin E improved nail appearance and growth rate.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "After 6 months of therapy, the three nails treated with active solution showed marked clinical improvement and a corresponding increase in nail growth rates."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomized double-blind trial in three siblings found no significant benefit of topical vitamin E over placebo.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "We found that vitamin E solution had no significant effect (p = 0.84) on fingernail growth or the global appearance score (p = 1.0) when compared with placebo."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can rule out nail fungus or other causes of yellow nails?",
+        "Should I be referred to a lung specialist, and what tests will they do?",
+        "Could this be related to another condition I have?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What is the best way to manage my leg swelling at home?",
+        "How often should I have my lungs checked?",
+        "What signs of infection should I watch for in my legs or sinuses?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "Are there any new treatments being studied for this condition?",
+        "How can I reduce my risk of lung infections?",
+        "Should I have regular checks for other conditions that can be associated with this?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known. While lymphatic problems are often suggested, it is difficult to confirm them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "YNS etiology remains unknown but a role of lymphatic impairment is usually evoked."
+        },
+        {
+          "src": "S6",
+          "quote": "Lymphatic impairment is not easy to confirm."
+        }
+      ]
+    },
+    {
+      "text": "The role of titanium in causing the condition is hypothetical and unconfirmed. Titanium was found in other organs without causing nail changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Titanium’s hypothetical role remains possible, but probably not sufficient, because its presence in other organs (liver, spleen, lymph nodes, lung) of autopsied patients was not accompanied with nail yellowing."
+        }
+      ]
+    },
+    {
+      "text": "There are no large, well-designed studies to determine the true effectiveness of the available treatments.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Data for use of the commonly chosen therapies for YNS remains inconclusive, with small studies and case reports showing mixed results of efficacy."
+        }
+      ]
+    }
+  ]
+}

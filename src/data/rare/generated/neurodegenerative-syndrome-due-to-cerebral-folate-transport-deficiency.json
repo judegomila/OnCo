@@ -1,0 +1,516 @@
+{
+  "orpha": "217382",
+  "slug": "neurodegenerative-syndrome-due-to-cerebral-folate-transport-deficiency",
+  "name": "Neurodegenerative syndrome due to cerebral folate transport deficiency",
+  "synonyms": [
+    "Cerebral folate deficiency",
+    "Cerebral folate transport deficiency",
+    "Folate receptor alpha deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:217382",
+      "url": "https://www.orpha.net/en/disease/detail/217382",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Al-Baradie 2014: Diagnosis and management of cerebral folate deficiency. A form of folinic acid-responsive seizures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25274592/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zhao 2017: The proton-coupled folate transporter (PCFT-SLC46A1) and the syndrome of systemic and cerebral folate deficiency of infancy: Hereditary folate malabsorption",
+      "url": "https://doi.org/10.1016/j.mam.2016.09.002",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Rossignol 2021: Cerebral Folate Deficiency, Folate Receptor Alpha Autoantibodies and Leucovorin (Folinic Acid) Treatment in Autism Spectrum Disorders: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.3390/jpm11111141",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pope 2019: Cerebral folate deficiency: Analytical tests and differential diagnosis",
+      "url": "https://doi.org/10.1002/jimd.12092",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "FDA label: Leucovorin Calcium",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10431e74-3aa0-42b2-9df3-5de81c0011cd",
+      "kind": "label"
+    },
+    "S12": {
+      "label": "FDA label: Wellcovorin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fc53cb8-739d-4c0d-b928-5103abcb4f73",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare inherited condition in which the brain cannot take in enough folate, a vitamin needed for nerve development. It usually starts in childhood and can cause seizures, movement problems, and delays in development. It is treatable with a form of folate called leucovorin.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "neurodegenerative syndrome due to cerebral folate transport deficiency. orpha:217382. also called: cerebral folate deficiency; cerebral folate transport deficiency; folate receptor alpha deficiency. genes: folr1. age of onset: childhood. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S2",
+        "quote": "This FRα defect causes a cerebral folate transport deficiency (MIM 136430), a progressive neurological disorder of late infantile onset that is characterized by psychomotor regression, epilepsy, and disturbed brain myelination as well as a depletion of white matter choline and often inositol."
+      },
+      {
+        "src": "S11",
+        "quote": "For the treatment of cerebral folate transport deficiency in adult and pediatric patients who have a confirmed variant in the folate receptor 1 gene (FOLR1-CFTD). ( 1.2 )"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cerebral folate transport deficiency is an autosomal recessive condition caused by changes in the FOLR1 gene. The FOLR1 gene makes a protein called folate receptor alpha, which sits on the choroid plexus, the part of the brain that makes the fluid around the brain and spinal cord. This protein is the main way folate gets from the blood into the brain. When it does not work, folate levels in the blood are normal, but folate levels in the cerebrospinal fluid are very low.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "genes: folr1. age of onset: childhood. inheritance: autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the FOLR1 gene are associated with severely reduced concentrations of CSF 5-MTHF indicating that its gene product, folate receptor alpha (FRα), plays a crucial role in this transport process."
+        },
+        {
+          "src": "S2",
+          "quote": "The choroid plexus is rich in FRα, and is the main site of folate delivery to the brain."
+        },
+        {
+          "src": "S5",
+          "quote": "Cerebral folate deficiency is typically defined as a deficiency of the major folate species 5-methyltetrahydrofolate in the cerebrospinal fluid (CSF) in the presence of normal peripheral total folate levels."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than one case per million people worldwide. It is inherited in an autosomal recessive pattern. The condition has been reported in families from Finnish, German, Italian, Turkish, Azerbaijani and Gambian backgrounds, with a high percentage of consanguineous marriages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "These patients were Finnish, German, Italian, Turkish, Azerbaijani Gambian background with a high percentage of consanguineous marriages."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually begin in late infancy or early childhood. They can include developmental delay, seizures, movement problems such as unsteady walking, and changes in behaviour that may look like autism. Brain scans often show delayed or reduced myelination, which is the coating that insulates nerve fibres, and shrinkage of the cerebellum, the part of the brain that helps with balance and movement. Blood tests for folate are normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        },
+        {
+          "src": "S2",
+          "quote": "Apart from slow background and multifocal epileptiform activity in the EEG, most showed delayed myelination or hypomyelination of the cerebral white matter with pronounced cerebellar atrophy."
+        },
+        {
+          "src": "S2",
+          "quote": "The serum folate was also normal (30.7 nmol/L, normal: 12-33). The CSF 5-MTHF was low (7 nmol/l, normal: 40-128)"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a spinal tap to measure folate in the cerebrospinal fluid, specifically a form called 5-methyltetrahydrofolate. In this condition, levels are very low, often 5 nanomoles per litre or below, while blood folate is normal. Genetic testing for the FOLR1 gene can confirm the diagnosis. It is important to consider this condition in children with hard-to-control seizures, developmental delay, or autism-like features, because it is treatable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All the 10 cases had ‘extremely low’ CSF 5-MTHF levels of ≤5 nmol/l."
+        },
+        {
+          "src": "S2",
+          "quote": "The lower the CSF 5-MTHF level, the higher are the chances of having a FOLR1 gene mutation, as 71% (10 out of 14) with levels ≤5 nmol/l had it, but it should still be considered in compatible clinical and radiological settings as seen with our cases."
+        },
+        {
+          "src": "S2",
+          "quote": "In conclusion, patients presenting with intractable seizures beyond the neonatal period, especially in the setting of otherwise, unexplained global developmental delay or of features consistent with autistic spectrum disorder calls for consideration of cerebral folate deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with leucovorin, also known as folinic acid, has been shown to improve symptoms in reported cases. In one study, treatment led to seizure control, improved walking, and better social interaction. The FDA has approved leucovorin for this condition in people with a confirmed FOLR1 gene change. Because the condition is so rare, most of the evidence comes from small case reports and case series, and long-term outcomes are not fully known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The response to treatment with folinic acid was dramatic with improvement in social interaction, mobility, and complete seizure control."
+        },
+        {
+          "src": "S11",
+          "quote": "For the treatment of cerebral folate transport deficiency in adult and pediatric patients who have a confirmed variant in the folate receptor 1 gene (FOLR1-CFTD). ( 1.2 )"
+        },
+        {
+          "src": "S11",
+          "quote": "Safety information for the treatment of FOLR1-CFTD with oral leucovorin is limited. The available evidence is based on published case reports [see Clinical Studies ( 14.1 )]."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life"
+        }
+      ],
+      "value": "Childhood, often within the first 3 years"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FOLR1."
+        }
+      ],
+      "value": "FOLR1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FOLR1 gene means the body makes a folate receptor alpha protein that does not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A novel mutation in the FOLR1 gene was found. The mutation in this gene is shown to affect CSF folate transport leading to cerebral folate deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the FOLR1 gene are associated with severely reduced concentrations of CSF 5-MTHF indicating that its gene product, folate receptor alpha (FRα), plays a crucial role in this transport process."
+        }
+      ]
+    },
+    {
+      "text": "The brain is left without enough folate, which it needs for maintaining the myelin coating on nerve fibres and for making certain chemicals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The 5-MTHF is the precursor of the methyl-group donor S-adenosylmethionine, which is used in more than 100 chemical reactions. The methylation of arginine at position 107 within myelin basic protein is necessary to maintain stability of CNS myelin, and this might explain the hypomyelination seen in our cases."
+        }
+      ]
+    },
+    {
+      "text": "Without enough folate, the brain's nerve fibres are not properly coated, leading to seizures, movement problems, and delays in development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This FRα defect causes a cerebral folate transport deficiency (MIM 136430), a progressive neurological disorder of late infantile onset that is characterized by psychomotor regression, epilepsy, and disturbed brain myelination as well as a depletion of white matter choline and often inositol."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms usually begin in late infancy or early childhood, often within the first three years of life. Early signs can include developmental delay, unsteady movements, and seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        }
+      ],
+      "age": "Late infancy to early childhood (within first 3 years)",
+      "title": "Early signs"
+    },
+    {
+      "text": "As the child grows, movement problems such as unsteady walking, jerky or twisting movements, and difficulty with balance may become more noticeable. Behavioural changes, including features that look like autism, can also develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        }
+      ],
+      "age": "Early to middle childhood",
+      "title": "Movement and behaviour changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main part of the body affected. Folate cannot get into the brain in enough amounts, which leads to problems with the myelin coating on nerve fibres, seizures, and delays in development. Brain scans may show reduced myelination and shrinkage of the cerebellum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This FRα defect causes a cerebral folate transport deficiency (MIM 136430), a progressive neurological disorder of late infantile onset that is characterized by psychomotor regression, epilepsy, and disturbed brain myelination as well as a depletion of white matter choline and often inositol."
+        },
+        {
+          "src": "S2",
+          "quote": "Apart from slow background and multifocal epileptiform activity in the EEG, most showed delayed myelination or hypomyelination of the cerebral white matter with pronounced cerebellar atrophy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Movement is often affected. Children may have an unsteady walk and difficulty with balance. These movement problems can improve with treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The response to treatment with folinic acid was dramatic with improvement in social interaction, mobility, and complete seizure control."
+        },
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The key test is a spinal tap to measure folate in the cerebrospinal fluid. In this condition, a form of folate called 5-methyltetrahydrofolate is very low in the fluid, while blood folate levels are normal. This difference is what makes the condition hard to spot without the specific test.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cerebral folate deficiency is typically defined as a deficiency of the major folate species 5-methyltetrahydrofolate in the cerebrospinal fluid (CSF) in the presence of normal peripheral total folate levels."
+        },
+        {
+          "src": "S2",
+          "quote": "The serum folate was also normal (30.7 nmol/L, normal: 12-33). The CSF 5-MTHF was low (7 nmol/l, normal: 40-128)"
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the FOLR1 gene can confirm the diagnosis. In reported cases, very low cerebrospinal fluid folate levels, at 5 nanomoles per litre or below, were strongly linked to a FOLR1 gene change, with 10 out of 14 children at that level having the change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower the CSF 5-MTHF level, the higher are the chances of having a FOLR1 gene mutation, as 71% (10 out of 14) with levels ≤5 nmol/l had it, but it should still be considered in compatible clinical and radiological settings as seen with our cases."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans, such as MRI, can show delayed or reduced myelination and shrinkage of the cerebellum, which support the diagnosis but are not specific to this condition. An EEG, a test that records brain electrical activity, often shows slow background activity and epileptic discharges.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apart from slow background and multifocal epileptiform activity in the EEG, most showed delayed myelination or hypomyelination of the cerebral white matter with pronounced cerebellar atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed because blood folate levels are normal, and the symptoms can look like other conditions such as autism or other causes of developmental delay and seizures. It is important to think about this condition in children with hard-to-control seizures and developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In conclusion, patients presenting with intractable seizures beyond the neonatal period, especially in the setting of otherwise, unexplained global developmental delay or of features consistent with autistic spectrum disorder calls for consideration of cerebral folate deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "The serum folate was also normal (30.7 nmol/L, normal: 12-33). The CSF 5-MTHF was low (7 nmol/l, normal: 40-128)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for autism spectrum disorder, because autistic behaviour can be part of the presentation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        }
+      ],
+      "name": "Autism spectrum disorder"
+    },
+    {
+      "text": "It can also be mistaken for other causes of seizures and developmental delay, such as pyridoxine-dependent epilepsy, which is caused by a change in a different gene called ALDH7A1. In pyridoxine-dependent epilepsy, certain peaks appear on a test of cerebrospinal fluid chemicals, while in this condition those peaks are not present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Folinic acid-responsive seizures (FARS) are a rare treatable cause of neonatal epilepsy. They have characteristic peaks on CSF monoamine metabolite analysis, and have mutations in the ALDH7A1 gene, characteristically found in pyridoxine-dependent epilepsy."
+        },
+        {
+          "src": "S2",
+          "quote": "They had very low 5-methyltetrahydrofolate (5-MTHF) in CSF with no systemic folate deficiency and no characteristic peaks on neurotransmitter metabolite chromatogram."
+        }
+      ],
+      "name": "Pyridoxine-dependent epilepsy"
+    },
+    {
+      "text": "Hereditary folate malabsorption is another condition that can cause low folate in the brain, but it is caused by a change in a different gene and also causes low folate in the blood. In this condition, blood folate is normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loss of PCFT function, as occurs in the autosomal recessive disorder \"hereditary folate malabsorption\" (HFM), results in a syndrome characterized by severe systemic and cerebral folate deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "They had very low 5-methyltetrahydrofolate (5-MTHF) in CSF with no systemic folate deficiency"
+        }
+      ],
+      "name": "Hereditary folate malabsorption"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Leucovorin, also known as folinic acid, is the main treatment. It is a form of folate that can get into the brain by a different route than the one that is blocked in this condition. The FDA has approved leucovorin for this condition in people with a confirmed FOLR1 gene change. In reported cases, treatment led to seizure control, improved walking, and better social interaction. The evidence is based on small case reports, so long-term outcomes are not fully known.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "For the treatment of cerebral folate transport deficiency in adult and pediatric patients who have a confirmed variant in the folate receptor 1 gene (FOLR1-CFTD). ( 1.2 )"
+        },
+        {
+          "src": "S2",
+          "quote": "The response to treatment with folinic acid was dramatic with improvement in social interaction, mobility, and complete seizure control."
+        },
+        {
+          "src": "S11",
+          "quote": "Safety information for the treatment of FOLR1-CFTD with oral leucovorin is limited. The available evidence is based on published case reports [see Clinical Studies ( 14.1 )]."
+        },
+        {
+          "src": "S4",
+          "quote": "d,l -leucovorin is a reduced (active) form of folate which can enter the CNS through the RFC and has been reported to normalize 5-MTHF levels in the CSF in individuals with CFD."
+        }
+      ],
+      "name": "Leucovorin (folinic acid)",
+      "use": "To treat cerebral folate transport deficiency in people with a confirmed FOLR1 gene change",
+      "watch": "Hypersensitivity reactions, including anaphylaxis and hives, have been reported. The medicine should not be used in people with a history of any hypersensitivity reaction to leucovorin, levoleucovorin, folic acid, or any component of the medicine. Safety information is limited and based on case reports.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Wellcovorin is a form of leucovorin, a folate medicine. It is approved for the treatment of cerebral folate transport deficiency in adults and children who have a confirmed change in the FOLR1 gene. The main risk is an allergic reaction, which can be severe. It should not be used in people who have had any allergic reaction to leucovorin, levoleucovorin, folic acid, or any part of the medicine. It is not recommended for people with a deficiency of the enzyme methenyltetrahydrofolate synthetase. There are not enough data on its use in pregnancy for this condition, and it is not known whether it passes into breast milk. Large amounts of folic acid can reduce the effect of some seizure medicines and may increase seizures in some children.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "WELLCOVORIN is a folate analog indicated: • To reduce the toxicity of: o Methotrexate in adult patients with impaired methotrexate elimination, and o Folic acid antagonists or dihydrofolate reductase (DHFR) inhibitors following an overdose in adult patients. ( 1.1 ) • For the treatment of cerebral folate transport deficiency in adult and pediatric patients who have a confirmed variant in the folate receptor 1 gene (FOLR1-CFTD). ( 1.2 )"
+        },
+        {
+          "src": "S12",
+          "quote": "WELLCOVORIN is contraindicated for the treatment of folic acid antagonist or DHFR inhibitor toxicity in patients with a history of a severe hypersensitivity reaction and for the treatment of FOLR1-CFTD in patients with a history of any hypersensitivity reaction to leucovorin, levoleucovorin, folic acid, or any component of WELLCOVORIN [see Contraindications ( 4 )] ."
+        },
+        {
+          "src": "S12",
+          "quote": "WELLCOVORIN is not recommended for use in patients with a deficiency of methenyltetrahydrofolate synthetase (MTHFS) because MTHFS is a primary enzyme in the metabolism of leucovorin to 5‑methenyltetrahydrofolate (5-MTHF) [see Clinical Pharmacology ( 12.3 )] ."
+        },
+        {
+          "src": "S12",
+          "quote": "There are no adequate data on the use of leucovorin for the treatment of FOLR1-CFTD in pregnant women. Adequate animal reproductive and developmental studies have not been conducted with leucovorin."
+        },
+        {
+          "src": "S12",
+          "quote": "There are no data on the presence of leucovorin in human milk, the effects on the breastfed infant, or the effects on milk production."
+        },
+        {
+          "src": "S12",
+          "quote": "Folic acid in large amounts may counteract the antiepileptic effect of phenobarbital, phenytoin, and primidone, and increase the frequency of seizures in susceptible pediatric patients [see Drug Interactions ( 7.1 )] ."
+        }
+      ],
+      "name": "Wellcovorin",
+      "use": "Treatment of cerebral folate transport deficiency in adults and children with a confirmed FOLR1 gene variant",
+      "watch": "Allergic reactions, including severe ones; not recommended in methenyltetrahydrofolate synthetase deficiency; large amounts of folic acid may reduce the effect of some seizure medicines",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "In the reported case of two siblings, the parents were from a family with consanguineous marriage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two siblings born to Saudi parents with first degree consanguinity at term through normal vaginal delivery, the boy weighing 2.6kg (second in birth order), and the girl weighing 2.5kg (third in birth order) had uneventful pregnancy, delivery, and early neonatal period."
+        }
+      ],
+      "q": "What does this mean for our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Treatment has been associated with improved mobility in reported cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The response to treatment with folinic acid was dramatic with improvement in social interaction, mobility, and complete seizure control."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Behavioural features that look like autism can be part of the condition. Treatment has been associated with improved social interaction in reported cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The response to treatment with folinic acid was dramatic with improvement in social interaction, mobility, and complete seizure control."
+        },
+        {
+          "src": "S2",
+          "quote": "All of them with FOLR1 mutation presented initial with symptoms such as developmental delay, ataxia, and seizures within the first 3 years of life, and most of them developed motor deficits as well as behavioral abnormalities including autistic behavior."
+        }
+      ],
+      "title": "Behaviour and mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to do to find out if this is the cause of our child's symptoms?",
+        "How likely is it that our child has this condition, given their symptoms?",
+        "What should we watch for at home that would mean we need to seek help quickly?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the expected benefits of treatment, and how quickly might we see them?",
+        "What are the possible side effects, and what should we do if we notice them?",
+        "How long will treatment need to continue, and how will we know if it is working?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "What does this mean for our other children or future pregnancies?",
+        "What kind of support services can we access for our child's development and education?",
+        "Are there any genetic tests we can have for the rest of the family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

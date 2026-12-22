@@ -1,0 +1,564 @@
+{
+  "orpha": "35069",
+  "slug": "pla2g6-related-neurodegeneration-infantile-onset",
+  "name": "PLA2G6-related neurodegeneration, infantile-onset",
+  "synonyms": [
+    "INAD",
+    "Infantile neuroaxonal dystrophy",
+    "Infantile PLAN",
+    "Infantile phospholipase A2-associated neurodegeneration",
+    "Seitelberger disease",
+    "PLA2G6-associated neurodegeneration, infantile-onset"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35069",
+      "url": "https://www.orpha.net/en/disease/detail/35069",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iodice 2017: Infantile neuroaxonal dystrophy and PLA2G6-associated neurodegeneration: An update for the diagnosis",
+      "url": "https://doi.org/10.1016/j.braindev.2016.08.012",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fatima 2024: Infantile Neuroaxonal Dystrophy: Case Report and Review of Literature",
+      "url": "https://doi.org/10.3390/medicina60081322",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "González-Sánchez 2025: Infantile neuroaxonal dystrophy: Molecular mechanisms and pathogenesis of PLA2G6-associated neurodegeneration",
+      "url": "https://doi.org/10.3934/neuroscience.2025011",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Altuame 2020: The natural history of infantile neuroaxonal dystrophy",
+      "url": "https://doi.org/10.1186/s13023-020-01355-2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "PLA2G6-related neurodegeneration, infantile-onset, is a rare inherited condition that damages the nerves in the brain and body. It usually starts in the first two years of life, when a child loses skills they had already learned, such as walking and talking.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Infantile neuroaxonal dystrophy is a rare neurodegenerative disorder characterized by infantile onset of rapid motor and cognitive regression and hypotonia evolving into spasticity."
+      },
+      {
+        "src": "S4",
+        "quote": "Originally described by Seitelberger in the 1950s , the classical form of the disease manifests in the first two years of life, although there are phenotypic variants with later onset"
+      },
+      {
+        "src": "S4",
+        "quote": "Infantile neuroaxonal dystrophy (INAD), also known as PLA2G6 -associated neurodegeneration (PLAN), is a rare, early-onset, autosomal recessively inherited neurodegenerative disease belonging to the group of neurodegenerations with brain iron accumulation (NBIA)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by changes in both copies of the PLA2G6 gene, which is passed from both parents in an autosomal recessive pattern. The gene makes an enzyme that helps repair cell membranes. When this enzyme does not work, damaged membranes build up in nerve cells, leading to their gradual loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "INAD results from pathogenic variants in the PLA2G6 gene located on chromosome 22q13.1 and is inherited as autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "The main cause of this disease is bi-allelic mutations in the PLA2G6 gene, which codes for the enzyme phospholipase A2 type VI."
+        },
+        {
+          "src": "S3",
+          "quote": "This enzyme hydrolyses glycerophospholipids, contributing an essential step in axonal and synaptic phospholipid membrane remodeling. Pathogenic variations lead to the inability to repair oxidative damage to membranes."
+        },
+        {
+          "src": "S4",
+          "quote": "loss of iPLA2-VIA function is associated with functional and structural abnormalities, especially in neurons, where damaged membranes accumulate as spheroids, leading to early cell death and neurodegeneration ."
+        }
+      ]
+    },
+    {
+      "text": "The first signs are often a delay in reaching motor milestones or a loss of skills already achieved, such as walking or talking. This is followed by a gradual loss of balance, weakness, and stiffness in the limbs. Over time, the child may lose the ability to walk, sit, or speak, and may develop problems with swallowing and breathing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In our cohort, speech impairment and loss of gross motor milestones were the earliest signs of the disease. As the disease progressed, loss of fine motor milestones and bulbar dysfunction were observed."
+        },
+        {
+          "src": "S4",
+          "quote": "The first symptoms usually appear between 6 months and 3 years of age –,, with a typical onset around 12 months, after an initial period of apparently normal or discreetly slowed development –,."
+        },
+        {
+          "src": "S3",
+          "quote": "Developmental regression initially affects speech and gross motor functions, followed later by the affection of fine motor and bulbar functions. This usually manifests as truncal hypotonia, spastic quadriparesis, progressive cognitive decline, loss of vocalization, and bulbar dysfunctions."
+        },
+        {
+          "src": "S3",
+          "quote": "Eventually, it progresses to life-threatening symptoms, including breathing difficulties, which limit the life expectancy to 5-10 years."
+        }
+      ]
+    },
+    {
+      "text": "A scan of the brain (MRI) can show shrinkage of the cerebellum, the part of the brain that controls balance. In some cases, it may also show a build-up of iron in certain areas of the brain. However, an early scan can be normal, so a normal result does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MRI may reveal early cerebellar atrophy and a low-intensity signal in the globus pallidus on iron-sensitive sequences, indicative of iron accumulation."
+        },
+        {
+          "src": "S3",
+          "quote": "Imaging may be completely normal in some patients, as was the case in our patient during the first presentation, making it insufficient to rule out INAD based on radiological findings only and necessitating follow-up imaging later."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for this condition. Care focuses on managing symptoms and preventing complications. This includes physiotherapy to keep joints moving, speech and swallowing therapy, and support for breathing. A team of different specialists usually works together to care for the child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no specific curative treatments available for patients with INAD. They are treated conservatively with analgesics and physiotherapy with vigilance for complications."
+        },
+        {
+          "src": "S4",
+          "quote": "The clinical management of INAD requires a multidisciplinary approach. Symptomatic treatment by physiotherapy is essential from the early stages to maintain joint mobility and prevent contractures . Similarly, respiratory support becomes increasingly important as INAD progresses –,,"
+        },
+        {
+          "src": "S4",
+          "quote": "Speech therapy also helps to address speech and swallowing difficulties and to anticipate future communication needs ,,."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing into new treatments, including gene therapy and drugs that target the underlying problems in the cells. Some of these are being tested in small studies, but none are approved for use in people yet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While potential genetic therapies for treatment are being developed, they are yet to be approved for use, and management remains essentially supportive."
+        },
+        {
+          "src": "S4",
+          "quote": "However, various therapeutic strategies are being investigated, including gene therapy to correct the genetic defect, as well as approaches to modulate pathological pathways such as lipid peroxidation and iron accumulation."
+        },
+        {
+          "src": "S4",
+          "quote": "RT001 was also evaluated in two subjects with INAD, aged 34 and 10 months . Treatment was well tolerated, with no drug-related adverse events, and plasma levels of deuterated fatty acids reached and maintained the intended target."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "INAD is very rare, estimated to affect 1:1,000,000 children worldwide."
+        }
+      ],
+      "value": "1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The first symptoms usually appear between 6 months and 3 years of age –,, with a typical onset around 12 months, after an initial period of apparently normal or discreetly slowed development –,."
+        }
+      ],
+      "value": "6 months to 3 years"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A key feature on a brain scan",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebellar atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cerebellar atrophy"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Breathing problems can be a serious complication of this condition, especially as it progresses. This is because the muscles used for swallowing and breathing can become weak.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eventually, it progresses to life-threatening symptoms, including breathing difficulties, which limit the life expectancy to 5-10 years."
+        },
+        {
+          "src": "S4",
+          "quote": "Bulbar dysfunction is also a common cause of respiratory complications and death ,,,"
+        }
+      ],
+      "sign": "Trouble breathing, especially if it is getting worse or happens with choking"
+    },
+    {
+      "text": "Choking when eating or drinking can be a sign that the muscles used for swallowing are weakening. This can lead to food or liquid going into the lungs, which can cause a serious infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bulbar dysfunction, such as dysphagia, choking, or drooling, may progress to the need for a crushed diet or nasogastric tube feeding or gastrostomy . Bulbar dysfunction is also a common cause of respiratory complications and death ,,,"
+        }
+      ],
+      "sign": "Choking or coughing when eating or drinking"
+    }
+  ],
+  "how": [
+    {
+      "text": "A child inherits two changed copies of the PLA2G6 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The gene does not make a working enzyme, so the body cannot repair damaged cell membranes in nerve cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenic variations lead to the inability to repair oxidative damage to membranes."
+        },
+        {
+          "src": "S4",
+          "quote": "loss of iPLA2-VIA function is associated with functional and structural abnormalities, especially in neurons, where damaged membranes accumulate as spheroids, leading to early cell death and neurodegeneration ."
+        }
+      ]
+    },
+    {
+      "text": "Damaged parts of the nerve cells build up, causing the nerves to swell and then break down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "loss of iPLA2-VIA function is associated with functional and structural abnormalities, especially in neurons, where damaged membranes accumulate as spheroids, leading to early cell death and neurodegeneration"
+        }
+      ]
+    },
+    {
+      "text": "As more nerve cells are lost, the child loses the skills they had learned, such as walking, talking, and controlling their muscles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In our cohort, speech impairment and loss of gross motor milestones were the earliest signs of the disease. As the disease progressed, loss of fine motor milestones and bulbar dysfunction were observed."
+        },
+        {
+          "src": "S4",
+          "quote": "loss of iPLA2-VIA function is associated with functional and structural abnormalities, especially in neurons, where damaged membranes accumulate as spheroids, leading to early cell death and neurodegeneration ."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first year of life, a child may seem to be developing normally, or there may be a slight delay in reaching milestones like sitting up or crawling.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The first symptoms usually appear between 6 months and 3 years of age –,, with a typical onset around 12 months, after an initial period of apparently normal or discreetly slowed development –,."
+        }
+      ],
+      "age": "0-12 months",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is affected, leading to a loss of thinking and learning skills. The cerebellum, which controls balance and coordination, often shrinks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebellar atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "This usually manifests as truncal hypotonia, spastic quadriparesis, progressive cognitive decline, loss of vocalization, and bulbar dysfunctions."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The nerves that connect the brain to the rest of the body can be damaged. This can cause weakness and stiffness in the arms and legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Peripheral axonal neuropathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic tetraparesis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The eyes can be affected, which may lead to a loss of vision. A child might have eyes that move in a jerky way (nystagmus) or eyes that do not line up (strabismus).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The muscles used for swallowing can become weak. This can make it hard to eat and drink safely.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bulbar dysfunction, such as dysphagia, choking, or drooling, may progress to the need for a crushed diet or nasogastric tube feeding or gastrostomy ."
+        }
+      ],
+      "part": "Throat and chest",
+      "name": "Throat and chest"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect this condition if a child is losing skills they had already learned. A scan of the brain (MRI) can show changes that are common in this condition, but an early scan can be normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnostic suspicion usually arises from the observation of progressive psychomotor delay, particularly when regression of previously acquired skills is evident, together with neurological signs such as central hypotonia, incipient spasticity, or loss of eye contact."
+        },
+        {
+          "src": "S3",
+          "quote": "Imaging may be completely normal in some patients, as was the case in our patient during the first presentation, making it insufficient to rule out INAD based on radiological findings only and necessitating follow-up imaging later."
+        },
+        {
+          "src": "S4",
+          "quote": "The most relevant neuroimaging findings include early cerebellar atrophy, which may particularly affect the vermis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other rare diseases that also cause a loss of skills in early childhood. For example, a condition called Schindler disease type I can look similar, but it is caused by a different gene and is diagnosed with different tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis in children with similar features of severe psychomotor disability, seizures, optic atrophy, blindness, and marked long-tract signs, at the age of around three can be a lysosomal storage disorder like Schindler disease type I, which is caused by mutations in a-N-acetylgalactosaminidase (NAGA)."
+        },
+        {
+          "src": "S3",
+          "quote": "This condition is diagnosed by the estimation of oligosaccharide levels in urine and assays of NAGA activity in leukocytes or fibroblasts."
+        }
+      ],
+      "name": "Schindler disease type I"
+    },
+    {
+      "text": "Other conditions in the same family of PLA2G6-related disorders, such as atypical neuroaxonal dystrophy, can look similar but may start later and progress more slowly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recessively inherited mutations of the PLA2G6 gene are causative of infantile neuroaxonal dystrophy and other PLA2G6-associated neurodegeneration, which includes conditions known as atypical neuroaxonal dystrophy, Karak syndrome and early-onset dystonia-parkinsonism with cognitive impairment."
+        },
+        {
+          "src": "S4",
+          "quote": "An atypical or juvenile form of PLAN, also known as atypical neuroaxonal dystrophy (ANAD), has also been described with a later onset in late childhood or adolescence and a slower progression ,,."
+        }
+      ],
+      "name": "Atypical neuroaxonal dystrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physiotherapy is used to help keep the child's joints moving and to prevent them from becoming stiff and fixed in one position (contractures).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptomatic treatment by physiotherapy is essential from the early stages to maintain joint mobility and prevent contractures ."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To keep joints moving and prevent stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Speech and swallowing therapy can help a child to communicate and to eat and drink safely. It can also help to plan for future communication needs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Speech therapy also helps to address speech and swallowing difficulties and to anticipate future communication needs ,,."
+        }
+      ],
+      "name": "Speech and swallowing therapy",
+      "use": "To help with communication and safe eating and drinking",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines such as baclofen or diazepam can be used to help with muscle stiffness (spasticity) and abnormal movements (dystonia). However, they may not work for everyone and can have side effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From a pharmacological point of view, baclofen, diazepam, or trihexyphenidyl are used for spasticity and dystonia, although their efficacy may be limited and require careful monitoring for side effects ,,,"
+        }
+      ],
+      "name": "Baclofen, diazepam, or trihexyphenidyl",
+      "use": "To help with muscle stiffness and abnormal movements",
+      "watch": "Limited effectiveness and possible side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "If a child has seizures, they can be treated with standard anti-seizure medicines, such as levetiracetam.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epileptic seizures, present in some patients, are treated with standard anticonvulsant drugs, adapted to each case. An example is the use of Levetiracetam ."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a child has trouble breathing, they may need extra support. This can include special breathing exercises, a machine to help with breathing at home, or in some cases, a small opening in the neck (tracheostomy) to help them breathe.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Proactive strategies are required and may include respiratory physiotherapy, the use of cough assistance devices, and, in selected cases, home noninvasive ventilation ."
+        },
+        {
+          "src": "S4",
+          "quote": "In cases of severe respiratory complications, a tracheostomy may be required ."
+        }
+      ],
+      "name": "Respiratory support",
+      "use": "To help with breathing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a child has trouble eating, a small tube can be put into the stomach to help with feeding. This is called a gastrostomy tube.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In cases of feeding difficulties, placement of a percutaneous endoscopic gastrostomy tube may be necessary."
+        }
+      ],
+      "name": "Gastrostomy tube",
+      "use": "To help with feeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called deferiprone, which removes iron from the body, has been tested in this condition. It did not show a clear benefit and is not recommended for use.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Iron chelating agents (such as Deferiprone) Reduce cerebral iron accumulation, which is observed on neuroimaging in some PLAN patients. They have been evaluated in PLAN patients, showing variable effects on cerebral iron on MRI but without evidence of clinical benefit. Not recommended for PLAN due to risks and lack of demonstrated clinical benefit."
+        }
+      ],
+      "name": "Deferiprone",
+      "use": "To remove iron from the brain",
+      "watch": "No clear benefit and possible risks",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive way. This means that a child must inherit two changed copies of the PLA2G6 gene, one from each parent, to have the condition. Parents who carry one changed copy are called carriers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Parallel analysis of parental WES revealed that both parents are heterozygous carriers."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "Genetic testing can be done for parents to see if they are carriers. For families who are at risk, there are options for testing before or during a pregnancy, such as preimplantation genetic testing or prenatal testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For parents at risk of having an INAD-affected child, it is important to provide preconception counseling and parental carrier testing to accurately predict recurrence risk. Subsequently, offering parents preimplantation genetic testing or prenatal testing, which have been previously performed successfully, is of importance."
+        }
+      ],
+      "q": "What testing is available for our family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could a normal brain scan mean my child does not have this condition?",
+        "What other conditions could look like this one?"
+      ]
+    },
+    {
+      "when": "About care",
+      "qs": [
+        "What kind of support will my child need at home and at school?",
+        "How can we help my child to eat and drink safely?",
+        "Who can help us with the emotional side of this diagnosis?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the new treatments being researched for this condition?",
+        "Can we take part in a research study?",
+        "What should we watch for as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some parts of the brain are more affected than others in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The underlying biology is still not precisely understood, and there are no specific treatments."
+        },
+        {
+          "src": "S4",
+          "quote": "There is selective vulnerability of certain CNS regions in INAD ,,."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why some children with the same gene changes have a different course of the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "differences in clinical presentation between individuals with the same mutations suggest the possible influence of modifying factors on the clinical phenotype, especially in atypical forms of PLAN, which is still under investigation ."
+        }
+      ]
+    }
+  ]
+}

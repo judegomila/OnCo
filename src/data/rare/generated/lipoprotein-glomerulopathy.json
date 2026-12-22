@@ -1,0 +1,607 @@
+{
+  "orpha": "329481",
+  "slug": "lipoprotein-glomerulopathy",
+  "name": "Lipoprotein glomerulopathy",
+  "synonyms": [
+    "LPG"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:329481",
+      "url": "https://www.orpha.net/en/disease/detail/329481",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Li 2022: An Updated Review and Meta Analysis of Lipoprotein Glomerulopathy",
+      "url": "https://doi.org/10.3389/fmed.2022.905007",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cambruzzi 2019: Pathogenesis, histopathologic findings and treatment modalities of lipoprotein glomerulopathy: A review",
+      "url": "https://doi.org/10.1590/2175-8239-jbn-2018-0148",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Song 2021: Case Report: A Pediatric Case of Lipoprotein Glomerulopathy in China and Literature Review",
+      "url": "https://doi.org/10.3389/fped.2021.684814",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Zhang 2025: A boy and his mother with lipoprotein glomerulopathy: Two case reports and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000041628",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Xin 2009: Successful treatment of patients with lipoprotein glomerulopathy by protein A immunoadsorption: a pilot study",
+      "url": "https://doi.org/10.1093/ndt/gfn555",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Lipoprotein glomerulopathy is a rare inherited kidney condition in which abnormal fat particles build up in the tiny filters of the kidney. This can cause large amounts of protein to leak into the urine and, over time, kidney failure.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Since it was first described in 1989, lipoprotein glomerulopathy (LPG) (OMIM: 611771 ) has been characterized as a rare glomerular disorder leading to nephrotic syndrome and/or kidney failure."
+      },
+      {
+        "src": "S2",
+        "quote": "LPG is characterized clinically by proteinuria and elevated concentrations of triglyceride-rich lipoproteins and their remnants, and histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells."
+      },
+      {
+        "src": "S2",
+        "quote": "As a “Mendelian disease” caused by a “single gene” with dominant inherited disease of incomplete penetrance, it also provides a disease model to explore pathogenic roles of APOE in some common diseases, such as Alzheimer's disease, type III hyperlipoproteinemia (HLP), and coronary artery disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lipoprotein glomerulopathy (LPG) is a rare kidney disease caused by changes in the APOE gene. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition, though not everyone who inherits it will develop symptoms. More than 200 cases have been reported worldwide, with most in Japan and China.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More than 200 cases of lipoprotein glomerulopathy (LPG) have been reported since it was first discovered 30 years ago."
+        },
+        {
+          "src": "S2",
+          "quote": "As a “Mendelian disease” caused by a “single gene” with dominant inherited disease of incomplete penetrance, it also provides a disease model to explore pathogenic roles of APOE in some common diseases, such as Alzheimer's disease, type III hyperlipoproteinemia (HLP), and coronary artery disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The majority of cases were reported in Japan and China."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by high levels of apolipoprotein E in the blood and the build-up of lipoprotein clots in the glomeruli, the filtering units of the kidney. On a kidney biopsy, these appear as layered material inside the glomerular capillaries. Unlike type III hyperlipoproteinemia, people with LPG rarely develop skin fatty deposits or early atherosclerosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPG is characterized clinically by proteinuria and elevated concentrations of triglyceride-rich lipoproteins and their remnants, and histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells."
+        },
+        {
+          "src": "S2",
+          "quote": "One of the most characteristic laboratory indicators of LPG is elevated serum apoE levels."
+        },
+        {
+          "src": "S3",
+          "quote": "LPG can resemble type III hyperlipoproteinemia, but atherosclerosis, corneal arcus, and cutaneous xanthomas are very uncommon."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, most people present with nephrotic syndrome. About 70% of patients have nephrotic syndrome. Without treatment, roughly half of people with LPG will progress to end-stage kidney disease over a period of 1 to 27 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In general, nephrotic syndrome may be present in ~70% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Without proper treatment, CKD will progress (, , –), and approximately half of patients will develop end-stage kidney disease over 1–27 years."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific cure for LPG. Immunosuppressants and steroids, which are often used for other kidney diseases, have not been shown to help. Treatment focuses on lowering blood lipids and reducing protein in the urine. Fibrates have been used, and some people have had their kidney function stabilised or improved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is still a lack of specific or targeted therapies for LPG. Most of the regimens available were based on lowering proteinuria and hyperlipidemia."
+        },
+        {
+          "src": "S2",
+          "quote": "Early in the history of LPG, the patient was often treated with glucocorticoids with or without immunosuppressants, similar to other nephrotic syndromes. However, it was soon proven ineffective."
+        },
+        {
+          "src": "S2",
+          "quote": "A small clinical contrast study based on 35 patients supported the efficacy of fibrates in LPG. After 12 months of treatment, their lipid profiles, proteinuria, and serum albumin improved, and their serum apoE decreased significantly with stable renal function."
+        }
+      ]
+    },
+    {
+      "text": "Kidney transplantation is an option for people who reach end-stage kidney disease, but the disease can come back in the new kidney. In reported cases, recurrence has been seen in all transplanted kidneys, usually within two years. This suggests the problem lies in the blood, not just the kidney itself.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All of five kidney transplants reported in the literature had LPG relapse, which were confirmed by renal graft biopsy within 2 years after transplantation."
+        },
+        {
+          "src": "S3",
+          "quote": "Recurrence in the transplanted kidney suggestes a pathogenic role of extraglomerular humoral component(s) resulting from abnormal lipoprotein metabolism, presumably linked to ApoE."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: APOE."
+        }
+      ],
+      "value": "APOE"
+    },
+    {
+      "text": "How it is passed in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age at diagnosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among all the cases, there were 137 males and 137 females, with an average age of diagnosis of 35 years old (from 7 to 72 years)."
+        }
+      ],
+      "value": "Average 35 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the APOE gene means the apolipoprotein E protein does not work properly. It may make it harder for the body to clear the fat particles it carries from the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trending evidence suggests that APOE gene mutations play an important role by potentially increasing the affinity of lipoproteins for the glomerular capillary wall or by enhancing the tendency of mutant apolipoproteins to form aggregates when concentrated."
+        },
+        {
+          "src": "S2",
+          "quote": "It was observed that the binding ability of apoE Kyoto and apoE Sendai to LDLR was significantly reduced to just 10 and <5%, respectively, compared to the wild type. The decrease in the apoE binding ability contributes to impaired degradation of lipoprotein and accumulation."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal protein and the fat particles it carries build up in the blood, leading to high levels of apolipoprotein E and triglycerides.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One of the most characteristic laboratory indicators of LPG is elevated serum apoE levels."
+        },
+        {
+          "src": "S2",
+          "quote": "LPG is characterized clinically by proteinuria and elevated concentrations of triglyceride-rich lipoproteins and their remnants, and histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells."
+        }
+      ]
+    },
+    {
+      "text": "These fat particles get trapped in the tiny blood vessels of the kidney's filtering units, the glomeruli, forming clots.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells"
+        }
+      ]
+    },
+    {
+      "text": "Blood clots form in the glomeruli. These are the tiny filters inside the kidney. People with Lipoprotein Glomerulopathy (LPG) have protein in their urine. If the condition is not treated, it usually leads to end-stage kidney disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPG is characterized clinically by proteinuria and elevated concentrations of triglyceride-rich lipoproteins and their remnants, and histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells."
+        },
+        {
+          "src": "S2",
+          "quote": "If left untreated, the disease usually progresses to end-stage kidney disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "About 60% of reported cases were diagnosed in young adults between 18 and 45 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It suggested that about 60% of the cases were diagnosed in young adults (18–45 years old)."
+        }
+      ],
+      "age": "18 to 45 years",
+      "title": "Young adults"
+    },
+    {
+      "text": "Children can be affected. In one review of Chinese cases, 18 children were identified, with an average age of 12 years. A 6-year-old boy was reported to have foamy urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There were 18 pediatric patients (male = 13; female = 5) with an average age of 12.0 ± 2.90 years (range, 7–17)."
+        },
+        {
+          "src": "S6",
+          "quote": "A 6-year-old boy was admitted to our hospital with a history of 6 months of experiencing foamy urine without apparent cause."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Children"
+    },
+    {
+      "text": "Older adults can also be diagnosed. The reported age range at diagnosis is from 7 to 72 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "with an average age of diagnosis of 35 years old (from 7 to 72 years)."
+        }
+      ],
+      "age": "Older adults",
+      "title": "Older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main organ affected. The filtering units (glomeruli) become blocked with fat clots, leading to protein in the urine and eventually kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPG is characterized clinically by proteinuria and elevated concentrations of triglyceride-rich lipoproteins and their remnants, and histologically characterized by lamellated lipoprotein thrombi in glomerular capillary lumina lacking foam cells."
+        },
+        {
+          "src": "S2",
+          "quote": "Since it was first described in 1989, lipoprotein glomerulopathy (LPG) (OMIM: 611771 ) has been characterized as a rare glomerular disorder leading to nephrotic syndrome and/or kidney failure."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidney"
+    },
+    {
+      "text": "Levels of apolipoprotein E are typically high. Some people may develop anaemia, which is a low red blood cell count.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One of the most characteristic laboratory indicators of LPG is elevated serum apoE levels."
+        },
+        {
+          "src": "S4",
+          "quote": "We also observed that 39 patients presented with unexplained anemia, especially 20 patients with Hb <90 g/L."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "In rare cases, fat deposits have been found in the heart's blood vessels. One person also developed a condition called atypical haemolytic uraemic syndrome, which affects small blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Morris et al. also reported that intravascular cardiac lipoproteinosis may be an extrarenal manifestation of LPG."
+        },
+        {
+          "src": "S2",
+          "quote": "A more recent case reported that a 21-year-old Malaysian-Swiss male with LPG developed atypical hemolytic uremic syndrome (aHUS)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A kidney biopsy is the main way to diagnose LPG. Under the microscope, the glomerular capillaries are swollen with pale, layered material that stains for fat. This is different from other kidney diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kidney biopsy is mandatory for the diagnosis of LPG, since there is no specific clinical or laboratory finding."
+        },
+        {
+          "src": "S2",
+          "quote": "The most typical pathological appearance of LPG under light microscopy is the dilatation of the glomerular capillary lumen filled with eosinophilic granular and vacuolar thrombosis."
+        },
+        {
+          "src": "S2",
+          "quote": "The thrombus is positive for oil red O or Sudan red and negative for silver or PAS staining, indicating the presence of a lipid component in the thrombus (, , –)."
+        },
+        {
+          "src": "S2",
+          "quote": "Under electron microscopy, lipoprotein thrombosis is characterized by a fingerprint-like concentric lamellar structure, sometimes referred to as a sand stone structure."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis. It is recommended for anyone with suspected LPG, even though the biopsy findings are often enough.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It was suggested that although genetic testing was not necessary for definitive diagnosis, it should be performed in patients with suspected LPG whenever possible to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "LPG can be missed because its symptoms are not specific. If steroids do not help, or if there is a family history of kidney disease, LPG should be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because LPG is difficult to distinguish from primary NS in pediatric patients, it is important to consider LPG as a differential diagnosis, especially in patients who have NS with atypical features (e.g., anemia), significant hypertension, family history of renal disease, or steroid resistance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition caused by the APOE gene. It also causes high blood fats, but it usually leads to skin fatty deposits and early atherosclerosis, which are rare in LPG. Type III hyperlipoproteinemia is caused by having two copies of a specific APOE change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In type III HLP, atherosclerotic cardiovascular disease and xanthomatosis are common, but they are rare in LPG."
+        },
+        {
+          "src": "S2",
+          "quote": "Type III HLP has always been found in individuals who are homozygous for apoE mutations (apoE2/2) and rare in heterozygous state."
+        }
+      ],
+      "name": "Type III hyperlipoproteinemia"
+    },
+    {
+      "text": "Conditions such as macroglobulinaemia nephropathy and cryoglobulinaemia nephropathy can also have material in the glomerular capillaries. The specific layered, fat-containing appearance of LPG on biopsy helps to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because the main pathological feature of LPG is lipoprotein thrombosis, it should be differentiated from other diseases with thrombotic substances, such as macroglobulinemia nephropathy and cryoglobulinemia nephropathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Under electron microscopy, lipoprotein thrombosis is characterized by a fingerprint-like concentric lamellar structure, sometimes referred to as a sand stone structure."
+        },
+        {
+          "src": "S2",
+          "quote": "The thrombus is positive for oil red O or Sudan red and negative for silver or PAS staining, indicating the presence of a lipid component in the thrombus (, , –)."
+        }
+      ],
+      "name": "Other kidney diseases with clots"
+    },
+    {
+      "text": "LPG can look like other causes of nephrotic syndrome, especially in children. If the condition does not respond to steroids, or if there are unusual features like anaemia or high blood pressure, LPG should be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because LPG is difficult to distinguish from primary NS in pediatric patients, it is important to consider LPG as a differential diagnosis, especially in patients who have NS with atypical features (e.g., anemia), significant hypertension, family history of renal disease, or steroid resistance."
+        }
+      ],
+      "name": "Primary nephrotic syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fibrates are cholesterol-lowering medicines. In a small study of 35 people, they improved blood lipids, reduced protein in the urine, and stabilised kidney function after 12 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A small clinical contrast study based on 35 patients supported the efficacy of fibrates in LPG. After 12 months of treatment, their lipid profiles, proteinuria, and serum albumin improved, and their serum apoE decreased significantly with stable renal function."
+        }
+      ],
+      "name": "Fibrates",
+      "use": "To lower blood fats and reduce protein in the urine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are cholesterol-lowering medicines. They can lower blood lipids and have been reported to reduce protein in the urine and help maintain kidney function in people with LPG.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Statins can reduce patients' blood lipid levels but can also effectively lower urinary protein levels and retain renal function."
+        }
+      ],
+      "name": "Statins",
+      "use": "To lower blood fats and reduce protein in the urine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood pressure medicines (ACE inhibitors and ARBs): These are not proven to treat LPG directly, but they can help control blood pressure and reduce protein in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "although there is no evidence that ACEIs and ARBs are effective in LPG, their administration can be considered suitable both for blood pressure control and to reduce proteinuria among LPG patients."
+        }
+      ],
+      "name": "ACE inhibitors and ARBs",
+      "use": "To control blood pressure and reduce protein in the urine",
+      "watch": "There is no direct evidence they treat LPG itself.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a procedure where blood is passed through a filter to remove certain proteins. In a small pilot study of 13 people, it quickly reduced protein in the urine and the fat clots in the kidney. Some people needed repeat courses.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Single immunoadsorption course led to a rapid decline in proteinuria from 4.01 +/- 3.09 g/24 h to 1.21 +/- 0.97 g/24 h (mean +/- SD) (n = 13, P = 0.001), along with a dramatic decline in apolipoprotein E (apo E) from 9.79 +/- 5.04 mg/dl to 6.20 +/- 2.22 mg/dl (P = 0.004)."
+        },
+        {
+          "src": "S8",
+          "quote": "A repeated renal biopsy (n = 12) showed that intraglomerular lipoprotein thrombi almost disappeared."
+        },
+        {
+          "src": "S8",
+          "quote": "Four recurrent patients received repeat immunoadsorption treatment; proteinuria decreased from 5.02 +/- 1.85 g/24 h to 1.64 +/- 0.55 g/24 h at the end of the treatment, serum apo E decreased from 14.65 +/- 11.17 mg/dl to 7.90 +/- 1.72 mg/dl."
+        },
+        {
+          "src": "S2",
+          "quote": "However, disadvantages include invasive procedure complications, high cost and risk of infection."
+        }
+      ],
+      "name": "Immunoadsorption",
+      "use": "To reduce protein in the urine and remove fat clots from the kidney",
+      "watch": "Evidence is from a small pilot study of 13 people. It is an invasive procedure with risks of infection and other complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a procedure to remove bad cholesterol from the blood. It has been used in people who did not respond to medicines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LDL apheresis was used when the patient had a poor response to traditional drug therapy. However, allergic reactions to LDL-apheresis are a concern."
+        }
+      ],
+      "name": "LDL apheresis",
+      "use": "To lower blood fats when medicines do not work",
+      "watch": "Allergic reactions are a concern.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is an option for people who reach end-stage kidney disease. However, the disease can come back in the new kidney, usually within two years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All of five kidney transplants reported in the literature had LPG relapse, which were confirmed by renal graft biopsy within 2 years after transplantation."
+        }
+      ],
+      "name": "Kidney transplantation",
+      "use": "For people with end-stage kidney disease",
+      "watch": "The disease can come back in the new kidney, usually within two years.",
+      "standing": "In use"
+    },
+    {
+      "text": "These are often used for other kidney diseases, but they have not been shown to help in LPG.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early in the history of LPG, the patient was often treated with glucocorticoids with or without immunosuppressants, similar to other nephrotic syndromes. However, it was soon proven ineffective."
+        }
+      ],
+      "name": "Steroids and immunosuppressants",
+      "use": "Not recommended for LPG",
+      "watch": "They have not been shown to help.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "LPG is inherited in an autosomal dominant pattern. This means one changed copy of the gene can cause it. However, not everyone who inherits it will show symptoms. Some family members may carry the gene change without any symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As a “Mendelian disease” caused by a “single gene” with dominant inherited disease of incomplete penetrance, it also provides a disease model to explore pathogenic roles of APOE in some common diseases, such as Alzheimer's disease, type III hyperlipoproteinemia (HLP), and coronary artery disease."
+        },
+        {
+          "src": "S4",
+          "quote": "There are two possible explanations for this phenomenon. First, the APOE mutation could have been transmitted as autosomal dominant with incomplete penetrance."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is LPG inherited in an autosomal dominant or autosomal recessive pattern?",
+      "a": {
+        "text": "LPG is passed down in an autosomal dominant way. This means one changed copy of the gene can cause it. However, not everyone who inherits it will show symptoms.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Inheritance: Autosomal dominant."
+          },
+          {
+            "src": "S2",
+            "quote": "As a “Mendelian disease” caused by a “single gene” with dominant inherited disease of incomplete penetrance, it also provides a disease model to explore pathogenic roles of APOE in some common diseases, such as Alzheimer's disease, type III hyperlipoproteinemia (HLP), and coronary artery disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "One source says LPG is autosomal recessive. This would mean two changed copies of the gene are needed to cause it.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Lipoprotein glomerulopathy (LPG) is a rare autosomal recessive disorder, which determines marked proteinuria and progression to kidney failure."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What are the chances that other family members have the gene change, even if they have no symptoms?",
+        "Should my child have genetic testing for the APOE gene?",
+        "How often will we need to have a kidney biopsy or other tests to check how the disease is progressing?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medicines are most likely to help my child, and what are the side effects?",
+        "Is immunoadsorption or another blood-filtering procedure an option for us?",
+        "What should we do if the current treatment is not working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the signs that the disease is getting worse?",
+        "When would kidney transplantation be considered, and what are the chances of the disease coming back in the new kidney?",
+        "Is there a support group or registry for families with LPG that we could join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the fat particles build up specifically in the kidney, and not in other parts of the body, is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The above data is insufficient to explain why lipoprotein is specifically deposited in glomerular capillaries in LPG, which is different from other diseases such as atherosclerosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some people with the gene change develop LPG while others do not. There may be other genes or factors involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As some individuals carrying APOE mutations are asymptomatic, it is speculated that some other factors may further contribute to LPG."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed-upon standard treatment for LPG, and it is not clear which treatment is best for each person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although some authors report improvement with lipid-lowering agents, an effective standard treatment for LPG has not yet been established."
+        }
+      ]
+    }
+  ]
+}

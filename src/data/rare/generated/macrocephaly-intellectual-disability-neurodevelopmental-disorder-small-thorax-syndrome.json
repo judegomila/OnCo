@@ -1,0 +1,333 @@
+{
+  "orpha": "457485",
+  "slug": "macrocephaly-intellectual-disability-neurodevelopmental-disorder-small-thorax-syndrome",
+  "name": "Macrocephaly-intellectual disability-neurodevelopmental disorder-small thorax syndrome",
+  "synonyms": [
+    "MINDS syndrome",
+    "Smith-Kingsmore syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:457485",
+      "url": "https://www.orpha.net/en/disease/detail/457485",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Poole 2021: Delineating the Smith-Kingsmore syndrome phenotype: Investigation of 16 patients with the MTOR c.5395G > A p.(Glu1799Lys) missense variant",
+      "url": "https://doi.org/10.1002/ajmg.a.62350",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Raski 2026: Syndrome of the Month: An Update on Smith-Kingsmore Syndrome: Characterization of Developmental Milestones and a Review of the Literature",
+      "url": "https://doi.org/10.1002/ajmg.a.64307",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lei 2022: [Smith-Kingsmore syndrome caused by MTOR gene variation: 2 cases and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn112140-20220321-00226",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Smith-Kingsmore syndrome is a rare condition that can be passed down in an autosomal dominant way. It can cause a larger-than-usual head, learning problems, and delays in reaching milestones. A change in the MTOR gene causes it. It is usually found in babies.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Smith-Kingsmore syndrome (SKS) is a rare autosomal dominant condition characterized by neurodevelopmental differences, macrocephaly/megalencephaly, describable facial features, sleep-wake abnormalities, hyperphagia, and overgrowth."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S3",
+        "quote": "SKS is caused by pathogenic gain-of-function variants in MTOR which lead to hyperactivation of the mTOR pathway."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The most common variant is MTOR c.5395G>A p.(Glu1799Lys), found in 47% of published patients with MTOR missense variants. A review found 45 cases with detailed clinical information worldwide, involving 11 different heterozygous missense mutations. The p.Glu1799Lys variant was the most common, present in 62% of these cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only 30 patients with MTOR missense variants are published, including 14 (47%) with the MTOR c.5395G>A p.(Glu1799Lys) variant."
+        },
+        {
+          "src": "S4",
+          "quote": "So far, a total of 45 cases were reported worldwide with detailed clinical information. Eleven variations in MTOR gene were involved, which were all heterozygous missense mutations. Among them, p.Glu1799Lys was the most common sites (28 cases,62%)."
+        }
+      ]
+    },
+    {
+      "text": "Whole exome sequencing found a new, single-copy missense change in the MTOR gene in two children. A head circumference at least 3 standard deviations above the mean, intellectual disability, and a new MTOR missense change not found in population databases are considered diagnostic for Smith-Kingsmore syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both whole exome sequencing revealed a de novo heterozygous missense variant in MTOR gene."
+        },
+        {
+          "src": "S2",
+          "quote": "we suggest that the combination of the SKS major clinical features of megalencephaly (where the head circumference is at least 3SD) and an intellectual disability with a de novo MTOR missense variant (absent from population databases) should be considered diagnostic for SKS."
+        }
+      ]
+    },
+    {
+      "text": "Children with this condition reach key developmental steps later than expected. In a report on 14 individuals with a confirmed diagnosis of Smith-Kingsmore syndrome, 8 out of 12 crawled at an average age of 23 months. 9 out of 14 walked at an average age of 32 months. 5 out of 9 picked up small objects using a pincer grasp at an average age of 23 months. 8 out of 12 used a device or utensil at an average age of 3.4 years. 10 out of 13 began babbling at an average age of 20 months. 8 out of 14 said their first word at an average age of 34 months. 4 out of 14 used short phrases at an average age of 4.6 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, we provide insight on early developmental milestones through a report on 14 individuals with a confirmed diagnosis of SKS. Among these individuals, 8/12 (67%) achieved crawling at an average age of 23 months, 9/14 (64%) achieved walking with an average age of 32 months, 5/9 (56%) achieved a pincer grasp at an average age of 23 months, 8/12 (67%) achieved the ability to use a device or utensil with an average age of 3.4 years, 10/13 (77%) achieved babbling at an average age of 20 months, 8/14 (57%) achieved their first word at an average age of 34 months, and 4/14 (29%) achieved the use of short phrases at an average age of 4.6 years."
+        }
+      ]
+    },
+    {
+      "text": "Additional clinical features include seizures, autism spectrum disorder, hypotonia, and facial malformations. In a summary of 47 cases, 46 had developmental delay or intellectual disability, 42 had megalencephaly, 30 had facial malformation, 16 had hypotonia, and 17 had autism spectrum disorders. Some cases also presented with hypoglycemia, eye diseases, and cutaneous vascular malformations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Summarizing the 47 cases (including these 2 cases), 46 cases had developmental delay or intellectual disability, 9 cases had developmental regression,42 cases had megalencephaly, 30 cases had facial malformation,16 cases had hypotonia, 17 cases had autism spectrum disorders, 3 cases had hyperactivity, 3 cases had obsessive compulsive disorder, 13 cases had eye diseases, 11 cases had cutaneous vascular malformation, and 9 cases had hypoglycemia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Enlarged head and brain",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Megalencephaly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Learning and developmental difficulties",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Seizures",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Autism spectrum disorder was present in 17 cases in one review.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "17 cases had autism spectrum disorders"
+        }
+      ],
+      "value": "17 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MTOR gene makes the mTOR pathway work too hard.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SKS is caused by pathogenic gain-of-function variants in MTOR which lead to hyperactivation of the mTOR pathway."
+        }
+      ]
+    },
+    {
+      "text": "These features are usually present from infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is usually present from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is enlarged (megalencephaly) and the head is enlarged (macrocephaly). These are very frequent features, occurring in 80-99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Megalencephaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and brain",
+      "name": "Enlarged head and brain"
+    },
+    {
+      "text": "Distinctive facial features are common, including a prominent forehead and abnormal facial shape. One review reported facial malformation in 30 cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Frequent (79-30%). Frontal bossing: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "30 cases had facial malformation"
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "Intellectual disability is very frequent. Seizures occur in 30-79% of people. Autism spectrum disorder was present in 17 cases in one review.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "17 cases had autism spectrum disorders"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Developmental and neurological features"
+    },
+    {
+      "text": "Skin findings can include cafe-au-lait spots, hemangiomas, and hypopigmented patches, though these are occasional features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cafe-au-lait spot: Occasional (29-5%). Hemangioma: Occasional (29-5%). Hypopigmented skin patches: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin findings"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Whole exome sequencing found a new, single-copy missense change in the MTOR gene in two children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both whole exome sequencing revealed a de novo heterozygous missense variant in MTOR gene."
+        }
+      ]
+    },
+    {
+      "text": "A head circumference at least 3 standard deviations above the mean, intellectual disability, and a new MTOR missense change not found in population databases are considered diagnostic for Smith-Kingsmore syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we suggest that the combination of the SKS major clinical features of megalencephaly (where the head circumference is at least 3SD) and an intellectual disability with a de novo MTOR missense variant (absent from population databases) should be considered diagnostic for SKS."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Smith-Kingsmore syndrome is inherited in an autosomal dominant pattern. In two children, the genetic change was new (de novo), meaning it was not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "Both whole exome sequencing revealed a de novo heterozygous missense variant in MTOR gene."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Smith-Kingsmore syndrome may experience sleep-wake abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Smith-Kingsmore syndrome (SKS) is a rare autosomal dominant condition characterized by neurodevelopmental differences, macrocephaly/megalencephaly, describable facial features, sleep-wake abnormalities, hyperphagia, and overgrowth."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "Hyperphagia (increased appetite) is a feature of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Smith-Kingsmore syndrome (SKS) is a rare autosomal dominant condition characterized by neurodevelopmental differences, macrocephaly/megalencephaly, describable facial features, sleep-wake abnormalities, hyperphagia, and overgrowth."
+        }
+      ],
+      "title": "Appetite"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic change was found in the MTOR gene?",
+        "Is this a new (de novo) change or was it inherited from a parent?",
+        "What does this mean for the risk of other family members being affected?"
+      ]
+    },
+    {
+      "when": "Development",
+      "qs": [
+        "What developmental milestones can we expect for our child?",
+        "What therapies or support services would be most helpful?",
+        "How often should we review our child's progress?"
+      ]
+    },
+    {
+      "when": "Health",
+      "qs": [
+        "What regular health checks are recommended for our child?",
+        "What signs should we watch for that would need urgent medical attention?",
+        "How can we manage sleep difficulties or appetite changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to link gene changes to symptoms and to find targeted treatments for people with Smith-Kingsmore syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This review highlights advances in characterizing the natural history of SKS since it was first described 12 years ago and the need for additional research to inform genotype-phenotype correlations and targeted therapies to support individuals with SKS."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "orpha": "319640",
+  "slug": "retinal-macular-dystrophy-type-2",
+  "name": "Retinal macular dystrophy type 2",
+  "synonyms": [
+    "Autosomal dominant bull's-eye macular dystrophy",
+    "MCDR2",
+    "PROM1-related retinal macular dystrophy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:319640",
+      "url": "https://www.orpha.net/en/disease/detail/319640",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hulleman 2016: Malattia Leventinese/Doyne Honeycomb Retinal Dystrophy: Similarities to Age-Related Macular Degeneration and Potential Therapies",
+      "url": "https://doi.org/10.1007/978-3-319-17121-0_21",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tewari 2018: Macular hole-associated retinal detachment in Best vitelliform dystrophy: Series of two cases and literature review",
+      "url": "https://doi.org/10.4103/ijo.ijo_1046_17",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Piccardi 2019: Antioxidant Saffron and Central Retinal Function in ABCA4-Related Stargardt Macular Dystrophy",
+      "url": "https://doi.org/10.3390/nu11102461",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Retinal macular dystrophy type 2 is a rare inherited eye condition. It is linked to the PROM1 gene and is inherited in an autosomal dominant pattern. It is extremely rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Retinal macular dystrophy type 2. ORPHA:319640. Also called: Autosomal dominant bull's-eye macular dystrophy; MCDR2; PROM1-related retinal macular dystrophy."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: PROM1."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Retinal macular dystrophy type 2 (MCDR2) is a rare inherited condition. It is linked to the PROM1 gene and follows an autosomal dominant inheritance pattern. The condition is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal macular dystrophy type 2. ORPHA:319640. Also called: Autosomal dominant bull's-eye macular dystrophy; MCDR2; PROM1-related retinal macular dystrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PROM1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in adolescence or adulthood. It is also known as autosomal dominant bull's-eye macular dystrophy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Also called: Autosomal dominant bull's-eye macular dystrophy; MCDR2; PROM1-related retinal macular dystrophy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PROM1."
+        }
+      ],
+      "value": "PROM1 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescence or adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This change affects the macula, the central part of the retina responsible for detailed vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal macular dystrophy type 2. ORPHA:319640. Also called: Autosomal dominant bull's-eye macular dystrophy; MCDR2; PROM1-related retinal macular dystrophy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adolescence: The condition may begin to show signs in this age group.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Possible onset"
+    },
+    {
+      "text": "Adulthood: The condition may also present or become more apparent in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Possible onset"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "The condition is distinct from other macular dystrophies such as Best vitelliform dystrophy, Stargardt disease, and Malattia Leventinese/Doyne Honeycomb Retinal Dystrophy, which are caused by different genetic changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal macular dystrophy type 2. ORPHA:319640. Also called: Autosomal dominant bull's-eye macular dystrophy; MCDR2; PROM1-related retinal macular dystrophy."
+        },
+        {
+          "src": "S2",
+          "quote": "An Arg345Trp (R345W) mutation in F3 was identified as the cause of a rare retinal dystrophy, Malattia Leventinese/Doyne Honeycomb Retinal Dystrophy (ML/DHRD)."
+        },
+        {
+          "src": "S3",
+          "quote": "Best vitelliform dystrophy (BVD) is an autosomal dominant macular dystrophy that is typically bilateral although asymmetric disease is not uncommon."
+        },
+        {
+          "src": "S5",
+          "quote": "Retinal oxidative damage, associated with an ATP-binding cassette, sub-family A, member 4, also known as ABCA4 gene mutation, has been implicated as a major underlying mechanism for Stargardt disease/fundus flavimaculatus (STG/FF)."
+        }
+      ],
+      "name": "Other macular dystrophies"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. It is linked to the PROM1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PROM1."
+        }
+      ],
+      "q": "How is this condition passed down in families?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests confirm a PROM1 gene change?",
+        "How often should my child's vision be checked?",
+        "Are there any early signs we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What can we do to support my child's daily activities?",
+        "Are there any treatments being studied for this condition?",
+        "How might this condition change over time?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Should other family members be tested for the PROM1 gene change?",
+        "What are the chances of passing this to future children?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

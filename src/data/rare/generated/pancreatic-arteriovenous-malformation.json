@@ -1,0 +1,631 @@
+{
+  "orpha": "693826",
+  "slug": "pancreatic-arteriovenous-malformation",
+  "name": "Pancreatic arteriovenous malformation",
+  "synonyms": [
+    "Arteriovenous malformation of the pancreas"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:693826",
+      "url": "https://www.orpha.net/en/disease/detail/693826",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Nishiyama 2000: Management of pancreatic arteriovenous malformation",
+      "url": "https://doi.org/10.1007/s005340070041",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wu 2021: Management of pancreatic arteriovenous malformation: Case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000027983",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Seike 2019: A case of chronic pancreatitis exacerbation associated with pancreatic arteriovenous malformation: a case report and literature review",
+      "url": "https://doi.org/10.1007/s12328-018-0901-1",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Liu 2018: Hemobilia caused by pancreatic arteriovenous malformation: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000013285",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Nagasawa 2017: [Spontaneous regression of pancreatic arteriovenous malformation under the influence of severe acute pancreatitis: a case report]",
+      "url": "https://doi.org/10.11405/nisshoshi.114.2012",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pancreatic arteriovenous malformation is a rare, usually congenital tangle of abnormal blood vessels in the pancreas. It can cause abdominal pain, bleeding into the gut, and jaundice, and may lead to high pressure in the portal vein.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pancreatic arteriovenous malformation (P-AVM) is a rare vascular malformation."
+      },
+      {
+        "src": "S3",
+        "quote": "Present research suggests that approximately 90% of patients with P-AVMs are caused by congenital disorders, which result from aberrant formation of the arteriovenous plexus during embryonic development."
+      },
+      {
+        "src": "S3",
+        "quote": "Common symptoms include abdominal pain, gastrointestinal hemorrhage, and jaundice, which is easily confused with other disorders."
+      },
+      {
+        "src": "S3",
+        "quote": "Almost 11% of patients will eventually develop portal hypertension or liver cirrhosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pancreatic arteriovenous malformation (P-AVM) is a rare vascular condition in which abnormal blood vessels form in the pancreas, causing arterial blood to drain directly into the portal venous system. Fewer than 200 cases have been reported. About 90% are congenital, arising from abnormal development of the arteriovenous plexus during embryonic life, while 10% to 30% are associated with Osler-Rendu-Weber syndrome (hereditary hemorrhagic telangiectasia), an autosomal dominant inherited disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fewer than 200 cases have been reported."
+        },
+        {
+          "src": "S3",
+          "quote": "Present research suggests that approximately 90% of patients with P-AVMs are caused by congenital disorders, which result from aberrant formation of the arteriovenous plexus during embryonic development."
+        },
+        {
+          "src": "S3",
+          "quote": "Approximately 10% to 30% of cases are associated with Osler-Rendu-Weber syndrome, an autosomal dominant inherited disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "P-AVM is characterized by malformations or telangiectatic lesions in the normal pancreatic mucosa or submucosal blood vessels, which result in excessive arterial blood draining into the portal venous system."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is usually nonspecific. Common symptoms include abdominal pain, gastrointestinal bleeding (melena or hematemesis), and jaundice. Some patients are asymptomatic. In a review of 26 cases treated with transarterial embolization, abdominal pain was the main reason for seeking care in 65.4% and gastrointestinal bleeding in 23.1%. The malformation is most often located in the head of the pancreas (73.1% in that series). Hemorrhage is the most common presentation when the malformation is in the head, whereas pancreatitis often occurs when it is in the tail.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical manifestations of P-AVM are usually nonspecific, and common symptoms include abdominal pain, melena, hematemesis, and jaundice, and some patients do not even have significant clinical symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "We analyzed relevant published cases treated by TAE in PubMed database from 1968 to 2020. The key words based on searches included “pancreas” and “arteriovenous malformation.” In total, 26 articles contained TAE as a therapy for P-AVM. The clinical characteristics and further treatment of 26 cases are summarized in Tables and ."
+        },
+        {
+          "src": "S3",
+          "quote": "Abdominal pain (65.4%, 17 cases) and GI Bleeding (23.1%, 6 cases) were the main reasons for seeking medical care."
+        },
+        {
+          "src": "S3",
+          "quote": "Among these cases, 19 patients (73.1%) had a P-AVM located in the head of pancreas, 6 patients (23.1%) in the body and tail, and 1 patient (3.8%) in the head and body."
+        },
+        {
+          "src": "S3",
+          "quote": "Chou et al reported the clinical manifestations caused by P-AVM in different parts of the pancreas, where hemorrhage is the most common presentation of P-AVM in the head of the pancreas, whereas pancreatitis often occurs in the tail."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on imaging. Color Doppler ultrasonography may show a characteristic mosaic sign. Enhanced computed tomography shows an aggregation of small hypervascular spots with early filling of the portal or splenic vein during the arterial phase. Digital subtraction angiography is the criterion standard, showing a twisted vascular network and high-pressure arterial flow into the venous system in the early arterial phase. Angiography is considered necessary to plan treatment even when the diagnosis is already made by non-invasive imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In terms of diagnosis, color Doppler ultrasonography is helpful, the characteristic “mosaic sign” of vascular malformation can be observed in typical cases."
+        },
+        {
+          "src": "S3",
+          "quote": "On an enhanced CT scan, P-AVM displays an aggregation of small hypervascular spots in the pancreas, with a characteristic early fill of the portal vein or splenic vein during the arterial phase."
+        },
+        {
+          "src": "S3",
+          "quote": "DSA is the criterion standard for the diagnosis of P-AVM, and typical features include a high-density, twisted vascular network of abnormal blood vessels under fluoroscopy, and high-pressure arterial blood flow through the venous system during the early arterial phase."
+        },
+        {
+          "src": "S2",
+          "quote": "Angiography is always necessary to facilitate tactics of treatment, even if diagnosis has been established by non-invasive imaging modalities."
+        }
+      ]
+    },
+    {
+      "text": "Surgical resection is the most effective treatment and is considered the first option, particularly in patients without portal hypertension. For malformations in the pancreatic head, pylorus-preserving pancreatoduodenectomy is recommended. Transcatheter arterial embolization is the main alternative for controlling hemorrhage, but it may fail because multiple malformed vessels are difficult to embolize completely and new collateral circulation can form, leading to recurrence. In a review of 26 cases treated with embolization, 57.7% were successfully treated, while 42.3% were not cured, with rebleeding the major reason for failure. Transjugular intrahepatic portosystemic shunt and radiotherapy are other nonsurgical approaches for patients with portal hypertension or who decline surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Existing studies show that the safety and therapeutic efficacy of surgical resection is superior to other treatment modalities, particularly in patients without portal hypertension, and surgical resection deserves consideration as the first treatment option."
+        },
+        {
+          "src": "S3",
+          "quote": "AVM in the pancreatic head may form vascular networks under duodenal mucosa, and we recommend that these patients undergo pylorus-preserving pancreatoduodenectomy."
+        },
+        {
+          "src": "S2",
+          "quote": "Transcatheter arterial embolization is the only alternative treatment for the control of hemorrhage."
+        },
+        {
+          "src": "S3",
+          "quote": "According to the literature, the main reason for the failure of conservative treatments, such as TAE, is that the multiple malformed blood vessels cannot be completely embolized; in addition, new collateral circulation can be formed between these vessels, and eventually leads to recurrence."
+        },
+        {
+          "src": "S3",
+          "quote": "Of the 26 patients who received TAE treatment, 12 (46.2%) had no significant clinical symptoms or complications, 6 (23.1%) had gastrointestinal bleeding after embolizing feeding arteries, 5 (19.2%) did not report the relevant contents in the literature, 2 (7.7%) found duodenal ulcers by gastroscopy after embolization, 1 case reported mild abdominal pain."
+        },
+        {
+          "src": "S3",
+          "quote": "15 (57.7%) patients were successfully treated with TAE."
+        },
+        {
+          "src": "S3",
+          "quote": "Of the 11 (42.3%) patients in whom P-AVM was not cured by TAE, rebleeding after embolization is the major reason for treatment failure."
+        },
+        {
+          "src": "S3",
+          "quote": "TAE, transjugular intrahepatic portosystemic shunt (TIPS), and radiotherapy may be nonsurgical approaches for patients with portal hypertension or who decline surgery."
+        }
+      ]
+    },
+    {
+      "text": "Complications can be serious. In one review, bleeding from the gut was reported to be fatal in 30 to 50% of patients with a pancreatic arteriovenous malformation. Almost 11% of patients will eventually develop high blood pressure in the portal vein or liver cirrhosis. The malformation is linked to repeated acute pancreatitis, high blood pressure in the portal vein, worsening chronic pancreatitis, and duodenal bleeding that is hard to control. In rare cases, the malformation can bleed into the bile duct (haemobilia), which can be life-threatening. One case report described the malformation going away on its own during severe acute pancreatitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GI bleeding has been reported to be fatal in 30 to 50% of patients with pancreatic AVM."
+        },
+        {
+          "src": "S3",
+          "quote": "Almost 11% of patients will eventually develop portal hypertension or liver cirrhosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Distal pancreatectomy for P-AVM was performed because P-AVM is associated with acute pancreatitis recurrence, development of portal hypertension, progression of chronic pancreatitis, and refractory duodenal bleeding."
+        },
+        {
+          "src": "S5",
+          "quote": "Hemobilia caused by arteriovenous malformation is extremely rare but could be lethal."
+        },
+        {
+          "src": "S7",
+          "quote": "The pancreatic AVM spontaneously regressed during conservative treatment for severe acute pancreatitis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "How many cases have been reported",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fewer than 200 cases have been reported."
+        }
+      ],
+      "value": "Fewer than 200"
+    },
+    {
+      "text": "Most common presenting symptom in a review of 26 cases treated with embolization",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We analyzed relevant published cases treated by TAE in PubMed database from 1968 to 2020. The key words based on searches included “pancreas” and “arteriovenous malformation.” In total, 26 articles contained TAE as a therapy for P-AVM. The clinical characteristics and further treatment of 26 cases are summarized in Tables and ."
+        },
+        {
+          "src": "S3",
+          "quote": "Abdominal pain (65.4%, 17 cases) and GI Bleeding (23.1%, 6 cases) were the main reasons for seeking medical care."
+        }
+      ],
+      "value": "Abdominal pain (65.4%)"
+    },
+    {
+      "text": "Share of cases that are congenital",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Present research suggests that approximately 90% of patients with P-AVMs are caused by congenital disorders, which result from aberrant formation of the arteriovenous plexus during embryonic development."
+        }
+      ],
+      "value": "About 90%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Black, tarry stools (melena) or vomiting blood (hematemesis) are signs of gastrointestinal bleeding, which can be life-threatening in this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GI bleeding has been reported to be fatal in 30 to 50% of patients with pancreatic AVM."
+        },
+        {
+          "src": "S5",
+          "quote": "In some cases, massive hemorrhage may occur, presenting as melena or hematemesis, and bleeding through the ampulla of Vater could be directly viewed through endoscopic examination, like the case we reported."
+        }
+      ],
+      "sign": "Black, tarry stools or vomiting blood"
+    }
+  ],
+  "how": [
+    {
+      "text": "Abnormal connections form between arteries and veins in the pancreas, usually during development in the womb.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Present research suggests that approximately 90% of patients with P-AVMs are caused by congenital disorders, which result from aberrant formation of the arteriovenous plexus during embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "Arterial blood flows directly into the portal venous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "P-AVM is characterized by malformations or telangiectatic lesions in the normal pancreatic mucosa or submucosal blood vessels, which result in excessive arterial blood draining into the portal venous system."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal vessels can erode into the pancreatic duct, bile duct, or nearby gut lining, or cause local pressure and ischemia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Five possible mechanisms have been proposed as underlying GI bleeding in patients with pancreatic AVM: bleeding from eroded vessels in the gastrointestinal mucosa caused by close contact and compression by the AVM, bleeding from duodenal ulcer caused by local ischemic injury of the duodenal mucosa by local infarction resulting in abnormal vessels in the pancreatic AVM which is close contact with the duodenum, bleeding from gastroesophageal varices caused by portal hypertension resulting from arterialization of portal veins, hemosuccus pancreaticus caused by the rupture of abnormal vessels of the pancreatic AVM into the pancreatic duct, hemobilia caused by the rupture of abnormal vessels of the pancreatic AVM into the bile duct."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to abdominal pain, bleeding into the gut, jaundice, or pancreatitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical manifestations of P-AVM are usually nonspecific, and common symptoms include abdominal pain, melena, hematemesis, and jaundice, and some patients do not even have significant clinical symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "We diagnosed pancreatic arteriovenous malformation (P-AVM) with acute pancreatitis."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition can lead to portal hypertension or liver cirrhosis in some people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Almost 11% of patients will eventually develop portal hypertension or liver cirrhosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear at any age. In a review of 26 cases treated with embolization, the average age at diagnosis was 51.5 years, with a range from 26 to 67 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "We analyzed relevant published cases treated by TAE in PubMed database from 1968 to 2020. The key words based on searches included “pancreas” and “arteriovenous malformation.” In total, 26 articles contained TAE as a therapy for P-AVM. The clinical characteristics and further treatment of 26 cases are summarized in Tables and ."
+        },
+        {
+          "src": "S3",
+          "quote": "The average age at diagnosis was 51.5 years (range 26 years to 67 years) and 24 of the 26 patients were male, 2 were female."
+        }
+      ],
+      "age": "All ages",
+      "title": "Diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The abnormal vessels are most often in the head of the pancreas. Hemorrhage is the most common presentation when the malformation is in the head, whereas pancreatitis often occurs when it is in the tail.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Among these cases, 19 patients (73.1%) had a P-AVM located in the head of pancreas, 6 patients (23.1%) in the body and tail, and 1 patient (3.8%) in the head and body."
+        },
+        {
+          "src": "S3",
+          "quote": "Chou et al reported the clinical manifestations caused by P-AVM in different parts of the pancreas, where hemorrhage is the most common presentation of P-AVM in the head of the pancreas, whereas pancreatitis often occurs in the tail."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas"
+    },
+    {
+      "text": "The malformation can bleed into the bile duct (hemobilia), causing jaundice, abdominal pain, and blood clots in the bile duct.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hemobilia is defined as bleeding into the biliary system and is an uncommon source of upper gastrointestinal (GI) bleeding."
+        },
+        {
+          "src": "S5",
+          "quote": "In the cases with minor hemobilia, blood clots have a tendency to form in the bile duct and cause biliary obstruction, which may result in abdominal pain, elevation of liver enzymes, and the presentation of jaundice."
+        }
+      ],
+      "part": "Bile duct",
+      "name": "Bile duct"
+    },
+    {
+      "text": "The condition can lead to portal hypertension or liver cirrhosis in some people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Almost 11% of patients will eventually develop portal hypertension or liver cirrhosis."
+        }
+      ],
+      "part": "Liver and portal vein",
+      "name": "Liver and portal vein"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Color Doppler ultrasonography can be helpful and may show a characteristic mosaic sign of vascular malformation in typical cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In terms of diagnosis, color Doppler ultrasonography is helpful, the characteristic “mosaic sign” of vascular malformation can be observed in typical cases."
+        }
+      ]
+    },
+    {
+      "text": "Enhanced computed tomography shows an aggregation of small hypervascular spots in the pancreas with early filling of the portal or splenic vein during the arterial phase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On an enhanced CT scan, P-AVM displays an aggregation of small hypervascular spots in the pancreas, with a characteristic early fill of the portal vein or splenic vein during the arterial phase."
+        }
+      ]
+    },
+    {
+      "text": "Digital subtraction angiography is the criterion standard for diagnosis, showing a twisted vascular network and high-pressure arterial flow into the venous system in the early arterial phase. Angiography is considered necessary to plan treatment even when the diagnosis is already made by non-invasive imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DSA is the criterion standard for the diagnosis of P-AVM, and typical features include a high-density, twisted vascular network of abnormal blood vessels under fluoroscopy, and high-pressure arterial blood flow through the venous system during the early arterial phase."
+        },
+        {
+          "src": "S2",
+          "quote": "Angiography is always necessary to facilitate tactics of treatment, even if diagnosis has been established by non-invasive imaging modalities."
+        }
+      ]
+    },
+    {
+      "text": "The condition is easily confused with other disorders. It can be mistaken for a pancreatic tumor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common symptoms include abdominal pain, gastrointestinal hemorrhage, and jaundice, which is easily confused with other disorders."
+        },
+        {
+          "src": "S5",
+          "quote": "Since pancreatic tumor was suspected, lesion biopsy with endoscopic ultrasonography was attempted."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The malformation can look like a heterogeneous lesion on imaging, leading to suspicion of a tumor.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Contrast-enhanced computed tomography (CT) of the abdomen showed a heterogenous lesion of pancreatic head and multiple, high-density, dot-like enhancing vascular structures (Fig. )."
+        },
+        {
+          "src": "S5",
+          "quote": "Since pancreatic tumor was suspected, lesion biopsy with endoscopic ultrasonography was attempted."
+        }
+      ],
+      "name": "Pancreatic tumor"
+    },
+    {
+      "text": "The malformation can be associated with chronic pancreatitis changes, and symptoms overlap.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the pancreatic body, endoscopic ultrasonography showed lobularity (honeycombing type) and hyperechoic foci (non-shadowing), which suggests chronic pancreatitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Distal pancreatectomy for P-AVM was performed because P-AVM is associated with acute pancreatitis recurrence, development of portal hypertension, progression of chronic pancreatitis, and refractory duodenal bleeding."
+        }
+      ],
+      "name": "Chronic pancreatitis"
+    },
+    {
+      "text": "Because the symptoms are nonspecific, the condition is easily confused with other disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common symptoms include abdominal pain, gastrointestinal hemorrhage, and jaundice, which is easily confused with other disorders."
+        }
+      ],
+      "name": "Other causes of abdominal pain and jaundice"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical resection of the affected part of the pancreas is the most effective treatment and is considered the first option, particularly in patients without portal hypertension. For malformations in the pancreatic head, pylorus-preserving pancreaticoduodenectomy is recommended. In a review of 12 symptomatic patients, 11 underwent pancreatic resection and no patient experienced recurrence during a median follow-up of 37 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Existing studies show that the safety and therapeutic efficacy of surgical resection is superior to other treatment modalities, particularly in patients without portal hypertension, and surgical resection deserves consideration as the first treatment option."
+        },
+        {
+          "src": "S3",
+          "quote": "AVM in the pancreatic head may form vascular networks under duodenal mucosa, and we recommend that these patients undergo pylorus-preserving pancreatoduodenectomy."
+        },
+        {
+          "src": "S5",
+          "quote": "Song et al reported 12 symptomatic patients with pancreatic AVM, and 11 (91.7%) underwent pancreatic resection. During a median follow-up time of 37 months, no patient experienced recurrence and any major postoperative complication."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "Definitive treatment to remove the malformation",
+      "watch": "Major surgery; not the first option if portal hypertension has developed, as elimination becomes difficult.",
+      "standing": "In use"
+    },
+    {
+      "text": "Transcatheter arterial embolization (TAE) is the main alternative for controlling hemorrhage. In a review of 26 cases, 57.7% were successfully treated, but 42.3% were not cured, with rebleeding the major reason for failure. The main reason for failure is that multiple malformed vessels cannot be completely embolized and new collateral circulation can form. It may be used as a definitive therapy mainly for malformations with a single feeding artery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transcatheter arterial embolization is the only alternative treatment for the control of hemorrhage."
+        },
+        {
+          "src": "S3",
+          "quote": "We analyzed relevant published cases treated by TAE in PubMed database from 1968 to 2020. The key words based on searches included “pancreas” and “arteriovenous malformation.” In total, 26 articles contained TAE as a therapy for P-AVM. The clinical characteristics and further treatment of 26 cases are summarized in Tables and ."
+        },
+        {
+          "src": "S3",
+          "quote": "15 (57.7%) patients were successfully treated with TAE."
+        },
+        {
+          "src": "S3",
+          "quote": "Of the 11 (42.3%) patients in whom P-AVM was not cured by TAE, rebleeding after embolization is the major reason for treatment failure."
+        },
+        {
+          "src": "S3",
+          "quote": "According to the literature, the main reason for the failure of conservative treatments, such as TAE, is that the multiple malformed blood vessels cannot be completely embolized; in addition, new collateral circulation can be formed between these vessels, and eventually leads to recurrence."
+        },
+        {
+          "src": "S3",
+          "quote": "TAE could be used as a definitive therapy mainly for P-AVM with a single feeding artery."
+        }
+      ],
+      "name": "Transcatheter arterial embolization (TAE)",
+      "use": "Control of hemorrhage; definitive therapy for malformations with a single feeding artery",
+      "watch": "Rebleeding and recurrence are common; multiple vessels are difficult to embolize completely; new collateral circulation can form.",
+      "standing": "In use"
+    },
+    {
+      "text": "Transjugular intrahepatic portosystemic shunt (TIPS) and radiotherapy are nonsurgical approaches that may be used for patients with portal hypertension or who decline surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "TAE, transjugular intrahepatic portosystemic shunt (TIPS), and radiotherapy may be nonsurgical approaches for patients with portal hypertension or who decline surgery."
+        }
+      ],
+      "name": "Transjugular intrahepatic portosystemic shunt (TIPS) and radiotherapy",
+      "use": "Nonsurgical approaches for patients with portal hypertension or who decline surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "About 10% to 30% of cases are linked to Osler-Rendu-Weber syndrome (hereditary haemorrhagic telangiectasia), which is an inherited condition passed from a parent. In the general population, the condition is not considered to have a specific inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Approximately 10% to 30% of cases are associated with Osler-Rendu-Weber syndrome, an autosomal dominant inherited disorder."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is long-lasting and gets worse over time. People with malformations that cause symptoms should know it is linked to repeated acute pancreatitis, high blood pressure in the portal vein, worsening chronic pancreatitis, and duodenal bleeding that is hard to control.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although P-AVM is associated with various complications, symptomatic P-AVM should be considered a chronic and progressive disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Distal pancreatectomy for P-AVM was performed because P-AVM is associated with acute pancreatitis recurrence, development of portal hypertension, progression of chronic pancreatitis, and refractory duodenal bleeding."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is embolization or surgery the better first treatment?",
+      "a": {
+        "text": "One review of 26 cases treated with embolization found that 57.7% were successfully treated, suggesting it can be effective, particularly for malformations with a single feeding artery.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "We analyzed relevant published cases treated by TAE in PubMed database from 1968 to 2020. The key words based on searches included “pancreas” and “arteriovenous malformation.” In total, 26 articles contained TAE as a therapy for P-AVM. The clinical characteristics and further treatment of 26 cases are summarized in Tables and ."
+          },
+          {
+            "src": "S3",
+            "quote": "15 (57.7%) patients were successfully treated with TAE."
+          },
+          {
+            "src": "S3",
+            "quote": "TAE could be used as a definitive therapy mainly for P-AVM with a single feeding artery."
+          }
+        ]
+      },
+      "b": {
+        "text": "One review concluded that surgical resection should be considered the treatment of choice, because embolization often fails due to incomplete embolization and recurrence.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In our experience, TAE may have limitations in the treatment of P-AVM and surgical resection should be considered as the treatment of choice."
+          },
+          {
+            "src": "S3",
+            "quote": "According to the literature, the main reason for the failure of conservative treatments, such as TAE, is that the multiple malformed blood vessels cannot be completely embolized; in addition, new collateral circulation can be formed between these vessels, and eventually leads to recurrence."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What imaging tests do you recommend to confirm the diagnosis?",
+        "Do I need an angiogram even if the CT scan already shows the malformation?",
+        "Could this be mistaken for another condition, and how can we be sure?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is surgery the best option for my case, or could embolization be tried first?",
+        "What are the risks of surgery compared with embolization?",
+        "If I have portal hypertension, how does that change the treatment plan?"
+      ]
+    },
+    {
+      "when": "About follow-up",
+      "qs": [
+        "How often will I need scans to check for recurrence?",
+        "What symptoms should make me seek urgent medical help?",
+        "Do I need any tests to check for portal hypertension or liver problems?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know the long-term results of embolization. In one review, the longest time patients were followed after treatment was just 4 years. We still lack data on long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The longest follow-up period for hemobilia patients treated by TAE was only 4 years and the result of long-term follow-up is still lacked."
+        }
+      ]
+    }
+  ]
+}

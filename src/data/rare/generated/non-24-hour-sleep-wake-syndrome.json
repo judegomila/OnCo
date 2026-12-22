@@ -1,0 +1,493 @@
+{
+  "orpha": "73267",
+  "slug": "non-24-hour-sleep-wake-syndrome",
+  "name": "Non-24-hour sleep-wake syndrome",
+  "synonyms": [
+    "Hypernychthemeral syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:73267",
+      "url": "https://www.orpha.net/en/disease/detail/73267",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Quera 2017: Non-24-Hour Sleep-Wake Rhythm Disorder in the Totally Blind: Diagnosis and Management",
+      "url": "https://doi.org/10.3389/fneur.2017.00686",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Keating 2016: Tasimelteon: A Review in Non-24-Hour Sleep-Wake Disorder in Totally Blind Individuals",
+      "url": "https://doi.org/10.1007/s40263-016-0330-y",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Abbott 2019: Non-24-hour Sleep-Wake Rhythm Disorder",
+      "url": "https://doi.org/10.1016/j.ncl.2019.03.002",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lockley 2015: Tasimelteon for non-24-hour sleep-wake disorder in totally blind people (SET and RESET): two multicentre, randomised, double-masked, placebo-controlled phase 3 trials",
+      "url": "https://doi.org/10.1016/s0140-6736(15)60031-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Non-24-hour sleep-wake syndrome is a circadian rhythm disorder where the body's internal clock drifts out of sync with the 24-hour day, causing cyclical sleep problems. It is common in people who are totally blind but can also occur in people with sight. Symptoms include alternating periods of insomnia and excessive daytime sleepiness.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Non-24-hour sleep-wake rhythm disorder is a circadian rhythm sleep-wake disorder characterized by an inability to entrain to the 24-hour environment. Patients present with complaints of insomnia or hypersomnia, with progressive daily shifts of sleep-wake activity on actigraphy or sleep logs. Although first recognized in blind individuals without light perception, it also can be seen in individuals with intact vision."
+      },
+      {
+        "src": "S3",
+        "quote": "Affected patients experience cyclical or periodic episodes of poor sleep and daytime dysfunction, severely interfering with social, academic, and professional life."
+      },
+      {
+        "src": "S3",
+        "quote": "Rare in the general population and considered an orphan disease, non-24 SWRD is common in the totally blind."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Non-24-hour sleep-wake syndrome is a circadian rhythm disorder where the body's internal clock, located in the suprachiasmatic nuclei, fails to synchronize with the 24-hour day. In most people, daily exposure to light resets this clock. In people who are totally blind, the lack of light input means the clock runs on its own natural period, which is usually slightly longer than 24 hours, causing a gradual drift.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rhythms are generated spontaneously by an internal \"pacemaker,\" the suprachiasmatic nuclei within the anterior hypothalamus. This master clock has, for most humans, an intrinsic rhythm slightly longer than 24 h. Daily retinal light exposure is necessary for the synchronization of the circadian rhythms with the external 24-h solar environment."
+        },
+        {
+          "src": "S3",
+          "quote": "In totally blind people, circadian processes may become desynchronized due to the absence of light input into the circadian clock."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare in the general population but common in people who are totally blind. Studies suggest that over half of totally blind patients may have this syndrome. In sighted people, it is extremely rare and may be associated with brain injury, developmental disorders, or severe mental illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Altogether, the frequency of sleep disturbances in blind individuals is close to 60–80% and over half of totally blind patients may have non-24 SWRD."
+        },
+        {
+          "src": "S3",
+          "quote": "The frequency of this condition in sighted people is unknown but certainly extremely rare even in the context of traumatic brain injury, developmental intellectual disability (Rett syndrome, autism spectrum disorders, Angelman syndrome), dementia or severe mental illness (example of schizophrenia)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms occur in cycles. As the internal clock drifts out of sync with the day, sleep and wake times shift. Symptoms become severe when the body's sleep drive peaks during the day, causing insomnia at night and excessive sleepiness during the day. The length of these cycles varies between patients, from 3 to 26 weeks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The symptoms of non-24 SWRD occur periodically when the intrinsic circadian rhythm and the 24-h social rhythm run out of phase with each other leading to marked symptoms (i.e., both daytime sleepiness and nighttime insomnia) when the circadian rhythm promotes sleep in the middle of the day."
+        },
+        {
+          "src": "S3",
+          "quote": "As the period of the instrinsic clock varies widely between patients, the frequency of symptomatic periods is also variable and may vary from 3 to 26 weeks."
+        }
+      ]
+    },
+    {
+      "text": "The goal of treatment is to reset the body's internal clock to a standard 24-hour cycle. Initial care focuses on non-drug methods. These include keeping fixed times for sleeping, waking, and eating. Patients should also exercise in the morning. For those who can detect some light, exposure to morning light is advised. Medicines used include melatonin and tasimelteon. Tasimelteon works by activating melatonin receptors. It is the only treatment approved by the US Food and Drug Administration and the European Medicines Agency for this condition in people who are totally blind.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment of totally blind patients suffering from non-24 SWRD is considered effective when circadian rhythms are entrained to a normal 24 h cycle."
+        },
+        {
+          "src": "S3",
+          "quote": "First-line management consists of non-drug therapies, which aim to reinforce alternative zeitgebers (synchronizers of circadian rhythms). Patients are encouraged to set regular bedtime, getting up times, and meal schedules to participate in physical activities in the morning."
+        },
+        {
+          "src": "S3",
+          "quote": "If some light perception persists, daylight or bright light exposure in the morning is recommended."
+        },
+        {
+          "src": "S3",
+          "quote": "Drug therapy includes rapid release melatonin (available without prescription in many countries), melatonin prolonged release, and melatonin agonists."
+        },
+        {
+          "src": "S3",
+          "quote": "Tasimelteon, a novel melatonin receptor 1 and 2 agonist, has demonstrated its effectiveness and safety with an evening dose of 20 mg and is currently the only treatment approved by the FDA and the European Medicines Agency."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common in total blindness",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Non-24-h sleep–wake rhythm disorder is an orphan disease in the general population but common in the totally blind."
+        }
+      ],
+      "value": "Common in totally blind"
+    },
+    {
+      "text": "Over half of totally blind patients may have this syndrome, while it is extremely rare in sighted people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Altogether, the frequency of sleep disturbances in blind individuals is close to 60–80% and over half of totally blind patients may have non-24 SWRD."
+        },
+        {
+          "src": "S3",
+          "quote": "The frequency of this condition in sighted people is unknown but certainly extremely rare even in the context of traumatic brain injury, developmental intellectual disability (Rett syndrome, autism spectrum disorders, Angelman syndrome), dementia or severe mental illness (example of schizophrenia)."
+        }
+      ],
+      "value": "Over half in totally blind"
+    },
+    {
+      "text": "The body's internal clock naturally runs slightly longer than 24 hours, so without light to reset it, sleep times drift later each day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This master clock has, for most humans, an intrinsic rhythm slightly longer than 24 h. Daily retinal light exposure is necessary for the synchronization of the circadian rhythms with the external 24-h solar environment."
+        }
+      ],
+      "value": "Clock drifts later daily"
+    },
+    {
+      "text": "Tasimelteon is the only medicine approved by the FDA and the European Medicines Agency for this condition in totally blind people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tasimelteon, a novel melatonin receptor 1 and 2 agonist, has demonstrated its effectiveness and safety with an evening dose of 20 mg and is currently the only treatment approved by the FDA and the European Medicines Agency."
+        }
+      ],
+      "value": "One approved medicine"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The body has a master clock in the brain called the suprachiasmatic nuclei that controls sleep and wake cycles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rhythms are generated spontaneously by an internal \"pacemaker,\" the suprachiasmatic nuclei within the anterior hypothalamus."
+        }
+      ]
+    },
+    {
+      "text": "In most people, light entering the eyes each day resets this clock to match the 24-hour day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Daily retinal light exposure is necessary for the synchronization of the circadian rhythms with the external 24-h solar environment."
+        }
+      ]
+    },
+    {
+      "text": "In people who are totally blind, no light reaches the clock, so it runs on its own natural period, which is usually slightly longer than 24 hours.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In totally blind people, circadian processes may become desynchronized due to the absence of light input into the circadian clock."
+        },
+        {
+          "src": "S3",
+          "quote": "This master clock has, for most humans, an intrinsic rhythm slightly longer than 24 h."
+        }
+      ]
+    },
+    {
+      "text": "The clock drifts out of sync with the day, causing sleep and wake times to shift. When the body's sleep drive peaks during the day, people experience insomnia at night and excessive sleepiness during the day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The symptoms of non-24 SWRD occur periodically when the intrinsic circadian rhythm and the 24-h social rhythm run out of phase with each other leading to marked symptoms (i.e., both daytime sleepiness and nighttime insomnia) when the circadian rhythm promotes sleep in the middle of the day."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, including in children who are blind from birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "The natural course of non-24 SWRD remains to be explored: onset is not always synchronous with total loss of vision, occurs in both congenitally blind children and adults, and the evolution of symptoms over time is unclear."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "People experience cyclical periods of insomnia and excessive daytime sleepiness, which can interfere with social, academic, and professional life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Affected patients experience cyclical or periodic episodes of poor sleep and daytime dysfunction, severely interfering with social, academic, and professional life."
+        }
+      ],
+      "part": "Sleep and wakefulness",
+      "name": "Sleep-wake cycle"
+    },
+    {
+      "text": "Other body rhythms, such as melatonin and cortisol secretion, can also become misaligned, affecting appetite and digestion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to sleep–wake problems, other rhythms such as the melatonin and the cortisol secretion are leading to problems with other circadian functions such as appetite and digestion."
+        }
+      ],
+      "part": "Hormones and digestion",
+      "name": "Hormonal rhythms"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Keep daily sleep records and use a wrist-worn activity monitor for at least 14 days. For blind people, a longer period is better. This shows a pattern where sleep and wake times usually shift later each day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Daily sleep logs and actigraphy for at least 14 days, preferably longer for blind persons, demonstrate a pattern of sleep and wake times that typically delay each day, with a circadian period that is usually longer than 24 h"
+        }
+      ],
+      "organ": "Sleep-wake cycle",
+      "test": "Sleep logs and actigraphy",
+      "who": "Suspected non-24 SWRD",
+      "start": "Diagnosis",
+      "repeat": "At least 14 days"
+    },
+    {
+      "text": "To confirm the diagnosis, measure the main melatonin breakdown product, 6-sulfatoxymelatonin. Use 24-hour urine, saliva, or blood samples. Repeat these tests two to three times over a period of 2 to 4 weeks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Measurement of the main melatonin metabolite, 6-sulfatoxymelatonin (aMT6s) is recommended to confirm non-24 SWRD using 24 h urine, saliva, or blood samples repeated two to three times over 2–4 weeks."
+        }
+      ],
+      "organ": "Circadian biomarkers",
+      "test": "6-sulfatoxymelatonin measurement",
+      "who": "Suspected non-24 SWRD",
+      "start": "Diagnosis",
+      "repeat": "Two to three times over 2 to 4 weeks"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the International Classification of Sleep Disorders version 3 criteria, which include a history of alternating insomnia and daytime sleepiness, symptoms persisting for at least 3 months, and sleep logs or actigraphy showing a delaying pattern over at least 14 days.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A non-24 SWRD is defined by ICSD-3 criteria according to 4 criteria: 1/History of insomnia, excessive daytime sleepiness, or both, which alternate with asymptomatic episodes, due to misalignment between the 24-h light-dark cycle and the non-entrained endogenous circadian rhythm of sleep–wake propensity; 2/Symptoms persist over the course of at least 3 months, 3/Daily sleep logs and actigraphy for at least 14 days, preferably longer for blind persons, demonstrate a pattern of sleep and wake times that typically delay each day, with a circadian period that is usually longer than 24 h"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be missed or delayed because symptoms come and go, and other sleep problems, depression, and anxiety are common in blind people. Patients often experience a long delay, sometimes several years, before diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is complicated by the high prevalence of non-circadian sleep disorders (i.e., insomnia, sleepiness), depression, and anxiety in blind subjects, which may also lead to variable sleep complaints."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to its rarity in the general population, non-24 SWRD remains poorly understood and patients often experience a long delay (i.e., several years) before diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Confirmation requires measuring circadian biomarkers to show a circadian period outside the normal range. This is especially important in complex cases where other conditions may be present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The measurement of circadian biomarkers is, thus, mandatory in the diagnosis of underlying circadian disorders in complex cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Repeated sampling will show the periodicity of the circadian clock in the abnormal range (i.e., <23.8 or >24.2 h) and demonstrate gradual drifting of the melatonin secretion profile."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Insomnia and excessive daytime sleepiness can be mistaken for non-circadian sleep disorders, depression, or anxiety, which are common in blind people and can cause similar sleep complaints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is complicated by the high prevalence of non-circadian sleep disorders (i.e., insomnia, sleepiness), depression, and anxiety in blind subjects, which may also lead to variable sleep complaints."
+        }
+      ],
+      "name": "Non-circadian sleep disorders, depression, anxiety"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tasimelteon is a melatonin receptor agonist that helps entrain the circadian rhythm to a 24-hour cycle. In two large trials, it was more effective than placebo in entraining and maintaining entrainment in totally blind people with non-24-hour syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tasimelteon (Hetlioz(®)) is a dual melatonin receptor agonist indicated for the treatment of Non-24-Hour Sleep-Wake Disorder (Non-24) (free-running disorder). In two randomized, double-masked, multicentre, phase III trials, totally blind individuals with Non-24 who received oral tasimelteon 20 mg once nightly were significantly more likely than those receiving placebo to entrain the circadian pacemaker (the SET trial) and maintain entrainment (the RESET trial)."
+        },
+        {
+          "src": "S7",
+          "quote": "Circadian entrainment occurred in eight (20%) of 40 patients in the tasimelteon group compared with one (3%) of 38 patients in the placebo group at month 1 (difference 17%, 95% CI 3·2-31·6; p=0·0171)."
+        },
+        {
+          "src": "S3",
+          "quote": "Tasimelteon, a novel melatonin receptor 1 and 2 agonist, has demonstrated its effectiveness and safety with an evening dose of 20 mg and is currently the only treatment approved by the FDA and the European Medicines Agency."
+        },
+        {
+          "src": "S7",
+          "quote": "The most common side-effects associated with tasimelteon in SET were headache (7 [17%] of 42 patients given tasimelteon vs 3 [7%] of 42 patients given placebo), elevated liver enzymes (4 [10%] vs 2 [5%]), nightmares or abnormal dreams (4 [10%] vs none), upper respiratory tract infection (3 [7%] vs none], and urinary tract infections (3 [7%] vs 1 [2%])."
+        },
+        {
+          "src": "S7",
+          "quote": "Once-daily tasimelteon can entrain totally blind people with non-24; however, continued tasimelteon treatment is necessary to maintain these improvements."
+        }
+      ],
+      "name": "Tasimelteon",
+      "use": "To entrain the circadian rhythm in totally blind people with non-24-hour syndrome",
+      "watch": "Headache, elevated liver enzymes, nightmares, upper respiratory tract infections, and urinary tract infections were more common than with placebo. Continued treatment is necessary to maintain improvements.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Melatonin, given in the evening, can help advance the circadian clock and entrain rhythms in totally blind people. A small crossover study showed it can be effective, especially when started when the rhythm is aligned or slightly delayed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In non-24 SWRD, the effectiveness of exogenous melatonin depends on the circadian phase of the patient when the treatment is initiated. If the subject is in phase or the phase is beginning to delay, evening melatonin will effectively advance the phase and appropriately entrain circadian rhythms."
+        },
+        {
+          "src": "S3",
+          "quote": "A small crossover study using 10 mg of rapid release melatonin vs placebo in seven patients showed successful entrainment of circadian rhythms in 6/7 patients on melatonin and no patient on placebo which was reflected by higher sleep efficiency and less time spent awake during the night on polysomnography."
+        }
+      ],
+      "name": "Melatonin",
+      "use": "To entrain the circadian rhythm in totally blind people with non-24-hour syndrome",
+      "watch": "Effectiveness depends on the timing of administration relative to the patient's circadian phase.",
+      "standing": "In use"
+    },
+    {
+      "text": "Behavioral changes, such as setting regular bedtimes, meal schedules, and morning physical activity, are first-line management to reinforce synchronizers of the circadian rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "First-line management consists of non-drug therapies, which aim to reinforce alternative zeitgebers (synchronizers of circadian rhythms). Patients are encouraged to set regular bedtime, getting up times, and meal schedules to participate in physical activities in the morning."
+        }
+      ],
+      "name": "Behavioral therapy",
+      "use": "To reinforce synchronizers of the circadian rhythm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with some light perception, daylight or bright light exposure in the morning is recommended to help synchronize the circadian rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If some light perception persists, daylight or bright light exposure in the morning is recommended."
+        }
+      ],
+      "name": "Light therapy",
+      "use": "To synchronize the circadian rhythm in people with some light perception",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of non-24-hour sleep-wake syndrome is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The cyclical nature of symptoms can severely interfere with social, academic, and professional life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Affected patients experience cyclical or periodic episodes of poor sleep and daytime dysfunction, severely interfering with social, academic, and professional life."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The condition can lead to social isolation and psychological difficulties due to the severe social and professional disability it may cause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The resulting social and professional handicap may be severe and lead to social isolation and psychological difficulties."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How can we confirm that my child's sleep problems are due to non-24-hour syndrome and not another condition?",
+        "What tests do we need to measure the circadian rhythm, and how long will they take?",
+        "How long does it usually take to get a diagnosis, and what can we do to speed it up?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best treatment plan for my child, and when should we start it?",
+        "How will we know if the treatment is working, and what should we watch for?",
+        "What are the side effects of tasimelteon or melatonin, and how can we manage them?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we help my child manage sleep and wake times at school or work?",
+        "What behavioral changes can we make at home to support the circadian rhythm?",
+        "How can we support my child's mental health during periods when symptoms are severe?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The prevalence, gender, and ethnic differences of non-24-hour syndrome in adults and children remain unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prevalence, gender, and ethnic differences of non-24 SWRD in adults and children remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "The natural course of the condition remains to be explored, including whether onset is always linked to total loss of vision and how symptoms change over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural course of non-24 SWRD remains to be explored: onset is not always synchronous with total loss of vision, occurs in both congenitally blind children and adults, and the evolution of symptoms over time is unclear."
+        }
+      ]
+    },
+    {
+      "text": "The frequency of this condition in sighted people is unknown, though it is certainly extremely rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The frequency of this condition in sighted people is unknown but certainly extremely rare even in the context of traumatic brain injury, developmental intellectual disability (Rett syndrome, autism spectrum disorders, Angelman syndrome), dementia or severe mental illness (example of schizophrenia)."
+        }
+      ]
+    }
+  ]
+}

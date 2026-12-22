@@ -1,0 +1,535 @@
+{
+  "orpha": "280633",
+  "slug": "multiple-congenital-anomalies-hypotonia-seizures-syndrome",
+  "name": "Multiple congenital anomalies-hypotonia-seizures syndrome",
+  "synonyms": [
+    "Congenital disorder of glycosylation due to PIGN deficiency",
+    "PIGN-CDG"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:280633",
+      "url": "https://www.orpha.net/en/disease/detail/280633",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Liu 2022: The correlation between multiple congenital anomalies hypotonia seizures syndrome 2 and PIGA: a case of novel PIGA germline variant and literature review",
+      "url": "https://doi.org/10.1007/s11033-022-07614-8",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Xu 2017: [Multiple congenital anomalies-hypotonia-seizures syndrome 1: case report and review of literature]",
+      "url": "https://doi.org/10.3760/cma.j.issn.0578-1310.2017.03.010",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ranjan 2024: Spectrum of Multiple Congenital Anomalies-Hypotonia-Seizures Syndrome 3 (MCAHS3) Due to Phosphatidylinositol Glycan Biosynthesis Class T (PIGT) Gene Mutations: A Narrative Review",
+      "url": "https://doi.org/10.7759/cureus.60737",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Multiple congenital anomalies-hypotonia-seizures syndrome is a rare genetic condition that affects the brain and body. It causes weak muscles, seizures, and delays in learning and movement, and it can also lead to birth defects in the heart, kidneys, and face.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Multiple congenital anomalies-hypotonia-seizures syndrome. ORPHA:280633. Also called: Congenital disorder of glycosylation due to PIGN deficiency; PIGN-CDG."
+      },
+      {
+        "src": "S2",
+        "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+      },
+      {
+        "src": "S4",
+        "quote": "manifesting as a varying spectrum of craniofacial dysmorphism, developmental delay with epilepsy, cardiac and renal malformations, and unique features in biochemical testing and neuroimaging."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a congenital disorder of glycosylation caused by changes in genes that help attach a fatty anchor to proteins on the cell surface. When this process fails, proteins cannot work correctly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: Congenital disorder of glycosylation due to PIGN deficiency; PIGN-CDG."
+        },
+        {
+          "src": "S4",
+          "quote": "Glycosylphosphatidylinositol serves as an anchor to more than 150 mammalian proteins for attachment on cell surfaces, enabling specific functional properties."
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations in the PIGT gene result in disruption of this extremely important post-translational protein modification, yielding dysfunctional proteins leading to MCAHS3."
+        }
+      ]
+    },
+    {
+      "text": "There are four known types of the syndrome, each caused by a different gene. Type 1 is caused by the PIGN gene, type 2 by the PIGA gene, type 3 by the PIGT gene, and type 4 by the PIGQ gene. The symptoms can vary widely between people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "several subtypes of MCAHS have been identified due to mutations in the PIGN, PIGA, PIGT, and PIGQ genes, classified as MCAHS 1, 2, 3, and 4, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "manifesting as a varying spectrum of craniofacial dysmorphism, developmental delay with epilepsy, cardiac and renal malformations, and unique features in biochemical testing and neuroimaging."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. For the type caused by the PIGT gene, only 41 cases have been reported worldwide. For the type caused by the PIGN gene, 22 cases have been identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An exhaustive literature search was conducted across various electronic databases to reveal only 41 reported cases of MCAHS3 worldwide, emphasizing the rarity of this condition."
+        },
+        {
+          "src": "S3",
+          "quote": "Including our patient, a total of 22 cases were identified as the PIGN variants."
+        }
+      ]
+    },
+    {
+      "text": "Seizures are a major feature and can be very hard to control. In one group of 41 people with the PIGT type, 26 had seizures that did not respond to treatment. Some people have seizures that start in the first month of life, while others have them later in infancy or childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intractable seizures were noted in 26 cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Neonatal onset was relatively rare, seen only in six cases, and all were associated with intractable seizures."
+        },
+        {
+          "src": "S4",
+          "quote": "An exhaustive literature search was conducted across various electronic databases to reveal only 41 reported cases of MCAHS3 worldwide, emphasizing the rarity of this condition."
+        },
+        {
+          "src": "S4",
+          "quote": "Seizure onset was observed in infantile (age >28 days until <12 months) and pediatric (age >12 months) groups in 20 cases and 15 cases, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The outlook is generally poor. In a review of 22 people with the PIGN type, eight had died, and those who survived had ongoing problems with seizures, learning, and muscle strength. The condition can affect the heart, kidneys, bones, and breathing, so care needs to be given to many different body systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Including our patient, a total of 22 cases were identified as the PIGN variants."
+        },
+        {
+          "src": "S3",
+          "quote": "Prognosis was poor. Eight cases died, while survived cased suffered from refractory epilepsy, profound mental retardation, muscle weakness, etc."
+        },
+        {
+          "src": "S4",
+          "quote": "Organ system involvement in MCAHS has been variable, with reports of skeletal, genitourinary, cardiovascular, and respiratory system anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The main symptoms that almost everyone has",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%). Severe muscular hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Seizures, delays, and weak muscles"
+    },
+    {
+      "text": "How it is passed down in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The genes that can cause it",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "several subtypes of MCAHS have been identified due to mutations in the PIGN, PIGA, PIGT, and PIGQ genes, classified as MCAHS 1, 2, 3, and 4, respectively."
+        }
+      ],
+      "value": "PIGN, PIGA, PIGT, PIGQ"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PIGT gene means the body cannot attach a fatty anchor to proteins correctly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mutations in the PIGT gene result in disruption of this extremely important post-translational protein modification, yielding dysfunctional proteins leading to MCAHS3."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, other proteins on the surface of cells cannot be attached properly, so they do not work as they should.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Glycosylphosphatidylinositol serves as an anchor to more than 150 mammalian proteins for attachment on cell surfaces, enabling specific functional properties."
+        }
+      ]
+    },
+    {
+      "text": "The core symptoms include weak muscles, delays in learning and movement, and seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+        }
+      ]
+    },
+    {
+      "text": "It can also cause birth defects in the face, heart, and kidneys.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "manifesting as a varying spectrum of craniofacial dysmorphism, developmental delay with epilepsy, cardiac and renal malformations, and unique features in biochemical testing and neuroimaging."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, some babies show signs on a scan, such as a clear area at the back of the neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased nuchal translucency: Occasional (29-5%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth, a baby may have a weak cry, loose muscles, and features of the face that are different from usual. Some babies have heart or kidney problems that are found soon after birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hoarse cry: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "manifesting as a varying spectrum of craniofacial dysmorphism, developmental delay with epilepsy, cardiac and renal malformations, and unique features in biochemical testing and neuroimaging."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "As a child gets older, delays in learning and movement become more obvious. The brain may show signs of shrinking on a scan, especially the part at the back called the cerebellum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "On analyzing the age of onset of the MRI findings, it is evident that cerebellar atrophy is expected at an age of around four years."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can shrink over time, especially the cerebellum at the back. Some children also have problems with their eyes, such as squinting or the eyes moving quickly back and forth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance imaging of the brain revealed cerebral and cerebellar atrophy as prominent findings, followed by isolated cerebellar atrophy in a few cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The face may have a high forehead, a short nose, a long area between the nose and upper lip, and a tented upper lip. The ears may be set low.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysmorphic spectrum included brachycephaly (12 out of 15 cases that reported the presence or absence of brachycephaly), high forehead (25/29 cases), bitemporal narrowing (19/29 cases), arched eyebrows (10/27 cases), slanting palpebral fissures (7/29 cases), short and anteverted nose (21/31 cases), depressed nasal bridge (22/31 cases), long philtrum (15/30 cases), tented upper lip (20/26 cases), high arched palate (18/21 cases), teeth abnormalities (11/17 cases), micrognathia (8/23 cases), low set ears (12/26 cases) and hypotrichosis (16/17 cases)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "Some people have a hole in the wall between the two upper chambers of the heart, or a blood vessel that should close after birth stays open. One person needed a device to close the hole.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patent ductus arteriosus (PDA) was noted in three cases, although hemodynamic significance was not specified in any of them. Two cases had an ostium-secundum atrial septal defect (OS-ASD), one of which required device closure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The tubes that carry urine from the kidneys to the bladder can be wider than usual, and there can be calcium build-up in the kidneys. Some people also have small cysts in the kidneys.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genitourinary anomalies consisted of ureteral dilatation, nephrocalcinosis, and renal cysts."
+        }
+      ],
+      "part": "Kidneys and bladder",
+      "name": "Kidneys and bladder"
+    },
+    {
+      "text": "The bones in the arms and legs can be longer and thinner than usual, and the back may curve sideways. In a small number of people, bones can break before or soon after birth. The muscles are usually weak and loose.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Musculoskeletal anomalies in the form of slender, long bones and scoliosis were described. Only two cases to date have reported congenital fractures."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and muscles",
+      "name": "Bones and muscles"
+    },
+    {
+      "text": "Some people have trouble breathing, where they stop for a short time without trying to breathe. Some also get chest infections because food or saliva goes into the airways.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Central or mixed apnea comprised the predominant respiratory problem, with a single case describing atypical lung lobulations."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent aspiration pneumonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Breathing",
+      "name": "Breathing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by looking at the genes. A test called whole exome sequencing looks at the genes, and if a change is found in the PIGT gene, it is checked again with a more detailed test called Sanger sequencing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Any cases fitting into the probable spectrum of MCAHS3 can be potentially diagnosed with whole-exome sequencing (WES) to identify the presence of pathogenic PIGT variants, followed by Sanger’s sequencing to confirm the sequence variant."
+        }
+      ]
+    },
+    {
+      "text": "A blood test can also help. It looks at how well certain proteins are attached to the surface of white blood cells. If the proteins are not attached properly, it suggests the condition is present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Flow cytometric analysis of granulocytes isolated from whole blood for expression of specific GPI-anchored proteins also aids in diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition is so rare, it can be missed at first. A scan of the brain may not show all the changes if it is done too early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thus, there appears to be a fraction of cases in which the finding of cerebellar atrophy may have been missed when an MRI was performed at an early age."
+        },
+        {
+          "src": "S4",
+          "quote": "Appropriate sensitization of medical personnel and a high index of suspicion are needed to diagnose and report this condition."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Medicines to control seizures are the main treatment. Doctors may try several different medicines, such as phenobarbitone, valproate, phenytoin, levetiracetam, carbamazepine, and clonazepam. If these do not work, other medicines like topiramate or zonisamide may be tried.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial anti-epileptic regimens included phenobarbitone, valproate, phenytoin, levetiracetam, carbamazepine, and clonazepam."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of cases were uncontrolled and required the use of a newer generation of anti-epileptics with non-conventional mechanisms of action. These included topiramate, zonisamide, large dosages of phenobarbitone, and the ketogenic diet, albeit with mixed outcomes."
+        }
+      ],
+      "name": "Anti-epileptic medicines",
+      "use": "To control seizures",
+      "watch": "Many people's seizures are hard to control, and the medicines may not work well.",
+      "standing": "In use"
+    },
+    {
+      "text": "A special diet called the ketogenic diet, which is high in fat and low in carbohydrates, has been tried in some people. It has had mixed results, meaning it helped some but not others.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of cases were uncontrolled and required the use of a newer generation of anti-epileptics with non-conventional mechanisms of action. These included topiramate, zonisamide, large dosages of phenobarbitone, and the ketogenic diet, albeit with mixed outcomes."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "To help control seizures",
+      "watch": "It has only had mixed results, so it does not work for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin B6, also called pyridoxine, has been tried in some people. In most cases it did not help, but in one person it did help to control the seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment with pyridoxine and pyridoxal phosphate was ineffective. A single case from India did report successful control with add-on pyridoxine therapy."
+        }
+      ],
+      "name": "Pyridoxine (Vitamin B6)",
+      "use": "To help control seizures",
+      "watch": "It did not work in most people, but it helped in one case.",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with very severe seizures, other medicines such as potassium bromide and acetazolamide have been used and found to help in a few cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the few cases of severe epileptic encephalopathy, miscellaneous, rarely used drugs such as potassium bromide and acetazolamide were found to be efficacious."
+        }
+      ],
+      "name": "Potassium bromide and acetazolamide",
+      "use": "To help control severe seizures",
+      "watch": "These are rarely used and have only been tried in a few people.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in a way called autosomal recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Feeding can be difficult in infancy. Some children may have trouble swallowing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Occasional (29-5%)."
+        }
+      ],
+      "title": "Feeding and eating"
+    },
+    {
+      "text": "The muscles are usually loose, but weakness is less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized muscle weakness: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement and strength"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "Which gene was found to have a change, and what does that mean for my child?",
+        "Are there any other tests we should have to make sure the diagnosis is correct?",
+        "How will this diagnosis change the care my child needs?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the best medicines to try first for my child's seizures?",
+        "What should we look for to know if a medicine is not working?",
+        "Are there any new treatments or trials we should know about?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of support will my child need at school and as they grow up?",
+        "What are the chances of my other children or future children having this condition?",
+        "Who can we talk to for support with the emotional side of caring for my child?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people have a milder form of the condition and others have a more severe form. Researchers are still trying to understand how the different gene changes affect the body in different ways.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The genotype-phenotype correlation is still evolving owing to the wide variability in presentation and the limited number of diagnosed cases."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why some people have low levels of an enzyme called alkaline phosphatase and others do not. More research is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, a major proportion of patients demonstrated normal ALP levels, underscoring the need for further insight and research in this domain."
+        }
+      ]
+    }
+  ]
+}

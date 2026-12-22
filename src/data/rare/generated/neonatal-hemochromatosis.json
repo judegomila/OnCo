@@ -1,0 +1,548 @@
+{
+  "orpha": "446",
+  "slug": "neonatal-hemochromatosis",
+  "name": "Neonatal hemochromatosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:446",
+      "url": "https://www.orpha.net/en/disease/detail/446",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lopriore 2013: Neonatal hemochromatosis: management, outcome, and prevention",
+      "url": "https://doi.org/10.1002/pd.4232",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Babor 2013: Successful management of neonatal hemochromatosis by exchange transfusion and immunoglobulin: a case report",
+      "url": "https://doi.org/10.1038/jp.2012.9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Annagür 2011: Therapeutic management of neonatal hemochromatosis: report of four cases and literature review",
+      "url": "https://doi.org/10.1177/0960327110396534",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Molera 2015: [Neonatal hemochromatosis: Another entity that is no longer orphan. Advances in the diagnosis and management of the main cause of neonatal acute liver failure]",
+      "url": "https://doi.org/10.1016/j.anpedi.2015.02.009",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chavhan 2022: Magnetic resonance imaging of neonatal hemochromatosis",
+      "url": "https://doi.org/10.1007/s00247-021-05008-9",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Staicu 2023: Neonatal Hemochromatosis: Systematic Review of Prenatal Ultrasound Findings-Is There a Place for MRI in the Diagnostic Process?",
+      "url": "https://doi.org/10.3390/jcm12072679",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Smith 2004: Minor salivary gland biopsy in neonatal hemochromatosis",
+      "url": "https://doi.org/10.1001/archotol.130.6.760",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neonatal hemochromatosis is a rare, severe liver disease that starts in the womb and causes liver failure in newborns. It is caused by the mother's immune system attacking the baby's liver, leading to iron building up in the liver and other organs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Neonatal hemochromatosis (NH) is a rare disorder but the most common cause of acute liver failure in neonates. NH is characterized by severe hepatic injury and iron overload and is associated with high perinatal mortality and morbidity rates."
+      },
+      {
+        "src": "S7",
+        "quote": "Fetal hepatocytes suffer injuries through the attack of membrane complexes resulting from transplacental transfer of maternal IgG antibodies, followed by impairment of iron homeostasis and siderosis in extrahepatic tissues."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neonatal hemochromatosis is the most common cause of acute liver failure in newborns. It is now understood to be an alloimmune disease, often called gestational alloimmune liver disease, where maternal antibodies cross the placenta and damage the fetal liver. This liver damage disrupts iron control, causing iron to build up in the liver and other organs such as the pancreas, heart, and thyroid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neonatal hemochromatosis (NH) is a rare disorder but the most common cause of acute liver failure in neonates. NH is characterized by severe hepatic injury and iron overload and is associated with high perinatal mortality and morbidity rates."
+        },
+        {
+          "src": "S2",
+          "quote": "NH is now regarded as an alloimmune disease and is, as such, often referred to as gestational alloimmune liver disease."
+        },
+        {
+          "src": "S6",
+          "quote": "Extrahepatic siderosis in the pancreas, myocardium, thyroid and minor salivary gland is a characteristic feature of neonatal hemochromatosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Fetal hepatocytes suffer injuries through the attack of membrane complexes resulting from transplacental transfer of maternal IgG antibodies, followed by impairment of iron homeostasis and siderosis in extrahepatic tissues."
+        }
+      ]
+    },
+    {
+      "text": "The condition often starts in the womb, and pregnancies may be marked by low amniotic fluid, slow fetal growth, or fluid around the baby. Without treatment, it usually leads to stillbirth or death in the first days of life. However, new treatments have changed the outlook significantly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NH is often preceded by oligohydramnios and intrauterine growth restriction, suggesting an important impact of NH during fetal life. Stillbirth and prematurity are not uncommon."
+        },
+        {
+          "src": "S4",
+          "quote": "The prognosis of NH is generally bad and death is inevitable if left untreated."
+        },
+        {
+          "src": "S7",
+          "quote": "The main reported prenatal US finding was fetal growth restriction (FGR) (33%), followed by oligohydramnios (13%) and hydrops fetalis (13%), with 13% cases described as uneventful."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment with immunoglobulins and exchange transfusions has radically changed the prognosis without liver transplant."
+        }
+      ]
+    },
+    {
+      "text": "For babies already born with the condition, treatment with exchange transfusions and intravenous immunoglobulins has replaced older methods like chelation therapy. This new approach has improved survival without the need for a liver transplant in many cases. For mothers who have had one affected pregnancy, giving immunoglobulins in later pregnancies can reduce the chance of the disease recurring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatal treatment, previously based on the use of anti-oxidants and chelation therapy, has now successfully been replaced by exchange transfusions and intravenous immunoglobulins substitution."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment with immunoglobulins and exchange transfusions has radically changed the prognosis without liver transplant."
+        },
+        {
+          "src": "S5",
+          "quote": "Another great success has been the preventive use of immunoglobulin in pregnant women with a past history of neonatal hemochromatosis, thus decreasing the rate of disease recurrence up to 70%."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the ultrasound signs in the womb are common in other conditions. A key feature for confirming the diagnosis is iron in organs other than the liver, which can be seen on a special type of MRI scan or through a small biopsy of the lip.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, in the absence of positive maternal history, the diagnosis of NH is easily overlooked, as these ultrasound (US) findings are often encountered in more common pathologies."
+        },
+        {
+          "src": "S6",
+          "quote": "The presence of extrahepatic siderosis in the pancreas and thyroid is diagnostic of neonatal hemochromatosis and can be detected noninvasively by multi-echo gradient recalled echo (GRE) T2*-weighted sequence of MRI within hours of birth."
+        },
+        {
+          "src": "S8",
+          "quote": "To describe a safe and effective method for diagnosing NH that uses lower-lip minor salivary gland biopsy and can be readily performed even in the most severe cases of coagulopathy under local anesthesia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of liver failure in newborns",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease represents the most common cause of liver failure in neonates and is also the most common indication for neonatal liver transplantation."
+        }
+      ],
+      "value": "Most common cause of neonatal liver failure"
+    },
+    {
+      "text": "The condition is very rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "New treatments have made it possible for many babies to recover without a liver transplant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment with immunoglobulins and exchange transfusions has radically changed the prognosis without liver transplant."
+        }
+      ],
+      "value": "Improved prognosis without liver transplant"
+    },
+    {
+      "text": "Giving immunoglobulins to mothers in later pregnancies can reduce the chance of the disease coming back.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Another great success has been the preventive use of immunoglobulin in pregnant women with a past history of neonatal hemochromatosis, thus decreasing the rate of disease recurrence up to 70%."
+        }
+      ],
+      "value": "Up to 70% reduction in recurrence"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The mother's immune system makes antibodies that cross the placenta and attack the baby's liver cells.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Fetal hepatocytes suffer injuries through the attack of membrane complexes resulting from transplacental transfer of maternal IgG antibodies, followed by impairment of iron homeostasis and siderosis in extrahepatic tissues."
+        }
+      ]
+    },
+    {
+      "text": "The damaged liver can no longer control iron levels properly, so iron starts to build up in the liver.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The damage to fetal hepatocytes caused by maternal antibodies results in a decreased level of hepcidin, producing iron overload in the fetal liver."
+        }
+      ]
+    },
+    {
+      "text": "Iron then spreads to other organs, such as the pancreas, heart, and thyroid, causing further damage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Extrahepatic siderosis in the pancreas, myocardium, thyroid and minor salivary gland is a characteristic feature of neonatal hemochromatosis."
+        }
+      ]
+    },
+    {
+      "text": "This condition causes liver failure in the baby. Low blood sugar and prolonged jaundice are very frequent signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neonatal hemochromatosis (NH) is a rare and severe liver disease of mainly intra-uterine onset, characterized by neonatal liver failure, hepatic and extrahepatic iron accumulation."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoglycemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prolonged neonatal jaundice: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease often starts before birth. Ultrasound may show slow growth, low amniotic fluid, or fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "From 18 weeks of gestation, intrauterine signs that could suggest NH are fetal growth restriction (FGR), oligohydramnios, fetal hydrops, fetal hepatomegaly, ascites, prematurity, unexplained anemia, or fetal demise in the late-second and third trimesters."
+        }
+      ],
+      "age": "In the womb",
+      "title": "In the womb"
+    },
+    {
+      "text": "The baby may have yellow skin or low blood sugar.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoglycemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prolonged neonatal jaundice: Very frequent (99-80%)."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Without treatment, the condition can lead to multi-organ failure or death. With treatment, the liver can start to recover.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of the four patients, one died of pulmonary hemorrhage and another died of multiorgan failure in the first week of hospitalization."
+        },
+        {
+          "src": "S3",
+          "quote": "Both, exchange transfusion and IVIG were tolerated well and led to an improvement of the general condition of the patient and recovery of liver synthetic function."
+        }
+      ],
+      "age": "First weeks of life",
+      "title": "First weeks of life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is severely damaged, which can lead to failure. It may become small and scarred.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The liver tissue of newborns with GALD is severely damaged, with hepatocyte loss leading to cirrhosis."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Iron builds up in these organs, which is a key sign of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Extrahepatic siderosis in the pancreas, myocardium, thyroid and minor salivary gland is a characteristic feature of neonatal hemochromatosis."
+        }
+      ],
+      "part": "Pancreas, heart, thyroid, and salivary glands",
+      "name": "Pancreas, heart, thyroid, and salivary glands"
+    },
+    {
+      "text": "The kidneys may be in an unusual position, and the condition can affect how they develop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal localization of kidney: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Frequently encountered oligohydramnios is explained by renal tubular dysgenesis due to hepatocyte injury and secondary reduced angiotensinogen production as early as 20 to 25 weeks of gestation."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For mothers who have had a baby with this condition, guidelines recommend starting immunoglobulin treatment in the second trimester of the next pregnancy and continuing it weekly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The current guidelines recommend administering IVIG to secondary pregnancies at a dose of 1 g/kg at 14 and 16 weeks and then weekly from 18 weeks of gestation."
+        }
+      ],
+      "organ": "Pregnancy",
+      "test": "Immunoglobulin treatment",
+      "who": "Mothers with a previous affected pregnancy",
+      "start": "14 weeks of gestation",
+      "repeat": "Weekly from 18 weeks of gestation"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A key step in diagnosis is finding iron in organs other than the liver, such as the pancreas or thyroid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The presence of extrahepatic siderosis in the pancreas and thyroid is diagnostic of neonatal hemochromatosis and can be detected noninvasively by multi-echo gradient recalled echo (GRE) T2*-weighted sequence of MRI within hours of birth."
+        }
+      ]
+    },
+    {
+      "text": "A special MRI scan can show this iron build-up without needing a biopsy. A small biopsy of the lip can also be used to check for iron in the salivary glands.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The presence of extrahepatic siderosis in the pancreas and thyroid is diagnostic of neonatal hemochromatosis and can be detected noninvasively by multi-echo gradient recalled echo (GRE) T2*-weighted sequence of MRI within hours of birth."
+        },
+        {
+          "src": "S8",
+          "quote": "To describe a safe and effective method for diagnosing NH that uses lower-lip minor salivary gland biopsy and can be readily performed even in the most severe cases of coagulopathy under local anesthesia."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed in the first pregnancy because the ultrasound signs are common in other conditions. It is often only found at autopsy after a stillbirth or neonatal death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, in the absence of positive maternal history, the diagnosis of NH is easily overlooked, as these ultrasound (US) findings are often encountered in more common pathologies."
+        },
+        {
+          "src": "S7",
+          "quote": "NH is often only diagnosed at autopsy, and failure to acquire a correct diagnosis in stillbirths or neonatal deaths with liver failure leads to dire consequences for the mother’s future pregnancies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for other causes of liver failure in newborns. Finding iron in organs other than the liver, such as the pancreas and thyroid, helps to tell them apart.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The finding of hepatic siderosis is nonspecific and does not help in the diagnosis of neonatal hemochromatosis because it is seen with other causes of advanced liver disease."
+        },
+        {
+          "src": "S6",
+          "quote": "The presence of extrahepatic siderosis in the pancreas and thyroid is diagnostic of neonatal hemochromatosis and can be detected noninvasively by multi-echo gradient recalled echo (GRE) T2*-weighted sequence of MRI within hours of birth."
+        }
+      ],
+      "name": "Other causes of neonatal liver failure"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulins (IVIG) are given to babies to block the harmful antibodies from the mother. They are also given to mothers in later pregnancies to prevent the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antenatal treatment with intravenous immunoglobulins starting at 14 weeks' gestation has been shown to prevent the development of NH in subsequent pregnancies."
+        },
+        {
+          "src": "S7",
+          "quote": "In neonates, exchange transfusion and a high dose of IVIG is the preferred treatment to remove the maternal NH-associated antibody and block its action, including complement activation."
+        }
+      ],
+      "name": "Intravenous immunoglobulins (IVIG)",
+      "use": "To treat the baby and prevent the disease in later pregnancies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Exchange transfusion is used to remove the harmful antibodies from the baby's body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Initial treatment consisted of chelation therapy and antioxidants, but lack of laboratory and clinical improvement led to an exchange transfusion followed by the singular substitution of intravenous immunoglobulin (IVIG)."
+        },
+        {
+          "src": "S7",
+          "quote": "In neonates, exchange transfusion and a high dose of IVIG is the preferred treatment to remove the maternal NH-associated antibody and block its action, including complement activation."
+        }
+      ],
+      "name": "Exchange transfusion",
+      "use": "To remove harmful antibodies from the baby's blood",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is a major operation that may be needed for babies who recover with medical treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In this study, we would like to emphasize the importance of early liver transplantation in patients recovered with medical treatment."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "For babies who recover with medical treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chelation therapy and antioxidants were used in the past to treat the condition, but they are no longer the main treatment because they are not very effective.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The efficiency of chelation-antioxidant coctail used in medical treatment is between 10% and 20% and these patients frequently need liver transplantation."
+        },
+        {
+          "src": "S2",
+          "quote": "Postnatal treatment, previously based on the use of anti-oxidants and chelation therapy, has now successfully been replaced by exchange transfusions and intravenous immunoglobulins substitution."
+        }
+      ],
+      "name": "Chelation therapy and antioxidants",
+      "use": "Older treatment for iron overload",
+      "watch": "Low success rate (10-20%)",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited in the usual way. It can happen again in later pregnancies with the same mother, but it does not happen in pregnancies of her sisters.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Even if NH is both congenital and familial, it is not hereditable."
+        },
+        {
+          "src": "S7",
+          "quote": "once the alloimmune reaction occurs, up to 90% of the affected women’s further pregnancies will be impacted by fetal liver disease, regardless of changes in the father. Moreover, the affliction does not occur in pregnancies of other maternal siblings."
+        }
+      ],
+      "q": "Can it happen again in my family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For mothers, a plan for future pregnancies is important. If a baby is affected, the mother should be offered immunoglobulin treatment in the next pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In subsequent pregnancies, women with a previously NH-affected fetus should be carefully evaluated, and high-dose IVIG treatment should be started at the end of the first trimester, as evidence shows significant improvement in the disease evolution compared with untreated pregnancies."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition inherited?",
+      "a": {
+        "text": "Some sources describe it as autosomal recessive, which is a pattern of inheritance.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Inheritance: Autosomal recessive."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say it is not inherited, but is caused by the mother's immune system.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Even if NH is both congenital and familial, it is not hereditable."
+          },
+          {
+            "src": "S7",
+            "quote": "Fetal hepatocytes suffer injuries through the attack of membrane complexes resulting from transplacental transfer of maternal IgG antibodies, followed by impairment of iron homeostasis and siderosis in extrahepatic tissues."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How quickly can treatment start?",
+        "What are the signs that the treatment is working?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should we watch for?",
+        "How often will my baby need blood tests?",
+        "What should we do if the condition gets worse?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What does this mean for future pregnancies?",
+        "What is the plan to protect the next baby?",
+        "Who should we contact if we have more questions?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact trigger that causes the condition is not yet known.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although the nature of the triggering antigen is still unknown, the central hypothesis regarding the pathogenesis of NH-GALD is focused on liver disease."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which immunoglobulin treatment helps the baby is also not fully understood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The mechanism by which IVIG administration improves fetal evolution remains unclear, but some theories have been proposed."
+        }
+      ]
+    }
+  ]
+}

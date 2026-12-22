@@ -1,0 +1,418 @@
+{
+  "orpha": "3242",
+  "slug": "renpenning-syndrome",
+  "name": "Renpenning syndrome",
+  "synonyms": [
+    "X-linked intellectual disability due to PQBP1 mutations",
+    "X-linked intellectual disability, Renpenning type"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3242",
+      "url": "https://www.orpha.net/en/disease/detail/3242",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jeong 2018: First Korean Case of Renpenning Syndrome with Novel Mutation in PQBP1 Diagnosed by Targeted Exome Sequencing, and Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30143497/",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fan 2025: [Clinical analysis of a child with heterotopic ventricular gray matter Renpenning syndrome caused by PQBP1 gene mutation and a literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20240923-00502",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Shen 2025: Ultrasound combined with molecular genetics to diagnose hereditary Renpenning syndrome in early pregnancy: a case report",
+      "url": "https://doi.org/10.3389/fgene.2025.1575378",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Renpenning syndrome is a rare X-linked condition that affects the brain and body. It causes intellectual disability, small head size, and short stature, mostly in boys.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Renpenning syndrome is a rare X-linked disorder characterized by mental retardation, leanness, microcephaly, facial dysmorphism, short stature, and small testes."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: X-linked recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Renpenning syndrome is a rare X-linked recessive disorder caused by mutations in the PQBP1 gene. It primarily affects males, presenting with intellectual disability, microcephaly, short stature, and characteristic facial features. The condition begins in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "This disease is caused by PQBP1 mutations."
+        },
+        {
+          "src": "S2",
+          "quote": "Renpenning syndrome is a rare X-linked disorder characterized by mental retardation, leanness, microcephaly, facial dysmorphism, short stature, and small testes."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include very frequent microcephaly, intellectual disability, skeletal muscle atrophy, severe short stature, and cachexia. Frequent features include hypospadias, malar flattening, small face, narrow face, long face, epicanthus, mandibular prognathia, short philtrum, macrotia, prominent nose, upslanted palpebral fissure, abnormal rib morphology, Sprengel anomaly, growth delay, alopecia, decreased testicular size, thin eyebrow, and round ear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Skeletal muscle atrophy: Very frequent (99-80%). Severe short stature: Very frequent (99-80%). Cachexia: Very frequent (99-80%). Hypospadias: Frequent (79-30%). Malar flattening: Frequent (79-30%). Small face: Frequent (79-30%). Narrow face: Frequent (79-30%). Long face: Frequent (79-30%). Epicanthus: Frequent (79-30%). Mandibular prognathia: Frequent (79-30%). Short philtrum: Frequent (79-30%). Macrotia: Frequent (79-30%). Prominent nose: Frequent (79-30%). Upslanted palpebral fissure: Frequent (79-30%). Abnormal rib morphology: Frequent (79-30%). Sprengel anomaly: Frequent (79-30%). Growth delay: Frequent (79-30%). Alopecia: Frequent (79-30%). Decreased testicular size: Frequent (79-30%). Thin eyebrow: Frequent (79-30%). Round ear: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Occasional features include narrow mouth, cleft palate, sensorineural hearing impairment, strabismus, cataract, iris coloboma, pectus excavatum, diabetes mellitus, abnormal thumb morphology, seizure, joint stiffness, macrodontia, anal atresia, high narrow palate, abnormal hairshaft morphology, clinodactyly of the 5th finger, high hypermetropia, broad columella, and heterotaxy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Occasional (29-5%). Cleft palate: Occasional (29-5%). Sensorineural hearing impairment: Occasional (29-5%). Strabismus: Occasional (29-5%). Cataract: Occasional (29-5%). Iris coloboma: Occasional (29-5%). Pectus excavatum: Occasional (29-5%). Diabetes mellitus: Occasional (29-5%). Abnormal thumb morphology: Occasional (29-5%). Seizure: Occasional (29-5%). Joint stiffness: Occasional (29-5%). Macrodontia: Occasional (29-5%). Anal atresia: Occasional (29-5%). High, narrow palate: Occasional (29-5%). Abnormal hairshaft morphology: Occasional (29-5%). Clinodactyly of the 5th finger: Occasional (29-5%). High hypermetropia: Occasional (29-5%). Broad columella: Occasional (29-5%). Heterotaxy: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, including targeted exome sequencing and trio-whole exome sequencing, is used to diagnose the condition by identifying mutations in the PQBP1 gene. Prenatal diagnosis is possible through chorionic villus biopsy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "targeted exome sequencing identified a novel mutation c.559delT (p.Tyr187llefs*8) in the PQBP1 gene, and he was diagnosed as having Renpenning syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Trio-whole exome sequencing (TrioWES) of chorionic villus biopsy revealed a 666-bp genetic deletion (chrX:48755195-49760422) in the fetus, inherited from the mother, which included TIMM17B and PQBP1 ."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    },
+    {
+      "text": "Primary gene involved",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease is caused by PQBP1 mutations."
+        }
+      ],
+      "value": "PQBP1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the PQBP1 gene causes the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease is caused by PQBP1 mutations."
+        }
+      ]
+    },
+    {
+      "text": "This leads to intellectual disability, microcephaly, and short stature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renpenning syndrome is a rare X-linked disorder characterized by mental retardation, leanness, microcephaly, facial dysmorphism, short stature, and small testes."
+        }
+      ]
+    },
+    {
+      "text": "Characteristic facial features are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Frequent (79-30%). Small face: Frequent (79-30%). Narrow face: Frequent (79-30%). Long face: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Some individuals may also have heart, brain, or eye abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ten patients had abnormal development of one or more organs such as eyes, heart, brain, etc."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy/Neonatal: Age of onset is typically in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Onset"
+    },
+    {
+      "text": "Prenatal: Features like thickened nuchal translucency, nasal bone abnormalities, and heart defects can be detected on ultrasound in early pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An ultrasound examination at 12+1 weeks revealed a thickened NT (6.5 mm), nasal bones abnormalities and a cleft palate. Ultrasound examination at 16 weeks showed ventricular septal defect (VSD), and mild enlargement of the lateral ventricles in the fetus."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal detection"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability, microcephaly, and brain abnormalities like heterotopia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Auxiliary examination showed than patient 1 had atrial septal defect, nodular heterotopia in the posterior horn of the left ventricle, angiodysplasia, and low IQ."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Characteristic facial features include malar flattening, small face, narrow face, long face, epicanthus, mandibular prognathia, short philtrum, macrotia, prominent nose, and upslanted palpebral fissure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Frequent (79-30%). Small face: Frequent (79-30%). Narrow face: Frequent (79-30%). Long face: Frequent (79-30%). Epicanthus: Frequent (79-30%). Mandibular prognathia: Frequent (79-30%). Short philtrum: Frequent (79-30%). Macrotia: Frequent (79-30%). Prominent nose: Frequent (79-30%). Upslanted palpebral fissure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Severe short stature, skeletal muscle atrophy, cachexia, and growth delay are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cachexia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Body"
+    },
+    {
+      "text": "Congenital heart defects such as atrial septal defect and ventricular septal defect can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Auxiliary examination showed than patient 1 had atrial septal defect, nodular heterotopia in the posterior horn of the left ventricle, angiodysplasia, and low IQ."
+        },
+        {
+          "src": "S4",
+          "quote": "Ultrasound examination at 16 weeks showed ventricular septal defect (VSD), and mild enlargement of the lateral ventricles in the fetus."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Microphthalmos, strabismus, cataract, iris coloboma, and high hypermetropia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Iris coloboma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High hypermetropia: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The main clinical manifestations were unusual facies (microcephaly, long narrow face, microphthalmos, superior oblique palpebral fissure, hypertelorism of inner canthus, bulbous nasal columella) and mental retardation."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hypospadias and decreased testicular size are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased testicular size: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made through genetic testing, including targeted exome sequencing or trio-whole exome sequencing, which identifies mutations in the PQBP1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "targeted exome sequencing identified a novel mutation c.559delT (p.Tyr187llefs*8) in the PQBP1 gene, and he was diagnosed as having Renpenning syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Trios-whole exome sequencing (Trios-WES) was performed."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible using chorionic villus biopsy and ultrasound screening for features like thickened nuchal translucency, nasal bone abnormalities, and heart defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trio-whole exome sequencing (TrioWES) of chorionic villus biopsy revealed a 666-bp genetic deletion (chrX:48755195-49760422) in the fetus, inherited from the mother, which included TIMM17B and PQBP1 ."
+        },
+        {
+          "src": "S4",
+          "quote": "An ultrasound examination at 12+1 weeks revealed a thickened NT (6.5 mm), nasal bones abnormalities and a cleft palate. Ultrasound examination at 16 weeks showed ventricular septal defect (VSD), and mild enlargement of the lateral ventricles in the fetus."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features such as intellectual disability, microcephaly, and short stature can raise suspicion for the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "our case suggests that men with mental retardation, short stature, and microcephaly should include Renpenning syndrome as a differential diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked recessive pattern, meaning it is passed on through the X chromosome. Mothers can be carriers and pass the mutation to their sons.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "A hemizygous deletion, c.459_462del (p.Arg153SerfsTer41), was identified in exon 5 of the PQBP1 gene in patient 1, which was inherited from his mother by Sanger sequencing."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing of family members, including parents and siblings, can help identify carriers and confirm the inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Peripheral venous blood samples were collected from patient 1, his parents, sister and brother, respectively."
+        }
+      ],
+      "q": "Can other family members be tested?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis?",
+        "Are there any other conditions that could explain these symptoms?",
+        "What does the specific mutation mean for my child's health?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What therapies or support services are recommended for my child?",
+        "How often should we have follow-up appointments?",
+        "What should we watch for as my child grows?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Can my partner and I be tested for the gene mutation?",
+        "What are the chances of having another child with this condition?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Information about the prenatal presentation of Renpenning syndrome is very limited.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "but the information about its prenatal presentation is very limited."
+        }
+      ]
+    }
+  ]
+}

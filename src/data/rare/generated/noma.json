@@ -1,0 +1,736 @@
+{
+  "orpha": "2700",
+  "slug": "noma",
+  "name": "Noma",
+  "synonyms": [
+    "Cancrum oris"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Adekeye 1983: Cancrum oris: principles of management and reconstructive surgery",
+      "url": "https://doi.org/10.1016/s0301-0503(83)80040-x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Weledji 2015: Cancrum Oris (Noma): The Role of Nutrition in Management",
+      "url": "https://doi.org/10.1016/j.jccw.2016.08.003",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Coupe 2013: Special article: airway management in reconstructive surgery for noma (cancrum oris)",
+      "url": "https://doi.org/10.1213/ane.0b013e3182908e6f",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Farley 2021: Noma (cancrum oris): A scoping literature review of a neglected disease (1843 to 2021)",
+      "url": "https://doi.org/10.1371/journal.pntd.0009844",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Feller 2019: Noma (cancrum oris): An unresolved global challenge",
+      "url": "https://doi.org/10.1111/prd.12275",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Gebretsadik 2022: A retrospective clinical, multi-center cross-sectional study to assess the severity and sequela of Noma/Cancrum oris in Ethiopia",
+      "url": "https://doi.org/10.1371/journal.pntd.0010372",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Onu 2023: Psychosocial aspects of Noma (Cancrum Oris) in sub-Saharan Africa: A scoping review",
+      "url": "https://doi.org/10.1177/00494755231175529",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sohal 2023: Health-related quality of life in patients with noma (cancrum oris): Case series",
+      "url": "https://doi.org/10.1016/j.ijscr.2023.107878",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Noma is a fast-moving infection of the mouth and face, mostly in young children who are very undernourished. It can destroy the cheek, lips, nose or jaw, and without treatment it is often fatal.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Noma is a rapidly progressing infection of the oral cavity, associated with a reported 90% mortality rate within weeks after onset, if left untreated."
+      },
+      {
+        "src": "S6",
+        "quote": "the infection invariably starts with inflammation of the gums, which then leads to ulceration and the rapid destruction (within weeks) of the cheek and in some cases the jaw, lip, nose and/or the eye."
+      },
+      {
+        "src": "S8",
+        "quote": "Noma is a disfiguring gangrenous disease of the orofacial tissue and predominantly affects malnourished children."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The exact cause is not fully understood. It is thought to be an opportunistic infection, where a weakened immune system allows bacteria in the mouth to cause a destructive infection. Several different bacteria have been found in the mouths of people with noma, but no single one has been consistently present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The pathogenesis of noma is poorly understood."
+        },
+        {
+          "src": "S6",
+          "quote": "A range of organisms have been identified in the oral flora of noma patients, but none have been consistently present, casting doubt on a specific organism’s role in the development of noma."
+        },
+        {
+          "src": "S6",
+          "quote": "Other studies have noted that the characteristics of noma are similar to that of an opportunistic infection, implicating a change in the equilibrium of commensal bacteria due to a derailment of host defences."
+        }
+      ]
+    },
+    {
+      "text": "The World Health Organisation classifies noma into stages. The acute stages (0 to 4) last only a few weeks and range from simple gum inflammation to gangrene and scarring. Stage 5 is the sequelae, the long-term damage that remains after the acute illness. If the acute infection is not treated quickly, it can be fatal, with deaths reported from starvation, sepsis, pneumonia or breathing problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For the purposes of case detection, the World Health Organisation has classified noma into stages, the first stages (Stage 0 to 4) are the acute stages of noma lasting only a few weeks; Stage 0: simple gingivitis; Stage 1: acute necrotizing gingivitis; Stage 2: oedema; Stage 3: gangrene. Stage 4: scarring and Stage 5: sequelae."
+        },
+        {
+          "src": "S6",
+          "quote": "Deaths in noma patients are primarily reported to be due to starvation, aspiration pneumonia, respiratory insufficiency or sepsis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment in the early, reversible stages includes antibiotics, wound cleaning and debridement, and nutritional support. These measures can reduce the severity of the acute phase and the amount of tissue damage. For people who survive, the long-term damage can be severe, including difficulty eating, seeing and breathing, and a locked jaw (trismus). These survivors often need complex, multi-stage reconstructive surgery and physiotherapy, which can take years to complete.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment with antibiotics, wound debridement, and nutritional support in the early, reversible stages of the disease can reduce the duration and severity of the acute phase of noma and the extent of tissue damage, thus reducing mortality and morbidity of noma"
+        },
+        {
+          "src": "S6",
+          "quote": "Those who survive the acute stages will often have severe sequelae including difficulty eating, seeing and breathing."
+        },
+        {
+          "src": "S6",
+          "quote": "Survivors often need complex surgical reconstruction to restore form and function."
+        },
+        {
+          "src": "S6",
+          "quote": "Trismus (a restriction in mouth opening) is one of the most disabling sequelae and can lead to complications such as aspiration, malnutrition, poor oral hygiene, speech deficits, a compromised airway, and pain."
+        },
+        {
+          "src": "S6",
+          "quote": "If the patient survives the acute illness, they can live into adulthood but often require extensive reconstructive surgery and intensive physiotherapy to improve the resulting structural and functional defects that often require a number of surgical treatments."
+        },
+        {
+          "src": "S6",
+          "quote": "For those who seek care for these sequelae, it can mean hospital stays of many months with multistage surgical treatments that can take years to complete."
+        }
+      ]
+    },
+    {
+      "text": "Noma is not contagious and does not come back. However, it carries a heavy social burden. Survivors and their families often face stigma, social isolation, bullying and difficulty finding work or education. Mental health problems are common, and one in three people with noma has a mental health condition. The disease is a reminder of global inequalities in food, healthcare and living conditions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Noma is not recurrent and is not transmissible."
+        },
+        {
+          "src": "S6",
+          "quote": "Studies have reported that noma has led to mental health issues due to the social isolation and shunning of survivors and their families, bullying, a lack of access to education, difficulties finding jobs, and limited marital prospects."
+        },
+        {
+          "src": "S9",
+          "quote": "One in three persons with Noma has a mental health condition, indices of social disadvantage and belief in the supernatural causation of the disease are very common."
+        },
+        {
+          "src": "S6",
+          "quote": "noma is an important public health issue and its existence is a painful reminder of the existing global inequalities in food distribution, health care access and living conditions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mostly affects young children",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Noma mostly affects disenfranchised children who lack access to basic nutrition, hygiene services, and health care, although cases are reported in immunocompromised adults."
+        },
+        {
+          "src": "S5",
+          "quote": "Noma (cancrum oris) is a disease of poverty and malnutrition, which predominantly affects children younger than 10 years in developing countries."
+        }
+      ],
+      "value": "Children under 10"
+    },
+    {
+      "text": "It is not spread from person to person and does not come back.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Noma is not recurrent and is not transmissible."
+        }
+      ],
+      "value": "Not contagious"
+    },
+    {
+      "text": "Survivors often need long-term surgery and physiotherapy to repair the damage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Survivors often need complex surgical reconstruction to restore form and function."
+        },
+        {
+          "src": "S6",
+          "quote": "If the patient survives the acute illness, they can live into adulthood but often require extensive reconstructive surgery and intensive physiotherapy to improve the resulting structural and functional defects that often require a number of surgical treatments."
+        }
+      ],
+      "value": "Long-term reconstruction"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A rapidly spreading sore or swelling in the mouth or face, especially in a very undernourished child, needs urgent medical care. Noma can destroy facial tissue within weeks and can be fatal if not treated quickly.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the course of the disease is fulminating, and without timely intervention, it is fatal."
+        },
+        {
+          "src": "S6",
+          "quote": "the infection invariably starts with inflammation of the gums, which then leads to ulceration and the rapid destruction (within weeks) of the cheek and in some cases the jaw, lip, nose and/or the eye."
+        },
+        {
+          "src": "S8",
+          "quote": "Noma is a disfiguring gangrenous disease of the orofacial tissue and predominantly affects malnourished children."
+        }
+      ],
+      "sign": "Rapidly spreading mouth or face sore in a malnourished child"
+    }
+  ],
+  "how": [
+    {
+      "text": "Bacteria in the mouth, which are usually kept in check, start to cause a severe infection of the gums.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other studies have noted that the characteristics of noma are similar to that of an opportunistic infection, implicating a change in the equilibrium of commensal bacteria due to a derailment of host defences."
+        }
+      ]
+    },
+    {
+      "text": "The infection spreads quickly from the gums to the cheek and other facial tissues, causing them to die (gangrene).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the infection invariably starts with inflammation of the gums, which then leads to ulceration and the rapid destruction (within weeks) of the cheek and in some cases the jaw, lip, nose and/or the eye."
+        },
+        {
+          "src": "S6",
+          "quote": "Stage 0: simple gingivitis; Stage 1: acute necrotizing gingivitis; Stage 2: oedema; Stage 3: gangrene."
+        }
+      ]
+    },
+    {
+      "text": "If not treated, the child can become seriously unwell and die from starvation, sepsis or breathing problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Deaths in noma patients are primarily reported to be due to starvation, aspiration pneumonia, respiratory insufficiency or sepsis."
+        }
+      ]
+    },
+    {
+      "text": "If the child survives, the dead tissue is replaced by scar tissue, which can leave a hole in the face and a locked jaw.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Those who survive the acute stages will often have severe sequelae including difficulty eating, seeing and breathing."
+        },
+        {
+          "src": "S6",
+          "quote": "Trismus (a restriction in mouth opening) is one of the most disabling sequelae"
+        },
+        {
+          "src": "S8",
+          "quote": "If not controlled, the natural course of the condition leads to a perforation through the skin of the face, creating a severe cosmetic and functional defect"
+        },
+        {
+          "src": "S6",
+          "quote": "Stage 4: scarring and Stage 5: sequelae."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Noma predominantly affects children younger than 10 years, with a higher risk between the ages of two and five, though it can also affect adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Noma mostly affects disenfranchised children who lack access to basic nutrition, hygiene services, and health care, although cases are reported in immunocompromised adults."
+        },
+        {
+          "src": "S6",
+          "quote": "Social and environmental risk factors include being between two and five years of age"
+        },
+        {
+          "src": "S5",
+          "quote": "Noma (cancrum oris) is a disease of poverty and malnutrition, which predominantly affects children younger than 10 years in developing countries."
+        }
+      ],
+      "age": "Under 10 years",
+      "title": "Age of onset"
+    },
+    {
+      "text": "The acute infection happens over a few weeks. If it is not treated, it can be fatal in that time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the first stages (Stage 0 to 4) are the acute stages of noma lasting only a few weeks"
+        },
+        {
+          "src": "S6",
+          "quote": "Noma is a rapidly progressing infection of the oral cavity, associated with a reported 90% mortality rate within weeks after onset, if left untreated."
+        }
+      ],
+      "age": "Acute phase: a few weeks",
+      "title": "Acute phase"
+    },
+    {
+      "text": "The time between the acute illness and surgical care can be decades.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Studies have highlighted the fact that the time between acute illness and surgical care can be decades."
+        }
+      ],
+      "age": "After the acute illness",
+      "title": "Long-term damage"
+    }
+  ],
+  "body": [
+    {
+      "text": "The infection starts in the gums, which become inflamed and ulcerated. Teeth can fall out on their own.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the infection invariably starts with inflammation of the gums, which then leads to ulceration"
+        },
+        {
+          "src": "S8",
+          "quote": "The acute phase of the disease affects the mouth with denudation of bone, spontaneous exfoliation of teeth, necrotizing fasciitis, and lips and cheeks myonecrosis."
+        }
+      ],
+      "part": "Mouth and gums",
+      "name": "Mouth and gums"
+    },
+    {
+      "text": "The cheek is the most commonly affected area. The tissue can die and be destroyed, sometimes leaving a hole through the skin of the face.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the commonest involvement was the full thickness of the cheek."
+        },
+        {
+          "src": "S8",
+          "quote": "If not controlled, the natural course of the condition leads to a perforation through the skin of the face, creating a severe cosmetic and functional defect"
+        }
+      ],
+      "part": "Cheek",
+      "name": "Cheek"
+    },
+    {
+      "text": "The infection can also destroy the lips, nose, jaw and other facial bones and muscles.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the rapid destruction (within weeks) of the cheek and in some cases the jaw, lip, nose and/or the eye."
+        },
+        {
+          "src": "S8",
+          "quote": "Cheek, upper lip, lower lip, nose, hard palate, maxilla, oral commissure, zygoma, infra-orbital region, mandible, and chin are oftentimes the major facial anatomic regions affected by the disease"
+        },
+        {
+          "src": "S8",
+          "quote": "The acute phase of the disease affects the mouth with denudation of bone, spontaneous exfoliation of teeth, necrotizing fasciitis, and lips and cheeks myonecrosis."
+        }
+      ],
+      "part": "Lips, nose and jaw",
+      "name": "Lips, nose and jaw"
+    },
+    {
+      "text": "A locked jaw (trismus) is one of the most disabling long-term problems. It can make it hard to eat, drink, speak and breathe, and can lead to malnutrition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Trismus (a restriction in mouth opening) is one of the most disabling sequelae and can lead to complications such as aspiration, malnutrition, poor oral hygiene, speech deficits, a compromised airway, and pain."
+        }
+      ],
+      "part": "Jaw movement",
+      "name": "Jaw movement"
+    },
+    {
+      "text": "The infection can spread and cause serious illness, including sepsis (blood poisoning), pneumonia and breathing problems, which can be fatal.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Deaths in noma patients are primarily reported to be due to starvation, aspiration pneumonia, respiratory insufficiency or sepsis."
+        },
+        {
+          "src": "S8",
+          "quote": "Associated septicemia, intracranial infection, and pneumonia are the leading causes of death."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The World Health Organisation has a staging system to describe how far the disease has progressed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For the purposes of case detection, the World Health Organisation has classified noma into stages, the first stages (Stage 0 to 4) are the acute stages of noma lasting only a few weeks; Stage 0: simple gingivitis; Stage 1: acute necrotizing gingivitis; Stage 2: oedema; Stage 3: gangrene. Stage 4: scarring and Stage 5: sequelae."
+        }
+      ]
+    },
+    {
+      "text": "Noma can be missed or misdiagnosed, especially in places where healthcare workers are not familiar with it. It is not included in many medical school courses, which can lead to under-reporting. In some areas, local names for noma are also used for other conditions like cleft lip, which can cause confusion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the lack of knowledge about the disease by healthcare workers, in part due to noma not being included in medical curricula leading to under-reporting and misdiagnosis of cases"
+        },
+        {
+          "src": "S6",
+          "quote": "Several of these names are generalised terms and have reportedly caused confusion in patient recruitment drives for surgical interventions, as patients with ailments such as cleft lip and palate also identify with these names."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Noma can be mistaken for other mouth and face problems. In some areas, the local names for noma are also used by people with cleft lip and palate, which can cause confusion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Several of these names are generalised terms and have reportedly caused confusion in patient recruitment drives for surgical interventions, as patients with ailments such as cleft lip and palate also identify with these names."
+        },
+        {
+          "src": "S6",
+          "quote": "the lack of knowledge about the disease by healthcare workers, in part due to noma not being included in medical curricula leading to under-reporting and misdiagnosis of cases"
+        }
+      ],
+      "name": "Cleft lip and palate"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antibiotics are given to treat the infection in the early stages. Commonly used ones include amoxicillin and metronidazole. There are no studies comparing which antibiotics work best.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A range of antibiotics were reported in the included studies such as amoxicillin, metronidazole, lincomycin and cefotaxime."
+        },
+        {
+          "src": "S6",
+          "quote": "No studies comparing the relative efficacy of these antibiotics were identified."
+        },
+        {
+          "src": "S6",
+          "quote": "antibiotic treatment (amoxicillin and metronidazole)"
+        },
+        {
+          "src": "S6",
+          "quote": "Treatment with antibiotics, wound debridement, and nutritional support in the early, reversible stages of the disease can reduce the duration and severity of the acute phase of noma and the extent of tissue damage, thus reducing mortality and morbidity of noma"
+        }
+      ],
+      "name": "Antibiotics (e.g. amoxicillin, metronidazole)",
+      "use": "To treat the infection in the early, reversible stages",
+      "watch": "No studies have compared which antibiotics work best.",
+      "standing": "In use"
+    },
+    {
+      "text": "Wound cleaning and debridement (removing dead tissue) are important parts of treating the acute infection. This can be done with compresses soaked in hydrogen peroxide, and honey may be used as a dressing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "wound cleaning (compresses soaked in hydrogen peroxide) and dressing (honey for local dressing and for antibacterial action and regeneration)"
+        },
+        {
+          "src": "S6",
+          "quote": "Treatment with antibiotics, wound debridement, and nutritional support in the early, reversible stages of the disease can reduce the duration and severity of the acute phase of noma"
+        }
+      ],
+      "name": "Wound cleaning and debridement",
+      "use": "To clean the wound and remove dead tissue in the acute phase",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support, including a high-protein diet, is extremely important. Malnutrition is a key factor in why noma happens and why people die from it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As the underlying factor and cause of mortality from noma is the immune depression of malnutrition, the role of active nutrition or hyperalimentation in the management of noma is extremely important."
+        },
+        {
+          "src": "S6",
+          "quote": "nutritional support (high protein)"
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "To treat the malnutrition that weakens the immune system",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For children who survive the acute illness, reconstructive surgery is often needed to repair the damage to the face. This can involve several operations over many years. Different types of flaps and other techniques are used depending on the damage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Survivors often need complex surgical reconstruction to restore form and function."
+        },
+        {
+          "src": "S6",
+          "quote": "Reported surgical techniques include pedicled supraclavicular flaps for the treatment of large unilateral facial defects; myocutaneous submental artery flaps, bony and/or soft tissue trismus releases, forehead flaps and lower lid ectropion release."
+        },
+        {
+          "src": "S6",
+          "quote": "For those who seek care for these sequelae, it can mean hospital stays of many months with multistage surgical treatments that can take years to complete."
+        }
+      ],
+      "name": "Reconstructive surgery",
+      "use": "To repair the facial damage after the acute illness",
+      "watch": "It can take years to complete and may require many operations.",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy is an essential part of treatment, especially to prevent or reduce a locked jaw (trismus). It can help improve eating, chewing and speaking.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Physiotherapy is an essential part of noma treatment, especially to prevent or minimise trismus and can lead to improvements in eating, chewing and speaking."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To prevent or reduce a locked jaw and improve eating and speaking",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Social and psychological support is important for people with noma and their families, because the disease can lead to mental health problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Several studies have highlighted the importance of including social and psychological support for noma patients and their families."
+        },
+        {
+          "src": "S9",
+          "quote": "One in three persons with Noma has a mental health condition, indices of social disadvantage and belief in the supernatural causation of the disease are very common."
+        }
+      ],
+      "name": "Social and psychological support",
+      "use": "To help with the mental health problems that can follow noma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Keeping the mouth clean is part of the early treatment plan, and poor oral hygiene is a known risk factor for the first stage of noma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The current WHO guidelines for the management of the acute stages of noma in clinical settings includes: oral hygiene (mouth wash Chlorhexidine 0,2%, 10 ml), antibiotic treatment (amoxicillin and metronidazole), nutritional support (high protein), wound cleaning (compresses soaked in hydrogen peroxide) and dressing (honey for local dressing and for antibacterial action and regeneration)."
+        },
+        {
+          "src": "S6",
+          "quote": "poor oral hygiene practices leading to gingivitis (Stage 0 noma)"
+        }
+      ],
+      "name": "Oral hygiene and dental care",
+      "use": "Acute stages of noma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cleaning away dead tissue is part of the early treatment, along with antibiotics and nutritional support, which together can shorten the acute phase, reduce tissue damage, and lower the risk of death.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment with antibiotics, wound debridement, and nutritional support in the early, reversible stages of the disease can reduce the duration and severity of the acute phase of noma and the extent of tissue damage, thus reducing mortality and morbidity of noma (discussed in detail below)."
+        },
+        {
+          "src": "S8",
+          "quote": "Treatment of acute Noma includes transfusion of blood and intravenous fluids, administration of antibiotics, a high protein diet supplement, and debridement of necrotic areas."
+        }
+      ],
+      "name": "Oral debridement",
+      "use": "Acute noma",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Noma is not contagious, so it cannot be spread to other family members.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Noma is not recurrent and is not transmissible."
+        }
+      ],
+      "q": "Is noma inherited or contagious?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with noma may have difficulty going to school. Survivors may find it hard to find work. The long hospital stays and cost of treatment can also affect a family's finances.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Studies have reported that noma has led to mental health issues due to the social isolation and shunning of survivors and their families, bullying, a lack of access to education, difficulties finding jobs, and limited marital prospects."
+        },
+        {
+          "src": "S10",
+          "quote": "The longer hospitalization time and cost of management further lead to extreme poverty."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "The damage to the face can lead to mental health problems for the person with noma and their family. One in three people with noma has a mental health condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "One in three persons with Noma has a mental health condition, indices of social disadvantage and belief in the supernatural causation of the disease are very common."
+        },
+        {
+          "src": "S6",
+          "quote": "The aesthetic and functional sequelae of noma are compounded by the psychological impacts of the disease, not only on the patient, but also on family members and caretakers."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "A locked jaw and damage to the mouth can make it hard to eat and speak. This can lead to malnutrition and, in young children, stunted growth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Trismus (a restriction in mouth opening) is one of the most disabling sequelae and can lead to complications such as aspiration, malnutrition, poor oral hygiene, speech deficits, a compromised airway, and pain."
+        },
+        {
+          "src": "S8",
+          "quote": "The problems in mastication and swallowing can also further exacerbate or cause malnutrition and as a result, many young patients experience significant stunting of growth."
+        }
+      ],
+      "title": "Eating and speaking"
+    },
+    {
+      "text": "People with noma may face stigma and be isolated from their community and even their family.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Noma often leads to stigmatization and resultant social isolation of the patients and their family members from their communities."
+        },
+        {
+          "src": "S8",
+          "quote": "Often, the aesthetic damage becomes a source of stigma, leading to isolation from society, as well as one's family."
+        }
+      ],
+      "title": "Social life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What causes noma?",
+      "a": {
+        "text": "One view is that noma is caused by a specific combination of bacteria, including Borrelia vincentii and fusobacteria.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Cancrum oris (noma) is caused by the spirochete Borrelia vincenti in association with anaerobic bacteria, commonly a member of the fusobacteria."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that no single bacterium is consistently present, and noma is an opportunistic infection caused by a change in the balance of bacteria in the mouth when the immune system is weakened.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "A range of organisms have been identified in the oral flora of noma patients, but none have been consistently present, casting doubt on a specific organism’s role in the development of noma."
+          },
+          {
+            "src": "S6",
+            "quote": "Other studies have noted that the characteristics of noma are similar to that of an opportunistic infection, implicating a change in the equilibrium of commensal bacteria due to a derailment of host defences."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "When first diagnosed",
+      "qs": [
+        "What stage of noma does my child have, and what does that mean for treatment?",
+        "What are the signs that the infection is getting worse?",
+        "How can we make sure my child gets enough to eat and drink while they are being treated?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What antibiotics are being given, and how long will my child need them?",
+        "What can we do at home to help with the wound care?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After the acute illness",
+      "qs": [
+        "What kind of surgery will my child need, and how many operations will there be?",
+        "How can we help my child with physiotherapy to keep their jaw moving?",
+        "What support is available for my child's mental health and for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of noma is not fully understood. It is not clear which bacteria are the main ones responsible.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The pathogenesis of noma is poorly understood."
+        },
+        {
+          "src": "S6",
+          "quote": "A range of organisms have been identified in the oral flora of noma patients, but none have been consistently present, casting doubt on a specific organism’s role in the development of noma."
+        }
+      ]
+    },
+    {
+      "text": "The true number of people who get noma and die from it is not known. The estimates vary widely because of differences in how the studies were done and which stages of the disease were included.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The large variation in these results is due to the differing study designs and the different stages of noma (and case definitions for these stages) included in the estimates."
+        },
+        {
+          "src": "S6",
+          "quote": "The mortality rate of noma depends on multiple factors and is poorly enumerated."
+        }
+      ]
+    },
+    {
+      "text": "It is not known what factors influence the long-term outcome after treatment, or which antibiotic treatment protocols are the most effective.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Factors that influence prognosis and the long-term outcomes after care (surgical and non-surgical), including the most effective antibiotic treatment protocols, need to be assessed."
+        }
+      ]
+    }
+  ]
+}

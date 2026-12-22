@@ -1,0 +1,368 @@
+{
+  "orpha": "263665",
+  "slug": "nk-cell-enteropathy",
+  "name": "NK-cell enteropathy",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:263665",
+      "url": "https://www.orpha.net/en/disease/detail/263665",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Xia 2019: NK-Cell Enteropathy and Similar Indolent Lymphoproliferative Disorders: A Case Series With Literature Review",
+      "url": "https://doi.org/10.1093/ajcp/aqy108",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2024: A case of excisionally remitted indolent NK-cell enteropathy in the oral cavity and a mini-review",
+      "url": "https://doi.org/10.1111/cup.14626",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Huo 2022: [Clinicopathological characteristics of natural killer cell enteropathy: report of two cases and review of literature]",
+      "url": "https://doi.org/10.3760/cma.j.cn112151-20210703-00481",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Natural killer-cell enteropathy is a rare, slow-growing condition in which natural killer cells build up in the gut lining. It is not a cancer and has a benign biological behavior, with occasional recurrence.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "We report four new cases of natural killer-cell enteropathy (NKCE) and similar lymphoproliferative disorders (LPDs), as well as review the literature concerning indolent natural killer (NK)-cell LPDs of the gastrointestinal tract."
+      },
+      {
+        "src": "S13",
+        "quote": "NK-cell enteropathy is rare, with biological behaviors similar to benign tumors, and occasional recurrence."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "NK-cell enteropathy is an indolent lymphoproliferative disorder of the gastrointestinal tract. It is characterised by an atypical infiltrate of Epstein-Barr virus-negative lymphocytes with an immunophenotype suggestive of natural killer cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnostic specimens showed atypical infiltrates of Epstein-Barr virus-negative lymphocytes with immunophenotypes suggestive of NK cells."
+        },
+        {
+          "src": "S5",
+          "quote": "Typical NKCE manifests as an NK-cell immunohistological phenotype, with or without TCR rearrangement, and is characterized by the absence of Epstein-Barr virus (EBV) infection and protracted clinical progression."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than one case per million people worldwide. It typically presents in adults. The most frequent findings are swelling, a lymphoproliferative disorder, and an increased T cell count, all occurring in 80-99% of cases. Abdominal pain is frequent, while diarrhea, constipation, and other gastrointestinal symptoms are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Edema: Very frequent (99-80%). Lymphoproliferative disorder: Very frequent (99-80%). Increased T cell count: Very frequent (99-80%). Abdominal pain: Frequent (79-30%). Diarrhea: Occasional (29-5%). Constipation: Occasional (29-5%). Gastroesophageal reflux: Occasional (29-5%). Colonic diverticula: Occasional (29-5%). Hematochezia: Occasional (29-5%). Duodenal ulcer: Occasional (29-5%). Gastric ulcer: Occasional (29-5%). Abnormality of the gastric mucosa: Occasional (29-5%). Intestinal polyp: Occasional (29-5%). Stercoral ulcer: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Histology shows distortion of glandular architecture without marked intraepithelial lymphocytosis or necrosis. Immunophenotyping reveals positivity for CD56, granzyme B, and TIA-1, with variable CD3 positivity and negativity for B-lineage markers. EBER in situ hybridization is negative and T cell receptor gene rearrangement is polyclonal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In all cases, there was distortion of glandular architecture but no marked intraepithelial lymphocytosis or necrosis."
+        },
+        {
+          "src": "S13",
+          "quote": "Immunophenotyping showed that CD56, granzyme B and TIA-1 were positive in both cases, part of the cells was CD3-positive, and some cells were weakly CD4-positive in case 2. The CD5, CD8, CD30, ALK and B-lineage markers (CD20, CD79α) were all negative."
+        },
+        {
+          "src": "S13",
+          "quote": "Both cases were EBER negative. TCR gene rearrangement was polyclonal."
+        }
+      ]
+    },
+    {
+      "text": "The natural history is benign. Patients do not require therapy for lymphoma and remain well on follow-up. Involvement outside the alimentary canal may occur. The main clinical challenge is avoiding misdiagnosis as an aggressive NK/T-cell lymphoma, which could lead to unnecessary chemotherapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patients did not receive therapy for lymphoma and were well on follow-up."
+        },
+        {
+          "src": "S4",
+          "quote": "These cases support the indolent nature of NKCE and similar LPDs, and they indicate that involvement outside the alimentary canal may occur."
+        },
+        {
+          "src": "S5",
+          "quote": "The misdiagnosis of NKT-cell lymphoma has resulted in some patients receiving chemotherapy, while in other instances, the patients' conditions resolved without treatment and showed no evidence of disease recurrence or progression during follow-up examinations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Most frequent clinical finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Edema: Very frequent (99-80%). Lymphoproliferative disorder: Very frequent (99-80%). Increased T cell count: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Swelling, lymphoproliferative disorder, increased T cell count (80-99%)"
+    },
+    {
+      "text": "Typical course",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "NK-cell enteropathy is rare, with biological behaviors similar to benign tumors, and occasional recurrence."
+        }
+      ],
+      "value": "Benign"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Natural killer cells, a type of immune cell, build up in the lining of the gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnostic specimens showed atypical infiltrates of Epstein-Barr virus-negative lymphocytes with immunophenotypes suggestive of NK cells."
+        }
+      ]
+    },
+    {
+      "text": "This build-up distorts the normal shape of the gut glands, but does not destroy them or cause significant inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In all cases, there was distortion of glandular architecture but no marked intraepithelial lymphocytosis or necrosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not driven by the Epstein-Barr virus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Typical NKCE manifests as an NK-cell immunohistological phenotype, with or without TCR rearrangement, and is characterized by the absence of Epstein-Barr virus (EBV) infection and protracted clinical progression."
+        }
+      ]
+    },
+    {
+      "text": "The build-up can be found by chance, as it may cause no symptoms.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Both patients were admitted to the hospital for an annual checkup without obvious gastrointestinal symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is described as having an adult age of onset.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The gut lining shows an atypical infiltrate of natural killer cells that distorts the glandular architecture. There is no marked increase in lymphocytes within the epithelium or tissue death.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnostic specimens showed atypical infiltrates of Epstein-Barr virus-negative lymphocytes with immunophenotypes suggestive of NK cells."
+        },
+        {
+          "src": "S4",
+          "quote": "In all cases, there was distortion of glandular architecture but no marked intraepithelial lymphocytosis or necrosis."
+        }
+      ],
+      "part": "Gut lining",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "Swelling is a very frequent finding, occurring in 80-99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Edema: Very frequent (99-80%)."
+        }
+      ],
+      "part": "General",
+      "name": "Swelling"
+    },
+    {
+      "text": "Abdominal pain is a frequent symptom, occurring in 30-79% of cases. Diarrhea and constipation are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%). Diarrhea: Occasional (29-5%). Constipation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by chance during an endoscopy or colonoscopy performed for an unrelated reason. The endoscopic appearance can be subtle, such as a mucosal bulge or small area of congestion.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Both patients were admitted to the hospital for an annual checkup without obvious gastrointestinal symptoms. The endoscopy showed that the gastric body of case 1 had a mucosal bulge, small area of congestion and erosion, while the rectum of case 2 had congestion and erosion."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use a test called immunophenotyping to check the surface markers on cells. In the samples, the cells showed positive results for CD56, granzyme B, and TIA-1. Some of the cells were also positive for CD3. In the second case, a few cells showed a weak positive result for CD4. The cells did not show positive results for CD5, CD8, CD30, ALK, or B-lineage markers (CD20, CD79α). A test for Epstein-Barr virus (EBER) using in situ hybridization was negative. The T cell receptor gene rearrangement was polyclonal.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Immunophenotyping showed that CD56, granzyme B and TIA-1 were positive in both cases, part of the cells was CD3-positive, and some cells were weakly CD4-positive in case 2. The CD5, CD8, CD30, ALK and B-lineage markers (CD20, CD79α) were all negative."
+        },
+        {
+          "src": "S13",
+          "quote": "Both cases were EBER negative. TCR gene rearrangement was polyclonal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for an aggressive NK/T-cell lymphoma. The key differences are that NK-cell enteropathy is Epstein-Barr virus-negative. It has polyclonal T cell receptor gene rearrangement. It has a benign, indolent course.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Its histology and immunophenotype are easily confused with NK/T cell-derived lymphomas. Combination of its unique endoscopic features, EBER negativity, polyclonal TCR gene rearrangement and good prognosis can confirm the diagnosis and avoid misdiagnosis and overtreatment."
+        },
+        {
+          "src": "S5",
+          "quote": "The misdiagnosis of NKT-cell lymphoma has resulted in some patients receiving chemotherapy, while in other instances, the patients' conditions resolved without treatment and showed no evidence of disease recurrence or progression during follow-up examinations."
+        }
+      ],
+      "name": "NK/T-cell lymphoma"
+    },
+    {
+      "text": "The condition is similar to other lymphoproliferative disorders of the gastrointestinal tract.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report four new cases of natural killer-cell enteropathy (NKCE) and similar lymphoproliferative disorders (LPDs), as well as review the literature concerning indolent natural killer (NK)-cell LPDs of the gastrointestinal tract."
+        }
+      ],
+      "name": "Similar lymphoproliferative disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Patients do not receive therapy for lymphoma and remain well on follow-up. The main goal is to avoid misdiagnosis as an aggressive lymphoma, which could lead to unnecessary chemotherapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patients did not receive therapy for lymphoma and were well on follow-up."
+        },
+        {
+          "src": "S5",
+          "quote": "The misdiagnosis of NKT-cell lymphoma has resulted in some patients receiving chemotherapy, while in other instances, the patients' conditions resolved without treatment and showed no evidence of disease recurrence or progression during follow-up examinations."
+        }
+      ],
+      "name": "No treatment / Observation",
+      "use": "Management of NK-cell enteropathy",
+      "watch": "Risk of misdiagnosis as aggressive lymphoma leading to overtreatment",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable, so the condition is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The patients did not get treatment for lymphoma. They were well when checked later. The condition is rare. It behaves like a benign tumour. It can come back sometimes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patients did not receive therapy for lymphoma and were well on follow-up."
+        },
+        {
+          "src": "S13",
+          "quote": "NK-cell enteropathy is rare, with biological behaviors similar to benign tumors, and occasional recurrence."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests confirm that this is NK-cell enteropathy and not an aggressive lymphoma?",
+        "How will we know if the condition is changing or getting worse?",
+        "What symptoms should we watch for that might need a check-up?"
+      ]
+    },
+    {
+      "when": "About follow-up",
+      "qs": [
+        "How often will I need to have a check-up or endoscopy?",
+        "What does a recurrence look like, and how would it be detected?",
+        "Is there anything I can do to lower the risk of the condition coming back?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any foods or activities I should avoid?",
+        "Can I have children, and is there any risk to the pregnancy?",
+        "Who should I contact if I have new or worsening symptoms?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

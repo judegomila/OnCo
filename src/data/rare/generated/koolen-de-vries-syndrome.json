@@ -1,0 +1,603 @@
+{
+  "orpha": "96169",
+  "slug": "koolen-de-vries-syndrome",
+  "name": "Koolen-De Vries syndrome",
+  "synonyms": [
+    "KdVS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:96169",
+      "url": "https://www.orpha.net/en/disease/detail/96169",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhao 2024: Anesthesia management for a child with the Koolen-de Vries syndrome: a case report",
+      "url": "https://doi.org/10.1186/s12871-024-02508-7",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Soliman 2026: Perioperative Management of a Pediatric Patient With Koolen-de Vries Syndrome Presenting for Posterior Spinal Fusion",
+      "url": "https://doi.org/10.14740/jmc5234",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ciaccio 2016: Koolen-de Vries Syndrome: Clinical Report of an Adult and Literature Review",
+      "url": "https://doi.org/10.1159/000452724",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Karamik 2023: The clinical phenotype of Koolen-de Vries syndrome in Turkish patients and literature review",
+      "url": "https://doi.org/10.1002/ajmg.a.63207",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Farnè 2022: Koolen-de Vries syndrome in a 63-year-old woman: Report of the oldest patient and a review of the adult phenotype",
+      "url": "https://doi.org/10.1002/ajmg.a.62536",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Pfalzer 2024: Koolen-de Vries Syndrome: a journey from diagnosis to treatments",
+      "url": "https://doi.org/10.1177/26330040241265414",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zhang 2024: Clinical and genetic characteristics of a case of Koolen-De Vries syndrome caused by KANSL1 gene mutation and literature review: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000040923",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Han 2019: Atypical Café-au-Lait Macules in a Patient with Koolen-de Vries Syndrome (17q21.31 Microdeletion Syndrome)",
+      "url": "https://doi.org/10.1111/pde.13849",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Colin 2023: GenIDA, a participatory patient registry for genetic forms of intellectual disability provides detailed caregiver-reported information on 237 individuals with Koolen-de Vries syndrome",
+      "url": "https://doi.org/10.1016/j.gimo.2023.100817",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Koolen-De Vries syndrome is a rare genetic condition that affects the brain, body and face. It usually causes low muscle tone, learning difficulties and a friendly personality, and it can also involve the heart, airways and bones.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Koolen-de Vries syndrome (KdVS), caused by haplo-insufficiency of the KANSL1 gene, is a rare neurodevelopmental disorder characterized by hypotonia, intellectual disability, facial dysmorphism, and multi-system end-organ involvement."
+      },
+      {
+        "src": "S6",
+        "quote": "KdVS is typically characterized by intellectual disability (ID), variable from mild to severe, developmental psychomotor delay, especially of expressive language development, friendly disposition, and multiple systemic abnormalities."
+      },
+      {
+        "src": "S3",
+        "quote": "Additional phenotypic and end-organ involvement may include musculoskeletal deformities including neuromuscular scoliosis, epilepsy, congenital cardiac defects, sociable behavioral profile, urogenital malformations, and occasionally hearing loss or ophthalmic involvement."
+      },
+      {
+        "src": "S3",
+        "quote": "Airway involvement, either functional or anatomical including laryngo-tracheomalacia, may affect approximately 20% of patients with KdVS."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Koolen-De Vries syndrome is a rare, autosomal dominant neurodevelopmental disorder caused by a microdeletion on chromosome 17q21.31 or a pathogenic variant in the KANSL1 gene. The gene encodes a protein that regulates gene expression through chromatin modification, which influences the development of multiple organ systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Koolen-de Vries syndrome (KdVS) is a rare, genetic (autosomal dominant) neurodevelopmental disorder caused by alterations in the genes at chromosome 17q21.31, which disrupt the KAT8 regulatory non-specific lethal complex subunit 1 (KANSL1). It can arise either from a recurrent microdeletion or protein truncating variant within the KANSL1 gene. This gene encodes a protein that regulates gene expression via chromatin modification, therefore influencing the development and function of multiple organ systems."
+        }
+      ]
+    },
+    {
+      "text": "The core features are hypotonia, global developmental delay, moderate intellectual disability, seizures, structural brain anomalies, and distinctive facial features. These facial features include a long face, a tubular or pear-shaped nose with a bulbous tip, a broad forehead, up-slanting or narrow palpebral fissures, ptosis, and epicanthal folds.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations of KdVS commonly include hypotonia, global developmental delay, moderate intellectual disability, seizures, structural central nervous system (CNS) anomalies, and distinctive craniofacial features (facial dysmorphism). Typical craniofacial features of KdVS include a long face with an open mouth, a tubular or pear-shaped nose with a bulbous tip, and relative macrocephaly with a broad forehead. Ocular manifestations include up-slanting or narrow palpebral fissures, ptosis, and epicanthal folds."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves multiple organ systems. Musculoskeletal deformities such as scoliosis are common, with a reported prevalence of 56%. Congenital heart defects are reported in up to 25-50% of patients, most commonly atrial septal or ventricular septal defects. Airway involvement, including laryngomalacia or tracheomalacia, may affect approximately 20% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Musculoskeletal abnormalities, particularly scoliosis, are commonly observed in individuals with KdVS with a reported prevalence of 56%."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital cardiac anomalies are relatively common in patients with KdVS, reported in up to 25-50% of patients. Congenital heart anomalies most commonly include atrial septal defect or VSD."
+        },
+        {
+          "src": "S3",
+          "quote": "Airway involvement, either functional or anatomical including laryngo-tracheomalacia, may affect approximately 20% of patients with KdVS."
+        }
+      ]
+    },
+    {
+      "text": "Care around surgery needs careful planning. The airway may be hard to manage. There is a risk of breathing in vomit or food. Breathing may fail after surgery. Short-acting anaesthetic drugs are advised. This is to avoid leftover effects on breathing. Patients should keep taking their usual anti-seizure medicines. This includes the morning of surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whenever feasible, short-acting anesthetic agents such as desflurane and remifentanil are recommended to avoid the impact of residual anesthetic effects on postoperative respiratory function."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients should continue their routine anti-seizure medications including on the morning of surgery, regardless of NPO status."
+        },
+        {
+          "src": "S3",
+          "quote": "Of primary concern during perioperative care is the potential for difficulties with airway management (bag-valve-mask ventilation, upper airway obstruction, or difficulties with endotracheal intubation) related to craniofacial involvement and dysmorphism."
+        },
+        {
+          "src": "S3",
+          "quote": "An additional concern that may impact airway management is the potential risk of aspiration given pharyngeal dyscoordination and gastro-esophageal reflux, which may have a higher incidence in patients with cognitive impairment."
+        },
+        {
+          "src": "S3",
+          "quote": "Non-invasive respiratory support (bilevel positive airway pressure (BiPAP) support) may also be used to prevent the need for reintubation due to respiratory insufficiency or failure when upper airway concerns progress."
+        }
+      ]
+    },
+    {
+      "text": "Most people with Koolen-De Vries syndrome are friendly and have a pleasant manner. But behaviour problems have been seen. These include autism, hyperactivity, shyness, anxiety, phobias, impulsive and repeated behaviour, psychosis, and depression. Hormone problems are unusual. But some reports mention low growth hormone and central hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most individuals with KdVS are sociable and have an amiable affect; however, behavioral problems have been noted to include autism, hyperactivity, shyness, anxiety, phobias, impulsive and stereotypic behavior, psychosis, and depression."
+        },
+        {
+          "src": "S3",
+          "quote": "Endocrine involvement in KdVS is unusual aside from anecdotal reports. Concerns have included growth hormone deficiency with associated pituitary structural abnormalities and central hypothyroidism."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "With an incidence of about 1:16,000, KdVS involves with multiple systems and is characterized by neonatal hypotonia, feeding difficulties, developmental delays, speech disorders, seizures, characteristic facial deformities, musculoskeletal abnormalities, congenital heart defects, kidney and genitourinary system abnormalities, as well as ectodermal abnormalities."
+        }
+      ],
+      "value": "1:16,000"
+    },
+    {
+      "text": "Scoliosis prevalence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Musculoskeletal abnormalities, particularly scoliosis, are commonly observed in individuals with KdVS with a reported prevalence of 56%."
+        }
+      ],
+      "value": "56%"
+    },
+    {
+      "text": "Congenital heart defects",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital cardiac anomalies are relatively common in patients with KdVS, reported in up to 25-50% of patients."
+        }
+      ],
+      "value": "25-50%"
+    },
+    {
+      "text": "Airway involvement",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Airway involvement, either functional or anatomical including laryngo-tracheomalacia, may affect approximately 20% of patients with KdVS."
+        }
+      ],
+      "value": "20%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A microdeletion on chromosome 17q21.31 or a pathogenic variant in the KANSL1 gene occurs, usually as a new (de novo) change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It can arise either from a recurrent microdeletion or protein truncating variant within the KANSL1 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Koolen-de Vries syndrome (KdVS) is a rare genetic disorder caused by a de novo microdeletion in chromosomal region 17q21.31 encompassing KANSL1 or by a de novo intragenic pathogenic variant of KANSL1."
+        }
+      ]
+    },
+    {
+      "text": "The KANSL1 gene normally encodes a protein that regulates gene expression via chromatin modification. When this gene is disrupted, the regulation of gene expression is affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This gene encodes a protein that regulates gene expression via chromatin modification, therefore influencing the development and function of multiple organ systems."
+        }
+      ]
+    },
+    {
+      "text": "The KANSL1 gene encodes a protein that regulates gene expression through chromatin modification, which influences the development and function of multiple organ systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This gene encodes a protein that regulates gene expression via chromatin modification, therefore influencing the development and function of multiple organ systems."
+        }
+      ]
+    },
+    {
+      "text": "The result is a combination of hypotonia, developmental delay, intellectual disability, seizures, structural brain anomalies, and distinctive facial features, along with potential involvement of the heart, airways, and bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations of KdVS commonly include hypotonia, global developmental delay, moderate intellectual disability, seizures, structural central nervous system (CNS) anomalies, and distinctive craniofacial features (facial dysmorphism)."
+        },
+        {
+          "src": "S3",
+          "quote": "Additional phenotypic and end-organ involvement may include musculoskeletal deformities including neuromuscular scoliosis, epilepsy, congenital cardiac defects, sociable behavioral profile, urogenital malformations, and occasionally hearing loss or ophthalmic involvement."
+        },
+        {
+          "src": "S3",
+          "quote": "Airway involvement, either functional or anatomical including laryngo-tracheomalacia, may affect approximately 20% of patients with KdVS."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: Central nervous system abnormalities, especially ventricular enlargement, can be detected on prenatal ultrasound.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Central Nervous System abnormalities detected in prenatal examinations during the third trimester of pregnancy, especially ventricular enlargement, should also be considered as prenatal ultrasound markers for this syndrome."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Neonatal/Infancy: A large portion of children present with neonatal hypotonia and feeding problems. Some are born with one or more congenital abnormalities.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Some children with KdVS are born with one or more congenital abnormalities, and a large portion present with neonatal hypotonia and feeding problems."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Birth and early infancy"
+    },
+    {
+      "text": "Developmental delay, speech and language difficulties, and seizures are common features of Koolen-De Vries syndrome. Scoliosis can progress rapidly, sometimes necessitating orthopedic surgical intervention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Reported cases highlight that scoliosis in KdVS can progress rapidly, sometimes necessitating orthopedic surgical intervention as noted in our patient."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations of KdVS commonly include hypotonia, global developmental delay, moderate intellectual disability, seizures, structural central nervous system (CNS) anomalies, and distinctive craniofacial features (facial dysmorphism)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The cardinal features in adulthood are intellectual disability (usually moderate), friendly behavior, musculoskeletal abnormalities (especially scoliosis), and facial dysmorphism. Epilepsy and cardiovascular signs may have a favorable prognosis, and joint hypermobility may reduce with age.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We propose that the cardinal features of KdVS in adulthood are ID (ranging from mild to severe, usually moderate), friendly behavior, musculoskeletal abnormalities (especially scoliosis), and facial dysmorphism (a long face and a pronounced pear-shape nose with bulbous overhanging nasal tip)."
+        },
+        {
+          "src": "S4",
+          "quote": "We observed a favorable prognosis of epilepsy and cardiovascular signs and reduction of joint hypermobility with age, thus providing insight into the natural history of the disorder."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hypotonia, global developmental delay, moderate intellectual disability, seizures, and structural brain anomalies such as ventriculomegaly, aplasia or hypoplasia of the corpus callosum, hydrocephalus, and Chiari 2 malformation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Structural brain abnormalities identified on routine imaging may include ventriculomegaly, aplasia or hypoplasia of the corpus callosum, hydrocephalus, Chiari 2 malformation, intraventricular hemorrhage, and an ovoid hippocampus."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations of KdVS commonly include hypotonia, global developmental delay, moderate intellectual disability, seizures, structural central nervous system (CNS) anomalies, and distinctive craniofacial features (facial dysmorphism)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Distinctive facial dysmorphism including a long face, a tubular or pear-shaped nose with a bulbous tip, a broad forehead, up-slanting or narrow palpebral fissures, ptosis, epicanthal folds, a high-arched palate, everted lower lip, and prominent ears.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Typical craniofacial features of KdVS include a long face with an open mouth, a tubular or pear-shaped nose with a bulbous tip, and relative macrocephaly with a broad forehead. Ocular manifestations include up-slanting or narrow palpebral fissures, ptosis, and epicanthal folds. Other findings include a high-arched palate, everted lower lip, broad chin, and prominent ears."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Congenital heart defects are reported in up to 25-50% of patients. These most commonly include atrial septal defect or ventricular septal defect. Other reported anomalies include patent ductus arteriosus, patent foramen ovale, and aortic valve involvement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital cardiac anomalies are relatively common in patients with KdVS, reported in up to 25-50% of patients. Congenital heart anomalies most commonly include atrial septal defect or VSD. Other reported cardiac anomalies have included patent ductus arteriosus, patent foramen ovale, aortic valve involvement (hypoplastic or bicuspid valve), common left pulmonary vein, dysplastic pulmonary valve, anomalous right subclavian artery, doubly committed VSD, and mitral insufficiency."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Laryngomalacia or tracheomalacia may affect approximately 20% of patients. This can lead to upper airway obstruction and respiratory difficulties, particularly during anesthesia or recovery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Airway involvement, either functional or anatomical including laryngo-tracheomalacia, may affect approximately 20% of patients with KdVS. This, combined with the residual effects of anesthetic agents and poor airway control, may increase the risk of airway compromise, including upper airway obstruction, during or following general anesthesia or sedation."
+        }
+      ],
+      "part": "Airways and lungs",
+      "name": "Airways and lungs"
+    },
+    {
+      "text": "Problems with bones and muscles are common. This is especially true for scoliosis. The reported rate is 56%. Worsening scoliosis can lead to restrictive lung disease. Loose joints and foot problems are also reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Musculoskeletal abnormalities, particularly scoliosis, are commonly observed in individuals with KdVS with a reported prevalence of 56%. Progressive scoliosis can contribute to restrictive lung disease, and when combined with hypotonia, have an added impact on perioperative upper airway control and respiratory function, predisposing these patients to respiratory insufficiency."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pes planus: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and muscles",
+      "name": "Bones and muscles"
+    },
+    {
+      "text": "Urogenital malformations are a feature of the syndrome. Cryptorchidism (undescended testicles) is reported in 26.5% of patients in one review.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Abnormal genitourinary system Cryptorchidism 26.5 22/83"
+        },
+        {
+          "src": "S3",
+          "quote": "Additional phenotypic and end-organ involvement may include musculoskeletal deformities including neuromuscular scoliosis, epilepsy, congenital cardiac defects, sociable behavioral profile, urogenital malformations, and occasionally hearing loss or ophthalmic involvement."
+        }
+      ],
+      "part": "Genitourinary system",
+      "name": "Genitourinary system"
+    },
+    {
+      "text": "Ectodermal abnormalities are reported. Cutaneous findings can include diffuse freckling and atypical café-au-lait macules, which are histologically similar to those found in neurofibromatosis type 1.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "We review the cutaneous findings commonly associated with KdVS (17q21.31 microdeletion syndrome) and propose the addition of diffuse freckling and atypical CALMs, histologically similar to those that may be found in neurofibromatosis type 1, to the cutaneous findings associated with KdVS (17q21.31 microdeletion syndrome)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Preoperative echocardiography is recommended given the association with congenital heart disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Given the association with congenital heart disease, preoperative echocardiography is recommended."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "Before surgery",
+      "start": "Before surgery",
+      "repeat": "Before surgery"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often not recognized. The condition can be confirmed by molecular karyotyping, microarray analysis, or high-throughput sequencing to detect the 17q21.31 microdeletion or a pathogenic variant in the KANSL1 gene.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, the diagnosis is often not recognized, as described by multiple parents recalling the start of their diagnostic odyssey"
+        },
+        {
+          "src": "S5",
+          "quote": "All patients evaluated by a clinical geneticist, and the clinical diagnosis were confirmed by molecular karyotyping."
+        },
+        {
+          "src": "S3",
+          "quote": "KdVS diagnosis was confirmed with microarray analysis 2 months after delivery (microdeletion syndrome in chromosome 17q21.31 associated with a deletion in the MAPT gene)."
+        },
+        {
+          "src": "S8",
+          "quote": "High-throughput sequencing showed a heterozygous mutation NM_001193466.1: c.1574_1578del (P.525HFS *24) in the KANSL1 gene of the proband, which was considered a new mutation since neither of his parents carried this mutation based on Sanger sequencing results."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In one reported case, Koolen-De Vries syndrome was mistaken for classical Ehlers-Danlos syndrome due to the presence of generalized joint hypermobility.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here, we report a patient in the fourth decade misdiagnosed in the past as classical Ehlers-Danlos syndrome for the presence of generalized joint hypermobility, who carried a 546-kb deletion in 17q21.31"
+        }
+      ],
+      "name": "Ehlers-Danlos syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproate and oxcarbazepine were reported as effective antiepileptic drugs in a registry of 237 individuals with Koolen-De Vries syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Valproate and oxcarbazepine were reported as effective antiepileptic drugs, and responses to open-ended questions indicated that childhood recurrent pneumonia and asthma are clinically relevant comorbidities that were not described in KdVS before."
+        },
+        {
+          "src": "S10",
+          "quote": "A total of 1417 patients/caregivers across 35 genetic conditions answered to the GenIDA questionnaire, including caregivers of 237 individuals with KdVS."
+        }
+      ],
+      "name": "Valproate",
+      "use": "Epilepsy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Valproate and oxcarbazepine were reported as effective antiepileptic drugs in a registry of 237 individuals with Koolen-De Vries syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Valproate and oxcarbazepine were reported as effective antiepileptic drugs, and responses to open-ended questions indicated that childhood recurrent pneumonia and asthma are clinically relevant comorbidities that were not described in KdVS before."
+        },
+        {
+          "src": "S10",
+          "quote": "A total of 1417 patients/caregivers across 35 genetic conditions answered to the GenIDA questionnaire, including caregivers of 237 individuals with KdVS."
+        }
+      ],
+      "name": "Oxcarbazepine",
+      "use": "Epilepsy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Koolen-De Vries syndrome is an autosomal dominant condition. But most affected people are the only case in their family. It is usually caused by a new mutation or microdeletion. The chance of it happening again is low, under 1%. It is still higher than in the general population. This is because of possible parental germ cell chimerism.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As KdVS is an autosomal dominant inherited disease, the majority of the affected patients are single cases in the family at the same time with a low recurrence rate (<1%). However, the incidence is still higher than that among the general population due to the possibility of parental germ cell chimerism."
+        },
+        {
+          "src": "S6",
+          "quote": "Koolen-de Vries syndrome (KdVS) is a rare genetic disorder caused by a de novo microdeletion in chromosomal region 17q21.31 encompassing KANSL1 or by a de novo intragenic pathogenic variant of KANSL1."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people with Koolen-De Vries syndrome are friendly and have a pleasant manner. But behaviour problems have been seen. These include autism, hyperactivity, shyness, anxiety, phobias, impulsive and repeated behaviour, psychosis, and depression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most individuals with KdVS are sociable and have an amiable affect; however, behavioral problems have been noted to include autism, hyperactivity, shyness, anxiety, phobias, impulsive and stereotypic behavior, psychosis, and depression."
+        }
+      ],
+      "title": "Behavior and mental health"
+    },
+    {
+      "text": "Worsening scoliosis can lead to restrictive lung disease. With low muscle tone, it can add to problems with breathing. This can make patients more likely to have respiratory insufficiency.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive scoliosis can contribute to restrictive lung disease, and when combined with hypotonia, have an added impact on perioperative upper airway control and respiratory function, predisposing these patients to respiratory insufficiency."
+        }
+      ],
+      "title": "Movement and breathing"
+    },
+    {
+      "text": "In adulthood, the cardinal features are intellectual disability (usually moderate), friendly behavior, musculoskeletal abnormalities (especially scoliosis), and facial dysmorphism. Epilepsy and cardiovascular signs may have a favorable prognosis, and joint hypermobility may reduce with age.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We propose that the cardinal features of KdVS in adulthood are ID (ranging from mild to severe, usually moderate), friendly behavior, musculoskeletal abnormalities (especially scoliosis), and facial dysmorphism (a long face and a pronounced pear-shape nose with bulbous overhanging nasal tip)."
+        },
+        {
+          "src": "S4",
+          "quote": "We observed a favorable prognosis of epilepsy and cardiovascular signs and reduction of joint hypermobility with age, thus providing insight into the natural history of the disorder."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic change caused this condition in my child?",
+        "What is the chance of having another child with this condition?",
+        "What kind of specialist team should we see for ongoing care?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What are the best options for managing my child's seizures?",
+        "How often should we check for scoliosis and other bone problems?",
+        "What should we watch for with breathing and airway issues?"
+      ]
+    },
+    {
+      "when": "Before surgery or anesthesia",
+      "qs": [
+        "What special precautions are needed for anesthesia because of the airway and heart?",
+        "How will my child's seizure medications be managed around the time of surgery?",
+        "What kind of monitoring will be needed after the procedure?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Long-term studies that can define the disease prognosis are lacking. Most reported patients are children or young adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of the patients reported are pediatric or young adults, and long-term studies able to define the prognosis of the disease are lacking."
+        }
+      ]
+    },
+    {
+      "text": "It remains uncertain whether certain coexisting conditions, such as hypothyroidism, indirect inguinal hernia, and syndactyly, are directly associated with Koolen-De Vries syndrome or merely unrelated comorbid conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since KdVS is a relatively new discovered rare disease, it is unclear whether these co-existed diseases are related to KdVS."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, he also had hypothyroidism, indirect inguinal hernia, and syndactyly, which haven’t been reported associated with KdVS."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of translational research. There is also a lack of research aimed at correcting Kansl1 haploinsufficiency. There is a lack of clinical research. This includes understanding patient and family priorities for symptoms. It also includes developing a standard treatment plan.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Perhaps most importantly, there was a clear lack of translational research or research aimed at correcting the Kansl1 haploinsufficiency. There was also a lack of clinical research in terms of understanding patient and family priorities for symptoms and developing a standardized treatment protocol."
+        }
+      ]
+    }
+  ]
+}

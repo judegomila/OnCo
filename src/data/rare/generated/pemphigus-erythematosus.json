@@ -1,0 +1,513 @@
+{
+  "orpha": "79480",
+  "slug": "pemphigus-erythematosus",
+  "name": "Pemphigus erythematosus",
+  "synonyms": [
+    "Seborrheic pemphigus",
+    "Senear-Usher syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S4": {
+      "label": "Hobbs 2021: Pemphigus erythematosus: A case series from a tertiary academic center and literature review",
+      "url": "https://doi.org/10.1111/cup.13992",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kutwin 2025: Senear-Usher Syndrome or Coexistence of SLE with Pemphigus Vulgaris-A Case Report with Literature Review",
+      "url": "https://doi.org/10.3390/jcm14020409",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pemphigus erythematosus is a rare autoimmune skin condition that combines features of lupus erythematosus and pemphigus foliaceus. It causes red, scaly patches, most often on the face and trunk, and is more common in women.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Pemphigus erythematosus (PE) is a rare autoimmune skin condition with clinical, histopathological, and serological features that show overlap between lupus erythematosus and pemphigus foliaceus. It typically presents with erythematous, scaly plaques and has a female predominance."
+      },
+      {
+        "src": "S5",
+        "quote": "The most common locations of skin lesions were the face and trunk, followed by the extremities and scalp."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pemphigus erythematosus, also known as Senear-Usher syndrome, is a rare autoimmune blistering skin disease. It is characterised by the coexistence of features from both lupus erythematosus and pemphigus foliaceus. The exact cause is unclear, but it is thought to involve an autoimmune response against proteins that hold skin cells together, specifically desmoglein 1 and desmoglein 3.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Senear-Usher syndrome, or pemphigus erythematosus (PE), is a rare autoimmune disorder characterized by the coexistence of features from both lupus erythematosus (LE) and pemphigus foliaceus (PF)."
+        },
+        {
+          "src": "S5",
+          "quote": "The autoantigens in this disease are desmoglein 1, desmoglein 3, and desmosomal adhesion proteins in keratinocytes."
+        },
+        {
+          "src": "S5",
+          "quote": "The exact etiopathogenesis of the PE remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with a prevalence estimated at 0.5 to 3.2 cases per 100,000 people. It most commonly begins in middle-aged adults, typically in their forties and fifties, although it has been observed in children and teenagers. Women are more often affected than men.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The prevalence of this disease ranges from 0.5 to 3.2 cases per 100,000 people in the general population."
+        },
+        {
+          "src": "S5",
+          "quote": "While PE has been observed in various age groups, including children and teenagers, it most commonly begins in middle-aged adults, typically appearing in individuals in their forties and fifties."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease is more often diagnosed in women."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear therapeutic guidelines for pemphigus erythematosus due to its rarity. Treatment is similar to that for pemphigus foliaceus, and the first-line treatment is systemic corticosteroids.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Due to the infrequent occurrence of the disease, there are unfortunately no clear therapeutic guidelines and recommendations."
+        },
+        {
+          "src": "S5",
+          "quote": "Because PE is usually considered a mild variant or subtype of pemphigus foliaceus, similar therapies are used as in the latter."
+        },
+        {
+          "src": "S5",
+          "quote": "For all types of pemphigus, the generally recommended first-line treatment is systemic corticosteroids (CS)."
+        }
+      ]
+    },
+    {
+      "text": "The disease is chronic and can recur. Sunlight can worsen the condition, so strict photoprotection is recommended.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment should be carried out by a dermatologist experienced in the treatment of pemphigus in close cooperation with a clinical center, where laboratory diagnostics and treatment control will be possible because the disease is chronic and recurrent."
+        },
+        {
+          "src": "S5",
+          "quote": "We should not forget to recommend photoprotection, including the use of UV protective clothing and daily sunscreen, because sunlight may exacerbate disease activity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The prevalence of this disease ranges from 0.5 to 3.2 cases per 100,000 people in the general population."
+        }
+      ],
+      "value": "0.5 to 3.2 per 100,000"
+    },
+    {
+      "text": "Who it affects most",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is more often diagnosed in women."
+        }
+      ],
+      "value": "Women"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "it most commonly begins in middle-aged adults, typically appearing in individuals in their forties and fifties."
+        }
+      ],
+      "value": "Forties and fifties"
+    },
+    {
+      "text": "Key diagnostic test",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Testing for the presence of antibodies in tissues by DIF is the gold standard in the diagnosis of blistering diseases."
+        }
+      ],
+      "value": "Direct immunofluorescence"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly attacks proteins called desmogleins that hold skin cells together.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The autoantigens in this disease are desmoglein 1, desmoglein 3, and desmosomal adhesion proteins in keratinocytes."
+        }
+      ]
+    },
+    {
+      "text": "This attack causes the skin cells to separate from each other, a process called acantholysis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Histological findings include acantholysis at the level of the granular layer or below, as well as the formation of blisters in the subcorneal layer of the epidermis."
+        }
+      ]
+    },
+    {
+      "text": "As the cells separate, small, flaccid blisters form under the skin's surface.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The second aspect involves body eruptions, which typically start as bullae. These blisters are usually small and flaccid, easily rupturing and leading to the development of two types of lesions: reddish patches and yellowish scale crusts."
+        }
+      ]
+    },
+    {
+      "text": "The blisters rupture easily, leaving behind red, scaly, or crusted patches that can be painful, itchy, or burning.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is usually accompanied by pruritus, stinging, or pain within lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "The skin of the body develops flaccid, small vesicles that rupture easily, leaving areas without epidermis."
+        },
+        {
+          "src": "S5",
+          "quote": "Characteristic skin lesions were usually scaly, crusty, dusky erythematous plaques."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in children and teenagers, although this is less common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While PE has been observed in various age groups, including children and teenagers, it most commonly begins in middle-aged adults, typically appearing in individuals in their forties and fifties."
+        }
+      ],
+      "age": "Childhood and teenage years",
+      "title": "Childhood and teenage years"
+    },
+    {
+      "text": "This is the most common time for the condition to begin, typically in a person's forties and fifties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "it most commonly begins in middle-aged adults, typically appearing in individuals in their forties and fifties."
+        }
+      ],
+      "age": "Middle age",
+      "title": "Middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is scaly or blistering patches. These are most common on the face, especially in a 'butterfly' pattern across the cheeks and nose, and on the trunk. The blisters are small and flaccid and break easily, leaving areas without epidermis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "On the face, seborrhoeic, discoid lesions develop, mainly in the nasal region, around the nasolabial folds, and on the cheeks, as thick, yellowish, oily scales with a ’butterfly’ distribution."
+        },
+        {
+          "src": "S5",
+          "quote": "The skin of the body develops flaccid, small vesicles that rupture easily, leaving areas without epidermis."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Involvement of the mouth is very rare in this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Involvement of the oral mucosa is very rare."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors should check the patient’s health, how the disease is affecting their immune system, and any side effects from the medicines. This helps them judge if the treatment is working and is safe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Monitoring should include the patient’s clinical condition, immunological parameters of the disease, and the occurrence of potential side effects of the drugs used, which will ultimately enable the assessment of the effectiveness and safety of the therapy."
+        }
+      ],
+      "organ": "Overall",
+      "test": "Clinical and immunological monitoring",
+      "who": "People with pemphigus erythematosus",
+      "start": "During treatment",
+      "repeat": "As recommended by the treating team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be difficult to diagnose because its features overlap with lupus erythematosus and pemphigus foliaceus. A lupus band test is often negative in this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The overlap of features between lupus erythematosus and pemphigus foliaceus is a diagnostic and therapeutic challenge."
+        },
+        {
+          "src": "S5",
+          "quote": "Jabłońska and Chorzelski conducted a study on 54 patients with PE, and 81% of the patients had positive DIF, but only 23% had a positive LBT."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition shares features with lupus erythematosus and pemphigus foliaceus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Senear-Usher syndrome, or pemphigus erythematosus (PE), is a rare autoimmune disorder characterized by the coexistence of features from both lupus erythematosus (LE) and pemphigus foliaceus (PF)."
+        }
+      ],
+      "name": "Lupus erythematosus"
+    },
+    {
+      "text": "This is a type of pemphigus that causes blistering. Pemphigus erythematosus is often considered a variant of it. The key difference is that pemphigus erythematosus also has features of lupus, such as deposits of antibodies along the basement membrane of the skin.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because PE is usually considered a mild variant or subtype of pemphigus foliaceus, similar therapies are used as in the latter."
+        },
+        {
+          "src": "S5",
+          "quote": "In PE, IgG/IgM and/or complement (C3) deposits are located not only in the intercellular spaces of the epidermis (typical for pemphigus) but also there are granular deposits of IgG or IgM and/or C3 along the dermal–epidermal junction (typical for lupus erythematosus)."
+        }
+      ],
+      "name": "Pemphigus foliaceus"
+    },
+    {
+      "text": "This is another type of pemphigus that often affects the mouth. Pemphigus erythematosus rarely affects the mouth, which helps to tell them apart. Some cases of pemphigus erythematosus may be part of a spectrum that includes pemphigus vulgaris.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As this syndrome is typically described as a coexistence of LE with pemphigus foliaceus, involvement of the oral mucosa is very infrequent in contrast to the co-occurrence of SLE with PV, where the disease usually begins with the presence of erosions on the oral mucosa"
+        },
+        {
+          "src": "S5",
+          "quote": "This suggests that Senear–Usher syndrome may appear in the spectrum of pemphigus vulgaris, as it was in our patient."
+        }
+      ],
+      "name": "Pemphigus vulgaris"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Systemic corticosteroids (such as prednisone) are the first-line treatment. They are used to control the disease and are usually started at a dose that stops new lesions from appearing, then gradually reduced to the lowest effective dose.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For all types of pemphigus, the generally recommended first-line treatment is systemic corticosteroids (CS)."
+        },
+        {
+          "src": "S5",
+          "quote": "Taking high doses of steroids should be continued until new lesions no longer appear. The dose of the medicine can then be gradually lowered to the minimum required to control the disease."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "First-line treatment to control the disease",
+      "watch": "Long-term use can cause side effects, so the dose is reduced as much as possible.",
+      "standing": "In use"
+    },
+    {
+      "text": "Other immunosuppressive drugs, such as azathioprine, mycophenolate mofetil, cyclophosphamide, and methotrexate, are often used alongside steroids. Their main purpose is to allow the steroid dose to be reduced, which lowers the risk of steroid side effects.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most often, the group of immunosuppressive drugs other than systemic glucocorticoids used in blistering diseases includes: AZA, mycophenolate mofetil (MMF), cyclophosphamide, and methotrexate (MTX)."
+        },
+        {
+          "src": "S5",
+          "quote": "The use of these drugs as adjuvants usually is aimed at reducing the dose of systemic steroids and/or shortening the need for their administration, thus reducing the risk of side effects of glucocorticoid therapy."
+        }
+      ],
+      "name": "Immunosuppressive drugs (azathioprine, mycophenolate mofetil, cyclophosphamide, methotrexate)",
+      "use": "To reduce the dose of steroids and their side effects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is a biological drug that targets B cells. It is approved by the US Food and Drug Administration (FDA) for pemphigus vulgaris and is used in pemphigus erythematosus for people who do not respond to other treatments or are dependent on steroids.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rituximab is a chimeric anti-CD20 monoclonal antibody targeting pre-B cells and mature B cells. It is approved by the Food and Drug Administration (FDA) for the treatment of pemphigus vulgaris, and it may be used as a single agent or in combination with other immunosuppressants to taper their doses."
+        },
+        {
+          "src": "S5",
+          "quote": "The benefits of these drugs are usually seen in steroid-dependent patients, or in patients who do not respond to oral corticosteroid-sparing drugs, or those who do not respond."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For people who do not respond to other treatments or are dependent on steroids",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Topical treatments, such as steroids or calcineurin inhibitors (tacrolimus or pimecrolimus), are used to treat the skin directly. They can be used as the only treatment in very mild or localised cases, or as an addition to other medicines.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Topical treatment is usually used as a complementary therapy to systemic drugs, or it may be sufficient as the only form of treatment in very mild cases or in localized forms of disease."
+        },
+        {
+          "src": "S5",
+          "quote": "With long-term local treatment, glucocorticosteroids may be replaced with topical calcineurin inhibitors; tacrolimus or pimecrolimus are used less frequently from the beginning of therapy."
+        }
+      ],
+      "name": "Topical treatments (steroids, tacrolimus, pimecrolimus)",
+      "use": "For mild or localised cases, or as an addition to other treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Photoprotection is an important part of management. This includes using UV-protective clothing and daily sunscreen, as sunlight can make the disease worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We should not forget to recommend photoprotection, including the use of UV protective clothing and daily sunscreen, because sunlight may exacerbate disease activity."
+        }
+      ],
+      "name": "Photoprotection",
+      "use": "To prevent sunlight from worsening the disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The mode of genetic inheritance for pemphigus erythematosus is not clear. However, the disease is more common in people who have certain genes, known as HLA A10, DRW6, and A26 alleles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The mode of genetic inheritance remains unclear."
+        },
+        {
+          "src": "S5",
+          "quote": "The frequency of the disease is higher among individuals with the HLA A10, DRW6, and A26 alleles."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Sunlight can make the skin lesions worse, so it is important to protect the skin from the sun. This means wearing protective clothing and using sunscreen every day.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We should not forget to recommend photoprotection, including the use of UV protective clothing and daily sunscreen, because sunlight may exacerbate disease activity."
+        }
+      ],
+      "title": "Sun protection"
+    },
+    {
+      "text": "The disease is chronic and can come back, so it needs ongoing care from a specialist team. This allows for monitoring of the skin, blood tests, and the side effects of any medicines.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment should be carried out by a dermatologist experienced in the treatment of pemphigus in close cooperation with a clinical center, where laboratory diagnostics and treatment control will be possible because the disease is chronic and recurrent."
+        }
+      ],
+      "title": "Ongoing care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is pemphigus erythematosus a separate disease or a variant of another condition?",
+      "a": {
+        "text": "Some experts consider it a separate disease entity.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "It remains controversial whether this is pemphigus foliaceus, a subtype of pemphigus foliaceus, a syndrome combining features of lupus erythematosus and pemphigus, or whether Senear–Usher syndrome is a separate disease entity."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts consider it a mild variant or subtype of pemphigus foliaceus.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Because PE is usually considered a mild variant or subtype of pemphigus foliaceus, similar therapies are used as in the latter."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my skin symptoms?",
+        "What tests do I need to confirm the diagnosis?",
+        "How will this condition affect my day-to-day life?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the suggested treatment?",
+        "How will we know if the treatment is working?",
+        "What side effects should I watch out for?"
+      ]
+    },
+    {
+      "when": "For long-term planning",
+      "qs": [
+        "How often will I need to have check-ups?",
+        "What can I do to protect my skin from the sun?",
+        "Who should I contact if my symptoms get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The exact etiopathogenesis of the PE remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The mode of genetic inheritance is not clear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The mode of genetic inheritance remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear therapeutic guidelines for the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Due to the infrequent occurrence of the disease, there are unfortunately no clear therapeutic guidelines and recommendations."
+        }
+      ]
+    }
+  ]
+}

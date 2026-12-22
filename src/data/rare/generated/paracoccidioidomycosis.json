@@ -1,0 +1,912 @@
+{
+  "orpha": "73260",
+  "slug": "paracoccidioidomycosis",
+  "name": "Paracoccidioidomycosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:73260",
+      "url": "https://www.orpha.net/en/disease/detail/73260",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shikanai-Yasuda 2017: Brazilian guidelines for the clinical management of paracoccidioidomycosis",
+      "url": "https://doi.org/10.1590/0037-8682-0230-2017",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gryschek 2010: Paradoxical reaction to treatment in 2 patients with severe acute paracoccidioidomycosis: a previously unreported complication and its management with corticosteroids",
+      "url": "https://doi.org/10.1086/652290",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Martinez 2017: New Trends in Paracoccidioidomycosis Epidemiology",
+      "url": "https://doi.org/10.3390/jof3010001",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Mendes 2017: Paracoccidioidomycosis: Current Perspectives from Brazil",
+      "url": "https://doi.org/10.2174/1874285801711010224",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Peçanha 2022: Paracoccidioidomycosis: What We Know and What Is New in Epidemiology, Diagnosis, and Treatment",
+      "url": "https://doi.org/10.3390/jof8101098",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "de 2018: Paracoccidioidomycosis in Immunocompromised Patients: A Literature Review",
+      "url": "https://doi.org/10.3390/jof5010002",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kauffman 2019: Central Nervous System Infection with Other Endemic Mycoses: Rare Manifestation of Blastomycosis, Paracoccidioidomycosis, Talaromycosis, and Sporotrichosis",
+      "url": "https://doi.org/10.3390/jof5030064",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Borges 2014: Itraconazole vs. trimethoprim-sulfamethoxazole: A comparative cohort study of 200 patients with paracoccidioidomycosis",
+      "url": "https://doi.org/10.1093/mmy/myt012",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "de 2017: Acute juvenile Paracoccidioidomycosis: A 9-year cohort study in the endemic area of Rio de Janeiro, Brazil",
+      "url": "https://doi.org/10.1371/journal.pntd.0005500",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Romaneli 2019: Acute-subacute paracoccidioidomycosis: A paediatric cohort of 141 patients, exploring clinical characteristics, laboratorial analysis and developing a non-survival predictor",
+      "url": "https://doi.org/10.1111/myc.12984",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "FDA label: Nizoral",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=090660c1-6e6d-457f-adb5-046ddfcd1465",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Paracoccidioidomycosis is a systemic fungal infection found in Latin America. It is not spread between people and usually develops years after exposure to the fungus.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Paracoccidioidomycosis is a systemic fungal disease occurring in Latin America that is associated with rural environments and agricultural activities."
+      },
+      {
+        "src": "S6",
+        "quote": "There are no reports of epidemic outbreaks of paracoccidioidomycosis or transmission of Paracoccidioides spp. between individuals."
+      },
+      {
+        "src": "S6",
+        "quote": "The period of incubation in the chronic form of the mycosis is uncertain, but the disease is considered to be likely to occur many years after exposure to Paracoccidioides spp."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Paracoccidioidomycosis is a systemic fungal disease caused by fungi of the genus Paracoccidioides. It is endemic to Latin America, with Brazil accounting for about 80% of cases worldwide. The disease is associated with rural environments and agricultural activities, particularly coffee and tobacco plantations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Paracoccidioidomycosis is a systemic fungal disease occurring in Latin America that is associated with rural environments and agricultural activities."
+        },
+        {
+          "src": "S9",
+          "quote": "Brazil accounts for 80% of PCM cases worldwide"
+        },
+        {
+          "src": "S6",
+          "quote": "The fungus grows in soil and its infection is associated with exposure to the rural environment and to agricultural activities, with a higher risk in coffee and tobacco plantations."
+        },
+        {
+          "src": "S9",
+          "quote": "Paracoccidioidomycosis (PCM) is a systemic mycosis endemic to Latin America caused by thermodimorphic fungi of the genus Paracoccidioides."
+        }
+      ]
+    },
+    {
+      "text": "The disease presents in two main clinical forms. The acute/subacute form predominantly affects children and young adults, presenting with generalized lymphadenopathy, skin lesions, and hepatosplenomegaly. The chronic form affects about 80-95% of cases, usually occurring after age 30, with lesions in the lungs, upper airways, oral mucosa, and skin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The acute/subacute (“juvenile”) form predominantly occurs in children and young adults who have a Th2 type cell immune response which is inadequate to control the fungal infection."
+        },
+        {
+          "src": "S6",
+          "quote": "The most common clinical manifestation in this form of the disease is generalized or intra-abdominal lymphadenomegaly frequently accompanied by lesions of the skin, the oral and intestinal mucosa and the bone, and hepatosplenomegaly."
+        },
+        {
+          "src": "S6",
+          "quote": "In contrast, the chronic (“adult”) form of paracoccidioidomycosis which affects about 80% to 95% of cases, usually occurs after 30 years of age and is limited to lesions in the lungs and upper airways and commonly on the oral mucosa and on the skin adjacent to the mouth and nose."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on microscopy, culture, histopathology, and serological tests. A significant challenge is that serological tests using P. brasiliensis antigens may give false-negative results in infections caused by P. lutzii, a species found mainly in central-west Brazil.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Laboratory diagnosis via microscopy remains the gold standard method for diagnosing PCM."
+        },
+        {
+          "src": "S9",
+          "quote": "Other tools, such as cultures, immunodiffusion assays, and polymerase chain reaction (PCR) tests, are also used."
+        },
+        {
+          "src": "S9",
+          "quote": "Histopathological examination is a valuable tool (≥95% sensitivity) for PCM diagnosis."
+        },
+        {
+          "src": "S9",
+          "quote": "By evaluating different antigenic preparations from P. lutzii using the immunodiffusion technique, Gegembauer et al. demonstrated that tests employing P. brasiliensis antigens might yield false-negative results when P. lutzii is the causative agent."
+        },
+        {
+          "src": "S9",
+          "quote": "P. lutzii is prevalent in central-west Brazil, with scattered cases outside this area."
+        }
+      ]
+    },
+    {
+      "text": "The disease is more common in men, partly because estrogen in women inhibits the transformation of fungal spores into the pathogenic yeast form. Smoking is strongly associated with the chronic form, with 90% of chronic patients being smokers and a 14-fold higher risk compared to non-smokers.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although women are infected with Paracoccidioides spp. as much as men, they are less likely to develop paracoccidioidomycosis apparently because their circulating estrogens inhibit the transformation of the aspirated conidia into yeast cells"
+        },
+        {
+          "src": "S6",
+          "quote": "In the chronic form of the mycosis, 90% of the patients are smokers and their risk to develop this disease is 14 times higher among smokers than nonsmokers."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Geographic distribution",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The disease is endemic to South and Central America, but imported cases have been reported in North America, Europe, Africa, and Asia."
+        }
+      ],
+      "value": "Endemic to South and Central America, with imported cases elsewhere"
+    },
+    {
+      "text": "Most cases occur in Brazil, with the disease particularly affecting rural workers exposed to soil.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Brazil accounts for 80% of PCM cases worldwide"
+        },
+        {
+          "src": "S6",
+          "quote": "Paracoccidioidomycosis is an occupational disease of farmers and of other professionals who are exposed to aerosol containing soil particles."
+        }
+      ],
+      "value": "80% in Brazil"
+    },
+    {
+      "text": "The chronic form is strongly associated with smoking, with 90% of chronic patients being smokers.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the chronic form of the mycosis, 90% of the patients are smokers and their risk to develop this disease is 14 times higher among smokers than nonsmokers."
+        }
+      ],
+      "value": "90% of chronic patients smoke"
+    },
+    {
+      "text": "Treatment is prolonged, typically lasting 12 to 24 months depending on severity.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients are usually treated for 12–24 months, depending on clinical presentation."
+        }
+      ],
+      "value": "12-24 months"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe acute paracoccidioidomycosis can present with worsening clinical manifestations while on antifungal treatment, a paradoxical reaction that may require adjunct corticosteroid therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe 2 patients with an acute form of paracoccidioidomycosis who presented with a worsening of their clinical manifestations while on appropriate antifungal treatment. These manifestations were severe and required adjunct corticosteroid therapy."
+        }
+      ],
+      "sign": "Worsening symptoms despite antifungal treatment"
+    },
+    {
+      "text": "In the acute or subacute form of paracoccidioidomycosis, a low blood albumin level (2.18 g/dL or lower) may predict death. These patients need close care, ideally in hospital, during the first four weeks of treatment.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Patients with an albumin dosage ≤ 2.18g/dL must receive special attention, preferably hospitalised, during the first four weeks of treatment for presenting an elevated mortality hazard."
+        }
+      ],
+      "sign": "Low albumin level in acute form"
+    }
+  ],
+  "how": [
+    {
+      "text": "The fungus lives in soil in rural areas of Latin America. People breathe in spores (conidia) while working with soil, particularly in agriculture.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the rural environment, conidia apparently enter through the respiratory route and reach the lungs, where the infection is usually controlled by the immune cellular response"
+        },
+        {
+          "src": "S6",
+          "quote": "The fungus grows in soil and its infection is associated with exposure to the rural environment and to agricultural activities, with a higher risk in coffee and tobacco plantations."
+        },
+        {
+          "src": "S6",
+          "quote": "Paracoccidioidomycosis is an endemic fungal infection occurring on the American continent from 23° N to 23° S, although with higher prevalence in South America."
+        }
+      ]
+    },
+    {
+      "text": "The spores reach the lungs and cause areas of inflammation. The fungus then spreads through lymphatic channels to nearby lymph nodes, forming what is called the primary complex.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The lungs are the usual portal of entry for Paracoccidioides sp into the human body; spores reach the terminal bronchioles and alveoli, causing areas of pneumonitis. From these areas, the fungus spreads by the lymphatics to the paratracheal and parabronchial lymph nodes, where it triggers a granulomatous reaction"
+        },
+        {
+          "src": "S7",
+          "quote": "Together, the parenchymal pole, ascending lymphangitis and satellite lymph node affection is known as PCM primary complex."
+        }
+      ]
+    },
+    {
+      "text": "When the immune response is satisfactory, the body blocks the infection, which may leave latent fungi. A positive skin test can show past exposure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "When the immune response is satisfactory, the body blocks infection at the level of the primary complex and its eventual metastases. In such cases, the inflammatory reaction recedes and scars are formed, which may be sterile or contain viable, albeit latent fungi."
+        },
+        {
+          "src": "S7",
+          "quote": "These patients exhibit infection only, which is detectable through a positive intradermal reaction to paracoccidioidin."
+        }
+      ]
+    },
+    {
+      "text": "If the immune response is insufficient, the fungus multiplies and spreads through the lymphatic system and then the bloodstream to other organs. This can happen weeks to months after exposure (acute form) or many years later (chronic form).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "When the immune response is insufficient at the time of primary complex formation, the fungi multiply and spread first by the lymphatic system and then the haematogenous route to various organs and systems."
+        },
+        {
+          "src": "S6",
+          "quote": "The period of incubation in the chronic form of the mycosis is uncertain, but the disease is considered to be likely to occur many years after exposure to Paracoccidioides spp."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease develops a few weeks or months after exposure to Paracoccidioides spp., permitting the identification of areas of acquisition of this fungal infection."
+        }
+      ]
+    },
+    {
+      "text": "The type of immune response determines the clinical form. A Th2-type response leads to the acute/subacute form in children and young adults, while good T cell responses are associated with the chronic form in adults over 30.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The acute/subacute (“juvenile”) form predominantly occurs in children and young adults who have a Th2 type cell immune response which is inadequate to control the fungal infection."
+        },
+        {
+          "src": "S6",
+          "quote": "In contrast, the chronic (“adult”) form of paracoccidioidomycosis which affects about 80% to 95% of cases, usually occurs after 30 years of age"
+        },
+        {
+          "src": "S7",
+          "quote": "In general, the clinical forms of PCM exhibit dichotomous Th responses: whereas patients with the AF of the disease have abundant antibodies but poor to nil T cell/cell mediated immune responses, patients with the CF of the disease demonstrate good T cell responses, as indicated by skin tests and in vitro correlates of T cell immunity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Only children of both sexes have the acute or subacute form of the disease. This form is also most common in young adults up to 30 years old.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children of both sexes exclusively have the acute/subacute form of the mycosis, which also predominates among young adults up to 30 years of age."
+        }
+      ],
+      "age": "Children and young adults (under 30)",
+      "title": "Acute/subacute form"
+    },
+    {
+      "text": "Starting from the third decade of life, the chronic form becomes more prevalent. Most patients are between 30 and 60 years old.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Starting from the third decade of life, the chronic form of the mycosis is more prevalent."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease caused by Paracoccidioides spp. has been observed over a wide age range, from two-year-old children to the elderly, although most patients are 30 to 60 years old."
+        }
+      ],
+      "age": "Adults (30-60 years)",
+      "title": "Chronic form"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the most commonly affected organ, particularly in the chronic form. Symptoms include cough, breathlessness, and bringing up sputum. Chest imaging may show bilateral symmetric opacities in the middle regions of the lungs, sometimes described as a 'butterfly wing' pattern.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The main manifestation of chronic PCM in approximately 90% of patients is pulmonary, with symptoms of cough, dyspnea, and sputum expectoration."
+        },
+        {
+          "src": "S9",
+          "quote": "In patients from endemic areas, the so-called “butterfly wing” pattern and bilateral symmetric opacities in the middle region of the lungs are suggestive of PCM."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The oral mucosa is commonly affected. Granulomatous ulcerated oral lesions may be the first visible sign noticed by the patient.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A recent study by Dutra et al. in a southeastern Brazilian hospital found that 59.6% of the patients with PCM had granulomatous ulcerated oral lesions."
+        },
+        {
+          "src": "S9",
+          "quote": "The oral lesions (A,B) may be the first visible physical manifestation of the disease noticed by the patient, and may lead to a prompt diagnosis."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Mouth and throat"
+    },
+    {
+      "text": "Skin lesions occur in both forms. In the acute form, skin lesions are common along with lymph node enlargement. In the chronic form, skin lesions occur on the face and around the mouth and nose.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common clinical manifestation in this form of the disease is generalized or intra-abdominal lymphadenomegaly frequently accompanied by lesions of the skin, the oral and intestinal mucosa and the bone, and hepatosplenomegaly."
+        },
+        {
+          "src": "S6",
+          "quote": "In contrast, the chronic (“adult”) form of paracoccidioidomycosis which affects about 80% to 95% of cases, usually occurs after 30 years of age and is limited to lesions in the lungs and upper airways and commonly on the oral mucosa and on the skin adjacent to the mouth and nose."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Lymph nodes are frequently affected, particularly in the acute form where generalized lymphadenopathy is the most common manifestation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common clinical manifestation in this form of the disease is generalized or intra-abdominal lymphadenomegaly"
+        },
+        {
+          "src": "S24",
+          "quote": "Lymph nodes were the most affected organs (100%), followed by the skin and the spleen (31% each)."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    },
+    {
+      "text": "The adrenal glands can be affected in both forms. Adrenal involvement can lead to adrenal insufficiency (Addison's disease), which is a recognised sequela of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Some patients have lesions due to dissemination of the fungus to the adrenals and brain."
+        },
+        {
+          "src": "S10",
+          "quote": "Mortality rates of PCM in normal hosts is usually <5%, but sequelae are frequently documented and include chronic respiratory failure and Addison disease."
+        },
+        {
+          "src": "S10",
+          "quote": "In both clinical forms, adrenal involvement may take place."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    },
+    {
+      "text": "The central nervous system can be involved, particularly in the chronic form. It usually presents as mass-like lesions in the brain rather than meningitis, and is often part of disseminated infection in older patients.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "P. brasiliensis more frequently causes mass-like intracerebral lesions than meningitis, and most often CNS disease is part of disseminated infection found primarily in older patients with the chronic form of paracoccidioidomycosis."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The liver and spleen can be enlarged, particularly in the acute form. Bone lesions can also occur, including lytic bone lesions in severe cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common clinical manifestation in this form of the disease is generalized or intra-abdominal lymphadenomegaly frequently accompanied by lesions of the skin, the oral and intestinal mucosa and the bone, and hepatosplenomegaly."
+        },
+        {
+          "src": "S9",
+          "quote": "In patients with the mixed form, multiple, exuberant skin involvement; lytic bone lesions; and central nervous system involvement can be present, indicative of severe disease"
+        }
+      ],
+      "part": "Liver, spleen, and bones",
+      "name": "Liver, spleen, and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Microscopy of sputum, skin scrapings, or tissue samples is the gold standard. It shows characteristic yeast cells with multiple buds, described as having a 'pilot wheel' or 'Mickey Mouse' appearance. However, sensitivity is low, ranging from 55-75% depending on the sample type.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Laboratory diagnosis via microscopy remains the gold standard method for diagnosing PCM."
+        },
+        {
+          "src": "S9",
+          "quote": "Paracoccidioides structures resembling a “ship’s wheel” or “Mickey Mouse” are deemed pathognomonic findings."
+        },
+        {
+          "src": "S9",
+          "quote": "They observed that in the DME of 51 different tissue specimens and 112 sputum samples, the sensitivity was 75% and 63%, respectively. For 483 sputum cell blocks, the values found were 55%."
+        }
+      ]
+    },
+    {
+      "text": "Culture takes 3-6 weeks but is recommended because it allows species identification using molecular methods. Sensitivity is 80-97%.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Paracoccidioides take an average of 3–6 weeks to grow on fungal culture media. Nonetheless, the growth of this fungus varies in the different studies, with a sensitivity of 80 to 97% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "Despite its slowness, culture is always recommended because it allows species identification using molecular biology."
+        }
+      ]
+    },
+    {
+      "text": "Histopathological examination has sensitivity of 95% or more and can determine disease severity. Special stains like Grocott's methenamine silver and periodic acid-Schiff increase sensitivity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Histopathological examination is a valuable tool (≥95% sensitivity) for PCM diagnosis. It can also determine disease severity."
+        },
+        {
+          "src": "S9",
+          "quote": "The sections can be stained with hematoxylin/eosin (H & E), Grocott’s methenamine silver, and periodic acid–Schiff (PAS). These last two are specific stains that increase sensitivity."
+        }
+      ]
+    },
+    {
+      "text": "Serological tests detect antibodies against the fungus. Double immunodiffusion is the most widely used method in endemic countries, with high specificity (85-100%) but sensitivity ranging from 80-95%. A significant limitation is that tests using P. brasiliensis antigens may give false-negative results in P. lutzii infections.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "DID is the most widely used method for detecting anti-Paracoccidioides serum antibodies in endemic countries. Its advantages include the ease of performing the quantitative techniques, low cost, and high specificity (85–100%). However, its sensitivity can range from 80 to 95% depending on the antigen applied."
+        },
+        {
+          "src": "S9",
+          "quote": "By evaluating different antigenic preparations from P. lutzii using the immunodiffusion technique, Gegembauer et al. demonstrated that tests employing P. brasiliensis antigens might yield false-negative results when P. lutzii is the causative agent."
+        }
+      ]
+    },
+    {
+      "text": "In immunocompromised patients, negative serology does not exclude the diagnosis. Biopsy and culture are particularly important in this group.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Therefore, in patients with AIDS, Paracoccidioides sp. negative serological results do not exclude the PCM diagnosis, which should be investigated with alternative microbiological tests and histopathological examination."
+        }
+      ]
+    },
+    {
+      "text": "The disease is often confused with tuberculosis, particularly in Latin America. Other conditions to consider include coccidioidomycosis, histoplasmosis, and sarcoidosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PCM is often confused with tuberculosis in Latin America, owing to its high prevalence and the similar clinical presentations of both diseases."
+        },
+        {
+          "src": "S9",
+          "quote": "Besides tuberculosis, the most relevant differential diagnoses of chronic pulmonary PCM are other fungal infections, such as coccidioidomycosis and histoplasmosis. Sarcoidosis, pneumoconiosis, and interstitial pneumonitis should also be considered."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Tuberculosis is often confused with paracoccidioidomycosis. They can also happen together in 5.5 to 19% of cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PCM is often confused with tuberculosis in Latin America, owing to its high prevalence and the similar clinical presentations of both diseases."
+        },
+        {
+          "src": "S9",
+          "quote": "Tuberculosis and PCM can occur simultaneously or sequentially in 5.5–19% of cases."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "Other fungal infections like coccidioidomycosis and histoplasmosis can look similar, particularly in the lungs. Serological cross-reactivity can also occur with Histoplasma.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Besides tuberculosis, the most relevant differential diagnoses of chronic pulmonary PCM are other fungal infections, such as coccidioidomycosis and histoplasmosis."
+        },
+        {
+          "src": "S9",
+          "quote": "There also remains significant limitations, owing to cross-reactivity with other infectious fungi, such as Histoplasma and Aspergillus."
+        }
+      ],
+      "name": "Other fungal infections"
+    },
+    {
+      "text": "Sarcoidosis, pneumoconiosis, and interstitial pneumonitis should also be considered when diagnosing chronic lung paracoccidioidomycosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Besides tuberculosis, the most relevant differential diagnoses of chronic pulmonary PCM are other fungal infections, such as coccidioidomycosis and histoplasmosis. Sarcoidosis, pneumoconiosis, and interstitial pneumonitis should also be considered."
+        }
+      ],
+      "name": "Sarcoidosis and lung diseases"
+    },
+    {
+      "text": "For mucocutaneous lesions, the differential diagnosis includes leishmaniasis, tuberculosis, chromoblastomycosis, leprosy, syphilis, and neoplasia. For the acute form, hematologic neoplasms, histoplasmosis, tuberculosis, and visceral leishmaniasis should be considered.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In patients with mucocutaneous PCM, the differential diagnosis should include leishmaniasis, tuberculosis, chromoblastomycosis, leprosy, syphilis, and neoplasia."
+        },
+        {
+          "src": "S9",
+          "quote": "In individuals with acute PCM, clinicians should be concerned about hematologic neoplasms, histoplasmosis, tuberculosis, and visceral leishmaniasis."
+        }
+      ],
+      "name": "Skin and mucous membrane conditions"
+    },
+    {
+      "text": "Solid cancers of the airways and gut share risk factors with paracoccidioidomycosis, such as being male, smoking, and drinking alcohol. They can occur together in 0.16 to 11% of patients. In 58% of cases, the cancer was found at the same site as the fungal lesion.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PCM and solid cancers of the respiratory and gastrointestinal tracts share similar risk factors (male sex, smoking, and alcohol intake). Solid neoplasias and Paracoccidioides infection have been shown to co-exist in 0.16–11% of patients."
+        },
+        {
+          "src": "S10",
+          "quote": "Carcinoma was diagnosed at the same anatomical site of the fungal lesion in twenty-one cases (58%)."
+        }
+      ],
+      "name": "Cancers"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Itraconazole is the first choice for mild-to-moderate paracoccidioidomycosis. It has response rates of 85-90% and is generally well tolerated. Treatment typically lasts 9-18 months. A cohort study of 200 patients found itraconazole was significantly superior to cotrimoxazole in cure rate (86.4% vs 51.3%) with shorter treatment duration.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Itraconazole (ITZ) is the first therapeutic choice for mild-to-moderate presentations of PCM, with response rates of 85–90% and an adequate tolerance profile."
+        },
+        {
+          "src": "S9",
+          "quote": "The duration of treatment may vary from 9 to 18 months with itraconazole"
+        },
+        {
+          "src": "S20",
+          "quote": "We present a retrospective cohort study that was conducted in order to better understand factors that relate to cure of the infection in the treatment of 200 patients with PCM."
+        },
+        {
+          "src": "S20",
+          "quote": "itraconazole (86.4%) was significantly superior to TMP-SMX (51.3%) in terms of cure rate and had a median treatment period that was significantly shorter (12 months) than that for TMP-SMX (23 months)."
+        }
+      ],
+      "name": "Itraconazole",
+      "use": "First-line treatment for mild-to-moderate disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cotrimoxazole (trimethoprim-sulfamethoxazole) is widely used in South America for mild and moderate forms due to its lower cost. Treatment typically lasts 18-24 months. A cohort study found a lower cure rate compared to itraconazole (51.3% vs 86.4%).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Sulfanilamides were the first agents used to treat PCM in the 1940s, and, until now, cotrimoxazole has been widely used in South America to treat mild and moderate forms of PCM, owing to its lower cost than that of itraconazole."
+        },
+        {
+          "src": "S9",
+          "quote": "The duration of treatment may vary from 9 to 18 months with itraconazole, and 18 to 24 months with cotrimoxazole."
+        },
+        {
+          "src": "S20",
+          "quote": "itraconazole (86.4%) was significantly superior to TMP-SMX (51.3%) in terms of cure rate"
+        }
+      ],
+      "name": "Cotrimoxazole (trimethoprim-sulfamethoxazole)",
+      "use": "Alternative treatment for mild-to-moderate disease, widely used due to lower cost",
+      "watch": "Lower cure rate compared to itraconazole. Longer treatment duration required.",
+      "standing": "In use"
+    },
+    {
+      "text": "Amphotericin B is used for severe and disseminated forms. It is given for 2-4 weeks until clinical stabilization, then patients are switched to oral maintenance therapy. Lipid formulations are preferred because they are less toxic than the conventional deoxycholate form, but availability is limited in Latin America.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Severe and disseminated forms should be treated with amphotericin B for 2–4 weeks until clinical stabilization and then transitioned to the maintenance of oral treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "Lipid formulations are preferred (3–5 mg/kg/day) because they are less toxic than deoxycholate. Unfortunately, its availability is limited in Latin America."
+        }
+      ],
+      "name": "Amphotericin B",
+      "use": "Treatment for severe and disseminated disease",
+      "watch": "Toxicity, particularly with the conventional deoxycholate form. Lipid formulations are less toxic but less available.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ketoconazole has an FDA label for paracoccidioidomycosis. It is for patients who have not responded to or cannot take other treatments. It should only be used when other effective antifungal treatments are not available or tolerated. It should not be used for fungal meningitis because it does not pass well into the fluid around the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "NIZORAL ® (ketoconazole) Tablets are indicated for the treatment of the following systemic fungal infections in patients who have failed or who are intolerant to other therapies: blastomycosis, coccidioidomycosis, histoplasmosis, chromomycosis, and paracoccidioidomycosis."
+        },
+        {
+          "src": "S29",
+          "quote": "NIZORAL ® Tablets should not be used for fungal meningitis because it penetrates poorly into the cerebrospinal fluid."
+        },
+        {
+          "src": "S29",
+          "quote": "NIZORAL ® Tablets should be used only when other effective antifungal therapy is not available or tolerated and the potential benefits are considered to outweigh the potential risks."
+        }
+      ],
+      "name": "Ketoconazole",
+      "use": "For patients who have failed or are intolerant to other therapies",
+      "watch": "Poor penetration into cerebrospinal fluid, so not suitable for fungal meningitis.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Corticosteroids may be needed as adjunct therapy in rare cases of paradoxical reactions, where symptoms worsen despite appropriate antifungal treatment. This was described in 2 patients with severe acute paracoccidioidomycosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe 2 patients with an acute form of paracoccidioidomycosis who presented with a worsening of their clinical manifestations while on appropriate antifungal treatment. These manifestations were severe and required adjunct corticosteroid therapy."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Adjunct therapy for paradoxical reactions during treatment",
+      "watch": "Only described in 2 patients. Used for severe paradoxical worsening during antifungal treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Paracoccidioidomycosis is not inherited. It is an infection acquired from the environment, specifically from breathing in fungal spores present in soil in rural areas. There is no person-to-person transmission.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "There are no reports of epidemic outbreaks of paracoccidioidomycosis or transmission of Paracoccidioides spp. between individuals."
+        },
+        {
+          "src": "S6",
+          "quote": "In the rural environment, conidia apparently enter through the respiratory route and reach the lungs, where the infection is usually controlled by the immune cellular response"
+        },
+        {
+          "src": "S6",
+          "quote": "The fungus grows in soil and its infection is associated with exposure to the rural environment and to agricultural activities, with a higher risk in coffee and tobacco plantations."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Genetic factors may affect whether an infected person develops the disease. Only about 1 to 2% of infected people develop clinical disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The finding that only 2% of individuals exposed to species of Paracoccidioides develop PCM favours the hypothesis that a genetic component plays a role in the balance between infection and disease."
+        },
+        {
+          "src": "S9",
+          "quote": "PCM infection is acquired by inhaling fungal propagules found in the environment, but only 1% to 2% of infected individuals will develop clinical manifestations during their lives."
+        }
+      ],
+      "q": "Can my children catch this from me?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease is an occupational disease of farmers and rural workers. Exposure to soil, particularly in coffee and tobacco plantations, is a major risk factor.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Paracoccidioidomycosis is an occupational disease of farmers and of other professionals who are exposed to aerosol containing soil particles. Working with coffee and tobacco crops has been associated with an increased risk to acquire infection and disease due to Paracoccidioides spp."
+        },
+        {
+          "src": "S9",
+          "quote": "A major risk factor for PCM is soil exposure in rural areas, being an occupational disease for farmers in endemic regions."
+        }
+      ],
+      "title": "Work and occupation"
+    },
+    {
+      "text": "Smoking is strongly associated with the chronic form. 90% of chronic patients are smokers, and smokers have a 14-fold higher risk of developing the disease. Alcohol intake also increases the risk by 3.5 times.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the chronic form of the mycosis, 90% of the patients are smokers and their risk to develop this disease is 14 times higher among smokers than nonsmokers."
+        },
+        {
+          "src": "S9",
+          "quote": "smoking has been elicited in the histories of 90% of patients with chronic PCM; smokers have a 14-fold higher risk of developing the disease than nonsmokers. Alcohol intake also increased the risk of chronic PCM by 3.5 times."
+        }
+      ],
+      "title": "Smoking and alcohol"
+    },
+    {
+      "text": "Pregnancy has been associated with the onset or reactivation of paracoccidioidomycosis, possibly due to hormonal and immune changes. Women of fertile age who develop the disease tend to have more disseminated lesions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This fact may be attributed in part to the hormonal and immunity changes that occur during pregnancy, which has been associated with the onset or reactivation of paracoccidioidomycosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Paradoxically, women of fertile age who progress to paracoccidioidomycosis-disease tend to have more disseminated fungal lesions and clinical signs and symptoms corresponding to the acute/subacute form when compared to men."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The disease is chronic, which can cause sequelae, disability, and impact on work productivity and quality of life. It is described as a neglected disease that generally disables rather than kills.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PCM still remains a neglected disease due to the following characteristics: it occurs in poor and rural environments; disproportionately affects low-income populations; perpetuates a vicious cycle of the disease, between poverty and inadequate health care; does not receive attention from the developed world; is outside the purview of the Global Fund and its related programs; promotes poverty by causing long-lasting sequelae and devastating impacts on individual work productivity and quality of life; generally disables, rather than kills"
+        }
+      ],
+      "title": "Quality of life and disability"
+    },
+    {
+      "text": "Sequelae from the disease can cause chronic respiratory failure. Adrenal insufficiency (Addison's disease) is another recognised long-term complication. These sequelae may persist even after successful antifungal treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Mortality rates of PCM in normal hosts is usually <5%, but sequelae are frequently documented and include chronic respiratory failure and Addison disease."
+        },
+        {
+          "src": "S9",
+          "quote": "Although PCM-related mortality is low, morbidity is high once the chronic form's sequelae are present in almost 50% of patients despite treatment."
+        }
+      ],
+      "title": "Long-term complications"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is itraconazole or cotrimoxazole the better first-line treatment?",
+      "a": {
+        "text": "A review concluded that itraconazole should be the first choice, based on a comparison of efficacy, effectiveness, and safety.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Itraconazole and the trimethoprim-sulfamethoxazole combination was compared regarding efficacy, effectiveness and safety, demonstrating that azole should be the first choice in the treatment of paracoccidioidomycosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review noted that while itraconazole has been proven more effective, cotrimoxazole is still largely used in Latin America because of its lower cost.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Although itraconazole has been proven to be more effective than cotrimoxazole to treat mild and moderate PCM, in Latin America, the last is still largely used because of its lower cost."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which form of paracoccidioidomycosis does my family member have, and how severe is it?",
+        "What tests are needed to confirm the diagnosis, and how reliable are they?",
+        "Could this be something else, like tuberculosis or another fungal infection?",
+        "What species of Paracoccidioides is causing the infection, and does that affect treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will treatment last, and what will we need to monitor during that time?",
+        "What side effects should we watch for with the prescribed medication?",
+        "What should we do if symptoms get worse while on treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What long-term effects might this disease have on my family member's health?",
+        "How often will we need follow-up appointments, and what will they involve?",
+        "What are the signs of relapse, and what should we do if we see them?",
+        "Are there any lifestyle changes that can help prevent complications?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact source of infection in the environment remains unknown. The fungus is difficult to isolate from nature, and the precise location and micro-niche characteristics of the fungus have not been identified.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Paracoccidioides spp. grows saprophytically in the soil of the American continent but has been seldom isolated from nature, thus preventing the identification of the exact location and of the microniche characteristics of this fungus."
+        },
+        {
+          "src": "S7",
+          "quote": "The lack of outbreaks and prolonged latency period of the disease, together with human migration, have resulted in the exact infection source remaining unknown."
+        }
+      ]
+    },
+    {
+      "text": "The incubation period for the chronic form is uncertain. The disease is considered likely to occur many years after exposure, but the exact timeframe is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The period of incubation in the chronic form of the mycosis is uncertain, but the disease is considered to be likely to occur many years after exposure to Paracoccidioides spp."
+        }
+      ]
+    },
+    {
+      "text": "The impact of the newly identified Paracoccidioides species on clinical presentation and treatment remains unclear. Most knowledge is based on studies with P. brasiliensis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although the impact of the new species on clinical presentation and treatment remains unclear, they can influence diagnosis when serological methods are employed."
+        },
+        {
+          "src": "S7",
+          "quote": "As the recognition of P. lutzii is recent, most of knowledge about the fungus and its interaction with the host has been based on studies with P. brasiliensis."
+        }
+      ]
+    },
+    {
+      "text": "New diagnostic biomarkers have been studied but require further investigation to validate their use and identify the best scenarios for employment. Molecular techniques are not yet validated for routine diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Novel molecular biomarkers have been studied, but warrant further investigation to validate their use and identify the best scenarios to employ them."
+        },
+        {
+          "src": "S9",
+          "quote": "these techniques are not yet validated for use in the routine diagnosis of PCM."
+        }
+      ]
+    },
+    {
+      "text": "There are not many strong clinical trials for treatment. Current guidelines are mainly based on non-comparative studies, expert opinions, and a few studies comparing itraconazole and cotrimoxazole.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, there is a lack of robust trials, and current guidelines are primarily based on non-comparative studies, expert opinions, and a couple of studies that compared itraconazole and cotrimoxazole."
+        }
+      ]
+    }
+  ]
+}

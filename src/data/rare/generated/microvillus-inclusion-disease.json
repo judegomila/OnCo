@@ -1,0 +1,449 @@
+{
+  "orpha": "2290",
+  "slug": "microvillus-inclusion-disease",
+  "name": "Microvillus inclusion disease",
+  "synonyms": [
+    "Congenital microvillous atrophy",
+    "Congenital microvillus atrophy",
+    "MVID",
+    "Microvillous inclusion disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2290",
+      "url": "https://www.orpha.net/en/disease/detail/2290",
+      "kind": "orphanet"
+    },
+    "S5": {
+      "label": "Vogel 2016: Towards understanding microvillus inclusion disease",
+      "url": "https://doi.org/10.1186/s40348-016-0031-0",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Jayawardena 2019: Recent advances in understanding and managing malabsorption: focus on microvillus inclusion disease",
+      "url": "https://doi.org/10.12688/f1000research.20762.1",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bowman 2022: Altered MYO5B Function Underlies Microvillus Inclusion Disease: Opportunities for Intervention at a Cellular Level",
+      "url": "https://doi.org/10.1016/j.jcmgh.2022.04.015",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sun 2024: Uncovering the Relationship Between Genes and Phenotypes Beyond the Gut in Microvillus Inclusion Disease",
+      "url": "https://doi.org/10.1016/j.jcmgh.2024.01.015",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "NCT06721871: Ascending Doses of Crofelemer Powder for Oral Solution in Pediatric Microvillus Inclusion Disease (MVID)",
+      "url": "https://clinicaltrials.gov/study/NCT06721871",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Microvillus inclusion disease is a rare condition present from birth that affects the digestive system. People with it have severe diarrhea that is hard to control. They cannot absorb nutrients from food. This makes it difficult for them to grow and thrive. The condition is caused by changes in genes.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Microvillus inclusion disease (MVID) is a rare condition that is present from birth and affects the digestive system. People with MVID experience severe diarrhea that is difficult to control, cannot absorb dietary nutrients, and struggle to grow and thrive."
+      },
+      {
+        "src": "S9",
+        "quote": "MVID can be caused by variants in the MYO5B, STX3, STXBP2, or UNC45A gene. These genes produce proteins that have been functionally linked to each other in intestinal epithelial cells."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Microvillus inclusion disease is a severe congenital diarrhoeal disorder. It is characterised by intractable watery diarrhoea that leads to rapid dehydration, weight loss and metabolic acidosis. The diarrhoea is secretory, meaning it continues even when the child is not eating.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MVID patients typically present intractable watery diarrhoea, leading to a severe loss of body weight, and metabolic acidosis due to bicarbonate loss."
+        },
+        {
+          "src": "S5",
+          "quote": "The diarrhoea has a secretory component, which persists even when giving nil per mouth and does not clinically resolve upon elimination of dietary components."
+        },
+        {
+          "src": "S6",
+          "quote": "The typical clinical presentation of the disease is severe chronic diarrhea that rapidly leads to dehydration and metabolic acidosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. Most cases are caused by changes in the MYO5B gene, which makes a protein that moves other proteins to the surface of gut cells. Changes in the STX3 gene can also cause the condition. Changes in STXBP2 or UNC45A can also cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "The major mutation observed in MVID patients is in the MYO5B gene, the key molecular motor gene regulating trafficking of important proteins into the brush border of the intestinal epithelial cells."
+        },
+        {
+          "src": "S5",
+          "quote": "Mutations in MYO5B have been found to cause MVID. In two patients with MVID, whole-exome sequencing of DNA revealed homozygous truncating mutations in STX3."
+        },
+        {
+          "src": "S9",
+          "quote": "MVID can be caused by variants in the MYO5B, STX3, STXBP2, or UNC45A gene."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made by looking at a small piece of the small intestine under a microscope. The cells show a loss of the tiny finger-like projections called microvilli, and sometimes show small pockets inside the cells that contain these projections. A genetic test can then confirm the diagnosis by finding the changes in the MYO5B or STX3 genes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Analysis of small intestinal biopsies by EM remains the best tool for histological diagnosis of MVID."
+        },
+        {
+          "src": "S5",
+          "quote": "EM reveals shortening or absence of brush border microvilli, so-called microvillus inclusions (vacuoles bearing centripetal microvilli in about 10 % of small gut villus enterocytes), and a subapical accumulation of different kinds of vesicular/tubular structures, referred to as ‘PAS positive secretory granules’—the three ultrastructural/diagnostic hallmarks of MVID (compare Fig. )."
+        },
+        {
+          "src": "S5",
+          "quote": "Targeted mutational analysis of the MYO5B and STX3 loci, high-throughput sequencing of genes causing congenital diarrhoeas (‘gene panel’ sequencing) and whole-exome sequencing should be performed."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the gut problem itself. The main treatment is giving all the child's fluids and nutrients through a drip into a vein, known as total parenteral nutrition. This is needed for life. In some cases, a transplant of the small bowel or liver is considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No causative cure is available, but small bowel transplantation (intestinal Tx) is able to cure the severe diarrhoea."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment aims at supplementing the fluid and nutrient loss. Thus, life-long total parenteral nutrition (TPN) is generally required."
+        },
+        {
+          "src": "S6",
+          "quote": "Prognosis mainly relies on life-long total parenteral nutrition (TPN) and eventual small bowel and/or liver transplantation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. It is more common in some groups of people, such as the Navajo people in the United States. The disease can also affect the liver, causing a build-up of bile, and in some cases the kidneys.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000. Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S7",
+          "quote": "Erikson et al sequenced an MVID patient from the Navajo Nation, where there was a cluster of MVID cases within the population, with an incidence of 1 case per 12,000 births."
+        },
+        {
+          "src": "S6",
+          "quote": "pathologies identified include renal Fanconi syndrome, cholestasis, hematuria, and pneumonia"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000. cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "At birth or in early infancy"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main gene involved",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The major mutation observed in MVID patients is in the MYO5B gene, the key molecular motor gene regulating trafficking of important proteins into the brush border of the intestinal epithelial cells."
+        }
+      ],
+      "value": "MYO5B"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene, usually MYO5B, means a protein that moves other proteins to the surface of gut cells does not work properly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mutations in MYO5B have been found to cause MVID."
+        },
+        {
+          "src": "S6",
+          "quote": "The major mutation observed in MVID patients is in the MYO5B gene, the key molecular motor gene regulating trafficking of important proteins into the brush border of the intestinal epithelial cells ."
+        }
+      ]
+    },
+    {
+      "text": "The gut cannot absorb nutrients well. Instead, it continues to secrete fluid into the bowel.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diarrhoea has a secretory component, which persists even when giving nil per mouth and does not clinically resolve upon elimination of dietary components."
+        },
+        {
+          "src": "S6",
+          "quote": "The diarrhea present in MVID is considered to be non-osmotic in nature (i.e. fecal ion gap <100 mOsm) and is persistent even when the patient is unfed ."
+        }
+      ]
+    },
+    {
+      "text": "This leads to severe, watery diarrhoea that does not stop even when the child is not eating. The child loses a lot of fluid and salt, which can cause dehydration and an upset in the body's acid balance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diarrhoea has a secretory component, which persists even when giving nil per mouth and does not clinically resolve upon elimination of dietary components."
+        },
+        {
+          "src": "S6",
+          "quote": "The typical clinical presentation of the disease is severe chronic diarrhea that rapidly leads to dehydration and metabolic acidosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The diarrhoea starts in the first few days of life in early-onset cases. In some cases, it may not become obvious until the child is 2 to 3 months old.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early-onset MVID that starts within the first days after birth can be discriminated from late-onset MVID cases. The latter one becomes clinically apparent only at the age of 2 to 3 months."
+        }
+      ],
+      "age": "Newborn to 3 months",
+      "title": "Onset of symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is in the small intestine. The cells that line the gut lose their ability to absorb nutrients, leading to severe diarrhoea and a failure to grow.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "People with MVID experience severe diarrhea that is difficult to control, cannot absorb dietary nutrients, and struggle to grow and thrive."
+        },
+        {
+          "src": "S5",
+          "quote": "Analysis of small intestinal biopsies by EM remains the best tool for histological diagnosis of MVID."
+        }
+      ],
+      "part": "Small intestine",
+      "name": "Gut"
+    },
+    {
+      "text": "The liver can also be affected. Some children develop a build-up of bile, called cholestasis. This was once thought to be caused by the drip feeding, but it is now known that the gene change itself can affect the liver.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although cholestasis in MVID patients was previously thought to be solely due to TPN-related toxicity, evidence has emerged supporting cholestasis in the absence of TPN due to apical trafficking defects in MVID hepatocytes."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "In some cases, the kidneys can be affected, causing a problem called renal Fanconi syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "pathologies identified include renal Fanconi syndrome, cholestasis, hematuria, and pneumonia"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually suspected when a newborn has severe diarrhoea. A doctor will take a small sample of the small intestine, called a biopsy, and look at it under a microscope.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical presentation of MVID is that of severe diarrhoea, most often starting within the first week of life."
+        },
+        {
+          "src": "S5",
+          "quote": "Analysis of small intestinal biopsies by EM remains the best tool for histological diagnosis of MVID."
+        }
+      ]
+    },
+    {
+      "text": "The biopsy will show that the finger-like projections on the gut cells are missing or damaged. A special type of microscope, called an electron microscope, can sometimes show small pockets inside the cells that contain these projections. These pockets are not always present. A genetic test should also be performed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EM reveals shortening or absence of brush border microvilli, so-called microvillus inclusions (vacuoles bearing centripetal microvilli in about 10 % of small gut villus enterocytes), and a subapical accumulation of different kinds of vesicular/tubular structures, referred to as ‘PAS positive secretory granules’—the three ultrastructural/diagnostic hallmarks of MVID (compare Fig. )."
+        },
+        {
+          "src": "S5",
+          "quote": "Targeted mutational analysis of the MYO5B and STX3 loci, high-throughput sequencing of genes causing congenital diarrhoeas (‘gene panel’ sequencing) and whole-exome sequencing should be performed."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test looks for changes in the MYO5B or STX3 genes. This test should be performed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Targeted mutational analysis of the MYO5B and STX3 loci, high-throughput sequencing of genes causing congenital diarrhoeas (‘gene panel’ sequencing) and whole-exome sequencing should be performed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Tufting enteropathy is another condition that causes severe diarrhoea from birth. It can be told apart from microvillus inclusion disease by looking at the biopsy. In tufting enteropathy, the gut cells have small tufts on their surface, whereas in microvillus inclusion disease, they have pockets inside the cell.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Tufting enteropathy is a disorder with similar onset and blunted villi; however, the presence of surface apical tufts as opposed to apical inclusion bodies in enterocytes distinguishes tufting enteropathy from MVID."
+        }
+      ],
+      "name": "Tufting enteropathy"
+    },
+    {
+      "text": "Chloride and sodium diarrhoea are other conditions that cause diarrhoea from birth. They can be ruled out by doing tests on the stool to check the levels of these salts, or by a genetic test.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other congenital disorders such as chloride and sodium diarrhea can be easily excluded from biochemical assays or genetic testing"
+        }
+      ],
+      "name": "Chloride and sodium diarrhoea"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Total parenteral nutrition is a way of giving all the child's fluids and nutrients. It is used because the gut cannot absorb food. It can have side effects, such as infections or problems with the liver.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment aims at supplementing the fluid and nutrient loss. Thus, life-long total parenteral nutrition (TPN) is generally required."
+        },
+        {
+          "src": "S6",
+          "quote": "The use of life-long TPN poses many complications including sepsis and worsening cholestatic liver disease that may require intestinal transplantation."
+        }
+      ],
+      "name": "Total parenteral nutrition (TPN)",
+      "use": "To provide fluids and nutrients when the gut cannot absorb them",
+      "watch": "Infections and liver problems",
+      "standing": "In use"
+    },
+    {
+      "text": "A transplant of the small bowel, sometimes with the liver, can stop the diarrhoea. The child will need to take medicines to stop their body rejecting the new organ.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No causative cure is available, but small bowel transplantation (intestinal Tx) is able to cure the severe diarrhoea."
+        },
+        {
+          "src": "S7",
+          "quote": "definitive treatment for MVID patients presently requires a small bowel transplant alone or in conjunction with a liver transplant."
+        },
+        {
+          "src": "S5",
+          "quote": "Both TPN and intestinal Tx come with side effects, such as cholestasis or infections caused by the immunosuppressive regime."
+        }
+      ],
+      "name": "Small bowel and/or liver transplantation",
+      "use": "To cure the severe diarrhoea",
+      "watch": "Side effects such as cholestasis or infections caused by the immunosuppressive regime",
+      "standing": "In use"
+    },
+    {
+      "text": "Crofelemer is a medicine that is being tested in a clinical trial to see if it can help reduce the diarrhoea in children with this condition. It is given as a liquid by mouth. The trial is still ongoing, so it is not yet a standard treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A study that will evaluate the safety, tolerability and preliminary efficacy of multiple ascending doses of crofelemer, compared to placebo, using a randomized cross-over design within each dose level, when administered to participants with MVID receiving parenteral support"
+        }
+      ],
+      "name": "Crofelemer",
+      "use": "To see if it can reduce diarrhoea",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What did the biopsy and genetic test show, and how sure are we of the diagnosis?",
+        "Which gene has the change, and what does that mean for my child?",
+        "What other tests do we need to do to check for problems with the liver or kidneys?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the risks of the drip feeding, and how will you watch for them?",
+        "Is a transplant an option for my child, and when would you consider it?",
+        "Are there any clinical trials my child could join?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "What kind of support is available for us as a family?",
+        "Who can we talk to if we have worries or questions in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Researchers are learning more about how the gene changes cause problems outside the gut.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Recent studies involving clinical data and experiments with cells and animals revealed connections between specific phenotypes occurring outside of the digestive system and the type of gene variants that cause MVID."
+        }
+      ]
+    }
+  ]
+}

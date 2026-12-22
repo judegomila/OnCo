@@ -1,0 +1,449 @@
+{
+  "orpha": "93606",
+  "slug": "nephrogenic-syndrome-of-inappropriate-antidiuresis",
+  "name": "Nephrogenic syndrome of inappropriate antidiuresis",
+  "synonyms": [
+    "NSIAD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93606",
+      "url": "https://www.orpha.net/en/disease/detail/93606",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Marcialis 2009: Nephrogenic syndrome of inappropriate antidiuresis: a novel cause of euvolemic hypotonic hyponatremia in newborns. Diagnosis and practical management",
+      "url": "https://doi.org/10.1080/14767050903196037",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bardanzellu 2019: Focus on neonatal and infantile onset of nephrogenic syndrome of inappropriate antidiuresis: 12 years later",
+      "url": "https://doi.org/10.1007/s00467-018-3922-6",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tong 2021: Nephrogenic syndrome of inappropriate antidiuresis - An ethnically, genetically and phenotypically diverse disorder: First report in a Chinese adult and review of published cases",
+      "url": "https://doi.org/10.1016/j.cca.2021.05.006",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chen 2021: [Diagnosis and follow-up of 2 cases of pediatric nephrogenic syndrome of inappropriate antidiuresis resulting from activating mutation in AVPR2 and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn112140-20200623-00660",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Nawal 2019: [Nephrogenic syndrome of inappropriate antidiuresis]",
+      "url": "https://doi.org/10.11604/pamj.2019.32.210.6006",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Nephrogenic syndrome of inappropriate antidiuresis is a rare genetic condition where the kidneys retain too much water, causing low blood sodium. It is X-linked and can start in childhood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Nephrogenic syndrome of inappropriate antidiuresis (NSIAD), first described in 2005, is a rare genetic X-linked disease, presenting with hyponatremia, hyposmolarity, euvolemia, inappropriately concentrated urine, increased natriuresis, and undetectable or very low arginine-vasopressine (AVP) circulating levels."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nephrogenic syndrome of inappropriate antidiuresis is a rare inherited disorder characterised by low blood sodium. Most reported cases have a change that makes the vasopressin V2 receptor work too strongly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nephrogenic syndrome of inappropriate antidiuresis (NSIAD) is a rare inherited disorder characterised by hyponatraemia. To date, most reported cases are Caucasians with gain-of-function variants in AVPR2, an X-linked gene which encodes the vasopressin V2 receptor (V2R)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is X-linked recessive. The most common genetic change is a mutation at position 137 of the receptor, often changing the amino acid arginine to cysteine or leucine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "The majority had a hotspot change at the nucleotide position of 409 in AVPR2. Nine cases had an amino acid change as R137C and five cases as R137L."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical signs of low sodium, concentrated urine, and low levels of the hormone arginine vasopressin. Genetic testing can confirm the diagnosis and can help guide family screening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "presenting with hyponatremia, hyposmolarity, euvolemia, inappropriately concentrated urine, increased natriuresis, and undetectable or very low arginine-vasopressine (AVP) circulating levels."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic testing could confirm the diagnosis, motivate adherence to treatment, offer the possibility of genotype-guided therapy, and allow cascade screening to prevent hyponatraemia."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing blood sodium levels. This often involves restricting fluid intake and taking oral urea. Early recognition is critical to prevent severe complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "NSIAD must be early recognized and treated to prevent severe hyponatremia, which can show a dangerous impact on neonatal outcome."
+        },
+        {
+          "src": "S5",
+          "quote": "Fluid restriction and oral urea intake were main treatment options"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: AVPR2."
+        }
+      ],
+      "value": "AVPR2"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe low sodium can cause confusion, seizures, or coma. This is a medical emergency that needs immediate hospital care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "l'hyponatrémie sévère (natrémie < 125 mmol par litre), surtout lorsqu'elle est d'installation rapide (dans les 48 heures), entraine confusion, hallucinations, convulsions, coma, et un arrêt respiratoire conduisant à la mort."
+        }
+      ],
+      "sign": "Confusion, seizures, or loss of consciousness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the AVPR2 gene causes the kidney's water receptor to have a gain of function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The different molecular patterns affecting the AVP receptor 2 (V2R) and determining its gain of function are reported in detail"
+        }
+      ]
+    },
+    {
+      "text": "The kidneys do not let enough water leave as urine, which increases the amount of water in the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "L'hyponatrémie résulte d'une augmentation de l'eau corporelle causée par une combinaison d'apport hydrique excessive et d'une altération de l'excrétion de l'eau libre."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with low blood sodium, low blood osmolality, normal blood volume, and inappropriately concentrated urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "presenting with hyponatremia, hyposmolarity, euvolemia, inappropriately concentrated urine, increased natriuresis, and undetectable or very low arginine-vasopressine (AVP) circulating levels."
+        }
+      ]
+    },
+    {
+      "text": "Low sodium can affect the brain, causing symptoms like confusion, hallucinations, or seizures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "entraine confusion, hallucinations, convulsions, coma, et un arrêt respiratoire conduisant à la mort."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may show signs of low sodium early in life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aim of this review is to present a practical approach and management of hypotonic hyponatremia in newborns, with particular emphasis on nephrogenic syndrome of inappropriate antidiuresis, recently described by us for the first time in the literature in a newborn."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Early onset"
+    },
+    {
+      "text": "Many children are diagnosed in childhood, and most presented with seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A total of 30 NSIAD probands were reported and 16 of those (53%) had childhood onset, most presented with seizures."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "Some people are diagnosed in adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report the first Chinese adult diagnosed with NSIAD."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys are the main organ affected. They produce inappropriately concentrated urine, and blood volume is normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "presenting with hyponatremia, hyposmolarity, euvolemia, inappropriately concentrated urine, increased natriuresis, and undetectable or very low arginine-vasopressine (AVP) circulating levels."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney function"
+    },
+    {
+      "text": "The brain can be affected, which may cause confusion, hallucinations, seizures, or coma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "entraine confusion, hallucinations, convulsions, coma, et un arrêt respiratoire conduisant à la mort."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain function"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for low blood sodium, concentrated urine, and low levels of the hormone arginine vasopressin. Genetic testing can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "presenting with hyponatremia, hyposmolarity, euvolemia, inappropriately concentrated urine, increased natriuresis, and undetectable or very low arginine-vasopressine (AVP) circulating levels."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic testing could confirm the diagnosis, motivate adherence to treatment, offer the possibility of genotype-guided therapy, and allow cascade screening to prevent hyponatraemia."
+        }
+      ]
+    },
+    {
+      "text": "It is important to consider this condition in young people with unexplained low sodium.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis should especially be considered in young patients with otherwise unexplained hyponatraemia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for the syndrome of inappropriate antidiuresis, but in this condition the hormone arginine vasopressin is low or undetectable.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "le tableau est évocateur d'un SIADH mais avec un dosage plasmatique d'AVP/ADH bas ou effondré."
+        }
+      ],
+      "name": "Syndrome of inappropriate antidiuresis"
+    },
+    {
+      "text": "It can also be confused with cerebral salt wasting, which involves low blood volume.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Le CSWS, ou syndrome de perte de sel, est une hyponatrémie par fuite rénale de sodium (balance sodée négative) et une hypovolémie en rapport avec une sécrétion excessive de facteur atrial natriurétique (FAN)."
+        }
+      ],
+      "name": "Cerebral salt wasting"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Limiting how much fluid a person drinks is a main treatment option.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fluid restriction and oral urea intake were main treatment options"
+        }
+      ],
+      "name": "Fluid restriction",
+      "use": "To manage low blood sodium",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Taking salt by mouth may not be enough on its own to keep sodium in the normal range.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "intravenous and oral sodium supplementations showed no significant increase of serum sodium level."
+        }
+      ],
+      "name": "Salt supplementation",
+      "use": "To increase blood sodium",
+      "watch": "It may not be enough on its own to keep sodium in the normal range.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral urea is a main treatment option for this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fluid restriction and oral urea intake were main treatment options"
+        }
+      ],
+      "name": "Oral urea",
+      "use": "To manage low blood sodium",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Furosemide has been used in some children with this condition to keep sodium levels normal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Oral furosemide increased the serum sodium level and maintained it within normal range."
+        }
+      ],
+      "name": "Furosemide",
+      "use": "To keep sodium levels normal",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an X-linked recessive way. This means it is carried on the X chromosome. Males are more often affected because they have only one X chromosome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Mothers can carry the gene change and pass it to their children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "each inherited the variant from their mother."
+        }
+      ],
+      "q": "Can parents carry it?"
+    },
+    {
+      "text": "Genetic testing can be used to check other family members, which can help prevent low sodium in those who might be at risk.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "allow cascade screening to prevent hyponatraemia."
+        }
+      ],
+      "q": "Can other family members be checked?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, sodium levels dropped after a respiratory infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "after he experienced respiratory infection, the plasma sodium level decreased."
+        }
+      ],
+      "title": "Managing illness"
+    },
+    {
+      "text": "Regular check-ups are important to monitor blood sodium levels and make sure the treatment is working.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The serum sodium and potassium levels were in the normal range during the 1-year follow-up period with oral furosemide."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How will this affect my child's daily life?",
+        "Who else in the family should be tested?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How much fluid should my child drink each day?",
+        "What are the side effects of the medicines we are using?",
+        "How often do we need to check blood sodium levels?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What should we do if my child gets an infection?",
+        "Are there any new treatments being researched?",
+        "How can we support my child at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the gene change makes the receptor stay active is not fully understood and needs more research.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Le mécanisme par lequel ces mutations faux-sens activent constitutivement la V2R nécessite d'autres études plus approfondies."
+        }
+      ]
+    }
+  ]
+}

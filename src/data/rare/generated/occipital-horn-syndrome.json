@@ -1,0 +1,458 @@
+{
+  "orpha": "198",
+  "slug": "occipital-horn-syndrome",
+  "name": "Occipital horn syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:198",
+      "url": "https://www.orpha.net/en/disease/detail/198",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Beyens 2019: Defining the Clinical, Molecular and Ultrastructural Characteristics in Occipital Horn Syndrome: Two New Cases and Review of the Literature",
+      "url": "https://doi.org/10.3390/genes10070528",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Writzl 2025: Novel <i>ATP7A</i> Splice-Site Variant Causing Distal Motor Neuropathy and Occipital Horn Syndrome: Two Siblings and Literature Review",
+      "url": "https://doi.org/10.3390/genes16091077",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ogawa 2012: Effects of disulfiram treatment in patients with Menkes disease and occipital horn syndrome",
+      "url": "https://doi.org/10.1016/j.jtemb.2012.04.017",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Occipital horn syndrome is a rare, inherited connective tissue condition caused by changes in the ATP7A gene. It weakens the body's tissues, leading to loose skin, bone growths, and bladder problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: X-linked recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Occipital horn syndrome (OHS) is a rare connective tissue disorder caused by pathogenic variants in ATP7A, encoding a copper transporter."
+      },
+      {
+        "src": "S2",
+        "quote": "The main clinical features, including cutis laxa, bony exostoses, and bladder diverticula are attributed to a decreased activity of lysyl oxidase (LOX), a cupro-enzyme involved in collagen crosslinking."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Occipital horn syndrome (OHS) is a rare X-linked recessive disorder affecting connective tissue. It is caused by pathogenic variants in the ATP7A gene, which encodes a copper transporter. Because the transporter does not work fully, the body cannot use copper properly for enzymes that strengthen collagen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Occipital horn syndrome (OHS) is a rare connective tissue disorder caused by pathogenic variants in ATP7A, encoding a copper transporter."
+        },
+        {
+          "src": "S2",
+          "quote": "Connective tissue abnormalities in OHS have been attributed to a decreased activity of lysyl oxidase (LOX), a cupro-enzyme that normally deaminates lysine and hydrolysine residues in the first step of collagen crosslinking."
+        }
+      ]
+    },
+    {
+      "text": "The condition is considered the milder end of the spectrum of ATP7A-related disorders, which also includes Menkes disease. Most people with OHS have some residual protein activity, which prevents the severe neurological decline seen in Menkes disease, though mild intellectual disability or developmental delay can still occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Being allelic with Menkes disease (MD, OMIM#30011), OHS is considered the milder end of the phenotypic spectrum due to pathogenic variants in ATP7A that encodes a copper transporter."
+        },
+        {
+          "src": "S2",
+          "quote": "ATP7A levels as low as 2–5% have been shown to be sufficient to result in the milder OHS phenotype."
+        },
+        {
+          "src": "S2",
+          "quote": "Intellectual disability was present in an equal number of patients (17/33, 52%) of whom seven had mild, four had moderate and three had severe intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "Vascular and autonomic nervous system involvement is frequent. Many patients experience dysautonomia, which can cause temperature instability, orthostatic hypotension (low blood pressure when standing), and chronic diarrhea. Arterial tortuosity (twisting of the blood vessels) and aneurysms have also been documented.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms of dysautonomia, including chronic diarrhea, temperature instability, and orthostatic hypotension are present in almost 90% of patients and can be disabling."
+        },
+        {
+          "src": "S2",
+          "quote": "Intracranial tortuosity was present in two-thirds of patients (7/11, 64%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Aneurysm formation was found in five patients, mainly affecting the same arteries."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because early symptoms can be subtle or attributed to other conditions. While the occipital horns are a hallmark, they may not be obvious in early childhood. Blood tests for copper may be normal or only mildly reduced in some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OHS is often diagnosed upon the identification of connective tissue anomalies, including cutis laxa, joint hypermobility with hypotonia, mild intellectual impairment and bladder diverticula. Later on, the pathognomonic occipital horns become more evident."
+        },
+        {
+          "src": "S2",
+          "quote": "Low levels of serum copper and ceruloplasmin were found in two-thirds of cases, 20/28 (71%) and 20/27 (74%), respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients with an overlapping OHS/dHMN phenotype, diagnosis was typically delayed for decades, suggesting this presentation remains underdiagnosed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is extremely rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Bony growths at the back of the head, known as occipital horns, are present in nearly all reported cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Occipital horns were reported in nearly all cases (25/26, 96%)."
+        }
+      ],
+      "value": "96%"
+    },
+    {
+      "text": "The condition is inherited in an X-linked recessive pattern, meaning it primarily affects males.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients were male, except for patient F17:II-2."
+        }
+      ],
+      "value": "X-linked recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Apnea (stopping of breathing) can occur after surgery, requiring prolonged vigilance in a hospital setting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prolonged vigilance for apnea is necessary following surgery."
+        }
+      ],
+      "sign": "Breathing difficulties after an operation"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the ATP7A gene means the body's copper transporter does not work as well as it should.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Occipital horn syndrome (OHS) is a rare connective tissue disorder caused by pathogenic variants in ATP7A, encoding a copper transporter."
+        }
+      ]
+    },
+    {
+      "text": "This leads to decreased activity of lysyl oxidase, an enzyme that needs copper to cross-link collagen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Connective tissue abnormalities in OHS have been attributed to a decreased activity of lysyl oxidase (LOX), a cupro-enzyme that normally deaminates lysine and hydrolysine residues in the first step of collagen crosslinking."
+        }
+      ]
+    },
+    {
+      "text": "Without proper cross-linking, collagen and elastin become less stable and less elastic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These aldehyde residues are than condensed to form cross-links, essential for collagen fibril stabilization and the integrity and elasticity of mature elastin."
+        }
+      ]
+    },
+    {
+      "text": "The weakened tissues lead to the characteristic symptoms: loose skin, bone growths, and bladder problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main clinical features, including cutis laxa, bony exostoses, and bladder diverticula are attributed to a decreased activity of lysyl oxidase (LOX), a cupro-enzyme involved in collagen crosslinking."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "As the child grows, skeletal features like the occipital horns become more evident. Bladder problems, such as diverticula, can emerge in early childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OHS is often diagnosed upon the identification of connective tissue anomalies, including cutis laxa, joint hypermobility with hypotonia, mild intellectual impairment and bladder diverticula. Later on, the pathognomonic occipital horns become more evident."
+        },
+        {
+          "src": "S2",
+          "quote": "At three years of age, he presented with micturition problems evolving to urinary retention, which led to the discovery of giant bladder diverticula."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Skeletal and bladder changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is often loose, a condition known as cutis laxa. Wound healing is usually normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutis laxa was present in the majority of patients (25/26, 94%), as well as inguinal hernias (15/25, 63%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Wound healing was reported to be normal after trauma or surgery."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The skeleton is frequently affected by 'occipital horns' (bony growths at the back of the head) and joint hypermobility. Dislocations, particularly of the radial heads, are common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Occipital horns were reported in nearly all cases (25/26, 96%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Dislocations, mainly of the radial heads and joint hypermobility were present in about two-thirds of individuals, 12/20 (60%) and 16/26 (62%), respectively."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "Blood vessels may be tortuous (twisted). The autonomic nervous system is often affected, leading to symptoms like temperature instability and low blood pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intracranial tortuosity was present in two-thirds of patients (7/11, 64%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Symptoms of dysautonomia, including chronic diarrhea, temperature instability, and orthostatic hypotension are present in almost 90% of patients and can be disabling."
+        }
+      ],
+      "part": "Blood vessels and nervous system",
+      "name": "Blood vessels and nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often made by identifying a combination of connective tissue anomalies, such as loose skin and joint hypermobility, along with bladder diverticula.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OHS is often diagnosed upon the identification of connective tissue anomalies, including cutis laxa, joint hypermobility with hypotonia, mild intellectual impairment and bladder diverticula."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "OHS can be mistaken for other forms of cutis laxa, such as those related to FBLN5 or LTBP4 genes, but OHS does not typically involve early-onset emphysema.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The initial differential diagnosis includes other forms of cutis laxa, including FBLN5 - and LTBP4 -related cutis laxa (OMIM#219100 and #613177) and the dermatosparaxis type of Ehlers–Danlos syndrome (EDS type VIIC, OMIM#225410), which may present with cutis laxa, hypotonia and bladder diverticula, but with normal mental development."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in OHS there is no early onset emphysema as in FBLN5 - and LTBP4 - related cutis laxa, nor easy bruising or severe skin fragility as in the dermatosparaxis type of EDS."
+        }
+      ],
+      "name": "Other forms of cutis laxa"
+    },
+    {
+      "text": "OHS does not usually show easy bruising or severe skin fragility, which are seen in the dermatosparaxis type of Ehlers-Danlos syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "nor easy bruising or severe skin fragility as in the dermatosparaxis type of EDS."
+        }
+      ],
+      "name": "Dermatosparaxis type of Ehlers-Danlos syndrome"
+    },
+    {
+      "text": "The bony growths (exostoses) in OHS can be mistaken for hereditary multiple exostoses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Later on the exostoses can be mistaken for hereditary multiple exostoses due to defects in EXT1 or EXT2 (OMIM#133700 and #133701)."
+        }
+      ],
+      "name": "Hereditary multiple exostoses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Disulfiram has been trialed in patients to see if it could improve copper levels or symptoms, but no major clinical or biochemical improvements were observed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the major improvement was not observed clinically or biochemically by disulfiram treatment so far, the trial will be continued to see the possible effects in these disorders with copper transport defect."
+        }
+      ],
+      "name": "Disulfiram",
+      "use": "To improve copper levels or symptoms",
+      "watch": "No major improvement observed",
+      "standing": "In trials"
+    },
+    {
+      "text": "For bladder emptying issues, self-catheterization, vesicostomy, or continent diversion are often required to ensure proper emptying of the bladder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Self-catheterization, vesicostomy, or continent diversion are often required for proper emptying of the bladder."
+        }
+      ],
+      "name": "Bladder management procedures",
+      "use": "To ensure proper bladder emptying",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked recessive pattern, which means it usually affects males.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients were male, except for patient F17:II-2."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    },
+    {
+      "text": "The condition is inherited in an X-linked recessive pattern, which means it usually affects males.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients were male, except for patient F17:II-2."
+        }
+      ],
+      "q": "What are the chances for my children if I am a carrier?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Daily activities may be limited by skeletal problems. Some people may need to use occupational activity centers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These skeletal problems may limit daily activities and often require multiple surgical interventions."
+        },
+        {
+          "src": "S3",
+          "quote": "He was living with his mother and working daily in a regional occupational activity center."
+        }
+      ],
+      "title": "Daily life and work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the neurological impact of OHS mild or significant?",
+      "a": {
+        "text": "Some sources describe the neurological phenotype as mild, limited to slight muscle weakness and dysautonomia.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Previous reports describe a mild neurological phenotype limited to slight generalized muscle weakness and symptoms of dysautonomia"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other detailed case studies show that developmental delay and intellectual disability are present in two-thirds of subjects, and seizures have been documented.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "more detailed case studies reveal some conspicuous observations including developmental delay and intellectual disability in two-thirds of subjects and documented seizures in five individuals."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change was found in my child's ATP7A gene?",
+        "How will we monitor the health of my child's blood vessels and heart?",
+        "What kind of support can we expect for my child's learning and development?"
+      ]
+    },
+    {
+      "when": "Managing bladder issues",
+      "qs": [
+        "What are the best options for helping my child empty their bladder safely?",
+        "How often should we have urological check-ups and what do they involve?",
+        "What signs should we look for that might mean a bladder infection is starting?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How can we manage the joint pain and skeletal changes as my child grows?",
+        "What should we do if my child has a temperature that is hard to control?",
+        "Who should we contact if my child has a sudden change in their breathing or heart rate?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history and full clinical phenotype of OHS remain incompletely studied due to the rarity of the condition and the limited number of cases reported in the literature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the rarity of OHS and the limited number of cases scattered in literature, the natural history and clinical phenotype remain incompletely studied."
+        }
+      ]
+    },
+    {
+      "text": "There are no data on a possible risk for chondrosarcomas (a type of bone cancer) in the exostoses seen in OHS, although these have been described in other conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, there are no data on a possible risk for chondrosarcomas in exostoses although these have been described in hereditary multiple exostoses."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "orpha": "47159",
+  "slug": "proximal-renal-tubular-acidosis",
+  "name": "Proximal renal tubular acidosis",
+  "synonyms": [
+    "Renal tubular acidosis type 2",
+    "pRTA"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:47159",
+      "url": "https://www.orpha.net/en/disease/detail/47159",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kashoor 2019: Proximal renal tubular acidosis with and without Fanconi syndrome",
+      "url": "https://doi.org/10.23876/j.krcp.19.056",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Finer 2018: Clinical Approach to Proximal Renal Tubular Acidosis in Children",
+      "url": "https://doi.org/10.1053/j.ackd.2018.05.006",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Firmin 2007: Proximal renal tubular acidosis in pregnancy. A case report and literature review",
+      "url": "https://doi.org/10.1159/000094942",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Narcisse 2017: A Rare Case of Transient Proximal Renal Tubular Acidosis in Pregnancy",
+      "url": "https://doi.org/10.1155/2017/1342135",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Proximal renal tubular acidosis is a kidney condition where the tubules fail to reclaim bicarbonate, causing the body to become too acidic. It can appear on its own or as part of a wider problem called Fanconi syndrome, where the kidneys also lose sugar, phosphate and other substances.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Proximal renal tubular acidosis (RTA) is caused by a defect in bicarbonate (HCO 3 - ) reabsorption in the kidney proximal convoluted tubule. It usually manifests as normal anion-gap metabolic acidosis due to HCO 3 - wastage."
+      },
+      {
+        "src": "S2",
+        "quote": "Proximal RTA can occur as an isolated syndrome or with other impairments in proximal tubular functions under the spectrum of Fanconi syndrome."
+      },
+      {
+        "src": "S2",
+        "quote": "Fanconi syndrome, which is characterized by a defect in proximal tubular reabsorption of glucose, amino acids, uric acid, phosphate, and HCO 3 - , can occur due to inherited or acquired causes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Proximal renal tubular acidosis is a disorder of the kidney's proximal tubule. Normally, this area reclaims about 80% of the bicarbonate filtered from the blood. In this condition, that reclamation is defective, so bicarbonate is lost in the urine and the blood becomes acidic. Because the rest of the kidney can still make the urine acidic when the blood bicarbonate falls low enough, the urine can become acidic in this condition, unlike in distal renal tubular acidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority (~80%) of the filtered HCO 3 − is reabsorbed in the proximal tubule and the remaining 20% that escapes reabsorption is reclaimed distally by the thick ascending limb (TAL) of the loop of Henle, distal tubules, and collecting tubules."
+        },
+        {
+          "src": "S2",
+          "quote": "Unlike in patients with classic distal RTA, patients with proximal RTA are able to lower their urine pH when plasma bicarbonate falls to a certain level."
+        },
+        {
+          "src": "S2",
+          "quote": "Proximal renal tubular acidosis (RTA) is caused by a defect in bicarbonate (HCO 3 - ) reabsorption in the kidney proximal convoluted tubule. It usually manifests as normal anion-gap metabolic acidosis due to HCO 3 - wastage."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be inherited or acquired. Inherited forms include autosomal dominant and autosomal recessive types, with the recessive form linked to mutations in the NBCe1 transporter and associated with severe growth retardation, eye problems and intellectual disability. Acquired forms are often caused by drugs, particularly carbonic anhydrase inhibitors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Isolated proximal RTA can be hereditary or acquired as discussed below."
+        },
+        {
+          "src": "S2",
+          "quote": "Isolated proximal RTA can be autosomal dominant, autosomal recessive, and sporadic."
+        },
+        {
+          "src": "S2",
+          "quote": "The autosomal recessive type is associated with severe growth retardation, ocular abnormalities such as glaucoma, cataracts and band keratopathy, and mental retardation. This autosomal recessive type has been associated with mutations in the basolateral NBCe1."
+        },
+        {
+          "src": "S2",
+          "quote": "CA inhibitors, such as acetazolamide are often used to manage conditions such as glaucoma (by reducing intraocular pressure), mountain sickness, or increased intracranial pressure and are a well-recognized cause of isolated proximal RTA."
+        }
+      ]
+    },
+    {
+      "text": "When the proximal tubule is more widely damaged, the condition appears as part of Fanconi syndrome. In this form, the kidney loses not only bicarbonate but also glucose, phosphate, uric acid, amino acids and low-molecular-weight proteins. The most common inherited cause of Fanconi syndrome in children is cystinosis, a lysosomal storage disease. Many acquired causes are drug-induced, mainly in the oncology field.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fanconi syndrome, which is characterized by a defect in proximal tubular reabsorption of glucose, amino acids, uric acid, phosphate, and HCO 3 - , can occur due to inherited or acquired causes."
+        },
+        {
+          "src": "S2",
+          "quote": "The syndrome is caused by a generalized dysfunction of the reabsorptive capacity of the kidney proximal tubule, causing a loss of solutes, including phosphate, uric acid, glucose, amino acids, low-molecular-weight proteins, and bicarbonate."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common cause of inherited Fanconi syndrome in the pediatric age group is cystinosis, a disease with therapeutic implications."
+        },
+        {
+          "src": "S2",
+          "quote": "Many of the acquired causes of Fanconi syndrome with or without proximal RTA are drug-induced, with the list of causative agents increasing as newer drugs are introduced for clinical use, mainly in the oncology field."
+        }
+      ]
+    },
+    {
+      "text": "To diagnose this condition, doctors need to show that the kidneys are losing bicarbonate in the urine. A key sign is a high urine pH while the blood bicarbonate level is normal or only slightly low. Traditionally, a test called fractional bicarbonate excretion of 15% or more, measured when blood bicarbonate is normal, is used to confirm the diagnosis. Urine tests are essential. The diagnosis is often confirmed when the tubular problems improve after a suspected drug is stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A diagnosis of proximal RTA requires establishing the presence of urinary HCO 3 − wastage. This is demonstrated with a high urine pH in the presence of normal or slightly reduced plasma HCO 3 − ."
+        },
+        {
+          "src": "S2",
+          "quote": "Traditionally, a fractional HCO 3 − excretion of ≥ 15% when the plasma HCO 3 − is normal is said to be needed to establish the diagnosis of proximal RTA."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis is often confirmed by the improvement of tubulopathy following the discontinuation of the offending agent(s)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to correct the acidosis and replace what is lost. All patients need bicarbonate supplementation. Thiazide diuretics can reduce the amount of bicarbonate needed by enhancing its reabsorption. Potassium levels must be monitored and replaced as needed. In Fanconi syndrome, phosphate and vitamin D levels should be checked and supplemented. If a drug is the cause, stopping it or finding an alternative is the priority.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients with proximal RTA should receive HCO 3 − supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "Thiazide diuretics enhance HCO 3 − reabsorption in the PCT and the loop of Henle by reducing extracellular volume and are used to minimize the required amount of HCO 3 − ."
+        },
+        {
+          "src": "S2",
+          "quote": "Potassium levels should be monitored and supplemented when necessary, given that both HCO 3 − supplementation and thiazide diuresis lead to hypokalemia by enhancing K + excretion in the collecting duct."
+        },
+        {
+          "src": "S2",
+          "quote": "Hypophosphatemia in Fanconi syndrome and proximal RTA can be exacerbated by vitamin D deficiency, and both phosphate and vitamin D levels should be checked and supplements administered."
+        },
+        {
+          "src": "S2",
+          "quote": "Any time a medication is suspected to be the cause of Fanconi syndrome in a patient, it should be stopped if possible and efforts should be made to find an alternative."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bicarbonate-wasting renal tubular acidosis",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bicarbonate-wasting renal tubular acidosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Hyperchloremic metabolic acidosis",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperchloremic metabolic acidosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Failure to thrive",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    },
+    {
+      "text": "Hypokalemia",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypokalemia: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A defect in the proximal tubule means it cannot reclaim bicarbonate from the filtered blood as it should.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Proximal renal tubular acidosis (RTA) is caused by a defect in bicarbonate (HCO 3 - ) reabsorption in the kidney proximal convoluted tubule."
+        }
+      ]
+    },
+    {
+      "text": "Bicarbonate that the kidney does not take back is lost in the urine. This shows that the problem in the early part of the kidney's filtering tube is serious enough to overload the later parts that can still take it back.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bicarbonate wastage seen in type II RTA indicates that the proximal tubular defect is severe enough to overwhelm the capacity for HCO 3 - reabsorption beyond the proximal tubule."
+        }
+      ]
+    },
+    {
+      "text": "The loss of bicarbonate leads to a normal anion-gap metabolic acidosis, meaning the blood becomes too acidic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It usually manifests as normal anion-gap metabolic acidosis due to HCO 3 - wastage."
+        }
+      ]
+    },
+    {
+      "text": "In children, the acidosis can interfere with growth, leading to growth delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Alkali therapy is of particular importance in children to prevent growth retardation due to acidosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Sporadic isolated proximal renal tubular acidosis is a one-off, short-lived condition. It has been seen in babies. It can go away after a few years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sporadic isolated proximal RTA is a non-familial transient disorder that has been reported during infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast, sporadic isolated proximal RTA is transient and alkali therapy can be discontinued after several years."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In children, the condition may be isolated but is often associated with Fanconi syndrome, which can herald an underlying systemic disorder. The most common inherited cause of Fanconi syndrome in the pediatric age group is cystinosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In children, pRTA may be isolated but is often associated with a general proximal tubular dysfunction known as Fanconi syndrome which frequently heralds an underlying systemic disorder from which it arises."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common cause of inherited Fanconi syndrome in the pediatric age group is cystinosis, a disease with therapeutic implications."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The proximal tubule is the main site of the defect. This leads to bicarbonate wasting. It can also cause nephrolithiasis (kidney stones) and nephrocalcinosis (calcium deposits in the kidney).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Proximal renal tubular acidosis (RTA) is caused by a defect in bicarbonate (HCO 3 - ) reabsorption in the kidney proximal convoluted tubule."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephrolithiasis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidney"
+    },
+    {
+      "text": "Phosphate loss can lead to rickets in children and osteomalacia in adults. Reduced bone mineral density and enamel hypomineralization are also possible features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of phosphate, however, can lead to rickets in children and osteomalacia in adults."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enamel hypomineralization: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bone",
+      "name": "Bone"
+    },
+    {
+      "text": "In the autosomal recessive form, eye abnormalities such as glaucoma, cataracts and band keratopathy can occur. Coloboma is a very rare finding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The autosomal recessive type is associated with severe growth retardation, ocular abnormalities such as glaucoma, cataracts and band keratopathy, and mental retardation."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Band keratopathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coloboma: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    },
+    {
+      "text": "Intellectual disability is an occasional finding, particularly in the autosomal recessive form. Mental retardation is also mentioned in this context.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The autosomal recessive type is associated with severe growth retardation, ocular abnormalities such as glaucoma, cataracts and band keratopathy, and mental retardation."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis requires establishing the presence of urinary bicarbonate wasting. This is shown by a high urine pH when the blood bicarbonate is normal or only slightly reduced. A fractional bicarbonate excretion of 15% or more when blood bicarbonate is normal is traditionally used to confirm the diagnosis, though lower values can be consistent in the right clinical context.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A diagnosis of proximal RTA requires establishing the presence of urinary HCO 3 − wastage. This is demonstrated with a high urine pH in the presence of normal or slightly reduced plasma HCO 3 − ."
+        },
+        {
+          "src": "S2",
+          "quote": "Traditionally, a fractional HCO 3 − excretion of ≥ 15% when the plasma HCO 3 − is normal is said to be needed to establish the diagnosis of proximal RTA."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in the proper context, a fractional excretion of only 5% is consistent with proximal RTA because the distal and collecting tubules can reclaim some of the HCO 3 − “rejected” by the proximal tubule."
+        }
+      ]
+    },
+    {
+      "text": "Urine studies are necessary for the diagnosis of Fanconi syndrome. These show increased fractional excretion of phosphate and uric acid, euglycemic glycosuria (sugar in the urine with normal blood sugar), and increased excretion of amino acids and low-molecular-weight proteins. Urinary retinol-binding protein 4 appears to be the most sensitive biomarker for proximal tubulopathy but is not readily available in most places.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Urine studies, which are underutilized in clinical practice, are necessary for the diagnosis of Fanconi syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "There is usually increased fractional excretion of phosphate and uric acid as well as euglycemic glycosuria."
+        },
+        {
+          "src": "S2",
+          "quote": "Increased urinary excretion of amino acid and low-molecular-weight proteins are sensitive markers of proximal tubulopathy and often used to confirm the diagnosis of Fanconi syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Urinary retinol-binding protein 4 in urine appears to be the most sensitive biomarker for proximal tubulopathy but it is not readily available as a diagnostic tool in most places."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is often confirmed when the tubular problems improve after stopping a suspected drug. There is often a time link between the cause and the development of the syndrome, though exceptions exist where the syndrome develops months or years after the causative agent is introduced.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis is often confirmed by the improvement of tubulopathy following the discontinuation of the offending agent(s)."
+        },
+        {
+          "src": "S2",
+          "quote": "There is often a temporal relationship between the cause and the development of Fanconi syndrome, although exceptions exist in which the syndrome develops months or years after the introduction of the causative agent (such as tenofovir)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In distal renal tubular acidosis, patients cannot make their urine as acidic as it should be, no matter how severe the acid build-up is. In proximal renal tubular acidosis, patients can make their urine more acidic than 5.5 when the blood bicarbonate level falls below the kidney's reabsorption limit. The urinary anion gap is always higher (positive) in distal renal tubular acidosis. In proximal renal tubular acidosis, it should be lower (negative).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As previously mentioned, patients with proximal RTA can lower urine pH to < 5.5 when the plasma HCO 3 − is lower than the renal threshold for HCO 3 − reabsorption. This is in contrast to patients with classic or type I RTA who cannot lower urine pH maximally regardless of the degree of the acidosis."
+        },
+        {
+          "src": "S2",
+          "quote": "The UAG is consistently increased (positive) in distal RTA. By contrast, in proximal RTA and in the presence of metabolic acidosis, one would expect the UAG to be appropriately decreased (negative)."
+        }
+      ],
+      "name": "Distal renal tubular acidosis (type 1)"
+    },
+    {
+      "text": "Dent disease shares some features of Fanconi syndrome, such as low phosphate levels in the blood, but is not usually considered a cause of Fanconi syndrome. It appears in childhood with varying degrees of proximal tubular dysfunction, including low-molecular-weight protein in the urine, high calcium in the urine, calcium deposits in the kidneys, kidney stones, and renal failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dent disease is not usually considered a cause of Fanconi syndrome but it shares some features of Fanconi syndrome, such as hypophosphatemia."
+        },
+        {
+          "src": "S2",
+          "quote": "Both subtypes of Dent disease manifest in childhood in as varying degrees of proximal tubular dysfunction, including low-molecular-weight proteinuria, hypercalciuria, nephrocalcinosis, nephrolithiasis, hypophosphatemia, and renal failure that eventually progresses to end-stage renal disease."
+        }
+      ],
+      "name": "Dent disease"
+    },
+    {
+      "text": "Lowe syndrome, also called oculocerebrorenal syndrome, is a genetic condition passed down through the X chromosome. It affects the kidneys, eyes, and brain. Kidney problems in Lowe syndrome are more serious than in Dent disease 2. The kidneys lose too much bicarbonate, which leads to a type of acid buildup called proximal renal tubular acidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the OCRL pathway can also lead to Lowe syndrome (also known as oculocerebrorenal syndrome), an X-linked disorder that affects the kidneys, eyes, and the brain."
+        },
+        {
+          "src": "S2",
+          "quote": "In Lowe syndrome, which is more severe than Dent disease 2 in terms of renal manifestations, bicarbonate wastage leads to the development of proximal RTA."
+        }
+      ],
+      "name": "Lowe syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Bicarbonate supplementation is the main treatment for all patients with proximal RTA. Large amounts are usually necessary because of the high level of bicarbonate lost in the urine. An amount of 5 to 15 mEq/kg is usually recommended. Alkali therapy is especially important in children to prevent growth retardation caused by acidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients with proximal RTA should receive HCO 3 − supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "Large amounts of HCO 3 − are usually necessary given the magnitude of HCO 3 − wastage in proximal RTA and sometimes Fanconi syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "An amount of 5 to 15 mEq/kg is usually recommended."
+        },
+        {
+          "src": "S2",
+          "quote": "Alkali therapy is of particular importance in children to prevent growth retardation due to acidosis."
+        }
+      ],
+      "name": "Bicarbonate supplementation",
+      "use": "To correct the metabolic acidosis",
+      "watch": "Large amounts are usually necessary",
+      "standing": "In use"
+    },
+    {
+      "text": "Thiazide diuretics enhance bicarbonate reabsorption in the proximal tubule and the loop of Henle by reducing extracellular volume. They are used to minimize the required amount of bicarbonate supplementation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thiazide diuretics enhance HCO 3 − reabsorption in the PCT and the loop of Henle by reducing extracellular volume and are used to minimize the required amount of HCO 3 − ."
+        },
+        {
+          "src": "S2",
+          "quote": "Potassium levels should be monitored and supplemented when necessary, given that both HCO 3 − supplementation and thiazide diuresis lead to hypokalemia by enhancing K + excretion in the collecting duct."
+        }
+      ],
+      "name": "Thiazide diuretics",
+      "use": "To reduce the amount of bicarbonate needed",
+      "watch": "Can lead to hypokalemia",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium levels should be monitored and supplemented when necessary, as both bicarbonate supplementation and thiazide diuresis lead to hypokalemia by enhancing potassium excretion in the collecting duct.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Potassium levels should be monitored and supplemented when necessary, given that both HCO 3 − supplementation and thiazide diuresis lead to hypokalemia by enhancing K + excretion in the collecting duct."
+        }
+      ],
+      "name": "Potassium supplementation",
+      "use": "To correct hypokalemia",
+      "watch": "Levels should be monitored",
+      "standing": "In use"
+    },
+    {
+      "text": "In Fanconi syndrome, phosphate and vitamin D levels should be checked and supplements administered. Loss of phosphate can lead to rickets in children and osteomalacia in adults. Hypophosphatemia can be exacerbated by vitamin D deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypophosphatemia in Fanconi syndrome and proximal RTA can be exacerbated by vitamin D deficiency, and both phosphate and vitamin D levels should be checked and supplements administered."
+        },
+        {
+          "src": "S2",
+          "quote": "Loss of phosphate, however, can lead to rickets in children and osteomalacia in adults."
+        }
+      ],
+      "name": "Phosphate and vitamin D supplementation",
+      "use": "To prevent bone disease in Fanconi syndrome",
+      "watch": "Levels should be checked",
+      "standing": "In use"
+    },
+    {
+      "text": "If a drug is thought to be causing Fanconi syndrome, stop it if you can. Try to find a different medicine. If no good replacement exists, lower the dose. However, some cases of Fanconi syndrome are not linked to the dose taken.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Any time a medication is suspected to be the cause of Fanconi syndrome in a patient, it should be stopped if possible and efforts should be made to find an alternative."
+        },
+        {
+          "src": "S2",
+          "quote": "When a suitable replacement is not present, lowering the dose should be performed, although, as mentioned previously, some cases of Fanconi syndrome are not dose-related."
+        }
+      ],
+      "name": "Stopping or changing the causative drug",
+      "use": "To treat drug-induced Fanconi syndrome",
+      "watch": "Some cases are not dose-related",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Isolated proximal renal tubular acidosis can be inherited in different ways or happen by chance. The recessive inherited type is linked to changes in a specific protein called basolateral NBCe1. As far as we know, the dominant inherited type has only been seen in one family from Costa Rica. The chance, or sporadic, type is not passed down in families and is temporary.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Isolated proximal RTA can be autosomal dominant, autosomal recessive, and sporadic."
+        },
+        {
+          "src": "S2",
+          "quote": "This autosomal recessive type has been associated with mutations in the basolateral NBCe1."
+        },
+        {
+          "src": "S2",
+          "quote": "To our knowledge, autosomal dominant proximal RTA has been reported only in a single Costa Rican family."
+        },
+        {
+          "src": "S2",
+          "quote": "Sporadic isolated proximal RTA is a non-familial transient disorder that has been reported during infancy."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The main inherited form of Fanconi syndrome is caused by a change in a protein that moves sodium and phosphate in the kidney's early filtering tube. New causes have been found from changes in the EHHADH and HNF4A genes. Fanconi syndrome can also be a sign of other inherited whole-body diseases, such as cystinosis. Cystinosis is passed down as a recessive trait.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary inherited Fanconi syndrome is caused by a mutation in the sodium-phosphate cotransporter (NaP i -II) in the proximal tubule."
+        },
+        {
+          "src": "S2",
+          "quote": "Recent studies have identified new causes of Fanconi syndrome due to mutations in the EHHADH and the HNF4A genes."
+        },
+        {
+          "src": "S2",
+          "quote": "Fanconi syndrome can also be one of many manifestations of various inherited systemic diseases, such as cystinosis."
+        },
+        {
+          "src": "S2",
+          "quote": "It is transmitted as an autosomal recessive trait and has three forms: infantile (nephropathic), late-onset (juvenile), and adult (benign)."
+        }
+      ],
+      "q": "What are the genetic causes?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Renal tubular acidosis is rare in pregnancy. It can get worse during pregnancy. If not treated, it may harm or kill the mother and baby. In one case, a woman with proximal renal tubular acidosis came to the hospital at 30 weeks pregnant. She felt tired, weak, and had muscle aches. After her electrolyte levels and acid balance were fixed quickly, she gave birth to a healthy girl at full term. In another case, a previously healthy woman at 30 weeks pregnant had proximal renal tubular acidosis. The condition went away on its own shortly after she delivered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Renal tubular acidosis is usually associated with chronic renal conditions and is rarely encountered in pregnancy."
+        },
+        {
+          "src": "S5",
+          "quote": "It is known to worsen during pregnancy and if left untreated may cause maternal and foetal morbidity or death."
+        },
+        {
+          "src": "S5",
+          "quote": "We report a 28-year-old woman, gravida 3 para 2, who presented at 30 weeks gestation with lethargy, weakness and generalized myalgia."
+        },
+        {
+          "src": "S5",
+          "quote": "Following prompt correction of her electrolyte disturbance and metabolic acidosis, she went on to deliver a healthy female infant at term."
+        },
+        {
+          "src": "S6",
+          "quote": "We report a case of a previously healthy 23-year-old female at 30 weeks of gestation who presented with proximal RTA and had spontaneous resolution of the condition shortly after delivery."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In children, alkali therapy is of particular importance to prevent growth retardation due to acidosis. Failure to thrive and growth delay are frequent findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Alkali therapy is of particular importance in children to prevent growth retardation due to acidosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Growth"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of proximal RTA?",
+        "Could a medication my child is taking be causing this?",
+        "What urine studies are necessary to check for Fanconi syndrome?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "How much bicarbonate does my child need, and how will we know if it is working?",
+        "What are the risks of thiazide diuretics, and how will we monitor potassium levels?",
+        "Do we need to check and supplement phosphate and vitamin D levels?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "Is this condition inherited, and what are the chances of it affecting other family members?",
+        "What should we watch for in terms of growth and development?",
+        "Are there any long-term effects on the kidneys or bones that we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The role of aquaporin channels in the entry of CO2 to cells is not fully proven. More studies are needed to define this role.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More studies are needed to define the role of aquaporin channels in the entry of CO 2 to cells."
+        }
+      ]
+    },
+    {
+      "text": "The role of the HNF4A gene in the kidney is not completely understood. Most of the information on this gene comes from studies in hepatocytes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most of the information on this gene come from studies in hepatocytes, but its role in the kidney is not completely understood."
+        }
+      ]
+    },
+    {
+      "text": "Data on urine ammonium and the urinary anion gap in proximal RTA are clearly needed. There are limited data on the urinary anion gap in proximal RTA, and some patients may not have a maximal ammonium excretion during acidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Data on urine ammonium and UAG in proximal RTA are clearly needed."
+        },
+        {
+          "src": "S2",
+          "quote": "However, there are limited data on the UAG in proximal RTA, and some patients with proximal RTA may not have a maximal ammonium excretion during acidosis."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no clear evidence on the management and outcomes in patients with proximal renal tubular acidosis in pregnancy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, there is no clear evidence on management and outcomes in patients with this condition."
+        }
+      ]
+    }
+  ]
+}

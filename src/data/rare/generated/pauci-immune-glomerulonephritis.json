@@ -1,0 +1,459 @@
+{
+  "orpha": "93126",
+  "slug": "pauci-immune-glomerulonephritis",
+  "name": "Pauci-immune glomerulonephritis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93126",
+      "url": "https://www.orpha.net/en/disease/detail/93126",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lionaki 2016: The Prevalence and Management of Pauci-Immune Glomerulonephritis and Vasculitis in Western Countries",
+      "url": "https://doi.org/10.1159/000442062",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Raybould 2016: Bartonella Endocarditis and Pauci-Immune Glomerulonephritis: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1097/ipc.0000000000000384",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Babar 2016: Hydralazine-induced pauci-immune glomerulonephritis: intriguing case series with misleading diagnoses",
+      "url": "https://doi.org/10.3402/jchimp.v6.30632",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Juanet 2024: ANCA-Negative Pauci-Immune Glomerulonephritis: A Review",
+      "url": "https://doi.org/10.1159/000541792",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pauci-immune glomerulonephritis is a form of aggressive glomerulonephritis. It often causes kidney function to drop quickly and can occur as part of a wider blood vessel inflammation.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pauci-immune glomerulonephritis is the most common cause of aggressive glomerulonephritis and occurs as a renal-limited disease or as a component of systemic necrotizing small-vessel vasculitis."
+      },
+      {
+        "src": "S2",
+        "quote": "Pauci-immune glomerulonephritis often manifests with rapidly deteriorating kidney function, which may be accompanied by distinctive clinical features of systemic necrotizing small-vessel vasculitis"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pauci-immune glomerulonephritis is a type of kidney inflammation where the filtering units, called glomeruli, are damaged with little to no immune protein deposits. It is the most common cause of aggressive glomerulonephritis and can occur on its own or as part of a systemic small-vessel vasculitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pauci-immune glomerulonephritis is the most common cause of aggressive glomerulonephritis and occurs as a renal-limited disease or as a component of systemic necrotizing small-vessel vasculitis."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by paucity of staining for immunoglobulins, by immunofluorescence along with fibrinoid necrosis and crescent formation by light microscopy"
+        }
+      ]
+    },
+    {
+      "text": "The condition is strongly linked to anti-neutrophil cytoplasmic antibodies (ANCA), which are present in the vast majority of patients and play a role in causing the disease. However, some cases are ANCA-negative, and it is unclear whether these represent a distinct disease or part of the same spectrum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "while the vast majority of patients have anti-neutrophil cytoplasmic antibodies (ANCA) in their circulation, which also participate in the pathogenesis of the disease."
+        },
+        {
+          "src": "S5",
+          "quote": "Whether ANCA-negative PIGN represents a distinct disease or is part of the AAV spectrum remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is critical and must be made quickly. The main goal of treatment is to start immunosuppressive therapy promptly to stop the inflammation and prevent permanent kidney damage or death. The speed of diagnosis directly impacts the outcome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Speed in diagnosis is crucial for the quick institution of immunosuppressive therapy aimed at removing circulating autoantibodies and quelling the inflammatory process."
+        },
+        {
+          "src": "S2",
+          "quote": "The management of patients with ANCA glomerulonephritis and/or vasculitis includes two major elements: prompt diagnosis and institution of immunosuppressive therapy to avoid irreversible kidney damage or death"
+        }
+      ]
+    },
+    {
+      "text": "The standard treatment for inducing remission is a combination of corticosteroids and cyclophosphamide. After the disease is under control, patients are usually switched to a different medicine, azathioprine, to maintain remission. Rituximab is an alternative that has shown efficacy and safety, particularly for milder cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment options for ANCA-associated vasculitis are shared between the East and West, with corticosteroid combined with cyclophosphamide being the standard regimen for inductive therapy and switching to azathioprine after remission."
+        },
+        {
+          "src": "S2",
+          "quote": "Western studies demonstrated the efficacy and safety of rituximab for induction of remission in cases with relatively mild disease and maintenance therapy"
+        }
+      ]
+    },
+    {
+      "text": "A major risk of treatment is infection, which is the leading cause of death in treated patients, especially within the first year. The condition can be mistaken for other diseases, such as kidney damage from an infection like endocarditis, which is a critical distinction to make before starting immunosuppressive drugs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The major cause of death in treated patients is infection related to immunosuppressive therapy within the first year after diagnosis"
+        },
+        {
+          "src": "S3",
+          "quote": "Differentiating these 2 diseases can be difficult but is crucial because treatment of an active infection with immunosuppressive agents can be life threatening."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kidney inflammation",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glomerulonephritis: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Kidney function decline",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Protein in urine",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Blood in urine",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microscopic hematuria: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Most people with the condition have antibodies called anti-neutrophil cytoplasmic antibodies, or ANCA, in their blood, and these antibodies take part in causing the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "while the vast majority of patients have anti-neutrophil cytoplasmic antibodies (ANCA) in their circulation, which also participate in the pathogenesis of the disease."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies activate white blood cells called neutrophils.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These antibodies bind to MPO and PR3, present on the neutrophil membrane due to prior priming of these cells, either by pro-inflammatory cytokines or complement pathway products, activating them and stimulating their degranulation"
+        }
+      ]
+    },
+    {
+      "text": "The activated neutrophils damage the small blood vessels in the kidneys.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "thus releasing free oxygen radicals and lytic enzymes, and forming neutrophil extracellular traps, with the consequent vascular damage and vasculitis."
+        }
+      ]
+    },
+    {
+      "text": "On a kidney biopsy, the condition shows little or no staining for immune proteins, along with tissue death and crescent formation in the filtering units.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by paucity of staining for immunoglobulins, by immunofluorescence along with fibrinoid necrosis and crescent formation by light microscopy"
+        }
+      ]
+    },
+    {
+      "text": "The condition often shows up as a rapid decline in kidney function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pauci-immune glomerulonephritis often manifests with rapidly deteriorating kidney function"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in childhood, adolescence, adulthood, or in older age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Childhood to Elderly",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Glomerulonephritis is present in all people with the condition, and reduced kidney function is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glomerulonephritis: Obligate (100%). Renal insufficiency: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney damage"
+    },
+    {
+      "text": "The condition can also cause small blood vessel inflammation and abnormalities in the skin and respiratory system.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Small vessel vasculitis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the respiratory system: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs, skin",
+      "name": "Vasculitis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of blood tests for ANCA antibodies and a kidney biopsy to confirm the pauci-immune pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The introduction of ANCA testing in routine clinical practice has increased the ability of disease suspicion and recognition, resulting in earlier establishment of diagnosis by seeking a tissue confirmation of pauci-immune vasculitis."
+        }
+      ]
+    },
+    {
+      "text": "Kidney disease from an infection such as endocarditis can be mistaken for this condition, because the biopsy findings can look similar.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endocarditis-associated glomerulonephritis can show significant variability in histopathologic appearance including the more well-known immune complex–mediated glomerulonephritis but pauci-immune glomerulonephritis may also be seen. Because of this variability, a patient's renal disease can be misdiagnosed as a vasculitis rather than infectious endocarditis–related glomerulonephritis."
+        }
+      ]
+    },
+    {
+      "text": "It can also be confused with drug-induced vasculitis, for example from the blood pressure medicine hydralazine, which has a similar presentation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drug-induced vasculitis is commonly misdiagnosed because of significant overlap of diagnostic features with idiopathic vasculitis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for glomerulonephritis caused by an infection like endocarditis. The key difference is that treating an infection with immunosuppressives is dangerous, so the cause must be identified first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differentiating these 2 diseases can be difficult but is crucial because treatment of an active infection with immunosuppressive agents can be life threatening."
+        }
+      ],
+      "name": "Infection-related glomerulonephritis"
+    },
+    {
+      "text": "It can be mistaken for drug-induced vasculitis, such as from hydralazine. A detailed medication history and the presence of other antibodies can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis mainly relies on constitutional symptoms, including organ-specific symptoms, detailed medication history, the total duration of drug therapy, the presence of various antibodies, and the resolution of symptoms after discontinuation of the offending agent."
+        }
+      ],
+      "name": "Drug-induced vasculitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are a standard part of the initial treatment, given together with cyclophosphamide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "corticosteroid combined with cyclophosphamide being the standard regimen for inductive therapy"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "As part of initial treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is used with corticosteroids as the standard initial treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "corticosteroid combined with cyclophosphamide being the standard regimen for inductive therapy"
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "As part of initial treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is used after remission has been achieved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "switching to azathioprine after remission"
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "After remission",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab has been shown to be effective and safe for inducing remission in milder cases and for maintenance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Western studies demonstrated the efficacy and safety of rituximab for induction of remission in cases with relatively mild disease and maintenance therapy"
+        }
+      ],
+      "name": "Rituximab",
+      "use": "To induce remission and maintain it",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect people of all ages, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "title": "Age"
+    },
+    {
+      "text": "The disease can affect multiple organs, with a wide range of symptoms in different body systems at presentation and during the course of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These are associated with a wide spectrum of vasculitic manifestations in different organ systems at clinical presentation and during the course of the disease."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is ANCA-negative pauci-immune glomerulonephritis a separate disease?",
+      "a": {
+        "text": "Some studies suggest it may be a distinct disease, as one study found no cases of pauci-immune glomerulonephritis in patients with granulomatosis with polyangiitis who had undetectable ANCA.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "based on a recent study by Moura et al., which found no cases of PIGN among 110 patients diagnosed with GPA who had undetectable ANCA levels, one could speculate that the latter might be true."
+          }
+        ]
+      },
+      "b": {
+        "text": "It is not yet clear whether ANCA-negative pauci-immune glomerulonephritis is a separate disease or part of the same spectrum as ANCA-positive disease.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Whether ANCA-negative PIGN represents a distinct disease or is part of the AAV spectrum remains unclear."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific type of ANCA antibody I have, and what does that mean for my prognosis?",
+        "How quickly do I need to start treatment, and what are the risks of delaying it?",
+        "What are the main side effects of the proposed treatment, and how will we monitor for them?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs of infection should I watch for, and when should I contact the team?",
+        "How often will I need blood tests and kidney function checks?",
+        "What should I do if I miss a dose of my medication?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is the plan for reducing my medication over time?",
+        "What are the signs that the disease might be coming back, and how will we check for them?",
+        "How will this condition affect my long-term kidney health, and what can I do to protect my kidneys?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether ANCA-negative pauci-immune glomerulonephritis is a distinct disease or part of the ANCA-associated vasculitis spectrum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Whether ANCA-negative PIGN represents a distinct disease or is part of the AAV spectrum remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of the condition is not fully understood, especially in cases where ANCA antibodies are not present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenesis of seronegative PIGN is not fully understood"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "orpha": "2333",
+  "slug": "kenny-caffey-syndrome",
+  "name": "Kenny-Caffey syndrome",
+  "synonyms": [
+    "Kenny syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2333",
+      "url": "https://www.orpha.net/en/disease/detail/2333",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Janke 1996: Anaesthetic management of the Kenny-Caffey syndrome using the laryngeal mask",
+      "url": "https://doi.org/10.1111/j.1460-9592.1996.tb00436.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cheng 2021: Adult Chinese twins with Kenny-Caffey syndrome type 2: A potential age-dependent phenotype and review of literature",
+      "url": "https://doi.org/10.1002/ajmg.a.61991",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Schigt 2023: Expanding the Phenotypic Spectrum of Kenny-Caffey Syndrome",
+      "url": "https://doi.org/10.1210/clinem/dgad147",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ohmachi 2022: Case report: Late middle-aged features of FAM111A variant, Kenny-Caffey syndrome type 2-suggestive symptoms during a long follow-up",
+      "url": "https://doi.org/10.3389/fendo.2022.1073173",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Djordjevic 2026: First Reported Use of Recombinant Parathyroid Hormone in Kenny-Caffey Syndrome Type 2: A Case Report and Literature Review",
+      "url": "https://doi.org/10.3390/diseases14030091",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Doğan 2025: A Case of <i>FAM111A</i>-Associated Kenny-Caffey Syndrome Type 2 with New Clinical Features: Microtia, Lacunar Skull Appearance, and Arnold-Chiari Malformation",
+      "url": "https://doi.org/10.1159/000550125",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Kenny-Caffey syndrome is an inherited condition that affects growth, bones, and the parathyroid glands. It causes short stature, low calcium, and changes in the long bones. There are two types, caused by different genes, and they can look similar.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Kenny–Caffey syndrome (KCS) is an inherited disorder that is characterized by short stature, hypoparathyroidism, and skeletal defects that include cortical thickening and medullary stenosis of the tubular bones."
+      },
+      {
+        "src": "S4",
+        "quote": "KCS1 and KCS2 are caused by pathogenic variants in TBCE and FAM111A, respectively. Clinically the phenotypes are difficult to distinguish."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kenny-Caffey syndrome (KCS) is an inherited disorder with two main types. KCS type 1 is autosomal recessive and caused by variants in the TBCE gene, while KCS type 2 is autosomal dominant and caused by variants in the FAM111A gene. The two types share many features, making clinical distinction difficult.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 and KCS2 are caused by pathogenic variants in TBCE and FAM111A, respectively. Clinically the phenotypes are difficult to distinguish."
+        },
+        {
+          "src": "S4",
+          "quote": "KCS1 is an autosomal recessive disorder similar to Sanjad–Sakati syndrome (SSS) (also termed hypoparathyroidism–retardation–dysmorphism syndrome) (OMIM #241410), a disorder that is present almost exclusively in Middle Eastern populations."
+        },
+        {
+          "src": "S4",
+          "quote": "Inheritance of KCS2 is autosomal dominant, although many pathogenic variants occur de novo."
+        }
+      ]
+    },
+    {
+      "text": "The core features of both types include short stature, hypoparathyroidism (low parathyroid hormone leading to low calcium), and skeletal abnormalities. A systematic review found substantial overlap between the types, with postnatal growth retardation, low parathyroid hormone, low calcium, and eye and dental problems being very common in both.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kenny–Caffey syndrome (KCS) is an inherited disorder that is characterized by short stature, hypoparathyroidism, and skeletal defects that include cortical thickening and medullary stenosis of the tubular bones."
+        },
+        {
+          "src": "S4",
+          "quote": "Systematic review of all reported KCS cases showed that the phenotypes of KCS1 and KCS2 overlap for postnatal growth retardation (KCS1: 52/52, KCS2: 23/23), low parathyroid hormone levels (121/121, 16/20), electrolyte disturbances (139/139, 24/27), dental abnormalities (47/50, 15/16), ocular abnormalities (57/60, 22/23), and seizures/spasms (103/115, 13/16)."
+        }
+      ]
+    },
+    {
+      "text": "Some features help distinguish the types. Intellectual disability and intrauterine growth restriction are more common in KCS type 1. In KCS type 2, cortical thickening and narrowing of the marrow space in the long bones (medullary stenosis) are more frequent, along with delayed closure of the soft spot on the head (anterior fontanelle). However, these features are not always present, and some KCS type 2 patients have intellectual disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Only intrauterine growth retardation and intellectual disability were observed more frequently in KCS1 than in KCS2 (97% vs 31% [PD 103%] and 93% vs 21% [PD 126%], respectively)."
+        },
+        {
+          "src": "S4",
+          "quote": "In contrast, medullary stenosis of the long bones occurred more frequently in KCS2 than KCS1 (15%, 96% [PD 146%]), as well as male genital abnormalities (21%, 90% [PD 124%]). Delayed closure of the anterior fontanelle and cortical thickening of the long bones were also likely more common in KCS2, but were not routinely checked for in KCS1 (2/5 vs 14/15 and 1/18 vs 16/20)."
+        },
+        {
+          "src": "S4",
+          "quote": "However, recent publications and our own observations challenge these conventional distinctions. For instance, in several KCS2 patients, cortical thickening or medullary stenosis of the long bones was not observed. Moreover, cortical thickening and medullary stenosis of the long bones was reported in a KCS1 patient as well. Likewise, intellectual disability was noted in 2 genetically confirmed KCS2 patients."
+        }
+      ]
+    },
+    {
+      "text": "A case series of 10 KCS type 2 patients identified chronic kidney disease as a new feature, present in 6 out of 10 patients. The authors propose that renal function should be monitored closely in KCS type 2 patients, even those without hypoparathyroidism, as they may have an increased risk of developing chronic kidney disease with age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several patients in our KCS2 cohort presented with intellectual disability (3/10) and chronic kidney disease (6/10), which are not considered common findings in KCS2."
+        },
+        {
+          "src": "S4",
+          "quote": "We propose that renal function be monitored closely in KCS2 patients, even those without hypoparathyroidism, as these patients may have an increased risk of developing CKD with increased age."
+        }
+      ]
+    },
+    {
+      "text": "Early dental, ophthalmological, and orthopedic assessments are recommended. Treatment of hypoparathyroidism typically involves oral calcium and active vitamin D. For patients who do not respond to this conventional therapy, recombinant human parathyroid hormone (rhPTH) has been used, though it is not yet officially approved for children. A case report described the first use of rhPTH in a child with KCS type 2.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, early dental, ophthalmological, and orthopedic assessments are warranted for KCS type 2 patients."
+        },
+        {
+          "src": "S7",
+          "quote": "Conventional therapy for HPT primarily consists of oral calcium and active vitamin D metabolites."
+        },
+        {
+          "src": "S7",
+          "quote": "However, there is still no official approval for the chronic use of rhPTH in children. Thus, the use of rhPTH in children for the treatment of hypoparathyroidism is currently considered “off-label”."
+        },
+        {
+          "src": "S7",
+          "quote": "In this paper, we present a two-month-old infant who received rhPTH for 14 months. A heterozygous de novo p.Ser541Pro variant in the FAM111A gene was identified through whole-genome sequencing, indicating a diagnosis of KCS2."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The two types are caused by different genes. KCS type 1 is linked to the TBCE gene. KCS type 2 is linked to the FAM111A gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 and KCS2 are caused by pathogenic variants in TBCE and FAM111A, respectively."
+        }
+      ],
+      "value": "Two genes"
+    },
+    {
+      "text": "A study of 10 KCS type 2 patients found that 6 also had chronic kidney disease. This was not previously considered a common feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several patients in our KCS2 cohort presented with intellectual disability (3/10) and chronic kidney disease (6/10), which are not considered common findings in KCS2."
+        }
+      ],
+      "value": "Kidney involvement"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Seizures or spasms can be a sign of very low calcium, which is a medical emergency. They need immediate treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, they can lead to medical emergencies such as seizures, severe irregularities in normal heartbeat, laryngospasm, or bronchospasm."
+        },
+        {
+          "src": "S7",
+          "quote": "In cases of tetany and convulsions, calcium salts are administered intravenously."
+        }
+      ],
+      "sign": "Seizures, spasms, or muscle cramps"
+    },
+    {
+      "text": "Severe irregularities in the heartbeat can be caused by low calcium and are a medical emergency.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, they can lead to medical emergencies such as seizures, severe irregularities in normal heartbeat, laryngospasm, or bronchospasm."
+        }
+      ],
+      "sign": "Irregular heartbeat"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the TBCE or FAM111A gene causes the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 and KCS2 are caused by pathogenic variants in TBCE and FAM111A, respectively."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to underdevelopment of the parathyroid glands.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Parathyroid gland dysfunction in KCS type 2 syndrome results from an abnormal development of the parathyroid glands, which is genetically determined."
+        }
+      ]
+    },
+    {
+      "text": "With less parathyroid hormone, the body cannot keep calcium levels in the blood stable, leading to low calcium.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hypoparathyroidism (HPT) is a disorder caused by the insufficient production of parathyroid hormone (PTH). Its main features include decreased serum calcium, increased serum phosphorus, and abnormal bone modeling."
+        }
+      ]
+    },
+    {
+      "text": "Low calcium can cause symptoms like numbness, muscle cramps, and in severe cases, seizures.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Symptoms may include numbness and tingling in the extremities and perioral region, muscle cramps, and fatigue."
+        },
+        {
+          "src": "S7",
+          "quote": "However, they can lead to medical emergencies such as seizures, severe irregularities in normal heartbeat, laryngospasm, or bronchospasm."
+        }
+      ]
+    },
+    {
+      "text": "The gene changes also affect bone development, leading to short stature and changes in the long bones, such as thickening of the outer layer and narrowing of the marrow space.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kenny–Caffey syndrome (KCS) is an inherited disorder that is characterized by short stature, hypoparathyroidism, and skeletal defects that include cortical thickening and medullary stenosis of the tubular bones."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, some children with KCS type 1 may grow more slowly than expected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Only intrauterine growth retardation and intellectual disability were observed more frequently in KCS1 than in KCS2 (97% vs 31% [PD 103%] and 93% vs 21% [PD 126%], respectively)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Growth in the womb"
+    },
+    {
+      "text": "In the first weeks or months of life, low calcium can cause seizures.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At the 16th day of life, he was admitted to the Neonatal Intensive Care Unit (NICU) due to recurrent seizures persisting for more than two days."
+        },
+        {
+          "src": "S4",
+          "quote": "At 8 weeks of age, he presented with seizures in the setting of hypocalcemia, hypomagnesemia, hyperphosphatemia, and inappropriately low PTH."
+        }
+      ],
+      "age": "Newborn to infant",
+      "title": "First signs"
+    },
+    {
+      "text": "In childhood, short stature becomes more obvious. The soft spot on the head (anterior fontanelle) may stay open longer than usual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postnatal growth retardation was defined as short height of ≤−2 SD (or ≤3rd percentile)."
+        },
+        {
+          "src": "S4",
+          "quote": "Delayed closure of the anterior fontanelle was defined as a still patent anterior fontanelle from 2.5 years of age, based on information from MedScape."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growth and development"
+    },
+    {
+      "text": "In adulthood, some people may develop new features. A case report described a woman who was 56 years old and had developed hearing loss and a slipped disc in her lower back.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Herein, we present the case of a 56-year-old female patient with idiopathic hypoparathyroidism and a short stature."
+        },
+        {
+          "src": "S5",
+          "quote": "Interestingly, the patient also had bilateral sensorineural hearing loss and vestibular dysfunction, which have been rarely described in previous reports of pediatric cases."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient also underwent surgery at age 50 years for lumbar spondylolisthesis at L4."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term features"
+    }
+  ],
+  "body": [
+    {
+      "text": "The parathyroid glands may not develop properly, leading to low levels of parathyroid hormone and low calcium in the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Parathyroid gland dysfunction in KCS type 2 syndrome results from an abnormal development of the parathyroid glands, which is genetically determined."
+        },
+        {
+          "src": "S7",
+          "quote": "Hypoparathyroidism (HPT) is a disorder caused by the insufficient production of parathyroid hormone (PTH). Its main features include decreased serum calcium, increased serum phosphorus, and abnormal bone modeling."
+        }
+      ],
+      "part": "Parathyroid glands",
+      "name": "Hormone glands"
+    },
+    {
+      "text": "The long bones can show thickening of the outer layer (cortical thickening) and narrowing of the inner marrow space (medullary stenosis). This is more common in KCS type 2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast, medullary stenosis of the long bones occurred more frequently in KCS2 than KCS1 (15%, 96% [PD 146%]), as well as male genital abnormalities (21%, 90% [PD 124%]). Delayed closure of the anterior fontanelle and cortical thickening of the long bones were also likely more common in KCS2, but were not routinely checked for in KCS1 (2/5 vs 14/15 and 1/18 vs 16/20)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal changes"
+    },
+    {
+      "text": "The eyes can be affected in many ways, including being far-sighted (hypermetropia), small eyes (microphthalmia), and problems with the retina or optic nerve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Eye abnormalities were present in almost all KCS patients (95%, 96% [PD 1%]), with hypermetropia and maculopathy being the most typical for KCS2 (10% vs 65% [PD 147%] and 0% vs 9% [PD 200%], respectively), while corneal opacity, strabismus, and retinal vascular tortuosity were more common in KCS1 (17% vs 0% [PD 200%], 42% vs 0% [PD 200%], and 35% vs 4% [PD 159%], respectively)."
+        },
+        {
+          "src": "S4",
+          "quote": "(Pseudo)papilledema, microphthalmia, and cataracts occurred in both KCS1 and KCS2 (8% vs 13% [PD 48%], 45% vs 17% [PD 90%], and 10% vs 4% [PD 86%], respectively)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye problems"
+    },
+    {
+      "text": "Dental problems are very common and can include delayed tooth eruption, missing teeth, and severe cavities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dental abnormalities were also reported in most patients (94%, 94% [PD 0%]). Delayed dentition and extensive dental caries were reported more in KCS1 patients, although these symptoms also occur relatively frequently in KCS2 (82% vs 19% [PD 125%] and 78% vs 25% [PD 103%], respectively)."
+        },
+        {
+          "src": "S4",
+          "quote": "Tooth agenesis appeared to be more specific for KCS2 (8%, 50% [PD 145%])."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Dental issues"
+    },
+    {
+      "text": "The kidneys can be affected. A study found chronic kidney disease in 6 out of 10 KCS type 2 patients. Calcium deposits in the kidneys (nephrocalcinosis) have also been reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several patients in our KCS2 cohort presented with intellectual disability (3/10) and chronic kidney disease (6/10), which are not considered common findings in KCS2."
+        },
+        {
+          "src": "S4",
+          "quote": "Previously, nephrocalcinosis has been reported as the main renal abnormality in KCS described in 30 KCS1 patients and in 4 KCS2 patients (Table S5)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney involvement"
+    },
+    {
+      "text": "In KCS type 1, the brain can be affected, with intellectual disability being more common. Calcium deposits can also form in the brain, especially in the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Only intrauterine growth retardation and intellectual disability were observed more frequently in KCS1 than in KCS2 (97% vs 31% [PD 103%] and 93% vs 21% [PD 126%], respectively)."
+        },
+        {
+          "src": "S4",
+          "quote": "Overlapping symptoms in KCS1 and KCS2 include postnatal growth retardation, cerebral calcifications, seizures or muscle spasms, eye abnormalities such as pseudopapilledema and cataracts, and dental abnormalities including delayed dentition and early tooth decay."
+        },
+        {
+          "src": "S4",
+          "quote": "nonrenal calcifications (52%, 67% [PD 25%]) that mostly pertained to the brain, especially the basal ganglia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain and development"
+    },
+    {
+      "text": "The soft spot on a baby's head (anterior fontanelle) may stay open for a longer time than usual, particularly in KCS type 2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Delayed closure of the anterior fontanelle and cortical thickening of the long bones were also likely more common in KCS2, but were not routinely checked for in KCS1 (2/5 vs 14/15 and 1/18 vs 16/20)."
+        }
+      ],
+      "part": "Head",
+      "name": "Delayed fontanelle closure"
+    },
+    {
+      "text": "In males with KCS type 2, the reproductive organs can be affected, including a smaller penis and testicles (micropenis and microorchidism). This may affect fertility.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast, medullary stenosis of the long bones occurred more frequently in KCS2 than KCS1 (15%, 96% [PD 146%]), as well as male genital abnormalities (21%, 90% [PD 124%])."
+        },
+        {
+          "src": "S3",
+          "quote": "Micro-orchidism, previously reported in KCS type 2 patients, was also detected in our patients. The possibility of subfertility should be considered in male KCS type 2 patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Micropenis 7 16% 7 70%"
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive features"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Early dental, ophthalmological, and orthopedic assessments are recommended for people with KCS type 2.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, early dental, ophthalmological, and orthopedic assessments are warranted for KCS type 2 patients."
+        }
+      ],
+      "organ": "Teeth, eyes, bones",
+      "test": "Assessments",
+      "who": "People with KCS type 2",
+      "start": "Early",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Renal function should be monitored closely in KCS type 2 patients, as they may have an increased risk of developing chronic kidney disease with age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We propose that renal function be monitored closely in KCS2 patients, even those without hypoparathyroidism, as these patients may have an increased risk of developing CKD with increased age."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal function monitoring",
+      "who": "People with KCS type 2",
+      "start": "Not specified",
+      "repeat": "Closely"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging because the features vary and can be similar to other conditions. There are no single clear signs that are always present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosing KCS can be challenging for several reasons: the heterogeneity of the clinical presentation, the similarity to other syndromes, and the absence of clear KCS hallmarks."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can show low calcium, high phosphorus, and low parathyroid hormone, which points to hypoparathyroidism.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Biochemical investigations demonstrated hypocalcemia, hyperphosphatemia, and low PTH, consistent with hypoparathyroidism."
+        }
+      ]
+    },
+    {
+      "text": "X-rays can show the characteristic bone changes, such as cortical thickening and medullary stenosis of the long bones, though these are not always present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kenny–Caffey syndrome (KCS) is an inherited disorder that is characterized by short stature, hypoparathyroidism, and skeletal defects that include cortical thickening and medullary stenosis of the tubular bones."
+        },
+        {
+          "src": "S4",
+          "quote": "However, recent publications and our own observations challenge these conventional distinctions. For instance, in several KCS2 patients, cortical thickening or medullary stenosis of the long bones was not observed."
+        }
+      ]
+    },
+    {
+      "text": "A firm diagnosis is made with a genetic test. This test looks for changes in the TBCE gene, which causes KCS type 1, or the FAM111A gene, which causes KCS type 2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 and KCS2 are caused by pathogenic variants in TBCE and FAM111A, respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, genetic testing is essential for a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed, especially in adults. A case report described a woman who was 56 years old and had been treated for many years for unexplained short stature and low calcium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Herein, we present the case of a 56-year-old female patient with idiopathic hypoparathyroidism and a short stature."
+        },
+        {
+          "src": "S5",
+          "quote": "In fact, we identified a case that was diagnosed only after 45 years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "KCS type 1 is very similar to Sanjad-Sakati syndrome. Both are caused by the same gene change. They are likely the same disorder, with KCS type 1 being more common outside the Middle East.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 is an autosomal recessive disorder similar to Sanjad–Sakati syndrome (SSS) (also termed hypoparathyroidism–retardation–dysmorphism syndrome) (OMIM #241410), a disorder that is present almost exclusively in Middle Eastern populations."
+        },
+        {
+          "src": "S4",
+          "quote": "Although KCS1 and SSS have been distinguished in the literature based on the skeletal phenotype and propensity to bacterial infections, the 2 disease entities are caused by the same deletion mutation and are thus likely to represent variable manifestations of the same disorder."
+        }
+      ],
+      "name": "Sanjad-Sakati syndrome"
+    },
+    {
+      "text": "22q11.2 deletion syndrome, also called DiGeorge syndrome, is told apart by its own set of facial features and heart problems, which are not typical of KCS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other conditions to consider include 22q11.2 deletion syndrome, which presents with characteristic facial features; HDR syndrome, which is marked by sensorineural hearing loss; and autoimmune polyendocrinopathy syndrome type 1."
+        },
+        {
+          "src": "S5",
+          "quote": "There were no facial abnormalities, such as cleft palate, low-set auricles, or small mouth, which are characteristic of 22q11.2 deletion syndrome; however, the nasal root was flat."
+        },
+        {
+          "src": "S5",
+          "quote": "There was no auricular hypotony or congenital heart disease, which is also a feature of the syndrome."
+        }
+      ],
+      "name": "22q11.2 deletion syndrome"
+    },
+    {
+      "text": "HDR syndrome, which stands for Hypoparathyroidism-Deafness-Renal syndrome, also involves low calcium. It can include hearing loss and kidney problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other conditions to consider include 22q11.2 deletion syndrome, which presents with characteristic facial features; HDR syndrome, which is marked by sensorineural hearing loss; and autoimmune polyendocrinopathy syndrome type 1."
+        },
+        {
+          "src": "S5",
+          "quote": "Furthermore, there were no renal abnormalities, which are common features of hypoparathyroidism-sensorineural deafness-renal disease (HDR) syndrome."
+        }
+      ],
+      "name": "HDR syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral calcium and active vitamin D are the standard first-line treatment for hypoparathyroidism. They help raise and maintain calcium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conventional therapy for HPT primarily consists of oral calcium and active vitamin D metabolites."
+        },
+        {
+          "src": "S7",
+          "quote": "The first-line treatment of hypoparathyroidism generally involves conventional therapy, which involves administering active forms of vitamin D and calcium salts orally."
+        },
+        {
+          "src": "S7",
+          "quote": "Conventional therapy achieves the normalization of serum calcium levels in the majority of children with hypoparathyroidism."
+        }
+      ],
+      "name": "Oral calcium and active vitamin D",
+      "use": "To treat low calcium from hypoparathyroidism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Magnesium supplements may be needed if blood magnesium levels are also low. This is common in KCS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypomagnesemia 23 (30) 77% 10 (13) 77%"
+        },
+        {
+          "src": "S7",
+          "quote": "Oral magnesium oxide was also introduced at a dose of 25 mg twice daily in powder form."
+        }
+      ],
+      "name": "Magnesium supplements",
+      "use": "To treat low magnesium levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A multidisciplinary approach is recommended, involving early assessments by dental, eye, and orthopedic specialists.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, early dental, ophthalmological, and orthopedic assessments are warranted for KCS type 2 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "A multidisciplinary management approach for this rare syndrome is recommended."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "To manage the various features of the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A nine-year-old child with Kenny-Caffey syndrome had strabismus surgery, with the airway managed using a laryngeal mask.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the anaesthetic management of a nine-year-old, 6.8 kg, 75 cm tall female with the Kenny-Caffey syndrome presenting for strabismus surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "A neonatal (size 1) laryngeal mask was successfully used for management of the airway whilst providing surgical access."
+        }
+      ],
+      "name": "Strabismus surgery",
+      "use": "Misaligned eyes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "KCS type 1 is inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of the changed gene, one from each parent, to have the condition. The parents are usually carriers and do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KCS1 is an autosomal recessive disorder similar to Sanjad–Sakati syndrome (SSS) (also termed hypoparathyroidism–retardation–dysmorphism syndrome) (OMIM #241410), a disorder that is present almost exclusively in Middle Eastern populations."
+        }
+      ],
+      "q": "How is KCS type 1 inherited?"
+    },
+    {
+      "text": "KCS type 2 is inherited in an autosomal dominant pattern. This means a child only needs one copy of the changed gene to have the condition. It can be inherited from a parent who has the condition, or it can arise as a new change in the child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inheritance of KCS2 is autosomal dominant, although many pathogenic variants occur de novo."
+        }
+      ],
+      "q": "How is KCS type 2 inherited?"
+    },
+    {
+      "text": "Genetic counseling is recommended for families. It can help explain the inheritance pattern, the chance of it happening again, and the options for genetic testing.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Accurate diagnosis plays a critical role in enhancing clinical awareness, improving patient management, and offering appropriate genetic counseling for affected families."
+        }
+      ],
+      "q": "Should we have genetic counseling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with KCS type 2 are generally reported to have normal intelligence. However, some cases of intellectual disability have been described. This is in contrast to KCS type 1, where intellectual disability is more common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kenny-Caffey syndrome (KCS) type 2 (OMIM 127000) is a rare syndromic cause of hypoparathyroidism which is characterized by proportionate short stature, long bone abnormalities, delayed closure of anterior fontanelle, eye abnormalities, and normal intelligence."
+        },
+        {
+          "src": "S4",
+          "quote": "Only intrauterine growth retardation and intellectual disability were observed more frequently in KCS1 than in KCS2 (97% vs 31% [PD 103%] and 93% vs 21% [PD 126%], respectively)."
+        }
+      ],
+      "title": "Learning and development"
+    },
+    {
+      "text": "Short stature is a core feature of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kenny–Caffey syndrome (KCS) is an inherited disorder that is characterized by short stature, hypoparathyroidism, and skeletal defects that include cortical thickening and medullary stenosis of the tubular bones."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "Males with KCS type 2 may have smaller reproductive organs, which could affect their ability to have children. However, there is at least one report of a man with KCS type 2 who had a child, showing that it is not always the case.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Micro-orchidism, previously reported in KCS type 2 patients, was also detected in our patients. The possibility of subfertility should be considered in male KCS type 2 patients."
+        },
+        {
+          "src": "S4",
+          "quote": "KCS2 males were believed to be infertile or subfertile because there had been no reports of male KCS2 patients with children and due to reports of genital abnormalities, including microorchidism and micropenis. However, here we report the first paternal inheritance of KCS2, demonstrating that not all men with KCS2, if any, are infertile."
+        }
+      ],
+      "title": "Fertility"
+    },
+    {
+      "text": "The condition can affect the eyes and teeth, so early check-ups with an eye specialist and a dentist are important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, early dental, ophthalmological, and orthopedic assessments are warranted for KCS type 2 patients."
+        },
+        {
+          "src": "S5",
+          "quote": "As KCS2 becomes more widely known, a more detailed profile of this disease is expected in the future because its issues are directly related to the patient's quality of life."
+        }
+      ],
+      "title": "Daily life and care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are intellectual disability and kidney disease common in KCS type 2?",
+      "a": {
+        "text": "A review said KCS type 2 usually comes with normal intelligence.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Kenny-Caffey syndrome (KCS) type 2 (OMIM 127000) is a rare syndromic cause of hypoparathyroidism which is characterized by proportionate short stature, long bone abnormalities, delayed closure of anterior fontanelle, eye abnormalities, and normal intelligence."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study found that intellectual disability and chronic kidney disease are features of KCS type 2. In their group of 10 patients, 3 had intellectual disability and 6 had chronic kidney disease.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Several patients in our KCS2 cohort presented with intellectual disability (3/10) and chronic kidney disease (6/10), which are not considered common findings in KCS2."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which type of Kenny-Caffey syndrome does my child have, and what does that mean for their health?",
+        "What genetic test was done, and what did it show?",
+        "Which specialists should we see, and how often should we have check-ups?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the calcium and vitamin D treatment, and how will we know if it is working?",
+        "What are the signs of low calcium that we should watch for at home?",
+        "When would you consider other treatments, like recombinant parathyroid hormone?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How might this condition affect my child's growth, learning, and daily life as they get older?",
+        "What should we ask the eye, dental, and bone specialists at their appointments?",
+        "What are the chances of my other children or future children being affected?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of the FAM111A protein in the body is not completely understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "FAM111A encodes a protein comprising 611 amino acids. However, its functions are not completely understood."
+        }
+      ]
+    },
+    {
+      "text": "Questions about the long-term changes, the exact cause, and the best treatment for KCS remain unanswered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Questions regarding the clinical features, age-related changes, pathogenesis, and treatment of KCS remain unanswered."
+        }
+      ]
+    }
+  ]
+}

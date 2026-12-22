@@ -1,0 +1,405 @@
+{
+  "orpha": "2671",
+  "slug": "neu-laxova-syndrome",
+  "name": "Neu-Laxova syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2671",
+      "url": "https://www.orpha.net/en/disease/detail/2671",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Serrano 2022: Prenatal Diagnosis of Neu-Laxova Syndrome",
+      "url": "https://doi.org/10.3390/diagnostics12071535",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Darouich 2016: [Neu-Laxova syndrome: Three case reports and a review of the literature]",
+      "url": "https://doi.org/10.1016/j.annpat.2016.04.004",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Neu-Laxova syndrome is a rare, inherited condition that affects many body systems before birth. It is very serious and usually leads to death before or shortly after birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Neu-Laxova syndrome is a rare and lethal genetic disease with autosomal recessive inheritance involving abnormalities of multiple systems."
+      },
+      {
+        "src": "S2",
+        "quote": "Affected children usually die in utero or shortly after birth due to respiratory failure and/or infectious and neurological complications."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neu-Laxova syndrome (NLS) is a rare, severe genetic condition that affects multiple body systems. It is inherited in an autosomal recessive pattern. The condition is often linked to consanguinity, where parents are related.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neu-Laxova syndrome is a rare and lethal genetic disease with autosomal recessive inheritance involving abnormalities of multiple systems."
+        },
+        {
+          "src": "S2",
+          "quote": "It has an autosomal recessive inheritance pattern and most of the time it is related to consanguinity."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in genes involved in the serine synthesis pathway, which is vital for the synthesis of brain lipids. Three genes have been identified: PHGDH, PSAT1, and PSPH. Changes in these genes can lead to different forms of the syndrome, such as NLS-1.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2014, a gene mapping study in three consanguineous families affected by NLS identified a mutation in the PHGDH gene. This entity was named Neu Laxova 1 syndrome (NLS-1)."
+        },
+        {
+          "src": "S2",
+          "quote": "During the same year, two additional modifiers in genes encoding phosphoserine aminotransferase 1 (PSAT1) and phosphoserine phosphatase (PSPH) were identified by Acuña-Hidalgo et al."
+        },
+        {
+          "src": "S2",
+          "quote": "These genes are involved in the serine synthesis pathway, vital for the synthesis of brain lipids."
+        }
+      ]
+    },
+    {
+      "text": "The main features of NLS include severe growth restriction in the womb, brain abnormalities, and distinctive facial features. The brain changes are often severe and can include a small head, underdeveloped brain structures, and problems with how the brain forms. These brain issues are considered a key part of the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome is characterized by early and severe growth restriction, and craniofacial anomalies, such as microcephaly, hypertelorism and other malformations, resulting in quite characteristic features."
+        },
+        {
+          "src": "S2",
+          "quote": "Severe CNS malformations have been consistently seen in patients with NLS on ultrasound and/or neuropathological examination and have been considered “mandatory” manifestations of NLS."
+        }
+      ]
+    },
+    {
+      "text": "Skin problems are also common, including thick, scaly skin (ichthyosis) and swelling under the skin. Limb problems, such as joints being stuck in a bent position (arthrogryposis), are frequent. These limb issues are often linked to the baby not moving much in the womb, which can be caused by the brain and skin problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additionally, it might appear as generalized edema, flexion contractures and other malformations of the extremities, abnormalities in the CNS (central nervous system), skin (severe ichthyosis), and genitourinary and cardiac abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "It is part of the so-called hypokinesia sequence, fetal or cerebro-arthro-digital, secondary to severe deterioration of the CNS and ichthyosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made during pregnancy using ultrasound scans. If signs are seen, a genetic test of the amniotic fluid can confirm the diagnosis. Early diagnosis can help families make informed decisions about their care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The ultrasound findings suggested the diagnosis, which was confirmed with a genetic study of the amniotic fluid: the variant of the PSAT1 gene , associated with NLS (Neu-Laxova syndrome) 2 in homozygosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Ideally, an early gestational age diagnosis offers better advice to family members on the approach and management of this syndrome, which is so complex and has such a poor prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The outlook for NLS is poor. Most babies are stillborn or die shortly after birth, often because of breathing problems or infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected children usually die in utero or shortly after birth due to respiratory failure and/or infectious and neurological complications."
+        },
+        {
+          "src": "S2",
+          "quote": "In general, the prognosis is poor."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Before birth"
+    },
+    {
+      "text": "How many cases are known",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since then, just eighty-eight cases have been reported."
+        }
+      ],
+      "value": "88 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the PHGDH, PSAT1, or PSPH genes can cause NLS. These genes are involved in the serine synthesis pathway, which is vital for making brain lipids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2014, a gene mapping study in three consanguineous families affected by NLS identified a mutation in the PHGDH gene. This entity was named Neu Laxova 1 syndrome (NLS-1). During the same year, two additional modifiers in genes encoding phosphoserine aminotransferase 1 (PSAT1) and phosphoserine phosphatase (PSPH) were identified by Acuña-Hidalgo et al. NLS caused by the mutation in the PSAT1 gene was classified as Neu Laxova 2 (NLS-2), with a phenotype very similar to 1. These genes are involved in the serine synthesis pathway, vital for the synthesis of brain lipids."
+        }
+      ]
+    },
+    {
+      "text": "NLS causes babies to grow very slowly and severely from an early age. It also leads to problems with the head and face. These can include a smaller-than-normal head, widely spaced eyes, and other physical differences. Together, these signs give the condition a distinct look.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome is characterized by early and severe growth restriction, and craniofacial anomalies, such as microcephaly, hypertelorism and other malformations, resulting in quite characteristic features."
+        }
+      ]
+    },
+    {
+      "text": "Because the brain and skin are affected, the baby may not move much in the womb, which can cause the joints to become stuck in a bent position.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is part of the so-called hypokinesia sequence, fetal or cerebro-arthro-digital, secondary to severe deterioration of the CNS and ichthyosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts while the baby is in the womb. Signs can be seen on ultrasound scans, such as the baby being much smaller than expected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main manifestation, which is generally the first ultrasound finding in the second-trimester ultrasound, is IUGR."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies with NLS are usually stillborn or die very soon after birth. If they are born alive, they have severe breathing problems and other complications. This is often because their breathing fails, or they get infections or brain problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected children usually die in utero or shortly after birth due to respiratory failure and/or infectious and neurological complications."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is severely affected. This can include underdeveloped brain structures and problems with how the brain forms. These brain issues are a key part of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Severe CNS malformations have been consistently seen in patients with NLS on ultrasound and/or neuropathological examination and have been considered “mandatory” manifestations of NLS."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The skin can be thick and scaly (ichthyosis) and there may be swelling under the skin. These skin problems are common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Skin abnormalities associated with NLS are typical, such as subcutaneous edema and ichthyosis."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The joints can become stuck in a bent position (arthrogryposis). This is one of the most constant signs of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among limb anomalies, arthrogryposis stands out as one of the most constant signs of NLS (80% of cases) and is usually suggested on prenatal ultrasound."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The face has distinctive features. Some of these features, such as a small lower jaw, bulging eyes, a flattened nose, and a flattened forehead, can be seen on ultrasound scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Craniofacial dysmorphism is very characteristic and considered quite specific to NLS."
+        },
+        {
+          "src": "S2",
+          "quote": "About the signs that can be seen sonographically: 68% of the cases presented micrognathia, 56% ocular proptosis, 79% flattened nose, 81% flattened forehead and 49% hypertelorism."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound scans during pregnancy can show signs of NLS. These signs can help doctors suspect the condition. In one case, these scan results led doctors to test the amniotic fluid. This confirmed a change in the PSAT1 gene linked to NLS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The ultrasound findings suggested the diagnosis, which was confirmed with a genetic study of the amniotic fluid: the variant of the PSAT1 gene , associated with NLS (Neu-Laxova syndrome) 2 in homozygosis."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test of the amniotic fluid can confirm the diagnosis by looking for changes in the PSAT1 gene. This test is done if the ultrasound scans show signs of NLS. In one case, this test found a change in the PSAT1 gene linked to NLS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The ultrasound findings suggested the diagnosis, which was confirmed with a genetic study of the amniotic fluid: the variant of the PSAT1 gene , associated with NLS (Neu-Laxova syndrome) 2 in homozygosis."
+        }
+      ]
+    },
+    {
+      "text": "Sometimes, the diagnosis is not made until after the baby is born or after a stillbirth. A post-mortem examination can help confirm the diagnosis in these cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The post-mortem examination revealed characteristic abnormalities in all three cases, that allowed to make a prompt diagnosis of the NLS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look similar to NLS because it is associated with a sequence of fetal hypokinesia or akinesia. Doctors may also consider other conditions that cause a baby to move less in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of the NLS arises prenatally, mainly with the other syndromes associated with a sequence of fetal hypokinesia or akinesia. It should include cerebro-ocular-facial-skeletal (COFS) syndrome, Walker–Warburg syndrome, Pena–Shokeir syndrome type I, cerebro-arthrodigital syndrome, Smith–Lemli–Opitz syndrome and Miller–Dieker syndrome."
+        }
+      ],
+      "name": "Cerebro-ocular-facial-skeletal (COFS) syndrome"
+    },
+    {
+      "text": "This is another condition that can be mistaken for NLS. It is one of several conditions doctors check for when a baby moves less in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of the NLS arises prenatally, mainly with the other syndromes associated with a sequence of fetal hypokinesia or akinesia. It should include cerebro-ocular-facial-skeletal (COFS) syndrome, Walker–Warburg syndrome, Pena–Shokeir syndrome type I, cerebro-arthrodigital syndrome, Smith–Lemli–Opitz syndrome and Miller–Dieker syndrome."
+        }
+      ],
+      "name": "Walker-Warburg syndrome"
+    },
+    {
+      "text": "This condition can also look like NLS because it involves problems with the baby moving in the womb. It is one of several conditions doctors check for when a baby moves less in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of the NLS arises prenatally, mainly with the other syndromes associated with a sequence of fetal hypokinesia or akinesia. It should include cerebro-ocular-facial-skeletal (COFS) syndrome, Walker–Warburg syndrome, Pena–Shokeir syndrome type I, cerebro-arthrodigital syndrome, Smith–Lemli–Opitz syndrome and Miller–Dieker syndrome."
+        }
+      ],
+      "name": "Pena-Shokeir syndrome type I"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "NLS is inherited in an autosomal recessive pattern. This means a child must inherit two copies of a changed gene, one from each parent, to be affected. Parents who are carriers of one copy of the changed gene are usually healthy. This pattern often happens when parents are closely related.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has an autosomal recessive inheritance pattern and most of the time it is related to consanguinity."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counselling is important for families affected by NLS. It also helps families understand the risks of close relatives having children together.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Public awareness in the form of genetic counseling and the risks associated with consanguinity should be emphasized to reduce the incidence of NLS."
+        }
+      ],
+      "q": "What support is available for our family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "What signs on the ultrasound scans might suggest Neu-Laxova syndrome?",
+        "What genetic tests can be done to confirm the diagnosis?",
+        "What are the options for managing the pregnancy if the diagnosis is confirmed?"
+      ]
+    },
+    {
+      "when": "After diagnosis",
+      "qs": [
+        "What does the diagnosis mean for the health of the baby?",
+        "What support is available for us as a family?",
+        "What are the options for future pregnancies?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the chance of having another child with Neu-Laxova syndrome?",
+        "What genetic tests can be done for future pregnancies?",
+        "Is there any research or treatment that might help in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if there are other genes involved in NLS. Research is ongoing to find out more about the condition and to identify any other genetic causes. In a study of 12 families, researchers did not find changes in the three known genes in two families. This suggests other genes may be involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the cohort of 12 families studied, Acuña-Hidalgo et al. did not identify any mutations in the three genes in two families, so other genes are thought to be involved in NLS."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if serine supplementation is safe and effective for treating NLS. More studies are needed to find out if this treatment can help. This includes studies on giving it in the womb and after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Serine supplementation of affected embryos appears to be an attractive treatment option for the treatment of NLS or at least to reduce the severity of the development deficit."
+        },
+        {
+          "src": "S2",
+          "quote": "Although more studies should be carried out that can demonstrate the safety and effectiveness intrauterine and after birth."
+        }
+      ]
+    }
+  ]
+}

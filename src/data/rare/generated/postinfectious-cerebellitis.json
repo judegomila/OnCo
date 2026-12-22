@@ -1,0 +1,457 @@
+{
+  "orpha": "624244",
+  "slug": "postinfectious-cerebellitis",
+  "name": "Postinfectious cerebellitis",
+  "synonyms": [
+    "ACA",
+    "APCA",
+    "Acute cerebellar ataxia",
+    "Acute postinfectious cerebellar ataxia",
+    "PIC",
+    "Para-infectious cerebellitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:624244",
+      "url": "https://www.orpha.net/en/disease/detail/624244",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pedroso 2019: Acute cerebellar ataxia: differential diagnosis and clinical approach",
+      "url": "https://doi.org/10.1590/0004-282x20190020",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Monzani 2023: Early acute cerebellar ataxia after meningococcal B vaccine: a case report of a 7-month-old infant and a review of the literature",
+      "url": "https://doi.org/10.1186/s13052-023-01480-1",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Davies 2016: Barr humbug: acute cerebellar ataxia due to Epstein-Barr virus",
+      "url": "https://doi.org/10.1136/bcr-2016-215303",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Takao 2023: Acute cerebellar ataxia during acute COVID-19: A case series and review of the literature",
+      "url": "https://doi.org/10.1016/j.jiac.2023.04.003",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Adams 2000: Autoantibodies in childhood post-varicella acute cerebellar ataxia",
+      "url": "https://doi.org/10.1017/s0317167100001074",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Hung 2008: Tc-99m HMPAO brain SPECT imaging in children with acute cerebellar ataxia",
+      "url": "https://doi.org/10.1097/rlu.0b013e31818bf1be",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Postinfectious cerebellitis is an inflammation of the cerebellum, the part of the brain that controls balance and coordination. It follows an infection or, rarely, a vaccination, and causes unsteady walking and shaky movements.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Acute cerebellar ataxia (ACA) and acute cerebellitis represent disorders characterized by a para-infectious, post-infectious, or post-vaccination cerebellar inflammation."
+      },
+      {
+        "src": "S4",
+        "quote": "ACA is considered an autoimmune response triggered by an infection or, less frequently, a vaccine, with a subsequent antibody cross-reactivity against cerebellar self-antigens."
+      },
+      {
+        "src": "S4",
+        "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Postinfectious cerebellitis is an acute inflammatory condition of the cerebellum that typically follows an infection or, less commonly, a vaccination. It is thought to be an autoimmune response where antibodies triggered by the infection cross-react with cerebellar self-antigens. The condition is most common in early childhood, particularly between the ages of 2 and 4 years, though it can occur at any age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is considered an autoimmune response triggered by an infection or, less frequently, a vaccine, with a subsequent antibody cross-reactivity against cerebellar self-antigens."
+        },
+        {
+          "src": "S4",
+          "quote": "ACA more frequently occurs in early childhood (2–4 years), and it may be observed in older children and adolescents."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus, and intention tremor. The onset is acute, usually occurring within 72 hours. In a small group of cases associated with COVID-19, mutism may occur as a manifestation of the cerebellar ataxia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute cerebellar ataxia is a syndrome that occurs in less than 72 hours, in previously healthy subjects."
+        },
+        {
+          "src": "S6",
+          "quote": "In this study, two of six patients developed mutism. This symptom improved parallel to the recovery from cerebellar ataxia suggesting that mutism was one of the manifestations of cerebellar ataxia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires excluding other causes of acute ataxia, such as central nervous system infections, strokes, tumors, and intoxications. In some cases, brain perfusion SPECT may show abnormalities even when CT and MRI are normal, and these findings can correlate with clinical severity and recovery time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        },
+        {
+          "src": "S8",
+          "quote": "Among the 10 consecutive children with acute cerebellar ataxia, 7 had abnormal Tc-99m HMPAO brain SPECT findings (4 cerebellar hypoperfusion, 5 unilateral cortical and/or subcortical hypoperfusion, and 1 unilateral cortical hyperperfusion), in contrast to no abnormalities disclosed by CT or MR imagings."
+        },
+        {
+          "src": "S8",
+          "quote": "Furthermore, the extent of brain perfusion SPECT abnormalities correlated significantly with the clinical severity and the recovery time of cerebellar ataxia."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is generally supportive, as the condition is self-limited. In some cases, corticosteroids have been used, such as oral prednisolone, though not all patients receive specific therapy. Recovery intervals vary, ranging from one week to two months. Intravenous immunoglobulin has also been reported as a treatment option in cases associated with varicella.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A course of oral prednisolone 1 mg/kg for 4 weeks, with a subsequent taper was started. He made a full recovery within 3 weeks of presentation."
+        },
+        {
+          "src": "S6",
+          "quote": "One patient was treated with corticosteroids, and the others did not receive any specific therapies. Signs and symptoms of cerebellar ataxia improved completely in all patients, and the interval to recovery ranged from one week to two months."
+        },
+        {
+          "src": "S4",
+          "quote": "Intravenous Immunoglobulin: A Good Choice for Acute Cerebellar Ataxia Associated with Varicella."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence in children",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acute cerebellar ataxia (ACA) represents the most common presentation of childhood ataxia with an estimated incidence of 1:100,000–500,000 children per year."
+        }
+      ],
+      "value": "1:100,000 to 500,000 children per year"
+    },
+    {
+      "text": "Most common preceding infection",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Usually, ACA follows a benign viral infection, and varicella represents the most common one."
+        }
+      ],
+      "value": "Varicella (chickenpox)"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA more frequently occurs in early childhood (2–4 years), and it may be observed in older children and adolescents."
+        }
+      ],
+      "value": "2 to 4 years"
+    },
+    {
+      "text": "Recovery",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our review shows that ACA under 1 year of age is a rare event, and it provides clear reassurance regarding the rarity and self-limited benign evolution of ACA occurring after vaccination"
+        }
+      ],
+      "value": "Usually full recovery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An infection or, rarely, a vaccination triggers the immune system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is considered an autoimmune response triggered by an infection or, less frequently, a vaccine, with a subsequent antibody cross-reactivity against cerebellar self-antigens."
+        }
+      ]
+    },
+    {
+      "text": "The immune system produces antibodies that mistakenly attack the cerebellum, the part of the brain that controls balance and coordination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is considered an autoimmune response triggered by an infection or, less frequently, a vaccine, with a subsequent antibody cross-reactivity against cerebellar self-antigens."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation in the cerebellum disrupts its function, leading to sudden loss of balance and coordination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acute cerebellar ataxia (ACA) and acute cerebellitis represent disorders characterized by a para-infectious, post-infectious, or post-vaccination cerebellar inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms such as unsteady walking, shaky movements, and speech difficulties appear, usually within a few days of the infection or vaccination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute cerebellar ataxia is a syndrome that occurs in less than 72 hours, in previously healthy subjects."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "2 to 4 years: This is the most common age for onset.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA more frequently occurs in early childhood (2–4 years), and it may be observed in older children and adolescents."
+        }
+      ],
+      "age": "2 to 4 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Older children and adolescents: The condition can occur in this age group, though it is less common than in early childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA more frequently occurs in early childhood (2–4 years), and it may be observed in older children and adolescents."
+        }
+      ],
+      "age": "Older children and adolescents",
+      "title": "Older children"
+    },
+    {
+      "text": "The condition can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary site of inflammation. This leads to problems with balance, coordination, and movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acute cerebellar ataxia (ACA) and acute cerebellitis represent disorders characterized by a para-infectious, post-infectious, or post-vaccination cerebellar inflammation."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellum"
+    },
+    {
+      "text": "Nystagmus (involuntary eye movements) is a common feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Speech abnormalities can occur. In some cases, mutism may develop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+        },
+        {
+          "src": "S6",
+          "quote": "In this study, two of six patients developed mutism. This symptom improved parallel to the recovery from cerebellar ataxia suggesting that mutism was one of the manifestations of cerebellar ataxia."
+        }
+      ],
+      "part": "Speech",
+      "name": "Speech"
+    },
+    {
+      "text": "Hypotonia (low muscle tone) is a common feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ACA is usually characterized by hypotonia, gait disorders, speech abnormalities, dysmetria, nystagmus and intention tremor."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "When symptoms first appear, the priority is to rule out physical causes of sudden unsteadiness. These include infections in the brain or spinal cord, strokes, growths, or poisoning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans, like a CT scan or an MRI, can look normal in children with acute cerebellar ataxia. But a different scan, called a brain perfusion SPECT scan, may show problems even when the CT and MRI look normal. In one study of 10 children with acute cerebellar ataxia, 7 had abnormal results on a brain perfusion SPECT scan, while their CT and MRI scans showed no abnormalities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Among the 10 consecutive children with acute cerebellar ataxia, 7 had abnormal Tc-99m HMPAO brain SPECT findings (4 cerebellar hypoperfusion, 5 unilateral cortical and/or subcortical hypoperfusion, and 1 unilateral cortical hyperperfusion), in contrast to no abnormalities disclosed by CT or MR imagings."
+        }
+      ]
+    },
+    {
+      "text": "Autoantibodies may be present in some cases, such as antibodies that react with cerebral and cerebellar tissue. These antibodies may co-localize with the centrosome protein pericentrin.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Three of eight children with acute post-varicella ataxia, one child with post-EBV ataxia, one child with ADEM and one child with uncomplicated varicella, had high titer autoantibodies (>1/160) that reacted with cerebrum and cerebellar tissue."
+        },
+        {
+          "src": "S7",
+          "quote": "The punctate staining seen on cerebrum and cerebellum sections co-localized with rabbit antibodies to the centrosome protein pericentrin."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Central nervous system infections: These must be excluded as they can cause similar symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        }
+      ],
+      "name": "CNS infections"
+    },
+    {
+      "text": "These can cause acute ataxia and must be excluded.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        }
+      ],
+      "name": "Strokes"
+    },
+    {
+      "text": "Brain tumors can cause ataxia and must be excluded.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        }
+      ],
+      "name": "Tumors"
+    },
+    {
+      "text": "Exposure to toxins or drugs can cause cerebellar ataxia. This must be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main concern at onset is to exclude organic causes of acute ataxia, such as CNS infections, strokes, tumors, or intoxications."
+        }
+      ],
+      "name": "Intoxications"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Postinfectious cerebellitis is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a group of children with ataxia linked to COVID-19, all the children recovered completely, and the time to recovery ranged from one week to two months.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Signs and symptoms of cerebellar ataxia improved completely in all patients, and the interval to recovery ranged from one week to two months."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out other causes of ataxia?",
+        "How long will my child need to be in hospital?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the treatment?",
+        "How will we know if the treatment is working?",
+        "When can we expect improvement?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "Will my child need any follow-up appointments?",
+        "Can my child return to school and normal activities?",
+        "Is there any risk of this happening again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to understand the complex way this condition develops and its possible link with vaccinations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Further research is needed to clarify the complex pathogenesis of this disorder and its eventual link with vaccinations."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of cerebellar lesions related to intoxication and poisoning is still unknown in many cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the prevalence of cerebellar lesions related to intoxication and poisoning are still unknown in many cases, clinicians should be aware of the agents that can cause cerebellar deficits."
+        }
+      ]
+    }
+  ]
+}

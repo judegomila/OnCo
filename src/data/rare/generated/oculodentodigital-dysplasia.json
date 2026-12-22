@@ -1,0 +1,395 @@
+{
+  "orpha": "2710",
+  "slug": "oculodentodigital-dysplasia",
+  "name": "Oculodentodigital dysplasia",
+  "synonyms": [
+    "Meyer-Schwickerath syndrome",
+    "Meyer-Schwickerath-Weyers syndrome",
+    "ODDD syndrome",
+    "ODOD syndrome",
+    "Oculo-dento-digital dysplasia",
+    "Oculodentodigital syndrome",
+    "Oculodentodigitalis dysplasia",
+    "Oculodentoosseous dysplasia",
+    "Osseous-oculo-dental dysplasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2710",
+      "url": "https://www.orpha.net/en/disease/detail/2710",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Aminabadi 2010: Dental management of oculodentodigital dysplasia: a case report",
+      "url": "https://doi.org/10.2334/josnusd.52.337",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jensen 2021: Generalised hypomineralisation of enamel in oculodentodigital dysplasia: comprehensive dental management of a case",
+      "url": "https://doi.org/10.1136/bcr-2020-238079",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Choi 2018: Oculodentodigital Dysplasia with a Novel Mutation in GJA1 Diagnosed by Targeted Gene Panel Sequencing: A Case Report and Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30610049/",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Taşdelen 2018: Autosomal Recessive Oculodentodigital Dysplasia: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1159/000489000",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Wang 2019: Novel ocular findings in oculodentodigital dysplasia (ODDD): a case report and literature review",
+      "url": "https://doi.org/10.1080/13816810.2019.1571616",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Oculodentodigital dysplasia is a rare genetic condition that affects the eyes, teeth, fingers, and face. It is inherited in an autosomal dominant manner in the majority of patients, but autosomal recessive cases have also been described.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Oculodentodigital dysplasia is an extremely rare autosomal dominant pleiotropic disorder. The syndrome is characterized by abnormal facial features, central nervous system involvement, syndactyly and clinodactyly of fourth and fifth fingers, dry and lusterless hair, generalized enamel hypoplasia and odontodysplasia."
+      },
+      {
+        "src": "S4",
+        "quote": "Oculodentodigital dysplasia (ODDD) is a rare congenital disorder characterised by developmental abnormalities of the eye, dentition and digits of the hands and feet"
+      },
+      {
+        "src": "S6",
+        "quote": "ODDD is caused by mutations in the GJA1 gene in chromosome 6q22 and inherited in an autosomal dominant manner in the majority of the patients. However, in recent clinical reports, autosomal recessive ODDD cases due to by GJA1 mutations were also described."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oculodentodigital dysplasia (ODDD) is a rare genetic disorder caused by changes in the GJA1 gene. It affects multiple body systems, including the eyes, teeth, fingers, and face. Most cases are passed down in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. However, some families have an autosomal recessive pattern, where a child needs two copies of the changed gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ODDD is caused by mutations in the GJA1 gene in chromosome 6q22 and inherited in an autosomal dominant manner in the majority of the patients. However, in recent clinical reports, autosomal recessive ODDD cases due to by GJA1 mutations were also described."
+        },
+        {
+          "src": "S5",
+          "quote": "Oculodentodigital dysplasia (ODDD; MIM #164200), a rare genetic disorder characterized by abnormal craniofacial, dental, ocular, and digital features, is caused by mutations in the gap junction alpha-1 ( GJA1 ) gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than 1 in 1,000,000 people affected worldwide. It can be present from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Dental problems are a major part of the condition. These include weak tooth enamel, missing teeth, and small teeth. Because the enamel is weak, teeth can break down quickly, especially if oral hygiene is difficult. Early dental care and good hygiene are important to protect the teeth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dental anomalies associated with ODDD include enamel hypoplasia and subsequent caries, microdontia, missing teeth, amelogenesis imperfecta, pulp stones and delayed tooth development."
+        },
+        {
+          "src": "S2",
+          "quote": "Combination of odontodysplasia, poor oral hygiene, and parental neglect can lead to extensive destruction of tooth structure and the treatment options become limited. Early diagnosis with a proper treatment plan and meticulous oral hygiene program helps eliminate the necessity of multiple tooth extractions."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems can include a small cornea, clouding of the cornea, and glaucoma (high pressure in the eye). Some people also have changes in the retina and choroid, the layers at the back of the eye.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ocular disorders included microcornea, cornea opacity and glaucoma. However, few studies described fundus findings."
+        },
+        {
+          "src": "S7",
+          "quote": "Interestingly, the patient had a normal axial length with refractive status of emmetropia, but extremely retinal dysplasia and severe choroid thinning was noted. Flash electroretinogram (ERG) was extinguished in both eyes."
+        }
+      ]
+    },
+    {
+      "text": "Finger and toe problems are common, including webbing between the fingers or toes (syndactyly) and bending of the fingers (clinodactyly). The face often has abnormal features. Some people also have neurological symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome is characterized by abnormal facial features, central nervous system involvement, syndactyly and clinodactyly of fourth and fifth fingers, dry and lusterless hair, generalized enamel hypoplasia and odontodysplasia."
+        },
+        {
+          "src": "S4",
+          "quote": "Oculodentodigital dysplasia (ODDD) is a rare congenital disorder characterised by developmental abnormalities of the eye, dentition and digits of the hands and feet, with neurological symptoms reported in 30% of individuals."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ODDD is caused by mutations in the GJA1 gene in chromosome 6q22"
+        }
+      ],
+      "value": "GJA1 gene change"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "inherited in an autosomal dominant manner in the majority of the patients. However, in recent clinical reports, autosomal recessive ODDD cases due to by GJA1 mutations were also described."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Birth or early infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This affects the development of the eyes, teeth, and fingers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oculodentodigital dysplasia (ODDD) is a rare congenital disorder characterised by developmental abnormalities of the eye, dentition and digits of the hands and feet"
+        }
+      ]
+    },
+    {
+      "text": "The eyes may develop a small cornea or high pressure, the teeth may have weak enamel, and the fingers may be webbed or bent.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ocular disorders included microcornea, cornea opacity and glaucoma."
+        },
+        {
+          "src": "S4",
+          "quote": "Dental anomalies associated with ODDD include enamel hypoplasia and subsequent caries, microdontia, missing teeth, amelogenesis imperfecta, pulp stones and delayed tooth development."
+        },
+        {
+          "src": "S2",
+          "quote": "syndactyly and clinodactyly of fourth and fifth fingers"
+        }
+      ]
+    },
+    {
+      "text": "Some people also have neurological symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with neurological symptoms reported in 30% of individuals."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Birth to early infancy",
+      "title": "First signs"
+    },
+    {
+      "text": "In early childhood, dental problems can become more obvious as the baby teeth come in. In one case, a 3-year-old girl had rapid breakdown of her baby teeth because the enamel was weak.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here, we describe the comprehensive dental management of a 3-year-old girl who presented with rapid deterioration of the primary dentition due to generalised enamel hypomineralisation."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Dental problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes can have a small cornea, clouding, high pressure (glaucoma), and changes in the retina and choroid.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ocular disorders included microcornea, cornea opacity and glaucoma."
+        },
+        {
+          "src": "S7",
+          "quote": "extremely retinal dysplasia and severe choroid thinning was noted."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye problems"
+    },
+    {
+      "text": "The teeth can have weak enamel, be small or missing, and develop decay.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dental anomalies associated with ODDD include enamel hypoplasia and subsequent caries, microdontia, missing teeth, amelogenesis imperfecta, pulp stones and delayed tooth development."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Dental problems"
+    },
+    {
+      "text": "The fingers can be webbed together or bent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "syndactyly and clinodactyly of fourth and fifth fingers, dry and lusterless hair"
+        }
+      ],
+      "part": "Fingers",
+      "name": "Finger problems"
+    },
+    {
+      "text": "The face can have a narrow nose with small nostrils and a flat face.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "dysmorphic facial features (short palpebral fissure, thin nose with hypoplastic alae nasi, and flat face)"
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "Some people have neurological symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with neurological symptoms reported in 30% of individuals."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A genetic test can confirm the diagnosis by looking for a change in the GJA1 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A novel de novo heterozygous missense mutation (c.221A>C, p.H74P) in GJA1 was identified by targeted gene panel sequencing."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Finding the problem early and having a clear plan helps. Good daily cleaning also helps. This can stop the need to pull out many teeth. Doctors can fix the teeth using gentle methods. They can do this while the patient is asleep under general anaesthesia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early diagnosis with a proper treatment plan and meticulous oral hygiene program helps eliminate the necessity of multiple tooth extractions."
+        },
+        {
+          "src": "S4",
+          "quote": "Conservative, comprehensive restorative management was performed under general anaesthesia."
+        }
+      ],
+      "name": "Dental care",
+      "use": "To protect the teeth and prevent breakdown",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye checks are important to look at the back of the eye.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These novel ocular features highlight the importance of fundus morphological and functional evaluation in ODDD."
+        }
+      ],
+      "name": "Eye care",
+      "use": "To monitor eye problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases are passed down in an autosomal dominant pattern. This means one parent has the gene change. However, some cases are autosomal recessive, where both parents carry the gene change.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "inherited in an autosomal dominant manner in the majority of the patients. However, in recent clinical reports, autosomal recessive ODDD cases due to by GJA1 mutations were also described."
+        }
+      ],
+      "q": "How is it passed down in families?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What are the chances of my child having eye or dental problems?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "For dental care",
+      "qs": [
+        "How often should we see the dentist?",
+        "What can we do at home to protect the teeth?",
+        "When might a tooth need to be removed?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the chances of passing this to my children?",
+        "Can my partner be tested?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know much about the tooth problems in this condition. This is because the disease is so rare.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case documents the challenges of conservative management in dental anomalies that are not well documented due to the extreme rarity of the disorder."
+        }
+      ]
+    }
+  ]
+}

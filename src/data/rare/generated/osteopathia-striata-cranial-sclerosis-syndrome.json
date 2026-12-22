@@ -1,0 +1,597 @@
+{
+  "orpha": "2780",
+  "slug": "osteopathia-striata-cranial-sclerosis-syndrome",
+  "name": "Osteopathia striata-cranial sclerosis syndrome",
+  "synonyms": [
+    "Hyperostosis generalisata with striations",
+    "Robinow-Unger syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2780",
+      "url": "https://www.orpha.net/en/disease/detail/2780",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Katsevman 2016: Osteopathia striata with cranial sclerosis (OSCS): review of the literature and case report demonstrating challenges of spinal fusion after trauma",
+      "url": "https://doi.org/10.1007/s00701-016-2794-4",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Abu-El-Haija 2024: Osteopathia striata with cranial sclerosis as a cancer predisposition syndrome: The first report of neuroblastoma and review of all cancers in OSCS",
+      "url": "https://doi.org/10.1002/ajmg.a.63709",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Heikoop 2021: The phenotypic spectrum of AMER1-related osteopathia striata with cranial sclerosis: The first Canadian cohort",
+      "url": "https://doi.org/10.1002/ajmg.a.62452",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Osteopathia striata with cranial sclerosis is a rare genetic condition that affects bone growth, causing extra bone in the skull and stripes in the long bones. It can also involve the heart, brain, and other organs, and symptoms vary widely from person to person.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Osteopathia Striata with Cranial Sclerosis (OSCS) is a rare genetic condition primarily characterized by metaphyseal striations of long bones, bone sclerosis, macrocephaly, and other congenital anomalies."
+      },
+      {
+        "src": "S4",
+        "quote": "OSCS affects many body systems and varies significantly in phenotypic severity between individuals."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Osteopathia striata with cranial sclerosis (OSCS) is a rare X-linked genetic disorder caused by mutations in the AMER1 gene. It is traditionally classified as a skeletal dysplasia, defined by cranial sclerosis and longitudinal striations in the long bone metaphyses, but it is a multisystem condition with significant variability in severity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Osteopathia striata with cranial sclerosis (OSCS; OMIM# 300373) is a rare X-linked disorder caused by mutations of the AMER1 gene. OSCS is traditionally considered a skeletal dysplasia, characterized by cranial sclerosis and longitudinal striations in the long bone metaphyses."
+        },
+        {
+          "src": "S4",
+          "quote": "OSCS affects many body systems and varies significantly in phenotypic severity between individuals."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with a range of skeletal and non-skeletal features. Very frequent findings include abnormal metaphysis morphology, thickened skull bones, facial hyperostosis, high and large iliac wings, increased bone mineral density, osteopetrosis, and rough bone trabeculation. Frequent features include cleft palate, large fontanelles, macrocephaly, delayed cranial suture closure, conductive hearing impairment, wide nasal bridge, delayed tooth eruption, frontal bossing, scoliosis, high narrow palate, flat occiput, and prominent forehead.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal metaphysis morphology: Very frequent (99-80%). Thickened calvaria: Very frequent (99-80%). Facial hyperostosis: Very frequent (99-80%). High iliac wings: Very frequent (99-80%). Large iliac wings: Very frequent (99-80%). Increased bone mineral density: Very frequent (99-80%). Osteopetrosis: Very frequent (99-80%). Rough bone trabeculation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%). Submucous cleft hard palate: Frequent (79-30%). Bifid uvula: Frequent (79-30%). Large fontanelles: Frequent (79-30%). Macrocephaly: Frequent (79-30%). Delayed cranial suture closure: Frequent (79-30%). Conductive hearing impairment: Frequent (79-30%). Wide nasal bridge: Frequent (79-30%). Delayed eruption of teeth: Frequent (79-30%). Frontal bossing: Frequent (79-30%). Scoliosis: Frequent (79-30%). High, narrow palate: Frequent (79-30%). Flat occiput: Frequent (79-30%). Prominent forehead: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Occasional features include coarctation of the aorta, mutism, aphasia, cerebral calcification, spina bifida occulta, hyperlordosis, severe short stature, echolalia, facial palsy, flat face, intellectual disability, global developmental delay, specific learning disability, asymmetry of the thorax, aortic valve stenosis, and cataract.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarctation of aorta: Occasional (29-5%). Mutism: Occasional (29-5%). Aphasia: Occasional (29-5%). Cerebral calcification: Occasional (29-5%). Spina bifida occulta: Occasional (29-5%). Hyperlordosis: Occasional (29-5%). Severe short stature: Occasional (29-5%). Echolalia: Occasional (29-5%). Facial palsy: Occasional (29-5%). Flat face: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%). Global developmental delay: Occasional (29-5%). Specific learning disability: Occasional (29-5%). Asymmetry of the thorax: Occasional (29-5%). Aortic valve stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Recent evidence suggests OSCS may be a cancer predisposition syndrome. A review reported the first case of neuroblastoma in a male child with OSCS and reviewed all previously reported tumors, noting that Wilms tumor is the most commonly observed tumor in OSCS patients. This highlights the need for regular surveillance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We here report the first case of neuroblastoma diagnosed in a male child with OSCS, review all previously reported tumors diagnosed in individuals with OSCS, and discuss potential tumorigenic mechanisms of AMER1."
+        },
+        {
+          "src": "S3",
+          "quote": "Importantly, Wilms tumor stands out as the most commonly observed tumor in OSCS patients, underscoring the need for regular surveillance."
+        }
+      ]
+    },
+    {
+      "text": "Operating on the spine can be hard in OSCS because the bones are shaped differently. One report described a person with OSCS who had a car crash. They had a break in the T4 bone of the spine. A surgeon joined the neck and upper back bones together from the back. The unusual bones in that area made the operation difficult.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this report, we present a case of a patient with OSCS who was involved in a traumatic motor vehicle crash and underwent posterior cervico-thoracic fusion for a T4 chance fracture."
+        },
+        {
+          "src": "S2",
+          "quote": "Bony abnormalities in the cervico-thoracic spine presented a significant operative challenge due to alterations in bony anatomy and bone architecture."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CTNNB1, AMER1."
+        }
+      ],
+      "value": "CTNNB1, AMER1"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the AMER1 gene is present in the body's cells. The CTNNB1 gene is also listed as associated with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CTNNB1, AMER1."
+        },
+        {
+          "src": "S4",
+          "quote": "Osteopathia striata with cranial sclerosis (OSCS; OMIM# 300373) is a rare X-linked disorder caused by mutations of the AMER1 gene."
+        }
+      ]
+    },
+    {
+      "text": "This affects how bone is deposited, particularly in the skull and the axial skeleton.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Osteopathia striata with cranial sclerosis (OSCS) is a rare but well-described pathology characterized by abnormalities in bone deposition in the axial and cranial skeleton as well as other abnormalities and associated deficits."
+        }
+      ]
+    },
+    {
+      "text": "Extra bone builds up in the skull (cranial sclerosis) and stripes form in the long bones (metaphyseal striations).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Osteopathia Striata with Cranial Sclerosis (OSCS) is a rare genetic condition primarily characterized by metaphyseal striations of long bones, bone sclerosis, macrocephaly, and other congenital anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal bone growth can lead to a range of physical features, such as a large head, thickened skull bones, and changes to the face.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened calvaria: Very frequent (99-80%). Facial hyperostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frontal bossing: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition affects many body systems, it can cause a range of problems, and there is an increased risk of certain cancers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "OSCS affects many body systems and varies significantly in phenotypic severity between individuals."
+        },
+        {
+          "src": "S3",
+          "quote": "Our report adds to the accumulating evidence suggesting OSCS is a tumor predisposition condition, highlighting the importance of maintaining a high index of suspicion for the associated tumors when evaluating patients with OSCS."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal) and in the newborn period (neonatal), signs of the condition can be present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth and newborn"
+    },
+    {
+      "text": "In infancy, features such as large fontanelles and delayed cranial suture closure may become apparent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Large fontanelles: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed cranial suture closure: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "As children grow, skeletal features like scoliosis, delayed tooth eruption, and conductive hearing impairment may be noted. A case series included patients ranging from 5 months to 38 years of age, showing the condition persists into adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "We provide an account of 12 patients with OSCS, ranging from 5 months to 38 years of age."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Childhood to adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull and face are very frequently affected, with thickened skull bones (calvaria), facial hyperostosis, macrocephaly, frontal bossing, wide nasal bridge, and flat occiput.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened calvaria: Very frequent (99-80%). Facial hyperostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frontal bossing: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat occiput: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skull and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "The long bones show abnormal metaphysis morphology, increased bone mineral density, osteopetrosis, and rough bone trabeculation. The pelvis often has high and large iliac wings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal metaphysis morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased bone mineral density: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteopetrosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rough bone trabeculation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High iliac wings: Very frequent (99-80%). Large iliac wings: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and skeleton",
+      "name": "Bones"
+    },
+    {
+      "text": "The spine can be affected by scoliosis, hyperlordosis, and spina bifida occulta. Bony abnormalities in the spine can make surgical procedures like spinal fusion challenging.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperlordosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spina bifida occulta: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Bony abnormalities in the cervico-thoracic spine presented a significant operative challenge due to alterations in bony anatomy and bone architecture."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The heart can be affected by coarctation of the aorta and aortic valve stenosis, both of which are occasional findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarctation of aorta: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aortic valve stenosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart"
+    },
+    {
+      "text": "The brain and nervous system can be affected by cerebral calcification, intellectual disability, global developmental delay, specific learning disability, mutism, aphasia, and echolalia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebral calcification: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mutism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aphasia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Echolalia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain"
+    },
+    {
+      "text": "The ears and hearing can be affected by conductive hearing impairment, which is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Hearing"
+    },
+    {
+      "text": "The mouth and teeth can be affected by cleft palate, submucous cleft hard palate, bifid uvula, high narrow palate, and delayed eruption of teeth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Submucous cleft hard palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bifid uvula: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High, narrow palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth"
+    },
+    {
+      "text": "The eyes can be affected by cataract, which is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The gastrointestinal tract can be affected, with rare extraskeletal features including intestinal malrotation and pyloric stenosis reported in a case series.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case series documents common facial dysmorphology, as well as rare extraskeletal features of OSCS, including two patients with intestinal malrotation and two patients with pyloric stenosis."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Digestive system"
+    },
+    {
+      "text": "People with OSCS have a higher chance of some cancers. Wilms tumor, a kidney cancer in children, is the most often seen. There is also one report of neuroblastoma, a cancer of nerve cells, in a boy with OSCS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Importantly, Wilms tumor stands out as the most commonly observed tumor in OSCS patients, underscoring the need for regular surveillance."
+        },
+        {
+          "src": "S3",
+          "quote": "We here report the first case of neuroblastoma diagnosed in a male child with OSCS, review all previously reported tumors diagnosed in individuals with OSCS, and discuss potential tumorigenic mechanisms of AMER1."
+        }
+      ],
+      "part": "Cancer risk",
+      "name": "Cancer"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by genetic testing that identifies pathogenic mutations in the AMER1 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These patients were diagnosed with OSCS after genetic testing confirmed pathogenic mutations in AMER1."
+        }
+      ]
+    },
+    {
+      "text": "OSCS can look like other bone conditions where the bones grow too much, such as osteopetrosis. But OSCS is different from these more common conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case serves as an example of the challenges that the spine surgeon faces when dealing with OSCS, and highlights the differences between OSCS and commoner skeletal hyperplasias such as osteopetrosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Osteopetrosis is a more common bone condition where the bones grow too much. OSCS can be mistaken for it, but the two are different.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case serves as an example of the challenges that the spine surgeon faces when dealing with OSCS, and highlights the differences between OSCS and commoner skeletal hyperplasias such as osteopetrosis."
+        }
+      ],
+      "name": "Osteopetrosis"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked dominant pattern. This means the gene is on the X chromosome, and one copy of the mutated gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "A report described four men with OSCS who did not appear to have a mixed form of the condition. One had a new mutation. Three had a change passed from their mother. This shows OSCS can happen in men and can be passed from a mother.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We share four apparently nonmosaic males with OSCS (one de novo and three maternal variants)."
+        }
+      ],
+      "q": "Can it happen in boys?"
+    }
+  ],
+  "living": [
+    {
+      "text": "More study is needed to see how the gene change links to the signs of OSCS. It is also needed to check the long-term health problems and quality of life of people with OSCS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More research is needed to investigate the links between genotype and phenotype and assess the long-term comorbidities and overall quality of life of individuals with OSCS."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genes",
+      "qs": [
+        "What specific gene mutation was found, and what does it mean for my child's health?",
+        "Are there any other tests we should have to check for related features, like heart or hearing problems?",
+        "How will this diagnosis change the care plan going forward?"
+      ]
+    },
+    {
+      "when": "About cancer risk",
+      "qs": [
+        "What is the risk of cancer for my child, and which cancers are we most at risk of?",
+        "What kind of regular check-ups or scans are recommended to watch for tumors?",
+        "What signs or symptoms should we watch for that might suggest a tumor is developing?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What kind of support or therapy might help with any developmental or learning difficulties?",
+        "Are there any activities or sports we should avoid because of the bone changes?",
+        "Who should we contact if we notice new symptoms or changes in my child's health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear if OSCS is a condition that clearly raises the risk of tumors. So far, only nine people with tumors have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "whether OSCS (i.e., with AMER1 germline variants) is a tumor predisposition syndrome is not clear, with only nine cases reported with tumors."
+        }
+      ]
+    },
+    {
+      "text": "More study is needed to see how the gene change links to the signs of OSCS. It is also needed to check the long-term health problems and quality of life of people with OSCS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More research is needed to investigate the links between genotype and phenotype and assess the long-term comorbidities and overall quality of life of individuals with OSCS."
+        }
+      ]
+    }
+  ]
+}

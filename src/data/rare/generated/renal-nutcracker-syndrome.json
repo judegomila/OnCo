@@ -1,0 +1,523 @@
+{
+  "orpha": "71273",
+  "slug": "renal-nutcracker-syndrome",
+  "name": "Renal nutcracker syndrome",
+  "synonyms": [
+    "Left renal vein entrapment syndrome",
+    "RNS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:71273",
+      "url": "https://www.orpha.net/en/disease/detail/71273",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ahmed 2006: Current trends in the diagnosis and management of renal nutcracker syndrome: a review",
+      "url": "https://doi.org/10.1016/j.ejvs.2005.05.045",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Xu 2009: Management of renal nutcracker syndrome by retroperitoneal laparoscopic nephrectomy with ex vivo autograft repair and autotransplantation: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/1752-1947-3-82",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Taneja 2018: Renal nutcracker syndrome in a young lady: unusual findings and endovascular management",
+      "url": "https://doi.org/10.1136/bcr-2017-222880",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Orczyk 2017: What Each Clinical Anatomist Has to Know about Left Renal Vein Entrapment Syndrome (Nutcracker Syndrome): A Review of the Most Important Findings",
+      "url": "https://doi.org/10.1155/2017/1746570",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mosavari 2024: Renal nutcracker syndrome presenting with varicocele: A case series",
+      "url": "https://doi.org/10.1016/j.ijscr.2024.110393",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Renal nutcracker syndrome is a rare condition where the left renal vein is squeezed between two large blood vessels. This raises pressure in the vein, which can cause blood in the urine and left-sided pain.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Nutcracker syndrome is caused by compression of the left renal vein between the aorta and the superior mesenteric artery where it passes in the fork formed at the bifurcation of these arteries. The phenomenon results in left renal venous hypertension. The syndrome is manifested by left flank and abdominal pain, with or without unilateral haematuria."
+      },
+      {
+        "src": "S6",
+        "quote": "Nutcracker syndrome (NCS) is a rare condition characterized by left renal vein compression and presents with diverse clinical manifestations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Renal nutcracker syndrome is a vascular condition where the left renal vein is compressed between the abdominal aorta and the superior mesenteric artery. This compression causes high pressure in the vein, and collateralization of the venous circulation is the most significant effect of the syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nutcracker syndrome is caused by compression of the left renal vein between the aorta and the superior mesenteric artery where it passes in the fork formed at the bifurcation of these arteries. The phenomenon results in left renal venous hypertension."
+        },
+        {
+          "src": "S5",
+          "quote": "Collateralization of venous circulation is the most significant effect of NCS."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually diagnosed in the second and third decades of life. It is slightly more common in women, though some studies show no difference. It is often underdiagnosed because its symptoms are not specific.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Literature data suggests that NCS is slightly more prevalent in women, although other studies indicate no difference in gender. It is usually diagnosed in the second and third decades of life and tends to be diagnosed earlier in men."
+        },
+        {
+          "src": "S5",
+          "quote": "The natural history of nutcracker syndrome is far from clear and it remains an underdiagnosed condition because of its nonspecific presentation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging and often delayed. It is a diagnosis of exclusion. Imaging tests like Doppler ultrasound, CT angiography, and venography are used to confirm the condition and measure pressure differences.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite potential serious consequences, diagnosing NCS is often challenging, circuitous and commonly delayed."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinical manifestations of NCS are widely variable, and there is a lack of unified diagnostic criteria, making the diagnosis challenging and still mainly remains a diagnosis of exclusion."
+        },
+        {
+          "src": "S5",
+          "quote": "Radiological methods of confirming NCS include Doppler ultrasonography as a primary test, retrograde venography, which can measure the renocaval pressure gradient, computed tomography angiography, which is faster and less traumatic, intravascular ultrasound, and magnetic resonance angiography."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may choose non-surgical care or an operation. This choice depends on how bad the symptoms are and how much the left renal vein is blocked. For children and teenagers under 18, regular check-ups and non-surgical care are advised. This continues until new blood vessels form to bypass the blockage. Or, until the superior mesenteric artery is widened to stop it from squeezing the vein.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment can be conservative or surgical, depending on the severity of symptoms and degree of LRV occlusion."
+        },
+        {
+          "src": "S3",
+          "quote": "For patients under 18-years-old, follow-ups and conservative treatment are recommended until collateral circulation establishment or a superior mesenteric artery augmentation is achieved to palliate the compression of the left renal vein between the AO and SMA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Blood in the urine",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The following clinical symptoms were present in patients with NCS: haematuria in 78.57%, left flank pain in 38.39%, varicocele in 35.71% of males, proteinuria in 30.36%, and anaemia in 13.39%."
+        }
+      ],
+      "value": "78.57%"
+    },
+    {
+      "text": "Left-sided pain",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The following clinical symptoms were present in patients with NCS: haematuria in 78.57%, left flank pain in 38.39%, varicocele in 35.71% of males, proteinuria in 30.36%, and anaemia in 13.39%."
+        }
+      ],
+      "value": "38.39%"
+    },
+    {
+      "text": "Swollen testicular veins in men",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The following clinical symptoms were present in patients with NCS: haematuria in 78.57%, left flank pain in 38.39%, varicocele in 35.71% of males, proteinuria in 30.36%, and anaemia in 13.39%."
+        }
+      ],
+      "value": "35.71%"
+    },
+    {
+      "text": "Protein in the urine",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The following clinical symptoms were present in patients with NCS: haematuria in 78.57%, left flank pain in 38.39%, varicocele in 35.71% of males, proteinuria in 30.36%, and anaemia in 13.39%."
+        }
+      ],
+      "value": "30.36%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The left renal vein is squeezed between the aorta and the superior mesenteric artery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nutcracker syndrome is caused by compression of the left renal vein between the aorta and the superior mesenteric artery where it passes in the fork formed at the bifurcation of these arteries."
+        }
+      ]
+    },
+    {
+      "text": "This squeeze causes high pressure to build up in the left renal vein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The phenomenon results in left renal venous hypertension."
+        }
+      ]
+    },
+    {
+      "text": "The high pressure in the vein leads to the formation of collateral veins.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An increase in blood pressure in the LRV caused by NCS is the underlying mechanism resulting in collateralization."
+        }
+      ]
+    },
+    {
+      "text": "These swollen veins can burst into the kidney's collecting system, causing blood in the urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Venous hypertension sustained by collaterals can rupture the thin-walled septum between the small veins and the collecting system in the renal fornix. These abnormal communication channels are responsible for haematuria, which is the most common clinical finding of NCS."
+        }
+      ]
+    },
+    {
+      "text": "The congestion can also cause pain in the left flank, abdomen, or pelvis, and swollen veins in the legs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome is manifested by left flank and abdominal pain, with or without unilateral haematuria. Other common presentation is as \"pelvic congestion syndrome\" characterized by symptoms of dysmenorrhea, dyspareunia, post-coital ache, lower abdominal pain, dysuria, pelvic, vulvar, gluteal or thigh varices and emotional disturbances."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is usually diagnosed in the second and third decades of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is usually diagnosed in the second and third decades of life and tends to be diagnosed earlier in men."
+        }
+      ],
+      "age": "second and third decades",
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "It can also develop in childhood and later life, though it is less common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "NCS tends to present most commonly during adolescence and young adulthood, though it can develop at any age, from childhood through later life."
+        }
+      ],
+      "age": "Any age",
+      "title": "Childhood to later life"
+    }
+  ],
+  "body": [
+    {
+      "text": "Can cause blood in the urine (haematuria), protein in the urine (proteinuria), and left flank pain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical symptoms of NCS may generally be described as renal presentation when symptoms like haematuria, left flank pain, and proteinuria occur"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Can cause pelvic pain, painful periods (dysmenorrhea), painful sex (dyspareunia), and swollen veins in the vulva or thighs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other common presentation is as \"pelvic congestion syndrome\" characterized by symptoms of dysmenorrhea, dyspareunia, post-coital ache, lower abdominal pain, dysuria, pelvic, vulvar, gluteal or thigh varices and emotional disturbances."
+        }
+      ],
+      "part": "Pelvis",
+      "name": "Pelvis"
+    },
+    {
+      "text": "Can cause a varicocele, which is a swelling of the veins inside the scrotum, in men.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Likewise compression of the left renal vein can cause left renal-to-gonadal vein reflux resulting in lower limb varices and varicoceles in males."
+        }
+      ],
+      "part": "Scrotum",
+      "name": "Scrotum"
+    },
+    {
+      "text": "Can cause varicose veins in the lower limbs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Likewise compression of the left renal vein can cause left renal-to-gonadal vein reflux resulting in lower limb varices and varicoceles in males."
+        }
+      ],
+      "part": "Legs",
+      "name": "Legs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a person's history and physical exam, along with tests to rule out other causes of blood in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its diagnosis is based on history and physical examination, basic lab tests to exclude other causes of haematuria, cystoscopy and ureteroscopy to confirm unilateral haematuria and exclude other causes of this sinister symptom."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like Doppler ultrasound, CT angiography, and venography are used to confirm the compression and measure pressure differences.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Radiological methods of confirming NCS include Doppler ultrasonography as a primary test, retrograde venography, which can measure the renocaval pressure gradient, computed tomography angiography, which is faster and less traumatic, intravascular ultrasound, and magnetic resonance angiography."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if it does not cause blood in the urine, as this is a common diagnostic criterion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The absence of hematuria in these cases poses a diagnostic challenge, as current diagnostic criteria for NCS relies on its presence."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Some people with nutcracker syndrome may have been told they have glomerular nephritis. This mistake can happen because the kidney signs of nutcracker syndrome look similar.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some NCS patients may have been misdiagnosed with glomerular nephritis based on the presence of the renal presentation of NCS symptoms."
+        }
+      ],
+      "name": "Glomerular nephritis"
+    },
+    {
+      "text": "Because blood in the urine can have many causes, other conditions must be ruled out before a diagnosis of nutcracker syndrome can be made.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This syndrome can only be diagnosed after excluding all known causes of hematuria."
+        }
+      ],
+      "name": "Other causes of haematuria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For patients under 18, regular check-ups and non-surgical care are recommended. This continues until new blood vessels form to bypass the blockage. Or, until the superior mesenteric artery is widened to relieve the pressure on the left renal vein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For patients under 18-years-old, follow-ups and conservative treatment are recommended until collateral circulation establishment or a superior mesenteric artery augmentation is achieved to palliate the compression of the left renal vein between the AO and SMA."
+        }
+      ],
+      "name": "Conservative treatment",
+      "use": "Patients under 18 years old",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A stent is placed in the narrowed vein to keep it open.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intravascular stenting is a simple, micro-invasive, repetition management procedure. Its shortcomings include venous occlusion caused by fibromuscular hyperplasia, proximal migration or embolization of the stents, and the need for anticoagulation medication."
+        }
+      ],
+      "name": "Endovascular stenting",
+      "use": "To relieve compression of the left renal vein",
+      "watch": "Risks include vein blockage, stent movement, and the need for blood-thinning medication.",
+      "standing": "In use"
+    },
+    {
+      "text": "The left renal vein is moved to a new location to relieve the compression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The transposition of the left renal vein is an efficient and less complex surgical approach to treat anterior nutcracker syndrome."
+        }
+      ],
+      "name": "Left renal vein transposition",
+      "use": "To treat anterior nutcracker syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The kidney is removed, repaired, and re-implanted in a new location.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The treatment of nutcracker syndrome by retroperitoneal laparoscopic nephrectomy with ex vitro repair and autotransplantation is a simpler and less invasive procedure than open surgery."
+        }
+      ],
+      "name": "Renal autotransplantation",
+      "use": "To treat nutcracker syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The gonadal vein is moved to a new location to relieve pressure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical intervention for NCS, including left renal vein transposition, gonadal vein transposition, and saphenous vein bypass, has been shown to alleviate symptoms in most patients effectively."
+        }
+      ],
+      "name": "Gonadal vein transposition",
+      "use": "To treat nutcracker syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In saphenous vein bypass surgery, the great saphenous vein is harvested from the patient's leg and used to create a new path for blood flow, with anastomosis to the renal vein and the inferior vena cava.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In saphenous vein bypass surgery, the left renal vein and its surrounding structures were carefully exposed. The great saphenous vein was harvested from the patient's leg. Intravenous heparin was administered. The saphenous vein was tunneled from its harvest site to the retroperitoneal space. A partially occlusive clamp was placed on the renal vein, and a tension-free end-to-side anastomosis of the saphenous vein to the renal vein upstream of the compression site was performed with running sutures. The other end of the saphenous vein was anastomosed to the IVC."
+        }
+      ],
+      "name": "Saphenous vein bypass",
+      "use": "To treat nutcracker syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of renal nutcracker syndrome is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition are often tall and thin. Gaining weight during childhood may improve the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with NCS are usually tall and thin, which corresponds with the more acute angle between the SMA and the abdominal aorta in these individuals. Therefore, the increase in body mass index during childhood might improve hemodynamics in the LRV."
+        }
+      ],
+      "title": "Body shape and weight"
+    },
+    {
+      "text": "The condition can cause emotional disturbances.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other common presentation is as \"pelvic congestion syndrome\" characterized by symptoms of dysmenorrhea, dyspareunia, post-coital ache, lower abdominal pain, dysuria, pelvic, vulvar, gluteal or thigh varices and emotional disturbances."
+        }
+      ],
+      "title": "Emotional health"
+    },
+    {
+      "text": "In men, the condition can cause a varicocele, which can lead to scrotal pain and impaired fertility.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Varicocele, in turn, can cause impaired fertility and scrotal pain and discomfort."
+        },
+        {
+          "src": "S2",
+          "quote": "Likewise compression of the left renal vein can cause left renal-to-gonadal vein reflux resulting in lower limb varices and varicoceles in males."
+        }
+      ],
+      "title": "Fertility"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition more common in women?",
+      "a": {
+        "text": "Some studies suggest it is slightly more common in women.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Literature data suggests that NCS is slightly more prevalent in women, although other studies indicate no difference in gender."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies show no difference between men and women.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Literature data suggests that NCS is slightly more prevalent in women, although other studies indicate no difference in gender."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out other causes of my symptoms?",
+        "How likely is it that my condition will improve on its own?",
+        "What are the signs that my condition is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks and benefits of the proposed treatment?",
+        "How long will I need to take blood-thinning medication?",
+        "What should I do if my symptoms return after treatment?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "Are there any lifestyle changes that could help my condition?",
+        "What should I watch for in the long term?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why the compression of the vein causes symptoms in some people but not others.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore it is still unclear why this configuration of vessels produces symptoms only in a small part of population."
+        }
+      ]
+    },
+    {
+      "text": "The true frequency of the condition is difficult to assess because many cases are asymptomatic and go undiagnosed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the majority of NCP cases remains asymptomatic and, hence, undiagnosed or may only be discovered incidentally, it is difficult to assess the real frequency of the disease."
+        }
+      ]
+    }
+  ]
+}

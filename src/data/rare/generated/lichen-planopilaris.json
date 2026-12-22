@@ -1,0 +1,747 @@
+{
+  "orpha": "525",
+  "slug": "lichen-planopilaris",
+  "name": "Lichen planopilaris",
+  "synonyms": [
+    "Follicular lichen planus",
+    "LPP",
+    "Lichen follicularis",
+    "Lichen planus follicularis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:525",
+      "url": "https://www.orpha.net/en/disease/detail/525",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Errichetti 2018: Therapeutic management of classic lichen planopilaris: a systematic review",
+      "url": "https://doi.org/10.2147/ccid.s137870",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Svigos 2021: A Practical Approach to the Diagnosis and Management of Classic Lichen Planopilaris",
+      "url": "https://doi.org/10.1007/s40257-021-00630-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lajevardi 2022: Efficacy and safety of oral pioglitazone in the management of lichen planopilaris in comparison with clobetasol: A randomized clinical trial",
+      "url": "https://doi.org/10.1111/dth.15868",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Starace 2025: Delphi Consensus on the Distinct Clinical and Histopathological Features of Lichen Planopilaris and Frontal Fibrosing Alopecia: Insights From the Hair Diseases EADV Task Force",
+      "url": "https://doi.org/10.1111/ijd.17780",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Seyed 2026: Management of classic lichen planopilaris: The EADV task force on hair diseases position statement",
+      "url": "https://doi.org/10.1111/jdv.70379",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Fechine 2022: Lichen planopilaris and frontal fibrosing alopecia: review and update of diagnostic and therapeutic features",
+      "url": "https://doi.org/10.1016/j.abd.2021.08.008",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Senna 2022: Frontiers in Lichen Planopilaris and Frontal Fibrosing Alopecia Research: Pathobiology Progress and Translational Horizons",
+      "url": "https://doi.org/10.1016/j.xjidi.2022.100113",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lee 2021: Hair Transplantation in Frontal Fibrosing Alopecia and Lichen Planopilaris: A Systematic Review",
+      "url": "https://doi.org/10.1002/lary.28551",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Nasimi 2020: Quality of life and mental health status in patients with lichen planopilaris based on Dermatology Life Quality Index and General Health Questionnaire-28 questionnaires",
+      "url": "https://doi.org/10.1016/j.ijwd.2020.09.005",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Lajevardi 2015: Comparison of systemic mycophenolate mofetil with topical clobetasol in lichen planopilaris: a parallel-group, assessor- and analyst-blinded, randomized controlled trial",
+      "url": "https://doi.org/10.1007/s40257-015-0122-z",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Alirezaei 2019: Compared to Controls, Individuals with Lichen Planopilaris Have More Depression, a Lower Self-Esteem, and a Lower Quality of Life",
+      "url": "https://doi.org/10.1159/000499135",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Jordan 2020: Clinicopathologic and immunophenotypic characterization of lichen planopilaris and central centrifugal cicatricial alopecia: A comparative study of 51 cases",
+      "url": "https://doi.org/10.1111/cup.13592",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "NCT07532603: A Phase 2/3 Study of Brepocitinib in Adults With Lichen Planopilaris",
+      "url": "https://clinicaltrials.gov/study/NCT07532603",
+      "kind": "trial"
+    },
+    "S24": {
+      "label": "NCT07487948: Safety and Biomarker Responses of Delgocitinib (JAK1,2,3/TYK2 Inhibitor) in Central Centrifugal Cicatricial Alopecia and Lichen Planopilaris",
+      "url": "https://clinicaltrials.gov/study/NCT07487948",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Lichen planopilaris is a skin condition that causes permanent, scarring hair loss, usually on the top or sides of the scalp. It is more common in women and typically begins between the ages of 30 and 60.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "LPP is more common in women than in men (ratio varying from 1.8:1 to 9:1), and the peak age of onset is observed between 30 and 60 years."
+      },
+      {
+        "src": "S3",
+        "quote": "Lichen planopilaris is a primary lymphocytic cicatricial alopecia that commonly presents with hair loss at the vertex or parietal scalp."
+      },
+      {
+        "src": "S3",
+        "quote": "Due to scarring, hair loss is typically permanent."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lichen planopilaris is an immune-mediated condition where immune cells, mainly CD8+ T cells, attack the hair follicle. This causes inflammation and permanent damage to the follicle, leading to irreversible hair loss.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lichen planopilaris (LPP) is a primary lymphocytic cicatricial alopecia primarily affecting the vertex or parietal scalp. This immune-mediated condition involves mainly CD8 + cytotoxic T cells targeting follicular antigens, causing inflammation and permanent damage to hair follicles."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to scarring, hair loss is typically permanent."
+        }
+      ]
+    },
+    {
+      "text": "The condition is more common in women than men, with a peak onset between 30 and 60 years. It classically presents with follicular keratotic plugs, perifollicular scaling, and erythema, which can be accompanied by itching, pain, or burning. Frontal fibrosing alopecia is a variant that causes a band of hair loss at the front hairline, often in postmenopausal women.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPP is more common in women than in men (ratio varying from 1.8:1 to 9:1), and the peak age of onset is observed between 30 and 60 years."
+        },
+        {
+          "src": "S2",
+          "quote": "LPP classically presents as follicular keratotic plugs and/or perifollicular scaling along with perifollicular erythema, with subsequent hair loss resulting in patchy alopecic areas."
+        },
+        {
+          "src": "S2",
+          "quote": "Of note, in acute phases, LPP patients may experience pruritus, pain, and/or burning sensation, differently from other primary scarring alopecias."
+        },
+        {
+          "src": "S2",
+          "quote": "frontal fibrosing alopecia and Graham-Little–Piccardi–Lasseur syndrome, with the former presenting with a progressing band of alopecia of the hairline in postmenopausal women"
+        }
+      ]
+    },
+    {
+      "text": "A scalp biopsy is the standard exam for definitive diagnosis. It shows a band-like lymphocytic infiltrate around the upper hair follicle. Direct immunofluorescence may show colloid bodies or IgM staining. Trichoscopy can show perifollicular scaling. There are no specific laboratory tests for the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "scalp biopsy is the standard exam for definitive diagnosis"
+        },
+        {
+          "src": "S2",
+          "quote": "From a histological point of view, active lesions show a band-like subepidermal lymphocytic infiltrate, “hugging” the upper hair follicle (isthmus and infundibulum), with no involvement of the deeper portion of the follicle"
+        },
+        {
+          "src": "S2",
+          "quote": "In 40% of cases, direct immunofluorescence shows colloid bodies and/or positive staining for immunoglobulin M (IgM) and, less commonly, IgA or C3"
+        },
+        {
+          "src": "S2",
+          "quote": "The dermoscopy of LPP displays several features, with the most specific finding of active lesions being perifollicular scaling forming a sort of “collar” on the proximal portion of the hair shaft."
+        },
+        {
+          "src": "S9",
+          "quote": "There are no specific laboratory tests for LPP or FFA."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to reduce symptoms and halt disease progression, but there is no gold standard therapy. First-line treatments often include potent topical and intralesional corticosteroids. Evidence for these treatments is mostly from small studies or case series, and responses are variable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main goals of treatment are reducing symptoms and preventing disease progression and further hair loss."
+        },
+        {
+          "src": "S2",
+          "quote": "no gold standard therapeutic approach has been recognized so far due to the variable and, sometimes, contradictory results reported in the literature, as well as due to the lack of guidelines and randomized controlled trials."
+        },
+        {
+          "src": "S6",
+          "quote": "First-line treatments often include potent topical and intralesional steroids, which can be used alone or in combination with other therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "most available evidence is from case reports and case series. Furthermore, the evidence shows a varied response to therapy, with frequent reports of poor response."
+        }
+      ]
+    },
+    {
+      "text": "This condition can seriously affect how people feel and live. In the studies, 70.7% of patients said their quality of life was affected moderately to extremely. 26 patients, which is 63.4%, were at risk of psychological disorders. Compared with healthy people, those with LPP had lower scores for self-esteem, physical functioning, and mental health. They also had higher scores for role limitations, both physical and emotional. Experts also rated higher depression scores in people with LPP than in the control group.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "QoL was affected moderately to extremely in 70.7% of patients. Also, 26 patients (63.4%) were at risk for psychological disorders."
+        },
+        {
+          "src": "S17",
+          "quote": "Compared to healthy controls, individuals with LPP reported lower scores of self-esteem, physical functioning, and mental health and higher scores of role limitations (physical and emotional). Likewise, experts rated higher depression scores in individuals with LPP compared to controls."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Permanent hair loss",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to scarring, hair loss is typically permanent."
+        }
+      ],
+      "value": "Permanent"
+    },
+    {
+      "text": "More common in women",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPP is more common in women than in men (ratio varying from 1.8:1 to 9:1)"
+        }
+      ],
+      "value": "1.8:1 to 9:1"
+    },
+    {
+      "text": "Peak age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the peak age of onset is observed between 30 and 60 years."
+        }
+      ],
+      "value": "30-60 years"
+    },
+    {
+      "text": "No specific lab tests",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There are no specific laboratory tests for LPP or FFA."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The hair follicle stem cell niche loses its immune privilege, after which an immune attack occurs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These model epithelial stem cell (SC) diseases are thought to result from a CD8 + T-cell‒dominated immune attack on the hair follicle (HF) SC niche (bulge) after the latter has lost its immune privilege (IP) for as yet unknown reasons."
+        }
+      ]
+    },
+    {
+      "text": "The immune attack on the hair follicle stem cell niche causes the stem cells to die or change, leading to scarring and loss of the hair follicle's ability to regenerate.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These model epithelial stem cell (SC) diseases are thought to result from a CD8 + T-cell‒dominated immune attack on the hair follicle (HF) SC niche (bulge) after the latter has lost its immune privilege (IP) for as yet unknown reasons. This induces both apoptosis and pathological epithelial‒mesenchymal transition in epithelial SCs, thus depletes the bulge, causes fibrosis, and ultimately abrogates the HFs' capacity to regenerate."
+        }
+      ]
+    },
+    {
+      "text": "The condition classically presents with plugs around the hair follicles, scaling around the follicles, and redness around the follicles, with subsequent hair loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPP classically presents as follicular keratotic plugs and/or perifollicular scaling along with perifollicular erythema, with subsequent hair loss resulting in patchy alopecic areas."
+        }
+      ]
+    },
+    {
+      "text": "The hair follicle is permanently destroyed and replaced by scar tissue, leading to irreversible hair loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "late lesions are mainly characterized by the reduction/loss of sebaceous glands and of arrector pili muscles, concentric perifollicular fibrosis, and irreversible destruction of the follicle with perifollicular hyalinization in both upper/lower dermis and follicular tract."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is rare in children but has been reported. The peak age of onset is between 30 and 60 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the peak age of onset is observed between 30 and 60 years."
+        },
+        {
+          "src": "S10",
+          "quote": "Although reported pediatric cases of LPP are rare, they outnumber the even rarer reported pediatric cases of FFA (>12:3)."
+        }
+      ],
+      "age": "30-60 years",
+      "title": "Peak onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hair loss often occurs on the top (vertex) or sides (parietal) of the scalp. It can be accompanied by itching, burning, or tenderness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lichen planopilaris is a primary lymphocytic cicatricial alopecia that commonly presents with hair loss at the vertex or parietal scalp. Patients may also have associated scalp itching, burning or tenderness."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Scalp"
+    },
+    {
+      "text": "Some patients may have skin or mucosal lesions of lichen planus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "only about 30% of patients present cutaneous or mucosal lesions of lichen planus."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Abnormal fingernail morphology and onycholysis (separation of the nail from the nail bed) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal fingernail morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Onycholysis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a physical exam, trichoscopy (a magnified view of the scalp), and a scalp biopsy. The biopsy is the standard for a definitive diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Lichen planopilaris and frontal fibrosing alopecia are primary scarring alopecias where diagnosis can be suggested by clinical and trichoscopy features, especially in the early stages, but scalp biopsy is the standard exam for definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Biopsy of active lesions shows a band-like lymphocytic infiltrate around the upper hair follicle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "From a histological point of view, active lesions show a band-like subepidermal lymphocytic infiltrate, “hugging” the upper hair follicle (isthmus and infundibulum), with no involvement of the deeper portion of the follicle"
+        }
+      ]
+    },
+    {
+      "text": "A test called direct immunofluorescence can be done on the biopsy sample. It is positive in about 40% of cases. It shows colloid bodies or staining for immunoglobulin M (IgM).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 40% of cases, direct immunofluorescence shows colloid bodies and/or positive staining for immunoglobulin M (IgM) and, less commonly, IgA or C3"
+        }
+      ]
+    },
+    {
+      "text": "There are no specific laboratory tests for this condition. Previous studies have shown a significant prevalence of autoimmune diseases and thyroid abnormalities in patients with the related condition frontal fibrosing alopecia.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There are no specific laboratory tests for LPP or FFA. Previous studies have demonstrated the occurrence of LPP in chronic inflammatory and autoimmune diseases, as well as a significant prevalence of autoimmune diseases and thyroid abnormalities in FFA patients when compared to the normal population."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Discoid lupus erythematosus is a skin condition that can cause scarring hair loss. It is told apart from LPP by a line of staining on direct immunofluorescence. LPP shows round deposits.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main differential diagnoses of LPP include discoid lupus erythematosus, alopecia areata, centrifugal cicatricial alopecia, and folliculitis decalvans."
+        },
+        {
+          "src": "S9",
+          "quote": "When DIF is positive in LPP, it shows a pattern of globular deposits, cytoid bodies (generally IgM) clustered adjacent to the follicular epithelium, irregular fibrinogen deposition, and C3 deposits in the papillary dermis. A linear band of immunoreactivity (IgG, IgM, and C3) is typical of lupus erythematosus (LE)."
+        }
+      ],
+      "name": "Discoid lupus erythematosus"
+    },
+    {
+      "text": "Alopecia areata is a non-scarring hair loss condition. It is told apart from LPP by inflammation around the lower part of the hair follicle. LPP affects the upper part.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main differential diagnoses of LPP include discoid lupus erythematosus, alopecia areata, centrifugal cicatricial alopecia, and folliculitis decalvans."
+        },
+        {
+          "src": "S2",
+          "quote": "From a histological point of view, active lesions show a band-like subepidermal lymphocytic infiltrate, “hugging” the upper hair follicle (isthmus and infundibulum), with no involvement of the deeper portion of the follicle (differently from alopecia areata)"
+        }
+      ],
+      "name": "Alopecia areata"
+    },
+    {
+      "text": "Centrifugal cicatricial alopecia is a type of scarring hair loss. It can look the same as LPP under the microscope and in immune cell tests. This makes it hard to tell the two apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main differential diagnoses of LPP include discoid lupus erythematosus, alopecia areata, centrifugal cicatricial alopecia, and folliculitis decalvans."
+        },
+        {
+          "src": "S18",
+          "quote": "Our study found no differences on either histologic assessment or immunophenotypic characterization between cases of classic LPP and CCCA."
+        }
+      ],
+      "name": "Centrifugal cicatricial alopecia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical corticosteroids (e.g., clobetasol): A strong steroid cream or lotion applied to the scalp. It is often a first-line treatment. It can reduce inflammation and symptoms, but results are variable and it may cause scalp thinning.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "First-line treatments often include potent topical and intralesional steroids, which can be used alone or in combination with other therapies."
+        },
+        {
+          "src": "S2",
+          "quote": "Topical corticosteroids (highest level of evidence: IV; total number of patients: 128; global response rate: 53.9% [69 of 128]; response rate in monotherapy: 53.3% [49 of 92])"
+        },
+        {
+          "src": "S9",
+          "quote": "The observed effect is the improvement of inflammatory signs and symptoms, with attention being paid to the risk of scalp atrophy."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "First-line",
+      "watch": "Scalp atrophy (thinning)",
+      "standing": "In use"
+    },
+    {
+      "text": "Intralesional corticosteroids (e.g., triamcinolone): A steroid injected into the affected scalp areas. It is often a first-line treatment. It can improve inflammation, but there is a risk of skin atrophy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "First-line treatments often include potent topical and intralesional steroids, which can be used alone or in combination with other therapies."
+        },
+        {
+          "src": "S2",
+          "quote": "intralesional corticosteroids (highest level of evidence: IV; total number of patients: 30; global response rate: 56.7% [17 of 30]; response rate in monotherapy: 50.0% [13 of 24])"
+        },
+        {
+          "src": "S9",
+          "quote": "The observed effect is the improvement of inflammatory signs and symptoms, with attention being paid to the risk of scalp atrophy."
+        }
+      ],
+      "name": "Intralesional corticosteroids",
+      "use": "First-line",
+      "watch": "Scalp atrophy (thinning)",
+      "standing": "In use"
+    },
+    {
+      "text": "Hydroxychloroquine is a systemic therapy. In a randomized trial, it was less effective than methotrexate for resistant cases. It can cause eye problems, so regular eye exams are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hydroxychloroquine (highest level of evidence: II; total number of patients: 127; global response rate: 51.2% [65 of 127]; response rate in monotherapy: 51.0% [52 of 102])"
+        },
+        {
+          "src": "S2",
+          "quote": "a randomized clinical trial evaluating hydroxychloroquine (400 mg daily) versus methotrexate (15 mg weekly) administered for 6 months in refractory LPP cases. In detail, although hydroxychloroquine yielded a significant Lichen Planopilaris Activity Index (LPPAI) decrease at months 2 and 4 (compared with baseline and month 2, respectively), such a study showed a higher efficacy for methotrexate"
+        },
+        {
+          "src": "S9",
+          "quote": "A review by the American Academy of Ophthalmology recommends a maximum daily dose of 5 mg/kg. A previous ophthalmologic evaluation is required, with an eye fundus examination"
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "Systemic therapy",
+      "watch": "Retinopathy (eye damage)",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is a systemic therapy. In a randomized trial, it was more effective than hydroxychloroquine for resistant cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methotrexate (highest level of evidence: II; total number of patients: 16; global response rate: 87.5% [14 of 16]; response rate in monotherapy: 87.5% [14 of 16])"
+        },
+        {
+          "src": "S2",
+          "quote": "such a study showed a higher efficacy for methotrexate, with a mean decrease in LPPAI at the 6th month of 3.3±2.09 versus 1.51±0.91 ( P =0.01)."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Systemic therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine is a systemic therapy. It can be effective, but many people have a relapse (the disease comes back) after stopping it. It has side effects with long-term use.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cyclosporine (highest level of evidence IV; total number of patients: 22; global response rate: 77.3% [17 of 22]; response rate in monotherapy: 72.2% [13 of 18])"
+        },
+        {
+          "src": "S2",
+          "quote": "cyclosporine is commonly characterized by both a high relapse rate (60%–80% after 6–12 months from withdrawal) and relevant side effects over a long-term period."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Systemic therapy",
+      "watch": "High relapse rate, long-term side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate mofetil is a systemic therapy. It is considered a safer long-term option than cyclosporine. In a randomized trial, it was as effective as topical clobetasol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mycophenolate mofetil (highest level of evidence: IV; total number of patients: 33; global response rate: 48.5% [16 of 33]; response rate in monotherapy: 48.5% [16 of 33])"
+        },
+        {
+          "src": "S2",
+          "quote": "mycophenolate mofetil has been proposed as a possible and preferable alternative to cyclosporine due to the safer adverse effect profile."
+        },
+        {
+          "src": "S16",
+          "quote": "Systemic MMF and topical clobetasol were equally effective in reducing the LPPAI over 6 months of treatment."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "Systemic therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pioglitazone is an oral therapy. It has shown promising results in small studies. In a randomized trial, it was as effective as topical clobetasol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pioglitazone (highest level of evidence: IV; total number of patients: 65; global response rate: 66.2% [43 of 65]; response rate in monotherapy: 72.3% [34 of 47])"
+        },
+        {
+          "src": "S4",
+          "quote": "Both treatments significantly decreased the LPPAI over the two-month interval visits (p < 0.001). No significant difference in the LPPAI reduction was detected between groups."
+        }
+      ],
+      "name": "Pioglitazone",
+      "use": "Oral therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral corticosteroids (e.g., prednisone): A steroid taken by mouth. It can act quickly but is not useful long-term because the disease often comes back after stopping it. It is sometimes used as a short-term 'bridge' to other treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral steroids (highest level of evidence: IV; total number of patients: 15; global response rate: 73.3% [11 of 15]; response rate in monotherapy: 71.4% [10 of 14])"
+        },
+        {
+          "src": "S2",
+          "quote": "the likelihood of relapsing is very high, with 80% of patients experiencing a relapse within 1 year after drug withdrawal."
+        },
+        {
+          "src": "S9",
+          "quote": "There is also the alternative of temporary use, due to the rapid mechanism of action, acting as a bridge to the effect of longer-lasting drugs such as methotrexate."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Short-term bridge",
+      "watch": "High relapse rate",
+      "standing": "In use"
+    },
+    {
+      "text": "Brepocitinib is an oral medicine. It is currently being tested in a Phase 2/3 clinical trial for adults with LPP.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "A Phase 2/3 Study of Brepocitinib in Adults With Lichen Planopilaris. Status: RECRUITING. Phase: PHASE2/PHASE3. Tests: Oral Brepocitinib, Placebo. Ages: 18 Years to any. This study will evaluate the clinical safety and efficacy of oral brepocitinib in participants with lichen planopilaris"
+        }
+      ],
+      "name": "Brepocitinib",
+      "use": "In a clinical trial",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Delgocitinib is a cream applied to the scalp that blocks immune pathways (JAK1,2,3/TYK2 inhibitor). It is currently being tested in a Phase 2 clinical trial for adults with LPP.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Safety and Biomarker Responses of Delgocitinib (JAK1,2,3/TYK2 Inhibitor) in Central Centrifugal Cicatricial Alopecia and Lichen Planopilaris. Status: RECRUITING. Phase: PHASE2. Tests: Delgocitinib. Ages: 18 Years to any. This study evaluates the safety, tolerability, and biomarker effects of twice-daily topical delgocitinib 2% cream in adults with lichen planopilaris (LPP) or central centrifugal cicatricial alopecia (CCCA) over a 48-week treatment period."
+        }
+      ],
+      "name": "Delgocitinib",
+      "use": "In a clinical trial",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hair transplant surgery can be considered for people with stable disease, but the disease can come back and affect the new hair. It is not a cure.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Hair transplant surgery has been considered an optional approach for cases with a high impact on the patients quality of life. Some points that should be considered are: clinical stabilization does not necessarily imply disease remission; reactivation can lead to graft loss; the surgical procedure may be responsible for the reactivation of the disease (Koebner phenomenon)."
+        },
+        {
+          "src": "S12",
+          "quote": "HT for LPP and FFA is feasible but results may be less favorable compared to HT for other causes."
+        }
+      ],
+      "name": "Hair transplant surgery",
+      "use": "For stable disease with high quality-of-life impact",
+      "watch": "Disease reactivation, graft loss",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Lichen planopilaris is not typically inherited in a simple pattern. However, there are rare reports of it affecting multiple family members. Frontal fibrosing alopecia, a related condition, has a clearer genetic link, with some families showing an autosomal dominant pattern with reduced penetrance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "Such a relatively clear genetic predisposition is not documented for LPP (there is only one report of LPP affecting three generations of women in one family)"
+        },
+        {
+          "src": "S10",
+          "quote": "The observed inheritance in these familial FFA cases suggests an autosomal dominant transmission pattern with reduced penetrance."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can significantly affect a person's quality of life and mental health. Many people experience depression and low self-esteem.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "QoL was affected moderately to extremely in 70.7% of patients. Also, 26 patients (63.4%) were at risk for psychological disorders."
+        },
+        {
+          "src": "S17",
+          "quote": "Compared to healthy controls, individuals with LPP reported lower scores of self-esteem, physical functioning, and mental health and higher scores of role limitations (physical and emotional). Likewise, experts rated higher depression scores in individuals with LPP compared to controls."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The visible hair loss and scalp symptoms can be distressing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These primary cicatricial alopecias (PCAs) result in disfiguring hair loss, significant scalp symptoms, secondary cutaneous morbidity,, severely reduced QOL, and significant psychosocial burden."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is frontal fibrosing alopecia a separate disease or a variant of lichen planopilaris?",
+      "a": {
+        "text": "Frontal fibrosing alopecia is a form of lichen planopilaris (LPP).",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "This study confirms that FFA and LPP are clinical variants within the same lichenoid spectrum."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts note that they differ clinically and may have different causes, suggesting they are distinct entities.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Despite histopathological similarities, they differ clinically, suggesting potentially different pathogenetic factors."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my hair loss, and how certain are you of the diagnosis?",
+        "Do I need a scalp biopsy, and what will it show?",
+        "Are there any other conditions I should be tested for, like thyroid problems?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the goals of treatment for my specific case?",
+        "What are the potential side effects of the medicine you are suggesting?",
+        "How will we know if the treatment is working, and how often will I need to be checked?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "What can I do to manage the itching or burning on my scalp?",
+        "Are there any hair care products I should avoid?",
+        "Can you refer me to a support group or a mental health professional who understands this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. It is not known why the immune system loses its tolerance to the hair follicle in the first place.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These model epithelial stem cell (SC) diseases are thought to result from a CD8 + T-cell‒dominated immune attack on the hair follicle (HF) SC niche (bulge) after the latter has lost its immune privilege (IP) for as yet unknown reasons."
+        }
+      ]
+    },
+    {
+      "text": "Predicting the course of the disease is difficult, though some studies mention factors related to prognosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The degree of FFA progression is difficult to predict, but some studies mention factors related to prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The role of environmental factors, such as hair products, in causing or worsening the condition is still being debated and is not fully proven.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Further research into the exact role of these allergens or other PCP ingredients and the downstream effects of sensitization to these agents on HF biology and immune status is necessary before the ongoing controversial debate on the role of leave-on cosmetics in LPP and/or FFA pathogenesis can be laid to rest, in one way or another."
+        }
+      ]
+    }
+  ]
+}

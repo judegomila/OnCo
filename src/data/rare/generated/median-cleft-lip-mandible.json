@@ -1,0 +1,530 @@
+{
+  "orpha": "2006",
+  "slug": "median-cleft-lip-mandible",
+  "name": "Median cleft lip/mandible",
+  "synonyms": [
+    "Median cleft lower facial stage",
+    "Median cleft of the lower lip and mandible",
+    "Median mandibular cleft"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2006",
+      "url": "https://www.orpha.net/en/disease/detail/2006",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Katyal 2023: Management of a Rare Tessier 30 Median Mandibular Cleft Anomaly: A Comprehensive Review",
+      "url": "https://doi.org/10.5005/jp-journals-10005-2719",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ladani 2022: Management of Tessier 30-Median Mandibular Cleft: 12-Year Follow-Up-A Case Report",
+      "url": "https://doi.org/10.1007/s12663-021-01580-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ai 2025: Prenatal Ultrasonic Features of Median Cleft of the Lower Lip and Mandible With Ankyloglossia: A Rare Case Report and Literature Review",
+      "url": "https://doi.org/10.1002/jcu.24042",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Median cleft lip/mandible is a rare birth defect in which the lower lip and the front of the lower jaw (mandible) do not join in the middle. It can also affect the tongue, neck, and other body parts, and is present from birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The median mandibular cleft (MMC) is a rare craniofacial anomaly manifesting as a cleft of the lower lip and mandible, which may extend to the neck to a variable extent and severity."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S2",
+        "quote": "Intraorally, these individuals, along with mandibular cleft, also present with ankyloglossia, bifid tongue, and bifid uvula, which may cause swallowing and feeding difficulties in the neonate."
+      },
+      {
+        "src": "S2",
+        "quote": "Extracranial abnormalities have been reported in 26% of cases, commonly being cardiac anomalies such as ventricular septal defect, cardiomegaly, and murmurs, and must be ruled out before surgery."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis can be made before birth using ultrasound, as early as 17 weeks of pregnancy. After birth, a full body examination is needed to check for other problems, especially heart defects, which are found in about 26% of cases. A geneticist may be consulted to check for any underlying genetic cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of this developmental defect can be done as early as 17 weeks of prenatal period via ultrasonography."
+        },
+        {
+          "src": "S2",
+          "quote": "Extracranial abnormalities have been reported in 26% of cases, commonly being cardiac anomalies such as ventricular septal defect, cardiomegaly, and murmurs, and must be ruled out before surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "Referral to a clinical geneticist for karyotyping to rule out any syndromic association or genetic aberrations is advocated."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is a long process that involves a team of specialists. It usually starts with surgery to repair the lip and tongue in the first few months of life to help with feeding. The jaw bone is then repaired, either at the same time or later, depending on the severity of the cleft and the risk of damaging the developing teeth. Speech therapy and orthodontic treatment are also often needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its management involves a timely, staged, and multidisciplinary approach."
+        },
+        {
+          "src": "S2",
+          "quote": "Soft tissue repair of lower lip cleft and ankyloglossia are surgically corrected as soon as possible after birth."
+        },
+        {
+          "src": "S2",
+          "quote": "The traditional school advocates a two-stage procedure, which is a separate repair of soft tissue (lip and tongue), followed by hard tissue repair (mandibular process reduction and repair with graft) when the child is around 7–8 years of age to prevent damage to developing tooth buds."
+        },
+        {
+          "src": "S2",
+          "quote": "At 3–5 years, speech evaluation and therapy, Revision surgeries of soft tissues, release of flexion contractures if required."
+        },
+        {
+          "src": "S2",
+          "quote": "At 8–10 years, few authors advocate mandibular cleft repair after mandibular incisors erupt, rib/iliac crest graft secured with bone plating; orthodontic treatment might be required at this stage."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It presents as the cleft of the lower lip and mandible in the midline, which may extend to the neck to a variable extent."
+        }
+      ],
+      "value": "Lower lip and jaw"
+    },
+    {
+      "text": "Other problems it can cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extracranial abnormalities have been reported in 26% of cases, commonly being cardiac anomalies such as ventricular septal defect, cardiomegaly, and murmurs, and must be ruled out before surgery."
+        }
+      ],
+      "value": "Extracranial abnormalities in 26%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the two halves of the lower jaw grow towards the middle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The first branchial arch gives rise to two mandibular processes bilaterally, which grow out and approximate each other in the midline at 5 weeks of intrauterine (I.U.) life."
+        }
+      ]
+    },
+    {
+      "text": "In some babies, these two halves do not join together properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The development of the MMC is either due to failure of fusion of a pair of first brachial arches or failure of mesodermal penetration in the midline."
+        }
+      ]
+    },
+    {
+      "text": "This leaves a gap in the lower lip and the front of the jaw bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It presents as the cleft of the lower lip and mandible in the midline, which may extend to the neck to a variable extent."
+        }
+      ]
+    },
+    {
+      "text": "The gap can also affect the tongue and the muscles of the neck, which can make feeding and breathing difficult.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intraorally, these individuals, along with mandibular cleft, also present with ankyloglossia, bifid tongue, and bifid uvula, which may cause swallowing and feeding difficulties in the neonate."
+        },
+        {
+          "src": "S2",
+          "quote": "The strap muscles of the neck are also often atrophic and replaced by the fibrous tissue, causing flexion contracture of the neck."
+        },
+        {
+          "src": "S2",
+          "quote": "It is foremost important to secure the airway soon after birth as a mandibular deficiency, ankyloglossia, and MMC-associated tumors and cysts may obstruct the respiratory pathway."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The cleft can sometimes be seen on an ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of this developmental defect can be done as early as 17 weeks of prenatal period via ultrasonography."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "The baby may have trouble breathing or feeding. A full check-up is needed to look for other problems, like heart defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As soon as a child is reported with MMC, the pediatrician must inspect for other structures involved and also rule out any airway or cardiac involvement (septal defects) by general body evaluation, clinical examination, and radiologic examination."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Surgery is usually done to repair the lip and tongue to help the baby feed better.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Soft tissue repair of lower lip cleft and ankyloglossia are surgically corrected as soon as possible after birth."
+        },
+        {
+          "src": "S2",
+          "quote": "Intraorally, these individuals, along with mandibular cleft, also present with ankyloglossia, bifid tongue, and bifid uvula, which may cause swallowing and feeding difficulties in the neonate."
+        }
+      ],
+      "age": "First few months",
+      "title": "First few months"
+    },
+    {
+      "text": "The jaw bone may be repaired, either at the same time as the lip or in a separate operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The recent trend is following a single-stage repair of both soft tissue and mandibular bone defect in the 1st year of life."
+        },
+        {
+          "src": "S2",
+          "quote": "The traditional school advocates a two-stage procedure, which is a separate repair of soft tissue (lip and tongue), followed by hard tissue repair (mandibular process reduction and repair with graft) when the child is around 7–8 years of age to prevent damage to developing tooth buds."
+        }
+      ],
+      "age": "Around 1 year",
+      "title": "Around 1 year"
+    },
+    {
+      "text": "Speech therapy may be needed to help with any problems with talking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 3–5 years, speech evaluation and therapy, Revision surgeries of soft tissues, release of flexion contractures if required."
+        }
+      ],
+      "age": "3 to 5 years",
+      "title": "3 to 5 years"
+    },
+    {
+      "text": "If the jaw was not repaired earlier, it may be done now, once the baby teeth have come in. Orthodontic treatment (braces) may also be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 8–10 years, few authors advocate mandibular cleft repair after mandibular incisors erupt, rib/iliac crest graft secured with bone plating; orthodontic treatment might be required at this stage."
+        }
+      ],
+      "age": "8 to 10 years",
+      "title": "8 to 10 years"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is a gap in the lower lip and the front of the jaw bone. This can make it hard to eat and talk. The teeth in the front of the mouth may be missing or not develop properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It presents as the cleft of the lower lip and mandible in the midline, which may extend to the neck to a variable extent."
+        },
+        {
+          "src": "S2",
+          "quote": "Oligodontia or missing permanent mandibular incisor tooth germs."
+        },
+        {
+          "src": "S2",
+          "quote": "Intraorally, these individuals, along with mandibular cleft, also present with ankyloglossia, bifid tongue, and bifid uvula, which may cause swallowing and feeding difficulties in the neonate."
+        },
+        {
+          "src": "S2",
+          "quote": "In MMC, the lower lip is incompetent, hypotonic, and scarred after lip repair, thus compromising these sibilants and bilabial sounds."
+        }
+      ],
+      "part": "Mouth and jaw",
+      "name": "Mouth and jaw"
+    },
+    {
+      "text": "The tongue may be attached to the floor of the mouth by a short band of tissue (ankyloglossia). In some cases, the tongue may be split in two (bifid tongue).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intraorally, these individuals, along with mandibular cleft, also present with ankyloglossia, bifid tongue, and bifid uvula, which may cause swallowing and feeding difficulties in the neonate."
+        },
+        {
+          "src": "S3",
+          "quote": "Non-union of bone in the symphysis of the mandible, median cleft of the lower lip and tongue adherence in the midline to the floor of the mouth are the principle features of the anomaly."
+        }
+      ],
+      "part": "Tongue",
+      "name": "Tongue"
+    },
+    {
+      "text": "About 26% of people with this condition also have other problems outside the head, commonly heart defects such as a hole in the wall between the heart's pumping chambers (ventricular septal defect).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extracranial abnormalities have been reported in 26% of cases, commonly being cardiac anomalies such as ventricular septal defect, cardiomegaly, and murmurs, and must be ruled out before surgery."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Speech check: A speech therapist should check how the child is talking and help with any problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 3–5 years, speech evaluation and therapy, Revision surgeries of soft tissues, release of flexion contractures if required."
+        }
+      ],
+      "organ": "Speech",
+      "test": "Speech evaluation",
+      "who": "Children with this condition",
+      "start": "3 to 5 years",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Before birth: The cleft can sometimes be seen on an ultrasound scan, as early as 17 weeks of pregnancy. However, it is not always picked up before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of this developmental defect can be done as early as 17 weeks of prenatal period via ultrasonography."
+        },
+        {
+          "src": "S4",
+          "quote": "The sonographer must carefully examine the craniofacial section to minimize the risk of missed diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Full body check: Because other problems, like heart defects, can happen with this condition, a full check-up of the body is needed. This may include a scan of the heart, a scan of the tummy, and blood tests to check for any genetic cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Full body diagnostic workup: physical for deformities in the body, neck, chest, abdomen, genitalia, internal organs, or extremities, with associated investigations such as chest radiograph, echocardiography, Abdominal and pelvic ultrasonography, genetic studies, and correlation with any syndromes if present."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "There are other rare clefts of the face, such as Tessier 0 cleft, which affects the middle of the face.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Numbers “0” and “14” are median craniofacial dysgraphia, and Tessier's number “30” is the caudal or mandibular extension of number “0” cleft, whereas “14” is its cranial extension."
+        }
+      ],
+      "name": "Other facial clefts"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This operation repairs the gap in the jaw bone. It can be done at the same time as the lip surgery or later, when the child is around 7-8 years old. The bone is held together with wires or a bone graft.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The traditional school advocates a two-stage procedure, which is a separate repair of soft tissue (lip and tongue), followed by hard tissue repair (mandibular process reduction and repair with graft) when the child is around 7–8 years of age to prevent damage to developing tooth buds."
+        },
+        {
+          "src": "S2",
+          "quote": "The recent trend is following a single-stage repair of both soft tissue and mandibular bone defect in the 1st year of life."
+        },
+        {
+          "src": "S2",
+          "quote": "It involves approximation of the mandibular processes by interosseous wiring to stabilize mandibular processes bilaterally by a fibrous union."
+        }
+      ],
+      "name": "Jaw bone surgery",
+      "use": "To repair the gap in the jaw bone",
+      "watch": "There is a risk of damaging the developing teeth if the surgery is done too early.",
+      "standing": "In use"
+    },
+    {
+      "text": "A speech therapist can help the child to learn to talk clearly. This is usually started when the child is 3-5 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 3–5 years, speech evaluation and therapy, Revision surgeries of soft tissues, release of flexion contractures if required."
+        }
+      ],
+      "name": "Speech therapy",
+      "use": "To help the child talk clearly",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Braces may be needed to straighten the teeth and help the jaws grow properly. This is usually done when the child is 8-10 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 8–10 years, few authors advocate mandibular cleft repair after mandibular incisors erupt, rib/iliac crest graft secured with bone plating; orthodontic treatment might be required at this stage."
+        }
+      ],
+      "name": "Orthodontic treatment",
+      "use": "To straighten the teeth and help the jaws grow",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Babies with this condition may find it hard to feed, as they cannot make a good seal with their lips. Special feeding equipment, like a Haberman's nipple, may be needed. After surgery, the baby may need to be fed with a syringe or spoon for a short time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unoperated cleft infants are very commonly undernourished, as lip seals are difficult to achieve."
+        },
+        {
+          "src": "S2",
+          "quote": "The feeding route should be established by spoon-feeding or special feeders such as Haberman's nipple and Mead Johnson cleft palate nurser if available."
+        },
+        {
+          "src": "S2",
+          "quote": "Immediately after repair of the lip, feeding with a syringe, cup, or spoon is recommended to avoid dehiscence of the suture line."
+        }
+      ],
+      "title": "Feeding"
+    },
+    {
+      "text": "Some children may have problems with their speech, especially with sounds made with the lips. Speech therapy can help them to learn to talk clearly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In MMC, the lower lip is incompetent, hypotonic, and scarred after lip repair, thus compromising these sibilants and bilabial sounds."
+        },
+        {
+          "src": "S2",
+          "quote": "At 3–5 years, speech evaluation and therapy, Revision surgeries of soft tissues, release of flexion contractures if required."
+        }
+      ],
+      "title": "Talking"
+    },
+    {
+      "text": "Having a visible difference can be hard for a child and their family. It is important to get support from a psychologist or counselor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The psychological impact of the mandibular cleft is major, and parents require counseling soon after birth."
+        }
+      ],
+      "title": "Emotional well-being"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should the jaw bone be repaired?",
+      "a": {
+        "text": "Some doctors think the jaw bone should be repaired early, in the first year of life, at the same time as the lip surgery. They believe this gives the best chance of the jaw growing normally.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "One school of thought promotes early repair of both hard and soft tissues simultaneously as a single procedure in the 1st year of life for a better prognosis of function and development."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other doctors think the jaw bone should be repaired later, when the child is around 7-8 years old. They are worried that early surgery could damage the developing teeth.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The traditional school advocates a two-stage procedure, which is a separate repair of soft tissue (lip and tongue), followed by hard tissue repair (mandibular process reduction and repair with graft) when the child is around 7–8 years of age to prevent damage to developing tooth buds."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the full name of my child's condition?",
+        "What other parts of the body might be affected?",
+        "What tests do we need to do to check for other problems?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the benefits and risks of the operation?",
+        "When is the best time to have the surgery?",
+        "What will my child need to do after the operation to help it heal?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How will we know if the surgery has worked?",
+        "What other treatments will my child need, like speech therapy or braces?",
+        "Who can help us if we have any worries about my child's appearance or health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Why does this condition happen? We know it is caused by a problem with the way the jaw develops in early pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The development of the MMC is either due to failure of fusion of a pair of first brachial arches or failure of mesodermal penetration in the midline."
+        }
+      ]
+    },
+    {
+      "text": "Are there any new treatments that will work better? Some new treatments, like bone morphogenetic proteins, are being studied, but we do not yet know if they are safe and effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The new procedural innovation also advocates the use of bone morphogenic proteins (Sheckter et al.) in narrow defects to minimize morbidity associated with an additional harvest site; however, this requires more evidence."
+        }
+      ]
+    }
+  ]
+}

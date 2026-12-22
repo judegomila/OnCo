@@ -1,0 +1,431 @@
+{
+  "orpha": "719766",
+  "slug": "photic-retinopathy",
+  "name": "Photic retinopathy",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:719766",
+      "url": "https://www.orpha.net/en/disease/detail/719766",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Timofte 2025: Photic Retinopathy: Diagnosis and Management of This Phototoxic Maculopathy",
+      "url": "https://doi.org/10.3390/life15040639",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "NCT07869511: OCTA Evaluated the Efficacy of Glucocorticoid Retrobulbar Injection in Retinal Photo-injury",
+      "url": "https://clinicaltrials.gov/study/NCT07869511",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Photic retinopathy is an uncommon eye condition where too much light damages the retina, the light-sensitive layer at the back of the eye. It can cause blurred sight or a blind spot in the middle or near the middle of what you see.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Photic retinopathy is an uncommon clinical entity characterized by retinal damage brought on by excessive exposure to light without protection."
+      },
+      {
+        "src": "S2",
+        "quote": "Patients typically present with bilateral but asymmetric symptoms, including reduced visual acuity, central or paracentral scotomas, photophobia, metamorphopsia, and headaches."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Photic retinopathy is a group of conditions caused by too much light hitting the retina. It can happen from looking at the sun or a solar eclipse without protection, or from laser pointers, welding arcs, or surgical microscopes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Photic retinopathy is an uncommon clinical entity characterized by retinal damage brought on by excessive exposure to light without protection. It encompasses several distinct clinical categories, including solar maculopathy, handheld laser maculopathy, arc welding maculopathy, and iatrogenic macular degeneration."
+        },
+        {
+          "src": "S2",
+          "quote": "These clinical entities result from exposure to diverse light sources, such as solar radiation, laser pointers, welding arcs, and operating microscopes during ophthalmic procedures."
+        }
+      ]
+    },
+    {
+      "text": "The damage is thought to come from heat and chemical changes in the retina. A leading theory is that a toxic product made from vitamin A harms the retinal pigment epithelium, the layer that supports the light-sensing cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of photic retinopathy is a complex and intricate process involving various mechanisms, including photothermal and photochemical injury of the retina."
+        },
+        {
+          "src": "S2",
+          "quote": "One of the leading hypotheses regarding the pathophysiology of photic retinopathy involves the production of a toxic photoproduct derived from vitamin A at the time of exposure to intense light. This photoproduct is presumed to have a toxic effect on the retinal pigment epithelium (RPE), leading to the development of characteristic alterations observed in photic retinopathy."
+        }
+      ]
+    },
+    {
+      "text": "Most people get better on their own within a few weeks to six months. No special treatment is usually needed. In rare cases, damage to the retina can cause long-term vision loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After exposure, most people can recover on their own in a matter of weeks to six months without the need for special care."
+        },
+        {
+          "src": "S2",
+          "quote": "In rare cases, retinal damage can result in long-term vision loss and severe limitations in the patient’s ability to carry out everyday tasks, since destructive effects of UV light on the retina are possible."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a careful history of light exposure and eye scans, especially optical coherence tomography (OCT). OCT can show changes in the retinal layers and help doctors track healing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A thorough history helps to establish the exposure timeline and subsequent symptoms to determine the severity of the retinal damage."
+        },
+        {
+          "src": "S2",
+          "quote": "OCT provides high-resolution sectional images of the retina, enabling detailed observation of the modifications following photic injury, identifying disruptions within the retinal layers, and monitoring the capacity for visual recovery or further deterioration."
+        }
+      ]
+    },
+    {
+      "text": "There is no proven medicine for this condition. Steroids have been tried, but results are inconsistent and they carry risks such as central serous chorioretinopathy. Prevention, such as using protective welding helmets, is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic corticosteroids have been utilized because of their strong anti-inflammatory properties, although there are currently no recommendations for their use in the treatment of acute photic retinopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, the results of using systemic corticosteroids in patients with photic retinopathy have been inconsistent to date."
+        },
+        {
+          "src": "S2",
+          "quote": "ophthalmologists should thus determine how long it has been since the initial exposure and should pay attention when administering systemic corticosteroids due to the possibility of systemic adverse effects, and the development of central serous chorioretinopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Prevention focuses on using protective welding helmets with appropriate filters to block harmful wavelengths and limiting direct exposure to welding arcs to prevent cumulative retinal injury."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most people recover fully within weeks to six months without special treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After exposure, most people can recover on their own in a matter of weeks to six months without the need for special care."
+        }
+      ],
+      "value": "Weeks to six months"
+    },
+    {
+      "text": "Looking at the sun or a solar eclipse without protection is the most recognised cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite the fact that direct gazing at the sun or a solar eclipse without the necessary protection is the most recognized cause, other factors such as welding, unprotected sunbathing, laser pointer exposure, and even reflections from surfaces including water, sand, or snow have also been noticed in the past years."
+        }
+      ],
+      "value": "Sunlight"
+    },
+    {
+      "text": "The condition can affect people of all ages, from young children to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "It is not inherited and is not caused by a gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Too much light, such as from solar radiation, laser pointers, welding arcs, or operating microscopes, enters the eye and reaches the retina.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These clinical entities result from exposure to diverse light sources, such as solar radiation, laser pointers, welding arcs, and operating microscopes during ophthalmic procedures."
+        }
+      ]
+    },
+    {
+      "text": "The light causes heat and chemical changes that damage the retina.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of photic retinopathy is a complex and intricate process involving various mechanisms, including photothermal and photochemical injury of the retina."
+        }
+      ]
+    },
+    {
+      "text": "The fovea is the part of the retina responsible for sharp central vision. It is especially at risk from light damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The fovea, the unit responsible for sharp central vision, is particularly vulnerable to light-induced impairment due to its high concentration of photoreceptor cells."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms such as blurred vision, a blind spot in the centre of sight, or distorted vision.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients typically present with bilateral but asymmetric symptoms, including reduced visual acuity, central or paracentral scotomas, photophobia, metamorphopsia, and headaches."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children and young adults can be affected, especially by laser pointers or looking at the sun.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Suitable patient education is essential, particularly for younger patients whose interest regarding lasers and eclipses might expose them to several cycles of optical radiation."
+        }
+      ],
+      "age": "Children and young adults",
+      "title": "Children and young adults"
+    },
+    {
+      "text": "Adults who work with welding or lasers are at risk if they do not wear protective eyewear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "lifeguards, ski instructors, laser engineers, welders, and others who operate in bright light conditions require appropriate protection."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    },
+    {
+      "text": "People whose eyes have no natural lens may be at higher risk from solar retinopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since intraocular lenses utilized for cataract surgery typically include ultraviolet (UV) protection, the risk of solar retinopathy is exacerbated in aphakic eyes."
+        }
+      ],
+      "age": "",
+      "title": ""
+    }
+  ],
+  "body": [
+    {
+      "text": "The fovea, the part of the retina responsible for sharp central vision, is particularly vulnerable to light damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The fovea, the unit responsible for sharp central vision, is particularly vulnerable to light-induced impairment due to its high concentration of photoreceptor cells."
+        }
+      ],
+      "part": "Retina",
+      "name": "Fovea"
+    },
+    {
+      "text": "Central vision is reduced, and a blind spot or distortion may appear in the middle of what you see.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients typically present with bilateral but asymmetric symptoms, including reduced visual acuity, central or paracentral scotomas, photophobia, metamorphopsia, and headaches."
+        }
+      ],
+      "part": "Vision",
+      "name": "Vision"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A careful account of what happened helps to work out when the light exposure occurred and what symptoms followed. This helps to judge how badly the retina is damaged.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A thorough history helps to establish the exposure timeline and subsequent symptoms to determine the severity of the retinal damage."
+        }
+      ]
+    },
+    {
+      "text": "Optical coherence tomography (OCT) provides high-resolution images of the retina. It can show disruptions within the retinal layers and help monitor recovery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "OCT provides high-resolution sectional images of the retina, enabling detailed observation of the modifications following photic injury, identifying disruptions within the retinal layers, and monitoring the capacity for visual recovery or further deterioration."
+        }
+      ]
+    },
+    {
+      "text": "Other tests, such as a test of the retina's electrical activity, may be used to check how well the retina is working.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While OCT focuses on structural changes, it can also be tied in with functional testing (microperimetry or electroretinography) to assess the clinical impact of the retinal damage."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In children, photic retinopathy can be mistaken for a macular dystrophy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All clinicians should be aware of the potential for misdiagnosis with macular dystrophy in children."
+        }
+      ],
+      "name": "Macular dystrophy"
+    },
+    {
+      "text": "Damage to the macula caused by medical equipment, such as operating microscopes or bright examination lights, can look like other light-related retinal injuries. The main differences are how large the damage is and whether it sits above or below the fovea, the centre of the retina. This is because the person being examined does not stare directly into the light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iatrogenic maculopathy, due to extended exposure to operating microscopes or examination phototoxicity, displays OCT changes ranging from subtle ellipsoid zone alterations in mild cases to pronounced outer retinal atrophy and cystoid spaces in severe cases. These cystoid spaces may emulate parafoveal telangiectasia, entangling differential diagnosis. Lesions are similar to other forms of photic retinopathy; the main differences are the extent of the lesion and the location above or below the fovea because the subjects do not focus into the light."
+        }
+      ],
+      "name": "Iatrogenic maculopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A retrospective observational study is evaluating whether a steroid injection behind the eye can help people with retinal photo-injury.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The goal of this retrospective observational study is to evaluate the effectiveness of retrobulbar glucocorticoid injection in patients with retinal photo-injury."
+        }
+      ],
+      "name": "Retrobulbar glucocorticoid injection",
+      "use": "To evaluate if it improves visual outcomes and retinal structure",
+      "watch": "This is a study, not a standard treatment",
+      "standing": "In trials"
+    },
+    {
+      "text": "Oral corticosteroids, such as systemic steroids, have been used for acute photic retinopathy because of their anti-inflammatory properties, but results have been inconsistent and there are no current recommendations for their use. They may be considered only in the initial period after exposure, with caution because of possible systemic adverse effects and the development of central serous chorioretinopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic corticosteroids have been utilized because of their strong anti-inflammatory properties, although there are currently no recommendations for their use in the treatment of acute photic retinopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, the results of using systemic corticosteroids in patients with photic retinopathy have been inconsistent to date."
+        },
+        {
+          "src": "S2",
+          "quote": "Nevertheless, the advantages of corticosteroids appear to be restricted to the initial period following exposure to light. For this reason, ophthalmologists should thus determine how long it has been since the initial exposure and should pay attention when administering systemic corticosteroids due to the possibility of systemic adverse effects, and the development of central serous chorioretinopathy."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Acute photic retinopathy",
+      "watch": "Inconsistent results; no current recommendations; possible systemic adverse effects and central serous chorioretinopathy",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Photic retinopathy is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who work in bright light conditions, such as welders, laser engineers, or ski instructors, require appropriate protection to prevent injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "lifeguards, ski instructors, laser engineers, welders, and others who operate in bright light conditions require appropriate protection."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "It is important to avoid looking directly at the sun or a solar eclipse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the greatest preventative measure is definitely to avoid looking at the sun or watching solar eclipses, while lifeguards, ski instructors, laser engineers, welders, and others who operate in bright light conditions require appropriate protection."
+        }
+      ],
+      "title": "Everyday life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What caused the damage to my retina?",
+        "How severe is the damage, and what does that mean for my vision?",
+        "What tests do I need to monitor my recovery?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Is my vision improving, and how long might recovery take?",
+        "Are there any signs that the damage is permanent?",
+        "What should I do if my symptoms get worse?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How can I protect my eyes from further light damage?",
+        "Are there any activities I should avoid?",
+        "When should I come back for another check-up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms behind photic retinopathy are not fully understood, although several theories have been proposed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact mechanisms behind photic retinopathy are not entirely understood, but several hypotheses have been brought forward to explain the noticed pathophysiological changes."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear if antioxidants improve visual recovery in people with photic retinopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, it is uncertain if antioxidant supplementation in cases of photic retinopathy might improve visual recovery, even though antioxidants lower the risk of age-related macular degeneration development and have some positive effects in animal models of phototoxicity."
+        }
+      ]
+    },
+    {
+      "text": "More research may help clarify the effectiveness of steroids and antioxidants in treating chronic or one-time ultraviolet damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More research may assist clarify the effectiveness of corticosteroids and/or antioxidants in treating individuals with chronic or one-time UV damage, trying to better understand how these drugs can improve the structural and functional recovery of the damaged retina."
+        }
+      ]
+    }
+  ]
+}

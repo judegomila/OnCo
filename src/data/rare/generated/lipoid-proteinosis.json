@@ -1,0 +1,600 @@
+{
+  "orpha": "530",
+  "slug": "lipoid-proteinosis",
+  "name": "Lipoid proteinosis",
+  "synonyms": [
+    "Hyalinosis cutis et mucosae",
+    "Urbach-Wiethe disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:530",
+      "url": "https://www.orpha.net/en/disease/detail/530",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ally 2018: The management of laryngeal lipoid proteinosis",
+      "url": "https://doi.org/10.1017/s0022215118001329",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Jahanimoghadam 2022: Oral Manifestations and Dental Management Considerations of Lipoid Proteinosis: A Case Report and Review of Literature",
+      "url": "https://doi.org/10.30476/dentjods.2021.89748.1435",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Koen 2016: Translational neuroscience of basolateral amygdala lesions: Studies of Urbach-Wiethe disease",
+      "url": "https://doi.org/10.1002/jnr.23731",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Shah 2022: Lipoid proteinosis: Review of Indian cases",
+      "url": "https://doi.org/10.4103/jomfp.jomfp_249_21",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Cocchi 2024: Laryngeal features in Lipoid proteinosis: a systematic review and meta-analysis of individual participant data",
+      "url": "https://doi.org/10.1007/s00405-024-08713-x",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Bueno-Molina 2024: Advances in treatment for lipoid proteinosis (Urbach-Wiethe disease): a case report and systematic review",
+      "url": "https://doi.org/10.1093/ced/llae039",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Lipoid proteinosis is a rare inherited condition in which a sticky material builds up in the skin and the lining of the mouth and throat. It usually starts with a hoarse voice in infancy, followed by waxy skin bumps and a thickened tongue.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Lipoid proteinosis is a rare autosomal recessive disorder caused by mutations in the extracellular matrix protein 1 gene. It is characterised by deposition of hyaline material in the skin and mucous membranes."
+      },
+      {
+        "src": "S3",
+        "quote": "The first clinical manifestation is hoarseness, often recognized immediately after birth."
+      },
+      {
+        "src": "S3",
+        "quote": "Other mucocutaneous manifestations usually occur in the first two years of life, they present as waxy papules, blisters, acneiform scarring and a progressive thickening of the skin and oral mucosa."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lipoid proteinosis is a condition passed down from both parents. It is linked to changes in the ECM1 gene on chromosome 1q21. These changes affect how the body handles certain fats, which can lead to build-ups of a glassy material in the lining of the upper throat, nose, mouth and skin. Fewer than 500 cases have been reported in medical records.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "studies indicate that a homozygous or compound heterozygous mutation in the extracellular matrix gene 1 (ECM1) on chromosome 1q21 is related to the condition."
+        },
+        {
+          "src": "S3",
+          "quote": "The mutated ECM1 gene generates abnormalities in the glycolipid or sphingolipid pathway, causing deposits of hyaline material in the mucous membranes of the upper aerodigestive tract and skin."
+        },
+        {
+          "src": "S6",
+          "quote": "It is estimated that <500 cases of LP have been described in the literature"
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for lipoid proteinosis, and treatment is aimed at managing the symptoms. Medicines such as acitretin have been tried with mixed results. The condition is usually slow to progress and is generally not life-threatening, though rare cases of airway blockage have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no definitive cure for this disease and the treatment is symptomatic in most cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Several medications have been considered for the treatment of skin lesions including dimethyl sulfoxide, etretinate and its active metabolite acitretin, intralesional heparin, and D-penicillamine. However, none of these medicines has shown consistently good results."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease is slowly progressive and commonly has a benign course."
+        },
+        {
+          "src": "S3",
+          "quote": "Although this condition is rarely life threatening but death has been reported due to respiratory obstruction."
+        }
+      ]
+    },
+    {
+      "text": "Some people with the condition develop calcium deposits in the brain, particularly in the amygdala. This has been linked to changes in behaviour, memory, and emotional control. The condition can also affect the eyes, causing clouding of the cornea, and the teeth, leading to missing or small teeth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neuroimaging studies have revealed a pattern of brain calcification often but not exclusively leading to selective bilateral amygdala damage."
+        },
+        {
+          "src": "S3",
+          "quote": "Epilepsy, mental dysfunction, and neuropsychiatric abnormalities have been reported when intracranial calcifications were evident."
+        },
+        {
+          "src": "S3",
+          "quote": "studies revealed other complications such as corneal opacities or secondary glaucoma due to infiltration in the trabeculae"
+        },
+        {
+          "src": "S3",
+          "quote": "dental anomalies such as hypoplasia or aplasia of teeth"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "First sign",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hoarseness was described in all LP cases and clearly stated as the onset symptom in 68.8%."
+        }
+      ],
+      "value": "Hoarse voice"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the mean age at diagnosis was 15 years (CI: 10.00-30.00)."
+        }
+      ],
+      "value": "15 years"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Difficulty breathing. This can happen if material builds up in the airway and blocks it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although this condition is rarely life threatening but death has been reported due to respiratory obstruction."
+        }
+      ],
+      "sign": "Trouble breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the ECM1 gene leads to abnormalities in the glycolipid or sphingolipid pathway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mutated ECM1 gene generates abnormalities in the glycolipid or sphingolipid pathway, causing deposits of hyaline material in the mucous membranes of the upper aerodigestive tract and skin."
+        }
+      ]
+    },
+    {
+      "text": "This causes a glass-like material to build up in the skin and mucous membranes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterised by deposition of hyaline material in the skin and mucous membranes."
+        }
+      ]
+    },
+    {
+      "text": "The material builds up on the vocal cords, which makes the baby's voice sound hoarse or weak.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This scrawniness in the crying voice of an infant is due to hyaline deposition in the laryngeal mucosa."
+        }
+      ]
+    },
+    {
+      "text": "In the first two years of life, the material spreads to the skin and mouth, causing waxy bumps, blisters, and a progressive thickening of the skin and oral mucosa.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other mucocutaneous manifestations usually occur in the first two years of life, they present as waxy papules, blisters, acneiform scarring and a progressive thickening of the skin and oral mucosa."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the condition leads to a pattern of brain calcification, which can result in selective bilateral amygdala damage.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neuroimaging studies have revealed a pattern of brain calcification often but not exclusively leading to selective bilateral amygdala damage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first two years of life, waxy bumps, blisters, and acne-like scarring appear on the skin. The tongue and mouth lining also start to thicken.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other mucocutaneous manifestations usually occur in the first two years of life, they present as waxy papules, blisters, acneiform scarring and a progressive thickening of the skin and oral mucosa."
+        }
+      ],
+      "age": "First two years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "As the disease progresses, the scarring can make the skin stiff. The tongue may become hard, and the lingual frenum may become thick and short, which limits its movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lesions were healed by scaring and for that reason, the body parts slowly started to become stiff."
+        },
+        {
+          "src": "S3",
+          "quote": "His tongue had a hard consistency and the lingual frenum was thick, short and indurated, which limited its movement."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In some people, calcium deposits form in the brain over time. This can be linked to seizures, memory problems, or changes in behaviour.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epilepsy, mental dysfunction, and neuropsychiatric abnormalities have been reported when intracranial calcifications were evident. These findings were more evident in patients with longer disease duration."
+        }
+      ],
+      "age": "Over time",
+      "title": "Long-term"
+    }
+  ],
+  "body": [
+    {
+      "text": "Waxy bumps, blisters, and acne-like scarring. The skin can become thick and yellow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other mucocutaneous manifestations usually occur in the first two years of life, they present as waxy papules, blisters, acneiform scarring and a progressive thickening of the skin and oral mucosa."
+        },
+        {
+          "src": "S6",
+          "quote": "In the second stage, deposits increase in the dermis, and the skin becomes thickened, yellowed and waxy."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The vocal cords can become thickened, causing a hoarse voice. In rare cases, the airway can become blocked.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This scrawniness in the crying voice of an infant is due to hyaline deposition in the laryngeal mucosa."
+        },
+        {
+          "src": "S3",
+          "quote": "Although this condition is rarely life threatening but death has been reported due to respiratory obstruction."
+        }
+      ],
+      "part": "Voice and airway",
+      "name": "Voice and airway"
+    },
+    {
+      "text": "Small, beaded bumps can form along the eyelash line. The cornea can also become cloudy, and in some cases, pressure in the eye can rise.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A characteristic feature of this disease is moniliform blepharosis presented as multiple, beaded papules along the eyelash line."
+        },
+        {
+          "src": "S3",
+          "quote": "studies revealed other complications such as corneal opacities or secondary glaucoma due to infiltration in the trabeculae"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Calcium deposits can form in the brain, particularly in the amygdala. This can be linked to seizures, memory problems, and changes in behaviour.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neuroimaging studies have revealed a pattern of brain calcification often but not exclusively leading to selective bilateral amygdala damage."
+        },
+        {
+          "src": "S3",
+          "quote": "Epilepsy, mental dysfunction, and neuropsychiatric abnormalities have been reported when intracranial calcifications were evident."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some people are missing teeth, or their teeth may be smaller than usual.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "dental anomalies such as hypoplasia or aplasia of teeth"
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic analysis of the ECM1 gene is performed in some cases. In one review, genetic testing was done in 43.5% of the cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In 43.5% of cases, genetic analysis of the ECM1 gene was performed and exon 6 was the most frequently altered portion."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other skin diseases, such as erythropoietic protoporphyria or amyloidosis. A biopsy is important to tell the difference.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is mandatory to confirm histopathologically to differentiate from amyloidosis or erythropoietic protoporphyria."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes skin lesions, but they are usually only in areas that are exposed to the sun. It does not affect the mouth, and people often report sensitivity to light. A biopsy can tell the difference, as the material in lipoid proteinosis is found around sweat glands.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Erythropoietic protoporphyria presents with similar skin lesions but they are confined to sun exposed areas. Oral involvement is not seen in erythropoietic protoporphyria and most patients report photosensitivity."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, in erythropoietic protoporphyria deposition of PAS-positive material never occur around sweat glands."
+        }
+      ],
+      "name": "Erythropoietic protoporphyria"
+    },
+    {
+      "text": "A biopsy is needed to tell it apart from lipoid proteinosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is mandatory to confirm histopathologically to differentiate from amyloidosis or erythropoietic protoporphyria."
+        }
+      ],
+      "name": "Amyloidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A medicine taken by mouth that has been used to treat the skin lesions. One review found it may be helpful with fewer side effects than other medicines, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Low-dose oral acitretin could have potential in managing LP, exhibiting fewer side-effects compared with other therapeutic agents."
+        },
+        {
+          "src": "S9",
+          "quote": "Further research is needed to establish more comprehensive and evidence-based treatment guidelines."
+        }
+      ],
+      "name": "Acitretin",
+      "use": "Skin lesions",
+      "watch": "More research is needed",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine that has been used to treat the skin lesions, but it has not shown consistently good results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Several medications have been considered for the treatment of skin lesions including dimethyl sulfoxide, etretinate and its active metabolite acitretin, intralesional heparin, and D-penicillamine. However, none of these medicines has shown consistently good results."
+        }
+      ],
+      "name": "Etretinate",
+      "use": "Skin lesions",
+      "watch": "No consistently good results",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine that has been used to treat the skin lesions, but it has not shown consistently good results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Several medications have been considered for the treatment of skin lesions including dimethyl sulfoxide, etretinate and its active metabolite acitretin, intralesional heparin, and D-penicillamine. However, none of these medicines has shown consistently good results."
+        }
+      ],
+      "name": "Dimethyl sulfoxide",
+      "use": "Skin lesions",
+      "watch": "No consistently good results",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine that has been used to treat the skin lesions, but it has not shown consistently good results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Several medications have been considered for the treatment of skin lesions including dimethyl sulfoxide, etretinate and its active metabolite acitretin, intralesional heparin, and D-penicillamine. However, none of these medicines has shown consistently good results."
+        }
+      ],
+      "name": "Penicillamine",
+      "use": "Skin lesions",
+      "watch": "No consistently good results",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure that can be used to clear the airway and improve the voice. It can also be used for the eyelids. In one small study, it helped control symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patients underwent interval laser microlaryngoscopy to debulk disease but minimise mucosal injury and scarring, using a 'pepper pot' technique."
+        },
+        {
+          "src": "S2",
+          "quote": "Both had adequate symptom control."
+        },
+        {
+          "src": "S3",
+          "quote": "As for the eyelid and aero digestive tract lesions, carbon dioxide laser is an option, which should also be considered."
+        }
+      ],
+      "name": "Laser surgery",
+      "use": "Airway and eyelids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure that can be used for skin lesions that do not improve with medicine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dermabrasion may be recommended to patients whose skin lesions would not improve by the routine oral medications."
+        }
+      ],
+      "name": "Dermabrasion",
+      "use": "Skin lesions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that can be used to treat seizures if they occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anticonvulsants are prescribed for patients with frequent seizures."
+        }
+      ],
+      "name": "Anticonvulsants",
+      "use": "Seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect a child's appearance and voice, which can lead to feelings of self-consciousness and make it hard to fit in. One case report described a child who had to miss school because of these issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "psychosocial issues regarding his appearance and quality of voice had led to absenteeism from school."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "The condition can be distressing, and the changes in appearance and voice can affect a person's confidence and quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The extensive skin lesions and hoarseness can lead to severe psychosocial issues."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The thickening of the skin and mouth can make it hard to open the mouth fully or move the tongue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "mouth opening was restricted, with maximal interincisal opening limited to 20mm."
+        },
+        {
+          "src": "S3",
+          "quote": "His tongue had a hard consistency and the lingual frenum was thick, short and indurated, which limited its movement."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "The condition is slow to progress. The skin and mouth changes can get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease is slowly progressive and commonly has a benign course."
+        },
+        {
+          "src": "S3",
+          "quote": "These findings were more evident in patients with longer disease duration."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the likely cause of my child's hoarse voice?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who else on the team will be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the goals of treatment for my child?",
+        "What are the possible side effects of the medicines we are considering?",
+        "How often will we need to have check-ups?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "How might this condition affect my child's school life?",
+        "What support is available for my child's mental health?",
+        "Can we have genetic counselling for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood, although it is known to be linked to a change in the ECM1 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, the exact etiology of LP is unknown but studies indicate that a homozygous or compound heterozygous mutation in the extracellular matrix gene 1 (ECM1) on chromosome 1q21 is related to the condition."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to find the best way to treat the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Further research is needed to establish more comprehensive and evidence-based treatment guidelines."
+        }
+      ]
+    }
+  ]
+}

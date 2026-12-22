@@ -1,0 +1,453 @@
+{
+  "orpha": "2762",
+  "slug": "progressive-osseous-heteroplasia",
+  "name": "Progressive osseous heteroplasia",
+  "synonyms": [
+    "Familial ectopic ossification",
+    "POH"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2762",
+      "url": "https://www.orpha.net/en/disease/detail/2762",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yin 2026: Clinical and genetic features, surgical management, and longitudinal follow-up in two children with progressive osseous heteroplasia",
+      "url": "https://doi.org/10.3389/fgene.2026.1883125",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shah 2026: Management of Complete Pediatric Extraarticular Ankylosis of the Temporomandibular Joint Progressive Osseous Heteroplasia",
+      "url": "https://doi.org/10.1097/scs.0000000000013233",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Elli 2021: Pseudohypoparathyroidism, acrodysostosis, progressive osseous heteroplasia: different names for the same spectrum of diseases?",
+      "url": "https://doi.org/10.1007/s12020-020-02533-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ma 2023: Progressive osseous heteroplasia in a 5-year-old boy with a novel mutation in exon 2 of GNAS: a case presentation and literature review",
+      "url": "https://doi.org/10.1186/s12891-023-06371-4",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Progressive osseous heteroplasia is a rare condition where extra bone forms in the skin and deeper tissues. It usually starts in early childhood and can limit joint movement.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Progressive osseous heteroplasia (POH) is an ultrarare disorder characterized by heterotopic ossification that progresses from the skin and subcutaneous tissues into deeper connective tissues."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood, Infancy."
+      },
+      {
+        "src": "S1",
+        "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive osseous heteroplasia (POH) is an ultrarare disorder where bone forms in soft tissues that should not have it. The process usually starts in the skin and fat, then moves into deeper connective tissue over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive osseous heteroplasia (POH) is an ultrarare disorder characterized by heterotopic ossification that progresses from the skin and subcutaneous tissues into deeper connective tissues."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in the GNAS gene. Most people with POH have a change on the copy of the gene inherited from their father. Some cases involve a change that happens after fertilization, meaning only some cells carry it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most affected individuals harbor heterozygous inactivating variants in GNAS , whereas postzygotic mosaic variants have rarely been described."
+        },
+        {
+          "src": "S6",
+          "quote": "This usually results from an inactivating mutation of the paternal GNAS gene."
+        }
+      ]
+    },
+    {
+      "text": "There are no standard treatment guidelines for POH. Management is supportive and focuses on educating patients and improving their quality of life. Surgery is sometimes used, but the bone can grow back after it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are currently no evidence-based guidelines for its management"
+        },
+        {
+          "src": "S6",
+          "quote": "POH management is supportive, with a focus on educating patients and improving their quality of life."
+        },
+        {
+          "src": "S6",
+          "quote": "Recurrence of lesions in POH following resection is common, and the recurrent lesions tend to be larger in size."
+        }
+      ]
+    },
+    {
+      "text": "POH is included in a proposed wider group of conditions called inactivating PTH/PTHrP signaling disorders. It can look similar to other conditions in this group, such as pseudopseudohypoparathyroidism, which makes diagnosis and genetic advice difficult.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical and molecular overlap among PHP subtypes and with different but related disorders make both differential diagnosis and genetic counseling challenging."
+        },
+        {
+          "src": "S4",
+          "quote": "Recently, a proposal to group all these conditions under the novel term \"inactivating PTH/PTHrP signaling disorders (iPPSD)\" was promoted"
+        },
+        {
+          "src": "S4",
+          "quote": "Pseudopseudohypoparathyroidism (PPHP) is defined as the presence of the AHO phenotype in the absence of PTH resistance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "POH commonly presents in infancy and childhood (average onset age 2.34 years)"
+        }
+      ],
+      "value": "Average age 2.34 years"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Limited joint movement"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This usually results from an inactivating mutation of the paternal GNAS gene."
+        }
+      ],
+      "value": "GNAS gene change"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the GNAS gene means the body's cells do not process certain signals correctly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This usually results from an inactivating mutation of the paternal GNAS gene."
+        },
+        {
+          "src": "S4",
+          "quote": "The investigation of the pathogenetic mechanism confirmed that the metabolic defect underlying the disease was the lack of responsiveness to the action of PTH in target tissues due to a defective activity of the alpha subunit of the heterotrimeric stimulatory G protein (Gsα) caused by inactivating (epi)genetic defects at the GNAS locus."
+        }
+      ]
+    },
+    {
+      "text": "This leads to extra bone forming in the skin and the fat just under it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "within the dermis and subcutaneous fat as primary osteoma cutis"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the extra bone spreads into deeper connective tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "progresses from the skin and subcutaneous tissues into deeper connective tissues"
+        }
+      ]
+    },
+    {
+      "text": "As the bone grows, it can stiffen joints and limit movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ossifications cause severe ankyloses of affected joints and focal growth retardation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: The condition usually starts in the first few years of life. Hard lumps under the skin are a common feature.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "POH commonly presents in infancy and childhood (average onset age 2.34 years)"
+        },
+        {
+          "src": "S1",
+          "quote": "Subcutaneous nodule: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: The extra bone can continue to grow and spread into deeper tissues. This can lead to stiff joints and pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "then gradually extends to involve deep connective tissues during childhood"
+        },
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bone pain: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hard lumps can form under the skin. This is a very frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Subcutaneous nodule: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin and soft tissue",
+      "name": "Lumps under the skin"
+    },
+    {
+      "text": "The extra bone can fuse joints together, a condition called ankylosis. This can make it hard to move the arms, legs, or jaw.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ossifications cause severe ankyloses of affected joints"
+        },
+        {
+          "src": "S6",
+          "quote": "In most patients with POH, ossification was predominantly seen in the extremities (83%, 34/41)"
+        },
+        {
+          "src": "S3",
+          "quote": "A 12-year-old girl presented with progressive, painless trismus and facial dermal calcifications"
+        }
+      ],
+      "part": "Joints",
+      "name": "Stiff or fused joints"
+    },
+    {
+      "text": "The extra bone can affect how normal bones grow.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ossifications cause severe ankyloses of affected joints and focal growth retardation."
+        }
+      ],
+      "part": "Bones",
+      "name": "Growth changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose POH by looking at the symptoms. A genetic test can confirm the diagnosis by looking for a change in the GNAS gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the diagnosis of PHP and related disorders are primarily clinical diagnoses and the identification of the molecular cause should be performed subsequently as a confirmation"
+        },
+        {
+          "src": "S6",
+          "quote": "Whole-exome sequencing was performed to confirm the diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "A de novo heterozygous inactivating mutation (c.175C > T, p. Q59X) was identified in exon 2 of the GNAS gene."
+        }
+      ]
+    },
+    {
+      "text": "Because POH is so rare and starts slowly, it can be hard to diagnose at first. It can be mistaken for other conditions that cause bone to form in soft tissue.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with POH are often diagnosed late owing to the rarity of the disease and its gradual onset."
+        },
+        {
+          "src": "S6",
+          "quote": "There was a high suspicion of fibrodysplasia ossificans progressiva (FOP) due to the massive heterotopic ossification."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition where extra bone forms in soft tissue. POH can be mistaken for FOP, but people with POH do not usually have the malformed toes or breathing problems seen in FOP.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Unlike other conditions such as fibrodysplasia ossificans progressiva (FOP), patients with POH do not experience respiratory failure."
+        },
+        {
+          "src": "S6",
+          "quote": "FOP was ruled out because the patient showed no signs of inflammatory soft tissue swelling or malformed great toes."
+        }
+      ],
+      "name": "Fibrodysplasia ossificans progressiva (FOP)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical therapy is used to help keep joints moving.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Physical therapy was recommended to preserve movement."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To keep joints moving",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to remove extra bone. However, the bone can grow back after surgery, and it may be larger than before.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recurrence of lesions in POH following resection is common, and the recurrent lesions tend to be larger in size."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove extra bone",
+      "watch": "The bone can grow back, sometimes larger than before.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "POH is usually inherited in an autosomal dominant way. This means a child can get it from one parent. Some cases are caused by a new change in the GNAS gene that was not present in either parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "A de novo mutation (c.175C > T, p.Q59X) in exon 2 of the GNAS gene was identified"
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Most cases are linked to a change in the copy of the GNAS gene inherited from the father. This is different from some related conditions, which are linked to the copy from the mother.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This usually results from an inactivating mutation of the paternal GNAS gene."
+        },
+        {
+          "src": "S4",
+          "quote": "Typically, PPHP and POH are caused by GNAS mutations on the paternal allele, while PHP1A usually displays mutations on the maternal one"
+        }
+      ],
+      "q": "Which parent's gene is usually involved?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the condition can limit movement, it is important to keep joints moving. This may involve physical therapy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Physical therapy was recommended to preserve movement."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "People with POH may need to be careful to protect their skin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We recommended meticulous skin care and physical therapy."
+        }
+      ],
+      "title": "Skin care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is causing the extra bone in my child's body?",
+        "How will this condition change as my child gets older?",
+        "What tests do we need to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "What are the goals of physical therapy for my child?",
+        "When would surgery be considered, and what are the risks?",
+        "How can we protect my child's skin and joints at home?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Could my other children or I be affected by this condition?",
+        "What kind of support is available for our family?",
+        "Who should we contact if my child's symptoms change?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how the specific type of change in the GNAS gene affects the symptoms a person will have.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "much remains to be learned about the relationship between the type of GNAS gene mutation and the resulting POH symptoms."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook for people with POH is not certain, as there are very few people with the condition who have been followed over a long period.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although a few patients have been followed-up, the long-term prognosis of POH remains uncertain."
+        }
+      ]
+    }
+  ]
+}

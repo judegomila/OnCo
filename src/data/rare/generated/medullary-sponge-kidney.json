@@ -1,0 +1,376 @@
+{
+  "orpha": "1309",
+  "slug": "medullary-sponge-kidney",
+  "name": "Medullary sponge kidney",
+  "synonyms": [
+    "Cacchi-Ricci disease",
+    "MSK",
+    "Precalicial canalicular ectasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1309",
+      "url": "https://www.orpha.net/en/disease/detail/1309",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "El-Reshaid 2022: Detailed Nephro-urological Management of a Case of Medullary Sponge Kidney with Distal Renal Tubular Acidosis and Obstructive Uropathy",
+      "url": "https://doi.org/10.4103/1319-2442.390261",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Camolese 2025: Porous perspectives: a comprehensive review of medullary sponge kidney",
+      "url": "https://doi.org/10.1007/s11255-025-04531-0",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Granata 2022: Proteomics Insights into Medullary Sponge Kidney Disease: Review of the Recent Results of an Italian Research Collaborative Network",
+      "url": "https://doi.org/10.1159/000527195",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ayotunde 2026: Medullary sponge kidney and chronic pain: is there a role for renal denervation",
+      "url": "https://doi.org/10.1097/mnh.0000000000001148",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tournebize 2024: Medullary sponge kidney: a pathology still full of unknowns",
+      "url": "https://doi.org/10.1684/ndt.2024.98",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Franco 2024: Rare type of Bellini Duct Carcinoma in a Patient With Cacchi-Ricci Disease: A Case Report and Mini-Review",
+      "url": "https://doi.org/10.1016/j.clgc.2024.102202",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Corrales 2023: Retrograde intrarenal surgery for stones associated with renal anomalies: caliceal diverticulum, horseshoe kidney, medullary sponge kidney, megacalycosis, pelvic kidney, uretero-pelvic junction obstruction",
+      "url": "https://doi.org/10.1097/mou.0000000000001093",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hong 2017: [Effects of percutaneous nephrolithotomy in the treatment of medullary sponge kidney with calculi]",
+      "url": "https://doi.org/10.3760/cma.j.issn.0529-5815.2017.10.005",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Medullary sponge kidney is a congenital kidney condition where the collecting ducts are abnormally widened. Some people have no symptoms, while others may experience kidney stones, blood in the urine, and urinary tract infections.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Medullary sponge kidney (MSK), a congenital abnormality characterized by dilated collecting ducts in the kidneys, presents with a variable clinical spectrum."
+      },
+      {
+        "src": "S3",
+        "quote": "Some individuals with MSK may be asymptomatic, others may experience hematuria, renal colic due to kidney stones, recurrent urinary tract infections, and metabolic imbalances."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Medullary sponge kidney is a rare congenital kidney malformation characterized by cystic dilatation of the precalyceal collecting ducts. It is often associated with nephrocalcinosis, kidney stones, distal renal tubular acidosis, and urinary concentration defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Medullary sponge kidney (MSK) is a rare renal malformation characterized by precalyceal tubular ectasia of the renal collecting ducts that clinically manifests as recurrent renal stones, distal renal tubular acidosis (dRTA), osteoporosis, and nephrocalcinosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Medullary sponge kidney (MSK) disease is a rare and neglected congenital condition typically associated with nephrocalcinosis/nephrolithiasis, urinary concentration defects, and cystic anomalies in the precalyceal ducts"
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but genetic factors are believed to play a role. Variants have been identified in genes such as GDNF, RET, and PKHD1. The condition is often sporadic in the general population but is relatively frequent among people who form kidney stones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise cause of MSK remains unclear, but genetic factors are believed to play a role, with genetic variants identified in genes like GDNF (Glial cell line-derived neurotrophic factor), RET (Rearranged during transfection), and PKHD1 (Polycystic kidney and hepatic disease 1)."
+        },
+        {
+          "src": "S4",
+          "quote": "although sporadic in the general population, is relatively frequent in renal stone formers."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily based on imaging findings, such as multidetector computed tomography urogram or ureteroscopy. A clear diagnosis can be challenging, especially if a renal mass is present, in which case a renal biopsy may be considered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is challenging, based on imaging, formerly intravenous urography and now Multidetector computed tomography urogram, or ureteroscopy."
+        },
+        {
+          "src": "S8",
+          "quote": "A clear diagnosis is not always feasible, especially in the presence of a concomitant renal mass, which in turn can be difficult to detect in MSK patients. When conventional imaging is inconclusive, a renal biopsy can be considered in doubtful cases."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific treatment for medullary sponge kidney itself. Management focuses on preventing stones and managing symptoms, which includes dietary rules common to all kidney stone patients. Some patients may experience severe, life-altering chronic pain syndromes that are difficult to manage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is based on imaging findings and MSK has no specific treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Treatment is mainly symptomatic and includes prophylactic dietary rules common to all nephrolithiasis patients."
+        },
+        {
+          "src": "S6",
+          "quote": "It commonly presents with recurrent calcium nephrolithiasis and often, severe, life-altering chronic pain syndromes, often independent of urinary obstruction and of uncertain etiology."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Kidney stones",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrolithiasis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Blood in the urine",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hematuria: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "High calcium in urine",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypercalciuria: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "Distal renal tubular acidosis",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal renal tubular acidosis: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The collecting ducts in the kidneys are abnormally widened from birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medullary sponge kidney (MSK), a congenital abnormality characterized by dilated collecting ducts in the kidneys"
+        }
+      ]
+    },
+    {
+      "text": "This condition can lead to nephrocalcinosis, which is a build-up of minerals in the kidney tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "clinically manifests as recurrent renal stones, distal renal tubular acidosis (dRTA), osteoporosis, and nephrocalcinosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically associated with urinary concentration defects, meaning the kidneys struggle to concentrate urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "typically associated with nephrocalcinosis/nephrolithiasis, urinary concentration defects"
+        }
+      ]
+    },
+    {
+      "text": "These changes increase the risk of forming kidney stones and developing urinary tract infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "others may experience hematuria, renal colic due to kidney stones, recurrent urinary tract infections, and metabolic imbalances."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from childhood or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the kidneys, causing widened collecting ducts, kidney stones, and sometimes bone thinning (osteoporosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Medullary sponge kidney (MSK) is a rare renal malformation characterized by precalyceal tubular ectasia of the renal collecting ducts that clinically manifests as recurrent renal stones, distal renal tubular acidosis (dRTA), osteoporosis, and nephrocalcinosis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on imaging, such as a multidetector computed tomography urogram or ureteroscopy. It can be difficult to diagnose if a renal mass is also present, in which case a biopsy may be needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is challenging, based on imaging, formerly intravenous urography and now Multidetector computed tomography urogram, or ureteroscopy."
+        },
+        {
+          "src": "S8",
+          "quote": "A clear diagnosis is not always feasible, especially in the presence of a concomitant renal mass, which in turn can be difficult to detect in MSK patients. When conventional imaging is inconclusive, a renal biopsy can be considered in doubtful cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other kidney conditions, such as autosomal dominant polycystic kidney disease or idiopathic calcium kidney stones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "identified some main regulatory biological elements able to discriminate patients affected by this rare disorder from those with idiopathic calcium nephrolithiasis and autosomal dominant polycystic kidney disease"
+        }
+      ],
+      "name": "Autosomal dominant polycystic kidney disease, idiopathic calcium nephrolithiasis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Flexible ureteroscopic laser lithotripsy can be used to break up kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The stone was disintegrated by flexible ureteroscopic laser lithotripsy."
+        }
+      ],
+      "name": "Flexible ureteroscopic laser lithotripsy",
+      "use": "To break up kidney stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous nephrolithotomy is an effective method for large and complex stones in medullary sponge kidney, but it has a lower stone-free rate and higher complication rate.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Using PNL for patients of MSK with calculi has a lower stone free rate and a higher complications. It is an effective method for patients of MSK with large and complex calculi."
+        }
+      ],
+      "name": "Percutaneous nephrolithotomy",
+      "use": "For large and complex kidney stones",
+      "watch": "Lower stone-free rate and higher complication rate",
+      "standing": "In use"
+    },
+    {
+      "text": "Retrograde intrarenal surgery is a technique with a high success rate and safety for treating kidney stones in anomalous kidneys.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "With the development of new laser technologies, RIRS is becoming a more interesting technique with high success rate and safety."
+        }
+      ],
+      "name": "Retrograde intrarenal surgery",
+      "use": "To treat kidney stones in anomalous kidneys",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant pattern, but it is also sporadic in the general population.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "although sporadic in the general population"
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with medullary sponge kidney experience severe, life-altering chronic pain syndromes that may be independent of urinary obstruction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It commonly presents with recurrent calcium nephrolithiasis and often, severe, life-altering chronic pain syndromes, often independent of urinary obstruction and of uncertain etiology."
+        }
+      ],
+      "title": "Chronic pain"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What imaging tests are needed to confirm the diagnosis?",
+        "Could a kidney biopsy be necessary if a mass is found?",
+        "How often should I have follow-up scans?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What dietary changes can help prevent kidney stones?",
+        "Are there medicines that can help with my specific biochemical issues?",
+        "What are the options if I develop a large or complex stone?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Is there a genetic test for this condition?",
+        "Should my family members be screened?",
+        "What are the chances of passing this to my children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The precise cause of medullary sponge kidney remains unclear, and the natural course of the disease is unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise cause of MSK remains unclear"
+        },
+        {
+          "src": "S7",
+          "quote": "The natural course of the disease is unknown."
+        }
+      ]
+    }
+  ]
+}

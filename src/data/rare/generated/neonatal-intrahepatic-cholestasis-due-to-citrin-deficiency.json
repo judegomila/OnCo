@@ -1,0 +1,762 @@
+{
+  "orpha": "247598",
+  "slug": "neonatal-intrahepatic-cholestasis-due-to-citrin-deficiency",
+  "name": "Neonatal intrahepatic cholestasis due to citrin deficiency",
+  "synonyms": [
+    "NICCD",
+    "Neonatal intrahepatic cholestasis caused by citrin deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:247598",
+      "url": "https://www.orpha.net/en/disease/detail/247598",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pinto 2020: Dietary Management, Clinical Status and Outcome of Patients with Citrin Deficiency in the UK",
+      "url": "https://doi.org/10.3390/nu12113313",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Inui 2024: Update on the diagnosis and management of neonatal intrahepatic cholestasis caused by citrin deficiency: Expert review on behalf of the Asian Pan-Pacific Society for Pediatric Gastroenterology, Hepatology, and Nutrition",
+      "url": "https://doi.org/10.1002/jpn3.12042",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hayasaka 2024: Pathogenesis and Management of Citrin Deficiency",
+      "url": "https://doi.org/10.2169/internalmedicine.2595-23",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Naing 2026: Pregnancy Complicated by Citrin Deficiency and Gestational Diabetes Mellitus: Perioperative Metabolic Management and Postoperative Analgesic Challenges Following Caesarean Delivery",
+      "url": "https://doi.org/10.7759/cureus.117730",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Song 2024: [Full-cycle, multidisciplinary and systematic management of citrin deficiency]",
+      "url": "https://doi.org/10.3760/cma.j.cn501113-20240712-00323",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Okano 2019: Current treatment for citrin deficiency during NICCD and adaptation/compensation stages: Strategy to prevent CTLN2",
+      "url": "https://doi.org/10.1016/j.ymgme.2019.06.004",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Kido 2024: Clinical landscape of citrin deficiency: A global perspective on a multifaceted condition",
+      "url": "https://doi.org/10.1002/jimd.12722",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Komatsu 2023: Citrin Deficiency: Clinical and Nutritional Features",
+      "url": "https://doi.org/10.3390/nu15102284",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Vuković 2024: The therapeutic landscape of citrin deficiency",
+      "url": "https://doi.org/10.1002/jimd.12768",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Chong 2018: Molecular and clinical characterization of citrin deficiency in a cohort of Chinese patients in Hong Kong",
+      "url": "https://doi.org/10.1016/j.ymgmr.2018.08.002",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Okano 2013: Fatigue and quality of life in citrin deficiency during adaptation and compensation stage",
+      "url": "https://doi.org/10.1016/j.ymgme.2013.01.020",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neonatal intrahepatic cholestasis due to citrin deficiency is an inherited liver condition that causes bile flow problems in newborns. It is caused by changes in the SLC25A13 gene and usually improves with special feeding in the first year of life.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Citrin deficiency is an autosomal recessive metabolic liver disease caused by mutations in the SLC25A13 gene. The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+      },
+      {
+        "src": "S3",
+        "quote": "The mainstay treatment is nutritional therapy in early infancy utilizing a lactose-free and medium-chain triglyceride formula. This approach leads to the majority of patients recovering liver function by 1 year of age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Citrin deficiency is a genetic liver disease passed from both parents. It is caused by changes in the SLC25A13 gene. It can appear in three forms linked to age: NICCD, FTTDCD, and CTLN2. The newborn form usually shows up in young babies with blocked bile flow, high liver enzymes, high ammonia, high citrulline, and fatty liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Citrin deficiency is an autosomal recessive metabolic liver disease caused by mutations in the SLC25A13 gene. The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Citrin deficiency (CD) is a hereditary disorder caused by SLC25A13 mutations that manifests as neonatal intrahepatic cholestasis caused by CD (NICCD), failure to thrive and dyslipidemia caused by CD (FTTDCD), and adult-onset type 2 citrullinemia (CTLN2)."
+        }
+      ]
+    },
+    {
+      "text": "Doctors diagnose it by looking at symptoms, blood tests showing high citrulline, and finding changes in the SLC25A13 gene. Several common gene changes have been found in people from East Asia. About 40% of patients are found through newborn screening tests. These tests show high blood levels of galactose, methionine, and phenylalanine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis relies on clinical manifestation, biochemical evidence of hypercitrullinemia, and identifying mutations in the SLC25A13 gene. Several common mutations have been found in patients of East Asian background."
+        },
+        {
+          "src": "S4",
+          "quote": "Approximately 40% of patients are identified through newborn mass screening tests, which reveal elevated blood galactose, methionine, and phenylalanine levels."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment in early infancy is a special diet. This uses a formula with no lactose and with medium-chain triglycerides. Most patients’ liver function recovers by age 1. Medium-chain triglycerides can steadily improve blocked bile flow, high citrulline, and general health. Blood tests usually improve within a few months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mainstay treatment is nutritional therapy in early infancy utilizing a lactose-free and medium-chain triglyceride formula. This approach leads to the majority of patients recovering liver function by 1 year of age."
+        },
+        {
+          "src": "S4",
+          "quote": "MCT supplementation can steadily improve cholestasis, citrullinemia, and the general condition. The laboratory findings usually improve within a few months of treatment."
+        }
+      ]
+    },
+    {
+      "text": "Citrin is a protein that moves substances across the inner wall of the mitochondria. It is part of a system called the malate-aspartate shuttle. This system moves NADH, a molecule made during sugar breakdown, from the cell fluid into the mitochondria. It also helps make more NAD+ in the cell fluid. When citrin is missing, liver cells cannot use glucose or free fatty acids for energy. This leaves them short of energy. Medium-chain triglycerides provide energy to liver cells. They also boost the TCA cycle, increase glycogen storage, and stimulate the making of new fat.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Citrin is an aspartate-glutamate carrier in the inner mitochondrial membrane consisting of 675 amino acid residues with Ca 2+ -binding domains and has the characteristic structure of a calcium-binding mitochondrial solute-carrier protein. Citrin is mainly expressed in the liver and is a component of the malate-aspartate shuttle, which transports NADH produced by glycolysis from the cytosol to the mitochondria and regenerates cytosolic NAD +."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, hepatocytes of individuals with CD are unable to utilize glucose and free fatty acids for energy, resulting in energy deficiencies."
+        },
+        {
+          "src": "S4",
+          "quote": "Medium-chain triglycerides (MCTs) are absorbed without bile acids, are primarily metabolized in hepatocytes, provide energy and acetyl-CoA to hepatocytes, enhance tricarboxylic acid (TCA) cycle activity, increase glycogenesis, and stimulate de novo lipogenesis, resulting in upregulated PPARα and increased cytosolic aspartate and NAD + levels through the malate-citrate shuttle."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Neonatal/Infancy"
+    },
+    {
+      "text": "Proportion identified by newborn screening",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 40% of patients are identified through newborn mass screening tests, which reveal elevated blood galactose, methionine, and phenylalanine levels."
+        }
+      ],
+      "value": "Approximately 40%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A small number of cases can develop cirrhosis and liver failure, which means they need a liver transplant. This is a serious problem that needs urgent medical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients may remain asymptomatic or undiagnosed, but a small proportion of cases can progress to cirrhosis and liver failure, necessitating liver transplantation."
+        }
+      ],
+      "sign": "Signs of liver failure"
+    }
+  ],
+  "how": [
+    {
+      "text": "Mutations in the SLC25A13 gene cause citrin deficiency, an autosomal recessive metabolic liver disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Citrin deficiency is an autosomal recessive metabolic liver disease caused by mutations in the SLC25A13 gene."
+        }
+      ]
+    },
+    {
+      "text": "Citrin is part of the malate-aspartate shuttle. This system moves NADH, which is made during sugar breakdown, from the cell fluid into the mitochondria. It also helps regenerate NAD+ in the cell fluid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Citrin is mainly expressed in the liver and is a component of the malate-aspartate shuttle, which transports NADH produced by glycolysis from the cytosol to the mitochondria and regenerates cytosolic NAD +."
+        }
+      ]
+    },
+    {
+      "text": "Hepatocytes become unable to utilize glucose and free fatty acids for energy, leading to energy deficiencies in the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, hepatocytes of individuals with CD are unable to utilize glucose and free fatty acids for energy, resulting in energy deficiencies."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically presents with blocked bile flow, high liver enzymes, high ammonia, high citrulline, and fatty liver in young babies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn period: The condition usually shows up in young babies with blocked bile flow, high liver enzymes, high ammonia, high citrulline, and fatty liver. About 40% of patients are found through newborn screening tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Approximately 40% of patients are identified through newborn mass screening tests, which reveal elevated blood galactose, methionine, and phenylalanine levels."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal presentation"
+    },
+    {
+      "text": "First year of life: With a special diet using a formula with no lactose and with medium-chain triglycerides, most patients’ liver function recovers by age 1. Medium-chain triglycerides are recommended until at least age 3 to help the brain and nerves grow and to help myelin form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mainstay treatment is nutritional therapy in early infancy utilizing a lactose-free and medium-chain triglyceride formula. This approach leads to the majority of patients recovering liver function by 1 year of age."
+        },
+        {
+          "src": "S4",
+          "quote": "Early treatment is more effective than later treatment, but MCT supplementation is recommended until patients are at least three years old in order to promote central nervous system growth and myelination."
+        }
+      ],
+      "age": "Infancy (0-1 year)",
+      "title": "Recovery with treatment"
+    },
+    {
+      "text": "Childhood: After recovering from NICCD, some patients may have low blood sugar again, poor growth, tiredness, high cholesterol, and pancreatitis. A diet high in protein and fat is recommended to help prevent adult-onset citrullinemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After recovery from NICCD, some patients complain of recurrent hypoglycemia, growth impairment, fatigue, hyperlipidemia, and pancreatitis."
+        },
+        {
+          "src": "S4",
+          "quote": "A protein- and fat-rich diet similar to that in patients with CTLN2 is recommended to prevent the development of CTLN2."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Adaptation stage"
+    },
+    {
+      "text": "Adulthood: A subset of patients may develop adult-onset type 2 citrullinemia (CTLN2) when they become more than 18 years old. This condition is potentially life-threatening and may develop neuropsychiatric symptoms associated with hyperammonemia.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "However, a subset of patients may develop CTLN2 when they become more than 18 years old, and this condition is potentially life-threatening."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with CTLN2 may develop neuropsychiatric symptoms, generally associated with hyperammonaemia, liver dysfunction and growth deficiencies."
+        }
+      ],
+      "age": "Adulthood (>18 years)",
+      "title": "Adult-onset citrullinemia"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the liver, causing cholestasis (bile flow problems), elevated liver enzymes, fatty liver (hepatic steatosis), and potentially progressing to cirrhosis and liver failure in a small proportion of cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+        },
+        {
+          "src": "S3",
+          "quote": "Some patients may remain asymptomatic or undiagnosed, but a small proportion of cases can progress to cirrhosis and liver failure, necessitating liver transplantation."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The condition causes elevated levels of citrulline (hypercitrullinemia), ammonia (hyperammonemia), and various other substances in the blood, including elevated alpha-fetoprotein, galactose, and plasma amino acids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease typically presents with cholestasis, elevated liver enzymes, hyperammonemia, hypercitrullinemia, and fatty liver in young infants, resulting in a phenotype known as \"neonatal intrahepatic cholestasis caused by citrin deficiency\" (NICCD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Laboratory findings indicate increased levels of cholestatic markers, α-fetoprotein, galactose, and plasma amino acids including citrulline."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "People with CTLN2 may develop neuropsychiatric symptoms. These are usually linked to high ammonia levels. Doctors recommend medium-chain triglycerides until patients are at least three years old. This helps the central nervous system grow and myelinate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with CTLN2 may develop neuropsychiatric symptoms, generally associated with hyperammonaemia, liver dysfunction and growth deficiencies."
+        },
+        {
+          "src": "S4",
+          "quote": "MCT supplementation is recommended until patients are at least three years old in order to promote central nervous system growth and myelination."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "In early childhood, doctors should check growth, blood counts, general blood chemistry, amino acids, blood sugar, cholesterol, and ammonia at least every 3 months. School-age patients should be checked every 4 to 6 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Okano et al. recommended, during early childhood, that growth, blood count, general biochemistry, amino acids, blood sugar, cholesterol and ammonia should be monitored at least 3 monthly, and patients at school age monitored every 4 to 6 months."
+        }
+      ],
+      "organ": "Multiple",
+      "test": "Growth, blood count, biochemistry, amino acids, blood sugar, cholesterol, ammonia",
+      "who": "Children with citrin deficiency",
+      "start": "Early childhood",
+      "repeat": "At least 3 monthly in early childhood; every 4 to 6 months at school age"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose it by looking at symptoms, blood tests showing high citrulline, and finding changes in the SLC25A13 gene. Several common gene changes have been found in people from East Asia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis relies on clinical manifestation, biochemical evidence of hypercitrullinemia, and identifying mutations in the SLC25A13 gene. Several common mutations have been found in patients of East Asian background."
+        }
+      ]
+    },
+    {
+      "text": "About 40% of patients are found by routine newborn blood tests. These tests show high levels of galactose, methionine and phenylalanine in the blood. The child may also have bile flow problems inside the liver, with or without cloudy eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 40% of patients are identified through newborn mass screening tests, which reveal elevated blood galactose, methionine, and phenylalanine levels. Patients also present with intrahepatic cholestasis with or without cataracts."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests show high levels of markers for bile flow problems, alpha-fetoprotein, galactose and certain amino acids, including citrulline. A liver biopsy shows bile flow problems and fat in the liver. In patients with these signs, a genetic test for the SLC25A13 gene confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laboratory findings indicate increased levels of cholestatic markers, α-fetoprotein, galactose, and plasma amino acids including citrulline. Liver biopsies reveal cholestasis and steatosis. In patients presenting with these symptoms, the diagnosis is confirmed by a SLC25A13 genetic analysis."
+        }
+      ]
+    },
+    {
+      "text": "Some patients may have no symptoms or may not be diagnosed. The condition is not always picked up by expanded newborn metabolic screening. In a group in Hong Kong, two subjects did not have neonatal citrin deficiency and were diagnosed later in life after their siblings showed symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients may remain asymptomatic or undiagnosed, but a small proportion of cases can progress to cirrhosis and liver failure, necessitating liver transplantation."
+        },
+        {
+          "src": "S20",
+          "quote": "Two subjects did not present with NICCD, and were subsequently diagnosed later in life after their siblings presented with symptoms of citrin deficiency at one month of age and subsequently received a molecular diagnosis."
+        },
+        {
+          "src": "S20",
+          "quote": "Furthermore, this condition is not always ascertained by expanded newborn metabolic screening testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Patients with well-controlled, symptom-free citrin deficiency are sometimes diagnosed with non-obese non-alcoholic fatty liver disease and steatohepatitis. These conditions carry a risk of developing into liver cirrhosis and liver cancer.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Well-compensated asymptomatic CD patients are sometimes diagnosed as having non-obese (lean) non-alcoholic fatty liver disease and steatohepatitis, which have the risk of developing into liver cirrhosis and hepatocellular carcinoma."
+        }
+      ],
+      "name": "Non-alcoholic fatty liver disease"
+    },
+    {
+      "text": "Type 1 citrullinemia is caused by a shortage of the enzyme argininosuccinate synthase 1 in the urea cycle. Adult-onset type 2 citrullinemia is caused by a shortage of citrin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Type I citrullinemia (CTLN1) (OMIM 215700) is caused by a deficiency in argininosuccinate synthase 1 (ASS1) in the urea cycle, whereas adult-onset type 2 citrullinemia (CTLN2) (OMIM 603417) is caused by deficiency of citrin, an aspartate-glutamate carrier in the inner mitochondrial membrane."
+        }
+      ],
+      "name": "Type I citrullinemia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The main treatment in early infancy is a lactose-free formula with medium-chain triglycerides. This usually leads to liver function recovery by age 1 in most children. Medium-chain triglyceride supplements can steadily improve bile flow problems, high citrulline levels and the child's general condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mainstay treatment is nutritional therapy in early infancy utilizing a lactose-free and medium-chain triglyceride formula. This approach leads to the majority of patients recovering liver function by 1 year of age."
+        },
+        {
+          "src": "S4",
+          "quote": "MCT supplementation can steadily improve cholestasis, citrullinemia, and the general condition. The laboratory findings usually improve within a few months of treatment."
+        }
+      ],
+      "name": "Lactose-free and MCT formula",
+      "use": "Treatment of NICCD in early infancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medium-chain triglyceride supplements are effective for treating citrin deficiency. They provide energy to liver cells, increase fat production and activate the malate-citrate shuttle. These supplements are recommended until at least age 3 to support brain growth and myelination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Medium-chain triglyceride (MCT) supplements are effective for treating CD by providing energy to hepatocytes, increasing lipogenesis, and activating the malate-citrate shuttle."
+        },
+        {
+          "src": "S4",
+          "quote": "MCT supplementation is recommended until patients are at least three years old in order to promote central nervous system growth and myelination."
+        }
+      ],
+      "name": "Medium-chain triglycerides (MCT)",
+      "use": "Treatment of citrin deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet low in carbohydrates and high in protein and fat is recommended for children over 1 year old. A high carbohydrate intake is not recommended because it can cause toxicity by increasing NADH in liver cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A high protein (range 15 to 20% of energy), high fat (range 40 to 50% of energy) and low CHO diet (range 40 to 50% of energy) is advocated for patients >1 year."
+        },
+        {
+          "src": "S2",
+          "quote": "A high CHO (including complex sources) intake is not recommended as it causes toxicity by increasing NADH in the hepatocyte cytoplasm, which inhibits glyceraldehyde 3-phosphate dehydrogenase."
+        }
+      ],
+      "name": "Low carbohydrate, high protein, high fat diet",
+      "use": "Dietary management for patients over 1 year",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium pyruvate is a possible treatment. It can help growth and blood tests. It works by turning NADH into NAD+ and giving energy to the body's main energy cycle. This helps people with citrin deficiency. However, a study of 15 people with type 2 citrullinemia found different results. The treatment did not stop brain swelling from coming back. It also did not improve the Fischer ratio or citrulline levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sodium pyruvate, which may be used in combination with MCT, has also been considered as a treatment option. In our cohort, no patients were prescribed sodium pyruvate even though this has been shown to improve growth and biochemical markers as it oxidises cytosolic NADH to NAD + and provides energy to the tricarboxylic acid cycle in patients with citrin deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Yazaki et al. treated 15 CTLN2 patients with sodium pyruvate on a low CHO diet and found a decrease in the frequency of hyperammonaemic encephalopathy in 11 patients. However, the treatment did not prevent relapse of encephalopathy or improve the Fischer ratio or citrullinemia."
+        }
+      ],
+      "name": "Sodium pyruvate",
+      "use": "Adjunct treatment for citrin deficiency",
+      "watch": "Did not prevent relapse of encephalopathy or improve citrullinemia in a study of 15 CTLN2 patients.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Liver transplantation has been used for the treatment of citrin deficiency patients, particularly for those who progress to cirrhosis and liver failure. It remains the sole curative option for severe cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients may remain asymptomatic or undiagnosed, but a small proportion of cases can progress to cirrhosis and liver failure, necessitating liver transplantation."
+        },
+        {
+          "src": "S16",
+          "quote": "At present, liver transplantation remains the sole curative option for severe CD cases."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "Treatment for severe cases with cirrhosis and liver failure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ursodeoxycholic acid is used as a medicine in the treatment of neonatal citrin deficiency, along with medium-chain triglyceride milk and lactose-free milk. It helps address bile flow problems as part of the treatment plan.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The treatment of NICCD aims to prevent the progression of cholestasis, and it includes medium chain triglycerides (MCT) milk and lactose-free milk, in addition to medications (e.g., vitamin K 2 , lipid-soluble vitamins and ursodeoxycholic acid)."
+        },
+        {
+          "src": "S16",
+          "quote": "Ursodeoxycholic acid, nitrogen scavengers and L-arginine treatments effectively address specific pathophysiological aspects such as cholestasis and hyperammonemia and are commonly administered in combination with other drugs."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "Treatment of cholestasis in NICCD",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin K2 and fat-soluble vitamins are used as medicines in the treatment of neonatal citrin deficiency, along with medium-chain triglyceride milk and lactose-free milk. Fat-soluble vitamins should be given if there is a deficiency.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The treatment of NICCD aims to prevent the progression of cholestasis, and it includes medium chain triglycerides (MCT) milk and lactose-free milk, in addition to medications (e.g., vitamin K 2 , lipid-soluble vitamins and ursodeoxycholic acid)."
+        },
+        {
+          "src": "S4",
+          "quote": "Fat-soluble vitamins should be supplemented in cases of deficiency."
+        }
+      ],
+      "name": "Vitamin K2 and lipid-soluble vitamins",
+      "use": "Supplementation in NICCD treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "L-arginine has been reported as an extra treatment in citrin deficiency. It was suggested that arginine could help remove ammonia by acting as a substrate for mitochondrial urea cycle enzymes. However, its exact mechanism is unknown, and its effectiveness is not proven in citrin deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The use of arginine has previously been reported as an adjunct treatment in citrin deficiency. It was suggested that arginine supplementation could facilitate ammonia detoxification by acting as a substrate for mitochondrial urea cycle enzymes."
+        },
+        {
+          "src": "S2",
+          "quote": "However, its precise mechanism is unknown, and the efficacy of arginine supplementation is not proven in citrin deficiency."
+        }
+      ],
+      "name": "L-arginine",
+      "use": "Adjunct treatment for hyperammonemia",
+      "watch": "Efficacy not proven in citrin deficiency.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Citrin deficiency is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Citrin deficiency is an autosomal recessive metabolic liver disease caused by mutations in the SLC25A13 gene."
+        }
+      ],
+      "q": "How is citrin deficiency inherited?"
+    },
+    {
+      "text": "Siblings can have different symptoms even in the same family. In a UK study, five families had more than one affected child, and the siblings had different symptoms. Carrier rates are estimated at 1 in 42 and 1 in 65 in northern and southern Japan, respectively.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Siblings had different phenotypes (5 families had > 1 affected patient)."
+        },
+        {
+          "src": "S4",
+          "quote": "The carrier rates are estimated to be 1:42 and 1:65 in northern and southern Japan, respectively."
+        }
+      ],
+      "q": "Can siblings be affected differently?"
+    },
+    {
+      "text": "Pregnancy in affected women is uncommon and brings unique challenges because standard obstetric care may conflict with metabolic needs. A personalised metabolic plan emphasised avoiding prolonged fasting, limiting excessive carbohydrate intake, maintaining adequate energy intake, and avoiding routine glucose-containing intravenous fluids.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pregnancy in affected women is uncommon and presents unique challenges because conventional obstetric management may conflict with metabolic requirements."
+        },
+        {
+          "src": "S6",
+          "quote": "A personalised metabolic plan emphasised avoidance of prolonged fasting, restriction of excessive carbohydrate intake, maintenance of adequate energy intake, and avoidance of routine glucose-containing intravenous fluids."
+        }
+      ],
+      "q": "What should women with citrin deficiency know about pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With careful, ongoing care from a team of specialists, people with citrin deficiency can learn, work and live well.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "By full-cycle, multidisciplinary, and systematic management, it is an achievable goal for CD patients to learn, work, and live in a healthy manner."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Pregnancy is rare in women with this condition and brings special problems. Normal pregnancy care may clash with the body’s metabolic needs. A personal metabolic plan is needed. It should avoid long periods without food, limit too much carbohydrate, and avoid routine intravenous fluids that contain glucose.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pregnancy in affected women is uncommon and presents unique challenges because conventional obstetric management may conflict with metabolic requirements."
+        },
+        {
+          "src": "S6",
+          "quote": "A personalised metabolic plan emphasised avoidance of prolonged fasting, restriction of excessive carbohydrate intake, maintenance of adequate energy intake, and avoidance of routine glucose-containing intravenous fluids."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Mental health: Citrin-deficient patients during the adaptation and compensation stage experience severe fatigue and impaired quality of life. Both patient self-reports and parent proxy-reports showed significantly lower scores than healthy children. Parents assessed the condition of children more favorably than their children.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The study identified severe fatigue and impaired QOL in citrin-deficient patients during the silent period, and that such children perceive worse fatigue and poorer QOL than those estimated by their parents."
+        },
+        {
+          "src": "S21",
+          "quote": "Both scale scores were significantly lower in child self-reports (p<0.01 and p<0.05, respectively) and parent proxy-reports (p<0.01 and p<0.01, respectively) than those of healthy children."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    },
+    {
+      "text": "Most people with citrin deficiency like foods high in protein and fat. Examples include beans, eggs, fish, and meat. They often dislike foods high in carbohydrates. These include cereals, sweets, and cooked rice. Medium-chain triglyceride (MCT) supplements can change these food likes. They can also help people eat more carbohydrates.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most individuals with CD prefer high-protein and high-fat foods, such as bean products, eggs, fish, and meat. In contrast, they tend to dislike carbohydrate-rich foods, such as cereals, sweets, and cooked rice."
+        },
+        {
+          "src": "S4",
+          "quote": "MCT supplementation alters food preferences and promotes carbohydrate intake."
+        }
+      ],
+      "title": "Food preferences"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is sodium pyruvate effective?",
+      "a": {
+        "text": "Sodium pyruvate may help growth and blood test results. It does this by turning a molecule called NADH into NAD+ and giving energy to the body’s main energy-making cycle. This has been seen in people with citrin deficiency.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Sodium pyruvate, which may be used in combination with MCT, has also been considered as a treatment option. In our cohort, no patients were prescribed sodium pyruvate even though this has been shown to improve growth and biochemical markers as it oxidises cytosolic NADH to NAD + and provides energy to the tricarboxylic acid cycle in patients with citrin deficiency."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a study of 15 people with CTLN2, sodium pyruvate did not stop brain swelling from coming back, and it did not improve the Fischer ratio or citrullin levels. In contrast, sodium pyruvate restored glycolysis and showed early promise in lab tests, but it had limited effect in adult CD patients.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Yazaki et al. treated 15 CTLN2 patients with sodium pyruvate on a low CHO diet and found a decrease in the frequency of hyperammonaemic encephalopathy in 11 patients. However, the treatment did not prevent relapse of encephalopathy or improve the Fischer ratio or citrullinemia."
+          },
+          {
+            "src": "S16",
+            "quote": "In contrast, sodium pyruvate restored glycolysis and displayed initial preclinical promise, with however limited efficacy in adult CD patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation in my child's SLC25A13 gene?",
+        "What are the expected symptoms and how will they change over time?",
+        "What dietary changes do we need to make immediately?",
+        "How often will we need to monitor my child's liver function and blood levels?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How should we adjust the diet as my child grows and develops food preferences?",
+        "What are the signs of hypoglycemia and how should we respond?",
+        "How do we manage my child's diet during illness or when they are unwell?",
+        "What support is available for us as caregivers to manage the dietary requirements?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "What are the risks of developing adult-onset citrullinemia and how can we prevent it?",
+        "How will this condition affect my child's growth and development?",
+        "What should we know about pregnancy if my daughter has citrin deficiency?",
+        "How can we help my child manage their diet at school and in social situations?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More studies are needed to understand long-term follow-up of neonatal citrin deficiency patients into adolescence and adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further studies are needed to elucidate the long-term follow-up of NICCD patients into adolescence and adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Little is known about the best dietary treatment for citrin deficiency. More research is needed to see whether dietary approaches improve clinical outcomes and symptoms in citrin deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Little is known about the optimal dietary treatment for citrin deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "More research is necessary to assess the effectiveness of dietary approaches in improving clinical outcomes and symptoms in citrin deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The precise mechanism of arginine supplementation is unknown, and its efficacy is not proven in citrin deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, its precise mechanism is unknown, and the efficacy of arginine supplementation is not proven in citrin deficiency."
+        }
+      ]
+    },
+    {
+      "text": "We do not have data from our group of patients. We do not know how well the different emergency drinks were tolerated or accepted. We also do not know if they were effective in preventing hospital stays. This has not been reported in medical literature. It is also unknown how long people continued using these emergency drinks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no data in our cohort to indicate how well tolerated, accepted or effective the different emergency drinks were in avoiding hospital admissions; this remains unreported in the literature. It is also unknown how long emergency drinks were continued for."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of citrin deficiency is not fully understood. However, there are problems using glucose and fatty acids for energy. This is due to defects in the NADH shuttle and reduced PPARα activity. These issues suggest a clear lack of energy in liver cells with citrin deficiency.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Although the exact pathophysiology of CD remains unclear, impaired use of glucose and fatty acids as energy sources due to NADH shuttle defects and PPARα downregulation, respectively, indicates evident energy deficit in CD hepatocytes."
+        }
+      ]
+    }
+  ]
+}

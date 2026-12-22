@@ -1,0 +1,512 @@
+{
+  "orpha": "209959",
+  "slug": "phacoanaphylactic-uveitis",
+  "name": "Phacoanaphylactic uveitis",
+  "synonyms": [
+    "Endophthalmitis phacoanaphylactica",
+    "Lens-induced endophthalmitis",
+    "Lens-induced iridocyclitis",
+    "Lens-induced uveitis",
+    "Phacoallergic endophthalmitis",
+    "Phacoantigenic endophthalmitis",
+    "Phako-anaphylactic endophthalmitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:209959",
+      "url": "https://www.orpha.net/en/disease/detail/209959",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Nche 2020: Lens-induced uveitis: an update",
+      "url": "https://doi.org/10.1007/s00417-019-04598-3",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Guffey 2017: Intraocular inflammatory mass associated with lens-induced uveitis",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.12.013",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Rodríguez-Malagón 2026: Lens-Induced Uveitis: A Systematic Review of Pathophysiology, Diagnosis, and Treatment",
+      "url": "https://doi.org/10.1080/08820538.2026.2670454",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Phacoanaphylactic uveitis is an immune-driven inflammation of the eye that occurs when the lens capsule is broken and lens proteins leak out. It causes pain, redness, and vision loss, and is treated by removing the lens material.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Lens-induced uveitis (LIU) is defined as an immune reaction to lens material."
+      },
+      {
+        "src": "S3",
+        "quote": "When the lens capsule is ruptured, the terms phacogenic or phacoantigenic uveitis are used"
+      },
+      {
+        "src": "S1",
+        "quote": "Visual loss: Very frequent (99-80%). Ocular pain: Very frequent (99-80%)."
+      },
+      {
+        "src": "S3",
+        "quote": "removal of the inciting lens material is the mainstay of treatment of all forms of LIU."
+      },
+      {
+        "src": "S3",
+        "quote": "Patients present with a sudden or insidious onset of ocular pain, decreased vision, redness, and photophobia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition typically presents in older adults, with a peak incidence between 60 and 70 years of age, though it can occur in younger people following eye trauma. Symptoms often begin within two weeks of a lens injury or surgery, but can appear much later. Patients usually experience sudden or gradual onset of eye pain, redness, blurred vision, and sensitivity to light. The inflammation can be either granulomatous or non-granulomatous and may affect the front of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phacogenic uveitis tends to occur in the elderly with a peak at 60–70 years of age; however, traumatic cataracts have been described more in the young."
+        },
+        {
+          "src": "S3",
+          "quote": "The average time of onset of symptoms is within 2 weeks of lens trauma or intraocular surgery with a range from 2 days to 59 years"
+        },
+        {
+          "src": "S3",
+          "quote": "Patients present with a sudden or insidious onset of ocular pain, decreased vision, redness, and photophobia."
+        },
+        {
+          "src": "S3",
+          "quote": "Signs on clinical evaluation correlate with an anterior uveitis that can be granulomatous or non-granulomatous."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is surgical removal of the lens or any remaining lens material that is causing the inflammation. This can be done through cataract surgery, washing out the front of the eye, or a vitrectomy to remove material from the back of the eye. Steroid eye drops are used to calm the inflammation. Removing the lens early is associated with better vision.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "removal of the inciting lens material is the mainstay of treatment of all forms of LIU."
+        },
+        {
+          "src": "S3",
+          "quote": "Cataract surgery, anterior chamber washout, or pars plana vitrectomy are used to extract the lens or retained lens particles."
+        },
+        {
+          "src": "S3",
+          "quote": "Topical corticosteroids reduce intraocular inflammation by inhibiting the infiltration of monocytes and macrophages"
+        },
+        {
+          "src": "S3",
+          "quote": "Early lens removal leads to better visual outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Outcomes depend heavily on how quickly the condition is treated. People who wait more than two weeks after symptoms start before having surgery are more likely to have poor vision and surgical complications. In some cases, up to 60% of people who present late still have very poor vision (worse than 6/60) after surgery. A systematic review of 252 eyes found that 64.69% had vision of light perception or worse at their last check-up, highlighting the importance of early diagnosis and treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients who have longer delays between the onset of symptoms and time of cataract extraction (usually more than 2 weeks) have poorer visual outcomes and higher rates of surgical complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Up to 60% of patients with late presentation retain a vision of ˂ 6/60 after cataract surgery."
+        },
+        {
+          "src": "S5",
+          "quote": "Twenty-nine studies encompassing 252 eyes were included."
+        },
+        {
+          "src": "S5",
+          "quote": "At final follow-up, 64.69% of eyes had a visual acuity of light perception or worse."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phacogenic uveitis tends to occur in the elderly with a peak at 60–70 years of age"
+        }
+      ],
+      "value": "60-70 years"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the lens capsule is ruptured, the terms phacogenic or phacoantigenic uveitis are used"
+        }
+      ],
+      "value": "Broken lens capsule"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "removal of the inciting lens material is the mainstay of treatment of all forms of LIU."
+        }
+      ],
+      "value": "Lens removal"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden severe eye pain, redness, and vision loss can be signs of this condition or a similar serious eye problem. Because it can lead to permanent damage if not treated quickly, it needs urgent medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients present with a sudden or insidious onset of ocular pain, decreased vision, redness, and photophobia."
+        },
+        {
+          "src": "S5",
+          "quote": "Lens-induced uveitis remains a vision-threatening condition largely driven by delayed diagnosis and persistent exposure to lens-derived antigens."
+        }
+      ],
+      "sign": "Sudden eye pain, redness, and vision loss"
+    }
+  ],
+  "how": [
+    {
+      "text": "The lens capsule is broken, for example by an injury or surgery. The condition is also often associated with a very advanced cataract.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the lens capsule is ruptured, the terms phacogenic or phacoantigenic uveitis are used"
+        },
+        {
+          "src": "S3",
+          "quote": "The average time of onset of symptoms is within 2 weeks of lens trauma or intraocular surgery with a range from 2 days to 59 years"
+        },
+        {
+          "src": "S3",
+          "quote": "These uveitides are termed lens-induced uveitis (LIU) and are often associated with advanced cataracts."
+        }
+      ]
+    },
+    {
+      "text": "Lens proteins leak out of the lens and into the fluid at the front of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lens proteins can possibly be autoantigenic when present outside their position of immunological isolation in the lens capsule."
+        },
+        {
+          "src": "S3",
+          "quote": "These proteins are soluble and leak through an intact permeable lens capsule into the anterior chamber where an inflammatory reaction takes place."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system recognizes these proteins as foreign and mounts an attack against them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The immunopathogenesis of lens-induced uveitis is believed to be the result of autosensitization to lens proteins."
+        }
+      ]
+    },
+    {
+      "text": "This immune response causes inflammation in the eye, leading to pain, redness, and damage to the tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients present with a sudden or insidious onset of ocular pain, decreased vision, redness, and photophobia."
+        },
+        {
+          "src": "S3",
+          "quote": "delays in intervention lead to further ocular damage and risks for complications during surgery"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cases tend to occur in older adults, with a peak between 60 and 70 years of age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phacogenic uveitis tends to occur in the elderly with a peak at 60–70 years of age"
+        }
+      ],
+      "age": "60-70 years",
+      "title": "Older adults"
+    },
+    {
+      "text": "It can also happen in younger people, after an injury to the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "traumatic cataracts have been described more in the young."
+        }
+      ],
+      "age": "Younger people",
+      "title": "Younger people"
+    },
+    {
+      "text": "In rare cases, it has been reported in babies with congenital cataracts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vandienbroucke et al. reported the case of a 9-day-old baby with bilateral congenital cataracts and severe granulomatous anterior uveitis resolving only after bilateral lens extraction."
+        }
+      ],
+      "age": "Newborns",
+      "title": "Newborns"
+    }
+  ],
+  "body": [
+    {
+      "text": "The middle and back of the eye can also be inflamed (posterior uveitis or panuveitis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Posterior uveitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Panuveitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "up to 76% of patients have an associated nonspecific choroiditis."
+        }
+      ],
+      "part": "Middle and back of the eye",
+      "name": "Posterior uveitis"
+    },
+    {
+      "text": "The cornea (the clear front window of the eye) can become swollen (corneal edema) or develop deposits (keratic precipitates).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal keratic precipitates: Occasional (29-5%)."
+        }
+      ],
+      "part": "Cornea",
+      "name": "Corneal changes"
+    },
+    {
+      "text": "The pressure inside the eye can rise (ocular hypertension), which can damage the optic nerve if not controlled.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ocular hypertension: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Elevated IOP in LIU is not only a risk for more surgical complications, but sometimes persists after surgery and because of damage to the optic nerve affects postoperative visual outcomes."
+        }
+      ],
+      "part": "Eye pressure",
+      "name": "High eye pressure"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A key part of the diagnosis is checking whether the lens capsule is intact or broken. This can be done using optical coherence tomography (a type of eye scan).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Determining the status of the lens capsule whether integral or disrupted is crucial in the diagnostic process."
+        },
+        {
+          "src": "S3",
+          "quote": "Optical coherence tomography (OCT) can be used to detect the integrity of the lens capsule"
+        }
+      ]
+    },
+    {
+      "text": "To confirm the diagnosis, a doctor may take a small sample of tissue from the eye (needle biopsy) and look at it under a microscope. They may also test the fluid from the eye for lens proteins using a western blot test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Confirmatory assessments include needle biopsy and histopathology to detect a zonal granulomatous reaction surrounding disorganized lens material."
+        },
+        {
+          "src": "S3",
+          "quote": "Tanito et al. used western blot for lens- specific protein in the aqueous to confirm the diagnosis of post-traumatic LIU."
+        }
+      ]
+    },
+    {
+      "text": "Doctors should also ask the patient about any past eye injuries, even if they happened a long time ago and have been forgotten.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinicians should assist the patient in recalling a possible remote incident of ocular trauma which may have been forgotten."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other types of uveitis or eye infections (endophthalmitis). A key difference is that in phacoanaphylactic uveitis, the other eye is usually normal, whereas in a condition called sympathetic ophthalmia, both eyes can be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The wide spectrum of differential diagnoses includes post-traumatic endophthalmitis, postoperative endophthalmitis, sterile endophthalmitis, traumatic iritis, herpetic uveitis, anterior uveitis, intermediate uveitis, and Posner-Schlossman syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Sympathetic ophthalmia can be confused with LIU, but in the latter, the fellow eye always remains quiet, a situation not seen in sympathetic ophthalmia."
+        }
+      ],
+      "name": "Other uveitis and infections"
+    },
+    {
+      "text": "In rare cases, the inflammation can form a large mass inside the eye that looks like a tumor, making it hard to tell from a cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intraocular inflammatory tumefactions large enough to simulate neoplasms are uncommon."
+        }
+      ],
+      "name": "Eye tumors"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the lens or any remaining lens material is the main treatment. This can be done using different techniques, such as cataract surgery, washing out the front of the eye, or a vitrectomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "removal of the inciting lens material is the mainstay of treatment of all forms of LIU."
+        },
+        {
+          "src": "S3",
+          "quote": "Cataract surgery, anterior chamber washout, or pars plana vitrectomy are used to extract the lens or retained lens particles."
+        }
+      ],
+      "name": "Lens removal surgery",
+      "use": "To remove the lens material causing the inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid eye drops are used to reduce the inflammation in the eye. They work by stopping the immune cells from causing damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical corticosteroids reduce intraocular inflammation by inhibiting the infiltration of monocytes and macrophages"
+        }
+      ],
+      "name": "Steroid eye drops",
+      "use": "To calm the inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines to lower the pressure inside the eye may be needed, especially if the pressure is high before surgery. This can be done with eye drops or, in some cases, a procedure to help the fluid drain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Before surgery, osmotics, carbonic anhydrase inhibitors, and timolol eye drops can be used to control IOP."
+        },
+        {
+          "src": "S3",
+          "quote": "Combined trabeculectomy and cataract surgery leads to significant reduction in IOP"
+        }
+      ],
+      "name": "Eye pressure-lowering treatment",
+      "use": "To control high eye pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In very rare cases where the eye is blind and there is no chance of saving vision, the eye may be removed (enucleation).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In some reports, enucleation was described as a method of managing LIU especially when the visual prognosis was low or absent."
+        }
+      ],
+      "name": "Enucleation",
+      "use": "For a blind eye with no visual potential",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of the inflammation in my eye?",
+        "Do I need any tests to confirm the diagnosis, such as a biopsy or a scan?",
+        "What are the risks and benefits of the different treatment options?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What type of surgery do you recommend, and why?",
+        "What are the chances of keeping my vision after the surgery?",
+        "What should I expect in the days and weeks after the operation?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How often will I need to come back for check-ups?",
+        "What signs should I look out for that might mean the inflammation is coming back?",
+        "Are there any changes I should make to my daily routine or eye care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why the body's immune system starts to attack the lens proteins in some people but not others.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis is not fully understood but is postulated to involve breakdown of T-cell tolerance to lens protein."
+        }
+      ]
+    },
+    {
+      "text": "The exact number of people who get this condition is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

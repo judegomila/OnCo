@@ -1,0 +1,561 @@
+{
+  "orpha": "2289",
+  "slug": "neuronal-intranuclear-inclusion-disease",
+  "name": "Neuronal intranuclear inclusion disease",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2289",
+      "url": "https://www.orpha.net/en/disease/detail/2289",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Liu 2022: Clinical and mechanism advances of neuronal intranuclear inclusion disease",
+      "url": "https://doi.org/10.3389/fnagi.2022.934725",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Bao 2023: Current advances in neuronal intranuclear inclusion disease",
+      "url": "https://doi.org/10.1007/s10072-023-06677-0",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ishiura 2023: Recent advances in CGG repeat diseases and a proposal of fragile X-associated tremor/ataxia syndrome, neuronal intranuclear inclusion disease, and oculophryngodistal myopathy (FNOP) spectrum disorder",
+      "url": "https://doi.org/10.1038/s10038-022-01116-y",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zhang 2024: Review of Phenotypic Heterogeneity of Neuronal Intranuclear Inclusion Disease and NOTCH2NLC -Related GGC Repeat Expansion Disorders",
+      "url": "https://doi.org/10.1212/nxg.0000000000200132",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Shen 2024: Encephalitis-like episodes with cortical edema and enhancement in patients with neuronal intranuclear inclusion disease",
+      "url": "https://doi.org/10.1007/s10072-024-07492-x",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "NCT07670169: Effect of NOTCH2NLC Gene Variations on NIID Clinical Features",
+      "url": "https://clinicaltrials.gov/study/NCT07670169",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Neuronal intranuclear inclusion disease is a rare neurodegenerative disease. It can begin in infancy, childhood, adolescence, or adulthood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Neuronal intranuclear inclusion disease (NIID) was first described in 1968 and is considered to be a rare neurodegenerative disease."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neuronal intranuclear inclusion disease is a rare, progressive neurodegenerative disorder caused by an expansion of GGC repeats in the 5'-untranslated region of the NOTCH2NLC gene. It is characterized by the accumulation of eosinophilic intranuclear inclusions in the central and peripheral nervous systems, as well as in multiple non-neural organs, making it a systemic condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neuronal intranuclear inclusion disease (NIID) was first described in 1968 and is considered to be a rare neurodegenerative disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Repeated GGC expansion in the 5′UTR of the NOTCH2NLC gene was identified as the causative mutation for NIID in Japan and China in 2019."
+        },
+        {
+          "src": "S3",
+          "quote": "Similar to amyloid plaques in Alzheimer’s disease (AD) and α-synuclein aggregates in Parkinson’s disease (PD), intranuclear eosinophil inclusion bodies are the main characteristic pathological changes in the central and peripheral nervous systems, as well as in various organs."
+        }
+      ]
+    },
+    {
+      "text": "A key diagnostic clue is a high-intensity signal along the corticomedullary junction on diffusion-weighted imaging (DWI) of a brain MRI. However, this finding can be absent in some patients. Genetic testing for the GGC repeat expansion in the NOTCH2NLC gene is now the criteria for confirmation. Skin biopsy can also show the characteristic intranuclear inclusions, but these are not unique to this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, DWI high-intensity signals along the corticomedullary junction became a strong clue for the diagnosis of NIID."
+        },
+        {
+          "src": "S5",
+          "quote": "Diffusion-weighted imaging (DWI) hyperintensity along the corticomedullary junction once considered the imaging hallmark of NIID can frequently be absent in muscle weakness and parkinsonism phenotype of NIID."
+        },
+        {
+          "src": "S3",
+          "quote": "After repeat GGC expansion in the NOTCH2NLC gene was confirmed as the cause of NIID in 2019, genetic testing for GGC repeats in the NOTCH2NLC gene was performed and became the criteria for the diagnosis of NIID."
+        },
+        {
+          "src": "S8",
+          "quote": "Skin biopsy-detected pathologic inclusions can be seen in other GGC repeat expansion disorders, such as fragile X-associated tremor/ataxia syndrome (FXTAS) and oculopharyngodistal myopathy (OPDM)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no treatment that can cure or slow the progression of the disease. Management is focused on controlling symptoms to improve quality of life. For example, patients with parkinsonism may respond to levodopa, and those with seizures may be treated with carbamazepine. Because of the risk of respiratory complications, preventing pulmonary infections and aspiration is an important part of care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, there is no treatment to cure or slow down the process of NIID, but medications that control symptoms, such as muscle weakness, impaired consciousness, abnormal behavior, and sensory impairment, can improve a patient’s quality of life."
+        },
+        {
+          "src": "S3",
+          "quote": "patients with NIID with Parkinsonism are sensitive to levodopa treatment, and patients with NIID with seizures are relieved by intravenous phenytoin and then carbamazepine."
+        },
+        {
+          "src": "S3",
+          "quote": "Because previous NIID cases eventually died of respiratory diseases, such as bronchopneumonia or aspiration pneumonia, it is necessary to prevent pulmonary infection and respiratory aspiration, particularly in patients with disturbed consciousness."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is caused by a specific genetic change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated GGC expansion in the 5′UTR of the NOTCH2NLC gene was identified as the causative mutation for NIID in Japan and China in 2019."
+        }
+      ],
+      "value": "NOTCH2NLC gene"
+    },
+    {
+      "text": "A specific pattern on a brain scan is a strong clue for diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, DWI high-intensity signals along the corticomedullary junction became a strong clue for the diagnosis of NIID."
+        }
+      ],
+      "value": "DWI high-intensity signal"
+    },
+    {
+      "text": "The disease can affect many different parts of the body, not just the brain and nerves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intranuclear inclusions have been observed in the following systems: the respiratory system, including the lungs; the gastrointestinal system, including the liver, spleen, pancreas, esophagus, stomach, jejunum, ileum, colon, and rectum; the endocrine system, including the parathyroid gland, pituitary gland, thyroid gland, and adrenal gland; the urinary system, including the kidney and urinary bladder; the circulatory system, including the heart and lymph nodes; the reproductive system, including ovaries and uterus; the locomotor system, including muscles; and the miscellaneous system, including the skin."
+        }
+      ],
+      "value": "Multiple systems"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, but not everyone with the gene change will develop symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S7",
+          "quote": "Sporadic cases of NIID1 are frequently observed, suggesting that the penetrance of CGG repeat expansions in NOTCH2NLC is incomplete."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits a gene with an abnormally long stretch of repeated DNA letters (GGC) in a region called the 5'-untranslated region of the NOTCH2NLC gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated GGC expansion in the 5′UTR of the NOTCH2NLC gene was identified as the causative mutation for NIID in Japan and China in 2019."
+        }
+      ]
+    },
+    {
+      "text": "This genetic change leads to the production of abnormal proteins that build up inside the nucleus of cells, forming small clumps called intranuclear inclusions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intranuclear inclusions are considered to be formed when there is an excessive accumulation of proteins in the nucleus, and the abnormal alteration of nuclear bodies might be related to the pathogenesis of NIID."
+        },
+        {
+          "src": "S3",
+          "quote": "GGC repeat expansion initiates a near-homologous ACG codon located upstream of the GGC repeats in the NOTCH2NLC gene and is translated into the polyglycine (polyG)-NOTCH2NLC protein, which inhibits nucleocytoplasmic transport, leading to the accumulation of polyG-NOTCH2NLC and protein toxicity."
+        }
+      ]
+    },
+    {
+      "text": "These inclusions accumulate in cells of the brain, nerves, and many other organs, which might cause the cells to function poorly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Excessive protein accumulation in intranuclear inclusions might impair the ubiquitin-dependent degradation process and consequently result in the dysfunction of neurons or somatic cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Intranuclear inclusions have been observed in the following systems: the respiratory system, including the lungs; the gastrointestinal system, including the liver, spleen, pancreas, esophagus, stomach, jejunum, ileum, colon, and rectum; the endocrine system, including the parathyroid gland, pituitary gland, thyroid gland, and adrenal gland; the urinary system, including the kidney and urinary bladder; the circulatory system, including the heart and lymph nodes; the reproductive system, including ovaries and uterus; the locomotor system, including muscles; and the miscellaneous system, including the skin."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin at any age, from infancy to later adulthood. In some populations, it is more common in infants and adolescents, while in others, it is more common in adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S8",
+          "quote": "In Asia, the majority of NIID cases are observed in adults , ; however, in the White population, it seems to be more common in infants and adolescents."
+        }
+      ],
+      "age": "Infancy to adulthood",
+      "title": "Variable onset"
+    },
+    {
+      "text": "When the main early symptom is memory loss or dementia, it often starts between the ages of 43 and 55.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Individuals with NIID onset characterized by predominant dementia symptoms often experience a later manifestation, typically occurring within the age range of 43–55 years."
+        }
+      ],
+      "age": "43-55 years",
+      "title": "Dementia-dominant onset"
+    },
+    {
+      "text": "When the main early symptom is muscle weakness, it tends to start earlier, usually between the ages of 16 and 39.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Conversely, instances where muscle weakness is the prominent feature tend to show an earlier onset, usually falling between the ages of 16 and 39 years."
+        }
+      ],
+      "age": "16-39 years",
+      "title": "Muscle weakness onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system are often affected, leading to symptoms like memory loss, confusion, tremor, stiffness, unsteady walking, and muscle weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In early clinical studies, the major clinical manifestations of previously described cases were cerebral cortical dysfunction and extrapyramidal symptoms, including cognitive dysfunction and dementia, PD-like behavior, tremor, ataxia, muscle weakness, bradykinesia, paroxysmal encephalopathy, and stroke-like episodes."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "The muscles and peripheral nerves can be affected, causing weakness (often starting in the legs) and changes in nerve conduction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Muscle weakness tends to begin in the distal lower limbs and then move to the throat muscles and face."
+        },
+        {
+          "src": "S3",
+          "quote": "showed the involvement of peripheral nerve injury in patients with NIID and found a delay in conduction velocity or a decrease in amplitude in the electromyogram of motor and sensory nerves."
+        }
+      ],
+      "part": "Muscles and nerves",
+      "name": "Muscular and peripheral nerve"
+    },
+    {
+      "text": "The lungs can be involved, which may cause a persistent dry cough, and there is a risk of serious infections like pneumonia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "approximately 78.4% of patients had respiratory system symptoms, and the most common symptoms were intractable irritant dry cough (51.0%)."
+        },
+        {
+          "src": "S3",
+          "quote": "some reported patients eventually died of respiratory diseases, such as respiratory distress, bronchopneumonia, or aspiration pneumonia"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory"
+    },
+    {
+      "text": "The bladder and kidneys can be affected, leading to problems with urination, such as urgency or frequent urination.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical symptoms and laboratory examinations by a clinical evaluation demonstrated the involvement of the urinary system in 66.7% of patients; common clinical manifestations, such as frequent and urgent urination, were found in 49.0% of patients with NIID."
+        }
+      ],
+      "part": "Bladder and kidneys",
+      "name": "Urinary"
+    },
+    {
+      "text": "The digestive system can be involved, causing symptoms like nausea, vomiting, and constipation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A systemic clinical evaluation showed that approximately 64.7% of patients had digestive system symptoms, including nausea, vomiting, and constipation"
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A brain MRI is a key part of the diagnosis. A specific bright signal along the border between the brain's grey and white matter on a diffusion-weighted imaging (DWI) scan is a strong clue, but it can be absent in some people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, DWI high-intensity signals along the corticomedullary junction became a strong clue for the diagnosis of NIID."
+        },
+        {
+          "src": "S5",
+          "quote": "Diffusion-weighted imaging (DWI) hyperintensity along the corticomedullary junction once considered the imaging hallmark of NIID can frequently be absent in muscle weakness and parkinsonism phenotype of NIID."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can be used to look for the characteristic protein clumps (intranuclear inclusions) inside cells. However, these clumps can also be seen in other genetic conditions, so a positive result does not confirm the diagnosis on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "found that the p62-positive nuclei of eosinophils detected by skin biopsy could be used for pathological diagnosis for NIID."
+        },
+        {
+          "src": "S8",
+          "quote": "Skin biopsy-detected pathologic inclusions can be seen in other GGC repeat expansion disorders, such as fragile X-associated tremor/ataxia syndrome (FXTAS) and oculopharyngodistal myopathy (OPDM)."
+        }
+      ]
+    },
+    {
+      "text": "The most reliable way to confirm the diagnosis is a genetic test that looks for the expanded GGC repeat in the NOTCH2NLC gene. This test is now considered the gold standard.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After repeat GGC expansion in the NOTCH2NLC gene was confirmed as the cause of NIID in 2019, genetic testing for GGC repeats in the NOTCH2NLC gene was performed and became the criteria for the diagnosis of NIID."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fragile X-associated tremor/ataxia syndrome (FXTAS) can look very similar, with symptoms like unsteady walking, tremor, and memory loss, and similar findings on a brain MRI. The way to tell them apart is with genetic testing for the specific gene involved in each condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FXTAS has similar clinical symptoms and radiological features to late-onset NIID, such as ataxia, tremor, Parkinsonism, cognitive decline, and bilateral high-signal abnormalities along the corticomedullary junction in DWI sequences."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, genetic tests for the GGC repeats in the FMR1 gene and NOTCH2NLC gene may be a suitable method to distinguish FXTAS and NIID."
+        }
+      ],
+      "name": "FXTAS"
+    },
+    {
+      "text": "Alzheimer's disease can be mistaken for the dementia-dominant form of this condition. However, people with this condition may also have other features like tremor, movement problems, or episodes of confusion that are not typical of Alzheimer's.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients previously diagnosed with AD were found to have GGC repeat expansions in the NOTCH2NLC gene, implicating that NIID should be considered as a differential diagnosis of AD."
+        },
+        {
+          "src": "S8",
+          "quote": "When re-evaluating 11 individuals displaying symptoms from these two-family lineages, researchers observed not only prominent dementia symptoms but also other atypical features not frequently observed in AD, such as tremor, parkinsonism, autonomic dysfunction, altered consciousness, and encephalitic episodes."
+        }
+      ],
+      "name": "Alzheimer's disease"
+    },
+    {
+      "text": "Parkinson's disease can be a difficult distinction, as this condition can cause similar movement problems. A key difference is that people with this condition may also have other symptoms, and distinct histopathologic features can help distinguish the two.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PD-like symptoms in patients with NIID include resting tremors, rigidity, walking difficulty, clumsiness, and ataxia."
+        },
+        {
+          "src": "S8",
+          "quote": "This indicates that patients with PD initially diagnosed with NOTCH2NLC GGC expansions display the parkinsonism phenotype associated with NIID. Therefore, the distinct histopathologic features between NIID and PD serve as pivotal factors in distinguishing between these conditions."
+        }
+      ],
+      "name": "Parkinson's disease"
+    },
+    {
+      "text": "Essential tremor, a condition that mainly causes a shaking hand, can sometimes be the first sign of this condition. A thorough re-evaluation looking for other symptoms like memory loss or nerve problems can help make the distinction.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Systematic re-evaluation of seven of these patients revealed cognitive decline, systemic absence of reflexes, and decreased nerve conduction, which are not typically seen in patients with ET."
+        },
+        {
+          "src": "S8",
+          "quote": "As a result, after re-evaluation, the clinical diagnosis of all these probands was altered from ET to NIID."
+        }
+      ],
+      "name": "Essential tremor"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Levodopa is a medicine used to treat the movement problems (parkinsonism) that can occur with this condition. It can be effective, but people may develop fluctuations in their movement over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with PD-like symptoms usually respond well to levodopa treatment but easily develop dopa-induced motor fluctuations."
+        }
+      ],
+      "name": "Levodopa",
+      "use": "To treat movement problems (parkinsonism)",
+      "watch": "Can lead to motor fluctuations (periods where the medicine works well and periods where it doesn't).",
+      "standing": "In use"
+    },
+    {
+      "text": "Carbamazepine is a medicine that can be used to help control seizures in people with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "patients with NIID with seizures are relieved by intravenous phenytoin and then carbamazepine."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Phenytoin is another medicine that can be used to treat seizures, often given through a vein in a hospital.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "patients with NIID with seizures are relieved by intravenous phenytoin and then carbamazepine."
+        }
+      ],
+      "name": "Phenytoin",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation is a surgical procedure that has been reported to help some people with the movement problems associated with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "individuals with NIID-related parkinsonism phenotype often find relief through deep brain stimulation surgery or levodopa treatment"
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "To treat movement problems (parkinsonism)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids are a type of steroid medicine that have been reported to help some people during episodes of brain inflammation (encephalitis-like episodes).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This study indicated that patients with encephalitis-like NIID typically exhibited headache and excitatory psychiatric symptoms, often accompanied by cortical edema and enhancement of posterior lobes, and responded well to glucocorticoid treatment."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "To treat encephalitis-like episodes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means a person only needs to inherit one copy of the changed gene from a parent to be at risk of developing the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Not everyone who inherits the gene change will develop symptoms. This is called incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Sporadic cases of NIID1 are frequently observed, suggesting that the penetrance of CGG repeat expansions in NOTCH2NLC is incomplete."
+        }
+      ],
+      "q": "Will everyone with the gene change get sick?"
+    },
+    {
+      "text": "The size of the gene change can vary between family members, even within the same family. This may be a reason why symptoms can be so different from one person to the next.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "NIID is caused by an abnormal expansion of a GGC DNA repeat in the NOTCH2NLC gene, but members of the same family can have very different repeat sizes and patterns, leading to a wide variety of problems-such as difficulties with memory, movement, sensation, or involuntary body functions."
+        }
+      ],
+      "q": "Why are symptoms different in the same family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Mental health is an important part of care. People with this condition may experience mood changes, anxiety, or depression, which can be treated as part of their overall management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Many patients with familial NIID gradually develop emotional instability, such as apathy, irritability, depression, and anxiety."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, nutritional support and psychotherapy should be provided during clinical treatments."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the chances that other family members have the gene change, and should they be tested?",
+        "What are the most common early signs we should watch for in our child/partner?",
+        "Which specialists should we see to manage the different symptoms?"
+      ]
+    },
+    {
+      "when": "When managing symptoms",
+      "qs": [
+        "What can we do to help with the movement or memory problems at home?",
+        "How can we reduce the risk of chest infections or problems with swallowing?",
+        "What support is available for mental health, like anxiety or depression?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How often should we have check-ups and brain scans?",
+        "Are there any new treatments or clinical trials we should know about?",
+        "How can we plan for the future as the condition may progress?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood exactly how the gene change leads to the build-up of protein clumps and the damage to cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although GGC repeat expansion in the NOTCH2NLC gene has been proven to be the cause of NIID, the molecular mechanisms underlying NIID remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is no known treatment that can stop or slow the progression of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, no effective treatment is available."
+        }
+      ]
+    }
+  ]
+}

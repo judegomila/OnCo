@@ -1,0 +1,492 @@
+{
+  "orpha": "64745",
+  "slug": "pruritic-urticarial-papules-and-plaques-of-pregnancy",
+  "name": "Pruritic urticarial papules and plaques of pregnancy",
+  "synonyms": [
+    "PUPPP",
+    "Polymorphic eruption of pregnancy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Taylor 2016: Polymorphic eruption of pregnancy",
+      "url": "https://doi.org/10.1016/j.clindermatol.2016.02.011",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Brandão 2017: Polymorphic eruption of pregnancy: Review of literature",
+      "url": "https://doi.org/10.1080/01443615.2016.1225019",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lawley 1979: Pruritic urticarial papules and plaques of pregnancy",
+      "url": "https://doi.org/10.1001/jama.1979.03290420022018",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Rudolph 2006: Polymorphic eruption of pregnancy: clinicopathology and potential trigger factors in 181 patients",
+      "url": "https://doi.org/10.1111/j.1365-2133.2005.06856.x",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Yancey 1984: Pruritic urticarial papules and plaques of pregnancy. Clinical experience in twenty-five patients",
+      "url": "https://doi.org/10.1016/s0190-9622(84)80097-3",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Powell 2005: Usefulness of BP180 NC16a enzyme-linked immunosorbent assay in the serodiagnosis of pemphigoid gestationis and in differentiating between pemphigoid gestationis and pruritic urticarial papules and plaques of pregnancy",
+      "url": "https://doi.org/10.1001/archderm.141.6.705",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Cohen 1989: Pruritic urticarial papules and plaques of pregnancy and its relationship to maternal-fetal weight gain and twin pregnancy",
+      "url": "https://doi.org/10.1001/archderm.1989.01670230076012",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Elling 2000: Pruritic urticarial papules and plaques of pregnancy in twin and triplet pregnancies",
+      "url": "https://doi.org/10.1046/j.1468-3083.2000.00026.x",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Kwon 2013: The utility of C4d immunohistochemistry on formalin-fixed paraffin-embedded tissue in the distinction of polymorphic eruption of pregnancy from pemphigoid gestationis",
+      "url": "https://doi.org/10.1097/dad.0b013e3182a6b6cc",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Matz 2006: Pruritic urticarial papules and plaques of pregnancy: polymorphic eruption of pregnancy (PUPPP)",
+      "url": "https://doi.org/10.1016/j.clindermatol.2005.10.010",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Regnier 2008: A case-control study of polymorphic eruption of pregnancy",
+      "url": "https://doi.org/10.1016/j.jaad.2007.08.015",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Ahmadi 2005: Pruritic urticarial papules and plaques of pregnancy: current status",
+      "url": "https://doi.org/10.1111/j.1440-0960.2005.00160.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pruritic urticarial papules and plaques of pregnancy (PUPPP) is an itchy skin condition that usually appears in the third trimester. It causes raised bumps and patches, and in one study, initial lesions were localized to periumbilical striae distensae in 48% of patients. It is not harmful to the mother or baby.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Polymorphic eruption of pregnancy (PEP), a specific dermatosis of pregnancy also known as pruritic urticarial papules and plaques of pregnancy (PUPPP), is a benign, self-limited skin disorder."
+      },
+      {
+        "src": "S3",
+        "quote": "PEP usually consists of pruritic papules and plaques appearing in the third trimester of pregnancy."
+      },
+      {
+        "src": "S6",
+        "quote": "Lesions began on the abdomen in all patients, and 48% specified that initial lesions were localized to periumbilical striae distensae."
+      },
+      {
+        "src": "S2",
+        "quote": "There are no associated maternal or fetal risks, and treatment is largely symptomatic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pruritic urticarial papules and plaques of pregnancy (PUPPP), also known as polymorphic eruption of pregnancy (PEP), is the most common specific skin disorder of pregnancy. It typically presents in the third trimester, with an increased prevalence in women having their first baby (primigravidas), and remission near the time of delivery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Polymorphic eruption of pregnancy (PEP; synonym: pruritic urticarial papules and plaques of pregnancy) is the most common specific dermatosis of pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Key features include an increased prevalence in primigravidas, onset in the third trimester, remission near the time of delivery, and association with multiple gestation pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of PUPPP is unknown. Theories suggest it may be related to placental products, hormonal alterations, or damage to connective tissue. Risk factors include multiple pregnancies (twins or triplets) and excessive maternal weight gain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology of PUPPP is still unknown. Placental products, hormonal alterations, and damage to connective tissue with subsequent conversion of nonantigenic molecules to antigenic ones, have been proposed as possible causes."
+        },
+        {
+          "src": "S9",
+          "quote": "We found a significantly increased maternal weight gain and newborn birth weight in patients with PUPPP, compared with age and parity-matched controls."
+        },
+        {
+          "src": "S11",
+          "quote": "Our findings suggest that multiple pregnancies are at a higher risk of developing this cutaneous eruption with 2.9% of twin and 14% of triplet pregnancies affected in our study."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical, based on the characteristic appearance and timing of the rash. However, it must be distinguished from pemphigoid gestationis (PG). Immunofluorescence studies and specific blood tests (such as the BP180 NC16a ELISA) are used to differentiate between the two.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical features are crucial to diagnosis. Histopathology is nonspecific, and immunofluorescence studies help differentiate PEP from pemphigoid gestationis."
+        },
+        {
+          "src": "S7",
+          "quote": "The NC16a enzyme-linked immunosorbent assay is highly sensitive and highly specific in differentiating PG from PUPPP, and it is potentially a valuable tool in the serodiagnosis of PG."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on relieving the itching. Topical emollients and corticosteroids are usually effective, though systemic steroids may be required. The condition is self-limiting and skin lesions resolved after a mean of 4 +/- 3 weeks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical treatment with emollients and low-medium potency steroids is usually effective but systemic steroid treatment may be required."
+        },
+        {
+          "src": "S5",
+          "quote": "Topical treatment with corticosteroids and emollients was sufficient to control symptoms in the majority of patients, and skin lesions resolved after a mean +/- SD of 4 +/- 3 weeks."
+        }
+      ]
+    },
+    {
+      "text": "PUPPP is associated with an excellent prognosis for both the mother and the baby. It does not cause maternal or fetal complications. In one study, no recurrence was observed in eight subsequent pregnancies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no associated maternal or fetal risks, and treatment is largely symptomatic."
+        },
+        {
+          "src": "S6",
+          "quote": "As much as 6 years of follow-up on nineteen patients revealed no recurrence of PUPPP in the postpartum period, during eight subsequent pregnancies, or upon exposure to oral contraceptives."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common specific pregnancy rash",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Polymorphic eruption of pregnancy (PEP; synonym: pruritic urticarial papules and plaques of pregnancy) is the most common specific dermatosis of pregnancy."
+        }
+      ],
+      "value": "Most common specific"
+    },
+    {
+      "text": "Typical onset",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PEP mainly affected white (88%) primigravidae (70%) in late pregnancy (83%; mean +/- SD onset 34 +/- 5 weeks) or the immediate postpartum period (15%)."
+        }
+      ],
+      "value": "34 weeks"
+    },
+    {
+      "text": "Risk in multiple pregnancies",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Our findings suggest that multiple pregnancies are at a higher risk of developing this cutaneous eruption with 2.9% of twin and 14% of triplet pregnancies affected in our study."
+        }
+      ],
+      "value": "14% in triplets"
+    },
+    {
+      "text": "Resolution time",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Topical treatment with corticosteroids and emollients was sufficient to control symptoms in the majority of patients, and skin lesions resolved after a mean +/- SD of 4 +/- 3 weeks."
+        }
+      ],
+      "value": "4 weeks"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to be triggered by the rapid stretching of the skin in the abdomen during late pregnancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "based on our findings of an increased maternal weight gain and neonatal birth weight, an increased twin rate, and an abdominal eruption that occurs in primigravidas in their third trimester of pregnancy, we suggest that abdominal distention or a reaction to it may play a role in the development of PUPPP."
+        }
+      ]
+    },
+    {
+      "text": "This stretching may cause a reaction in the skin, leading to the appearance of small, red, itchy bumps (papules) that often start in the stretch marks around the belly button.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lesions began on the abdomen in all patients, and 48% specified that initial lesions were localized to periumbilical striae distensae."
+        }
+      ]
+    },
+    {
+      "text": "The rash has red, hive-like bumps and larger flat areas. It starts on the tummy. It then spreads to the thighs. Sometimes it reaches the bottom and arms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical manifestations include erythematous urticarial papules and plaques that begin on the abdomen and spread to involve the thighs and occasionally the buttocks and arms."
+        }
+      ]
+    },
+    {
+      "text": "The intense itching (pruritus) is the main symptom, which can be very distressing for the pregnant woman.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although not associated with poorer foetal or maternal outcomes, it may be hard for pregnant women to endure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "PUPPP typically begins in the third trimester of pregnancy, with an average onset around 34 weeks.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PEP mainly affected white (88%) primigravidae (70%) in late pregnancy (83%; mean +/- SD onset 34 +/- 5 weeks) or the immediate postpartum period (15%)."
+        }
+      ],
+      "age": "Third trimester",
+      "title": "Onset"
+    },
+    {
+      "text": "Creams with steroids and moisturisers controlled symptoms for most patients. The skin marks cleared up after an average of four weeks.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Topical treatment with corticosteroids and emollients was sufficient to control symptoms in the majority of patients, and skin lesions resolved after a mean +/- SD of 4 +/- 3 weeks."
+        }
+      ],
+      "age": "Postpartum",
+      "title": "Resolution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most commonly involved sites are the abdomen and proximal thighs. Involvement of the whole skin, including the face, palms and soles, is only rarely observed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most commonly involved sites were the abdomen and proximal thighs (97%). Involvement of the whole skin, including the face, palms and soles, was only rarely observed."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made by a doctor based on the appearance of the rash and when it started. A skin biopsy may be done to rule out other conditions, but the results are not specific to PUPPP.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical features are crucial to diagnosis. Histopathology is nonspecific, and immunofluorescence studies help differentiate PEP from pemphigoid gestationis."
+        }
+      ]
+    },
+    {
+      "text": "It is important to tell PUPPP apart from pemphigoid gestationis (PG), which can look similar. A blood test for a specific antibody (BP180 NC16a) can help, as this test is very good at distinguishing the two. Skin tests for certain proteins (like C4d) can also help, as these are negative in PUPPP.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The NC16a enzyme-linked immunosorbent assay is highly sensitive and highly specific in differentiating PG from PUPPP, and it is potentially a valuable tool in the serodiagnosis of PG."
+        },
+        {
+          "src": "S12",
+          "quote": "None of the PEP cases (0/11) or the other common dermatoses (0/12) demonstrated C4d positivity at the basement membrane zone."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pemphigoid gestationis (PG)",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Clinically, PG can resemble the eruption known as polymorphic urticarial papules and plaques of pregnancy (PUPPP), and accurate differentiation between these 2 pruritic pregnancy dermatoses has important implications for fetal and maternal prognoses."
+        }
+      ],
+      "name": "Pemphigoid gestationis"
+    },
+    {
+      "text": "Atopic eczema of pregnancy",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the diagnosis is easy if suspected, though sometimes it may be hard to distinguish from other dermatosis such as atopic eczema of pregnancy, pemphigoid gestationis or dermatitis."
+        }
+      ],
+      "name": "Atopic eczema of pregnancy"
+    },
+    {
+      "text": "Dermatitis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the diagnosis is easy if suspected, though sometimes it may be hard to distinguish from other dermatosis such as atopic eczema of pregnancy, pemphigoid gestationis or dermatitis."
+        }
+      ],
+      "name": "Dermatitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one study, using strong steroid creams often helped ease itching and calm the skin rash.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Frequent applications of high-potency topical corticosteroids were generally effective in relieving pruritus and controlling the eruption."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "To relieve itching and control the rash",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Skin treatments with moisturisers and mild to moderate steroid creams usually work well. However, steroid tablets or injections may sometimes be needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical treatment with emollients and low-medium potency steroids is usually effective but systemic steroid treatment may be required."
+        }
+      ],
+      "name": "Emollients",
+      "use": "To soothe the skin and help control symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic corticosteroids were efficacious in three patients with extensive disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Systemic corticosteroids were efficacious in three patients with extensive disease."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "For severe or extensive cases that do not respond to topical treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The condition is usually responsive to topical corticosteroids and oral antihistamines.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "the condition is usually responsive to topical corticosteroids and oral antihistamines."
+        }
+      ],
+      "name": "Oral antihistamines",
+      "use": "To help relieve itching",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is a reaction that happens during pregnancy, and it is rare for it to come back in later pregnancies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As much as 6 years of follow-up on nineteen patients revealed no recurrence of PUPPP in the postpartum period, during eight subsequent pregnancies, or upon exposure to oral contraceptives."
+        }
+      ],
+      "q": "Will I get it again in my next pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition may be hard for pregnant women to endure. However, it is not associated with poorer foetal or maternal outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although not associated with poorer foetal or maternal outcomes, it may be hard for pregnant women to endure."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "There are no known risks to the mother or baby, and treatment is mostly to relieve symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no associated maternal or fetal risks, and treatment is largely symptomatic."
+        }
+      ],
+      "title": "Long-term health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is excessive weight gain a risk factor?",
+      "a": {
+        "text": "Yes, some studies found a link between excessive maternal weight gain and PUPPP.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Multiple gestation pregnancies and excessive maternal weight gain, but not fetal weight and sex, were found to be significantly associated with PEP."
+          }
+        ]
+      },
+      "b": {
+        "text": "No. A case-control study found that the risk of PUPPP was not linked to the mother gaining too much weight.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "The risk of PEP was not related to excessive maternal or fetal weight gain."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How do you know this is PUPPP and not a more serious condition like pemphigoid gestationis?",
+        "Do I need any blood tests or skin biopsies to confirm the diagnosis?",
+        "What can I expect the rash to look like as it progresses?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which creams or lotions are safe for me to use during pregnancy?",
+        "When would you consider prescribing stronger treatments like oral steroids?",
+        "Are there any non-medical ways to help with the itching, like cool baths or loose clothing?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Is there any risk to my baby from this condition or from the treatments?",
+        "How long after the birth can I expect the rash to disappear?",
+        "What are the chances of this happening again if I have another baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of PUPPP is still unknown. Things like substances from the placenta, hormone changes, and damage to connective tissue are suspected, but no single cause has been proven.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology of PUPPP is still unknown. Placental products, hormonal alterations, and damage to connective tissue with subsequent conversion of nonantigenic molecules to antigenic ones, have been proposed as possible causes."
+        },
+        {
+          "src": "S16",
+          "quote": "The aetiology of PUPPP is obscure."
+        }
+      ]
+    }
+  ]
+}

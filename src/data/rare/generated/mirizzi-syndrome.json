@@ -1,0 +1,577 @@
+{
+  "orpha": "521219",
+  "slug": "mirizzi-syndrome",
+  "name": "Mirizzi syndrome",
+  "synonyms": [
+    "Extrinsic biliary compression syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:521219",
+      "url": "https://www.orpha.net/en/disease/detail/521219",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Chen 2018: Current trends in the management of Mirizzi Syndrome: A review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000009691",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Schäfer 2003: Incidence and management of Mirizzi syndrome during laparoscopic cholecystectomy",
+      "url": "https://doi.org/10.1007/s00464-002-8865-z",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Yip 1992: Mirizzi syndrome with cholecystocholedochal fistula: preoperative diagnosis and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1542859/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Clemente 2018: Mirizzi Syndrome: Diagnosis and Management of a Challenging Biliary Disease",
+      "url": "https://doi.org/10.1155/2018/6962090",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Chowbey 2000: The management of Mirizzi syndrome in the laparoscopic era",
+      "url": "https://doi.org/10.1097/00019509-200002000-00003",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Valderrama-Treviño 2017: Updates in Mirizzi syndrome",
+      "url": "https://doi.org/10.21037/hbsn.2016.11.01",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Klekowski 2021: The Current Approach to the Diagnosis and Classification of Mirizzi Syndrome",
+      "url": "https://doi.org/10.3390/diagnostics11091660",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Koo 2023: Mirizzi Syndrome-The Past, Present, and Future",
+      "url": "https://doi.org/10.3390/medicina60010012",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Zhao 2020: Safety and feasibility of laparoscopic approaches for the management of Mirizzi syndrome: a systematic review",
+      "url": "https://doi.org/10.1007/s00464-020-07785-0",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Borz-Baba 2019: Post-Cholecystectomy Mirizzi Syndrome: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.12659/ajcr.916364",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Gulla 2022: Mirizzi Syndrome: Is There a Place for Minimally Invasive Surgery?",
+      "url": "https://doi.org/10.1159/000525557",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Kawai 2022: Mirizzi Syndrome Type IV Successfully Treated with Peroral Single-operator Cholangioscopy-guided Electrohydraulic Lithotripsy: A Case Report with Literature Review",
+      "url": "https://doi.org/10.2169/internalmedicine.9526-22",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mirizzi syndrome is a complication of gallstone disease. A stone stuck in the neck of the gallbladder or the cystic duct presses on the nearby bile duct, causing blockage, jaundice and pain. It is not inherited and usually affects adults and older people.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult, Elderly. Inheritance: Not applicable."
+      },
+      {
+        "src": "S12",
+        "quote": "The main symptoms noticed in patients with this condition are upper abdominal pain and jaundice."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mirizzi syndrome is a complication of gallstone disease in which a stone impacted in the gallbladder neck or cystic duct compresses the common hepatic duct. The resulting inflammation can erode into the bile duct and form a fistula. It is more common in women and is found in up to 6% of people with gallstones.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Mirizzi syndrome occurs in up to 6% of patients with cholecystolithiasis. It is generally caused by external compression of the common hepatic duct by a gallstone impacted in the neck of the gallbladder or the cystic duct, which can lead to fistulisation."
+        },
+        {
+          "src": "S12",
+          "quote": "Based on data presented in articles, the overall frequency of MS was higher in females than in males. The proportion of females suffering from MS ranged between 55.6–77%."
+        }
+      ]
+    },
+    {
+      "text": "Surgery is the main treatment. Open surgery has traditionally been preferred because of the risk of bile duct injury with laparoscopy, but laparoscopic and endoscopic techniques are increasingly used in experienced centres. The operation depends on the type: simple cholecystectomy for type I, and bile duct repair or reconstruction for more advanced types. Preoperative stenting via ERCP can simplify surgery.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cholecystectomy remains the mainstay of treatment for Mirizzi syndrome, and laparoscopic cholecystectomy is increasingly becoming a viable option, especially for less severe stages of cholecystobiliary fistula. Subtotal cholecystectomy is feasible if total cholecystectomy cannot be performed safely."
+        },
+        {
+          "src": "S6",
+          "quote": "In patients with Mirizzi syndrome type I, the best management seems to be the preliminary placement of one or more stents by ERCP, followed by cholecystectomy leaving in place a small portion of the gallbladder adherent to the CBD."
+        },
+        {
+          "src": "S3",
+          "quote": "Traditionally, laparotomy has been considered as the technique of choice for the management of Mirizzi Syndrome. This is largely due to its relative safety when compared with the laparoscopic technique which is associated with high conversion rates (31–100%) and an increased incidence of bile duct injury."
+        },
+        {
+          "src": "S3",
+          "quote": "Laparoscopic, endoscopic or robot-assisted surgery, used individually or in combination with lithotripsy, were all associated with a favorable outcome."
+        },
+        {
+          "src": "S6",
+          "quote": "In type IIa Mirizzi syndrome the gallbladder is partially removed and part of the infundibular wall is used for the closure of the CBD."
+        },
+        {
+          "src": "S6",
+          "quote": "The 4 cases of Mirizzi type IIb in our series received hepaticojejunostomy with an uneventful clinical outcome at follow-up."
+        }
+      ]
+    },
+    {
+      "text": "There is no internationally accepted guideline for managing Mirizzi syndrome. Gallbladder cancer can occur alongside the condition, so it must be excluded before surgery. Treatment should be planned by an experienced biliary surgeon after careful assessment of the local anatomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As yet, there are no internationally-accepted guidelines for the management of Mirizzi Syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Although MS is rarely encountered during LC, it must be recognized intraoperatively. Conversion to an open approach is often needed, and prior to any surgical intervention, gallbladder cancer must be excluded."
+        },
+        {
+          "src": "S6",
+          "quote": "Mirizzi syndrome requires being treated by an experienced biliary surgeon after a careful assessment of the local situation and anatomy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The reported frequency of MS is approximately 0.05–4%."
+        }
+      ],
+      "value": "0.05 to 4%"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The main symptoms noticed in patients with this condition are upper abdominal pain and jaundice."
+        }
+      ],
+      "value": "Jaundice and pain"
+    },
+    {
+      "text": "Who is affected",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Based on data presented in articles, the overall frequency of MS was higher in females than in males. The proportion of females suffering from MS ranged between 55.6–77%."
+        }
+      ],
+      "value": "More common in women"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        }
+      ],
+      "value": "Adult and elderly"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A gallstone becomes stuck in the neck of the gallbladder or the cystic duct.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct."
+        }
+      ]
+    },
+    {
+      "text": "The stone presses on the nearby bile duct, blocking the flow of bile.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct."
+        }
+      ]
+    },
+    {
+      "text": "The blockage causes jaundice and pain.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The main symptoms noticed in patients with this condition are upper abdominal pain and jaundice."
+        },
+        {
+          "src": "S13",
+          "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the pressure and inflammation can erode into the bile duct and form a fistula, a small tunnel between the gallbladder and the bile duct.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct. Eventually, mucosal ulceration occurs and progresses to cholecystobiliary fistulation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Mirizzi syndrome usually starts in adulthood or in older age. It is a complication of long-standing gallstone disease, so it tends to appear after years of having gallstones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        },
+        {
+          "src": "S13",
+          "quote": "The clinical presentation of Mirizzi syndrome is non-specific, and patients typically have a longstanding history of gallstones."
+        }
+      ],
+      "age": "Adult and elderly",
+      "title": "Adult and elderly"
+    },
+    {
+      "text": "The condition can progress from simple compression of the bile duct to erosion and fistula formation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In 1989, Csendes et al. proposed a classification which expanded the one proposed by McSherry. The authors presented four types of the syndrome—type I, which was equal to the McSherry type I; and types II–IV relating to the different stages of the fistula. Type II represents a cholecystobiliary fistula with up to one-third of bile duct wall erosion. Type III consists of a fistula involving two-thirds of the bile duct wall. Finally, type IV refers to the complete destruction of the bile duct and its walls being fused with the gallbladder."
+        }
+      ],
+      "age": "Progression over time",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is a stone stuck in the gallbladder neck or cystic duct, pressing on the common hepatic duct. This can cause jaundice and pain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mirizzi syndrome is a complication of gallstone disease caused by an impacted gallstone in the infundibulum of the gallbladder or within the cystic duct, causing chronic inflammation and extrinsic compression of the common hepatic duct or common bile duct."
+        },
+        {
+          "src": "S12",
+          "quote": "The main symptoms noticed in patients with this condition are upper abdominal pain and jaundice."
+        }
+      ],
+      "part": "Gallbladder and bile ducts",
+      "name": "Gallbladder and bile ducts"
+    },
+    {
+      "text": "The blockage of bile flow can cause liver dysfunction.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Mirizzi syndrome, known as extrinsic bile compression syndrome, is a rare complication of cholecystitis and chronic cholelithiasis, secondary to the obliteration of the infundibulum of the gallbladder or cystic duct caused by the impact of one or more calculations in these anatomical structures, which leads to compression of the adjacent bile duct, resulting in partial or complete obstruction of the common hepatic duct, triggering liver dysfunction."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "People may have abdominal pain and jaundice. In rare cases, a stone can pass into the bowel and cause a blockage called gallstone ileus.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The main symptoms noticed in patients with this condition are upper abdominal pain and jaundice."
+        },
+        {
+          "src": "S3",
+          "quote": "Although rare, Mirizzi Syndrome may also present with gallstone ileus."
+        },
+        {
+          "src": "S12",
+          "quote": "Type Vb represents a cholecystoenteric fistula followed by a gallstone ileus."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound is usually the first test. It is not very accurate for diagnosing Mirizzi syndrome specifically. Its sensitivity ranges from a few percent to about 50%.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ultrasonography was the initial diagnostic tool used in a number of studies, but its sensitivity ranged from a few percent up to about 50%."
+        }
+      ]
+    },
+    {
+      "text": "CT scans can show the cause and location of the blockage but do not have specific features for Mirizzi syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although no specific radiological features of Mirizzi Syndrome can be recognized on CT imaging, this technique can be very effective in detecting the cause and location of biliary obstruction."
+        }
+      ]
+    },
+    {
+      "text": "A significant proportion of cases are only diagnosed during surgery. The condition can look like gallbladder cancer, and the anatomy is often distorted by inflammation and adhesions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, a significant proportion of cases of Mirizzi syndrome are diagnosed intraoperatively, and the presence of dense adhesions and distorted anatomy at Calot's triangle increases the risk of bile duct injury."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease can mimic cancer of the gallbladder, causing considerable diagnostic difficulties."
+        },
+        {
+          "src": "S3",
+          "quote": "distortion of the anatomy by dense adhesions due to longstanding inflammation and the advancement of cholecystobiliary or cholecysto-enteric fistula, increases the risk of bile duct injury or massive hemorrhage during dissection of Calot triangle."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The stricture caused by Mirizzi syndrome can mimic biliary cancer. Biopsies taken during ERCP are often negative, which can make the diagnosis confusing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Another frequent clinical picture of the Mirizzi syndrome is that of a stricture mimicking biliary cancer. When the associated inflammatory process is predominant, it involves the CBD and mimics a neoplastic stricture at the MR-cholangiography."
+        },
+        {
+          "src": "S6",
+          "quote": "Endobiliary biopsies are obviously negative, taking into account the high frequency of false-negative findings."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients usually undergo preoperative ERCP with placement of one or more stents."
+        }
+      ],
+      "name": "Biliary cancer (Klatskin tumour)"
+    },
+    {
+      "text": "In one case report, Mirizzi syndrome was misdiagnosed as choledocholithiasis on MRCP before being correctly identified at ERCP.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "PCMS was ultimately diagnosed at endoscopic retrograde cholangiopancreatography after being misdiagnosed as choledocholithiasis on magnetic resonance cholangiopancreatography."
+        }
+      ],
+      "name": "Choledocholithiasis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Open surgery (laparotomy) has traditionally been the preferred approach. It is still the main treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laparotomy is the preferred surgical technique of choice, although an increasing number of surgeons are beginning to opt for minimally-invasive techniques."
+        },
+        {
+          "src": "S17",
+          "quote": "Current evidence presents that open surgery remains the main treatment for MS."
+        }
+      ],
+      "name": "Open surgery (laparotomy)",
+      "use": "Definitive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laparoscopic surgery is safe and feasible in experienced centres, especially for type I and II. It has a high conversion rate to open surgery, meaning the operation often has to be changed to open. It is not recommended for less experienced surgeons.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Various laparoscopic approaches are safe and feasible for the treatment of MS in the hands of experienced laparoscopic surgeons, especially for type I and II of Csendes classification."
+        },
+        {
+          "src": "S3",
+          "quote": "most surgeons do not recommend LC as a viable standard of treatment due to the increased risk of bile duct injury and a high conversion rate with this condition."
+        }
+      ],
+      "name": "Laparoscopic surgery",
+      "use": "Treatment for type I and II in experienced centres",
+      "watch": "High conversion rate to open surgery, risk of bile duct injury",
+      "standing": "In use"
+    },
+    {
+      "text": "ERCP with stent placement is used before surgery to drain the bile duct. This can simplify the operation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In patients with Mirizzi syndrome type I, the best management seems to be the preliminary placement of one or more stents by ERCP, followed by cholecystectomy leaving in place a small portion of the gallbladder adherent to the CBD."
+        },
+        {
+          "src": "S8",
+          "quote": "A preoperative stent insertion in the common bile duct (CBD) during endoscopic retrograde cholangiopancreatography (ERCP) enabled us to achieve primary closure of CBD in every case."
+        },
+        {
+          "src": "S6",
+          "quote": "In these cases, in which it may be a Mirizzi syndrome type I or type IIa according to Béltran classification, it is suggested to perform an ERCP with the placement of one or more biliary plastic stents that simplify the surgical procedure by providing a protection to the CBD."
+        }
+      ],
+      "name": "ERCP with stent placement",
+      "use": "Preoperative drainage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cholecystectomy (removal of the gallbladder) is the core of the surgical treatment. For type I, the gallbladder is removed, sometimes leaving a small part attached to the bile duct. Subtotal cholecystectomy is feasible if total cholecystectomy cannot be performed safely.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cholecystectomy remains the mainstay of treatment for Mirizzi syndrome, and laparoscopic cholecystectomy is increasingly becoming a viable option, especially for less severe stages of cholecystobiliary fistula. Subtotal cholecystectomy is feasible if total cholecystectomy cannot be performed safely."
+        },
+        {
+          "src": "S6",
+          "quote": "In type I Mirizzi syndrome, surgical treatment involves removal of the gallbladder leaving in place the portion of the infundibulum adherent to the CBD."
+        }
+      ],
+      "name": "Cholecystectomy",
+      "use": "Removal of the gallbladder and stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic techniques such as lithotripsy (breaking up stones) can be used to remove stones that are difficult to take out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sometimes it is necessary to use laser lithotripsy (LL), electrohydraulic lithotripsy (EHL), mechanical lithotripsy, or chemical dissolution of residual stone fragments."
+        },
+        {
+          "src": "S18",
+          "quote": "The stones were extracted via peroral single-operator cholangioscopy (SOC)-guided electrohydraulic lithotripsy."
+        }
+      ],
+      "name": "Endoscopic lithotripsy",
+      "use": "Breaking up and removing stones that are difficult to extract",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bile duct reconstruction is used to repair the bile duct after a stone has eroded into it and caused a fistula. It can be done by closing the defect with a gallbladder flap or by a biliary-enteric anastomosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In three patients the common duct defect was closed with the use of a gallbladder flap. Hepaticojejunostomy was required for the two difficult cases with large common duct defects and inflamed tissue."
+        },
+        {
+          "src": "S3",
+          "quote": "PC or SC leaves a cuff of gallbladder or cystic duct remaining that can be used to repair the fistula of CBD (choledochoplasty), a technique applicable in Mirizzi Syndrome type II and selected type III cases. However, choledochol-enteric anastomosis is a preferred alternative to this method."
+        }
+      ],
+      "name": "Bile duct reconstruction",
+      "use": "Repair of the bile duct after a stone has eroded into it and caused a fistula",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Mirizzi syndrome is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is Mirizzi syndrome inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is laparoscopic surgery safe for Mirizzi syndrome?",
+      "a": {
+        "text": "Some sources say laparoscopic surgery is safe and feasible in experienced centres, especially for type I and II.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Various laparoscopic approaches are safe and feasible for the treatment of MS in the hands of experienced laparoscopic surgeons, especially for type I and II of Csendes classification."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say laparoscopic surgery has a high conversion rate and risk of bile duct injury, so open surgery is preferred.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "most surgeons do not recommend LC as a viable standard of treatment due to the increased risk of bile duct injury and a high conversion rate with this condition."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could this be something else, like cancer?",
+        "How likely is it that the diagnosis will be confirmed before surgery?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What type of Mirizzi syndrome do I have?",
+        "What operation will I have, and why is it the best choice for me?",
+        "What are the risks of the operation, and how can they be reduced?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What symptoms should I watch for after going home?",
+        "How often will I need follow-up appointments?",
+        "What should I do if I have jaundice or pain again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no internationally accepted guidelines for managing Mirizzi syndrome. The literature is based on small case series, so it is difficult to propose an evidence-based standard of care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As yet, there are no internationally-accepted guidelines for the management of Mirizzi Syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "The number of papers in the existing literature describing diagnostic and treatment procedures is relatively small at present, thus making it difficult to reasonably propose an evidence-based standard of care for Mirizzi Syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The exact frequency of Mirizzi syndrome worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

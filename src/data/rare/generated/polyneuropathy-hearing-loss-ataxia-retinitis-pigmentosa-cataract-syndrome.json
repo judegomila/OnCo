@@ -1,0 +1,585 @@
+{
+  "orpha": "171848",
+  "slug": "polyneuropathy-hearing-loss-ataxia-retinitis-pigmentosa-cataract-syndrome",
+  "name": "Polyneuropathy-hearing loss-ataxia-retinitis pigmentosa-cataract syndrome",
+  "synonyms": [
+    "PHARC syndrome",
+    "Peripheral neuropathy, Fiskerstrand type",
+    "Polyneuropathy-deafness-ataxia-retinitis pigmentosa-cataract syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:171848",
+      "url": "https://www.orpha.net/en/disease/detail/171848",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Silva 2024: Anesthetic Management of Two Patients With PHARC Syndrome: Case Report",
+      "url": "https://doi.org/10.1213/xaa.0000000000001872",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Harutyunyan 2024: PHARC syndrome: an overview",
+      "url": "https://doi.org/10.1186/s13023-024-03418-0",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mendes 2025: Characterizing and expanding the neurological clinical spectrum of PHARC syndrome: a systematic review",
+      "url": "https://doi.org/10.1007/s13760-025-02721-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "PHARC syndrome is a rare inherited condition. It slowly damages the nerves, hearing, balance, and eyes. It is caused by changes in the ABHD12 gene. It usually begins in childhood or the teens, though symptoms can appear at different times.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "PHARC, polyneuropathy, hearing loss, cerebellar ataxia, retinitis pigmentosa and cataracts, or PHARC is a very rare progressive neurodegenerative autosomal recessive disease caused by biallelic mutations in the ABHD12 (a/b-hydrolase domain containing 12) gene, which encodes a lyso-phosphatidylserine (lyso-PS) lipase."
+      },
+      {
+        "src": "S4",
+        "quote": "PHARC is a slowly progressive disease with onset of the first symptoms typically in childhood or in the teens."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "PHARC syndrome is a rare, slowly progressive neurodegenerative disease caused by changes in both copies of the ABHD12 gene. The gene makes a protein that helps break down certain fats in the body. When this protein does not work, these fats build up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PHARC, polyneuropathy, hearing loss, cerebellar ataxia, retinitis pigmentosa and cataracts, or PHARC is a very rare progressive neurodegenerative autosomal recessive disease caused by biallelic mutations in the ABHD12 (a/b-hydrolase domain containing 12) gene, which encodes a lyso-phosphatidylserine (lyso-PS) lipase."
+        },
+        {
+          "src": "S4",
+          "quote": "Lipidomic analysis revealed that the deletion of ABHD12 resulted in the accumulation of a non-endocannabinoid metabolite called lyso-PS and that ABHD12 efficiently hydrolyzed lyso-PS in vitro."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects many parts of the body, including the peripheral nerves, inner ear, cerebellum, retina, and lens of the eye. Symptoms can appear at very different ages and in different orders. This makes the condition hard to recognise early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture of PHARC syndrome is very heterogeneous with a wide range of age at onset for each symptom, making a clinical diagnosis very challenging."
+        },
+        {
+          "src": "S4",
+          "quote": "It involves mostly the central nervous system as well as the peripheral nervous system and the eye."
+        },
+        {
+          "src": "S4",
+          "quote": "The main features of PHARC include a predominantly demyelinating polyneuropathy, hearing loss, cerebellar ataxia, retinitis pigmentosa and early-onset cataracts, with polyneuropathy as a dominant feature (Fig. A)."
+        }
+      ]
+    },
+    {
+      "text": "A review of 58 patients found that nerve damage was present in 91% of those tested, hearing loss in 86%, cataracts in 86%, retinal degeneration in 82%, and balance problems in 74%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Demyelinating polyneuropathy was reported in 91% of the patients. In 86% of patients, hearing loss was present and 74% had cerebellar ataxia, the most variable symptom of PHARC. Retinitis pigmentosa and cataracts occurred in 82% and 86% of patients, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "We included 58 patients with PHARC from 37 different families with 27 known ABHD12 mutations."
+        }
+      ]
+    },
+    {
+      "text": "There is no medicine that can treat or stop PHARC syndrome. Care focuses on managing each symptom, such as hearing aids or cochlear implants for hearing loss, cataract surgery, and support for balance and nerve symptoms. A team of specialists is recommended to look after all the different needs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As of today, no therapy or drug is available to treat or manage PHARC syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Many PHARC patients will eventually use a hearing aid or undergo cochlear implant surgery."
+        },
+        {
+          "src": "S4",
+          "quote": "Many PHARC patients receive cataract surgery (13)."
+        },
+        {
+          "src": "S4",
+          "quote": "we strongly recommend that patients with (suspected) PHARC should be evaluated in a multidisciplinary setting involving ophthalmologists, audiologists, neurologists, and geneticists to ensure the best possible care."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive way. The exact number of people affected is not known, but it is very small.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "The exact incidence rates are not known, although a disease incidence of approximately 1/36,000 in Norway was suggested by Fiskerstrand et al.."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABHD12."
+        }
+      ],
+      "value": "ABHD12"
+    },
+    {
+      "text": "When symptoms usually start",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits a changed copy of the ABHD12 gene from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The changed gene means the body cannot break down certain fats properly, so they build up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lipidomic analysis revealed that the deletion of ABHD12 resulted in the accumulation of a non-endocannabinoid metabolite called lyso-PS and that ABHD12 efficiently hydrolyzed lyso-PS in vitro."
+        }
+      ]
+    },
+    {
+      "text": "These changes in the cells lead to inflammation in the brain and nervous system. They also cause mast cells to release their contents, an increase in the number of lymphocytes (a type of white blood cell), and the death of cells. These processes are likely the main reasons why PHARC syndrome develops.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These cellular changes result in neuroinflammation, mast cell degranulation, lymphocyte proliferation and cell death, which are likely to be the underlying mechanisms of the pathophysiology of PHARC syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Over time, this damage leads to the main symptoms: nerve problems, hearing loss, balance difficulties, retinal degeneration, and cataracts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main features of PHARC include a predominantly demyelinating polyneuropathy, hearing loss, cerebellar ataxia, retinitis pigmentosa and early-onset cataracts, with polyneuropathy as a dominant feature (Fig. A)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, some children may be born with cataracts or develop them. Mild signs of nerve damage, such as high-arched feet, can also be present from birth or early childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nguyen et al. (2021) described distinct types of cataracts, including congenital cataracts, in patients diagnosed with PHARC."
+        },
+        {
+          "src": "S4",
+          "quote": "Mild signs of polyneuropathy, such as pes cavus, were observed in 19 patients and are usually present at birth or in early childhood."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In childhood or the teens, the first symptoms often appear. Hearing loss is the most common first symptom.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PHARC is a slowly progressive disease with onset of the first symptoms typically in childhood or in the teens."
+        },
+        {
+          "src": "S6",
+          "quote": "The results showed that hearing loss was the most common initial symptom, with a complete syndrome observed in only 31.6% of reported cases."
+        }
+      ],
+      "age": "Childhood or teens",
+      "title": "Childhood or teens"
+    },
+    {
+      "text": "Speech difficulties usually occur from the first to second decade of life. Retinal degeneration, which causes night blindness, often starts in the second or third decade of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysarthria usually occurs from the first to second decade of life."
+        },
+        {
+          "src": "S4",
+          "quote": "Retinitis pigmentosa, present in most PHARC patients, is characterized by progressive degeneration of photosensitive cells in the retina and typically occurs between the second and third decades with distinctive electroretinogram (ERG) abnormalities indicative of rod-cone dystrophy (Fig. E; reused with permission from Fiskerstrand et al. (2010))."
+        },
+        {
+          "src": "S4",
+          "quote": "As these cells are usually first affected, most patients with PHARC syndrome have a history of nyctalopia (night blindness) in the early phase of the disease."
+        }
+      ],
+      "age": "First to third decade",
+      "title": "First to third decade"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes damage to the protective covering of the peripheral nerves (demyelinating polyneuropathy). This can lead to numbness, tingling, weakness, and pain in the hands and feet. It can also cause high-arched feet and tight Achilles tendons.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Demyelinating peripheral polyneuropathy, one of the main features of PHARC, is characterized by damage to the peripheral nerves, resulting in symptoms such as numbness, tingling, weakness, and pain primarily in extremities."
+        },
+        {
+          "src": "S4",
+          "quote": "Signs of demyelinating polyneuropathy, such as pes cavus and tendoachilles contracture, can be very subtle (Fig. B; reused with permission from Fiskerstrand et al. (2010))."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "Progressive sensorineural hearing loss is very common. This means the inner ear or the nerve that carries sound to the brain is damaged. It can range from moderate to severe.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Progressive sensorineural hearing loss (SNHL), ranging from moderate to severe, is a very common symptom in PHARC patients and its onset is often at a young age."
+        },
+        {
+          "src": "S4",
+          "quote": "SNHL refers to damage to the inner ear or auditory nerve pathways that transmit sound to the brain."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The cerebellum can be affected. This leads to ataxia, which is a lack of coordination and an unsteady walk. Brain scans may show that the cerebellum has shrunk (atrophy).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms of cerebellar involvement, including dysarthria, dysmetria, involuntary tremor, ataxic unsteady gait and nystagmus have also been described in PHARC patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance imaging (MRI) or Computational tomography (CT) scans of the brain may reveal cerebellar atrophy (including vermian atrophy), olivoponto-cerebellar atrophy, triventricular hydrocephalus and aqueductal stenosis (Fig. C; reused with permission from Fiskerstrand et al. (2010))."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Retinitis pigmentosa causes the light-sensitive cells in the retina to degenerate. This usually starts with night blindness, and can progress to severe visual impairment. Cataracts, which are a clouding of the lens, are also common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Retinitis pigmentosa, present in most PHARC patients, is characterized by progressive degeneration of photosensitive cells in the retina and typically occurs between the second and third decades with distinctive electroretinogram (ERG) abnormalities indicative of rod-cone dystrophy (Fig. E; reused with permission from Fiskerstrand et al. (2010))."
+        },
+        {
+          "src": "S4",
+          "quote": "As these cells are usually first affected, most patients with PHARC syndrome have a history of nyctalopia (night blindness) in the early phase of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Visual symptoms may progressively decline, which can eventually lead to severe visual impairment."
+        },
+        {
+          "src": "S4",
+          "quote": "Cataracts are characterized by clouding of the crystalline lens and may progress over time (Fig. F)."
+        },
+        {
+          "src": "S4",
+          "quote": "Additionally, cataracts are a common feature of PHARC syndrome and are assessed with a visual acuity test and a slit-lamp examination."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A full clinical assessment by a team of specialists is recommended. This team should include a neurologist, ophthalmologist, audiologist, and geneticist. The assessment should include nerve tests, brain scans, eye tests, and hearing tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we strongly recommend that patients with (suspected) PHARC should be evaluated in a multidisciplinary setting involving ophthalmologists, audiologists, neurologists, and geneticists to ensure the best possible care."
+        },
+        {
+          "src": "S4",
+          "quote": "a full clinical work-up, neurological (with EMG and neuroimaging of the brain) and ophthalmological (with ERG) examination and audiological tests are indispensable to obtain a comprehensive overview of the clinical phenotype as some symptoms in PHARC may be very subtle and easily overlooked if not tested for."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Multidisciplinary assessment",
+      "who": "Patients with suspected PHARC",
+      "start": "When suspected",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A diagnosis is confirmed by genetic testing that finds changes in both copies of the ABHD12 gene. Doctors may also use nerve tests (EMG), brain scans, eye tests (ERG), and hearing tests to look for the different features of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "identifying biallelic mutations in ABHD12 is of great importance to confirm the clinical diagnosis of PHARC syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "a full clinical work-up, neurological (with EMG and neuroimaging of the brain) and ophthalmological (with ERG) examination and audiological tests are indispensable to obtain a comprehensive overview of the clinical phenotype as some symptoms in PHARC may be very subtle and easily overlooked if not tested for."
+        }
+      ]
+    },
+    {
+      "text": "Subtle signs of nerve damage can be easily overlooked. In some cases, a diagnosis is only made after genetic testing, even when the person only had hearing or eye problems at first.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In some patients who initially presented with only auditory and visual symptoms, a diagnosis of PHARC syndrome was made after genetic testing."
+        },
+        {
+          "src": "S4",
+          "quote": "Signs of demyelinating polyneuropathy were only noticed by performing additional neurological investigations with electromyography (EMG) and nerve conduction studies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PHARC can look like Refsum disease. However, people with PHARC have normal levels of certain fatty acids in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PHARC syndrome should always be in the differential diagnosis in patients who are clinically suspected of having Refsum disease, Charcot–Marie–Tooth syndrome (CMT) or Usher syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "However, they showed normal phytanic and pristanic acid plasma levels as well as a normal enzyme activity for alfa-oxidation."
+        }
+      ],
+      "name": "Refsum disease"
+    },
+    {
+      "text": "PHARC can be mistaken for Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PHARC syndrome should always be in the differential diagnosis in patients who are clinically suspected of having Refsum disease, Charcot–Marie–Tooth syndrome (CMT) or Usher syndrome."
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease"
+    },
+    {
+      "text": "Usher syndrome is the most common cause of deafness and blindness. PHARC can be mistaken for Usher syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In particular, in patients suspected of having Usher syndrome, the most common cause of deafness and blindness, that could not be genetically confirmed, PHARC should be included in the differential diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "ABHD12 mutations were identified by whole-exome sequencing (WES) in patients who were clinically diagnosed with Usher syndrome type 3."
+        }
+      ],
+      "name": "Usher syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hearing aids or cochlear implants can help with hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many PHARC patients will eventually use a hearing aid or undergo cochlear implant surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "We present the first description of the anesthetic management of 2 siblings with PHARC syndrome who underwent unilateral cochlear implantation."
+        }
+      ],
+      "name": "Hearing aids / Cochlear implants",
+      "use": "Hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cataract surgery is a common operation for people with PHARC who develop cataracts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many PHARC patients receive cataract surgery (13)."
+        }
+      ],
+      "name": "Cataract surgery",
+      "use": "Cataracts",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Some people with tight tendons or high-arched feet may have a type of surgery called transfer surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Some patients with bilateral pes cavus or tendon contracture undergo transfer surgery."
+        }
+      ],
+      "name": "Transfer surgery",
+      "use": "Foot deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "There is no medicine that can treat or stop PHARC syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As of today, no therapy or drug is available to treat or manage PHARC syndrome."
+        }
+      ],
+      "name": "No specific treatment",
+      "use": "PHARC syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PHARC is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of specialists can help ensure the best possible care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we strongly recommend that patients with (suspected) PHARC should be evaluated in a multidisciplinary setting involving ophthalmologists, audiologists, neurologists, and geneticists to ensure the best possible care."
+        }
+      ],
+      "title": "Everyday life"
+    },
+    {
+      "text": "A yearly follow-up is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Furthermore, a yearly follow-up is recommended."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is PHARC a spectrum of conditions or one syndrome with variable symptoms?",
+      "a": {
+        "text": "Some researchers think PHARC is a spectrum. Some people may only have a few symptoms, such as retinal degeneration and hearing loss. They may never develop the full set of features.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "PHARC can be considered a spectrum in which the clinical phenotype described in literature ranges from the complete PHARC phenotype to only retinal dystrophy with hearing loss resembling atypical Usher syndrome (USH)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other researchers think PHARC is one syndrome. The symptoms are just variable in how severe they are and when they start. Most people will eventually develop all the main features.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "this overview suggests that PHARC is a syndrome in which the clinical symptoms are variable in severity and age of onset, but where most patients eventually will present with all symptoms of PHARC at a certain age."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which specialists should we see, and how often?",
+        "What should we watch for in the early stages?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can we do to help with hearing loss?",
+        "When would cataract surgery be recommended?",
+        "How can we support balance and coordination?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "Can my siblings be tested to see if they are carriers?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Many parts of the disease are still not fully understood. This includes its biochemistry and pathophysiology. More research is needed to find a treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many aspects of the disease, such as the biochemistry and pathophysiology, are still not fully understood."
+        },
+        {
+          "src": "S4",
+          "quote": "Further research is necessary to develop an effective therapy for PHARC patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether PHARC is a group of related conditions or one syndrome with variable symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The question remains whether PHARC is indeed a spectrum with various incomplete phenotypes even at an older age, or whether it is a syndrome in which the clinical symptoms are variable in severity and age of onset."
+        }
+      ]
+    }
+  ]
+}

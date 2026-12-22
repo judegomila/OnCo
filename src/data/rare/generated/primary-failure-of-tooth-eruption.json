@@ -1,0 +1,534 @@
+{
+  "orpha": "412206",
+  "slug": "primary-failure-of-tooth-eruption",
+  "name": "Primary failure of tooth eruption",
+  "synonyms": [
+    "PFE",
+    "Primary retention of teeth"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:412206",
+      "url": "https://www.orpha.net/en/disease/detail/412206",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yamaguchi 2022: Primary failure of tooth eruption: Etiology and management",
+      "url": "https://doi.org/10.1016/j.jdsr.2022.08.002",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Li 2024: Etiological Mechanisms and Genetic/Biological Modulation Related to PTH1R in Primary Failure of Tooth Eruption",
+      "url": "https://doi.org/10.1007/s00223-024-01227-y",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Modafferi 2025: Syndromic and Non-Syndromic Primary Failure of Tooth Eruption: A Genetic Overview",
+      "url": "https://doi.org/10.3390/genes16020147",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Primary failure of tooth eruption is a rare condition where back teeth fail to move into place even though the path is clear. It usually runs in families and can cause an open bite that does not respond to braces.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Primary failure of eruption (PFE) is a rare disorder defined as incomplete tooth eruption despite the presence of a clear eruption pathway."
+      },
+      {
+        "src": "S2",
+        "quote": "PFE involves partial eruption or non-eruption of an initially non-ankylosed tooth due to a disturbed eruption mechanism, resulting in a posterior open bite ."
+      },
+      {
+        "src": "S2",
+        "quote": "Almost 85% of patients with PFE had a family member affected by PFE ."
+      },
+      {
+        "src": "S2",
+        "quote": "In PFE, tooth extrusion cannot be performed because orthodontic force applied to the erupted tooth can lead to ankylosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary failure of tooth eruption is a rare genetic condition in which teeth do not move into the mouth even though the path is clear. The condition is most often linked to changes in the PTH1R gene. Because the teeth do not respond to normal orthodontic force, treatment is different from other causes of unerupted teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary failure of eruption (PFE) is a rare disorder defined as incomplete tooth eruption despite the presence of a clear eruption pathway."
+        },
+        {
+          "src": "S4",
+          "quote": "The PTH1R (parathyroid hormone 1 receptor) is the most commonly PFE-associated gene."
+        },
+        {
+          "src": "S4",
+          "quote": "The failure of affected teeth to respond to orthodontic force is a key characteristic."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because it relies on ruling out other causes of eruption failure. Many people with the condition have had unsuccessful orthodontic treatment before the correct diagnosis is made. Checking the bite of parents is a simple first step, as almost 85% of patients have an affected family member.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unfortunately, diagnosis of PFE relies principally on a process of elimination in which all possible causative factors must be considered , , and many patients have received unsuccessful orthodontic treatment because PFE was not correctly diagnosed."
+        },
+        {
+          "src": "S2",
+          "quote": "First and foremost, the easiest way to diagnose PFE is to check for occlusion in parents of patients suspected of having PFE. Almost 85% of patients with PFE had a family member affected by PFE ."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on how many teeth are affected and how severe the bite problem is. For a few teeth, false teeth can restore the bite. In more severe cases, removal of the affected teeth and replacement with implants, or surgery to move sections of the jaw bone, may be needed. Orthodontic force on the affected teeth must be avoided because it can cause the teeth to fuse to the bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If only a few teeth have moderately abnormal eruption, prosthodontic restoration is recommended to establish satisfactory occlusion."
+        },
+        {
+          "src": "S2",
+          "quote": "If the use of prosthetic teeth is not sufficient, occlusion may be effectively restored by extracting the affected teeth and replacing them with implants with alveolar ridge augmentation."
+        },
+        {
+          "src": "S2",
+          "quote": "In PFE, tooth extrusion cannot be performed because orthodontic force applied to the erupted tooth can lead to ankylosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Specifically, segmental osteotomy of the alveolar bone affected by PFE can be performed to reposition the segment and subsequently improve the occlusal plane, and a bone graft can be placed between the bone segment and base of the alveolar bone , ."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause it. However, not everyone with the gene change shows the condition. Genetic testing for PTH1R can help confirm the diagnosis, but not all patients with the condition carry a PTH1R change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Strong evidence supports that PFE is an autosomal dominant condition associated with heterozygous variants in PTH1R in most cases, whereas homozygous variants are present in extremely rare cases , , , ."
+        },
+        {
+          "src": "S2",
+          "quote": "However, one study documented a patient with severe PFE that carried the PTH1R variant c 0.505 G>T inherited from an unaffected mother, providing a typical example of incomplete penetrance ."
+        },
+        {
+          "src": "S2",
+          "quote": "It remains unclear whether variants in only PTH1R cause PFE because PTH1R variants are not found in all patients with PFE , , ."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The main gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PTH1R."
+        }
+      ],
+      "value": "PTH1R"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Family history",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Almost 85% of patients with PFE had a family member affected by PFE ."
+        }
+      ],
+      "value": "Almost 85% have an affected family member"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PTH1R gene affects a receptor that helps control bone and tooth development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PFE is known to be caused by rare variants in the parathyroid hormone 1 receptor gene ( PTH1R )."
+        },
+        {
+          "src": "S2",
+          "quote": "As a locally acting autocrine and paracrine ligand, PTHrP exerts pleiotropic effects on cell proliferation and differentiation."
+        },
+        {
+          "src": "S2",
+          "quote": "This pathway also regulates bone formation in the endochondral pathway ."
+        },
+        {
+          "src": "S2",
+          "quote": "As a result, the PTHrP-PTH1R pathway regulates tooth eruption in multiple aspects."
+        }
+      ]
+    },
+    {
+      "text": "This disrupts the signals that provide the force to push the tooth up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When interference occurs in the PTHrP-PTH1R signaling pathway, the normal function of dental follicles and bone remodeling are impaired."
+        },
+        {
+          "src": "S2",
+          "quote": "Because the eruption path is cleared in PFE, defective tooth eruption in this condition is likely to be induced by deficiency motive forces, many of which are regulated by the PTHrP-PTH1R pathway."
+        }
+      ]
+    },
+    {
+      "text": "The tooth fails to move into the mouth even though the path is clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary failure of eruption (PFE) is a rare disorder defined as incomplete tooth eruption despite the presence of a clear eruption pathway."
+        }
+      ]
+    },
+    {
+      "text": "The teeth do not respond to the gentle pulling force used in braces.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The failure of affected teeth to respond to orthodontic force is a key characteristic."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the back teeth stay below the level of the front teeth, causing an open bite.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PFE involves partial eruption or non-eruption of an initially non-ankylosed tooth due to a disturbed eruption mechanism, resulting in a posterior open bite ."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In about a quarter of cases, baby teeth are also affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary teeth affected (24.3%); deciduous teeth not affected (75.7%)"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Baby teeth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the back teeth, especially the molars, which fail to move into the mouth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only molars (31.4%); both molars and premolars (68.6%)"
+        }
+      ],
+      "part": "Teeth",
+      "name": "Molars and premolars"
+    },
+    {
+      "text": "In more severe cases, the jaw bone around the affected teeth may be significantly deformed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In more severe cases with many incomplete erupted teeth and a significantly deformed alveolar ridge, prosthetic rehabilitation with a removable prosthetic appliance is effective in improving occlusion at an early stage ."
+        }
+      ],
+      "part": "Jaw bone",
+      "name": "Alveolar ridge"
+    },
+    {
+      "text": "The bite is affected, which is called a posterior open bite.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PFE involves partial eruption or non-eruption of an initially non-ankylosed tooth due to a disturbed eruption mechanism, resulting in a posterior open bite ."
+        }
+      ],
+      "part": "Bite",
+      "name": "Posterior open bite"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by ruling out other causes of eruption failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unfortunately, diagnosis of PFE relies principally on a process of elimination in which all possible causative factors must be considered , , and many patients have received unsuccessful orthodontic treatment because PFE was not correctly diagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Checking the bite of parents is a simple first step, as almost 85% of patients have an affected family member.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First and foremost, the easiest way to diagnose PFE is to check for occlusion in parents of patients suspected of having PFE. Almost 85% of patients with PFE had a family member affected by PFE ."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the PTH1R gene can help confirm the diagnosis, but not all patients carry a PTH1R change. Other genes, such as KMT2C, have also been linked to the condition in some families.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It remains unclear whether variants in only PTH1R cause PFE because PTH1R variants are not found in all patients with PFE , , ."
+        },
+        {
+          "src": "S2",
+          "quote": "The histone methyltransferase 2 C gene ( KMT2C ) is reportedly strongly associated with PFE ."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Ankylosis, where a tooth becomes fused to the bone, can look similar. In ankylosis, the tooth is immobile and may make a metallic sound when tapped, and X-rays show the space around the root is filled in.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infraocclusion, immobility, metallic sound on percussion, and radiographic obliteration of the periodontal ligament space are a clue to the diagnosis for mechanical failure of eruption (ankylosis). These characteristics might be differentiated from PFE."
+        }
+      ],
+      "name": "Ankylosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "False teeth or crowns can be used to restore the bite when only a few teeth are affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If only a few teeth have moderately abnormal eruption, prosthodontic restoration is recommended to establish satisfactory occlusion."
+        }
+      ],
+      "name": "Prosthodontic restoration",
+      "use": "To restore the bite when a few teeth are affected",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In more severe cases, the affected teeth may be removed and replaced with implants, with bone grafting to build up the jaw bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the use of prosthetic teeth is not sufficient, occlusion may be effectively restored by extracting the affected teeth and replacing them with implants with alveolar ridge augmentation."
+        }
+      ],
+      "name": "Implants with bone grafting",
+      "use": "To replace affected teeth when false teeth are not enough",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to move sections of the jaw bone can improve the level of the bite. This carries a risk of nerve damage in the lower jaw.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Specifically, segmental osteotomy of the alveolar bone affected by PFE can be performed to reposition the segment and subsequently improve the occlusal plane, and a bone graft can be placed between the bone segment and base of the alveolar bone , ."
+        },
+        {
+          "src": "S2",
+          "quote": "Notably, there is high risk of causing inferior alveolar nerve damage when performing this procedure in the mandible."
+        }
+      ],
+      "name": "Segmental osteotomy",
+      "use": "To improve the level of the bite in severe cases",
+      "watch": "Risk of nerve damage in the lower jaw",
+      "standing": "In use"
+    },
+    {
+      "text": "A removable false tooth appliance can be used in very severe cases to improve the bite at an early stage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In more severe cases with many incomplete erupted teeth and a significantly deformed alveolar ridge, prosthetic rehabilitation with a removable prosthetic appliance is effective in improving occlusion at an early stage ."
+        }
+      ],
+      "name": "Removable prosthetic appliance",
+      "use": "To improve the bite in very severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic force on the affected teeth must be avoided because it can cause the teeth to fuse to the bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In PFE, tooth extrusion cannot be performed because orthodontic force applied to the erupted tooth can lead to ankylosis."
+        }
+      ],
+      "name": "Orthodontic extrusion",
+      "use": "Not recommended",
+      "watch": "Can cause the teeth to fuse to the bone",
+      "standing": "Stopped"
+    },
+    {
+      "text": "In GAPO syndrome, a type of PFE, doctors may use surgery to uncover teeth that have not come through, and braces to help them move into place. They may also fit false teeth for any that do not erupt.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "General management strategies for PFE in GAPO syndrome may include surgical exposure of unerupted teeth, orthodontic interventions to guide eruption, and prosthetic solutions to replace non-erupted teeth, addressing the pseudoanodontia characteristic of the syndrome."
+        }
+      ],
+      "name": "Surgical exposure and orthodontic traction",
+      "use": "To guide eruption of unerupted teeth in GAPO syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic traction is not recommended for primary failure of tooth eruption because it can lead to ankylosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In PFE, tooth extrusion cannot be performed because orthodontic force applied to the erupted tooth can lead to ankylosis."
+        }
+      ],
+      "name": "Orthodontic traction",
+      "use": "Not recommended for primary failure of tooth eruption",
+      "watch": "Can lead to ankylosis",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause it. Not everyone with the gene change shows the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Strong evidence supports that PFE is an autosomal dominant condition associated with heterozygous variants in PTH1R in most cases, whereas homozygous variants are present in extremely rare cases , , , ."
+        },
+        {
+          "src": "S2",
+          "quote": "However, one study documented a patient with severe PFE that carried the PTH1R variant c 0.505 G>T inherited from an unaffected mother, providing a typical example of incomplete penetrance ."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Almost 85% of patients have an affected family member, but about 15% do not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Almost 85% of patients with PFE had a family member affected by PFE ."
+        },
+        {
+          "src": "S2",
+          "quote": "As shown in , almost 15% of patients with PFE had no family members affected by PFE ."
+        }
+      ],
+      "q": "What if no one else in the family has it?"
+    },
+    {
+      "text": "The severity can vary between family members, even with the same gene change. This is called variable expressivity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the non-syndromic causes are primarily genetic, with an autosomal dominant inheritance pattern with variable expressivity."
+        }
+      ],
+      "q": "Why do family members have different severity?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition may often occur without clinical signs involving other parts of the body, except for the bite.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PFE may often occur without clinical signs involving other organs or apparatuses, except for the presence of malocclusion."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Treatment can be complex and may involve several specialists.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PFE remains a challenging condition that requires a multidisciplinary approach, combining genetic research with clinical practice."
+        }
+      ],
+      "title": "Treatment"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Could my child's teeth be failing to erupt because of PFE rather than another cause?",
+        "What tests do we need to rule out other causes, such as ankylosis or cysts?",
+        "Should we check the bite of other family members?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What treatment options are available for my child's specific case?",
+        "What are the risks and benefits of each option?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will my child need further treatment as they grow?",
+        "How often will we need to see the dental team for check-ups?",
+        "What can we do to look after the teeth and gums in the meantime?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It remains unclear whether changes in the PTH1R gene alone cause the condition, because these changes are not found in all patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It remains unclear whether variants in only PTH1R cause PFE because PTH1R variants are not found in all patients with PFE , , ."
+        }
+      ]
+    },
+    {
+      "text": "The exact way in which the gene change affects tooth eruption in people is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It remains to be determined whether similar mechanisms of cell fate shift also occur in human PFE."
+        }
+      ]
+    }
+  ]
+}

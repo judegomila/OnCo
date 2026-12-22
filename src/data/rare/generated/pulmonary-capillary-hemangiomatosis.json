@@ -1,0 +1,364 @@
+{
+  "orpha": "199241",
+  "slug": "pulmonary-capillary-hemangiomatosis",
+  "name": "Pulmonary capillary hemangiomatosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:199241",
+      "url": "https://www.orpha.net/en/disease/detail/199241",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chaisson 2016: Pulmonary Capillary Hemangiomatosis and Pulmonary Veno-occlusive Disease",
+      "url": "https://doi.org/10.1016/j.ccm.2016.04.014",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ogawa 2019: Use of vasodilators for the treatment of pulmonary veno-occlusive disease and pulmonary capillary hemangiomatosis: A systematic review",
+      "url": "https://doi.org/10.1016/j.resinv.2018.10.004",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ortiz-Bautista 2017: Pulmonary veno-occlusive disease and pulmonary capillary hemangiomatosis",
+      "url": "https://doi.org/10.1016/j.medcli.2016.11.031",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Nakamura 2023: Clinical and Hemodynamic Responses to Imatinib in Pulmonary Veno-Occlusive Disease/Pulmonary Capillary Hemangiomatosis: A Retrospective Pilot Study of Five Cases and Review of the Literature",
+      "url": "https://doi.org/10.1007/s40256-023-00577-6",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Xiong 2018: [Pulmonary veno-occlusive disease/pulmonary capillary hemangiomatosis: A case report and literature review]",
+      "url": "https://doi.org/10.11817/j.issn.1672-7347.2018.05.017",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pulmonary capillary hemangiomatosis is a rare lung blood-vessel disease that raises pressure in the arteries that carry blood to the lungs. It can lead to shortness of breath and low oxygen levels, and is sometimes inherited.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Pulmonary veno-occlusive disease (PVOD)/pulmonary capillary hemangiomatosis (PCH) is a rare form of pulmonary vascular disease that causes pulmonary arterial hypertension."
+      },
+      {
+        "src": "S1",
+        "quote": "Dyspnea: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hypoxemia: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pulmonary capillary hemangiomatosis (PCH) is a rare lung blood-vessel disease. It raises pressure in the arteries that carry blood to the lungs. It is often grouped with pulmonary veno-occlusive disease (PVOD) as a special subgroup within pulmonary hypertension group 1.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pulmonary veno-occlusive disease (PVOD)/pulmonary capillary hemangiomatosis (PCH) is a rare form of pulmonary vascular disease that causes pulmonary arterial hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "Pulmonary veno-occlusive disease is a rare cause of pulmonary hypertension which is part, together with pulmonary capillary hemangiomatosis, of the special designation (subgroup 1') within pulmonary hypertension group 1 in the latest classification of the pulmonary hypertension World Symposium."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing has become important in diagnosis, as mutations in the EIF2AK4 gene are responsible for inherited forms of pulmonary veno-occlusive disease. The inheritance pattern for pulmonary capillary hemangiomatosis can be autosomal dominant, autosomal recessive, or not applicable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recent discovery that gene mutations in eukaryotic translation initiation factor 2 alpha kinase 4 (EIF2AK4) are responsible for inherited forms of pulmonary veno-occlusive disease has changed the role of genetic testing, acquiring relevant importance in the diagnosis of these patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: EIF2AK4. Age of onset: All ages. Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with a range of symptoms, including shortness of breath, low oxygen levels, and high blood pressure in the lung arteries. Imaging often shows ground-glass opacification and interlobular septal thickening on high-resolution computed tomography. The condition can be difficult to distinguish from pulmonary arterial hypertension, which complicates diagnosis and treatment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated pulmonary artery pressure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Very frequent (99-80%). Interlobular septal thickening on pulmonary HRCT: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "This article provides an overview of pulmonary veno-occlusive disease (PVOD) and pulmonary capillary hemangiomatosis (PCH), two disorders that challenge clinicians, radiologists, and pathologists because they often mimic pulmonary arterial hypertension (PAH)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options are limited, and there is no established medical therapy for PCH. The only curative treatment is lung transplantation. Vasodilators have been used in PCH, with some cases of pulmonary edema reported. Imatinib has shown potential benefit in some patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no established medical therapy for PVOD/PCH, and the only curative therapy for PVOD/PCH is lung transplantation."
+        },
+        {
+          "src": "S3",
+          "quote": "Pulmonary edema was reported in 15 articles, some cases of which were lethal."
+        },
+        {
+          "src": "S5",
+          "quote": "This study indicated that imatinib improves the clinical condition, including pulmonary hemodynamics, of some patients with PVOD/PCH."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Rare lung condition",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pulmonary veno-occlusive disease (PVOD)/pulmonary capillary hemangiomatosis (PCH) is a rare form of pulmonary vascular disease that causes pulmonary arterial hypertension."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recent discovery that gene mutations in eukaryotic translation initiation factor 2 alpha kinase 4 (EIF2AK4) are responsible for inherited forms of pulmonary veno-occlusive disease has changed the role of genetic testing, acquiring relevant importance in the diagnosis of these patients."
+        }
+      ],
+      "value": "EIF2AK4 mutations"
+    },
+    {
+      "text": "Only curative treatment",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no established medical therapy for PVOD/PCH, and the only curative therapy for PVOD/PCH is lung transplantation."
+        }
+      ],
+      "value": "Lung transplantation"
+    },
+    {
+      "text": "Common imaging finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Ground-glass opacification"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Pressure builds up in the lung arteries",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated pulmonary artery pressure: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Shortness of breath and low oxygen levels develop",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Can occur at all ages",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "High blood pressure, shortness of breath, low oxygen levels",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pulmonary veno-occlusive disease (PVOD)/pulmonary capillary hemangiomatosis (PCH) is a rare form of pulmonary vascular disease that causes pulmonary arterial hypertension."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated pulmonary artery pressure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary capillary hemangiomatosis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by combining clinical features, physical examination, radiological findings, lung function tests, and bronchoscopy. Genetic testing for EIF2AK4 mutations is important for inherited forms. The condition can be mistaken for pulmonary arterial hypertension, which complicates diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of PVOD/PCH can be established by the combination of clinical features, physical examination, radiological findings, lung function, bronchoscopy and other resources."
+        },
+        {
+          "src": "S4",
+          "quote": "Recent discovery that gene mutations in eukaryotic translation initiation factor 2 alpha kinase 4 (EIF2AK4) are responsible for inherited forms of pulmonary veno-occlusive disease has changed the role of genetic testing, acquiring relevant importance in the diagnosis of these patients."
+        },
+        {
+          "src": "S2",
+          "quote": "This article provides an overview of pulmonary veno-occlusive disease (PVOD) and pulmonary capillary hemangiomatosis (PCH), two disorders that challenge clinicians, radiologists, and pathologists because they often mimic pulmonary arterial hypertension (PAH)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pulmonary arterial hypertension (PAH): PCH often looks like PAH. This makes it hard to tell the two conditions apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This article provides an overview of pulmonary veno-occlusive disease (PVOD) and pulmonary capillary hemangiomatosis (PCH), two disorders that challenge clinicians, radiologists, and pathologists because they often mimic pulmonary arterial hypertension (PAH)."
+        }
+      ],
+      "name": "Pulmonary arterial hypertension"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Lung transplantation is the only treatment that can cure PCH.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no established medical therapy for PVOD/PCH, and the only curative therapy for PVOD/PCH is lung transplantation."
+        }
+      ],
+      "name": "Lung transplantation",
+      "use": "Curative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vasodilators, including drugs aimed at PAH, have unclear effectiveness and safety in PCH. Pulmonary edema (fluid in the lungs) was reported in 15 articles. Some of these cases were lethal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, in patients with pulmonary veno-occlusive disease and pulmonary capillary hemangiomatosis (PVOD/PCH), rare diseases that cause pulmonary hypertension, the effectiveness and safety of vasodilators, including PAH-targeted drugs, are unclear."
+        },
+        {
+          "src": "S3",
+          "quote": "Pulmonary edema was reported in 15 articles, some cases of which were lethal."
+        }
+      ],
+      "name": "Vasodilators",
+      "use": "To treat pulmonary hypertension",
+      "watch": "Pulmonary edema, some cases lethal",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PCH can be inherited. Mutations in the EIF2AK4 gene are responsible for inherited forms. The inheritance pattern can be autosomal dominant, autosomal recessive, or not applicable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recent discovery that gene mutations in eukaryotic translation initiation factor 2 alpha kinase 4 (EIF2AK4) are responsible for inherited forms of pulmonary veno-occlusive disease has changed the role of genetic testing, acquiring relevant importance in the diagnosis of these patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: EIF2AK4. Age of onset: All ages. Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "Is genetic testing recommended?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options available?",
+        "What are the risks of each treatment?",
+        "Is lung transplantation an option for us?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Could other family members be affected?",
+        "What does the inheritance pattern mean for our family?",
+        "Should we consider genetic counseling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The effectiveness and safety of vasodilators in PCH are unclear. More research is needed to determine if they are beneficial and safe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research is needed to ascertain if vasodilator use is beneficial and safe in patients with PVOD/PCH."
+        }
+      ]
+    },
+    {
+      "text": "How and in whom imatinib is effective remain unknown.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Possible efficacy of imatinib against these conditions has been reported in 15 cases; however, how and in whom imatinib is effective remain unknown."
+        }
+      ]
+    }
+  ]
+}

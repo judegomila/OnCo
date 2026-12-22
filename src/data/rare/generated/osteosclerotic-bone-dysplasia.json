@@ -1,0 +1,638 @@
+{
+  "orpha": "1832",
+  "slug": "osteosclerotic-bone-dysplasia",
+  "name": "Osteosclerotic bone dysplasia",
+  "synonyms": [
+    "Raine syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1832",
+      "url": "https://www.orpha.net/en/disease/detail/1832",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hirst 2021: Hypophosphataemic Rickets Secondary to Raine Syndrome: A Review of the Literature and Case Reports of Three Paediatric Patients' Dental Management",
+      "url": "https://doi.org/10.1155/2021/6637180",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Palma-Lara 2021: FAM20C Overview: Classic and Novel Targets, Pathogenic Variants and Raine Syndrome Phenotypes",
+      "url": "https://doi.org/10.3390/ijms22158039",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sheth 2018: A case of Raine syndrome presenting with facial dysmorphy and review of literature",
+      "url": "https://doi.org/10.1186/s12881-018-0593-x",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lazarczyk 2026: Novel compound heterozygous FAM20C variants cause Raine syndrome - retrospective prenatal diagnosis and literature review",
+      "url": "https://doi.org/10.1186/s13023-026-04333-2",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Mameli 2020: Natural history of non-lethal Raine syndrome during childhood",
+      "url": "https://doi.org/10.1186/s13023-020-01373-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Osteosclerotic bone dysplasia, also called Raine syndrome, is a rare inherited bone condition. It causes bones to become unusually dense and hard, and can affect the face and brain. Most cases are severe and life-threatening in early infancy, but a milder form allows survival into childhood and beyond.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Osteosclerotic bone dysplasia. ORPHA:1832. Also called: Raine syndrome."
+      },
+      {
+        "src": "S3",
+        "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications."
+      },
+      {
+        "src": "S8",
+        "quote": "RS is usually lethal during the neonatal period due to severe respiratory distress. However, there exists a non-lethal RS form, the phenotype of which is extremely heterogeneous."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Osteosclerotic bone dysplasia is an exceptionally rare autosomal recessive disorder caused by mutations in the FAM20C gene. The estimated prevalence is less than 1 in 1,000,000. The condition is characterised by generalised osteosclerosis, periosteal bone formation, characteristic facial dysmorphisms, and intracerebral calcifications. Most affected individuals die within the first weeks of life due to pulmonary hypoplasia, but a milder, non-lethal phenotype has been described that is compatible with life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications. It has a prevalence of <1 in 1,000,000 and most of those affected die within the first weeks of life due to pulmonary hypoplasia."
+        },
+        {
+          "src": "S2",
+          "quote": "Raine syndrome (RS) (OMIM # 259775) is an especially rare autosomal recessive disorder with an estimated prevalence of <1 in 1,000,000."
+        },
+        {
+          "src": "S2",
+          "quote": "RS is commonly referred to as lethal osteosclerotic bone dysplasia due to high mortality in the neonatal period. More recently, a milder phenotype has been described that is compatible with life."
+        }
+      ]
+    },
+    {
+      "text": "The FAM20C gene encodes a Golgi casein kinase that phosphorylates serine residues on secretory calcium-binding phosphoproteins, which are essential for the biomineralisation of bones and teeth. Loss of this function leads to hypophosphorylation of mineralisation proteins, resulting in defective bone and tooth formation. The condition also affects the regulation of fibroblast growth factor 23, which can lead to hypophosphataemic rickets, a disorder of the growing skeleton characterised by low phosphate levels and impaired mineralisation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This gene encodes a member, which is a Golgi casein kinase and has an S-x-E/pS consensus motif (where S is serine, x is any amino acid and E/pS can be Glutamic acid or phosphoserine) that phosphorylates the serine residues of the extracellular proteins called several secretory calcium-binding–phosphoproteins (SCPP)."
+        },
+        {
+          "src": "S4",
+          "quote": "The bio-mineralization of bones and teeth is carried out by a small integrin-binding ligand – N-linked glycoproteins (SIBLINGs), an SCPP due to its high affinity for calcium."
+        },
+        {
+          "src": "S3",
+          "quote": "Sclerosing bone defects in RS result from mineralization protein hypophosphorylation due to FAM20C deficiency."
+        },
+        {
+          "src": "S4",
+          "quote": "A mutation in the FAM20C gene is reported to cause down-regulation in Dmp1 mRNA expression and up-regulation of the fibroblast growth factor 23 (FGF23) mRNA expression, which results in FGF23-related hypophosphatemia in RS."
+        },
+        {
+          "src": "S2",
+          "quote": "Hypophosphataemic rickets is a disorder of the growing skeleton, characterised by hypophosphatemia, impaired intestinal absorption of calcium, and rickets that is resistant to vitamin D."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is highly variable. The classic lethal form presents in the neonatal period with severe respiratory distress, often due to choanal atresia. The non-lethal form presents with a wide spectrum of features, including exophthalmos, cerebral calcifications, and generalised osteosclerosis. Dental manifestations are significant and can include multiple spontaneous recurrent abscesses on noncarious teeth, which can be the first clinical sign of the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common neonatal comorbidity was respiratory distress secondary to choanal atresia."
+        },
+        {
+          "src": "S2",
+          "quote": "RS characteristically presents with exophthalmos, cerebral calcifications, choanal atresia, and osteosclerosis."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation is multiple recurrent dental abscesses in noncarious teeth, and in some patients, this may be the first clinical manifestation of their disease."
+        }
+      ]
+    },
+    {
+      "text": "Management is supportive and multidisciplinary. Medical management of hypophosphataemic rickets may involve oral phosphate supplementation and activated vitamin D, although the response to therapy can be poor.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Finally, we propose multidisciplinary follow up for patients with non-lethal RS."
+        },
+        {
+          "src": "S2",
+          "quote": "Conventional treatment regimens for HHR may include oral phosphate supplementation and activated vitamin D, such as calcitriol."
+        },
+        {
+          "src": "S8",
+          "quote": "Persistent hypophosphatemic rickets was the most striking endocrinological manifestation, which was scarcely responsive to therapy with phosphate salts and alfacalcidol."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    },
+    {
+      "text": "Gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FAM20C."
+        }
+      ],
+      "value": "FAM20C"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe respiratory distress or failure in a newborn, which can be caused by underdeveloped lungs or blocked nasal passages (choanal atresia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S8",
+          "quote": "RS is usually lethal during the neonatal period due to severe respiratory distress."
+        },
+        {
+          "src": "S8",
+          "quote": "The most common neonatal comorbidity was respiratory distress secondary to choanal atresia."
+        }
+      ],
+      "sign": "Severe breathing difficulties in a newborn"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the FAM20C gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "A mutation in the FAM20C (Family with sequence similarity 20, member C) gene (OMIM * 611061) located on chromosome 7p22.3 is responsible for the disease."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the body cannot make a working protein that is needed to add phosphate groups to proteins that build bone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sclerosing bone defects in RS result from mineralization protein hypophosphorylation due to FAM20C deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Mutations in the FAM20C gene cause Raine syndrome, which is characterised by generalised osteosclerosis, meaning bones that are too dense and hard.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by abnormal bone growth (osteosclerosis), bulging eyes (exophthalmos), blocked nasal passages (choanal atresia), and calcium building up in the brain (cerebral calcifications).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "RS characteristically presents with exophthalmos, cerebral calcifications, choanal atresia, and osteosclerosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some features, such as a flat facial profile, a small nose, and bright spots in the brain on an ultrasound, can be seen on a scan.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although most cases are detected at birth, facial alterations, such as a flat facial profile, hypoplastic nose and prominent eyes, have been described prenatally, in addition to cerebral alterations, such as large choroid plexuses, an echogenic appearance of the brain, ventricular blurry side walls and intracerebral calcifications."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The most common problem is severe breathing difficulties, often due to blocked nasal passages. Many babies do not survive the first few weeks of life, often due to underdeveloped lungs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common neonatal comorbidity was respiratory distress secondary to choanal atresia."
+        },
+        {
+          "src": "S3",
+          "quote": "It has a prevalence of <1 in 1,000,000 and most of those affected die within the first weeks of life due to pulmonary hypoplasia."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Children may have problems with their skull bones fusing too early (craniosynostosis), which can raise the pressure in the head. They may also have significant dental problems, such as repeated abscesses in teeth that have not been damaged by cavities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation is multiple recurrent dental abscesses in noncarious teeth, and in some patients, this may be the first clinical manifestation of their disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Case one describes a 14-year-old male who initially presented to Great Ormond Street Hospital with nystagmus and raised intracranial pressure associated with a sagittal synostosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some people with the non-lethal form survive beyond childhood, with the oldest described being 18 years old. They may have dental problems requiring treatment, and may have learning difficulties or other developmental delays.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Life expectancy of our patients goes beyond childhood, with the oldest of those described being 18 years old at present."
+        },
+        {
+          "src": "S2",
+          "quote": "This paper describes three siblings, 14- and 13-year-old males and an 11-year-old female, of Somalian descent."
+        },
+        {
+          "src": "S8",
+          "quote": "A variable degree of neurodevelopmental delay was seen in the majority of our cases and seizures and hearing or vision involvement were also frequent."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is generalised osteosclerosis, which means the bones become abnormally dense and hard. The bones may also have new bone forming on the outside (periosteal bone formation).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The face often has a characteristic appearance, including a flat facial profile, a small or underdeveloped nose, prominent eyes (exophthalmos), and a small jaw (micrognathia). The skull bones may fuse too early (craniosynostosis), which can change the shape of the head and raise the pressure inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "RS characteristically presents with exophthalmos, cerebral calcifications, choanal atresia, and osteosclerosis. Exorbitism and midfacial hypoplasia often present as a Crouzon-like facial appearance."
+        },
+        {
+          "src": "S2",
+          "quote": "Case one describes a 14-year-old male who initially presented to Great Ormond Street Hospital with nystagmus and raised intracranial pressure associated with a sagittal synostosis."
+        }
+      ],
+      "part": "Face and skull",
+      "name": "Face and skull"
+    },
+    {
+      "text": "Calcium can build up in the brain (intracerebral calcifications). Some people may have structural brain defects, seizures, or learning difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications."
+        },
+        {
+          "src": "S8",
+          "quote": "A variable degree of neurodevelopmental delay was seen in the majority of our cases and seizures and hearing or vision involvement were also frequent."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Dental problems are common. These include multiple recurrent abscesses in teeth that have not been damaged by cavities, and overgrowth of the gums (gingival fibromatosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation is multiple recurrent dental abscesses in noncarious teeth, and in some patients, this may be the first clinical manifestation of their disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Gingival fibromatosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth and gums",
+      "name": "Teeth and gums"
+    },
+    {
+      "text": "The lungs may be underdeveloped (pulmonary hypoplasia). The nasal passages may be blocked (choanal atresia), which can cause severe breathing problems, especially in newborns.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has a prevalence of <1 in 1,000,000 and most of those affected die within the first weeks of life due to pulmonary hypoplasia."
+        },
+        {
+          "src": "S8",
+          "quote": "The most common neonatal comorbidity was respiratory distress secondary to choanal atresia."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Lungs and airways"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can sometimes be suspected before birth on an ultrasound scan, which may show a flat facial profile, a small nose, and bright spots in the brain. However, the diagnosis is often only made after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although most cases are detected at birth, facial alterations, such as a flat facial profile, hypoplastic nose and prominent eyes, have been described prenatally, in addition to cerebral alterations, such as large choroid plexuses, an echogenic appearance of the brain, ventricular blurry side walls and intracerebral calcifications."
+        },
+        {
+          "src": "S7",
+          "quote": "Prenatal diagnosis of RS is challenging and for this reason many cases are only diagnosed postnatally based on characteristic set of clinical features."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the diagnosis is suggested by the characteristic facial appearance and findings on X-rays. A definitive diagnosis is made by genetic testing to find changes in the FAM20C gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical diagnosis of RS has been done through facial appearance and radiological findings, while confirmatory diagnosis has been conducted through a molecular study of the FAM20C gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The facial appearance can be similar to Crouzon syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exorbitism and midfacial hypoplasia often present as a Crouzon-like facial appearance."
+        }
+      ],
+      "name": "Crouzon syndrome"
+    },
+    {
+      "text": "The dental problems can be similar to those seen in hereditary hypophosphataemic rickets.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The dental presentations of the three siblings are complex and significant, overlapping the phenotypic spectra of both HHR and RS described within the literature."
+        }
+      ],
+      "name": "Hereditary hypophosphataemic rickets"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral phosphate supplements are used to treat the low phosphate levels seen in some people with the condition. They are part of the standard treatment for the type of rickets that can occur with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conventional treatment regimens for HHR may include oral phosphate supplementation and activated vitamin D, such as calcitriol."
+        },
+        {
+          "src": "S8",
+          "quote": "Persistent hypophosphatemic rickets was the most striking endocrinological manifestation, which was scarcely responsive to therapy with phosphate salts and alfacalcidol."
+        }
+      ],
+      "name": "Oral phosphate supplements",
+      "use": "To treat low phosphate levels",
+      "watch": "The response to therapy can be poor, and the rickets may be persistent.",
+      "standing": "In use"
+    },
+    {
+      "text": "Activated vitamin D, such as alfacalcidol, is used alongside phosphate supplements to treat the rickets that can occur with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conventional treatment regimens for HHR may include oral phosphate supplementation and activated vitamin D, such as calcitriol."
+        },
+        {
+          "src": "S8",
+          "quote": "Persistent hypophosphatemic rickets was the most striking endocrinological manifestation, which was scarcely responsive to therapy with phosphate salts and alfacalcidol."
+        }
+      ],
+      "name": "Activated vitamin D (e.g. alfacalcidol)",
+      "use": "To treat the rickets that can occur with this condition",
+      "watch": "The response to therapy can be poor, and the rickets may be persistent.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental treatment may include performing root canal treatments and providing false teeth (prostheses).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prosthetic intervention included provision of sequential complete dentures (C/C) to account for the growth."
+        },
+        {
+          "src": "S2",
+          "quote": "First-stage RCT (GA) mandibular left incisors, right central incisor, and maxillary left central incisor, XGA maxillary left second premolar and first permanent molar (age 10)"
+        }
+      ],
+      "name": "Dental treatment",
+      "use": "To manage dental abscesses and structural defects",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a person must inherit two faulty copies of the FAM20C gene, one from each parent, to have the condition. Parents who carry one faulty copy are called carriers and usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "A mutation in the FAM20C (Family with sequence similarity 20, member C) gene (OMIM * 611061) located on chromosome 7p22.3 is responsible for the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Sequencing confirmed both the parents to be heterozygous, and the proband to be homozygous for c.1228 T > A (p.Ser410Thr) variant in exon 6 of FAM20C gene (Fig. )."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If both parents are carriers, there is a 25% chance with each pregnancy that their child will inherit two faulty copies and have the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As RS is inherited in autosomal recessive way, the risk for this couple of having similarly affected child in any consecutive pregnancy is 25%."
+        }
+      ],
+      "q": "What are the chances of having another child with the condition?"
+    },
+    {
+      "text": "Genetic testing can be done on a fetus to check for changes in the FAM20C gene. This can help with family planning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal diagnosis during subsequent pregnancy revealed heterozygous status of the fetus, and a normal carrier child was delivered at term."
+        },
+        {
+          "src": "S4",
+          "quote": "A mutation in the FAM20C (Family with sequence similarity 20, member C) gene (OMIM * 611061) located on chromosome 7p22.3 is responsible for the disease."
+        }
+      ],
+      "q": "Can we have the condition checked before or after a baby is born?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the milder form of the condition may have learning difficulties or developmental delays. They may also have behavioural issues, such as attention deficit hyperactivity disorder (ADHD).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A variable degree of neurodevelopmental delay was seen in the majority of our cases and seizures and hearing or vision involvement were also frequent."
+        },
+        {
+          "src": "S4",
+          "quote": "The proband was diagnosed with attention deficit hyperactivity disorder (ADHD) with psychomotor developmental delay."
+        }
+      ],
+      "title": "Learning and behaviour"
+    },
+    {
+      "text": "Dental problems can be a lifelong burden, requiring regular and sometimes extensive treatment. This can include multiple extractions and the provision of false teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The dental presentation is significant and associated with a lifelong burden of restorative and oral surgical intervention."
+        },
+        {
+          "src": "S2",
+          "quote": "Prosthetic intervention included provision of sequential complete dentures (C/C) to account for the growth."
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "Some people may have breathing problems, such as obstructive sleep apnoea, which can be treated with a machine that helps keep the airways open during sleep (BiPAP).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Furthermore, he had obstructive sleep apnoea (OPA), which was treated with Bilevel Positive Airway Pressure (BiPAP); in addition, he received an adenoidectomy at the age of 6."
+        }
+      ],
+      "title": "Breathing"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition always fatal?",
+      "a": {
+        "text": "Some sources describe the condition as a lethal disease, with most affected people dying within the first weeks of life.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "FAM20C mutations are the cause of Raine syndrome (RS) (OMIM # 259775), an autosomal recessive lethal disease characterized by generalized osteosclerosis with periosteal bone formation, characteristic facial dysmorphisms and intracerebral calcifications. It has a prevalence of <1 in 1,000,000 and most of those affected die within the first weeks of life due to pulmonary hypoplasia."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources describe a milder, non-lethal form of the condition where people can survive into childhood, adolescence, and even adulthood.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Life expectancy of our patients goes beyond childhood, with the oldest of those described being 18 years old at present."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What specific changes were found in the FAM20C gene?",
+        "Is this the severe or the milder form of the condition?",
+        "What other tests do we need to check for problems with the bones, brain, or teeth?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the plan for managing the dental problems?",
+        "Will my child need surgery for the skull bones?",
+        "How will we treat the low phosphate levels, and how often will we need to check them?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of having another child with the condition?",
+        "What kind of learning or developmental support might my child need?",
+        "Who should we see for regular check-ups, and how often?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known why some people have the severe, life-threatening form of the condition while others have a milder form that allows them to survive into adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A rarity of the disorder and inconsistent phenotype hindered the establishment of genotype-phenotype correlations in RS."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of the dental problems is not clear. It is not known whether they are caused by the low phosphate levels or the faulty gene itself.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The precise aetiology of the dental anomalies in our patients may be attributable to hypophosphatemia during dentinogenesis or primarily due to mutations in the FAM20C gene itself."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the new targets of the FAM20C protein in other parts of the body are affected in people with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the abundant and novel FAM20C targets, hypophosphorylation effects of these novel targets due to FAM20C deficiency in RS remain uncharacterized."
+        }
+      ]
+    }
+  ]
+}

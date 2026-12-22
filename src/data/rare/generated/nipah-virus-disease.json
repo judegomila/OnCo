@@ -1,0 +1,483 @@
+{
+  "orpha": "99825",
+  "slug": "nipah-virus-disease",
+  "name": "Nipah virus disease",
+  "synonyms": [
+    "Nipah encephalitis",
+    "Nipah fever"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99825",
+      "url": "https://www.orpha.net/en/disease/detail/99825",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bruno 2022: Nipah Virus Disease: Epidemiological, Clinical, Diagnostic and Legislative Aspects of This Unpredictable Emerging Zoonosis",
+      "url": "https://doi.org/10.3390/ani13010159",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Banerjee 2019: Nipah virus disease: A rare and intractable disease",
+      "url": "https://doi.org/10.5582/irdr.2018.01130",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chan 2025: Therapeutics for Nipah virus disease: a systematic review to support prioritisation of drug candidates for clinical trials",
+      "url": "https://doi.org/10.1016/j.lanmic.2024.101002",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Singhai 2021: Nipah Virus Disease: Recent Perspective and One Health Approach",
+      "url": "https://doi.org/10.5334/aogh.3431",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Nipah virus disease is a serious infection caused by a bat-borne virus that can attack the brain and lungs. It can cause breathing problems and severe brain inflammation, and it can be life-threatening.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Nipah virus disease is a bat-borne zoonosis with person-to-person transmission, a case-fatality rate of 38-75%, and well recognised potential to cause a pandemic."
+      },
+      {
+        "src": "S4",
+        "quote": "The clinical presentation of Nipah virus infection ranges from being asymptomatic to an acute respiratory syndrome and fatal encephalitis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nipah virus disease is a zoonotic infection caused by a virus in the Henipavirus genus, which is part of the paramyxovirus family. Fruit bats are the natural reservoir, and the virus can spread to humans through contact with infected animals or person-to-person transmission. The disease can range from asymptomatic infection to severe respiratory illness and fatal encephalitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nipah virus (NiV) infection is a viral disease caused by a Henipavirus, belonging to the Paramyxoviridae family, responsible for a zoonosis."
+        },
+        {
+          "src": "S2",
+          "quote": "NiV natural hosts are fruit bats (also known as megabats) belonging to the Pteropodidae family, especially those of the Pteropus genus."
+        },
+        {
+          "src": "S2",
+          "quote": "Natural NiV transmission is possible intra-species (pig-to-pig, human-to-human) and inter-species (flying bat-to-human, pig-to-human, horse-to-human)."
+        },
+        {
+          "src": "S4",
+          "quote": "The clinical presentation of Nipah virus infection ranges from being asymptomatic to an acute respiratory syndrome and fatal encephalitis."
+        }
+      ]
+    },
+    {
+      "text": "The virus was first identified in 1998 in Malaysia and Singapore, where it spread from pigs to humans. Since then, outbreaks have occurred in Bangladesh and India, often linked to the consumption of raw date palm sap contaminated by bats. Person-to-person transmission has been documented, particularly in healthcare settings and among close contacts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "First identified in 1998, following an outbreak among pig farmers and abattoir workers in Malaysia and Singapore, Nipah virus is named after the Malaysian village from which the virus was first isolated."
+        },
+        {
+          "src": "S4",
+          "quote": "outbreaks of the Nipah virus Bangladesh (NiV-B) strain have been reported in Bangladesh and India (in the states of West Bengal and Kerala) since 2001, with health-care workers and family members caring for infected patients emerging as another important risk group."
+        },
+        {
+          "src": "S4",
+          "quote": "The highest mortality rates have been recorded in Bangladesh, where outbreaks occur almost every year in the winter following harvesting and consumption of contaminated raw date palm sap, a local delicacy."
+        },
+        {
+          "src": "S4",
+          "quote": "Nipah virus disease is a bat-borne zoonosis with person-to-person transmission, a case-fatality rate of 38-75%, and well recognised potential to cause a pandemic."
+        }
+      ]
+    },
+    {
+      "text": "The case-fatality rate varies by outbreak, ranging from 38% to 75%. Survivors may experience long-term neurological complications, such as paralysis. The virus is a biosafety level 4 pathogen, requiring the highest level of laboratory containment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The case-fatality rate is estimated to be between 38% and 75%, and debilitating long-term neurological complications, such as paralysis, are common in individuals who have had Nipah virus infection."
+        },
+        {
+          "src": "S4",
+          "quote": "Both Nipah and Hendra viruses are biosafety level 4 (BSL-4) pathogens that require the highest level of laboratory containment precautions."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by detecting the virus's genetic material (nucleic acid amplification) in the acute phase or by detecting antibodies in the convalescent phase. Treatment is currently limited to supportive care, as no specific antiviral drugs or vaccines are approved for human use.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis can be confirmed by isolation and nucleic acid amplification in the acute phase or antibody detection during the convalescent phase."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment is mostly limited to supportive care and syndromic management of acute encephalitis syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "To date, no therapeutics or vaccines have been approved to treat Nipah virus disease, and only few such candidates are in development."
+        }
+      ]
+    },
+    {
+      "text": "Prevention focuses on limiting contact with reservoir species and improving hygiene and feeding habits in affected areas. Standard precautions, hand hygiene, and personal protective equipment are essential to prevent person-to-person spread in healthcare settings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the main strategy is prevention via limiting contacts with reservoir species, using proper pig farming practices and improving the hygiene and feeding habits of some populations living in areas where the disease occurs."
+        },
+        {
+          "src": "S3",
+          "quote": "Standard precautions, hand hygiene and personal protective equipments are the cornerstone of comprehensive infection prevention and control strategy."
+        },
+        {
+          "src": "S6",
+          "quote": "Standard contact, droplet, and airborne precautions were emphasized during patient care and aerosol generating procedures to prevent human to human transmission while managing probable/suspected or confirmed cases of NiVD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Case-fatality rate",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The case-fatality rate is estimated to be between 38% and 75%, and debilitating long-term neurological complications, such as paralysis, are common in individuals who have had Nipah virus infection."
+        }
+      ],
+      "value": "38-75%"
+    },
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After an incubation period of 4–14 days, fever, headache, and myalgia can occur, followed by shortness of breath and cough or confusion and seizures, which can rapidly progress to coma within 24–48 h."
+        }
+      ],
+      "value": "4-14 days"
+    },
+    {
+      "text": "Natural reservoir",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pteropid fruit bats (flying foxes) are the primary reservoir of Nipah virus."
+        }
+      ],
+      "value": "Fruit bats"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, no therapeutics or vaccines have been approved to treat Nipah virus disease, and only few such candidates are in development."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The virus enters the body through the mouth or nose, often from contaminated food or contact with infected animals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The virus enters the host via the oral-nasal route and causes the infection of the target cells."
+        },
+        {
+          "src": "S2",
+          "quote": "NiV zoonotic infection, flying fox-to-human, is possible via the inhalation of aerosol NiV virions or ingestion of NiV-contaminated palm fruits or palm sap."
+        },
+        {
+          "src": "S2",
+          "quote": "A zoonotic NiV outbreak in the Philippines was associated with handling horse meat or horse NiV-contaminated biological fluids at slaughterhouses."
+        }
+      ]
+    },
+    {
+      "text": "It first infects cells in the respiratory system, causing inflammation and potentially leading to breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The target cells, in which the NiV replicates, were initially unknown, but high concentrations of the NiV antigen were found in the oro-pharyngeal lymphoid tissue (Waldeyer’s ring) and in the respiratory system, identifying them as permissive biological matrixes and primary sites of viral replication."
+        },
+        {
+          "src": "S2",
+          "quote": "The respiratory infection generated by the NiV is induced by the production of inflammatory cytokines that recruit other elements of the immune system, generating a condition similar to acute respiratory distress syndrome (ARDS)."
+        }
+      ]
+    },
+    {
+      "text": "The virus then spreads through the bloodstream to the brain, where it causes inflammation and damage to brain tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The central nervous system is reached primarily through the lympho-hematogenous pathway following endothelial damage at the blood-brain barrier, while a similar mechanism to pulmonary endothelial damage allows the virus to reach the deepest part of the respiratory system."
+        },
+        {
+          "src": "S2",
+          "quote": "The entry of the virus into the CNS after infection involves the destruction of the blood-brain barrier and the expression of IL-1β and TNFα, with the consequent onset of neurological signs."
+        }
+      ]
+    },
+    {
+      "text": "This brain inflammation, known as encephalitis, leads to symptoms like fever, headache, and seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The entry of the virus into the CNS after infection involves the destruction of the blood-brain barrier and the expression of IL-1β and TNFα, with the consequent onset of neurological signs."
+        },
+        {
+          "src": "S1",
+          "quote": "Infectious encephalitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Nipah virus disease can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus causes encephalitis (brain inflammation), leading to symptoms like headache, personality changes, seizures, and coma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Infectious encephalitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Personality changes: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The virus can cause severe respiratory illness, including cough, shortness of breath, and a condition similar to acute respiratory distress syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The respiratory infection generated by the NiV is induced by the production of inflammatory cytokines that recruit other elements of the immune system, generating a condition similar to acute respiratory distress syndrome (ARDS)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The infection causes systemic symptoms such as high fever, muscle aches, fatigue, and loss of appetite.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anorexia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "General",
+      "name": "General"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can confirm the diagnosis by looking for the virus's genetic material in the early days of illness. They do this using a test called PCR. In the recovery stage, they can look for antibodies in the blood instead.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis can be confirmed by isolation and nucleic acid amplification in the acute phase or antibody detection during the convalescent phase."
+        },
+        {
+          "src": "S2",
+          "quote": "A definitive diagnosis can be performed by using molecular techniques, but serological tests are also available."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Supportive care is the mainstay of treatment, focusing on managing symptoms and complications such as breathing difficulties and seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment is mostly limited to supportive care and syndromic management of acute encephalitis syndrome."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ribavirin is an antiviral drug that has been used in some outbreaks, but its effectiveness is unclear. It can cause side effects like fatigue and changes in blood counts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ribavirin, m102.4 monoclonal antibody and favipiravir are the only anti-virals with some activity against Nipah virus."
+        },
+        {
+          "src": "S4",
+          "quote": "The small number of patients administered ribavirin (n<10 in all, except the NiV-M outbreak in Malaysia) and the pragmatic observational designs of the case series precluded definitive statements about clinical efficacy."
+        },
+        {
+          "src": "S4",
+          "quote": "All eight health-care workers in the only postexposure prophylaxis case series of ribavirin did not complete the prescribed course due to adverse effects: six of the eight had symptoms (such as fatigue or headache) or transient laboratory abnormalities (increased bilirubin or decreased haemoglobin concentrations, or both)."
+        },
+        {
+          "src": "S4",
+          "quote": "Ribavirin remains part of the Nipah treatment guidelines in India , but not in Bangladesh."
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "Antiviral treatment",
+      "watch": "Effectiveness is unclear; can cause fatigue and blood changes.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Nipah virus is not inherited. It is an infectious disease that is spread from animals to humans or from person to person.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nipah virus disease is a zoonotic infection acquired through contact with or ingestion of contaminated body fluids of infected mammals."
+        },
+        {
+          "src": "S4",
+          "quote": "Nipah virus also spreads through person-to-person transmission."
+        }
+      ],
+      "q": "Is Nipah virus disease inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors of Nipah virus disease may experience long-term neurological complications, such as paralysis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The case-fatality rate is estimated to be between 38% and 75%, and debilitating long-term neurological complications, such as paralysis, are common in individuals who have had Nipah virus infection."
+        }
+      ],
+      "title": "Long-term health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to confirm the diagnosis?",
+        "How likely is it that this is Nipah virus disease?",
+        "What are the next steps in treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment?",
+        "What side effects should we watch for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term effects should we expect?",
+        "What follow-up care is needed?",
+        "How can we prevent the virus from spreading to others?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms by which the virus enters the brain and causes damage are not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NiV-infected CD6+ lymphocytes interact with endothelial cells through the activated leukocyte cell adhesion molecule ALCAM (CD166) in the microcirculation constituting the blood-air and the blood-brain barrier, but it is not clear how this mechanism allows the NiV to enter the central nervous system."
+        },
+        {
+          "src": "S2",
+          "quote": "The entry of the virus into the CNS after infection involves the destruction of the blood-brain barrier and the expression of IL-1β and TNFα, with the consequent onset of neurological signs."
+        }
+      ]
+    },
+    {
+      "text": "The role of the immune response in causing disease is not fully clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As for the specific immunity, it is not yet clear whether the adaptive immune response is simply inefficient or whether it somehow triggers the immunopathogenic mechanisms responsible for the clinical-pathological manifestations of the disease."
+        }
+      ]
+    }
+  ]
+}

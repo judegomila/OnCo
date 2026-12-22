@@ -1,0 +1,515 @@
+{
+  "orpha": "564003",
+  "slug": "osteochondrosis-of-the-metatarsal-bone",
+  "name": "Osteochondrosis of the metatarsal bone",
+  "synonyms": [
+    "Avascular necrosis of the metatarsal bone",
+    "Freiberg disease",
+    "Freiberg infraction"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:564003",
+      "url": "https://www.orpha.net/en/disease/detail/564003",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dhar 2020: Surgical Management of Freiberg Disease by Dorsal Closing Wedge Osteotomy",
+      "url": "https://doi.org/10.5704/moj.2011.025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lui 2019: Arthroscopic Dorsal Closing-Wedge Osteotomy of Metatarsal Head for Management of Freiberg Infraction",
+      "url": "https://doi.org/10.1016/j.eats.2019.07.003",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Seybold 2018: Treatment of Freiberg Disease",
+      "url": "https://doi.org/10.1016/j.fcl.2017.09.011",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wax 2019: Freiberg Disease and Avascular Necrosis of the Metatarsal Heads",
+      "url": "https://doi.org/10.1016/j.fcl.2018.11.003",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Georgiannos 2019: Osteochondral Autologous Transplantation Versus Dorsal Closing Wedge Metatarsal Osteotomy for the Treatment of Freiberg Infraction in Athletes: A Randomized Controlled Study With 3-Year Follow-up",
+      "url": "https://doi.org/10.1177/0363546519859549",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Osteochondrosis of the metatarsal bone, also called Freiberg disease, is a condition where the bone and cartilage at the end of a foot bone break down. It usually affects the second toe bone in young women, causing pain in the foot.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Osteochondrosis of the metatarsal bone. ORPHA:564003. Also called: Avascular necrosis of the metatarsal bone; Freiberg disease; Freiberg infraction."
+      },
+      {
+        "src": "S2",
+        "quote": "The Freiberg’s infraction is the painful collapse of the articular surface of the metatarsal head . The disease affects females predominantly . The second metatarsal is most commonly affected ."
+      },
+      {
+        "src": "S5",
+        "quote": "Freiberg disease is characterized as osteochondrosis of the second metatarsal head. It is the fourth most common form of primary osteochondrosis with a significant predilection to the adolescent athletic female population, although it has been seen over a wide age range."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Freiberg disease is a type of osteochondrosis, which means the bone and cartilage at the end of a metatarsal head break down. It is the fourth most common form of primary osteochondrosis. It mostly affects young women who are teenagers or young adults, but it can happen at many ages. The second metatarsal is the one most often affected, but the third, fourth, and fifth can also be involved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Freiberg disease is characterized as osteochondrosis of the second metatarsal head. It is the fourth most common form of primary osteochondrosis with a significant predilection to the adolescent athletic female population, although it has been seen over a wide age range."
+        },
+        {
+          "src": "S2",
+          "quote": "The Freiberg’s infraction is the painful collapse of the articular surface of the metatarsal head . The disease affects females predominantly . The second metatarsal is most commonly affected ."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the second metatarsal bone: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the third metatarsal bone: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the fifth metatarsal bone: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the fourth metatarsal bone: Very rare (<4-1%)."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown, but theories include injury to the blood supply, genetic predisposition, and altered biomechanics. Excessive pressure on the metatarsal head during weight-bearing can cause repetitive microfractures, loss of blood supply, and collapse of the bone. The condition is staged using the Smillie classification, which ranges from early fissure-type fractures to complete metatarsal head flattening and deforming arthritis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathophysiology is unknown, but studies suggest a combination of vascular compromise, genetic predisposition, and altered biomechanics."
+        },
+        {
+          "src": "S2",
+          "quote": "Excessive pressure on the metatarsal head during weight bearing could cause repetitive microfracture, loss of blood supply to the subchondral bone, collapse of the cancellous bone, and cartilage deformation ."
+        },
+        {
+          "src": "S2",
+          "quote": "Smillie staged the osteochondrosis into five stages . First, fissure type fractures in an ischaemic epiphysis. Second, altered articular contour of the dorsal and central part of the head. Third, altered articular contour with widening and subchondral cystic changes. Fourth, presence of loose bodies and fifth, complete metatarsal head flattening and a deforming arthrosis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors make the diagnosis by examining the patient, and then use imaging to confirm it. The first treatments are conservative measures that reduce pressure on the foot and take weight off the affected metatarsal. These work well for early-stage disease, from Smillie stage I to III. They include changing activities, using insoles, metatarsal pads, casting, and controlled ankle motion boots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is made clinically, and imaging is used for confirmation. Conservative measures to decrease foot pressure and unload the affected metatarsal are the first-line treatments."
+        },
+        {
+          "src": "S4",
+          "quote": "Conservative measures to relieve pressure on the affected metatarsal head are the first-line treatments, with good success for Smillie stage I to III disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Several conservative methods have been used in the management of Freiberg’s infraction. These are activity modification, insoles, metatarsal pads, casting and controlled ankle motion boots ."
+        }
+      ]
+    },
+    {
+      "text": "Operative treatment is indicated if conservative treatment fails to relieve pain. Procedures are divided into joint-preserving and joint-reconstructing types. Joint-preserving options include dorsal closing-wedge osteotomy, osteochondral autologous transplantation, metatarsal shortening osteotomy, marrow stimulation, and micronized allograft cartilage matrix. Joint-reconstructing or salvage procedures include debridement, removal of loose bodies, synovectomy, drilling, distraction arthroplasty, interpositional arthroplasty, and resection arthroplasty.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Operative treatment is indicated if conservative treatment fails to relieve the pain, and it can be divided into joint-preserving and joint-reconstructing procedures. These procedures include intra- or extra-articular dorsal closing-wedge osteotomy, osteochondral transplant, metatarsal shortening osteotomy, marrow stimulation, and micronized allograft cartilage matrix."
+        },
+        {
+          "src": "S3",
+          "quote": "In advanced disease, open or arthroscopic salvage procedures including debridement, removal of the loose bodies, synovectomy, drilling of the metatarsal head, distraction arthroplasty, interpositional arthroplasty, and resection arthroplasty have been proposed."
+        }
+      ]
+    },
+    {
+      "text": "A dorsal closing-wedge osteotomy is a surgical way to straighten the joint. The surgeon cuts the bone to change the angle of the joint surface. This allows the healthy cartilage on the bottom of the toe bone to line up with the bone behind it. The operation can be done through a cut in the skin or using a small camera. In a study comparing this cut with a procedure that moves healthy cartilage from another part of the body, both methods worked well for athletes. Both had few complications and let patients return to sport quickly. Any surgery on this area can lead to a stiff toe, a toe that floats, or pain moving to other toes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dorsal closing-wedge osteotomy is a realignment osteotomy of the metatarsal head and neck to redirect the articular surface, allowing the intact plantar cartilage to articulate with the proximal phalanx."
+        },
+        {
+          "src": "S6",
+          "quote": "The authors concluded that OAT is equal to DCWMO. Acceptable clinical results were reported, as well as very low morbidity and early return to sport activities. That makes the OAT procedure a safe, effective, and optimal treatment for an athletic population experiencing Freiberg infraction."
+        },
+        {
+          "src": "S4",
+          "quote": "All surgical techniques carry a risk of a stiff or floating toe and transfer metatarsalgia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common bone affected",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The second metatarsal is most commonly affected ."
+        }
+      ],
+      "value": "Second metatarsal"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It usually involves the second metatarsal in female patients and presents during the second or third decade of life."
+        }
+      ],
+      "value": "Second or third decade"
+    },
+    {
+      "text": "Gender predilection",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease affects females predominantly ."
+        }
+      ],
+      "value": "Females"
+    },
+    {
+      "text": "Frequency of foot pain",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Foot pain: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (30-79%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Excessive pressure on the metatarsal head during weight-bearing can cause repetitive microfractures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excessive pressure on the metatarsal head during weight bearing could cause repetitive microfracture, loss of blood supply to the subchondral bone, collapse of the cancellous bone, and cartilage deformation ."
+        }
+      ]
+    },
+    {
+      "text": "Excessive pressure on the metatarsal head during weight-bearing can cause repetitive microfractures, loss of blood supply to the bone under the cartilage, collapse of the bone, and cartilage deformation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excessive pressure on the metatarsal head during weight bearing could cause repetitive microfracture, loss of blood supply to the subchondral bone, collapse of the cancellous bone, and cartilage deformation ."
+        }
+      ]
+    },
+    {
+      "text": "Excessive pressure on the metatarsal head during weight-bearing can cause loss of blood supply to the bone under the cartilage, collapse of the bone, and cartilage deformation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excessive pressure on the metatarsal head during weight bearing could cause repetitive microfracture, loss of blood supply to the subchondral bone, collapse of the cancellous bone, and cartilage deformation ."
+        }
+      ]
+    },
+    {
+      "text": "This causes pain on walking or a feeling of a hard object under the sole of the foot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patients tend to report pain on walking or a feeling of a small hard object under the sole of the foot."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adolescent and young adult years (second or third decade of life): The condition usually presents during this time, predominantly in females.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It usually involves the second metatarsal in female patients and presents during the second or third decade of life."
+        }
+      ],
+      "age": "Second or third decade",
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "Adult years: The condition can also be seen in adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Pain, stiffness, swelling, and a feeling of a hard object under the sole. The metatarsal head can flatten, and joint destruction and arthritis can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Foot pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pedal edema: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flattened metatarsal heads: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive joint destruction: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The patients tend to report pain on walking or a feeling of a small hard object under the sole of the foot."
+        }
+      ],
+      "part": "Foot",
+      "name": "Foot"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made clinically based on symptoms and examination, and confirmed with imaging such as radiographs, computed tomography, and magnetic resonance imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is made clinically, and imaging is used for confirmation."
+        },
+        {
+          "src": "S3",
+          "quote": "Radiographs, computed tomogram, and magnetic resonance are helpful to confirm the diagnosis and stage the disease."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must check for other reasons for foot pain. These include a thickened nerve called Morton's neuroma, a hairline break in the toe bone, or inflammation of the joint lining.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other causes of metatarsalgia including Morton neuroma, stress fracture of the metatarsal, and synovitis should be excluded."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Morton neuroma, stress fracture of the metatarsal, and synovitis can cause similar foot pain and should be excluded during diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other causes of metatarsalgia including Morton neuroma, stress fracture of the metatarsal, and synovitis should be excluded."
+        }
+      ],
+      "name": "Morton neuroma, stress fracture, synovitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Activity modification, insoles, metatarsal pads, casting, and controlled ankle motion boots are used to decrease foot pressure and unload the affected metatarsal. They are first-line treatments and are thought to be effective in early stages but not late stages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several conservative methods have been used in the management of Freiberg’s infraction. These are activity modification, insoles, metatarsal pads, casting and controlled ankle motion boots ."
+        },
+        {
+          "src": "S3",
+          "quote": "conservative measures to decrease foot pressure and unload the affected metatarsal are the first-line treatments., they are thought to be effective in the early stages but not the late stages of the disease."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "First-line treatment for early-stage disease",
+      "watch": "Not effective in late stages",
+      "standing": "In use"
+    },
+    {
+      "text": "Dorsal closing-wedge osteotomy is a realignment procedure that redirects the articular surface to allow intact plantar cartilage to articulate with the proximal phalanx. A study of 20 patients found a mean Leeds Movement Performance Index score of 84, with all cases uniting at six weeks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dorsal closing-wedge osteotomy is a realignment osteotomy of the metatarsal head and neck to redirect the articular surface, allowing the intact plantar cartilage to articulate with the proximal phalanx."
+        },
+        {
+          "src": "S2",
+          "quote": "Twenty patients with Freiburg's infraction were admitted at our hospital over a period of six years."
+        },
+        {
+          "src": "S2",
+          "quote": "The mean Leeds Movement Performance Index (LMPI) score was 84 (range 70-86). The mean metatarsal shortening was 2mm. the passive flexion restriction was 16° and extension restriction was 10°."
+        },
+        {
+          "src": "S2",
+          "quote": "All cases united at six weeks but protected weight bearing was continued for 12 weeks"
+        }
+      ],
+      "name": "Dorsal closing-wedge osteotomy",
+      "use": "Joint-preserving surgery for Freiberg infraction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A randomized controlled trial in athletes found it equal to dorsal closing-wedge osteotomy, with acceptable clinical results, very low morbidity, and early return to sport.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The authors concluded that OAT is equal to DCWMO. Acceptable clinical results were reported, as well as very low morbidity and early return to sport activities. That makes the OAT procedure a safe, effective, and optimal treatment for an athletic population experiencing Freiberg infraction."
+        }
+      ],
+      "name": "Osteochondral autologous transplantation",
+      "use": "Surgery for Freiberg infraction in athletes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "When the disease is severe, doctors have suggested other operations. These include cleaning out the joint, removing loose pieces of bone or cartilage, removing the joint lining, making small holes in the bone, pulling the joint apart, placing a spacer in the joint, or removing part of the bone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In advanced disease, open or arthroscopic salvage procedures including debridement, removal of the loose bodies, synovectomy, drilling of the metatarsal head, distraction arthroplasty, interpositional arthroplasty, and resection arthroplasty have been proposed."
+        }
+      ],
+      "name": "Salvage procedures",
+      "use": "For advanced disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition. Studies suggest a genetic predisposition may play a role, but the exact cause is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "The pathophysiology is unknown, but studies suggest a combination of vascular compromise, genetic predisposition, and altered biomechanics."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may need to modify their activities. Insoles and metatarsal pads are used in management. Athletes may be able to return to sport after surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several conservative methods have been used in the management of Freiberg’s infraction. These are activity modification, insoles, metatarsal pads, casting and controlled ankle motion boots ."
+        },
+        {
+          "src": "S6",
+          "quote": "Acceptable clinical results were reported, as well as very low morbidity and early return to sport activities."
+        }
+      ],
+      "title": "Daily activities and sport"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should dorsal closing-wedge osteotomy be used?",
+      "a": {
+        "text": "One source recommends it for late-stage disease (Smillie stage 4 and 5).",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The recommended method of treatment of stages 4 and 5 is surgery."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source reserves it for early stages of the disease.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although dorsal closing-wedge osteotomy has been proposed for the treatment of late-stage Freiberg infraction, we reserve this technique for early stages of the disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What stage of Freiberg disease does my child have?",
+        "What imaging tests do we need to confirm the diagnosis?",
+        "Could this be something else, like a stress fracture or Morton neuroma?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is conservative treatment likely to work for my child's stage of disease?",
+        "If surgery is needed, which type is best for my child's age and activity level?",
+        "What are the risks of a stiff or floating toe or transfer metatarsalgia?"
+      ]
+    },
+    {
+      "when": "Recovery",
+      "qs": [
+        "How long will my child need to avoid weight-bearing on the foot?",
+        "When can my child return to sport or school activities?",
+        "What follow-up appointments will we need after treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathophysiology of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathophysiology is unknown, but studies suggest a combination of vascular compromise, genetic predisposition, and altered biomechanics."
+        }
+      ]
+    },
+    {
+      "text": "There is no established method for measuring the extent of bone death in the metatarsal head.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no method for measuring the extent of osteonecrosis of the metatarsal head in Freiberg’s infraction."
+        }
+      ]
+    },
+    {
+      "text": "The optimal surgical procedure is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Should conservative treatment fail, a wide variety of surgical procedures exist; however, the optimal procedure is unknown."
+        }
+      ]
+    }
+  ]
+}

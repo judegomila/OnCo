@@ -1,0 +1,511 @@
+{
+  "orpha": "536545",
+  "slug": "kyphoscoliotic-ehlers-danlos-syndrome",
+  "name": "Kyphoscoliotic Ehlers-Danlos syndrome",
+  "synonyms": [
+    "Ehlers-Danlos syndrome type 6",
+    "Kyphoscoliotic EDS",
+    "kEDS",
+    "EDS VI"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:536545",
+      "url": "https://www.orpha.net/en/disease/detail/536545",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zotter 2026: PLOD1-Related Kyphoscoliotic Ehlers-Danlos Syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.70037",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zotter 2026: FKBP14-Related Kyphoscoliotic Ehlers-Danlos Syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.70029",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Giunta 2018: A cohort of 17 patients with kyphoscoliotic Ehlers-Danlos syndrome caused by biallelic mutations in FKBP14: expansion of the clinical and mutational spectrum and description of the natural history",
+      "url": "https://doi.org/10.1038/gim.2017.70",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Esaka 2009: A maternal and perinatal mortality in pregnancy complicated by the kyphoscoliotic form of Ehlers-Danlos syndrome",
+      "url": "https://doi.org/10.1097/aog.0b013e3181898cbf",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kyphoscoliotic Ehlers-Danlos syndrome is a rare inherited connective tissue condition that mainly affects the muscles, spine and joints. It usually causes low muscle tone at birth, a curved spine and very flexible joints, and can involve the blood vessels.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "PLOD1-related kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-related kEDS) is a rare autosomal recessive connective tissue disorder characterized by generalized joint hypermobility, congenital muscular hypotonia, and congenital or early-onset kyphoscoliosis, with variable multisystem involvement, among them life-threatening vascular tissue fragility."
+      },
+      {
+        "src": "S3",
+        "quote": "FKBP14-related kyphoscoliotic Ehlers-Danlos syndrome (FKBP14-related kEDS) is a rare autosomal recessive connective tissue disorder characterized by generalized joint hypermobility, congenital muscular hypotonia, and congenital or early-onset kyphoscoliosis, with variable multisystem involvement."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kyphoscoliotic Ehlers-Danlos syndrome (kEDS) is a group of rare, inherited connective tissue disorders. The two main types are caused by changes in the PLOD1 gene or the FKBP14 gene. Both are passed from parents to children in an autosomal recessive way, which means a child needs one changed copy from each parent to be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PLOD1-related kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-related kEDS) is a rare autosomal recessive connective tissue disorder characterized by generalized joint hypermobility, congenital muscular hypotonia, and congenital or early-onset kyphoscoliosis, with variable multisystem involvement, among them life-threatening vascular tissue fragility."
+        },
+        {
+          "src": "S3",
+          "quote": "FKBP14-related kyphoscoliotic Ehlers-Danlos syndrome (FKBP14-related kEDS) is a rare autosomal recessive connective tissue disorder characterized by generalized joint hypermobility, congenital muscular hypotonia, and congenital or early-onset kyphoscoliosis, with variable multisystem involvement."
+        }
+      ]
+    },
+    {
+      "text": "The core features are low muscle tone from birth, a curved spine (kyphoscoliosis) that is present at birth or appears early, and joints that move beyond the normal range. The condition can also affect the skin, eyes, skeleton, heart and blood vessels, and how a child develops movement skills. In PLOD1-related kEDS, fragile blood vessels are a serious concern, while in FKBP14-related kEDS, muscle problems and hearing loss are more typical and vascular problems are rare.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additional involvement of the cardiovascular system, skin, eyes, skeletal system, and motor development may contribute to clinical recognition and should be considered in diagnostic evaluation and long-term surveillance."
+        },
+        {
+          "src": "S4",
+          "quote": "In 2012 we reported in six individuals a clinical condition almost indistinguishable from PLOD1-kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-kEDS), caused by biallelic mutations in FKBP14, and characterized by progressive kyphoscoliosis, myopathy, and hearing loss in addition to connective tissue abnormalities such as joint hypermobility and hyperelastic skin."
+        },
+        {
+          "src": "S4",
+          "quote": "Our data further support the extensive clinical overlap with PLOD1-kEDS and show that vascular complications are rare manifestations of FKBP14-kEDS."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing that finds two harmful changes (biallelic pathogenic variants) in the PLOD1 or FKBP14 gene. This is essential for confirming the diagnosis, giving accurate family planning advice, and providing genetic counseling. There is not yet a clear link between the specific genetic change and the exact symptoms a person will have.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in PLOD1 is essential for establishing the diagnosis, providing genetic counseling, and guiding family planning."
+        },
+        {
+          "src": "S3",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in FKBP14 is essential for establishing the diagnosis, providing genetic counseling, and guiding family planning."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite an expanding spectrum of pathogenic variants, clear genotype-phenotype correlations have not yet been established."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is mainly supportive and preventive, so care focuses on managing the symptoms and preventing complications. This requires a team of specialists working together, tailored to the individual's specific problems. Because the condition is lifelong, regular follow-up is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management remains primarily supportive and preventive, requiring coordinated multidisciplinary care based on individual clinical manifestations and complication risks."
+        },
+        {
+          "src": "S3",
+          "quote": "Management remains primarily supportive and preventive, requiring coordinated multidisciplinary care based on individual clinical manifestations and complication risks."
+        },
+        {
+          "src": "S2",
+          "quote": "PLOD1-related kEDS is a multisystem disorder requiring early diagnosis and lifelong multidisciplinary follow-up."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy in people with kEDS carries significant risks. A case report describes a woman with the kyphoscoliotic type who had a stillborn baby after minor trauma in the third trimester, and who then died from a ruptured artery. This highlights the danger of fragile blood vessels during pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Minor trauma in the third trimester led to delivery of a stillborn fetus, which was followed by disseminated intravascular coagulopathy and death of the mother."
+        },
+        {
+          "src": "S5",
+          "quote": "Maternal autopsy revealed that there had been a spontaneous rupture of the right iliac artery."
+        },
+        {
+          "src": "S5",
+          "quote": "In cases of established pregnancy, patients should be made fully aware of their risks of death and severe complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PLOD1-related kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-related kEDS) is a rare autosomal recessive connective tissue disorder"
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Core features",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterized by generalized joint hypermobility, congenital muscular hypotonia, and congenital or early-onset kyphoscoliosis"
+        }
+      ],
+      "value": "Low muscle tone, curved spine, flexible joints"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in PLOD1 is essential for establishing the diagnosis"
+        }
+      ],
+      "value": "Genetic testing"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management remains primarily supportive and preventive"
+        }
+      ],
+      "value": "Supportive care"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FKBP14 gene affects a protein that helps fold type III collagen, a key material in connective tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "FKBP14 is an ER-resident protein belonging to the family of FK506-binding peptidyl-prolyl cis-trans isomerases (PPIases); it catalyzes the folding of type III collagen and interacts with type III, type VI, and type X collagens."
+        }
+      ]
+    },
+    {
+      "text": "This weakness shows up as low muscle tone in the baby, a spine that curves, and joints that are too flexible. The skin may also be soft and bruise easily.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%). Kyphoscoliosis: Very frequent (99-80%). Generalized joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Soft, doughy skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bruising susceptibility: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a progressive curve in the spine, muscle weakness, and hearing loss, in addition to connective tissue abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "characterized by progressive kyphoscoliosis, myopathy, and hearing loss in addition to connective tissue abnormalities such as joint hypermobility and hyperelastic skin."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "After birth, the baby is often very floppy (low muscle tone) and may have a curved spine that is already visible.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congenital kyphoscoliosis: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth and at birth",
+      "title": "Newborn period"
+    },
+    {
+      "text": "In later childhood and adulthood, the condition requires lifelong multidisciplinary follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PLOD1-related kEDS is a multisystem disorder requiring early diagnosis and lifelong multidisciplinary follow-up."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spine is often curved in two directions (kyphoscoliosis). This curve may get worse over time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Kyphoscoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "characterized by progressive kyphoscoliosis"
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Muscles have low tone (hypotonia). In FKBP14-related kEDS, a specific muscle disease (myopathy) can be confirmed in some people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "We show that myopathy is confirmed by histology and muscle imaging only in some patients"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Joints are very flexible and can move beyond the normal range. This can lead to dislocations, where a bone slips out of its socket.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Generalized joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint dislocation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The skin is often soft, stretchy, and bruises easily. It may leave unusual scars.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperextensible skin: Frequent (79-30%). Bruising susceptibility: Frequent (79-30%). Atypical scarring of skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The eyes can be affected, with problems like nearsightedness (myopia) or farsightedness (hypermetropia). In occasional cases, the eye can rupture spontaneously.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypermetropia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spontaneous rupture of the globe: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The heart and blood vessels can be weak. In PLOD1-related kEDS, this can lead to life-threatening tears in the arteries. In FKBP14-related kEDS, these vascular problems are rare.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "variable multisystem involvement, among them life-threatening vascular tissue fragility."
+        },
+        {
+          "src": "S4",
+          "quote": "vascular complications are rare manifestations of FKBP14-kEDS."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "Hearing loss can occur, and it is often a type where the inner ear is affected (sensorineural). It may not be present in everyone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "hearing impairment is predominantly sensorineural and may not be present in all individuals."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by genetic testing that finds two harmful changes in the PLOD1 or FKBP14 gene. This is the most important test for making a definite diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in PLOD1 is essential for establishing the diagnosis"
+        },
+        {
+          "src": "S3",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in FKBP14 is essential for establishing the diagnosis"
+        }
+      ]
+    },
+    {
+      "text": "Doctors may also look at the person's symptoms, such as low muscle tone, a curved spine, and flexible joints. They may do tests on the skin, eyes, or heart to see what other parts of the body are affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additional involvement of the cardiovascular system, skin, eyes, skeletal system, and motor development may contribute to clinical recognition and should be considered in diagnostic evaluation and long-term surveillance."
+        }
+      ]
+    },
+    {
+      "text": "It can be difficult to tell the difference between the PLOD1 and FKBP14 types based on symptoms alone, as they look very similar.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a clinical condition almost indistinguishable from PLOD1-kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-kEDS)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Kyphoscoliotic EDS can be mistaken for other types of Ehlers-Danlos syndrome, especially the vascular type, because they can share features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Based on clinical and phenotypic similarities with the vascular type of Ehlers-Danlos syndrome, termination was advised."
+        }
+      ],
+      "name": "Vascular Ehlers-Danlos syndrome"
+    },
+    {
+      "text": "The PLOD1 and FKBP14 types of kEDS are very similar to each other and can be hard to tell apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a clinical condition almost indistinguishable from PLOD1-kyphoscoliotic Ehlers-Danlos syndrome (PLOD1-kEDS)"
+        }
+      ],
+      "name": "The other type of kyphoscoliotic EDS"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment is supportive, meaning it focuses on managing the symptoms and preventing complications. This requires a team of specialists working together.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management remains primarily supportive and preventive, requiring coordinated multidisciplinary care based on individual clinical manifestations and complication risks."
+        }
+      ],
+      "name": "Supportive and preventive care",
+      "use": "To manage symptoms and prevent complications",
+      "watch": "Requires a team of specialists.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic counselling is an important part of the care, and it is guided by molecular confirmation of the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation of biallelic pathogenic variants in PLOD1 is essential for establishing the diagnosis, providing genetic counseling, and guiding family planning."
+        }
+      ],
+      "q": "What does genetic counselling involve?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If someone with kEDS is pregnant, they need to know clearly that there is a real chance of serious harm or even dying.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases of established pregnancy, patients should be made fully aware of their risks of death and severe complications."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are vascular complications common?",
+      "a": {
+        "text": "In PLOD1-related kEDS, life-threatening vascular fragility is a key feature and a major concern.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "variable multisystem involvement, among them life-threatening vascular tissue fragility."
+          }
+        ]
+      },
+      "b": {
+        "text": "In FKBP14-related kEDS, vascular complications are described as rare.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "vascular complications are rare manifestations of FKBP14-kEDS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Which type of kEDS does my child have, and what does that mean for their specific risks?",
+        "What is the plan for monitoring their spine, joints, and heart?",
+        "Who will be on our care team, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "What kinds of physical activity are safe for my child?",
+        "How can we protect their skin and joints from injury at home and at school?",
+        "What should we do if they have a fall or an injury?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the risks for my child's future siblings?",
+        "What should we know about pregnancy if my child has children of their own?",
+        "How will their care change as they grow up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the specific genetic change affects the severity of the condition. There is no clear link between the gene and the symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite an expanding spectrum of pathogenic variants, clear genotype-phenotype correlations have not yet been established."
+        }
+      ]
+    },
+    {
+      "text": "The long-term course of the condition (its natural history) is not fully understood. More studies are needed to learn more about how it changes over a person's lifetime.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further multicentre studies and longitudinal registries are needed to better define its natural history, improve risk stratification, and establish evidence-based management strategies throughout the lifespan."
+        }
+      ]
+    }
+  ]
+}

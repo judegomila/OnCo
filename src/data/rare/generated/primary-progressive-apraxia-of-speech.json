@@ -1,0 +1,473 @@
+{
+  "orpha": "314566",
+  "slug": "primary-progressive-apraxia-of-speech",
+  "name": "Primary progressive apraxia of speech",
+  "synonyms": [
+    "PPAOS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:314566",
+      "url": "https://www.orpha.net/en/disease/detail/314566",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wauters 2024: Behavioral Treatment for Speech and Language in Primary Progressive Aphasia and Primary Progressive Apraxia of Speech: A Systematic Review",
+      "url": "https://doi.org/10.1007/s11065-023-09607-1",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Botha 2019: Primary Progressive Aphasias and Apraxia of Speech",
+      "url": "https://doi.org/10.1212/con.0000000000000699",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Poole 2017: Motor Speech Phenotypes of Frontotemporal Dementia, Primary Progressive Aphasia, and Progressive Apraxia of Speech",
+      "url": "https://doi.org/10.1044/2016_jslhr-s-16-0140",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Primary progressive apraxia of speech is an adult-onset condition. It affects speech praxis in the absence of significant linguistic deficits.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "A related disorder that has been defined more recently is primary progressive apraxia of speech (PPAOS), which affects speech praxis in the absence of significant linguistic deficits (Duffy et al., )."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary progressive apraxia of speech (PPAOS) is a condition in which the ability to plan and execute the movements for speech deteriorates progressively. Unlike primary progressive aphasia, where language itself is the main problem, PPAOS is defined by speech motor planning difficulties without significant loss of language knowledge.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A related disorder that has been defined more recently is primary progressive apraxia of speech (PPAOS), which affects speech praxis in the absence of significant linguistic deficits (Duffy et al., )."
+        },
+        {
+          "src": "S3",
+          "quote": "Isolated apraxia of speech can be the manifestation of a degenerative disease and, based on the different prognosis, should be recognized as distinct from PPA."
+        }
+      ]
+    },
+    {
+      "text": "The speech changes in PPAOS include slow speech rate, slow transitions between speech sounds, pauses between syllables, and lengthened speech sounds. There is also reduced accuracy in pronouncing sounds, with distortions, additions, repetitions, and substitutions. These changes are attributed to disordered planning or programming of the sensorimotor commands for speech movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are changes in speech timing (e.g., slow speech rate, slow transitions between speech sounds within words, pauses between syllables, and lengthened speech sounds) and reduced accuracy in pronouncing speech sounds (e.g., distortions, additions, repetitions, and substitutions of sounds), attributed to disordered planning or programming of sensorimotor commands for speech movements (Botha & Josephs, )."
+        }
+      ]
+    },
+    {
+      "text": "In well-characterized cases, the underlying brain pathology is almost exclusively frontotemporal lobar degeneration with tau protein inclusions (FTLD-tau). In a longitudinal case series of 13 individuals with PPAOS, five went on to develop the motor and other deficits seen in progressive supranuclear palsy syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histopathology in well-characterized cases is almost exclusively FTLD-tau (Botha & Josephs, ), and in a longitudinal case series, five of 13 individuals with PPAOS developed the motoric and other deficits seen in progressive supranuclear palsy syndrome (Josephs et al., )."
+        }
+      ]
+    },
+    {
+      "text": "Orphanet lists the condition as occurring in fewer than 1 in 1,000,000 people worldwide, in cases or families. One estimate suggests a prevalence close to 2 per 100,000, but there have been no systematic epidemiological studies of PPAOS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "There have been no systematic epidemiological studies of PPAOS, but one estimate suggested that the prevalence of PPAOS may be close to 2 per 100,000 (Botha & Utianski, )."
+        }
+      ]
+    },
+    {
+      "text": "No medicines have been shown to clearly help or stop the main speech problems in PPAOS. A review of the research found that no studies had used the label PPAOS in treatment work, so treatment for PPAOS itself still needs proper study. Speech and language therapy is backed by evidence for primary progressive aphasia, but the evidence for PPAOS is not yet in place.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no pharmacologic agents proven to significantly benefit or halt the progression of the core speech/language symptoms in PPA/PPAOS (Tsai & Boxer, )."
+        },
+        {
+          "src": "S2",
+          "quote": "A total of 103 studies reported treatment outcomes for 626 individuals with PPA; no studies used the diagnostic label PPAOS."
+        },
+        {
+          "src": "S2",
+          "quote": "The available evidence supports speech-language intervention for persons with PPA; however, treatment for PPAOS awaits systematic investigation."
+        }
+      ]
+    },
+    {
+      "text": "The inheritance pattern of PPAOS is unknown. The condition typically begins in adulthood. Accurate classification is important because isolated apraxia of speech has a different prognosis from primary progressive aphasia, and the two should be recognized as distinct.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S3",
+          "quote": "Isolated apraxia of speech can be the manifestation of a degenerative disease and, based on the different prognosis, should be recognized as distinct from PPA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Underlying brain pathology in well-characterized cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histopathology in well-characterized cases is almost exclusively FTLD-tau (Botha & Josephs, )"
+        }
+      ],
+      "value": "Almost exclusively FTLD-tau"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The planning or programming of the sensorimotor commands for speech movements becomes disordered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "attributed to disordered planning or programming of sensorimotor commands for speech movements (Botha & Josephs, )"
+        }
+      ]
+    },
+    {
+      "text": "This can change the timing of speech. For example, speech may be slow, the moves between speech sounds inside words may be slow, there may be pauses between syllables, and speech sounds may be stretched out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are changes in speech timing (e.g., slow speech rate, slow transitions between speech sounds within words, pauses between syllables, and lengthened speech sounds)"
+        }
+      ]
+    },
+    {
+      "text": "There is also reduced accuracy in pronouncing speech sounds, with distortions, additions, repetitions, and substitutions of sounds.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "and reduced accuracy in pronouncing speech sounds (e.g., distortions, additions, repetitions, and substitutions of sounds)"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition progresses. In some individuals, motor and other deficits seen in progressive supranuclear palsy syndrome may develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in a longitudinal case series, five of 13 individuals with PPAOS developed the motoric and other deficits seen in progressive supranuclear palsy syndrome (Josephs et al., )."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition begins in adulthood. Orphanet lists the age of onset as adult, without specifying a particular age range.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "In a long-term study of 13 people with PPAOS, five went on to develop the movement and other problems seen in progressive supranuclear palsy syndrome as the condition got worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in a longitudinal case series, five of 13 individuals with PPAOS developed the motoric and other deficits seen in progressive supranuclear palsy syndrome (Josephs et al., )."
+        }
+      ],
+      "age": "Progression",
+      "title": "Possible development of motor deficits"
+    }
+  ],
+  "body": [
+    {
+      "text": "The core feature is a progressive difficulty in planning and coordinating the movements for speech. This results in slow speech, pauses, lengthened sounds, and errors in pronouncing sounds such as distortions, additions, repetitions, and substitutions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are changes in speech timing (e.g., slow speech rate, slow transitions between speech sounds within words, pauses between syllables, and lengthened speech sounds) and reduced accuracy in pronouncing speech sounds (e.g., distortions, additions, repetitions, and substitutions of sounds), attributed to disordered planning or programming of sensorimotor commands for speech movements (Botha & Josephs, )."
+        }
+      ],
+      "part": "Speech",
+      "name": "Speech"
+    },
+    {
+      "text": "The underlying pathology in well-characterized cases is almost exclusively frontotemporal lobar degeneration with tau protein inclusions. Deficits within the frontal-lobe speech networks are linked to the motor speech profile of progressive apraxia of speech.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histopathology in well-characterized cases is almost exclusively FTLD-tau (Botha & Josephs, )"
+        },
+        {
+          "src": "S4",
+          "quote": "Deficits within the frontal-lobe speech networks are linked to motor speech profiles of the nonfluent variant of PPA and progressive apraxia of speech."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "In a small long-term study, five of 13 people with PPAOS developed the movement and other problems seen in progressive supranuclear palsy syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in a longitudinal case series, five of 13 individuals with PPAOS developed the motoric and other deficits seen in progressive supranuclear palsy syndrome (Josephs et al., )."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis of PPAOS is used when progressive apraxia of speech happens without a big drop in language. It is important to tell it apart from nonfluent/agrammatic variant primary progressive aphasia, because the two have different outlooks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of PPAOS has been applied (Duffy et al., ; Josephs et al., ) in cases where progressive apraxia of speech (AOS) occurs in the absence of significant language decline."
+        },
+        {
+          "src": "S3",
+          "quote": "Isolated apraxia of speech can be the manifestation of a degenerative disease and, based on the different prognosis, should be recognized as distinct from PPA."
+        }
+      ]
+    },
+    {
+      "text": "Speech measures can help with diagnosis and classification. A review found several speech measures that may help with diagnosis and classification, and brought together the links between brain and behaviour for speech in frontotemporal dementia, primary progressive aphasia, and progressive apraxia of speech.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our review identified several measures of speech which may assist with diagnosis and classification, and consolidated the brain-behavior associations relating to speech in FTD, PPA, and progressive apraxia of speech."
+        }
+      ]
+    },
+    {
+      "text": "Deficits within the frontal-lobe speech networks are linked to the motor speech profiles of progressive apraxia of speech.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deficits within the frontal-lobe speech networks are linked to motor speech profiles of the nonfluent variant of PPA and progressive apraxia of speech."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Nonfluent/agrammatic variant primary progressive aphasia (nfvPPA) is marked by language that lacks grammar or by speech that is hard to produce and stops and starts. A review suggests putting agrammatism at the centre of the criteria for nfvPPA and being careful not to include people with only or mainly apraxia of speech.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The nonfluent/agrammatic variant (nfvPPA) is characterized by agrammatic language production (i.e., utterances that lack appropriate grammatical structure) or effortful, halting speech (motor speech impairment consistent with apraxia of speech with or without dysarthria; Gorno-Tempini et al., ; Rohrer et al., , )."
+        },
+        {
+          "src": "S3",
+          "quote": "For nonfluent/agrammatic variant PPA, the authors suggest emphasizing agrammatism as the core inclusion criterion and taking care not to include patients with isolated or predominant apraxia of speech."
+        }
+      ],
+      "name": "Nonfluent/agrammatic variant primary progressive aphasia"
+    },
+    {
+      "text": "In a small long-term study, five of 13 people with PPAOS developed the movement and other problems seen in progressive supranuclear palsy syndrome. This means PPAOS can overlap with or move towards this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in a longitudinal case series, five of 13 individuals with PPAOS developed the motoric and other deficits seen in progressive supranuclear palsy syndrome (Josephs et al., )."
+        }
+      ],
+      "name": "Progressive supranuclear palsy syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A review found that speech and language therapy helps people with primary progressive aphasia. But none of the studies in that review used the label PPAOS. So we still need proper research to find out what treatment works for PPAOS. The review looked at 103 studies. These studies reported on 626 people with primary progressive aphasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The available evidence supports speech-language intervention for persons with PPA; however, treatment for PPAOS awaits systematic investigation."
+        },
+        {
+          "src": "S2",
+          "quote": "A total of 103 studies reported treatment outcomes for 626 individuals with PPA; no studies used the diagnostic label PPAOS."
+        }
+      ],
+      "name": "Behavioral speech-language intervention",
+      "use": "Speech and language symptoms",
+      "watch": "No studies have specifically used the PPAOS diagnostic label, so evidence for PPAOS is not yet established.",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines: No medicines have been shown to clearly help or stop the main speech or language problems in PPA or PPAOS. Small effects of medicines for Alzheimer's disease may improve function in some people with logopenic primary progressive aphasia or other syndromes linked to Alzheimer's disease. Some medicines that raise serotonin levels can improve behaviour in primary progressive aphasia syndromes linked to frontotemporal lobar degeneration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no pharmacologic agents proven to significantly benefit or halt the progression of the core speech/language symptoms in PPA/PPAOS (Tsai & Boxer, )."
+        },
+        {
+          "src": "S2",
+          "quote": "Modest effects of pharmacological treatment for Alzheimer's disease may improve function in some persons with logopenic PPA or other PPA/PPAOS syndromes associated with Alzheimer pathology (Kobayashi et al., ; Trinh et al., ), and some selective serotonin reuptake inhibitors (SSRIs) can improve behavior in PPA syndromes associated with frontotemporal lobar degeneration (Ljubenkov & Boxer, )."
+        }
+      ],
+      "name": "Pharmacological treatment",
+      "use": "Core speech/language symptoms",
+      "watch": "No medicines are proven to significantly benefit or halt the progression of core speech/language symptoms in PPAOS.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of primary progressive apraxia of speech is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Communication: The condition makes it hard to communicate, do everyday tasks, and take part in life roles such as parenting, working, and keeping up social relationships. Care partners find communication gets harder as the disease progresses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The impacts include direct consequences of linguistic, motoric, and cognitive changes, including difficulty with communicating, completing activities of daily living (Moeller et al., ; O'Connor et al., ; Wicklund et al., ), and participating in life roles such as parenting, working, and maintaining social relationships (Morhardt et al., , ; Weintraub et al., )."
+        },
+        {
+          "src": "S2",
+          "quote": "PPA care partners find communication increasingly difficult with disease progression (Davies & Howe, ; Riedl et al., )"
+        }
+      ],
+      "title": "Communication and daily life"
+    },
+    {
+      "text": "People with primary progressive aphasia and their close family or friends may feel embarrassed, self-conscious, or frustrated by trouble communicating. They may also feel worried, anxious, or sad about the expected worsening of the condition. Depression is common in people with primary progressive aphasia and their significant others.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are also psychoemotional impacts for individuals with PPA and their close others (Cuijpers, ; Davies & Howe, ; Duffy et al., ; Kindell et al., ; Medina & Weintraub, ; Ruggero et al., ) such as feelings of embarrassment, self-consciousness, and frustration over communication difficulties, or worry, anxiety, and grief associated with the prognosis of progressive decline."
+        },
+        {
+          "src": "S2",
+          "quote": "It is unsurprising, therefore, that depression is common in people with PPA and their significant others (Cuijpers, ; Medina & Weintraub, ; Ruggero et al., )."
+        }
+      ],
+      "title": "Emotional well-being"
+    },
+    {
+      "text": "Work and money: The condition may have legal and financial effects. These may be bigger for people whose symptoms start before age 65, because they are still in their main earning years and may have big financial, work, and parenting duties.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are also legal and financial consequences (Kindell et al., ), which may be magnified for individuals with symptom onset prior to 65 years (Karageorgiou & Miller, ), as they are still in their prime earning years (Galvin et al., ) and may have significant financial, occupational, and parenting responsibilities."
+        }
+      ],
+      "title": "Work and finances"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How do you distinguish primary progressive apraxia of speech from nonfluent/agrammatic variant primary progressive aphasia?",
+        "What speech measures or imaging findings support the diagnosis in my case?",
+        "What is the expected course of the condition, and what changes should we watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What speech-language therapy options are available, and what has been shown to help?",
+        "Are there any medicines that might help with the speech symptoms or with mood and behavior?",
+        "How often should therapy sessions take place, and what kind of practice between sessions is recommended?"
+      ]
+    },
+    {
+      "when": "Planning and support",
+      "qs": [
+        "What support services are available for communication difficulties at home and at work?",
+        "How can we prepare for changes in communication as the condition progresses?",
+        "What resources are available for emotional support for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The inheritance pattern of primary progressive apraxia of speech is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There have been no systematic studies of how common PPAOS is, so the exact number of people affected is hard to estimate reliably.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There have been no systematic epidemiological studies of PPAOS, but one estimate suggested that the prevalence of PPAOS may be close to 2 per 100,000 (Botha & Utianski, )."
+        }
+      ]
+    },
+    {
+      "text": "We still need proper research to find out what treatment works for PPAOS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The available evidence supports speech-language intervention for persons with PPA; however, treatment for PPAOS awaits systematic investigation."
+        }
+      ]
+    }
+  ]
+}

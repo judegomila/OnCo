@@ -1,0 +1,606 @@
+{
+  "orpha": "714109",
+  "slug": "ocular-siderosis",
+  "name": "Ocular siderosis",
+  "synonyms": [
+    "Siderosis bulbi"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:714109",
+      "url": "https://www.orpha.net/en/disease/detail/714109",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Weiss 1997: Ocular siderosis. Diagnosis and management",
+      "url": "https://doi.org/10.1097/00006982-199703000-00004",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kannan 2016: Management of Ocular Siderosis: Visual Outcome and Electroretinographic Changes",
+      "url": "https://doi.org/10.1155/2016/7272465",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Casini 2021: Ocular siderosis: a misdiagnosed cause of visual loss due to ferrous intraocular foreign bodies-epidemiology, pathogenesis, clinical signs, imaging and available treatment options",
+      "url": "https://doi.org/10.1007/s10633-020-09792-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ocular siderosis is an uncommon, sight-threatening condition caused by a retained iron-containing foreign body inside the eye. It is not inherited and follows an eye injury.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Ocular siderosis (OS) is an uncommon cause of visual loss that was first described in 1890 by Bunge with the term “siderosis bulbi”. It is due to a retained ferrous intraocular foreign body (IOFB) that causes iron deposition in ocular tissues."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S6",
+        "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ocular siderosis is an uncommon complication of a retained iron-containing intraocular foreign body (IOFB). It is not inherited and typically follows a penetrating eye injury. The condition can develop from 18 days to many years after the injury, with a mean age of presentation around 22 to 25 years and a strong male predominance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ocular siderosis (OS) is an uncommon cause of visual loss that was first described in 1890 by Bunge with the term “siderosis bulbi”. It is due to a retained ferrous intraocular foreign body (IOFB) that causes iron deposition in ocular tissues."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+        },
+        {
+          "src": "S6",
+          "quote": "Recently, studies reported an average patient age of 22–25 years (range 18–67) with a vast majority being males."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology involves iron deposition in ocular tissues, leading to hydroxyl radical formation that damages photoreceptors and retinal pigment epithelium. Iron also damages retinal vessels, causing degeneration of inner retinal layers. The condition progresses through three phases: a latent period, iron spread within tissues, and tissue degeneration. Severity depends on the size, shape, composition, and location of the foreign body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The pathophysiology is not fully understood; nevertheless, iron deposition causes hydroxyl radical formation, which damages photoreceptors and retinal pigment epithelium. Moreover, iron damages retinal vessels with consequent inner retinal layers degeneration."
+        },
+        {
+          "src": "S6",
+          "quote": "In summary, three phases characterize OS development. First, a latent period following injury without clinical signs manifests, which is variable from a few weeks to some years. Then, iron spreads within intraocular tissues with a high affinity for epithelial cells. Finally, tissue degeneration occurs, particularly in the retina and RPE."
+        },
+        {
+          "src": "S6",
+          "quote": "OS development and severity depend on several factors, such as IOFB dimension, shape and composition; IOFB localization; and associated trauma tissue reaction."
+        }
+      ]
+    },
+    {
+      "text": "Orbital CT is the gold standard for detecting metallic IOFBs, but ultrasonography is also valuable. Electroretinography (ERG) is fundamental for assessing retinal damage and can detect functional abnormalities before clinical signs appear. The most common clinical signs include iris heterochromia, pupillary mydriasis, cataract, and pigmentary retinal degeneration.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Orbital CT without contrast is the gold standard to identify metallic IOFBs, as it provides information about its localization (intraocular, extraocular or retroocular) and its size, with a sensitivity of 45–65% for IOFBs < 0.06 mm 3 and of 100% for IOFBs > 0.06 mm 3."
+        },
+        {
+          "src": "S6",
+          "quote": "B-scan is a dynamic examination providing real-time, two-dimensional images of the ocular and adjacent tissues with a high resolution (0.1–0.01 mm). It can detect both metallic and non-metallic IOFBs."
+        },
+        {
+          "src": "S6",
+          "quote": "ffERG can be considered the gold standard for assessing retinal damage by iron IOFB, as it can detect functional abnormalities of the retina before any pathological changes are visible by fundus examination or fluorescein angiography."
+        },
+        {
+          "src": "S6",
+          "quote": "The most frequent signs are iris heterochromia, pupillary mydriasis, cataract development and retinal arteriolar narrowing with pigmentary retinal degeneration."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the location of the IOFB and the development of siderosis. If siderosis has developed, the IOFB must be removed. Anterior segment IOFBs can be removed using an intraocular magnet or forceps through limbal paracentesis. Posterior segment IOFBs require pars plana vitrectomy with an intraocular magnet or forceps. Removal can lead to improvement in ERG amplitudes, particularly in the early stages of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If OS is already developed, the IOFB must be removed."
+        },
+        {
+          "src": "S6",
+          "quote": "Anterior segment IOFBs can be dislodged using an intraocular magnet (IOM) or forceps through limbal paracentesis. In contrast, posterior segment IOFBs require a pars plana vitrectomy and IOM or forceps to be removed through an enlarged sclerotomy or the limbus."
+        },
+        {
+          "src": "S6",
+          "quote": "After IOFB removal, ERG amplitudes may increase, confirming that iron toxicity is reversible in the early period of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Prevention is very important. The most common reason iron builds up in the eye is that the metal fragment is not found soon enough after an injury, or it is missed. Protective glasses should be recommended. Every case of a penetrating eye injury should be checked for a leftover metal fragment, especially if the injury involved a fast-moving metal object. A full eye examination and imaging must be done to stop iron building up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common cause of OS development is delayed presentation by the patient or missed diagnosis of IOFB after trauma."
+        },
+        {
+          "src": "S6",
+          "quote": "IOFB injuries are less common in people wearing eye protection; therefore, the usage of protective glasses should be recommended."
+        },
+        {
+          "src": "S6",
+          "quote": "Therefore, IOFB presence must be excluded in cases of penetrating ocular injury, especially with a history of high-velocity metallic injury. A complete ophthalmic evaluation and imaging must be carried out to prevent OS development"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Ocular siderosis is an uncommon, sight-threatening condition caused by a retained iron-containing foreign body inside the eye. It is not inherited and usually follows an eye injury.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ocular siderosis (OS) is an uncommon cause of visual loss that was first described in 1890 by Bunge with the term “siderosis bulbi”. It is due to a retained ferrous intraocular foreign body (IOFB) that causes iron deposition in ocular tissues."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+        }
+      ],
+      "value": "Uncommon"
+    },
+    {
+      "text": "The condition can develop from 18 days to many years after the injury, with a mean age of presentation around 22 to 25 years and a strong male predominance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+        },
+        {
+          "src": "S6",
+          "quote": "Recently, studies reported an average patient age of 22–25 years (range 18–67) with a vast majority being males."
+        }
+      ],
+      "value": "18 days to years"
+    },
+    {
+      "text": "The most common clinical signs include iris heterochromia, pupillary mydriasis, cataract, and pigmentary retinal degeneration. Electroretinogram signs, particularly b-wave amplitude reduction, arise earlier than clinical signs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most frequent signs are iris heterochromia, pupillary mydriasis, cataract development and retinal arteriolar narrowing with pigmentary retinal degeneration."
+        },
+        {
+          "src": "S6",
+          "quote": "Electroretinogram signs, in particular, b-wave amplitude reduction, arise earlier than clinical signs."
+        }
+      ],
+      "value": "Iris heterochromia, cataract, retinal degeneration"
+    },
+    {
+      "text": "Treatment involves removing the metal fragment. This can lead to better electrical eye test readings, especially in the early stages of the disease. Fragments in the front part of the eye can be removed using a magnet inside the eye or forceps. Fragments in the back part of the eye need a type of eye surgery called pars plana vitrectomy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If OS is already developed, the IOFB must be removed."
+        },
+        {
+          "src": "S6",
+          "quote": "Anterior segment IOFBs can be dislodged using an intraocular magnet (IOM) or forceps through limbal paracentesis. In contrast, posterior segment IOFBs require a pars plana vitrectomy and IOM or forceps to be removed through an enlarged sclerotomy or the limbus."
+        },
+        {
+          "src": "S6",
+          "quote": "After IOFB removal, ERG amplitudes may increase, confirming that iron toxicity is reversible in the early period of the disease."
+        }
+      ],
+      "value": "IOFB removal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A penetrating eye injury lets a foreign object enter the eye. In the cases studied, hammering caused the injury in 41.67%, chiselling in 16.67%, and lathe turning in 16.67%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+        },
+        {
+          "src": "S6",
+          "quote": "Trauma occurred as a result of hammering in 41.67%, chiselling in 16.67%, lathe turning in 16.67%, electric welding in 4.17%, nail gun in 4.17% and unknown causes in 16.67% of cases."
+        }
+      ]
+    },
+    {
+      "text": "The foreign body is retained inside the eye, often in the posterior segment, and may be missed during initial evaluation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "IOFBs are localized in the posterior segment in 58–88% of trauma, in particular, 75% intravitreal, 19% intraretinal and 6% subretinal, typically in the inferior quadrants."
+        },
+        {
+          "src": "S6",
+          "quote": "The most common cause of OS development is delayed presentation by the patient or missed diagnosis of IOFB after trauma."
+        }
+      ]
+    },
+    {
+      "text": "Iron from the foreign body deposits in ocular tissues, causing hydroxyl radical formation that damages photoreceptors and retinal pigment epithelium.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The pathophysiology is not fully understood; nevertheless, iron deposition causes hydroxyl radical formation, which damages photoreceptors and retinal pigment epithelium."
+        }
+      ]
+    },
+    {
+      "text": "Iron also damages retinal vessels, causing degeneration of inner retinal layers. The condition progresses through a latent period, iron spread, and tissue degeneration.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Moreover, iron damages retinal vessels with consequent inner retinal layers degeneration."
+        },
+        {
+          "src": "S6",
+          "quote": "In summary, three phases characterize OS development. First, a latent period following injury without clinical signs manifests, which is variable from a few weeks to some years. Then, iron spreads within intraocular tissues with a high affinity for epithelial cells. Finally, tissue degeneration occurs, particularly in the retina and RPE."
+        }
+      ]
+    },
+    {
+      "text": "Clinical signs develop, including iris heterochromia, pupillary mydriasis, cataract, and pigmentary retinal degeneration. Electroretinogram changes, particularly b-wave amplitude reduction, arise earlier than clinical signs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most frequent signs are iris heterochromia, pupillary mydriasis, cataract development and retinal arteriolar narrowing with pigmentary retinal degeneration."
+        },
+        {
+          "src": "S6",
+          "quote": "Electroretinogram signs, in particular, b-wave amplitude reduction, arise earlier than clinical signs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Ocular siderosis typically presents in young adults, with a mean age of 22 to 25 years and a range of 18 to 67 years. The vast majority of cases are in males.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recently, studies reported an average patient age of 22–25 years (range 18–67) with a vast majority being males."
+        }
+      ],
+      "age": "22 to 25 years (mean)",
+      "title": "Young adults"
+    },
+    {
+      "text": "The condition can develop from 18 days to many years after the injury, with a mean time of 2.9 years in one series. The longest duration between injury and diagnosis was 12 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "OS may develop from 18 days to years after a penetrating ocular trauma. In particular, Kannan et al. described an OS that developed 12 years after injury."
+        },
+        {
+          "src": "S4",
+          "quote": "Trauma occurred from 3 months to 12 years (mean: 2.9 years) before the diagnosis of OS was made at our clinic."
+        }
+      ],
+      "age": "18 days to 12 years after injury",
+      "title": "After injury"
+    }
+  ],
+  "body": [
+    {
+      "text": "The iris can show heterochromia (different colour in the two eyes) due to iron deposition in the iris stroma and epithelium. The pupil can be dilated and nonreactive, a condition called iron mydriasis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Heterochromia is the earliest OS sign, especially in light-coloured irises. It is due to iron deposition in the iris stroma and epithelium, and sometimes it is responsible for the patient seeking medical advice."
+        },
+        {
+          "src": "S6",
+          "quote": "The pupil can be dilated and nonreactive or with light/near reaction dissociation. This phenomenon is named “iron mydriasis”, and it is a parasympathetic neuropathy due to iron precipitation in the sphincter and iris dilator muscles."
+        }
+      ],
+      "part": "Iris and pupil",
+      "name": "Iris and pupil"
+    },
+    {
+      "text": "The lens can develop a cataract, with brownish or rusty spots on the anterior lens capsule due to iron deposition. The lens itself may appear yellowish.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Moreover, brownish or rusty spots can develop on the anterior lens capsule due to iron deposition in epithelial cells, and sometimes, the lens itself could appear yellowish with cataract development."
+        }
+      ],
+      "part": "Lens",
+      "name": "Lens"
+    },
+    {
+      "text": "The light-sensitive layer at the back of the eye shows pigment changes similar to a condition called retinitis pigmentosa. The small blood vessels in this layer become narrower and have a sheath around them. The optic nerve can also be affected, causing swelling or redness of the optic disc, and fluid can build up in the centre of the light-sensitive layer.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Regarding the posterior segment, OS causes retinal arteriolar narrowing and sheathing with pigmentary retinal degeneration similar to retinitis pigmentosa."
+        },
+        {
+          "src": "S6",
+          "quote": "Optic neuropathy with optic disc swelling or hyperaemia and cystoid macular oedema can also be observed."
+        }
+      ],
+      "part": "Retina and optic nerve",
+      "name": "Retina and optic nerve"
+    },
+    {
+      "text": "The cornea can show iron deposits in any layer, with a preference for deeper layers. Secondary open-angle glaucoma can develop due to iron deposits in the trabecular meshwork or production of albuminous aqueous by the ciliary body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Usually, iron stains corneal epithelial cells during injury; however, iron granules may be deposited in any layer of the cornea, with a preference for deeper layers."
+        },
+        {
+          "src": "S6",
+          "quote": "Glaucoma is due either to iron deposits in the trabecular meshwork or to the production of albuminous aqueous by the ciliary body, which increases the intraocular pressure."
+        }
+      ],
+      "part": "Cornea and drainage angle",
+      "name": "Cornea and drainage angle"
+    }
+  ],
+  "checks": [
+    {
+      "text": "If the patient prefers to avoid surgery, regular check-ups are essential. These include measuring eyesight, examining the eye with an instrument, an orbital CT scan or B-scan ultrasound, and a full-field electrical eye test. The full-field electrical eye test is crucial because electrical signs of damage appear earlier than signs seen during an eye examination.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If the patient prefers to avoid surgery, regular follow-up is mandatory, with VA assessment, ophthalmoscopic evaluation, orbital CT or B-scan and ffERG."
+        },
+        {
+          "src": "S6",
+          "quote": "ffERG is crucial because electrophysiological signs arise earlier than clinical signs."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Visual acuity, ophthalmoscopy, CT or B-scan, full-field ERG",
+      "who": "Patients with a retained IOFB who prefer to avoid surgery",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "An orbital CT scan is the best test for finding metal fragments. Ultrasound is also useful for detecting them. The electrical eye test is fundamental for assessing damage to the light-sensitive layer and can detect functional problems before signs are visible.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Orbital CT without contrast is the gold standard to identify metallic IOFBs, as it provides information about its localization (intraocular, extraocular or retroocular) and its size, with a sensitivity of 45–65% for IOFBs < 0.06 mm 3 and of 100% for IOFBs > 0.06 mm 3."
+        },
+        {
+          "src": "S6",
+          "quote": "B-scan is a dynamic examination providing real-time, two-dimensional images of the ocular and adjacent tissues with a high resolution (0.1–0.01 mm). It can detect both metallic and non-metallic IOFBs."
+        },
+        {
+          "src": "S6",
+          "quote": "ffERG can be considered the gold standard for assessing retinal damage by iron IOFB, as it can detect functional abnormalities of the retina before any pathological changes are visible by fundus examination or fluorescein angiography."
+        }
+      ]
+    },
+    {
+      "text": "The most common clinical signs include iris heterochromia, pupillary mydriasis, cataract, and pigmentary retinal degeneration. Heterochromia is the earliest sign, especially in light-coloured irises. The pupil can be dilated and nonreactive, a condition called iron mydriasis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most frequent signs are iris heterochromia, pupillary mydriasis, cataract development and retinal arteriolar narrowing with pigmentary retinal degeneration."
+        },
+        {
+          "src": "S6",
+          "quote": "Heterochromia is the earliest OS sign, especially in light-coloured irises. It is due to iron deposition in the iris stroma and epithelium, and sometimes it is responsible for the patient seeking medical advice."
+        },
+        {
+          "src": "S6",
+          "quote": "The pupil can be dilated and nonreactive or with light/near reaction dissociation. This phenomenon is named “iron mydriasis”, and it is a parasympathetic neuropathy due to iron precipitation in the sphincter and iris dilator muscles."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if the metal fragment is not found after an injury. The most common reason iron builds up in the eye is that the fragment is not found soon enough, or it is missed. A full eye examination and imaging must be done to stop iron building up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common cause of OS development is delayed presentation by the patient or missed diagnosis of IOFB after trauma."
+        },
+        {
+          "src": "S6",
+          "quote": "Therefore, IOFB presence must be excluded in cases of penetrating ocular injury, especially with a history of high-velocity metallic injury. A complete ophthalmic evaluation and imaging must be carried out to prevent OS development"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Iron build-up in the eye can be mistaken for a condition called tonic or Adie's pupil. This condition is caused by a change in the nerves that control the pupil and the muscle behind it, usually after a viral illness. Iron build-up should be considered when a tonic or Adie's pupil is found.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Thus, OS should be considered in the differential diagnosis of tonic or Adie’s pupil, which is caused by alteration of sphincter pupillae and ciliary muscle postganglionic parasympathetic innervation, usually after a viral illness."
+        },
+        {
+          "src": "S3",
+          "quote": "Conclusions Ocular siderosis should be considered in the differential diagnosis of a tonic or Adies pupil."
+        }
+      ],
+      "name": "Tonic or Adie's pupil"
+    },
+    {
+      "text": "The pigment changes in the light-sensitive layer caused by iron build-up can look like retinitis pigmentosa. Retinal capillary nonperfusion, retinal vessel narrowing, and pigment layer changes can be observed, mimicking retinitis pigmentosa.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Regarding the posterior segment, OS causes retinal arteriolar narrowing and sheathing with pigmentary retinal degeneration similar to retinitis pigmentosa."
+        },
+        {
+          "src": "S6",
+          "quote": "In particular, retinal capillary nonperfusion, retinal vessel narrowing and RPE changes can be observed, mimicking retinitis pigmentosa."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    },
+    {
+      "text": "Siderosis can manifest as uveitis, with involvement of the anterior or posterior segment, or as panuveitis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Unusually, OS can manifest as uveitis, with the involvement of the anterior or posterior segment, or as panuveitis."
+        }
+      ],
+      "name": "Uveitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Removing the metal fragment is the main treatment. If iron build-up has already happened, the fragment must be removed. Fragments in the front part of the eye can be removed using a magnet inside the eye or forceps through a small cut at the edge of the clear front part of the eye. Fragments in the back part of the eye need a type of eye surgery called pars plana vitrectomy, using a magnet or forceps.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If OS is already developed, the IOFB must be removed."
+        },
+        {
+          "src": "S6",
+          "quote": "Anterior segment IOFBs can be dislodged using an intraocular magnet (IOM) or forceps through limbal paracentesis. In contrast, posterior segment IOFBs require a pars plana vitrectomy and IOM or forceps to be removed through an enlarged sclerotomy or the limbus."
+        }
+      ],
+      "name": "IOFB removal",
+      "use": "To remove the retained iron-containing foreign body",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a cataract is affecting vision, it can be removed at the same time as the metal fragment is removed. This can lead to significant improvements in vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of a visually significant cataract warrants a combined PPV and cataract extraction."
+        },
+        {
+          "src": "S4",
+          "quote": "Removal of a cataract at the time of IOFB removal may also lead to significant improvements in vision as was recorded in this series."
+        }
+      ],
+      "name": "Cataract extraction",
+      "use": "To remove a visually significant cataract at the same time as IOFB removal",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deferoxamine is a medicine that binds to iron. It has been used to prevent iron build-up in the eye in patients with thalassaemia who have had many blood transfusions. However, deferoxamine can cause harm, both to the whole body and to the eye, and its use is not recommended for iron build-up in the eye.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Deferoxamine is a chelator agent with high iron affinity, and it is used in siderosis prevention due to iron overload in patients with thalassaemia subjected to multiple transfusions."
+        },
+        {
+          "src": "S6",
+          "quote": "It is crucial to remark that deferoxamine-related toxicity exists, both systemic (bone dysplasia and high-frequency sensorineural hearing impairment) and topic (RPE alteration, reduction in ERG amplitudes, nyctalopia and colour vision alteration, principally in the tritan axis). Therefore, deferoxamine use is not recommended in OS management."
+        }
+      ],
+      "name": "Deferoxamine",
+      "use": "Historically used for siderosis prevention, but not recommended for ocular siderosis",
+      "watch": "Deferoxamine-related toxicity exists, both systemic (bone dysplasia and high-frequency sensorineural hearing impairment) and topical (RPE alteration, reduction in ERG amplitudes, nyctalopia and colour vision alteration).",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Ocular siderosis is not inherited. It is caused by a retained iron-containing foreign body inside the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "Ocular siderosis (OS) is an uncommon cause of visual loss that was first described in 1890 by Bunge with the term “siderosis bulbi”. It is due to a retained ferrous intraocular foreign body (IOFB) that causes iron deposition in ocular tissues."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Protective glasses should be recommended to prevent eye injuries that could lead to iron build-up. Metal fragment injuries are less common in people wearing eye protection.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "IOFB injuries are less common in people wearing eye protection; therefore, the usage of protective glasses should be recommended."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "Young patients may develop squint or lazy eye as a result; therefore, follow-up is essential. Gradual loss of vision and a shrinking of the area of vision are late symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In particular, young patients may develop consequential strabismus or amblyopia; therefore, follow-up is mandatory."
+        },
+        {
+          "src": "S6",
+          "quote": "Gradual vision impairment and progressive visual field loss are late symptoms."
+        }
+      ],
+      "title": "Vision and follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact location and size of the foreign body in my eye?",
+        "What tests are needed to assess the damage to my retina?",
+        "What are the risks and benefits of removing the foreign body now?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What surgical technique will be used to remove the foreign body?",
+        "What are the possible complications of the surgery?",
+        "What can I expect for my vision after the surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "What signs should I watch for that might indicate a problem?",
+        "When can I return to normal activities and work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathophysiology of ocular siderosis is not fully understood. The exact cause of progressive visual field narrowing in siderosis is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The pathophysiology is not fully understood; nevertheless, iron deposition causes hydroxyl radical formation, which damages photoreceptors and retinal pigment epithelium."
+        },
+        {
+          "src": "S6",
+          "quote": "In OS, progressive visual field narrowing has been reported; however, the exact cause is not known."
+        }
+      ]
+    }
+  ]
+}

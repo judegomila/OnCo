@@ -1,0 +1,497 @@
+{
+  "orpha": "71519",
+  "slug": "psychogenic-movement-disorders",
+  "name": "Psychogenic movement disorders",
+  "synonyms": [
+    "Psychogenic dystonia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:71519",
+      "url": "https://www.orpha.net/en/disease/detail/71519",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thomas 2004: Psychogenic movement disorders: diagnosis and management",
+      "url": "https://doi.org/10.2165/00023210-200418070-00003",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baizabal-Carvallo 2019: Pathogenesis and pathophysiology of functional (psychogenic) movement disorders",
+      "url": "https://doi.org/10.1016/j.nbd.2019.02.013",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hallett 2016: Functional (psychogenic) movement disorders - Clinical presentations",
+      "url": "https://doi.org/10.1016/j.parkreldis.2015.08.036",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Harris 2019: Psychogenic movement disorders in children and adolescents: an update",
+      "url": "https://doi.org/10.1007/s00431-019-03317-8",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kamble 2016: Electrophysiological evaluation of psychogenic movement disorders",
+      "url": "https://doi.org/10.1016/j.parkreldis.2015.09.016",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hallett 2018: The most promising advances in our understanding and treatment of functional (psychogenic) movement disorders",
+      "url": "https://doi.org/10.1016/j.parkreldis.2017.07.002",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Anderson 2007: Impact of psychogenic movement disorders versus Parkinson's on disability, quality of life, and psychopathology",
+      "url": "https://doi.org/10.1002/mds.21687",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Hinson 2006: Single-blind clinical trial of psychotherapy for treatment of psychogenic movement disorders",
+      "url": "https://doi.org/10.1016/j.parkreldis.2005.10.006",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Kompoliti 2014: Immediate vs. delayed treatment of psychogenic movement disorders with short term psychodynamic psychotherapy: randomized clinical trial",
+      "url": "https://doi.org/10.1016/j.parkreldis.2013.09.018",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Psychogenic movement disorders are a group of conditions where movement is too much or too little, often with problems walking. These symptoms are not caused by a disease of the nerves or muscles, but are often linked to psychological or psychiatric causes.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Psychogenic movement disorders (PMDs) are best defined as hyper- or hypo-kinetic movement disorders, often associated with gait disorders, that cannot be directly attributed to a lesion or dysfunction of the nervous system and which are derived in most cases from psychological or psychiatric causes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Doctors are now more often calling this condition functional movement disorder, not psychogenic movement disorder. Patients tend to accept the word functional more easily. It also leaves room for doctors to keep looking for a better understanding of what causes it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The name functional rather than psychogenic is getting to be more widely used for terminology of this condition. It is better accepted by patients and keeps an open mind in searching for greater understanding of the pathophysiology."
+        }
+      ]
+    },
+    {
+      "text": "A definitive role of psychiatric disorders in these conditions has not been proven. Research suggests that the brain's motor control networks are altered, with an overactive limbic system and a disruption of the self-agency network.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although a high prevalence of depression and anxiety is observed in these patients, a definitive role of psychiatric disorders in FMDs has not been proven, and many patients do not endorse such manifestations."
+        },
+        {
+          "src": "S8",
+          "quote": "Advances in the pathophysiology show an overactive limbic system with connections to the motor system. Moreover, there is a disruption of the self-agency network, possibly due to a failure of feedforward signaling."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because there is no single test that can confirm the condition. Doctors rely on a detailed history and physical examination to look for specific signs that suggest the movements are functional. These signs include a sudden onset, an intermittent time course, or variability of manifestation over time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The history and physical exam can give positive features that will support the diagnosis, which should not be based solely on exclusion. Some clues in the history are sudden onset, intermittent time course, variability of manifestation over time, childhood trauma, history of other somatic symptom and secondary gain."
+        },
+        {
+          "src": "S6",
+          "quote": "There is still no \"diagnostic gold standard,\" making an accurate estimate of prevalence virtually impossible and contributing to confusion among pediatricians when trying to identify children with PMD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is most effective when it is provided by a team of specialists, including movement disorder neurologists, psychiatrists, and therapists. The most promising approach is intensive physical therapy combined with psychological support, such as cognitive-behavioural therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a better outcome can be achieved in the setting of a team approach involving movement disorders specialists, psychiatrists and therapists who specialise in cognitive-behavioural techniques."
+        },
+        {
+          "src": "S8",
+          "quote": "The strongest evidence is for intensive physical therapy coupled with at least some psychological support. Psychotherapy with cognitive behavioral therapy may well also be useful."
+        }
+      ]
+    },
+    {
+      "text": "People with these disorders can experience a significant impact on their quality of life, with levels of disability similar to those seen in progressive neurological conditions like Parkinson's disease. In one study, symptoms, depression, and anxiety improved over six months, but time was the main factor, not the specific treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Thus, severity of disability reported by the PMD group was equal to that seen in a progressive neurodegenerative condition."
+        },
+        {
+          "src": "S14",
+          "quote": "Over the six month study, PMDs, depression and anxiety were significantly improved but time was the determinant factor without an independent effect of treatment assignment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Abnormal movement is a very frequent symptom, occurring in 80% to 99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of movement: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "The condition can affect people of any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "In children, the most common types of movement problems are tremor, dystonia, and myoclonus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Common types of PMD included tremor (32.4%), dystonia (29.5%), and myoclonus (24.3%)."
+        }
+      ],
+      "value": "Tremor, dystonia, myoclonus"
+    },
+    {
+      "text": "The condition is more common in girls and women than in boys and men.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "with a higher percentage of girls in most studies (consistent with adult PMD literature)."
+        }
+      ],
+      "value": "More common in females"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A stressful event, trauma, or other trigger may occur before the symptoms start, but the exact mechanism is unclear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Stressful events, social influences and minor trauma may precede the onset of FMDs, but their pathogenic mechanisms are unclear."
+        }
+      ]
+    },
+    {
+      "text": "The brain's motor control networks become altered, with an overactive emotional system and disrupted communication between the brain's self-awareness and movement areas.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Advances in the pathophysiology show an overactive limbic system with connections to the motor system. Moreover, there is a disruption of the self-agency network, possibly due to a failure of feedforward signaling."
+        }
+      ]
+    },
+    {
+      "text": "This leads to abnormal movements that feel involuntary to the person, even though they have a voluntary quality and can be changed by attention or distraction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Functional movement disorders (FMDs), known over time as \"hysteria\", \"dissociative\", \"conversion\", \"somatoform\", \"non-organic\" and \"psychogenic\" disorders, are characterized by having a voluntary quality, being modifiable by attention and distraction but perceived by the patient as involuntary."
+        }
+      ]
+    },
+    {
+      "text": "On examination, distraction and suggestibility may be present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "On examination, distraction and suggestibility may be present."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood, adolescence, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the most common types of movement problems are tremor, dystonia, and myoclonus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Common types of PMD included tremor (32.4%), dystonia (29.5%), and myoclonus (24.3%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Common types"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition involves too much or too little movement, often with problems walking, and is not caused by a disease of the nerves or muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Psychogenic movement disorders (PMDs) are best defined as hyper- or hypo-kinetic movement disorders, often associated with gait disorders, that cannot be directly attributed to a lesion or dysfunction of the nervous system and which are derived in most cases from psychological or psychiatric causes."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Movement control"
+    },
+    {
+      "text": "Gait disturbance, or difficulty walking, is a frequent symptom, occurring in 30% to 79% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        }
+      ],
+      "part": "Legs and feet",
+      "name": "Gait"
+    },
+    {
+      "text": "Speech or vocalization can also be affected, occurring in 30% to 79% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of speech or vocalization: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Speech"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There is no single test that can confirm the diagnosis. Doctors rely on a detailed history and physical examination to look for specific signs that suggest the movements are functional.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is still no \"diagnostic gold standard,\" making an accurate estimate of prevalence virtually impossible and contributing to confusion among pediatricians when trying to identify children with PMD."
+        },
+        {
+          "src": "S5",
+          "quote": "The history and physical exam can give positive features that will support the diagnosis, which should not be based solely on exclusion."
+        }
+      ]
+    },
+    {
+      "text": "Specific signs that may be looked for include a sudden onset, an intermittent time course, or variability of manifestation over time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some clues in the history are sudden onset, intermittent time course, variability of manifestation over time, childhood trauma, history of other somatic symptom and secondary gain."
+        }
+      ]
+    },
+    {
+      "text": "Electrophysiological tests, which measure the electrical activity of the nerves and muscles, can be used to support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Electrophysiological examination is a useful tool to evaluate and support a diagnosis PMD. It includes a set of tests which are chosen appropriate to the clinical setting that provides objective criteria for the diagnosis of PMD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Psychogenic dystonia can be difficult to tell apart from organic dystonia, which is caused by a disease of the nervous system. This is because they share some similar features in how the brain and nerves work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Organic and functional dystonia may be difficult to differentiate since they share diverse neurophysiological features including decreased cortical inhibition, and similar local field potentials in the globus pallidus and thalamus; although increased cortical plasticity is observed only in patients with organic dystonia."
+        }
+      ],
+      "name": "Organic dystonia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intensive physical therapy is the most promising treatment, especially when combined with psychological support.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The strongest evidence is for intensive physical therapy coupled with at least some psychological support."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cognitive-behavioural therapy (CBT) is a type of talk therapy that may be useful for these conditions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Psychotherapy with cognitive behavioral therapy may well also be useful."
+        }
+      ],
+      "name": "Cognitive-behavioural therapy (CBT)",
+      "use": "To improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Psychodynamic psychotherapy is a type of talk therapy that has been shown to improve symptoms in some people.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ten patients with PMD received treatment with Psychodynamic Psychotherapy. Patients were assessed with psychiatric rating scales and the movement disorder was rated by a blinded rater with the Psychogenic Movement Disorder Rating Scale (PMDRS). Results Total mean PMDRS (p = 0.0195), total PMDRS function scores (p = 0.0142), Hamilton depression scores (p = 0.009), Beck anxiety scores (p = 0.002), and GAF (p = 0.0083) all improved with psychotherapeutic intervention. Conclusions Psychotherapy and appropriate use of adjunct psychiatric medication can be a successful intervention for PMD."
+        }
+      ],
+      "name": "Psychodynamic psychotherapy",
+      "use": "To improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Relaxation techniques are one of the most frequently mentioned treatments for these conditions in children and adolescents.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most frequently mentioned treatments were cognitive behavioral therapy, psychotherapy, relaxation techniques, and physiotherapy."
+        }
+      ],
+      "name": "Relaxation techniques",
+      "use": "To improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited. It is not caused by a gene that is passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Stressful events, trauma, or other triggers in the family may be associated with the onset of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Precipitating events for PMD onset included H1N1 influenza vaccinations, family/child stressors, anxiety/depression in the child or parent, panic attacks, behavior disorders, injury or accident, sexual abuse of the child or family member, death of a close relative, parental discord, domestic violence, school-related problems, medical illness/surgery, sleep disturbance, and participation in competitive sport or dance."
+        }
+      ],
+      "q": "Can it run in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with these disorders can experience levels of disability similar to those seen in progressive neurological conditions like Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Thus, severity of disability reported by the PMD group was equal to that seen in a progressive neurodegenerative condition."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "The condition can affect a person's mental health, with higher levels of anxiety, depression, and distress than in people with Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "PMD patients reported higher levels of distress on the Global Symptom Index (62.03 +/- 9.6 vs. 53.7 +/- 9.9, P < 0.001) and on Anxiety, Depression and Somatization subscales (PMD vs. PD scores: Anxiety 58.9 +/- 12.0 vs. 52.3 +/- 10.1, P < 0.001; Depression 58.8 +/- 11.9 vs. 51.3 +/- 10.3, P < 0.001; Somatization 60.5 +/- 11.0 vs. 54.7 +/- 8.7, P < 0.001)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "In one study, symptoms, depression, and anxiety improved over six months, but time was the main factor, not the specific treatment.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Over the six month study, PMDs, depression and anxiety were significantly improved but time was the determinant factor without an independent effect of treatment assignment."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the cause of the condition psychological or neurological?",
+      "a": {
+        "text": "Some sources suggest that the condition is derived from psychological or psychiatric causes.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Psychogenic movement disorders (PMDs) are best defined as hyper- or hypo-kinetic movement disorders, often associated with gait disorders, that cannot be directly attributed to a lesion or dysfunction of the nervous system and which are derived in most cases from psychological or psychiatric causes."
+          }
+        ]
+      },
+      "b": {
+        "text": "A definitive role of psychiatric disorders in these conditions has not been proven, and many patients do not report such manifestations.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Although a high prevalence of depression and anxiety is observed in these patients, a definitive role of psychiatric disorders in FMDs has not been proven, and many patients do not endorse such manifestations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my child's symptoms?",
+        "What tests do you need to do to confirm the diagnosis?",
+        "What is the best treatment plan for my child?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How can I help my child with their physical therapy at home?",
+        "What should I do if my child's symptoms get worse?",
+        "How often should we see the therapist?"
+      ]
+    },
+    {
+      "when": "For the long term",
+      "qs": [
+        "What are the chances of my child's symptoms going away completely?",
+        "How can we manage stress and anxiety to help with the symptoms?",
+        "What should we do if the symptoms come back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. While psychological factors are often present, their role in causing the disorder is not clear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Stressful events, social influences and minor trauma may precede the onset of FMDs, but their pathogenic mechanisms are unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is no single test that can confirm the diagnosis, which makes it difficult to estimate how common the condition is.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is still no \"diagnostic gold standard,\" making an accurate estimate of prevalence virtually impossible and contributing to confusion among pediatricians when trying to identify children with PMD."
+        }
+      ]
+    }
+  ]
+}

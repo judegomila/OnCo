@@ -1,0 +1,546 @@
+{
+  "orpha": "769",
+  "slug": "rabson-mendenhall-syndrome",
+  "name": "Rabson-Mendenhall syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:769",
+      "url": "https://www.orpha.net/en/disease/detail/769",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Foglino 2024: Case report: A case of Rabson-Mendenhall syndrome: long-term follow-up and therapeutic management with empagliflozin",
+      "url": "https://doi.org/10.3389/fgene.2024.1414451",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Aftab 2022: Management challenges of Rabson Mendenhall syndrome in a resource limited country: a case report",
+      "url": "https://doi.org/10.1515/jpem-2022-0214",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gong 2024: Rabson-Mendenhall Syndrome: Analysis of the Clinical Characteristics and Gene Mutations in 42 Patients",
+      "url": "https://doi.org/10.1210/jendso/bvae123",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Okawa 2022: Long-Term Effects of Metreleptin in Rabson-Mendenhall Syndrome on Glycemia, Growth, and Kidney Function",
+      "url": "https://doi.org/10.1210/clinem/dgab782",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Rabson-Mendenhall syndrome is a rare genetic condition that causes severe insulin resistance, meaning the body cannot use insulin properly. It affects growth, blood sugar levels, and can cause distinctive physical features like thick skin and hair.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Rabson-Mendenhall syndrome (RMS) represents a multisystemic disorder manifesting through a wide range of signs and symptoms. First described by Rabson and Mendenhall in 1956, RMS is a rare form of congenital severe insulin resistance (c.SIR) caused by biallelic, loss-of-function variants of the insulin receptor ( INSR ; 19p13.3-p13.2)."
+      },
+      {
+        "src": "S4",
+        "quote": "Rabson-Mendenhall syndrome (RMS) is a rare autosomal, recessive disorder characterized by severe insulin resistance due to mutations in the insulin receptor (INSR) gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Acanthosis nigricans: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hypertrichosis: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rabson-Mendenhall syndrome (RMS) is a rare autosomal recessive disorder caused by biallelic loss-of-function variants in the insulin receptor gene (INSR). It is characterized by severe insulin resistance, leading to hyperinsulinemia and fluctuating blood glucose levels that often transition from low blood sugar to persistent high blood sugar.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rabson-Mendenhall syndrome (RMS) represents a multisystemic disorder manifesting through a wide range of signs and symptoms. First described by Rabson and Mendenhall in 1956, RMS is a rare form of congenital severe insulin resistance (c.SIR) caused by biallelic, loss-of-function variants of the insulin receptor ( INSR ; 19p13.3-p13.2)."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in patients with RMS, hypoglycemic episodes usually subside overtime with a transition to constant hyperglycemia and high glycated hemoglobin."
+        },
+        {
+          "src": "S4",
+          "quote": "Rabson-Mendenhall syndrome (RMS) is a rare autosomal, recessive disorder characterized by severe insulin resistance due to mutations in the insulin receptor (INSR) gene."
+        },
+        {
+          "src": "S4",
+          "quote": "It indicates that patients with RMS have the following clinical characteristics: (1) hyperinsulinemia (100.00%); (2) nonobesity (100.00%) or underweight (84.21%); (3) high incidence of acanthosis nigricans (69.05%), growth retardation (59.52%), dental anomalies (54.76%), and hirsutism (40.48%)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include intrauterine growth restriction, short stature, coarse facial features, acanthosis nigricans, hypertrichosis, and dental anomalies. Patients typically have low body mass index and are not obese, despite high insulin levels. Kidney involvement, particularly nephrocalcinosis, is a notable feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both clinical subtypes are characterized by intrauterine growth restriction (IUGR) with RMS patients showing often times short stature later in childhood. Coarse facies, abdominal distension, adipose tissue hypotrophy along with cutaneous manifestations such as acanthosis nigricans, and hypertrichosis are associated with both DS and RMS, while early dentition, gingival hyperplasia, and nephrocalcinosis have been mainly described in RMS."
+        },
+        {
+          "src": "S4",
+          "quote": "Our study found that all RMS patients had hyperinsulinemia but were not obese, and some were even underweight."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is challenging due to extreme insulin resistance. Conventional diabetes treatments are often insufficient. Metreleptin, a recombinant leptin, has shown long-term benefits in lowering A1c and altering the natural history of rising blood sugar. SGLT2 inhibitors are being explored as adjunctive therapy to improve glycemic control.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment of insulin resistance syndromes represents a conundrum and a challenge with most patients experiencing poor glycemic control and early diabetic complications."
+        },
+        {
+          "src": "S5",
+          "quote": "Metreleptin alters the natural history of rising A1c in RMS, leading to lower A1c throughout long-term follow-up."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the potential of SGLT2i as adjunctive therapy in RMS management, particularly in stabilizing glycemic variability."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: INSR."
+        }
+      ],
+      "value": "INSR gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal to childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mutations in the INSR gene cause the insulin receptor to not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "RMS is a rare form of congenital severe insulin resistance (c.SIR) caused by biallelic, loss-of-function variants of the insulin receptor ( INSR ; 19p13.3-p13.2)."
+        }
+      ]
+    },
+    {
+      "text": "Because the body cannot use insulin, the pancreas produces very high levels of insulin (hyperinsulinemia).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To overcome the suboptimal action in insulin-targeting tissues, organisms have to produce a large amount of insulin; thereby hyperinsulinemia develops."
+        }
+      ]
+    },
+    {
+      "text": "High insulin levels can cause skin changes like acanthosis nigricans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acanthosis nigricans results from long-term exposure of keratinocytes to insulin. High levels of insulin stimulate IGF receptors, thereby promoting the proliferation of keratinocytes."
+        }
+      ]
+    },
+    {
+      "text": "Over time, blood sugar control becomes difficult, often shifting from low blood sugar to high blood sugar.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, in patients with RMS, hypoglycemic episodes usually subside overtime with a transition to constant hyperglycemia and high glycated hemoglobin."
+        }
+      ]
+    },
+    {
+      "text": "Growth is affected, leading to short stature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both clinical subtypes are characterized by intrauterine growth restriction (IUGR) with RMS patients showing often times short stature later in childhood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Growth may be slower than expected (intrauterine growth restriction).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both clinical subtypes are characterized by intrauterine growth restriction (IUGR) with RMS patients showing often times short stature later in childhood."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may have low blood sugar and high insulin levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Very high insulin levels with alternation of hypoglycemia and hyperglycemia are found in DS and RMS during the neonatal period and beyond."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Blood sugar levels may fluctuate between low and high. Feeding challenges and failure to thrive can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An infant presented at 3.5-month of an age with failure to thrive and fluctuating blood glucose level (hyperglycaemia and hypoglycaemia) along with clinical features of insulin resistance."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Low blood sugar episodes usually settle, replaced by persistent high blood sugar.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, in patients with RMS, hypoglycemic episodes usually subside overtime with a transition to constant hyperglycemia and high glycated hemoglobin."
+        }
+      ],
+      "age": "Overtime",
+      "title": "Overtime"
+    }
+  ],
+  "body": [
+    {
+      "text": "Dark, thick patches (acanthosis nigricans) and excessive hair growth (hypertrichosis/hirsutism) are common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acanthosis nigricans (29/42, 69.05%), growth retardation (25/42, 59.52%), dental anomalies (edentulous, dental crowding, and malocclusion) (23/42, 54.76%), hirsutism (17/42, 40.48%)"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Early tooth eruption and gum overgrowth can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "early dentition, gingival hyperplasia, and nephrocalcinosis have been mainly described in RMS."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    },
+    {
+      "text": "Nephrocalcinosis (calcium deposits in the kidneys) is a notable feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Twelve patients (12/14, 85.71%) had kidney disease, with nephrocalcinosis (8/12, 66.67%), proteinuria (2/12, 16.67%), and hydronephrosis (1/12, 8.33%) being the most common conditions."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Growth retardation affects most patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "growth retardation in 25 cases (25/42, 59.52%)"
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "Diabetes is common in RMS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diabetes was reported in 25 cases (25/33, 75.76%) all of which were diagnosed before 23 years old."
+        }
+      ],
+      "part": "Blood sugar",
+      "name": "Blood sugar"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by genetic testing that identifies mutations in the INSR gene. Clinical features and blood tests showing high insulin and C-peptide levels support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "He was found to have raised HbA1C, high insulin and C peptide level and a homozygous mutation in INSR gene c.1049C>T, (p.Ser350 Leu) confirming the diagnosis of RMS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Donohue syndrome (leprechaunism) is a more severe form of insulin resistance caused by the same gene. It is distinguished by a worse prognosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "recent data on c. SIR linked to INSR mutations, that include RMS and Donohue syndrome (DS, also known as leprechaunism), set the incidence to ≈1,200,000–1,300,000 live births. Prognosis quoad vitam of INSR -c. SIR depends on the extent of insulin action impairment, with patients clinically classified as DS being prone to fatal outcomes before the age of 1 year."
+        }
+      ],
+      "name": "Donohue syndrome"
+    },
+    {
+      "text": "Type A insulin resistance is a milder form on the same spectrum. It is distinguished by less severe insulin resistance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In term of severity, it lies at an intermediate point on spectrum of insulin resistance with Donohue syndrome flanking the severe and Type A insulin resistance at the mild end."
+        }
+      ],
+      "name": "Type A insulin resistance"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Metreleptin is a lab-made form of leptin. Long-term use has been shown to lower A1c levels and change the usual rise in blood sugar in RMS. The better blood sugar control is likely due to appetite suppression and lower BMI SDS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Metreleptin alters the natural history of rising A1c in RMS, leading to lower A1c throughout long-term follow-up."
+        },
+        {
+          "src": "S5",
+          "quote": "Improved glycemia with metreleptin is likely attributable to appetite suppression and lower BMI SDS."
+        },
+        {
+          "src": "S4",
+          "quote": "metreleptin (recombinant human methionyl leptin)"
+        }
+      ],
+      "name": "Metreleptin",
+      "use": "To improve blood sugar control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "SGLT2 inhibitors (such as empagliflozin) are being used off-label as an add-on therapy. In one case, they improved HbA1c and time in range over 10 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the potential of SGLT2i as adjunctive therapy in RMS management, particularly in stabilizing glycemic variability."
+        },
+        {
+          "src": "S2",
+          "quote": "After 10 months of treatment, empagliflozin therapy led to a clinically meaningful reduction in HbA1c levels, decreasing from 8.5% to 7.1%, along with an improvement in TIR from 47% to 74%."
+        },
+        {
+          "src": "S2",
+          "quote": "A new therapeutic approach for Rabson–Mendenhall syndrome involves the off-label use of sodium–glucose cotransporter 2 inhibitor (SGLT2i) tablets, originally developed for type 2 diabetes treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Normoglycemic ketoacidosis, a serious side effect, can occur despite normal blood sugar levels. This condition, marked by elevated blood ketone levels, demands prompt treatment to avert complications."
+        },
+        {
+          "src": "S2",
+          "quote": "Moreover, in conditions like RMS, where weight gain is crucial, the weight loss associated with SGLT2 inhibitors might be unfavorable."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, further side effects such as urinary tract infections due to persistent glucosuria should be considered, necessitating regular urine tests."
+        }
+      ],
+      "name": "SGLT2 inhibitors (empagliflozin)",
+      "use": "To improve blood sugar control as an add-on therapy",
+      "watch": "Risk of normoglycemic ketoacidosis, weight loss, and urinary tract infections",
+      "standing": "In use"
+    },
+    {
+      "text": "Metformin is an oral medication used to help control blood sugar. It may be used alone or in combination with other treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of the poor glycemic control, insulin therapy was stopped at 1 month of age and metformin was started, administered as galenic preparation via oral suspension."
+        },
+        {
+          "src": "S2",
+          "quote": "Early attempts to treat patients with INSR -c. SIR with an extremely high insulin dose either alone or in combination with metformin or metformin plus rosiglitazone were disappointing."
+        },
+        {
+          "src": "S2",
+          "quote": "However, metformin was discontinued at 5 months of age in consideration of low blood glucose values, along with the persistence of marked hyperinsulinism (257 µU/mL)."
+        }
+      ],
+      "name": "Metformin",
+      "use": "To help control blood sugar",
+      "watch": "May cause low blood sugar in some cases",
+      "standing": "In use"
+    },
+    {
+      "text": "Insulin therapy has been tried but often provides poor glycemic control due to extreme insulin resistance. It may be used as part of combination therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early attempts to treat patients with INSR -c. SIR with an extremely high insulin dose either alone or in combination with metformin or metformin plus rosiglitazone were disappointing."
+        },
+        {
+          "src": "S3",
+          "quote": "He was managed with long-acting insulin (Detemir) along with frequent feeding."
+        }
+      ],
+      "name": "Insulin",
+      "use": "To lower blood sugar",
+      "watch": "Often ineffective due to extreme insulin resistance",
+      "standing": "In use"
+    },
+    {
+      "text": "Frequent feeding is a supportive measure that can help manage blood sugar levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "RMS in resource limited countries could be managed with frequent feeding along with insulin."
+        }
+      ],
+      "name": "Frequent feeding",
+      "use": "To help manage blood sugar levels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "RMS is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with RMS often have short height.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both clinical subtypes are characterized by intrauterine growth restriction (IUGR) with RMS patients showing often times short stature later in childhood."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "Dental anomalies are common, including crowding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "dental anomalies including absence of teeth, crowding, and malocclusion in 23 cases (23/42, 54.76%)"
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "Monitoring of ketones may be needed, especially when using certain medications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hence, vigilant monitoring of capillary ketone levels and a periodic assessment of growth parameters are imperative to ensure safe management of SGLT2 inhibitor therapy in RMS patients."
+        }
+      ],
+      "title": "Blood sugar management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What specific mutation in the INSR gene was found, and what does it mean for my child's health?",
+        "Should my other children or family members be tested for the mutation?",
+        "What genetic counseling options are available for our family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the best treatment plan for my child's blood sugar control?",
+        "What are the risks and benefits of metreleptin or SGLT2 inhibitors for my child?",
+        "How often should we monitor blood sugar, ketones, and kidney function?"
+      ]
+    },
+    {
+      "when": "About daily life and growth",
+      "qs": [
+        "How can we support my child's growth and nutrition?",
+        "What dental care is recommended, and how often should we see a dentist?",
+        "What should we watch for that might mean we need to seek urgent medical help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of RMS has not been established. The relationship between growth retardation and INSR mutations is still unknown. The exact mechanisms responsible for dental problems remain unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact prevalence of RMS has not been established"
+        },
+        {
+          "src": "S4",
+          "quote": "The relationship of growth retardation and INSR mutations is still unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "The exact mechanisms responsible for dental problems of RMS patients remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "Because this disease is so rare, there are no randomised controlled trials to test its treatments. This makes it hard to judge how well different methods work. We also do not yet know if SGLT2 inhibitors are safe or effective for RMS over the long term.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "due to the rarity of the disease, there are currently no randomized controlled trials for related treatments, making it difficult to accurately evaluate the effectiveness of various treatment methods."
+        },
+        {
+          "src": "S2",
+          "quote": "However, further research is warranted to elucidate the long-term efficacy and safety of this therapeutic approach in RMS and similar insulin resistance syndromes."
+        }
+      ]
+    }
+  ]
+}

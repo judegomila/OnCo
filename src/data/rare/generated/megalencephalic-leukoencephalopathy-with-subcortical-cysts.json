@@ -1,0 +1,453 @@
+{
+  "orpha": "2478",
+  "slug": "megalencephalic-leukoencephalopathy-with-subcortical-cysts",
+  "name": "Megalencephalic leukoencephalopathy with subcortical cysts",
+  "synonyms": [
+    "MLC",
+    "Megalencephalic leukodystrophy",
+    "Megalencephaly-cystic leukodystrophy syndrome",
+    "Vacuolating megalencephalic leukoencephalopathy with subcortical cysts",
+    "Van der Knaap syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2478",
+      "url": "https://www.orpha.net/en/disease/detail/2478",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Estévez 2018: Megalencephalic leukoencephalopathy with subcortical cysts: A personal biochemical retrospective",
+      "url": "https://doi.org/10.1016/j.ejmg.2017.10.013",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Pla-Casillanis 2022: GPR37 Receptors and Megalencephalic Leukoencephalopathy with Subcortical Cysts",
+      "url": "https://doi.org/10.3390/ijms23105528",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "NCT03047369: The Myelin Disorders Biorepository Project",
+      "url": "https://clinicaltrials.gov/study/NCT03047369",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Megalencephalic leukoencephalopathy with subcortical cysts is a rare genetic brain disorder that causes the brain to grow too large and damages the white matter. It usually starts in infancy and can lead to movement problems, seizures, and learning difficulties.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Megalencephalic leukoencephalopathy with subcortical cysts (MLC) is a rare genetic type of leukodystrophy (OMIM 604004). It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life. Most MLC patients present a progressive loss of motor functions with ataxia and spasticity, cognitive decline and epileptic seizures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Megalencephalic leukoencephalopathy with subcortical cysts is a rare genetic disorder of the brain's white matter. It is caused by changes in the MLC1 or HEPACAM genes. This leads to an enlarged brain, fluid-filled spaces in the white matter, and cysts near the surface of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Megalencephalic leukoencephalopathy with subcortical cysts (MLC) is a rare genetic type of leukodystrophy (OMIM 604004). It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life."
+        },
+        {
+          "src": "S3",
+          "quote": "The classical phenotype is the most commonly found in patients. It is caused by autosomal recessive mutations in either the MLC1 or the hepatic cell adhesion molecule ( HEPACAM ) genes, resulting in two disease subtypes, namely MLC1 or MLC2A."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic Resonance Imaging (MRI), which is used for diagnostics, shows that patients display diffuse signal abnormality and swelling of the cerebral white matter together with the presence of subcortical cysts, mainly in the anterior temporal regions."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually begins in the first year of life. Children may develop an unsteady walk, stiff or tight muscles, and problems with coordination. Over time, thinking and learning abilities can decline, and some children develop seizures. Symptoms can get worse after a fever or a minor head injury.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life."
+        },
+        {
+          "src": "S3",
+          "quote": "Most MLC patients present a progressive loss of motor functions with ataxia and spasticity, cognitive decline and epileptic seizures. Symptomatology often worsens after fever or mild head trauma."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor deterioration: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms of the condition. The classical form is inherited in an autosomal recessive pattern, meaning a child needs to inherit two changed copies of the gene. A rarer form, called MLC2B, is caused by a dominant change in the HEPACAM gene, where one changed copy is enough to cause the condition. About 76% of people have changes in MLC1 and 22% in HEPACAM.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classical phenotype is the most commonly found in patients. It is caused by autosomal recessive mutations in either the MLC1 or the hepatic cell adhesion molecule ( HEPACAM ) genes, resulting in two disease subtypes, namely MLC1 or MLC2A. The remitting phenotype, named MLC2B, is caused by dominant mutations in HEPACAM."
+        },
+        {
+          "src": "S3",
+          "quote": "Approximately 76% of patients present mutations in MLC1 , 22% in HEPACAM and 2% of MLC cases cannot be explained by mutations in these two genes, suggesting that others might be implied in the disease."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for this condition. Treatment focuses on managing symptoms and providing supportive care. Research is ongoing to better understand the condition and find new treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, there is no treatment for MLC, only supportive care."
+        },
+        {
+          "src": "S3",
+          "quote": "Up to date, MLC has no cure. Treatment is symptomatic in combination with supportive care."
+        },
+        {
+          "src": "S4",
+          "quote": "The Myelin Disorders Biorepository Project (MDBP) seeks to collect and analyze clinical data and biological samples from leukodystrophy patients worldwide to support ongoing and future research projects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or newborn period"
+    },
+    {
+      "text": "Main brain changes",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Magnetic Resonance Imaging (MRI), which is used for diagnostics, shows that patients display diffuse signal abnormality and swelling of the cerebral white matter together with the presence of subcortical cysts, mainly in the anterior temporal regions."
+        },
+        {
+          "src": "S3",
+          "quote": "Megalencephalic leukoencephalopathy with subcortical cysts (MLC) is a rare genetic type of leukodystrophy (OMIM 604004). It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life."
+        }
+      ],
+      "value": "Enlarged brain, white matter swelling, and cysts"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: AQP4, GPRC5B, MLC1, HEPACAM."
+        }
+      ],
+      "value": "MLC1 and HEPACAM"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MLC1 or HEPACAM gene affects proteins in the brain's support cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classical phenotype is the most commonly found in patients. It is caused by autosomal recessive mutations in either the MLC1 or the hepatic cell adhesion molecule ( HEPACAM ) genes, resulting in two disease subtypes, namely MLC1 or MLC2A."
+        },
+        {
+          "src": "S2",
+          "quote": "MLC is caused by mutations in the MLC1 and GLIALCAM genes. MLC1 is a membrane protein with low identity to the Kv1.1 potassium channel and GlialCAM belongs to an adhesion molecule family. Both proteins form a complex with an as-yet-unknown function that is expressed mainly in the astrocytes surrounding the blood-brain barrier and in Bergmann glia."
+        }
+      ]
+    },
+    {
+      "text": "These proteins help control water and salt balance in the brain, so the balance is disrupted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Megalencephalic leukoencephalopathy with subcortical cysts (MLC) is a rare type of leukodystrophy characterized by dysfunction of the role of glial cells in controlling brain fluid and ion homeostasis."
+        }
+      ]
+    },
+    {
+      "text": "Extra water builds up in the brain, causing it to swell and form fluid-filled spaces.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main characteristic observed in MLC patients is that the brain is enlarged with increased water accumulation. Water is accumulated in subcortical cysts but also, in a general manner, in the outer part of myelin and in astrocytes surrounding blood vessels."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an enlarged head, movement problems, seizures, and learning difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most MLC patients present a progressive loss of motor functions with ataxia and spasticity, cognitive decline and epileptic seizures."
+        },
+        {
+          "src": "S3",
+          "quote": "Megalencephalic leukoencephalopathy with subcortical cysts (MLC) is a rare genetic type of leukodystrophy (OMIM 604004). It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first year of life, the head may grow larger than expected and the brain may show fluid-filled spaces.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a childhood-onset hereditary disease characterized by white matter vacuolation and macrocephaly, which is developed during the first year of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "As the child grows, they may develop an unsteady walk, stiff muscles, and problems with coordination.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most MLC patients present a progressive loss of motor functions with ataxia and spasticity, cognitive decline and epileptic seizures."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Movement problems"
+    },
+    {
+      "text": "Over time, thinking and learning abilities may decline, and some children may develop seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most MLC patients present a progressive loss of motor functions with ataxia and spasticity, cognitive decline and epileptic seizures."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Thinking and seizures"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain grows larger than normal, and the white matter swells with extra water. Fluid-filled spaces, called cysts, form near the surface of the brain, especially in the front parts of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main characteristic observed in MLC patients is that the brain is enlarged with increased water accumulation. Water is accumulated in subcortical cysts but also, in a general manner, in the outer part of myelin and in astrocytes surrounding blood vessels."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic Resonance Imaging (MRI), which is used for diagnostics, shows that patients display diffuse signal abnormality and swelling of the cerebral white matter together with the presence of subcortical cysts, mainly in the anterior temporal regions."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain changes"
+    },
+    {
+      "text": "The head may grow larger than expected for the child's age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postnatal macrocephaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head size"
+    },
+    {
+      "text": "Movement can be affected, with an unsteady walk, stiff or tight muscles, and problems with coordination. Some people may also have involuntary movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Athetosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement problems"
+    },
+    {
+      "text": "Thinking and learning can be affected, and some people may develop seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        }
+      ],
+      "part": "Thinking",
+      "name": "Thinking and seizures"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found using a brain scan called magnetic resonance imaging, or MRI. This shows swelling of the white matter and fluid-filled spaces near the surface of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Magnetic Resonance Imaging (MRI), which is used for diagnostics, shows that patients display diffuse signal abnormality and swelling of the cerebral white matter together with the presence of subcortical cysts, mainly in the anterior temporal regions."
+        }
+      ]
+    },
+    {
+      "text": "A test can look for changes in the MLC1 or HEPACAM genes. About 76% of people have changes in MLC1 and 22% in HEPACAM. In a small number of cases, the cause is not found in these genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Approximately 76% of patients present mutations in MLC1 , 22% in HEPACAM and 2% of MLC cases cannot be explained by mutations in these two genes, suggesting that others might be implied in the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no medicine that cures this condition. Treatment focuses on managing symptoms and providing supportive care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, there is no treatment for MLC, only supportive care."
+        },
+        {
+          "src": "S3",
+          "quote": "Up to date, MLC has no cure. Treatment is symptomatic in combination with supportive care."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and support daily life",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The classical form of the condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classical phenotype is the most commonly found in patients. It is caused by autosomal recessive mutations in either the MLC1 or the hepatic cell adhesion molecule ( HEPACAM ) genes, resulting in two disease subtypes, namely MLC1 or MLC2A."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    },
+    {
+      "text": "A rarer form, called MLC2B, is caused by a dominant change in the HEPACAM gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The remitting phenotype, named MLC2B, is caused by dominant mutations in HEPACAM."
+        }
+      ],
+      "q": "What is the rarer form?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the brain scan show, and what does it mean for my child?",
+        "What are the chances of my other children being affected?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What therapies can help with movement and daily activities?",
+        "How will we manage seizures if they occur?",
+        "What support is available for my child at school?"
+      ]
+    },
+    {
+      "when": "Over time",
+      "qs": [
+        "How often should we have follow-up appointments?",
+        "What signs should we watch for that mean we need to contact the team?",
+        "Are there any new treatments or research studies we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact function of the MLC1 and GlialCAM proteins is not yet fully understood. Researchers are still learning how these proteins control water and salt balance in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the mechanisms by which MLC proteins regulate these ion channels and transporters, as well as the exact function of MLC proteins remain obscure."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some people develop seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contrast to other leukodystrophies, MLC patients can suffer from seizures; still the underlying mechanism that links MLC to epilepsy is not known."
+        }
+      ]
+    },
+    {
+      "text": "In a small number of cases, the cause is not found in the MLC1 or HEPACAM genes, and other genes may be involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Approximately 76% of patients present mutations in MLC1 , 22% in HEPACAM and 2% of MLC cases cannot be explained by mutations in these two genes, suggesting that others might be implied in the disease."
+        }
+      ]
+    }
+  ]
+}

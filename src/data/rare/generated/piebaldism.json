@@ -1,0 +1,533 @@
+{
+  "orpha": "2884",
+  "slug": "piebaldism",
+  "name": "Piebaldism",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2884",
+      "url": "https://www.orpha.net/en/disease/detail/2884",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Saleem 2019: Biology of human melanocyte development, Piebaldism, and Waardenburg syndrome",
+      "url": "https://doi.org/10.1111/pde.13713",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Narayan 2021: Donor to recipient ratios in the surgical treatment of vitiligo and piebaldism: a systematic review",
+      "url": "https://doi.org/10.1111/jdv.17108",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zhang 2024: Novel Germline KIT Variants in Families With Severe Piebaldism: Case Series and Literature Review",
+      "url": "https://doi.org/10.1002/jcla.25073",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Funkhouser 2019: Striking contiguous depigmentation across the lower limbs in piebaldism and its implications for understanding melanocytic migration and development",
+      "url": "https://doi.org/10.1111/pde.13831",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "El 2016: [Piebaldism: a pigmentary anomaly to recognize: about a case and review of the literature]",
+      "url": "https://doi.org/10.11604/pamj.2016.25.155.10499",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Grob 2016: Piebaldism in children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26919497/",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Olsson 1997: Epidermal sheet grafts for repigmentation of vitiligo and piebaldism, with a review of surgical techniques",
+      "url": "https://doi.org/10.2340/0001555577463466",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Njoo 1998: Repigmentation of leucodermic defects in piebaldism by dermabrasion and thin split-thickness skin grafting in combination with minigrafting",
+      "url": "https://doi.org/10.1046/j.1365-2133.1998.02508.x",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Komen 2017: Optimising size and depth of punch grafts in autologous transplantation of vitiligo and piebaldism: a randomised controlled trial",
+      "url": "https://doi.org/10.1080/09546634.2016.1179251",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Bertolotti 2021: Assessment of Non-cultured Autologous Epidermal Cell Grafting Resuspended in Hyaluronic Acid for Repigmenting Vitiligo and Piebaldism Lesions: A Randomized Clinical Trial",
+      "url": "https://doi.org/10.2340/00015555-3870",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Piebaldism is a rare inherited condition that causes white patches on the skin and hair from birth. It is usually stable and does not spread, but the white areas need protection from the sun.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Piebaldism is a rare autosomal dominant disorder characterized by congenital white forelock and depigmented patches, which is most commonly caused by deleterious variants in the KIT gene."
+      },
+      {
+        "src": "S7",
+        "quote": "Les tâches dépigmentées sont généralement non progressives et persistent à l'âge adulte."
+      },
+      {
+        "src": "S7",
+        "quote": "Le traitement Repose sur la nécessité de protection des plaques blanches pauvres en mélanocytes contre les coups de soleils, ainsi que l'application de crèmes protectrices pour prévenir la transformation maligne."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Piebaldism is a rare autosomal dominant disorder of melanocyte development. It is characterized by congenital white forelock and depigmented patches on the skin, most commonly caused by variants in the KIT gene. The condition is usually stable and present from birth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Piebaldism is a rare autosomal dominant disorder characterized by congenital white forelock and depigmented patches, which is most commonly caused by deleterious variants in the KIT gene."
+        },
+        {
+          "src": "S8",
+          "quote": "Piebaldism is a rare autosomal-dominant disorder of melanocyte development characterized by congenital poliosis and stable patches of leukoderma."
+        }
+      ]
+    },
+    {
+      "text": "The depigmented areas are generally unresponsive to medical or light treatment. Management often requires a multidisciplinary approach and focuses on sun protection to prevent skin damage and potential malignant transformation.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The depigmented skin areas in piebaldism are unresponsive to medical or light treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Management is often challenging and requires a multidisciplinary approach."
+        },
+        {
+          "src": "S7",
+          "quote": "Le traitement Repose sur la nécessité de protection des plaques blanches pauvres en mélanocytes contre les coups de soleils, ainsi que l'application de crèmes protectrices pour prévenir la transformation maligne."
+        }
+      ]
+    },
+    {
+      "text": "While piebaldism usually affects only the skin, it may be associated with other anomalies or confused with other differential diagnoses such as Waardenburg syndrome or albinism. In a small number of families, it can be associated with hearing loss. Genetic testing can confirm the diagnosis and is useful for genetic counselling.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Il n'existe généralement pas de manifestations extracutanées, sauf dans un petit nombre de familles dans lesquelles on observe une surdité."
+        },
+        {
+          "src": "S7",
+          "quote": "L'albinisme et le syndrome de Waardenburg restent les principaux diagnostics différentiels du piebaldisme."
+        },
+        {
+          "src": "S7",
+          "quote": "Une confirmation par étude génétique peut être envisagée surtout dans le cadre du conseil génétique."
+        }
+      ]
+    },
+    {
+      "text": "Surgical options to restore skin colour include moving the patient's own cells. Two main methods are non-cultured cell suspension transplantation (NCST) and cultured melanocyte transplantation (CMT). Research indicates that using a lower ratio of donor cells to recipient area results in better colour return after NCST. In some cases, a combination of skin abrasion, split-skin grafting, and minigrafting has achieved 95-100% repigmentation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stabilized vitiligo resistant to conventional therapy (e.g. segmental vitiligo) and piebaldism lesions can be treated with autologous cellular grafting techniques, such as non-cultured cell suspension transplantation (NCST) and cultured melanocyte transplantation (CMT)."
+        },
+        {
+          "src": "S3",
+          "quote": "In conclusion, the results of our study indicate that higher expansion ratios lead to lower repigmentation percentages after NCST treatment."
+        },
+        {
+          "src": "S11",
+          "quote": "This combined surgical therapy led to 95-100% repigmentation of the leucodermic defects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Piebaldism is a rare autosomal dominant disorder characterized by congenital white forelock and depigmented patches, which is most commonly caused by deleterious variants in the KIT gene."
+        }
+      ],
+      "value": "KIT gene variants"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Sa prévalence exacte est inconnue, mais elle a été estimée à moins de 1/20 000 naissance vivante"
+        }
+      ],
+      "value": "Less than 1 in 20,000 live births"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A variant in the KIT gene affects the development and migration of melanocytes, the cells that produce pigment, during embryonic development.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "La pathogénie a été reportée à une anomalie de la prolifération cellulaire et de la migration des mélanocytes pendant l'embryogenèse due à une mutation du gène c-Kit, ce dernier est responsable de la prolifération mélanocytaire."
+        }
+      ]
+    },
+    {
+      "text": "In the white areas of the skin, melanocytes are totally absent or very rare.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Histologiquement, les mélanocytes sont totalement absents ou très rares dans les plages de peau blanche mais sont présent en quantité normale dans les zones hyperpigmentés."
+        }
+      ]
+    },
+    {
+      "text": "This results in stable, well-circumscribed white patches on the skin and hair, which are present from birth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cliniquement , Le Piebaldisme se caractérise par des plaques dépigmentées bien circonscrites de peau et de cheveux présentes à la naissance, stables et persistantes, affectant la peau du visage, le tronc et les extrémités, avec une symétrie de distribution."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The age of onset is infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "The patches are generally stable and non-progressive, persisting into adulthood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Les tâches dépigmentées sont généralement non progressives et persistent à l'âge adulte."
+        }
+      ],
+      "age": "Childhood to Adulthood",
+      "title": "Childhood and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Piebaldism is a rare condition passed from a parent. It causes patches of lighter skin on the face, chest, tummy, and arms and legs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Piebaldism is a rare autosomal dominant disorder of pigmentation that is characterized by variable patches of depigmentation on the face, chest, abdomen, and extremities."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "A white forelock, often triangular in shape, is present on the frontal scalp.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Une mèche blanche de cheveux, souvent de forme triangulaire est présente sur la partie frontale du cuir chevelu, avec parfois atteinte du front sous-jacent."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "Heterochromia iridis (different coloured eyes) is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Heterochromia iridis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing impairment is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually clinical, made after eliminating other differential diagnoses.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Le diagnostic Du piebaldisme reste clinique après élimination des autres diagnostics différentiels."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis. This is especially useful in the context of genetic counselling.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Une confirmation par étude génétique peut être envisagée surtout dans le cadre du conseil génétique."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Characterized by a larger area of depigmented skin without hyperpigmented macules within it, plus eye abnormalities and more extensive hair involvement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "L'Albinisme se caractérise par une large taille de peau dépigmentée sans macules hyperpigmentées en son sein. En outre, il existe des anomalies oculaires et l'atteinte des cheveux et plus importante."
+        }
+      ],
+      "name": "Albinism"
+    },
+    {
+      "text": "An autosomal dominant condition characterized by a congenital white forelock, piebald-like depigmentation, lateral displacement of the inner eye corners, a broad nasal root, heterochromia iridis, and hearing loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Le syndrome de Waardenburg est une maladie autosomique dominante caractérisée par une mèche blanche congénitale, une leucodermie avec une distribution de piebald-like, un déplacement latéral du canthus, une racine nasale hypertrophique, une hétérochromie irienne, et une perte de l'audition."
+        }
+      ],
+      "name": "Waardenburg syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Application of protective creams and avoidance of sunburn on the white patches, which are poor in melanocytes, to prevent malignant transformation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Le traitement Repose sur la nécessité de protection des plaques blanches pauvres en mélanocytes contre les coups de soleils, ainsi que l'application de crèmes protectrices pour prévenir la transformation maligne."
+        }
+      ],
+      "name": "Sun protection",
+      "use": "Prevent sunburn and malignant transformation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Can be proposed but is only a temporary solution.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Le maquillage de camouflage peut être proposé mais n'est qu'une solution momentanée."
+        }
+      ],
+      "name": "Camouflage makeup",
+      "use": "Temporary cosmetic improvement",
+      "watch": "Temporary solution only",
+      "standing": "In use"
+    },
+    {
+      "text": "Artificial pigmentation with dihydroxyacetone (DHA): A product used for sunless tanning has been described but is also a temporary solution.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "La pigmentation artificielle par le dihydroxyacétone (produit utilisé pour bronzage sans soleil) a été décrite mais constitue également une solution temporaire."
+        }
+      ],
+      "name": "Dihydroxyacetone (DHA)",
+      "use": "Temporary cosmetic improvement",
+      "watch": "Temporary solution only",
+      "standing": "In use"
+    },
+    {
+      "text": "A combined surgical therapy that has been reported to lead to 95-100% repigmentation of leucodermic defects in piebaldism.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This combined surgical therapy led to 95-100% repigmentation of the leucodermic defects."
+        },
+        {
+          "src": "S11",
+          "quote": "Dermabrasion and split-skin grafting followed by minigrafting should be considered as the first choice of therapy in piebaldism."
+        }
+      ],
+      "name": "Dermabrasion and split-skin grafting with minigrafting",
+      "use": "Repigmentation of leucodermic defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Autologous punch grafting seems to be the simplest and cheapest surgical method for stable vitiligo and piebaldism. A randomised controlled trial suggests using 1.5 mm superficial grafts for the trunk and upper limbs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "To date, autologous punch grafting appears to be the easiest and least expensive surgical technique for stable vitiligo and piebaldism."
+        },
+        {
+          "src": "S12",
+          "quote": "We recommend 1.5 mm superficial grafts in autologous punch grafting for trunk and proximal extremities in patients with stable vitiligo and piebaldism."
+        }
+      ],
+      "name": "Autologous punch grafting",
+      "use": "Repigmentation of stable vitiligo and piebaldism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Thin epidermal sheets obtained by a high-speed air-driven dermatome have been used to repigment white areas in piebaldism.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thin epidermal sheets, obtained by a high-speed air-driven dermatome, were used to repigment white areas in 19 patients with vitiligo and one boy with piebaldism."
+        },
+        {
+          "src": "S9",
+          "quote": "The technique has a niche in the treatment of depigmented skin, especially in larger areas."
+        }
+      ],
+      "name": "Epidermal sheet grafts",
+      "use": "Repigmentation of white areas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A randomised clinical trial found that a single application of non-cultured epidermal cell grafting, mixed with hyaluronic acid and using a ready-to-use kit, was effective at 6 months and 1 year. This was true for vitiligo and piebaldism, except in hard-to-treat areas like the wrist, elbow, and hands.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In conclusion, a single application of non-cultured epidermal cellular grafting using a ready-to-use kit was efficient at 6 months and at 1-year follow-up."
+        },
+        {
+          "src": "S13",
+          "quote": "For difficult-to-treat lesions, defined as those located on the wrist, elbow, and hands (n = 30), no repigmentation ≥ 50% was observed."
+        }
+      ],
+      "name": "Non-cultured autologous epidermal cell grafting resuspended in hyaluronic acid",
+      "use": "Repigmentation of vitiligo and piebaldism lesions",
+      "watch": "No repigmentation ≥ 50% was observed for difficult-to-treat lesions located on the wrist, elbow, and hands",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Piebaldism is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "Families have shared experiences of prenatal diagnosis and informed reproductive choices.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We also share the experience of prenatal diagnosis and informed reproductive choices for the affected families."
+        }
+      ],
+      "q": "Genetic counselling"
+    }
+  ],
+  "living": [
+    {
+      "text": "Piebaldism is considered a relatively benign phenotype, but it can be socially and psychologically disabling, especially in children. This presents a therapeutic challenge and highlights the need for further research to improve quality of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Le piebaldisme est considéré comme un phénotype relativement bénin, mais peut être socialement et psychiquement invalidant surtout chez les enfants, ceci présente un défi thérapeutique et doit mener à des recherches thérapeutiques plus approfondies incluant la thérapie génique pour améliorer la qualité de vie des patients."
+        }
+      ],
+      "title": "Mental health and social impact"
+    },
+    {
+      "text": "The loss of skin pigment can significantly change how a person looks. This can lead to social stigma and a reduced quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These skin diseases can severely alter the physical appearance leading to social stigmatization and an impaired quality of life."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis and Genetics",
+      "qs": [
+        "What specific gene test can confirm the diagnosis for our child?",
+        "What are the chances of my other children or future children being affected?",
+        "Can we speak to a genetic counsellor about our family's options?"
+      ]
+    },
+    {
+      "when": "Daily Care and Sun Protection",
+      "qs": [
+        "What type of sunscreen is best for the white patches on my child's skin?",
+        "How often should we check the white patches for any changes?",
+        "Are there any safe makeup or camouflage products you recommend?"
+      ]
+    },
+    {
+      "when": "Treatment Options",
+      "qs": [
+        "Is my child a candidate for surgical repigmentation, and if so, which type is best?",
+        "What are the potential risks and side effects of the surgical treatments?",
+        "How long does it take to see results from these treatments, and how long do they last?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of piebaldism is unknown, though it has been estimated to be less than 1 in 20,000 live births.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Sa prévalence exacte est inconnue, mais elle a été estimée à moins de 1/20 000 naissance vivante"
+        }
+      ]
+    },
+    {
+      "text": "The optimal donor-to-recipient expansion ratio for cellular grafting in piebaldism is not yet established, as no overview or guideline exists on the optimal ratio.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the donor to recipient expansion ratios and outcomes reported in studies with cellular grafting vary widely, and to date, no overview or guideline exists on the optimal ratio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "orpha": "83315",
+  "slug": "murine-typhus",
+  "name": "Murine typhus",
+  "synonyms": [
+    "Endemic typhus",
+    "Flea-borne typhus"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83315",
+      "url": "https://www.orpha.net/en/disease/detail/83315",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Paris 2016: State of the art of diagnosis of rickettsial diseases: the use of blood specimens for diagnosis of scrub typhus, spotted fever group rickettsiosis, and murine typhus",
+      "url": "https://doi.org/10.1097/qco.0000000000000298",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tsioutis 2017: Clinical and laboratory characteristics, epidemiology, and outcomes of murine typhus: A systematic review",
+      "url": "https://doi.org/10.1016/j.actatropica.2016.10.018",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Afzal 2017: Acute Febrile Illness and Complications Due to Murine Typhus, Texas, USA",
+      "url": "https://doi.org/10.3201/eid2308.161861",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Doppler 2020: A systematic review of the untreated mortality of murine typhus",
+      "url": "https://doi.org/10.1371/journal.pntd.0008641",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Blanton 2023: Murine Typhus: A Review of a Reemerging Flea-Borne Rickettsiosis with Potential for Neurologic Manifestations and Sequalae",
+      "url": "https://doi.org/10.3390/idr15060063",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "McGready 2014: Pregnancy outcome in relation to treatment of murine typhus and scrub typhus infection: a fever cohort and a case series analysis",
+      "url": "https://doi.org/10.1371/journal.pntd.0003327",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Newton 2019: A Prospective, Open-label, Randomized Trial of Doxycycline Versus Azithromycin for the Treatment of Uncomplicated Murine Typhus",
+      "url": "https://doi.org/10.1093/cid/ciy563",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Murine typhus is a flea-borne bacterial infection that causes fever, headache, and sometimes a rash. It is usually mild and treatable with antibiotics, but can cause serious complications if treatment is delayed.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Murine typhus is an acute febrile illness caused by Rickettsia typhi, an obligately intracellular Gram-negative coccobacillus."
+      },
+      {
+        "src": "S6",
+        "quote": "Rats ( Rattus species ) and their fleas ( Xenopsylla cheopis ) serve as the reservoir and vector of R. typhi, respectively."
+      },
+      {
+        "src": "S6",
+        "quote": "Although generally considered mild in severity, especially when compared to other rickettsioses such as Rocky Mountain spotted fever (RMSF) and louse-borne epidemic typhus, severe manifestations and death can occur."
+      },
+      {
+        "src": "S6",
+        "quote": "The illness usually starts abruptly after an incubation period of 4 to 15 days. Early symptoms accompanying fever include headache (detailed in the neurologic manifestations section below), chills (63%), malaise (67%), and myalgias (52%)."
+      },
+      {
+        "src": "S6",
+        "quote": "An important sign (also sometimes reported as a symptom) of murine typhus is rash. Although often considered a sine qua non of rickettsial illness, rash occurs in only about half of those with murine typhus."
+      },
+      {
+        "src": "S6",
+        "quote": "Tetracyclines are the drug class of choice, with doxycycline being the preferred agent."
+      },
+      {
+        "src": "S6",
+        "quote": "Prompt treatment can quickly abate symptoms, such as fever and headache, and prevent progression to severe manifestations, such as central nervous system complications."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Murine typhus is an acute febrile illness caused by the bacterium Rickettsia typhi. It is transmitted to humans by fleas, primarily the rat flea (Xenopsylla cheopis). The disease is endemic in tropical and subtropical regions, particularly in coastal areas where rats are common. In the United States, it is reemerging in Texas and Southern California, where opossums and cat fleas play a role in transmission.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Murine typhus is an acute febrile illness caused by Rickettsia typhi, an obligately intracellular Gram-negative coccobacillus."
+        },
+        {
+          "src": "S6",
+          "quote": "Rats ( Rattus species ) and their fleas ( Xenopsylla cheopis ) serve as the reservoir and vector of R. typhi, respectively."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease is endemic throughout much of the world, especially in tropical and subtropical seaboard regions where rats are common."
+        },
+        {
+          "src": "S6",
+          "quote": "Murine typhus is reemerging as an important cause of febrile illness in Texas and Southern California, where an alternate transmission cycle likely involves opossums ( Didelphis virginiana ) and cat fleas ( Ctenocephalides felis )."
+        }
+      ]
+    },
+    {
+      "text": "The signs and symptoms are often not specific and can look like other fevers, such as malaria, dengue, or viral illnesses. The classic three signs of fever, headache, and rash are seen in only one-third of patients. Other common symptoms include chills, feeling unwell, muscle aches, and loss of appetite. Blood tests often show raised liver enzymes, raised lactate dehydrogenase, and low albumin. Complications happen in about one-fourth of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Available evidence suggests that the classic triad of fever, headache and rash is encountered in only one-third of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Other frequent symptoms were chills, malaise, myalgia, and anorexia."
+        },
+        {
+          "src": "S3",
+          "quote": "A tetrad of reported laboratory abnormalities consisting of elevated liver enzymes, lactate dehydrogenase, erythrocyte sedimentation rate and hypoalbuminemia was detected."
+        },
+        {
+          "src": "S3",
+          "quote": "Complications were observed in one-fourth of patients, reported mortality was extremely low, but untreated patients had notably longer duration of fever."
+        },
+        {
+          "src": "S2",
+          "quote": "Rickettsial illnesses are often misdiagnosed as malaria, dengue, or typhoid, and are important preventable causes of morbidity and mortality [-, ▪▪,,,]."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is hard because blood antibody tests are often negative early in the infection. The indirect fluorescent antibody (IFA) test is the main antibody test, but confirming the diagnosis usually needs showing that antibody levels rise (seroconversion) or go up fourfold between early and later blood samples. Nucleic acid amplification tests (NAATs), such as PCR, are available but are not very sensitive because there are few bacteria in the blood. Starting doxycycline early is recommended when the disease is suspected, as it may prevent severe illness.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serology is the primary diagnostic method to confirm murine typhus, with the indirect fluorescent antibody (IFA) assay being the mainstay serologic test."
+        },
+        {
+          "src": "S6",
+          "quote": "Antibodies are seldom present in the first few days of illness though."
+        },
+        {
+          "src": "S6",
+          "quote": "Confirmatory serologic diagnosis requires seroconversion or fourfold rise in titers from testing performed on acute- and convalescent-phase specimens."
+        },
+        {
+          "src": "S6",
+          "quote": "Despite the availability of platforms with excellent analytic sensitivity, such as quantitative real-time PCR (which can detect only a few copies of target DNA per reaction volume), the limited number of circulating organisms limits the utility of PCR to detect R. typhi from clinical blood specimens."
+        },
+        {
+          "src": "S6",
+          "quote": "Thus, early empiric treatment with doxycycline, the drug of choice, is imperative."
+        },
+        {
+          "src": "S6",
+          "quote": "Prompt treatment can quickly abate symptoms, such as fever and headache, and prevent progression to severe manifestations, such as central nervous system complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fever is the most common symptom, occurring in 99% of patients in one study.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial signs and symptoms included fever (99%), malaise (82%), headache (77%), fatigue (70%), myalgias (68%), and rash (39%)."
+        }
+      ],
+      "value": "99%"
+    },
+    {
+      "text": "Complications occur in about one-fourth of patients, including pneumonia, meningitis, and septic shock.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Complications were observed in one-fourth of patients, reported mortality was extremely low, but untreated patients had notably longer duration of fever."
+        },
+        {
+          "src": "S4",
+          "quote": "Complications, often severe, in 28% of patients included bronchiolitis, pneumonia, meningitis, septic shock, cholecystitis, pancreatitis, myositis, and rhabdomyolysis; the last 3 are previously unreported in murine typhus."
+        }
+      ],
+      "value": "28%"
+    },
+    {
+      "text": "Doxycycline is the preferred treatment, with fever typically resolving within 3 days.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Murine typhus is usually considered to be a mild illness with a very low fatality rate in treated patients, with fever receding in a mean of approximately 3 days with adequate antibiotic treatment, usually with doxycycline."
+        }
+      ],
+      "value": "3 days"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "People get infected when flea droppings that carry Rickettsia typhi are rubbed into a flea bite or onto the soft, wet parts of the body, such as the mouth or eyes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Humans become infected when R. typhi -infected flea feces are rubbed into flea bite wounds or onto mucous membranes."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria enter the body and infect endothelial cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In humans, the organism primarily infects endothelial cells."
+        }
+      ]
+    },
+    {
+      "text": "This widespread vascular damage can cause complications in organs like the lungs, brain, and kidneys.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As injury accumulates systemically, extravasation of intravascular fluid into the interstitium can occur, contributing to hypovolemia and decreased organ perfusion. This can lead to acute kidney injury as a result of prerenal azotemia and eventual acute tubular necrosis. In the lung and central nervous system, endothelial damage can lead to pneumonitis and meningoencephalitis, respectively."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children may have a milder course, with a lower rate of complications compared to adults. Abdominal pain, diarrhea, and sore throat are reported more commonly in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Murine typhus in children exhibits several different characteristics, with abdominal pain, diarrhea, and sore throat reported more commonly, higher frequency of anemia, lower frequency of hypoalbuminemia, hematuria and proteinuria and a much lower rate of complications."
+        },
+        {
+          "src": "S4",
+          "quote": "Rash was more common in children; thrombocytopenia, hyponatremia, elevated hepatic transaminases, and complications were more frequent in adults."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "Adults are more likely to have complications, including thrombocytopenia, hyponatremia, and elevated liver enzymes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rash was more common in children; thrombocytopenia, hyponatremia, elevated hepatic transaminases, and complications were more frequent in adults."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin may develop a rash, which is macular or maculopapular and often starts on the trunk. The rash may be difficult to detect in people with darkly pigmented skin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The rash is described as macular (49%), maculopapular (29%), papular (14%), and seldom petechial (6%)."
+        },
+        {
+          "src": "S6",
+          "quote": "It is most often distributed on the trunk (88%), but also occurs on the legs (45%), arms (37%), hands (5%), and feet (5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "When present, the rash can be subtle, and it is difficult to detect in those with darkly pigmented skin."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The brain and nervous system can be affected, causing headache, confusion, delirium, seizures, or meningitis. Headache is the most common neurologic manifestation, occurring in 81% of patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common neurologic manifestation of murine typhus is headache. Occurring in 81%, it is the most frequent complaint after fever."
+        },
+        {
+          "src": "S6",
+          "quote": "Other less frequent neurologic manifestations include confusion or delirium (8%), stupor (4%), seizures (4%), and ataxia (1%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Meningitis or meningoencephalitis has been described to occur in approximately 2% of individuals with murine typhus, but in a large case series of patients from Canary Islands, Spain, a series reporting a relatively high rate of severe manifestations, meningitis occurred in 5.6%."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The lungs can be affected, causing pneumonia or pneumonitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complications, often severe, in 28% of patients included bronchiolitis, pneumonia, meningitis, septic shock, cholecystitis, pancreatitis, myositis, and rhabdomyolysis; the last 3 are previously unreported in murine typhus."
+        },
+        {
+          "src": "S6",
+          "quote": "In the lung and central nervous system, endothelial damage can lead to pneumonitis and meningoencephalitis, respectively."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The liver can be affected, causing elevated liver enzymes. Hepatic injury is a frequent occurrence and is often detected on routine blood work.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hepatic injury, a frequent occurrence manifesting as elevated hepatic transaminases on routine blood work, results from multifocal infection of portal and hepatic sinusoidal endothelium."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The kidneys can be affected, causing acute kidney injury. This can be a result of decreased blood flow to the kidneys due to fluid loss from damaged blood vessels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As injury accumulates systemically, extravasation of intravascular fluid into the interstitium can occur, contributing to hypovolemia and decreased organ perfusion. This can lead to acute kidney injury as a result of prerenal azotemia and eventual acute tubular necrosis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often hard because blood antibody tests are useful only late in the infection. Blood antibody tests are the main way to diagnose it, but antibodies are rarely found in the first week of illness. Confirming the diagnosis usually needs showing that antibody levels rise (seroconversion) or go up fourfold between early and later blood samples.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serology is the mainstay of diagnostic testing, but confirmation usually requires demonstrating seroconversion or a fourfold increase in antibody titer from acute- and convalescent-phase sera (antibodies are seldom detectable in the first week of illness)."
+        },
+        {
+          "src": "S2",
+          "quote": "The long-term reliance on serological tests - useful only late in rickettsial infections - has led to underdiagnosis, inappropriate therapies, and undocumented morbidity and mortality."
+        }
+      ]
+    },
+    {
+      "text": "Early empiric treatment with doxycycline is recommended when the disease is suspected, as it can prevent progression to severe manifestations. Treatment should not be delayed while waiting for confirmatory test results.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Thus, early empiric treatment with doxycycline, the drug of choice, is imperative."
+        },
+        {
+          "src": "S6",
+          "quote": "It is important to start immediate empiric therapy when murine typhus is suspected, as current diagnostics fail to reliably offer confirmatory results in a timely manner."
+        },
+        {
+          "src": "S6",
+          "quote": "Prompt treatment can quickly abate symptoms, such as fever and headache, and prevent progression to severe manifestations, such as central nervous system complications."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Murine typhus can be mistaken for malaria, dengue, or typhoid fever, as these diseases also cause fever and non-specific symptoms. It can also be confused with other rickettsial diseases, such as spotted fever group rickettsioses and scrub typhus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rickettsial illnesses are often misdiagnosed as malaria, dengue, or typhoid, and are important preventable causes of morbidity and mortality [-, ▪▪,,,]."
+        },
+        {
+          "src": "S6",
+          "quote": "Other infections caused by organisms in the family Rickettsiaceae (i.e., spotted fever group rickettsioses, rickettsialpox, louse-borne typhus, flying-squirrel-associated typhus, and scrub typhus) and Anaplasmataceae (e.g., ehrlichioses and anaplasmosis) present similarly."
+        }
+      ],
+      "name": "Malaria, dengue, typhoid fever, and other rickettsial diseases"
+    },
+    {
+      "text": "It can also be mistaken for viral illnesses, such as influenza or streptococcal throat infection, especially early in the illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnoses made at the time of that initial encounter, whether in children or adults, included viral syndrome, influenza, and streptococcal pharyngitis; murine typhus was not considered in any of them."
+        }
+      ],
+      "name": "Viral syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is the preferred treatment for murine typhus. It is a tetracycline antibiotic that is highly effective, with fever typically resolving within 3 days. A randomized trial found that 3-day and 7-day courses of doxycycline have similar efficacy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Tetracyclines are the drug class of choice, with doxycycline being the preferred agent."
+        },
+        {
+          "src": "S5",
+          "quote": "Murine typhus is usually considered to be a mild illness with a very low fatality rate in treated patients, with fever receding in a mean of approximately 3 days with adequate antibiotic treatment, usually with doxycycline."
+        },
+        {
+          "src": "S13",
+          "quote": "For doxycycline, 3- and 7-day regimens have similar efficacy."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "First-line treatment for murine typhus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fluoroquinolones, such as ciprofloxacin, have been used to treat murine typhus. A retrospective examination found that the time to clear fever on ciprofloxacin was longer than on doxycycline.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Murine typhus has been successfully treated with fluoroquinolones, such as ciprofloxacin."
+        },
+        {
+          "src": "S6",
+          "quote": "In a retrospective examination, the time to defervesce on ciprofloxacin was longer than doxycycline (4.2 days and 2.9 days, respectively)."
+        }
+      ],
+      "name": "Fluoroquinolones (e.g., ciprofloxacin)",
+      "use": "Alternative treatment for murine typhus",
+      "watch": "Longer time to clear fever compared to doxycycline.",
+      "standing": "In use"
+    },
+    {
+      "text": "Azithromycin has been used for murine typhus, but a controlled trial in adults found it inferior to doxycycline, with more treatment failures and a longer time for the fever to settle.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In Lao adults, azithromycin is inferior to doxycycline as oral therapy for uncomplicated murine typhus."
+        },
+        {
+          "src": "S6",
+          "quote": "Azithromycin has been used, but it was deemed inferior to doxycycline in a controlled trial. There were more clinical failures (22.5% vs. 1.4%), and the mean time to defervesce was longer (48 h vs. 34 h) for azithromycin compared to doxycycline, respectively."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Treatment of uncomplicated murine typhus",
+      "watch": "Inferior to doxycycline in a controlled trial, with more treatment failures and a longer time for the fever to settle.",
+      "standing": "In use"
+    },
+    {
+      "text": "Chloramphenicol has historically been used as an alternative to tetracyclines for murine typhus, but it takes about a day longer for the fever to settle compared with doxycycline, and it is no longer available in the United States.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chloramphenicol (50–75 mg/kg/day divided into four doses) has historically been used as an alternative to tetracyclines. A case series evaluating the effectiveness of different regimens for murine typhus suggests it takes about a day longer to defervesce on chloramphenicol compared to doxycycline. Chloramphenicol is no longer available in the U.S."
+        }
+      ],
+      "name": "Chloramphenicol",
+      "use": "Alternative treatment for murine typhus",
+      "watch": "Takes about a day longer for the fever to settle compared with doxycycline, and it is no longer available in the United States.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Murine typhus is not inherited. It is an infectious disease caused by the bacterium Rickettsia typhi, which is transmitted by fleas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "Murine typhus is an acute febrile illness caused by Rickettsia typhi, an obligately intracellular Gram-negative coccobacillus."
+        },
+        {
+          "src": "S6",
+          "quote": "Rats ( Rattus species ) and their fleas ( Xenopsylla cheopis ) serve as the reservoir and vector of R. typhi, respectively."
+        }
+      ],
+      "q": "Is murine typhus inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people recover without problems, but the illness can be long, with fever and other symptoms lasting more than 3 weeks. Severe complications can happen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most patients with murine typhus will recover uneventfully, but illness can be protracted, with fever and other symptoms lasting upward of 3 weeks."
+        },
+        {
+          "src": "S6",
+          "quote": "Severe sequelae of infection can occur, however."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "Most pregnant women with murine typhus have good outcomes, but poor outcomes for the baby have been reported when treatment was not optimal. Doxycycline does not seem to be linked to the severe side effects in pregnant women that have been reported with older tetracyclines.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most pregnant women with murine typhus have favorable outcomes, but poor neonatal outcomes from those with suboptimal treatment have been reported."
+        },
+        {
+          "src": "S6",
+          "quote": "Doxycycline does not seem to be associated with the severe adverse events in pregnant women that have been reported with older tetracyclines."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Prevention of murine typhus focuses on controlling the insects that spread it, including fleas. There is no vaccine to prevent murine typhus or other rickettsioses. It is sensible to control fleas around homes, yards, and pets to prevent murine typhus in areas where it is common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no available vaccine for the prevention of murine typhus or other rickettsioses."
+        },
+        {
+          "src": "S6",
+          "quote": "Although there is no direct supportive evidence, it seems prudent to control fleas around homes, yards, and domestic animals (i.e., cats and dogs) to prevent the occurrence of murine typhus in endemic areas."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is azithromycin an effective treatment for murine typhus?",
+      "a": {
+        "text": "In a randomised trial in Lao adults, azithromycin worked less well than doxycycline as a tablet treatment for uncomplicated murine typhus. More people taking azithromycin failed to get better (22.5%) than those taking doxycycline (1.4% to 4.2%).",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "In Lao adults, azithromycin is inferior to doxycycline as oral therapy for uncomplicated murine typhus."
+          },
+          {
+            "src": "S13",
+            "quote": "The risk of treatment failure was greater for regimen A3 (22.5%; 16 of 71 patients) than for D3 (4.2%; 3 of 71) or D7 (1.4%; 1 of 71) (P"
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of pregnant women found that use of azithromycin was not significantly associated with improved neonatal outcomes. The evidence supporting the most commonly used treatment, azithromycin, is weak.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Use of azithromycin was not significantly associated with improved neonatal outcomes (p=0.610)."
+          },
+          {
+            "src": "S12",
+            "quote": "Evidence supporting the most commonly used treatment, azithromycin, is weak."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can confirm that my child has murine typhus?",
+        "How long will it take for the test results to come back?",
+        "What are the signs of complications that I should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will my child need to take the antibiotic?",
+        "What side effects should I watch for with the medication?",
+        "When can my child return to school or normal activities?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "Are there any long-term effects of murine typhus that I should be aware of?",
+        "How can I prevent my child from getting murine typhus again?",
+        "Do I need to worry about other family members getting infected?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of murine typhus worldwide is unknown. The disease is likely underrecognized due to its non-specific symptoms and the difficulty of confirmatory diagnosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S6",
+          "quote": "It is an underappreciated cause of febrile illness in many parts of the world, as confirmatory diagnosis is difficult, and signs/symptoms mimic various other infectious diseases."
+        }
+      ]
+    },
+    {
+      "text": "The role of pets, such as cats, in spreading Rickettsia typhi is not well established. Experimental infections have caused short periods of bacteria in the blood, and the low number of R. typhi-infected fleas found on cats does not support their role as a main part of the bacterium's survival and spread.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The role of domestic animals, such as cats, in the transmission cycle of R. typhi is not well established."
+        },
+        {
+          "src": "S6",
+          "quote": "Experimental infections have resulted in short durations of bacteremia, and the low prevalence of R. typhi -infected fleas collected from cats do not support their role as being a principal element to the bacterium's maintenance and transmission."
+        }
+      ]
+    },
+    {
+      "text": "It is unknown if similar methods to control fleas on other animal hosts, such as opossums, would effectively control murine typhus. In one study, DDT used on rat runs and hiding places failed to also control flea infestations on opossums trapped in areas where these treatments were used.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is unknown if similar methods to control fleas on other mammalian hosts (i.e., opossums) would effectively control murine typhus."
+        },
+        {
+          "src": "S6",
+          "quote": "In one study, DDT used on rat runs and harborages failed to cause the collateral effect of controlling flea infestations on opossums trapped in areas where these treatments were applied."
+        }
+      ]
+    }
+  ]
+}

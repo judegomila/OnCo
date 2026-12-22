@@ -1,0 +1,598 @@
+{
+  "orpha": "764",
+  "slug": "pyomyositis",
+  "name": "Pyomyositis",
+  "synonyms": [
+    "Myositis purulenta tropica",
+    "Myositis tropicans",
+    "PM",
+    "Suppurative myositis",
+    "Tropical pyomyositis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:764",
+      "url": "https://www.orpha.net/en/disease/detail/764",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Block 2008: Staphylococcal pyomyositis in a temperate region: epidemiology and modern management",
+      "url": "https://doi.org/10.5694/j.1326-5377.2008.tb02050.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kiran 2018: Pelvic pyomyositis in children: changing trends in occurrence and management",
+      "url": "https://doi.org/10.1007/s00264-017-3746-1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Miller 2011: The conservative management of primary pyomyositis abscess in children: case series and review of the literature",
+      "url": "https://doi.org/10.1258/smj.2011.011131",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Weber 2024: Clinical Characteristics and Management of Children and Adolescents Hospitalized With Pyomyositis",
+      "url": "https://doi.org/10.1097/inf.0000000000004382",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Verma 2016: Pyomyositis in Children",
+      "url": "https://doi.org/10.1007/s11908-016-0520-2",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ngor 2021: Factors associated with pyomyositis: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/tmi.13669",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Vij 2021: Primary Bacterial Pyomyositis in Children: A Systematic Review",
+      "url": "https://doi.org/10.1097/bpo.0000000000001944",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Takebayashi 2016: Pyomyositis at the surgical site in a patient with chronic myeloid leukemia: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12957-016-0873-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pyomyositis is a bacterial infection of the skeletal muscle that often forms a pocket of pus. It causes fever, muscle pain and trouble moving, and can happen at any age.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Pyomyositis is an acute bacterial infection of the skeletal muscle with local abscess formation."
+      },
+      {
+        "src": "S6",
+        "quote": "Most patients (97%) presented with a triad of fever, localized pain and impaired movement (Table )."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pyomyositis is a bacterial infection of skeletal muscle that usually forms an abscess. It was once called tropical pyomyositis, but it is now increasingly reported in temperate countries. The infection is thought to start when damaged muscle is invaded by bacteria carried in the blood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is an acute bacterial infection of the skeletal muscle with local abscess formation. Initially described as endemic to tropical regions and thus referred to as “tropical pyomyositis” it is now increasingly reported globally."
+        },
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is thought to result from a combination of muscle injuries and bacteremia. Skeletal muscle gets susceptible to hematogenous bacterial invasion once damaged."
+        }
+      ]
+    },
+    {
+      "text": "Most children with pyomyositis are otherwise healthy. In adults, it is more often reported in people with weakened immune systems, including people living with HIV. The pelvis and leg muscles are the most common sites.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the pediatric population, mainly healthy children are affected whereas in adults it is often reported in immunocompromised individuals, including people living with HIV."
+        },
+        {
+          "src": "S6",
+          "quote": "Pelvic (57%) and leg (28%) muscles were mostly affected."
+        }
+      ]
+    },
+    {
+      "text": "The most common cause is Staphylococcus aureus, but Streptococcus pyogenes and other bacteria have also been found. In a study of 102 children and adolescents, Staphylococcus aureus and Streptococcus pyogenes were the main pathogens.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        },
+        {
+          "src": "S6",
+          "quote": "Blood and/or tissue cultures revealed S. aureus and S. pyogenes as the predominant causative agents."
+        },
+        {
+          "src": "S8",
+          "quote": "Staphylococcus aureus remains the principle causative organism worldwide"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the signs are not specific. Magnetic resonance imaging (MRI) is the most sensitive test and can show early muscle inflammation and abscesses. Ultrasound and X-rays are less sensitive but may be used first.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is a diagnostic challenge due to its nonspecific clinical presentation , and rare occurrence."
+        },
+        {
+          "src": "S6",
+          "quote": "We found a clear superiority of MRI in the diagnosis of pyomyositis in this study with the advantage of detecting early inflammatory changes and more detailed determination of the extent and location of the disease."
+        },
+        {
+          "src": "S6",
+          "quote": "However, ultrasound and radiograph are more easily accessible and therefore can be used as a primary screening for example SA or trauma."
+        }
+      ]
+    },
+    {
+      "text": "In the Swiss study, 57% of patients needed surgery. The short-term outcome was good. No one died, and no one left hospital with lasting serious problems. The study was done in 11 children's hospitals in Switzerland.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fifty-nine (57%) patients required surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "The short-term outcome was favorable with no fatalities and no debilitating sequelae on discharge."
+        },
+        {
+          "src": "S6",
+          "quote": "The study was conducted in 11 pediatric hospitals in Switzerland."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Staphylococcus aureus remains the principle causative organism worldwide"
+        }
+      ],
+      "value": "Staphylococcus aureus"
+    },
+    {
+      "text": "Most common sites",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pelvic (57%) and leg (28%) muscles were mostly affected."
+        }
+      ],
+      "value": "Pelvis and legs"
+    },
+    {
+      "text": "Typical symptoms",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most patients (97%) presented with a triad of fever, localized pain and impaired movement"
+        }
+      ],
+      "value": "Fever, pain, trouble moving"
+    },
+    {
+      "text": "Best imaging test",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We found a clear superiority of MRI in the diagnosis of pyomyositis in this study with the advantage of detecting early inflammatory changes and more detailed determination of the extent and location of the disease."
+        }
+      ],
+      "value": "MRI"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Muscle is damaged, for example by trauma or a preceding viral illness.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is thought to result from a combination of muscle injuries and bacteremia. Skeletal muscle gets susceptible to hematogenous bacterial invasion once damaged."
+        },
+        {
+          "src": "S6",
+          "quote": "Within 4 weeks prior to hospitalization, one-third of the children had a reported trauma (usually at the site of consequent pyomyositis)."
+        },
+        {
+          "src": "S6",
+          "quote": "Fifty-seven (56%) had a preceding viral infection, including 4 with varicella."
+        }
+      ]
+    },
+    {
+      "text": "Bacteria, usually Staphylococcus aureus, travel through the blood and settle in the damaged muscle.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is thought to result from a combination of muscle injuries and bacteremia. Skeletal muscle gets susceptible to hematogenous bacterial invasion once damaged."
+        },
+        {
+          "src": "S8",
+          "quote": "Staphylococcus aureus remains the principle causative organism worldwide"
+        }
+      ]
+    },
+    {
+      "text": "The muscle becomes inflamed and painful. This is the first stage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "During the first stage (invasive stage), the infective muscle becomes inflamed and painful and there may be associated mild leukocytosis."
+        }
+      ]
+    },
+    {
+      "text": "A pocket of pus (abscess) forms in the muscle. This is the second stage and the most common stage at diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The second stage (suppurative phase) involves formation of a muscle abscess where patients will usually have severe pain, worsening swelling and fever."
+        },
+        {
+          "src": "S8",
+          "quote": "The majority of patients are diagnosed at this stage which lasts 1–3 weeks."
+        }
+      ]
+    },
+    {
+      "text": "If not treated, the infection can spread and cause sepsis, which is a whole-body reaction to infection. This is the third stage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The third stage involves systemic toxicity and septicaemia, multifocal abscess formation and shock"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Pyomyositis can happen at any age, from newborns to older adults. In children, the median age at presentation was 8 years in a study of 102 patients.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S6",
+          "quote": "Patient age at presentation ranged from 2 weeks to 17 years (median 8 years)."
+        },
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "In young children under 5, Kingella kingae and Streptococcus pyogenes are more common causes. In older children, Staphylococcus aureus is more common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The spectrum of isolated pathogens also depended on patient age with more K. kingae and S. pyogenes infections in those ≤4 years (29% and 33% of all isolates, respectively) compared to those ≥5 years (0% and 19%, respectively)."
+        },
+        {
+          "src": "S6",
+          "quote": "In contrast, S. aureus infections predominated in older age groups (53% in those ≥5 years versus 24% in ≤4 years)."
+        }
+      ],
+      "age": "Under 5 vs 5 and over",
+      "title": "Young children vs older children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is infection and inflammation of the skeletal muscle, often with an abscess. The pelvis and leg muscles are most often affected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pyomyositis is an acute bacterial infection of the skeletal muscle with local abscess formation."
+        },
+        {
+          "src": "S6",
+          "quote": "Pelvic (57%) and leg (28%) muscles were mostly affected."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle"
+    },
+    {
+      "text": "Bacteria can enter the bloodstream, causing bacteraemia. In a study of 11 patients, all had bacteraemia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We estimate an annual incidence of 0.5 cases per 100 000 person-years, and propose a recent history of vigorous exercise (six of 11 patients) and underlying skin condition (five of 11 patients) as possible predisposing factors."
+        },
+        {
+          "src": "S3",
+          "quote": "All patients had bacteraemia and one had mitral valve endocarditis."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The infection can be associated with nearby bone (osteomyelitis) or joints (septic arthritis). In a study of 102 children, 25% of patients had pyomyositis associated with septic arthritis or osteomyelitis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Of note, 25% still had pyomyositis in association with SA or OM."
+        },
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        }
+      ],
+      "part": "Bone and joints",
+      "name": "Bone and joints"
+    },
+    {
+      "text": "If the infection is not treated, it can lead to sepsis, which is a serious whole-body reaction. This can cause shock and affect other organs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The third stage involves systemic toxicity and septicaemia, multifocal abscess formation and shock"
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Pyomyositis is often missed at first because the symptoms are not specific. It can be mistaken for septic arthritis or even appendicitis. In a study of 102 children, only 20% of patients had pyomyositis suspected on admission.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In only 20% of our patients was pyomyositis the suspected diagnosis on admission."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinicians should therefore keep in mind that pyomyositis located in the abdomen and pelvis can mimic other, more common diagnoses such as appendicitis or SA of the hip."
+        },
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        }
+      ]
+    },
+    {
+      "text": "MRI is the best test for diagnosing pyomyositis. It can show early inflammation and abscesses, and is more sensitive than ultrasound or X-ray. Ultrasound may be used first because it is easier to get.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We found a clear superiority of MRI in the diagnosis of pyomyositis in this study with the advantage of detecting early inflammatory changes and more detailed determination of the extent and location of the disease."
+        },
+        {
+          "src": "S6",
+          "quote": "However, ultrasound and radiograph are more easily accessible and therefore can be used as a primary screening for example SA or trauma."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests often show signs of inflammation, but these are not specific. Microbiological cultures can identify the bacteria causing the infection.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial blood investigations usually reveal signs of inflammation, but they are nonspecific."
+        },
+        {
+          "src": "S6",
+          "quote": "All efforts should be made to obtain microbiological cultures to identify the causative pathogen."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pyomyositis of the pelvis can look like septic arthritis of the hip. In a study of 41 children with pelvic pyomyositis, 85% met the criteria for hip septic arthritis. MRI can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We included 41 patients diagnosed with primary paediatric pelvic pyomyositis between 1998 and 2016, in this study with a mean age of 7.5 years."
+        },
+        {
+          "src": "S4",
+          "quote": "Of cases identified, 85% fulfilled Kocher's criteria for hip septic arthritis."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI is more sensitive and can diagnose pyomyositis in its early stages."
+        }
+      ],
+      "name": "Septic arthritis"
+    },
+    {
+      "text": "Pyomyositis in the abdomen or pelvis can mimic appendicitis. In a study of 102 children, 5 patients were suspected of having appendicitis, and 4 had an appendectomy without confirming the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In 5 of our patients, appendicitis was suspected and 4 of them had an appendectomy without confirming the diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinicians should therefore keep in mind that pyomyositis located in the abdomen and pelvis can mimic other, more common diagnoses such as appendicitis or SA of the hip."
+        },
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        }
+      ],
+      "name": "Appendicitis"
+    },
+    {
+      "text": "Early pyomyositis can be mistaken for a bruise.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Initial examination by physician, in many of the patients, was considered to have only a contusion or a haematoma"
+        }
+      ],
+      "name": "Muscle strain or bruise"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antibiotics are the main treatment. They are given intravenously at first, then by mouth. In the Swiss study, the median total antibiotic treatment was 27 days for pyomyositis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All patients were started on empiric antibiotic treatment on admission"
+        },
+        {
+          "src": "S6",
+          "quote": "Treatment for a total of 3–4 weeks seems adequate, ideally initially via intravenous route and switching to an oral antibiotic as soon as possible."
+        },
+        {
+          "src": "S6",
+          "quote": "The median duration of total antibiotic treatment was longer in patients with associated pyomyositis (31.5 days; IQR: 30–44) compared to those with pyomyositis (27 days; IQR: 18–34) and bacterial myositis (27 days; IQR: 16–34)."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat the bacterial infection",
+      "watch": "Treatment is usually 3-4 weeks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Drainage of the abscess may be needed. In the Swiss study, 57% of patients needed surgery. In a review of 361 children, medical management alone was successful in 40% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fifty-nine (57%) patients required surgery."
+        },
+        {
+          "src": "S14",
+          "quote": "Medical management alone was successful in 40% of cases (143/361)"
+        }
+      ],
+      "name": "Abscess drainage",
+      "use": "To remove pus from the muscle",
+      "watch": "Not all patients need drainage.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pyomyositis is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is pyomyositis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a study of 102 children, there were no deaths and no lasting disabilities at discharge.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The short-term outcome was favorable with no fatalities and no debilitating sequelae on discharge."
+        },
+        {
+          "src": "S6",
+          "quote": "Of 331 patients identified, 102 fulfilled the case definition."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "During treatment, a child may have trouble moving the affected limb.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "At the respective site of pyomyositis, 100 (98%) had impaired movement and 39 (38%) presented with local swelling."
+        }
+      ],
+      "title": "Movement and recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is pyomyositis in temperate countries?",
+      "a": {
+        "text": "Some sources say it is rare in temperate countries.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "It is rare in temperate climates and generally deep-seated within the pelvis with non-specific clinical features, making diagnosis difficult."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say it is increasingly reported in temperate countries and the incidence is rising.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "In contrast to tropical regions, it is rarely recognized in temperate countries, but incidence is increasing and major studies are missing."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What bacteria is causing the infection?",
+        "How do we know it is pyomyositis and not something else?",
+        "What tests do we need to do?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will the antibiotics last?",
+        "Does my child need drainage of the abscess?",
+        "What signs should we watch for at home?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "When can my child go back to school and sports?",
+        "Do we need any follow-up tests?",
+        "What are the chances of it coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of primary pyomyositis is not fully understood. It is thought to be the result of bacteria spreading through the blood.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The exact cause of primary pyomyositis remains unclear; however, it is considered the result of hematogenous spread of infection from an occult source."
+        }
+      ]
+    },
+    {
+      "text": "We still do not know enough about how pyomyositis spreads, what causes it, what it looks like, and how it ends. More research and better studies are needed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Major gaps in our understanding of the epidemiology, pathogenesis, clinical presentation, and outcome remain, highlighting the need for further research and more systematic studies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "orpha": "2789",
+  "slug": "lateral-meningocele-syndrome",
+  "name": "Lateral meningocele syndrome",
+  "synonyms": [
+    "Lehman syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2789",
+      "url": "https://www.orpha.net/en/disease/detail/2789",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Brown 2017: Neurosurgical management in lateral meningocele syndrome: case report",
+      "url": "https://doi.org/10.3171/2016.9.peds16311",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cuoco 2020: Neurosurgical Management of Lateral Meningocele Syndrome: A Clinical Update for the Pediatric Neurosurgeon",
+      "url": "https://doi.org/10.1159/000504060",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Han 2022: Management of lateral meningocele syndrome in a child without neurological symptoms and literature review",
+      "url": "https://doi.org/10.1007/s00381-022-05466-y",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Canalis 2020: The Skeleton of Lateral Meningocele Syndrome",
+      "url": "https://doi.org/10.3389/fgene.2020.620334",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Lateral meningocele syndrome is a rare genetic connective tissue disorder. It causes multiple sacs of fluid to bulge out from the spinal canal, which can press on nerves and cause pain or weakness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Lateral meningocele syndrome (LMS) is a rare genetic connective tissue disorder. It is associated with morphological changes similar to those of other connective tissue disorders, with the unique distinction of multiple, often bilateral and large, lateral meningoceles herniating through the spinal foramina."
+      },
+      {
+        "src": "S2",
+        "quote": "In some cases, these lateral meningoceles can cause pain and discomfort due to their presence within retroperitoneal tissues or cause direct compression of the spinal nerve root exiting the foramen; in some cases compression may also involve motor weakness."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lateral meningocele syndrome is an extremely rare connective tissue disease. It shares features with Marfan syndrome, Ehler-Danlos syndrome, and Loeys-Dietz syndrome, but is uniquely defined by the presence of multiple lateral thoracolumbar spinal meningoceles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lateral meningocele syndrome (LMS) is an exceedingly rare connective tissue disease with phenotypic anomalies similar to those seen in Marfan syndrome, Ehler-Danlos syndrome, and Loeys-Dietz syndrome. However, this syndrome is invariably associated with the presence of multiple lateral thoracolumbar spinal meningoceles: a distinct point of phenotypic divergence from other connective tissue disorders."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by specific changes in the NOTCH3 gene. These changes lead to a protein that stays active for too long, which affects how bones and connective tissues develop. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiopathogenesis of this syndrome has recently been linked to truncating mutations within exon 33 of NOTCH3."
+        },
+        {
+          "src": "S5",
+          "quote": "The pathogenic variants result in the translation of a truncated NOTCH3 protein product lacking the PEST domain and presumably stable. The truncated NOTCH3 NICD is capable of forming a complex with RBPJκ or CSL and MAML, and as a consequence it can regulate transcription. Since the protein is stable, signaling is prolonged resulting in a gain-of-NOTCH3 function."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "Management is complex because the meningoceles are often accompanied by other structural issues, such as Chiari malformation, syringomyelia, and hydrocephalus. These conditions can change how fluid flows around the brain and spine, which makes surgery more challenging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Operative management of multiple spinal meningoceles in LMS is complicated by the presence of such coexisting structural neurologic pathologies, which may alter cerebrospinal fluid flow dynamics and, ultimately, impact operative intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "Other clinical characteristics included pathologic changes in spine morphology, Chiari I malformation, syringomyelia, hydrocephalus, and tethered cord."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no effective therapies that fix the underlying genetic cause. Treatment is focused on managing symptoms, such as surgical correction of neurological or skeletal defects. Research is ongoing into new treatments, including antisense oligonucleotides and antibodies, but these are still being tested in animal models.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are no effective therapies for LMS. Antisense oligonucleotides targeting Notch3 and antibodies that prevent the activation of NOTCH3 are being tested in preclinical models of the disease."
+        },
+        {
+          "src": "S5",
+          "quote": "Currently, there are no therapeutic interventions to ameliorate the LMS phenotype other than the surgical interventions aimed at correcting or ameliorating selected neurological and skeletal defects"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NOTCH3."
+        }
+      ],
+      "value": "NOTCH3"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    },
+    {
+      "text": "A key physical feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Meningocele: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Meningocele"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NOTCH3 gene leads to a protein that stays active for too long.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenic variants result in the translation of a truncated NOTCH3 protein product lacking the PEST domain and presumably stable. The truncated NOTCH3 NICD is capable of forming a complex with RBPJκ or CSL and MAML, and as a consequence it can regulate transcription. Since the protein is stable, signaling is prolonged resulting in a gain-of-NOTCH3 function."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a connective tissue disorder that causes multiple sacs of fluid to bulge out from the spinal canal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lateral meningocele syndrome (LMS) is a rare genetic connective tissue disorder. It is associated with morphological changes similar to those of other connective tissue disorders, with the unique distinction of multiple, often bilateral and large, lateral meningoceles herniating through the spinal foramina."
+        }
+      ]
+    },
+    {
+      "text": "Fluid from the spinal canal bulges out through the sides of the spine, forming meningoceles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lateral meningocele syndrome (LMS) is a rare genetic connective tissue disorder. It is associated with morphological changes similar to those of other connective tissue disorders, with the unique distinction of multiple, often bilateral and large, lateral meningoceles herniating through the spinal foramina."
+        }
+      ]
+    },
+    {
+      "text": "These bulges can press on nerves, causing pain, weakness, or other neurological problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In some cases, these lateral meningoceles can cause pain and discomfort due to their presence within retroperitoneal tissues or cause direct compression of the spinal nerve root exiting the foramen; in some cases compression may also involve motor weakness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present at birth or in early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Early life"
+    },
+    {
+      "text": "Bone density issues are often not present, possibly because most cases are described in children at a young age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Osteoporosis is often not present in LMS possibly because most of the known cases of LMS are described in children at a young age and only occasional adults with the disease have been studied"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face may have a narrow shape, flattened cheeks, a small jaw, and low-set ears. The eyes may slant downwards, and the eyelids may droop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Posteriorly rotated ears: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Downslanted palpebral fissures: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "The spine can have multiple meningoceles, curved spine (scoliosis), and changes in the shape of the vertebrae. The spinal cord may be affected by conditions like Chiari malformation or syringomyelia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Meningocele: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal form of the vertebral bodies: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chiari malformation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Syringomyelia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine and nerves",
+      "name": "Spinal"
+    },
+    {
+      "text": "There can be problems with the bones in the middle ear, leading to conductive hearing loss. The outer ear canal may be closed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atresia of the external auditory canal: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the middle ear ossicles: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Auditory"
+    },
+    {
+      "text": "The bones may be thickened in some areas (hyperostosis) or have extra small bones (Wormian bones). The chest may be sunken in (pectus excavatum). Joints may be very flexible.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wormian bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Craniofacial hyperostosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal"
+    },
+    {
+      "text": "The palate (roof of the mouth) may be high and narrow. Teeth may be crowded. There may be a smooth area between the nose and upper lip (philtrum).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High, narrow palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Smooth philtrum: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Oral"
+    },
+    {
+      "text": "Hernias in the groin or belly button are common. The neck may be short. The hairline at the back of the head may be low.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inguinal hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Umbilical hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low posterior hairline: Frequent (79-30%)."
+        }
+      ],
+      "part": "Abdomen and neck",
+      "name": "Abdominal"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be difficult based on physical signs alone. Genetic testing for changes in the NOTCH3 gene can confirm the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It would be difficult to make a diagnosis of LMS on the basis of clinical manifestations alone."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis of LMS can be made by documenting the presence of truncating mutations in exon 33 of NOTCH3 upstream of the PEST domain."
+        }
+      ]
+    },
+    {
+      "text": "Imaging scans are used to find the meningoceles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with a connective tissue disorder phenotype found to have multiple spinal meningoceles on imaging studies may benefit from evaluation by a medical geneticist and a pediatric neurosurgeon."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Lateral meningocele syndrome can be mistaken for Marfan syndrome, Ehler-Danlos syndrome, or Loeys-Dietz syndrome because they share connective tissue features. The key difference is the presence of multiple lateral spinal meningoceles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lateral meningocele syndrome (LMS) is an exceedingly rare connective tissue disease with phenotypic anomalies similar to those seen in Marfan syndrome, Ehler-Danlos syndrome, and Loeys-Dietz syndrome. However, this syndrome is invariably associated with the presence of multiple lateral thoracolumbar spinal meningoceles: a distinct point of phenotypic divergence from other connective tissue disorders."
+        }
+      ],
+      "name": "Other connective tissue disorders"
+    },
+    {
+      "text": "It can also be confused with Hajdu-Cheney syndrome, which is caused by a similar type of change in a different gene (NOTCH2). Hajdu-Cheney syndrome has bone loss and fractures that are not seen in lateral meningocele syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenic variants associated with LMS are analogous to those reported in Hajdu Cheney Syndrome (HCS), a genetic disorder caused by pathogenic variants in exon 34 of NOTCH2 resulting in the translation of a truncated NOTCH2 protein lacking the PEST domain and a gain-of-NOTCH2 function"
+        },
+        {
+          "src": "S5",
+          "quote": "Indeed, some of the skeletal features of HCS such as acroosteolysis and osteoporosis with fractures are not found in LMS."
+        }
+      ],
+      "name": "Hajdu-Cheney syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The current evidence suggests that a ventriculoperitoneal shunt is the first surgical treatment to try for people with LMS who have a symptomatic thoracolumbar meningocele.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based upon the current literature, ventriculoperitoneal shunting (V-Ps) has been recommended as the first-line surgical treatment option for patients with symptomatic thoracolumbar meningoceles."
+        }
+      ],
+      "name": "Ventriculoperitoneal shunting",
+      "use": "Symptomatic thoracolumbar meningoceles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to correct or improve specific neurological or skeletal defects is used to manage symptoms. There are no medicines that fix the underlying genetic cause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there are no therapeutic interventions to ameliorate the LMS phenotype other than the surgical interventions aimed at correcting or ameliorating selected neurological and skeletal defects"
+        }
+      ],
+      "name": "Surgical correction of defects",
+      "use": "Neurological and skeletal defects",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What are the chances of my child inheriting this?"
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for specific changes in the NOTCH3 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of LMS can be made by documenting the presence of truncating mutations in exon 33 of NOTCH3 upstream of the PEST domain."
+        }
+      ],
+      "q": "Can we do genetic testing to confirm the diagnosis?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Monitoring for possible neurological complications may be started after diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Then, we describe a boy for whom a genomic analysis which allowed us to make a diagnosis of LMS and to begin monitoring of his condition for possible neurological complications."
+        }
+      ],
+      "title": "Monitoring"
+    },
+    {
+      "text": "People may have joint hypermobility.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "People may have conductive hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Hearing"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes were found in the NOTCH3 gene?",
+        "What is the plan for monitoring neurological complications?",
+        "Who should we see for regular check-ups (e.g., neurosurgeon, geneticist)?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is surgery needed now, or can we wait and watch?",
+        "What are the risks and benefits of a ventriculoperitoneal shunt?",
+        "Are there any clinical trials we could join?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What activities should we avoid because of joint hypermobility?",
+        "How can we support hearing and communication at school?",
+        "What should we look for that might mean the meningoceles are getting bigger?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history of dural ectasia (widening of the spinal canal) in LMS is not well understood, which makes it hard to know when surgery is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The natural history of dural ectasia in patients with LMS needs to be better defined to establish surgical indications."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the standard Notch pathway causes RANKL to be produced.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is not established whether the induction of RANKL is mediated by Notch canonical signaling."
+        }
+      ]
+    },
+    {
+      "text": "There is limited information about the role of NOTCH3 in the skeleton, as skeletal phenotypes of Notch3 null mice have not been published.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is limited information about the physiological role of NOTCH3 in the skeleton since skeletal phenotypes of Notch3 null mice have not been published."
+        }
+      ]
+    }
+  ]
+}

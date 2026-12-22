@@ -1,0 +1,504 @@
+{
+  "orpha": "693839",
+  "slug": "renal-arteriovenous-malformation",
+  "name": "Renal arteriovenous malformation",
+  "synonyms": [
+    "Arteriovenous malformation of the kidney",
+    "rAVM"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:693839",
+      "url": "https://www.orpha.net/en/disease/detail/693839",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Allameh 2025: Management challenges in renal arteriovenous malformation mimicking AVF/pseudoaneurysm without trauma or pathological cause",
+      "url": "https://doi.org/10.1016/j.eucr.2025.103107",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wang 2023: Renal arteriovenous malformation causing hematuria: Case report and review of the literature",
+      "url": "https://doi.org/10.1097/md.0000000000034547",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ghahremani 2025: Endovascular Embolization of Aneurysmal Renal Arteriovenous Malformation",
+      "url": "https://doi.org/10.1177/15385744241286675",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Klimberg 1984: Hemorrhage from congenital renal arteriovenous malformation in pregnancy",
+      "url": "https://doi.org/10.1016/0090-4295(84)90147-x",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Saito 1987: Transcatheter embolization for the rupture of congenital arteriovenous malformation of the kidney in pregnancy",
+      "url": "https://doi.org/10.1016/s0022-5347(17)44312-6",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Macdonald 2001: Embolisation of renal arteriovenous malformation (AVM) in pregnancy",
+      "url": "https://doi.org/10.1177/003693300104600209",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Renal arteriovenous malformation is a rare condition in the kidney where arteries connect directly to veins, bypassing the normal capillary system. It can cause bleeding into the urine, pain, or high blood pressure, and can appear in childhood, adolescence, or adulthood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Renal arteriovenous malformations (RAVMs) are rare vascular anomalies characterized by abnormal, direct connections between arteries and veins, bypassing the normal capillary system. These malformations are congenital."
+      },
+      {
+        "src": "S3",
+        "quote": "Renal AVMs can show a wide range of clinical symptoms, including hypertension, abdominal mass, flank bruit, hematuria, perinephric hematoma, flank pain, and silent presentation."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Renal arteriovenous malformations are rare vascular anomalies where arteries and veins in the kidney connect directly, bypassing the normal capillary network. They are classified as congenital, idiopathic, and acquired. The prevalence is less than 0.04%.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal arteriovenous malformations (RAVMs) are rare vascular anomalies characterized by abnormal, direct connections between arteries and veins, bypassing the normal capillary system. These malformations are congenital."
+        },
+        {
+          "src": "S4",
+          "quote": "rAVMs are classified as congenital, idiopathic, and acquired."
+        },
+        {
+          "src": "S4",
+          "quote": "As the prevalence of rAVMs is <0.04%, rAVMs are a rare cause of hematuria."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the condition can mimic other problems like hydronephrosis, renal tumors, and cysts. Accurate identification is crucial to avoid inappropriate treatment and serious complications like heart failure or life-threatening hemorrhage. Angiography remains the gold standard for diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AVMs mimic a variety of renal pathologies, including hydronephrosis, renal tumors, and cysts, leading to misdiagnosis, which can occasionally result in pointless tests or even have dangerous repercussions."
+        },
+        {
+          "src": "S3",
+          "quote": "Misdiagnosis in this context can lead to inappropriate interventions, increasing the risk of complications such as hypertension, heart failure, and life-threatening hemorrhage, highlighting the importance of accurate identification."
+        },
+        {
+          "src": "S3",
+          "quote": "Arteriography, in particular, remains the gold standard for assessing AVM anatomy and flow dynamics, given its high spatial and temporal resolution, which is crucial for planning effective treatment strategies."
+        }
+      ]
+    },
+    {
+      "text": "Endovascular embolization is the best option for symptomatic cases. Open surgery is used when endovascular treatment is not feasible. In one case of bleeding during pregnancy, transcatheter embolization was performed successfully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For symptomatic rAVMs, RAE is the best option."
+        },
+        {
+          "src": "S3",
+          "quote": "This case highlights the complexities in managing non-traumatic renal AVMs and the role of surgery when endovascular treatment is not feasible."
+        },
+        {
+          "src": "S8",
+          "quote": "Transcatheter embolization was performed successfully."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary approach involving interventional radiology and urology. In one case, the patient recovered with well-maintained renal function and blood pressure control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The successful outcome of this case highlights the importance of the multidisciplinary approach. Interventional radiology and urology teams' collaboration was essential in handling the complexities of diagnosis and management."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient recovered uneventfully with well-maintained renal function and blood pressure control."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As the prevalence of rAVMs is <0.04%, rAVMs are a rare cause of hematuria."
+        }
+      ],
+      "value": "<0.04%"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main clinical symptom of the disease is hematuria of the naked eye, which is most often seen in congenital rAVMs."
+        }
+      ],
+      "value": "Hematuria"
+    },
+    {
+      "text": "Gold standard for diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Renal arteriography is the gold standard for the diagnosis of rAVMs."
+        }
+      ],
+      "value": "Renal arteriography"
+    },
+    {
+      "text": "Preferred treatment for symptomatic cases",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For symptomatic rAVMs, RAE is the best option."
+        }
+      ],
+      "value": "Renal artery embolization"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Abnormal blood vessels form in the kidney, creating direct connections between arteries and veins that bypass the normal capillary network.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal arteriovenous malformations (RAVMs) are rare vascular anomalies characterized by abnormal, direct connections between arteries and veins, bypassing the normal capillary system."
+        }
+      ]
+    },
+    {
+      "text": "The arteries and veins in the kidney are not joined by tiny capillaries. Instead, an abnormal tangle of twisted, widened vessels links them. Arterial blood flows straight from the arteries into the veins.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The arteries and veins within the kidney are not connected by capillary structures, but by an abnormal network of tortuous and dilated vessels, through which arterial blood passes directly into the veins."
+        }
+      ]
+    },
+    {
+      "text": "When the pressure in these vessels rises, they can rupture, causing blood to leak into the kidney's collecting system and appear in the urine as hematuria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hematuria, the main symptom of rAVMs, is caused by the rupture of diseased blood vessels lacking elastic fibers under the mucosa of the renal calyces or pelvis when vascular pressure is raised, causing blood to enter the collecting system."
+        }
+      ]
+    },
+    {
+      "text": "Blood clots can form and block the renal pelvis or ureter, leading to pain in the lower back and abdomen.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blood entering the collecting system forms blood clots that can block the renal pelvis and ureter and cause pain in the lower back and abdomen."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The malformation is located within the kidney and can cause bleeding into the urine, flank pain, and high blood pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal arteriovenous malformations (RAVMs) are rare vascular anomalies characterized by abnormal, direct connections between arteries and veins, bypassing the normal capillary system."
+        },
+        {
+          "src": "S3",
+          "quote": "Renal AVMs can show a wide range of clinical symptoms, including hypertension, abdominal mass, flank bruit, hematuria, perinephric hematoma, flank pain, and silent presentation."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidney"
+    },
+    {
+      "text": "The condition can cause high blood pressure and congestive heart failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to these symptoms, studies have also reported that rAVMs can cause hypertension and congestive heart failure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "This condition has abnormal links between arteries and veins in the kidney. Getting an accurate and early diagnosis is vital to stop serious problems, especially in cases that may burst.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal arteriovenous malformations (RAVMs) are rare vascular anomalies characterized by abnormal, direct connections between arteries and veins, bypassing the normal capillary system."
+        },
+        {
+          "src": "S3",
+          "quote": "Accurate and early diagnosis of vascular pathologies is essential to prevent serious complications, particularly in cases prone to rupture, which carries significant morbidity and mortality risks."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis often starts with an ultrasound or CT scan when a patient has blood in the urine or low back pain. This helps rule out other problems, such as kidney tumours and ureter stones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In clinical practice, ultrasound or CT is usually the first option for patients with hematuria and low back pain to rule out conditions such as renal tumors and ureteral calculi."
+        }
+      ]
+    },
+    {
+      "text": "CT angiography and magnetic resonance angiography have strong 3D image-processing tools. These let doctors see the shape, layout and spread of the kidney blood vessels clearly from every angle.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CTA and MRA have powerful 3D post-processing capabilities that allow clear visualization of the morphology, alignment and distribution of the renal vasculature from all angles."
+        }
+      ]
+    },
+    {
+      "text": "Renal arteriography is the gold standard for diagnosis. It directly shows the location, number, and blood supply of the malformation and allows for treatment to be done at the same time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Renal arteriography is the gold standard for the diagnosis of rAVMs. This test directly reveals the location, number, blood supply, and hemodynamic changes of AVMs, including very small lesions, and allows treatment to be administered alongside the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other problems like hydronephrosis, renal tumors, and cysts, which can lead to misdiagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AVMs mimic a variety of renal pathologies, including hydronephrosis, renal tumors, and cysts, leading to misdiagnosis, which can occasionally result in pointless tests or even have dangerous repercussions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Both can cause blood in the urine and back pain, so the condition should be differentiated from ureteral stones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, rAVMs should be differentiated from diseases such as renal cell carcinoma and ureteral stones and other vascular abnormalities that cause hematuria and back pain."
+        }
+      ],
+      "name": "Kidney stones"
+    },
+    {
+      "text": "Tumors can also cause blood in the urine and back pain, so the condition should be differentiated from renal cell carcinoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, rAVMs should be differentiated from diseases such as renal cell carcinoma and ureteral stones and other vascular abnormalities that cause hematuria and back pain."
+        }
+      ],
+      "name": "Kidney tumors"
+    },
+    {
+      "text": "An AVM can look like hydronephrosis (swelling of the kidney due to urine backing up) on scans, leading to a wrong diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AVMs mimic a variety of renal pathologies, including hydronephrosis, renal tumors, and cysts, leading to misdiagnosis, which can occasionally result in pointless tests or even have dangerous repercussions."
+        }
+      ],
+      "name": "Hydronephrosis"
+    },
+    {
+      "text": "Arteriovenous fistulas and pseudoaneurysms are other blood-vessel problems. It is crucial to tell these conditions apart because their treatment and possible outcomes differ greatly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Proper differentiation among RAVMs, AVFs, and pseudoaneurysms is crucial due to significant differences in clinical management and potential outcomes."
+        }
+      ],
+      "name": "Arteriovenous fistulas and pseudoaneurysms"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Endovascular embolization is the preferred treatment for symptomatic cases. It is less invasive, more effective and less likely to come back, and it keeps as much normal kidney tissue as possible.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For symptomatic rAVMs, RAE is the best option."
+        },
+        {
+          "src": "S4",
+          "quote": "Interventional treatment has the advantages of being less invasive, more effective and less recurrent with maximum preservation of normal kidney tissue."
+        }
+      ],
+      "name": "Endovascular embolization",
+      "use": "To treat symptomatic cases.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Open surgery involves directly operating on the kidney to ligate the affected blood vessels. It is used when endovascular treatment is not feasible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Open surgical repair was performed, involving ligation of the affected arterial branches."
+        },
+        {
+          "src": "S3",
+          "quote": "This case highlights the complexities in managing non-traumatic renal AVMs and the role of surgery when endovascular treatment is not feasible."
+        }
+      ],
+      "name": "Open surgery",
+      "use": "To treat the malformation when embolization is not feasible.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nephrectomy is the removal of the kidney. It is less commonly used because it carries the risk of loss of kidney function.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgery is less commonly used because it usually involves removal of the kidney, which carries the risk of loss of kidney function."
+        }
+      ],
+      "name": "Nephrectomy",
+      "use": "To remove the kidney.",
+      "watch": "Loss of kidney function.",
+      "standing": "In use"
+    },
+    {
+      "text": "Radiation therapy, such as stereotactic radiosurgery, uses focused radiation to damage the blood vessels in the malformation, causing it to shrink over time. It is an option for deeper or more complex AVMs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiation therapy, particularly stereotactic radiosurgery like Gamma Knife, is another option. This non-invasive approach uses focused radiation to damage the AVM's blood vessels, leading to gradual shrinkage over time, which is effective for deeper or more complex AVMs."
+        }
+      ],
+      "name": "Radiation therapy",
+      "use": "To shrink deeper or more complex malformations.",
+      "watch": "It is a non-invasive approach but the shrinkage is gradual.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Renal arteriovenous malformations are congenital, meaning they are present from birth. They are classified as congenital, idiopathic, and acquired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These malformations are congenital."
+        },
+        {
+          "src": "S4",
+          "quote": "rAVMs are classified as congenital, idiopathic, and acquired."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be a challenging time for people with this condition, as the increased blood flow and pressure can cause the malformation to bleed. Embolization can be performed safely during pregnancy to manage bleeding, and healthy babies have been delivered after treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The hyperdynamic circulatory state that exists during pregnancy may predispose to bleeding from vascular malformations."
+        },
+        {
+          "src": "S8",
+          "quote": "A healthy newborn was delivered by cesarean section 4 months after the embolization."
+        },
+        {
+          "src": "S9",
+          "quote": "a healthy infant was delivered at term five months later."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In one case, the patient recovered with well-maintained renal function and blood pressure control after treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient recovered uneventfully with well-maintained renal function and blood pressure control."
+        }
+      ],
+      "title": "Blood pressure"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of renal arteriovenous malformation do I have, and how large is it?",
+        "What are the risks of leaving it untreated?",
+        "What tests do I need to confirm the diagnosis and plan treatment?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the benefits and risks of embolization compared to surgery?",
+        "How much of my kidney function will be preserved?",
+        "What should I expect during and after the procedure?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need follow-up scans and blood pressure checks?",
+        "What symptoms should I watch for that might mean the malformation is active again?",
+        "Are there any lifestyle changes I should make to manage my condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In one reported case, the malformation had no identifiable traumatic, iatrogenic, or pathological cause, which is an uncommon finding as most reported cases are secondary to prior interventions or trauma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case is particularly notable due to the absence of any identifiable traumatic, iatrogenic, or pathological cause — an uncommon finding in reported renal AVMs, which are typically secondary to prior interventions or trauma."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare, and each case brings new information on the topic.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal AVMs are rare and each case will bring new information on this topic."
+        }
+      ]
+    }
+  ]
+}

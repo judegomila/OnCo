@@ -1,0 +1,495 @@
+{
+  "orpha": "75566",
+  "slug": "loeffler-endocarditis",
+  "name": "Loeffler endocarditis",
+  "synonyms": [
+    "Eosinophilic endocarditis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:75566",
+      "url": "https://www.orpha.net/en/disease/detail/75566",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gulel 2018: Successful Medical Management of a Rare Loeffler Endocarditis Case",
+      "url": "https://doi.org/10.4070/kcj.2017.0348",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cesmat 2026: Management of a massive left ventricular thrombus in Loeffler endocarditis: case report",
+      "url": "https://doi.org/10.1093/ehjcr/ytag783",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zhang 2021: Loeffler endocarditis with intracardiac thrombus: case report and literature review",
+      "url": "https://doi.org/10.1186/s12872-021-02443-2",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Su 2024: In-Depth Review of Loeffler Endocarditis: What Have We Learned?",
+      "url": "https://doi.org/10.2147/jir.s458692",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chen 2025: Four challenging cases of eosinophilic endocarditis or myocarditis with literature review",
+      "url": "https://doi.org/10.1186/s13019-025-03496-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Loeffler endocarditis is a rare heart condition where high levels of eosinophils damage the heart's inner lining. This can cause blood clots and scarring. It can start in childhood or adulthood.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Loeffler endocarditis, eosinophilic endocarditis or eosinophilic endomyocardial disease are conditions associated with hypereosinophilia and they affect the heart function. Loeffler endocarditis is a rare endomyocardial disorder thought to be caused by eosinophilic damage. The disorder is characterized by inflammatory infiltration, formation of thrombus within cardiovascular system, and ultimately fibrosis of the afflicted area."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Loeffler endocarditis is a rare type of heart muscle disease. It is caused by a build-up of a type of white blood cell called an eosinophil in the inner lining of the heart. This leads to scarring of the heart muscle and the formation of clots. It carries a significant risk of clots travelling to other parts of the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loeffler endocarditis is a rare form of cardiomyopathy caused by eosinophilic infiltration of the endocardium with endomyocardial fibrosis and thrombus formation. It carries significant risk for systemic thromboembolism."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by inflammatory infiltration, thrombus formation, and ultimately fibrosis of the affected area. It can lead to severe complications including thromboembolic disease, valve involvement, and apical obliteration.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disorder is characterized by inflammatory infiltration, formation of thrombus within cardiovascular system, and ultimately fibrosis of the afflicted area. It can lead to multiple severe complications, including thromboembolic disease, thickening of fibrous tissue in the endocardium of ventricles, valve involvement, apical obliteration, and various heart disorders."
+        }
+      ]
+    },
+    {
+      "text": "Cardiac magnetic resonance (CMR) is a powerful noninvasive tool for diagnosis and follow-up. Recent guidelines encourage the use of CMR for diagnosis of inflammatory cardiomyopathies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMR was a powerful noninvasive modality in providing diagnostic and follow-up information in these patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Older practice guidelines have relied on endomyocardial biopsy (EMB) for definitive diagnosis of inflammatory cardiomyopathies like Loeffler endocarditis, although more recent guidelines from the European Society of Cardiology encourage the use of CMR for diagnosis of inflammatory cardiomyopathies and myocarditis, which was adequate for diagnosis in this case."
+        }
+      ]
+    },
+    {
+      "text": "Treatment needs a team of different specialists. They must treat the cause of the high eosinophil count. They must give standard heart failure treatment. They must start blood-thinning treatment for a clot in the heart's main pumping chamber. They must check how well the heart is working and the size of the clot using repeated ultrasound scans of the heart or cardiac magnetic resonance imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "management requires a multidisciplinary team to address the underlying cause of eosinophilia, implement guideline-directed heart failure therapy, initiate anticoagulation for left ventricular (LV) thrombus, and monitor cardiac function and thrombus size with serial echocardiography or cardiac magnetic resonance (CMR)."
+        }
+      ]
+    },
+    {
+      "text": "In a review of 32 studies, 36.4% of patients developed complications from clots travelling to other parts of the body. Steroids were given to 81.8% of patients. This led to a quick drop in the number of eosinophils. Blood-thinning treatment was given to 69.7% of patients. The clot completely went away in 42.4% of them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 32 studies were eligible and included in our analysis. Further, 36.4% of recruited patients developed thromboembolic complications, and the mortality rate was relatively high (27.3%). CMR was a powerful noninvasive modality in providing diagnostic and follow-up information in these patients. Steroids were administered in 81.8% of patients, achieving a rapid decrease in the eosinophil count. Also, 69.7% of patients were treated with anticoagulant therapy, and the thrombus was completely resolved in 42.4% of patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Loeffler endocarditis is a rare heart condition caused by eosinophilic damage to the heart's inner lining.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Loeffler endocarditis is a rare endomyocardial disorder thought to be caused by eosinophilic damage."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "The condition carries a significant risk for systemic thromboembolism, where blood clots can travel to other parts of the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It carries significant risk for systemic thromboembolism."
+        }
+      ],
+      "value": "High risk"
+    },
+    {
+      "text": "In a review, 36.4% of patients developed thromboembolic complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 32 studies were eligible and included in our analysis. Further, 36.4% of recruited patients developed thromboembolic complications"
+        }
+      ],
+      "value": "36.4%"
+    },
+    {
+      "text": "Cardiac magnetic resonance (CMR) is a powerful noninvasive tool for diagnosis and follow-up of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMR was a powerful noninvasive modality in providing diagnostic and follow-up information in these patients."
+        }
+      ],
+      "value": "CMR"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "High levels of eosinophils build up in the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Loeffler endocarditis, eosinophilic endocarditis or eosinophilic endomyocardial disease are conditions associated with hypereosinophilia and they affect the heart function."
+        }
+      ]
+    },
+    {
+      "text": "These eosinophils infiltrate and damage the endocardium, the inner lining of the heart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loeffler endocarditis is a rare form of cardiomyopathy caused by eosinophilic infiltration of the endocardium with endomyocardial fibrosis and thrombus formation."
+        }
+      ]
+    },
+    {
+      "text": "The damaged area forms blood clots (thrombus) and eventually develops scar tissue (fibrosis).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disorder is characterized by inflammatory infiltration, formation of thrombus within cardiovascular system, and ultimately fibrosis of the afflicted area."
+        }
+      ]
+    },
+    {
+      "text": "This scarring and clotting can lead to many serious problems. These can include thickening of the inner lining of the heart chambers, problems with the heart valves, blockage of the heart tip, and other heart conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It can lead to multiple severe complications, including thromboembolic disease, thickening of fibrous tissue in the endocardium of ventricles, valve involvement, apical obliteration, and various heart disorders."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood, Adolescent, Adult",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart's inner lining (endocardium) is damaged by eosinophilic infiltration, leading to fibrosis and thrombus formation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loeffler endocarditis is a rare form of cardiomyopathy caused by eosinophilic infiltration of the endocardium with endomyocardial fibrosis and thrombus formation."
+        }
+      ],
+      "part": "Heart",
+      "name": "Endocardium"
+    },
+    {
+      "text": "The condition can affect heart valves, causing abnormal valve morphology and regurgitation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart valve morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mitral regurgitation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart valves",
+      "name": "Valves"
+    },
+    {
+      "text": "The left ventricle can develop hypertrophy and diastolic dysfunction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Left ventricular hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Left ventricular diastolic dysfunction: Frequent (79-30%)."
+        }
+      ],
+      "part": "Left ventricle",
+      "name": "Left ventricle"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Newer advice from the European Society of Cardiology suggests using cardiac magnetic resonance imaging to diagnose inflammatory heart muscle diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Older practice guidelines have relied on endomyocardial biopsy (EMB) for definitive diagnosis of inflammatory cardiomyopathies like Loeffler endocarditis, although more recent guidelines from the European Society of Cardiology encourage the use of CMR for diagnosis of inflammatory cardiomyopathies and myocarditis, which was adequate for diagnosis in this case."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac magnetic resonance (CMR)",
+      "who": "Patients with suspected Loeffler endocarditis",
+      "start": "At diagnosis",
+      "repeat": ""
+    },
+    {
+      "text": "Treatment needs checking how well the heart is working and the size of the clot using repeated ultrasound scans of the heart or cardiac magnetic resonance imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "management requires a multidisciplinary team to address the underlying cause of eosinophilia, implement guideline-directed heart failure therapy, initiate anticoagulation for left ventricular (LV) thrombus, and monitor cardiac function and thrombus size with serial echocardiography or cardiac magnetic resonance (CMR)."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography or cardiac magnetic resonance (CMR)",
+      "who": "Patients with Loeffler endocarditis",
+      "start": "At diagnosis",
+      "repeat": "Serial monitoring"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Cardiac magnetic resonance (CMR) is a powerful noninvasive tool for diagnosis and follow-up. It can show endomyocardial fibrosis and thrombus formation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMR was a powerful noninvasive modality in providing diagnostic and follow-up information in these patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Findings are concerning for endomyocardial fibrosis/Loeffler endocarditis with LV thrombus."
+        }
+      ]
+    },
+    {
+      "text": "Older practice guidelines relied on taking a small sample of heart tissue for a firm diagnosis. But recent guidelines encourage the use of cardiac magnetic resonance imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Older practice guidelines have relied on endomyocardial biopsy (EMB) for definitive diagnosis of inflammatory cardiomyopathies like Loeffler endocarditis, although more recent guidelines from the European Society of Cardiology encourage the use of CMR for diagnosis of inflammatory cardiomyopathies and myocarditis, which was adequate for diagnosis in this case."
+        }
+      ]
+    },
+    {
+      "text": "The condition is prone to misdiagnosis and missed diagnosis due to its rare morbidity and various heterogenicity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For its rare morbility and various heterogenicity, eosinophilic endocarditis or myocarditis is prone to misdiagnosis and missed diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Eosinophilic endocarditis or myocarditis has a high heterogeneity in clinical manifestation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case series embodies the high heterogeneity in the clinical manifestation of the eosinophilic myocarditis or endocarditis, and the important role of multi-module imaging."
+        }
+      ],
+      "name": "Eosinophilic myocarditis"
+    },
+    {
+      "text": "A heart scan can show thickened walls of the heart chambers. This may or may not come with weaker pumping. It can also show a clot at the heart tip or a stiff heart muscle condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cardiac ultrasound showed ventricular wall thickening with or without reduced cardiac systolic function, apical thrombosis or restrictive cardiomyopathy."
+        }
+      ],
+      "name": "Restrictive cardiomyopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroids are commonly used to control a high eosinophil count. In a review, steroids were given to 81.8% of patients. This led to a quick drop in the number of eosinophils.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 32 studies were eligible and included in our analysis. Further, 36.4% of recruited patients developed thromboembolic complications, and the mortality rate was relatively high (27.3%). CMR was a powerful noninvasive modality in providing diagnostic and follow-up information in these patients. Steroids were administered in 81.8% of patients, achieving a rapid decrease in the eosinophil count. Also, 69.7% of patients were treated with anticoagulant therapy, and the thrombus was completely resolved in 42.4% of patients."
+        }
+      ],
+      "name": "Steroids",
+      "use": "To control eosinophilia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review, 69.7% of patients were given this treatment. The clot completely went away in 42.4% of them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Also, 69.7% of patients were treated with anticoagulant therapy, and the thrombus was completely resolved in 42.4% of patients."
+        }
+      ],
+      "name": "Anticoagulant therapy",
+      "use": "To treat blood clots",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Warfarin is a type of blood-thinning drug that has been used to treat Loeffler endocarditis. In one case, a patient was given warfarin with a target international normalized ratio of 2 to 3. At follow-up, his symptoms improved a lot. The clot had completely gone away.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "He was administered 1 mg/kg/day methylprednisolon for three months, warfarin with a target international normalized ratio of 2 to 3, and 20 mg/day furosemide. At follow-up, his symptoms improved significantly. Control TTE performed 4 months after diagnosis showed complete resolution of thrombus with hypokinesia of LV apex"
+        }
+      ],
+      "name": "Warfarin",
+      "use": "To treat blood clots",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mepolizumab is a type of antibody treatment that targets a protein called interleukin-5. It has been used in Loeffler endocarditis. In one case, after 2 months of mepolizumab, a follow-up cardiac magnetic resonance scan showed a slightly smaller layered clot in the heart's main pumping chamber. The absolute eosinophil count went down further.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Immunosuppression was escalated to cyclophosphamide and later mepolizumab, a monoclonal antibody treatment targeting interleukin-5. After 2 months of mepolizumab and approximately 24 months of total immunosuppression, follow-up CMR showed a similar LGE pattern and mildly reduced size of layered LV thrombus. Absolute eosinophil count decreased to 0.22 k/µL after cyclophosphamide and decreased further to range from 0.00 to 0.05 k/µL since beginning mepolizumab."
+        }
+      ],
+      "name": "Mepolizumab",
+      "use": "To treat eosinophilia",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "The condition can cause symptoms such as fatigue, dyspnea, and chest pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chest pain: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "The condition carries a significant risk for systemic thromboembolism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It carries significant risk for systemic thromboembolism."
+        }
+      ],
+      "title": "Risk of complications"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best anticoagulant for Loeffler endocarditis?",
+      "a": {
+        "text": "A recent study that looked back at records compared two types of blood-thinning drugs for a clot in the heart's main pumping chamber. One type is called a direct oral anticoagulant. The other is a vitamin K antagonist. In the group whose heart muscle was not damaged by a blocked artery, the direct oral anticoagulant group had a lower risk of stroke and bleeding. The rates of clots travelling to other parts of the body and of death from any cause were similar.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "A recent retrospective study comparing DOAC and VKA for LV thrombus showed that in the non-ischaemic subgroup, DOAC use had decreased risk of stroke and bleeding with similar rates of systemic embolism and all-cause mortality."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one case, the patient's condition was made worse by a direct oral anticoagulant not working and by not tolerating drugs that suppress the immune system. This meant they needed warfarin and a biologic drug called mepolizumab. The clot in the heart's main pumping chamber got bigger on both direct oral anticoagulants. This led to a switch to warfarin.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The clinical course was complicated by direct oral anticoagulant (DOAC) failure and intolerance of immunosuppression, requiring warfarin and biologic (mepolizumab) therapy."
+          },
+          {
+            "src": "S3",
+            "quote": "LV thrombus size increased on both DOACs, prompting the switch to warfarin."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the cause of my eosinophilia?",
+        "What tests do I need to monitor my heart function?",
+        "What are the signs of a blood clot that I should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will I need to have my blood clots checked?",
+        "What are the side effects of my medications?",
+        "How long will I need to take anticoagulant therapy?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "What lifestyle changes can I make to manage my condition?",
+        "How will this condition affect my ability to work or exercise?",
+        "What are the long-term risks of Loeffler endocarditis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The underlying mechanisms of the disorder remain unresolved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although early clinical intervention can lead to remission, the underlying mechanisms of the disorder remain unresolved."
+        }
+      ]
+    },
+    {
+      "text": "There are no universal screening guidelines for echocardiography or cardiac magnetic resonance (CMR) for cardiac involvement in eosinophilic diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite common cardiac involvement in eosinophilic diseases, there are no universal screening guidelines for echocardiography or CMR."
+        }
+      ]
+    },
+    {
+      "text": "There are no specific trials describing how well heart failure medications work in Loeffler endocarditis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although there are no specific trials describing the efficacy of heart failure medications in Loeffler endocarditis, standard guideline-directed medical therapy is recommended in all patients with heart failure, regardless of aetiology."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "orpha": "596937",
+  "slug": "portosinusoidal-vascular-disease",
+  "name": "Portosinusoidal vascular disease",
+  "synonyms": [
+    "PSVD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:596937",
+      "url": "https://www.orpha.net/en/disease/detail/596937",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shalaby 2024: Transjugular Intrahepatic Portosystemic Shunt in Nonmalignant Noncirrhotic Portal Vein Thrombosis and Portosinusoidal Vascular Disorder",
+      "url": "https://doi.org/10.3390/jcm13051412",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Shalaby 2025: Portosinusoidal Vascular Disorder: When to Suspect and How to Manage?",
+      "url": "https://doi.org/10.1055/a-2630-0848",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Téllez 2024: [Portosinusoidal vascular disorder: A paradigm shift]",
+      "url": "https://doi.org/10.1016/j.medcli.2023.11.018",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Portosinusoidal vascular disease is a rare group of liver conditions where the liver's blood vessels are damaged, causing high pressure in the portal vein without cirrhosis. It is usually found in adults.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Portosinusoidal vascular disorders (PSVD) represent a group of rare conditions characterized by abnormalities in the liver's vascular architecture, often manifesting with clinical features of portal hypertension (PH), in the absence of cirrhosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Portosinusoidal vascular disease is a rare group of liver disorders where the small blood vessels inside the liver are damaged. This damage causes high pressure in the portal vein, which is the main blood vessel bringing blood to the liver, even though the liver itself is not scarred or cirrhotic.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Portosinusoidal vascular disorders (PSVD) represent a group of rare conditions characterized by abnormalities in the liver's vascular architecture, often manifesting with clinical features of portal hypertension (PH), in the absence of cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of the disease is not fully understood. It is often linked to underlying conditions such as immune system disorders, certain medications, blood disorders, or a tendency to form blood clots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathophysiology of PSVD remains unclear, but it is frequently linked to underlying immunological disorders, medications, hematological disorders, and thrombophilia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the liver function tests are often normal or only slightly abnormal. A key feature is the presence of high portal pressure alongside normal or only slightly elevated liver stiffness. A liver biopsy is essential to confirm the diagnosis and rule out other causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory tests typically show preserved liver function with or without slight alteration on the transaminase profile. A key diagnostic feature is the presence of clear signs of PH alongside normal or only slightly elevated liver stiffness and hepatic venous pressure gradient. Liver biopsy remains essential for confirming the diagnosis and excluding other causes of PH and cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no treatment that can fix the underlying damage to the blood vessels. Early diagnosis can help with preventive strategies for some severe complications of high portal pressure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although there is currently no effective etiological treatment available, early diagnosis allows for the development of preventive strategies for some severe complications of portal hypertension."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook for people with this condition depends on the severity of the underlying cause and how much high portal pressure develops. Treatments that can change the course of the disease are still lacking, and management focuses on controlling the complications of high portal pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The long-term prognosis for patients with PSVD is mainly influenced by severity of the underlying condition and development of PH. However, treatments that modify the disease's natural history are still lacking, and management primarily focuses on controlling complications related to PH."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Portosinusoidal vascular disorders (PSVD) represent a group of rare conditions characterized by abnormalities in the liver's vascular architecture, often manifesting with clinical features of portal hypertension (PH), in the absence of cirrhosis."
+        }
+      ],
+      "value": "Rare liver condition"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adults"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown. Annual incidence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Current treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although there is currently no effective etiological treatment available, early diagnosis allows for the development of preventive strategies for some severe complications of portal hypertension."
+        }
+      ],
+      "value": "No cure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The small blood vessels inside the liver become damaged or abnormal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Portosinusoidal vascular disorders (PSVD) represent a group of rare conditions characterized by abnormalities in the liver's vascular architecture, often manifesting with clinical features of portal hypertension (PH), in the absence of cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "This damage makes it harder for blood to flow through the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The term portosinusoidal vascular disorder (PSVD) refers to a clinical-pathological entity that encompasses those patients with intrahepatic vascular damage without cirrhosis at risk of developing severe complications of portal hypertension."
+        }
+      ]
+    },
+    {
+      "text": "Blood pressure builds up in the portal vein, which brings blood to the liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A key diagnostic feature is the presence of clear signs of PH alongside normal or only slightly elevated liver stiffness and hepatic venous pressure gradient."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is usually found in adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver function is often preserved, meaning the liver itself still works well.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory tests typically show preserved liver function with or without slight alteration on the transaminase profile."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by finding signs of high portal pressure while the liver stiffness is normal or only slightly raised. A liver biopsy is needed to confirm the diagnosis and rule out other causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A key diagnostic feature is the presence of clear signs of PH alongside normal or only slightly elevated liver stiffness and hepatic venous pressure gradient. Liver biopsy remains essential for confirming the diagnosis and excluding other causes of PH and cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "The changes in the liver tissue can be very subtle, so the biopsy needs to be looked at by an expert pathologist. In some cases, the disease can be found before the high pressure becomes obvious.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, histological examination may reveal subtle or mild changes, making expert pathological analysis and high-quality specimens crucial for an accurate diagnosis. In some cases, characteristic histological findings may be identified in patients without overt PH, which could represent an early stage of the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be confused with other causes of high portal pressure, such as blood clots in the portal vein. A liver biopsy helps to tell them apart, but it can be difficult to distinguish the changes caused by a clot from those caused by this disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moreover, a subset of these patients may present with concomitant pre-sinusoidal PH associated with NNPVT (i.e., PSVD), and at present, liver biopsy does not provide a definitive means of differentiating changes caused by chronic thrombosis from those due to PSVD."
+        }
+      ],
+      "name": "Portal vein thrombosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a procedure used to treat complications of high portal pressure in selected patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This includes the use of TIPS for selected patients with complications of PH, using the same indications, contraindications, and monitoring strategies as those applied to patients with cirrhosis."
+        }
+      ],
+      "name": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+      "use": "To treat complications of high portal pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Non-selective beta-blockers are used for secondary prophylaxis of variceal bleeding, but their efficacy in this condition is likely to be different from that in cirrhosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition, the efficacy of non-selective beta-blockers is likely to be different in these patients, with a potential impact on managing secondary prophylaxis and reducing mortality rates."
+        },
+        {
+          "src": "S2",
+          "quote": "This study compared different treatments for controlling variceal bleeding in patients with PSVD. TIPS and esophagogastric devascularization were superior to endoscopic therapy + non-selective β-blockers for secondary prevention of variceal bleeding but not in improving survival."
+        }
+      ],
+      "name": "Non-selective beta-blockers",
+      "use": "Secondary prophylaxis of variceal bleeding",
+      "watch": "Efficacy is likely to be different in this condition compared with cirrhosis, and they were less effective than TIPS or esophagogastric devascularization for preventing recurrent variceal bleeding in one study.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not thought to be inherited in a simple way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Management primarily focuses on controlling complications related to high portal pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The long-term prognosis for patients with PSVD is mainly influenced by severity of the underlying condition and development of PH. However, treatments that modify the disease's natural history are still lacking, and management primarily focuses on controlling complications related to PH."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm this diagnosis?",
+        "Could my symptoms be caused by something else?",
+        "Do I need a liver biopsy?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing my high portal pressure?",
+        "What are the risks and benefits of a TIPS procedure?",
+        "Which medicines are safe for me to take?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What symptoms should I watch out for that need urgent help?",
+        "Are there any foods or activities I should avoid?",
+        "How often will I need to see a specialist?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not known. It is not clear why the small blood vessels in the liver become damaged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathophysiology of PSVD remains unclear, but it is frequently linked to underlying immunological disorders, medications, hematological disorders, and thrombophilia."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how common the disease is worldwide. The number of people who get it each year is also unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown. Annual incidence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no treatment that can fix the underlying damage to the blood vessels. More research is needed to find new ways to treat the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, treatments that modify the disease's natural history are still lacking, and management primarily focuses on controlling complications related to PH. Further research into the pathogenesis and potential therapeutic strategies for PSVD is needed to improve patient outcomes."
+        }
+      ]
+    }
+  ]
+}

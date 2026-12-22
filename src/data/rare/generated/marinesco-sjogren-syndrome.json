@@ -1,0 +1,545 @@
+{
+  "orpha": "559",
+  "slug": "marinesco-sjogren-syndrome",
+  "name": "Marinesco-Sjögren syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:559",
+      "url": "https://www.orpha.net/en/disease/detail/559",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chiesa 2020: Review: Protein misfolding diseases - the rare case of Marinesco-Sjögren syndrome",
+      "url": "https://doi.org/10.1111/nan.12588",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Bayram 2022: Genotype-phenotype correlations in ocular manifestations of Marinesco-Sjögren syndrome: Case report and literature review",
+      "url": "https://doi.org/10.1177/11206721211021291",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bellia 2025: Skeletal Muscle Pathology in Autosomal Recessive Cerebellar Ataxias: Insights from Marinesco-Sjögren Syndrome",
+      "url": "https://doi.org/10.3390/ijms26146736",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Buchignani 2026: Muscle Imaging Approaches in Marinesco-Sjögren Syndrome: A Systematic Review and Two New Clinical Reports",
+      "url": "https://doi.org/10.3390/children13030359",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Bardakov 2026: Cosegregation of congenital dysferlinopathy phenotype and marinesco-sjögren syndrome: a case report with literature review",
+      "url": "https://doi.org/10.1186/s12887-026-06651-7",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Marinesco-Sjögren syndrome is a rare condition that affects the brain, eyes, muscles and growth. It usually starts in early infancy and causes unsteady movement, clouded eyes, weak muscles and short stature.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Loss of SIL1 function causes Marinesco-Sjögren syndrome (MSS), a rare multisystem disease of early infancy for which there is no cure."
+      },
+      {
+        "src": "S5",
+        "quote": "Manifestations include congenital cataracts, cerebellar ataxia, progressive muscle weakness and skeletal deformities, delay in psychomotor development, hypergonadotropic hypogonadism and short stature."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Marinesco-Sjögren syndrome (MSS) is a rare, autosomal recessive multisystem disorder caused by variants in the SIL1 gene. It is characterised by congenital cataracts, cerebellar ataxia, progressive muscle weakness, delay in psychomotor development, short stature and skeletal deformities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Marinesco-Sjögren syndrome (MSS, MIM #248800) is a condition that is characterized by biallelic pathogenic variants in the SIL1 gene. Manifestations include congenital cataracts, cerebellar ataxia, progressive muscle weakness and skeletal deformities, delay in psychomotor development, hypergonadotropic hypogonadism and short stature."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The SIL1 gene encodes a nucleotide exchange factor that acts as a co-chaperone for the endoplasmic reticulum (ER) chaperone BiP. Loss of SIL1 function causes Marinesco-Sjögren syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Suppressor of Ire1/Lhs1 double mutant (SIL1) is a nucleotide exchange factor for immunoglobulin binding protein, the main ER chaperone and primary sensor of ER stress. Loss of SIL1 function causes Marinesco-Sjögren syndrome (MSS), a rare multisystem disease of early infancy for which there is no cure."
+        },
+        {
+          "src": "S4",
+          "quote": "The SIL1 gene, located on chromosome 5q31, encodes a nucleotide exchange factor (NEF) that serves as a co-chaperone for the endoplasmic reticulum (ER) chaperone immunoglobulin binding protein (BiP), also referred to as glucose-regulated protein of 78 kDa (GPR78)."
+        }
+      ]
+    },
+    {
+      "text": "Cerebellar ataxia typically develops after the first year of life and is caused by severe degeneration of the cerebellar lobules. Cataracts are a cardinal feature, with a mean onset at 3.2 years in a literature review.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia develops after the first year of life. It is caused by severe degeneration of the cerebellar lobules due to granule cell loss and Purkinje cells (PC) degeneration."
+        },
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia, bilateral cataracts, and progressive myopathy are the three “cardinal” features of MSS patients."
+        },
+        {
+          "src": "S3",
+          "quote": "A systematic literature review revealed that cataracts appear in 96% of MSS cases with a mean onset at 3.2 years."
+        }
+      ]
+    },
+    {
+      "text": "Progressive muscle weakness is a prominent feature, with weakness leading to loss of independent ambulation. Muscle imaging, particularly MRI, may be a useful biomarker for monitoring disease progression. Neuromuscular involvement is reported in over 90% of individuals with MSS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a recent report, neuromuscular involvement is reported in over 90% of individuals with MSS, manifesting in early infancy with hypotonia during the first decade of life, with proximal and distal muscle weakness that, in turn, can lead to loss of ambulation."
+        },
+        {
+          "src": "S5",
+          "quote": "Performing a muscle MRI in MSS can lead to the early identification of muscle involvement and may be a useful biomarker to monitor disease progression."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for MSS. Preclinical studies have shown that inhibiting the PERK branch of the UPR with GSK2606414 can delay neurodegeneration and make muscle abnormalities less evident, suggesting a potential therapeutic target. However, a recent preclinical study showed no efficacy in the studies performed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of SIL1 function causes Marinesco-Sjögren syndrome (MSS), a rare multisystem disease of early infancy for which there is no cure."
+        },
+        {
+          "src": "S4",
+          "quote": "Remarkably, following treatment with GSK2606414, a protein kinase R (PKR)-like ER kinase (PERK) inhibitor that delays neurodegeneration and the development of motor dysfunction, muscle abnormalities were less evident, suggesting potential therapeutic strategies for human patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Currently, no therapy is available for MSS and a recent preclinical study showed no efficacy in the preclinical studies performed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Cataracts",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A systematic literature review revealed that cataracts appear in 96% of MSS cases with a mean onset at 3.2 years."
+        }
+      ],
+      "value": "96% of cases"
+    },
+    {
+      "text": "Neuromuscular involvement",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a recent report, neuromuscular involvement is reported in over 90% of individuals with MSS, manifesting in early infancy with hypotonia during the first decade of life, with proximal and distal muscle weakness that, in turn, can lead to loss of ambulation."
+        }
+      ],
+      "value": ">90%"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The SIL1 gene is involved upstream in most cases of MSS, with loss-of-function mutations producing altered forms of the protein."
+        }
+      ],
+      "value": "SIL1 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of the SIL1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Misfolded proteins build up, causing stress in the cell and activating a stress response. If this response fails, it can lead to cell death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Failure of this process leads to accumulation of unfolded/misfolded proteins, ER stress, and activation of the unfolded protein response (UPR), a complex signalling pathway aimed at restoring ER homeostasis, whose failure eventually leads to cell death."
+        }
+      ]
+    },
+    {
+      "text": "The loss of cerebellar cells causes unsteady movement (ataxia).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia develops after the first year of life. It is caused by severe degeneration of the cerebellar lobules due to granule cell loss and Purkinje cells (PC) degeneration."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the child develops clouded eyes (cataracts) and increasing difficulty with walking and daily activities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The progression of the disease involves a progressive decline in ambulation leading to the inability to walk independently, resulting in patients becoming wheelchair-bound, and surgical intervention for cataracts is often necessary."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth, with clouded eyes (cataracts) often visible. Low muscle tone (hypotonia) and developmental delay may be noticed in early infancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Manifestations include congenital cataracts, cerebellar ataxia, progressive muscle weakness and skeletal deformities, delay in psychomotor development, hypergonadotropic hypogonadism and short stature."
+        },
+        {
+          "src": "S5",
+          "quote": "In a recent report, neuromuscular involvement is reported in over 90% of individuals with MSS, manifesting in early infancy with hypotonia during the first decade of life, with proximal and distal muscle weakness that, in turn, can lead to loss of ambulation."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Unsteady movement (ataxia) typically develops after the first year of life. Cataracts may become more obvious, with a mean onset at 3.2 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia develops after the first year of life. It is caused by severe degeneration of the cerebellar lobules due to granule cell loss and Purkinje cells (PC) degeneration."
+        },
+        {
+          "src": "S3",
+          "quote": "A systematic literature review revealed that cataracts appear in 96% of MSS cases with a mean onset at 3.2 years."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Progressive muscle weakness can lead to a loss of the ability to walk independently. Skeletal deformities such as scoliosis may develop.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The progression of the disease involves a progressive decline in ambulation leading to the inability to walk independently, resulting in patients becoming wheelchair-bound, and surgical intervention for cataracts is often necessary."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "In adults, people with MSS may need a wheelchair. Most adults have underactive sex glands. The condition does not seem to shorten life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The progression of the disease involves a progressive decline in ambulation leading to the inability to walk independently, resulting in patients becoming wheelchair-bound, and surgical intervention for cataracts is often necessary."
+        },
+        {
+          "src": "S5",
+          "quote": "hypergonadotropic hypogonadism was found in 10/12 of the adult patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Unlike other ARCAs, such as FRDA, individuals with MSS appear to have a normal life span."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cerebellum shrinks and loses nerve cells. This causes unsteady movement (ataxia). Slurred speech (dysarthria) and problems with eye movements (nystagmus) are also features of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia develops after the first year of life. It is caused by severe degeneration of the cerebellar lobules due to granule cell loss and Purkinje cells (PC) degeneration."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Clouded eyes (cataracts) are a very common feature. Other eye problems include squint (strabismus) and involuntary eye movements (nystagmus).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Additional frequent ocular features were strabismus (51.6%) and nystagmus (45.2%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Short stature is a very frequent feature. Skeletal deformities such as a curved spine (scoliosis) and a breastbone that sticks out (pectus carinatum) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus carinatum: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and skeleton",
+      "name": "Bones and skeleton"
+    },
+    {
+      "text": "Underactive sex glands (hypogonadism) are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made based on the clinical signs of ataxia and cataracts, supported by brain imaging (MRI) which shows a small posterior fossa and cerebellar wasting. Genetic testing for the SIL1 gene confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis of MSS usually follows the observation of clinical signs and symptoms characterized by ataxic gait and early-onset bilateral cataracts, supported by brain magnetic resonance imaging (MRI). A small posterior fossa and marked cerebellar wasting—most notably involving the vermis—are standard neuroradiological signs of MSS."
+        },
+        {
+          "src": "S5",
+          "quote": "Genetic analysis confirms the presence of the SIL1 mutation in the SIL1 gene."
+        }
+      ]
+    },
+    {
+      "text": "Muscle biopsy can show characteristic changes such as muscle fiber necrosis, focal degeneration, and an autophagic phenomenon. However, it is an invasive test and may not be key for follow-up.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muscle biopsy studies show muscle fiber necrosis and focal degeneration of both myofibrils and organelles, followed by an autophagic phenomenon."
+        },
+        {
+          "src": "S5",
+          "quote": "In the literature many studies analyzed muscle involvement using muscle biopsy in MSS, which is, however, an invasive technique and may not be key for follow-up."
+        }
+      ]
+    },
+    {
+      "text": "Muscle MRI may be useful for early identification of muscle involvement and for monitoring disease progression over time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Performing a muscle MRI in MSS can lead to the early identification of muscle involvement and may be a useful biomarker to monitor disease progression."
+        }
+      ]
+    },
+    {
+      "text": "In about 40% of people with MSS, no SIL1 mutation is found. The other genes involved are not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nonetheless, even among those who exhibit all the syndrome’s hallmarks, 40% of MSS patients do not have any SIL1 mutation. To date, the other genes responsible for MSS development remain unclear."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "One report described a patient who had both MSS and congenital dysferlinopathy, which made the muscle damage worse. This requires complex diagnostics with the assessment of ultrastructural changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This clinical case is an example of the cosegregation of two diseases that mutually potentiate damage to skeletal muscles."
+        },
+        {
+          "src": "S6",
+          "quote": "This clinical case is an example of the cosegregation of two hereditary diseases with skeletal muscle damage, mutually modifying the clinical phenotype, which requires complex diagnostics with the assessment of ultrastructural changes."
+        }
+      ],
+      "name": "Congenital dysferlinopathy"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "MSS is inherited in an autosomal recessive way. This means a child must inherit two faulty copies of the SIL1 gene, one from each parent, to have the condition. Parents who carry one faulty copy are usually healthy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "The finding that heterozygous mice do not exhibit a pathological phenotype validates the autosomal recessive inheritance pattern and reinforces the intriguing possibility for gene dosage effects."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with MSS may have learning difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Strengthening muscles and improving balance may lead to earlier and more successful motor acquisition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hence, promoting the importance of strengthening muscles as well as of improving balance may lead to earlier and more successful motor acquisition in these patients."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "People with MSS may have underactive sex glands (hypogonadism).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Symptoms usually start during the teenage years. This can cause stress in many parts of a person's life, such as work and relationships with others.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The development of symptoms typically takes place during the span of adolescence, and it has the potential to cause distress for individuals in many areas of their lives, including professional and interpersonal relationships."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a cure?",
+      "a": {
+        "text": "One source says there is no cure for Marinesco-Sjögren syndrome (MSS).",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Loss of SIL1 function causes Marinesco-Sjögren syndrome (MSS), a rare multisystem disease of early infancy for which there is no cure."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source suggests that a drug called GSK2606414 could be a potential therapeutic strategy for human patients.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Remarkably, following treatment with GSK2606414, a protein kinase R (PKR)-like ER kinase (PERK) inhibitor that delays neurodegeneration and the development of motor dysfunction, muscle abnormalities were less evident, suggesting potential therapeutic strategies for human patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Who can we talk to about a referral to a specialist team?"
+      ]
+    },
+    {
+      "when": "For day-to-day care",
+      "qs": [
+        "What kind of physical therapy is best for my child?",
+        "How often should we have eye checks?",
+        "What should we do if my child's muscles get weaker?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Are there any clinical trials we could join?",
+        "What support is available for my child at school?",
+        "How can we get genetic counselling for the rest of the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In about 40% of people with MSS, no SIL1 mutation is found. The other genes responsible for the condition are not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nonetheless, even among those who exhibit all the syndrome’s hallmarks, 40% of MSS patients do not have any SIL1 mutation. To date, the other genes responsible for MSS development remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which the eyes are affected and cataracts develop is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral cataracts typically coexist with cerebellar degeneration; however, unlike cerebellar impairment, the precise mechanisms of eye involvement in this condition remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is no clear pattern of muscle involvement on MRI that can be used for diagnosis, because there are too few patients to study. More research with larger groups of people is needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Even though in other types of congenital myopathies there is clear MRI pattern-recognition imaging that can also guide the diagnostic process, due to the low number of patients, a clear pattern in MSS cannot yet be identified and further studies with larger cohorts are needed to confirm these findings."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "orpha": "300496",
+  "slug": "multiple-congenital-anomalies-hypotonia-seizures-syndrome-type-2",
+  "name": "Multiple congenital anomalies-hypotonia-seizures syndrome type 2",
+  "synonyms": [
+    "MCAHS type 2"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:300496",
+      "url": "https://www.orpha.net/en/disease/detail/300496",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Liu 2022: The correlation between multiple congenital anomalies hypotonia seizures syndrome 2 and PIGA: a case of novel PIGA germline variant and literature review",
+      "url": "https://doi.org/10.1007/s11033-022-07614-8",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ranjan 2024: Spectrum of Multiple Congenital Anomalies-Hypotonia-Seizures Syndrome 3 (MCAHS3) Due to Phosphatidylinositol Glycan Biosynthesis Class T (PIGT) Gene Mutations: A Narrative Review",
+      "url": "https://doi.org/10.7759/cureus.60737",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Jiao 2020: Analyzing clinical and genetic characteristics of a cohort with multiple congenital anomalies-hypotonia-seizures syndrome (MCAHS)",
+      "url": "https://doi.org/10.1186/s13023-020-01365-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MCAHS type 2 is a rare genetic condition caused by changes in the PIGA gene. It leads to low muscle tone, seizures, and developmental delays.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Multiple congenital anomalies-hypotonia-seizures syndrome type 2. ORPHA:300496. Also called: MCAHS type 2."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: PIGA."
+      },
+      {
+        "src": "S2",
+        "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+      },
+      {
+        "src": "S2",
+        "quote": "the germline PIGA variants cause multiple congenital anomalies hypotonia seizures syndrome 2 (MCAHS2) because of glycosylphosphatidylinositol metabolic abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MCAHS2 is an X-linked recessive disorder caused by germline variants in the PIGA gene. The PIGA gene produces a protein essential for the glycosylphosphatidylinositol (GPI) anchor. Disruption of this process leads to multi-system impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "PIGA (PIG class A) gene codes for the PIG-A protein, which is a catalytic subunit of GPI-GlcNAc transferase. GPI-anchored proteins play an important role in the metabolism of mammals."
+        },
+        {
+          "src": "S2",
+          "quote": "the germline PIGA variants cause multiple congenital anomalies hypotonia seizures syndrome 2 (MCAHS2) because of glycosylphosphatidylinositol metabolic abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "Meanwhile, MCAHS2 involves a wide range of organ and system impairments with changeable form."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a core set of symptoms including hypotonia, psychomotor delay, and epilepsy, which is often intractable. It is considered a disorder spectrum involving multi-system impairment and can lead to premature death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MCAHS2 should be considered as a disorder spectrum consisting of core symptoms, multi-system impairment, and premature death."
+        },
+        {
+          "src": "S2",
+          "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+        }
+      ]
+    },
+    {
+      "text": "In a cohort of 17 patients with MCAHS (including PIGA, PIGN, and PIGT variants), all had epilepsy and developmental delay. In PIGA-deficient patients, focal seizures were common, and EEG often showed diffuse slow waves mixed with focal or multifocal discharges.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Collecting clinical information of 17 patients with pathogenic variants in PIGN, PIGA, and PIGT."
+        },
+        {
+          "src": "S5",
+          "quote": "All patients had epilepsy and developmental delay, with 71% of them showed hypotonia."
+        },
+        {
+          "src": "S5",
+          "quote": "Focal seizures with diffuse slow waves mixed with focal or multifocal discharges on EEG rather than infantile spasms with hypsarrhythmia, which as previously reported were often seen in our patients with PIGA mutations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be confirmed through whole exome sequencing to identify pathogenic PIGA variants, followed by Sanger sequencing for verification. Brain MRI may show an enlarged subarachnoid space.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whole exome sequencing was performed on peripheral blood sample of the patient with MCAHS2. A novel germline PIGA variant was found, and Sanger sequencing was performed as verification for the variant."
+        },
+        {
+          "src": "S5",
+          "quote": "Brain MRI showed enlarged subarachnoid space in 56% of patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Core symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+        }
+      ],
+      "value": "Hypotonia, delay, epilepsy"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, infancy, or neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The PIGA gene makes the PIG-A protein. This protein is a key part of an enzyme called GPI-GlcNAc transferase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PIGA (PIG class A) gene codes for the PIG-A protein, which is a catalytic subunit of GPI-GlcNAc transferase."
+        }
+      ]
+    },
+    {
+      "text": "Without a functional GPI anchor, cell metabolism is disrupted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the germline PIGA variants cause multiple congenital anomalies hypotonia seizures syndrome 2 (MCAHS2) because of glycosylphosphatidylinositol metabolic abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "This leads to low muscle tone, seizures, developmental delays, and early death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset can occur before birth (antenatal), in the newborn period (neonatal), or in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal to infancy",
+      "title": "Early onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system are affected, causing seizures, developmental delay, and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The core symptoms include hypotonia, psychomotor delay, epilepsy (intractable epilepsy mostly) and early death."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "The condition involves a wide range of organ and system impairments with changeable forms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MCAHS2 involves a wide range of organ and system impairments with changeable form."
+        }
+      ],
+      "part": "Multiple systems",
+      "name": "Multi-system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one reported case, whole exome sequencing found a novel germline PIGA variant, which was verified by Sanger sequencing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whole exome sequencing was performed on peripheral blood sample of the patient with MCAHS2. A novel germline PIGA variant was found, and Sanger sequencing was performed as verification for the variant."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MCAHS has several subtypes caused by mutations in different genes: PIGN for MCAHS 1, PIGA for MCAHS 2, PIGT for MCAHS 3, and PIGQ for MCAHS 4.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Since then, several subtypes of MCAHS have been identified due to mutations in the PIGN, PIGA, PIGT, and PIGQ genes, classified as MCAHS 1, 2, 3, and 4, respectively."
+        }
+      ],
+      "name": "MCAHS subtypes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In the MCAHS3 cases reviewed, the first seizure medicines used were phenobarbitone, valproate, phenytoin, levetiracetam, carbamazepine, and clonazepam.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial anti-epileptic regimens included phenobarbitone, valproate, phenytoin, levetiracetam, carbamazepine, and clonazepam."
+        }
+      ],
+      "name": "Anti-epileptic drugs",
+      "use": "Seizure management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet has been used as a treatment for seizures in MCAHS cases, with mixed outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These included topiramate, zonisamide, large dosages of phenobarbitone, and the ketogenic diet, albeit with mixed outcomes."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Seizure management",
+      "watch": "Mixed outcomes.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MCAHS2 is inherited in an X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the PIGA variant?",
+        "How does the specific variant affect the severity of the condition?",
+        "What other tests are needed to check for organ involvement?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which anti-epileptic drugs are most likely to help with the seizures?",
+        "Should we consider the ketogenic diet as an option?",
+        "How often should we monitor for side effects of the medications?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of other family members being affected?",
+        "Is genetic counseling available for the family?",
+        "What should we look for in future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "MCAHS2 affects many different body parts and systems. The way it shows up can change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MCAHS2 involves a wide range of organ and system impairments with changeable form."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "orpha": "217560",
+  "slug": "neuroendocrine-cell-hyperplasia-of-infancy",
+  "name": "Neuroendocrine cell hyperplasia of infancy",
+  "synonyms": [
+    "NCHI",
+    "NEHI"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Fabre 2022: French national cohort of neuroendocrine cell hyperplasia of infancy (FRENCHI) study: diagnosis and initial management",
+      "url": "https://doi.org/10.1007/s00431-022-04510-y",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Marczak 2026: Management and Long-Term Outcomes of Persistent Tachypnea of Infancy/Neuroendocrine Cell Hyperplasia of Infancy: A European Multicenter Retrospective Study",
+      "url": "https://doi.org/10.1016/j.chest.2026.01.019",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jin 2024: It Is Time to Get to Know the Neuroendocrine Cell Hyperplasia of Infancy",
+      "url": "https://doi.org/10.1111/crj.13827",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "NCT06471556: Efficacy of Methylprednisolone Pulses in Neuroendocrine Celles Hyperplasia of Infancy : An Early Phase Study",
+      "url": "https://clinicaltrials.gov/study/NCT06471556",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Neuroendocrine cell hyperplasia of infancy is a lung condition that causes fast breathing and low oxygen in babies. It usually improves over time, with most children no longer needing oxygen by the age of 2 years.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Persistent tachypnea of infancy (PTI), also known as neuroendocrine cell hyperplasia of infancy (NEHI), represents 1 of the most common childhood interstitial lung diseases."
+      },
+      {
+        "src": "S4",
+        "quote": "Clinical manifestations include tachypnea, persistent shortness of breath, retractions, crackles in the lungs, and hypoxemia."
+      },
+      {
+        "src": "S4",
+        "quote": "The majority of children in multicenter case follow‐ups were no longer dependent on oxygen supplementation by the age of 2 years (20–60 months), and their clinical symptoms had disappeared by that time."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Treatment is primarily supportive, with oxygen being the cornerstone of care. Corticosteroids are not recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oxygen supplement is the cornerstone of supportive therapy, which can alleviate hypoxemia and improve breath difficulty."
+        },
+        {
+          "src": "S2",
+          "quote": "Early diagnosis of neuroendocrine cell hyperplasia of infancy (NEHI) is crucial as, conversely to the other causes of intersititial lung disease, corticosteroids are not recommended."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook is generally favourable. Most children no longer require oxygen by the age of two, and their symptoms typically disappear. However, some may have residual symptoms that require ongoing follow-up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of children in multicenter case follow‐ups were no longer dependent on oxygen supplementation by the age of 2 years (20–60 months), and their clinical symptoms had disappeared by that time."
+        },
+        {
+          "src": "S3",
+          "quote": "Although long-term prognosis generally is favorable, residual symptoms remain in some patients, warranting continued follow-up."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NEHI predominantly occurs in infants within their first 2 years of life, with a mean age of 3 months"
+        }
+      ],
+      "value": "3 months"
+    },
+    {
+      "text": "Common symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most frequent symptoms at diagnosis were tachypnea (100%), retraction (79.6%), crackles (66.7%), and hypoxemia (59.3%)."
+        }
+      ],
+      "value": "Fast breathing"
+    },
+    {
+      "text": "Diagnosis method",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in current practice, a clinical and radiological approach is more and more preferred"
+        }
+      ],
+      "value": "Clinical and radiological approach"
+    },
+    {
+      "text": "Oxygen weaning",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of the children who received oxygen therapy, 53.6% (154 of 287) were reported to have been weaned off, with a median age at weaning of 24 months"
+        }
+      ],
+      "value": "24 months"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "More active neuroendocrine cells in the airways can make large amounts of CGRP and serotonin. These chemicals can then trigger a chain of abnormal body changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hyperactive pulmonary NECs can produce copious amounts of CGRP and 5‐HT, which, in turn, stimulate a cascade of abnormal physiological changes"
+        }
+      ]
+    },
+    {
+      "text": "This process causes the airways to narrow and the lungs to retain air.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The process of pathophysiological alterations eventually results in air stagnation and small airway obstruction"
+        }
+      ]
+    },
+    {
+      "text": "The narrowed airways and trapped air make it harder for oxygen to reach the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "which, subsequently, induce hypoxemia in infants and a spectrum of clinical symptoms."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms of fast breathing, low oxygen levels, and breathing in the ribs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical manifestations include tachypnea, persistent shortness of breath, retractions, crackles in the lungs, and hypoxemia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The median age of symptom onset is 3 months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The median age of symptom onset is 3 months old, whereas a formal diagnosis is typically given at 6 months of age."
+        }
+      ],
+      "age": "3 months",
+      "title": "Symptom onset"
+    },
+    {
+      "text": "A formal diagnosis is typically given around 6 months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The median age of symptom onset is 3 months old, whereas a formal diagnosis is typically given at 6 months of age."
+        }
+      ],
+      "age": "6 months",
+      "title": "Diagnosis"
+    },
+    {
+      "text": "Most children no longer need oxygen by the age of two, and their symptoms often disappear by this time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of children in multicenter case follow‐ups were no longer dependent on oxygen supplementation by the age of 2 years (20–60 months), and their clinical symptoms had disappeared by that time."
+        }
+      ],
+      "age": "2 years",
+      "title": "Recovery"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the main part of the body affected, with increased neuroendocrine cells in the airways.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This disorder represents an interstitial and diffuse lung disease with an indeterminate etiology in pediatric populations and is named following the observation of increased NECs in the airways in biopsy."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some children may experience failure to thrive and developmental delay, which can be linked to long-term low oxygen levels and frequent hospital visits.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Failure to thrive and developmental delay over the long term are common extrapulmonary signs, primarily attributed to long‐standing systemic hypoxia, recurrent hospitalizations, and undertreatment resulting from misdiagnosis and a lack of experience in disease management."
+        }
+      ],
+      "part": "Growth and development",
+      "name": "Growth and development"
+    },
+    {
+      "text": "Gastroesophageal reflux is seen in children with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "101 of them had gastroesophageal reflux"
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Gamma globulin levels should be routinely assessed to monitor the risk of respiratory infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is recommended that gamma globulin levels be routinely assessed in patients with NEHI in order to monitor their risk of respiratory infections"
+        }
+      ],
+      "organ": "Immune system",
+      "test": "Gamma globulin levels",
+      "who": "Patients with NEHI",
+      "start": "At diagnosis",
+      "repeat": "Routinely"
+    },
+    {
+      "text": "Pneumococcal and influenza vaccines are recommended at 6 months of age to prevent pneumonia and other infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pneumococcal and influenza vaccines are recommended for NEHI patients at 6 months of age to prevent pneumonia and other infections."
+        }
+      ],
+      "organ": "Immune system",
+      "test": "Vaccinations",
+      "who": "NEHI patients",
+      "start": "6 months",
+      "repeat": "As recommended"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult. A combination of clinical symptoms and a radiological approach is now preferred.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This national cohort of patients underlines diagnosis difficulties of NEHI."
+        },
+        {
+          "src": "S2",
+          "quote": "in current practice, a clinical and radiological approach is more and more preferred"
+        }
+      ]
+    },
+    {
+      "text": "Chest CT scans show characteristic ground glass opacities in the middle lobe and lingula, which can help identify the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging studies have shown that NEHI can be identified on high‐resolution computed tomography (HRCT) by characteristic air trapping presenting in a mosaic pattern and ground glass opacities (GGOs) primarily occurring in the right middle lobe, lingula, and/or perihilar regions"
+        }
+      ]
+    },
+    {
+      "text": "Lung biopsy was historically the gold standard for diagnosis, but its invasive nature makes it difficult to perform.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lung biopsies served as a gold standard for NEHI diagnosis. However, the invasive nature of lung biopsies and the associated procedural challenges contribute to their practical difficulty."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pulmonary interstitial glycogenosis (PIG) and surfactant dysfunction disorders more commonly occur shortly after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "symptoms of PIG and surfactant dysfunction disorder more commonly occur shortly after birth."
+        }
+      ],
+      "name": "Pulmonary interstitial glycogenosis"
+    },
+    {
+      "text": "This lung condition is more often found in babies who are born with other physical defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Alveolar capillary dysplasia with misalignment of pulmonary veins is more commonly seen in those with congenital abnormalities."
+        }
+      ],
+      "name": "Alveolar capillary dysplasia"
+    },
+    {
+      "text": "Chest X-ray, ultrasound, and pulmonary function tests may be used as initial evaluations to exclude other common conditions, such as cystic fibrosis and infection, before a high-resolution CT scan.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chest X‐ray, ultrasound, and pulmonary function tests may serve as initial evaluations to exclude other common entities of ILD, such as cystic fibrosis and infection, before HRCT."
+        }
+      ],
+      "name": "Cystic fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oxygen is the main treatment used to help with low oxygen levels and breathing difficulty.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oxygen supplement is the cornerstone of supportive therapy, which can alleviate hypoxemia and improve breath difficulty."
+        }
+      ],
+      "name": "Oxygen",
+      "use": "To improve low oxygen levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are not recommended for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "corticosteroids are not recommended."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Not recommended",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Nutritional support is often needed for children who have difficulty feeding or poor weight gain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "many patients with NEHI require nutritional supplementation when presenting difficulty feeding and poor weight gain."
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "For difficulty feeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Methylprednisolone pulses are being studied in a phase 2 trial to see if they are effective.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Efficacy of Methylprednisolone Pulses in Neuroendocrine Celles Hyperplasia of Infancy : An Early Phase Study. Status: RECRUITING. Phase: PHASE2. Tests: IV Methylprednisolone pulses."
+        }
+      ],
+      "name": "Methylprednisolone",
+      "use": "Being studied for effectiveness",
+      "watch": "Trial is recruiting",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition has been reported in siblings from different families, suggesting a genetic link, but no specific causative gene has been identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Popler et al. published a report on a case series of NEHI involving siblings from four distinct families, all of whom were diagnosed with NEHI, highlighting the crucial role of genetic factors in NEHI pathogenesis."
+        },
+        {
+          "src": "S4",
+          "quote": "none of the existing reports have been able to pinpoint the causative gene of NEHI."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause anxiety and distress for both the child and their caregivers due to the persistent symptoms and the challenges of navigating the healthcare system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "NEHI may cause anxiety and distress, even depression, in patients and their caregivers due to the persistence of symptoms, delay in diagnosis, unpredictable course of the disease, and lack of effective treatment."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Avoiding exposure to second-hand smoke and keeping good hygiene are important for managing the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Avoiding exposure to detrimental environments, for example, second‐hand smoke, and keeping good hygiene for children and their parents are also important."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is lung biopsy necessary for diagnosis?",
+      "a": {
+        "text": "Lung biopsy was historically the gold standard for diagnosis.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Lung biopsies served as a gold standard for NEHI diagnosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Current practice increasingly prefers a clinical and radiological approach.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "in current practice, a clinical and radiological approach is more and more preferred"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific symptoms that suggest this condition?",
+        "How will we monitor my child's oxygen levels at home?",
+        "What are the signs that my child is improving?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will my child need oxygen therapy?",
+        "What are the best ways to support my child's nutrition?",
+        "How can we prevent infections?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What are the long-term effects of this condition on my child's lungs?",
+        "How often will we need to see a specialist?",
+        "What should we do if my child has a respiratory infection?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The underlying cause of the increased neuroendocrine cells in the lungs is not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The underlying cause of the elevated and overexpressed NECs in the lungs and NEHI development remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether this condition is linked to the idiopathic proliferation of neuroendocrine cells in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it remains unclear whether NEHI is linked to the idiopathic proliferation of pulmonary NECs in adults."
+        }
+      ]
+    }
+  ]
+}

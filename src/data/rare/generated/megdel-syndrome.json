@@ -1,0 +1,474 @@
+{
+  "orpha": "352328",
+  "slug": "megdel-syndrome",
+  "name": "MEGDEL syndrome",
+  "synonyms": [
+    "3-methylglutaconic aciduria with deafness-encephalopathy-Leigh-like syndrome",
+    "3-methylglutaconic aciduria with hearing loss-encephalopathy-Leigh-like syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:352328",
+      "url": "https://www.orpha.net/en/disease/detail/352328",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blommaert 2016: Diagnosis and Management of Drooling in Children With Progressive Dystonia: A Case Series of Patients With MEGDEL Syndrome",
+      "url": "https://doi.org/10.1177/0883073816650037",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Finsterer 2020: MEGDEL Syndrome",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2020.03.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lin 2023: [Two cases of MEGDEL syndrome due to variants of SERAC1 gene and a literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20220428-00291",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "MEGDEL syndrome is a rare inherited condition that affects the brain, ears, and muscles. It usually starts in infancy and causes hearing loss, weak muscles, and developmental delays.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition usually starts in early infancy or the newborn period. Key signs include high levels of 3-methylglutaconic acid in the urine, delays in movement and thinking, weak muscles, hearing loss, and specific brain changes seen on MRI scans. The range of symptoms is wide. It can affect the brain, ears, gut, eyes, hormone glands, heart, nerves outside the spine, and body muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+        },
+        {
+          "src": "S3",
+          "quote": "The phenotypic spectrum of MEGDEL syndrome is much broader than so far anticipated. In addition to the brain, ears, and gastrointestinal tract, the eyes, endocrine organs, heart, peripheral nerves, and the skeletal muscle may be affected."
+        }
+      ]
+    },
+    {
+      "text": "Doctors from different specialties must work together to diagnose this condition, including confirming a specific gene change in the SERAC1 gene. There is no cure, so care is supportive. Most children die young, though those with the later-onset form may live longer. In one study of 38 children, 22 (58%) had drooling, and the study described the course of four patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing MEGDEL syndrome requires a multidisciplinary approach, including genetic confirmation of a SERAC1 mutation."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment is supportive, and the outcome is usually poor with early death, except for the juvenile-onset type."
+        },
+        {
+          "src": "S2",
+          "quote": "Drooling is a common problem in children with progressive dystonia. The authors noted a 58% incidence of drooling in 22/38 children with MEGDEL, a rare neurodegenerative cause of dystonia and report on the clinical course of four patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "MEGDEL syndrome is very rare. Fewer than 1 in 1,000,000 people worldwide have it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "At least 102 patients with MEGDEL syndrome have been reported since its first description in 2006.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since the first description of MEGDEL syndrome in 2006, at least 102 patients have been reported."
+        }
+      ],
+      "value": "102 patients"
+    },
+    {
+      "text": "Drooling is a common problem in children with MEGDEL syndrome, with a 58% incidence reported in a case series.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors noted a 58% incidence of drooling in 22/38 children with MEGDEL, a rare neurodegenerative cause of dystonia and report on the clinical course of four patients."
+        }
+      ],
+      "value": "58% incidence"
+    },
+    {
+      "text": "MEGDEL syndrome is caused by changes in the SERAC1 gene. This gene makes a protein that helps mitochondria work and moves cholesterol inside cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is due to mutations in the serine active site-containing protein 1 (SERAC1) gene."
+        },
+        {
+          "src": "S3",
+          "quote": "SERAC1 was identified as a key player in phosphatidylglycerol remodeling, which is essential for both mitochondrial function and intracellular cholesterol trafficking."
+        }
+      ],
+      "value": "SERAC1 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "MEGDEL syndrome is caused by changes in the SERAC1 gene. The SERAC1 protein helps rebuild a fat called phosphatidylglycerol. This is needed for mitochondria to work and for cholesterol to move inside cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is due to mutations in the serine active site-containing protein 1 (SERAC1) gene."
+        },
+        {
+          "src": "S3",
+          "quote": "SERAC1 was identified as a key player in phosphatidylglycerol remodeling, which is essential for both mitochondrial function and intracellular cholesterol trafficking."
+        }
+      ]
+    },
+    {
+      "text": "MEGDEL syndrome is passed down in families in a way called autosomal recessive. It is marked by 3-methylglutaconic acid in the urine. The SERAC1 protein is needed for mitochondria to work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+        },
+        {
+          "src": "S3",
+          "quote": "SERAC1 was identified as a key player in phosphatidylglycerol remodeling, which is essential for both mitochondrial function and intracellular cholesterol trafficking."
+        }
+      ]
+    },
+    {
+      "text": "MEGDEL syndrome is passed down in families in a way called autosomal recessive. Brain scans called magnetic resonance imaging may show Leigh-like lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+        }
+      ]
+    },
+    {
+      "text": "MEGDEL syndrome is passed down in families in a way called autosomal recessive. It is marked by 3-methylglutaconic acid in the urine, delayed movement and thinking, low muscle tone, hearing loss, and Leigh-like lesions on brain scans. It is also a rare cause of dystonia that gets worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+        },
+        {
+          "src": "S2",
+          "quote": "Drooling is a common problem in children with progressive dystonia. The authors noted a 58% incidence of drooling in 22/38 children with MEGDEL, a rare neurodegenerative cause of dystonia and report on the clinical course of four patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "MEGDEL syndrome typically begins in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Onset"
+    },
+    {
+      "text": "A juvenile-onset type of MEGDEL syndrome also exists, which may have a different course.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment is supportive, and the outcome is usually poor with early death, except for the juvenile-onset type."
+        }
+      ],
+      "age": "Juvenile",
+      "title": "Juvenile-onset type"
+    }
+  ],
+  "body": [
+    {
+      "text": "MEGDEL syndrome is marked by intellectual disability, low muscle tone, dystonia, progressive spasticity, seizures, and encephalopathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Dystonia: Very frequent (99-80%). Progressive spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%). Encephalopathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The ears are affected, causing sensorineural hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The muscles are affected, causing hypotonia (weak muscles) and dystonia (involuntary muscle contractions).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%). Dystonia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Drooling is a common problem in children with MEGDEL syndrome. Constipation and gastroesophageal reflux may also occur. These are treated if there is a risk of chronic aspiration of saliva.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Drooling is a common problem in children with progressive dystonia. The authors noted a 58% incidence of drooling in 22/38 children with MEGDEL, a rare neurodegenerative cause of dystonia and report on the clinical course of four patients."
+        },
+        {
+          "src": "S2",
+          "quote": "The authors recommend the following: (1) optimize the treatment of the underlying neurological condition and replace medication that stimulates saliva secretion; (2) treat constipation, scoliosis, and gastroesophageal reflux if there is still a risk of chronic aspiration of saliva; (3) perform more intense/invasive treatment (botulinum toxin, salivary gland surgery)."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "The eyes may be affected, causing optic atrophy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The liver may be affected, causing hepatic failure and elevated liver enzymes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The heart, endocrine organs, peripheral nerves, and skeletal muscle may also be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The phenotypic spectrum of MEGDEL syndrome is much broader than so far anticipated. In addition to the brain, ears, and gastrointestinal tract, the eyes, endocrine organs, heart, peripheral nerves, and the skeletal muscle may be affected."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis requires a multidisciplinary approach, including genetic confirmation of a SERAC1 mutation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing MEGDEL syndrome requires a multidisciplinary approach, including genetic confirmation of a SERAC1 mutation."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans called magnetic resonance imaging may show Leigh-like lesions in MEGDEL syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MEGDEL syndrome is an autosomal recessive disorder, clinically characterized by 3-methylglutaconic aciduria, psychomotor delay, muscle hypotonia, sensorineural deafness, and Leigh-like lesions on brain magnetic resonance imaging."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests show increased levels of 3-methylglutaric acid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both children had featured developmental delay, dystonia and sensorineural deafness, along with increased urine 3-methylglutaric acid levels."
+        }
+      ]
+    },
+    {
+      "text": "Gene sequencing can identify pathogenic variants in the SERAC1 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gene sequencing revealed that both children have harbored pathogenic compound heterozygous variants of the SERAC1 gene, including c.1159C>T and c.442C>T in child 1, and c.1168C>T and exons 4~9 deletion in child 2."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Treatment is supportive, focusing on managing symptoms rather than curing the underlying condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment is supportive, and the outcome is usually poor with early death, except for the juvenile-onset type."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Symptom management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antireflux medication can be used to treat drooling and gastroesophageal reflux.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One patient improved on antireflux medication, the second after medication with drooling as side effect was changed."
+        }
+      ],
+      "name": "Antireflux medication",
+      "use": "Drooling and gastroesophageal reflux",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin can be used as a more intense treatment for drooling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors recommend the following: (1) optimize the treatment of the underlying neurological condition and replace medication that stimulates saliva secretion; (2) treat constipation, scoliosis, and gastroesophageal reflux if there is still a risk of chronic aspiration of saliva; (3) perform more intense/invasive treatment (botulinum toxin, salivary gland surgery)."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Drooling",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Salivary gland surgery can be performed for severe drooling, but outcomes vary.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two other patients underwent salivary gland surgery, one of whom significantly improved; the other died shortly after surgery."
+        }
+      ],
+      "name": "Salivary gland surgery",
+      "use": "Drooling",
+      "watch": "One patient died shortly after surgery",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MEGDEL syndrome is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is MEGDEL syndrome inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with MEGDEL syndrome may have low muscle tone, dystonia, progressive spasticity, and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%). Dystonia: Very frequent (99-80%). Progressive spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily support"
+    },
+    {
+      "text": "Sensorineural hearing impairment is very frequent in MEGDEL syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Hearing support"
+    },
+    {
+      "text": "Drooling and subsequent respiratory problems were treated at a multidisciplinary saliva-control outpatient clinic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Drooling of varying severity and subsequent respiratory problems were treated at the authors' multidisciplinary saliva-control outpatient clinic."
+        }
+      ],
+      "title": "Swallowing and drooling"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific mutations in the SERAC1 gene were found?",
+        "What is the expected course of the condition for my child?",
+        "What multidisciplinary team should we work with?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What are the best options for managing drooling and swallowing difficulties?",
+        "How can we support my child's hearing and communication?",
+        "What should we watch for in terms of respiratory problems?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of having another child with MEGDEL syndrome?",
+        "What genetic testing is available for family members?",
+        "Can we speak with a genetic counselor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The range of signs and symptoms of MEGDEL syndrome is much wider than previously thought.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The phenotypic spectrum of MEGDEL syndrome is much broader than so far anticipated."
+        }
+      ]
+    }
+  ]
+}
